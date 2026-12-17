@@ -92,6 +92,7 @@ csp-duplicate-directive = Content-Security-Policy: Bola zistená duplicitná dir
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignorovanie ‘{ $directive }‘ pre nedostatok parametrov.
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorovanie zdroja ‘{ $directive }’ (Nepodporovaný pri dodaní prostredníctvom prvku meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorujú sa hodnoty ‘unsafe-eval’ alebo ‘wasm-unsafe-eval’ v direktíve “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Kľúčové slovo ‘strict-dynamic’ obsiahnuté v “{ $directive }” s neplatným nonce a hash môže zablokovať načítanie všetkých skriptov
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoruje sa ‘{ $directive }’, pretože inováciou spôsobu zobrazenia zmiešaného obsahu sa stala direktíva block-all-mixed-content zastaranou.
 # Variables:
@@ -107,6 +108,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ignorovanie ‘{ $ig
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignoruje sa duplicitný zdroj { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignoruje sa “{ $source }” v direktíve { $directive }: je definovaný zdroj nonce-source alebo hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignoruje sa “{ $source }” v direktíve { $directive }: je definované ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Zdroj “{ $source }” bol ignorovaný (podporované iba v script-src).
 csp-unrecognized-source = Content-Security-Policy: Nepodarilo sa spracovať nerozpoznaný zdroj { $source }
 csp-invalid-source = Content-Security-Policy: Nebolo možné spracovať neplatný zdroj { $source }
 csp-invalid-port = Content-Security-Policy: Nebolo možné spracovať port v { $source }
