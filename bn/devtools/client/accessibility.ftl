@@ -26,6 +26,9 @@ accessibility-description-general = অ্যাক্সেসিবিলি�
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = JSON এ মুদ্রণ করুন
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,6 +42,7 @@ accessibility-description-general = অ্যাক্সেসিবিলি�
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = টিক দিন
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = এই নোডের জন্য কোনও চেক নেই।
