@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Fazi diogelroez: Marteze n'hallo ket an endalc'had kargañ e { $source } pe ereañ roadennoù ouzh { $target }.
+security-check-same-origin-error = Fazi diogelroez: Marteze n'hallo ket an endalc'had e { $source } kargañ roadennoù diouzh { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
