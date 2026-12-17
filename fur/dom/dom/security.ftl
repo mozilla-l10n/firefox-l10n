@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Erôr di sigurece: Il contignût in { $source } nol pues cjamâ o leâsi a { $target }.
+security-check-same-origin-error = Erôr di sigurece: Il contignût in { $source } nol pues cjamâ dâts di { $target }.
 security-external-data-error = Erôr di sigurece: il contignût su { $source } al à cirût di cjariâ { $target }, ma no si pues cjariâ dâts esternis se si ju dopre come imagjin.
 
 ## Variables:

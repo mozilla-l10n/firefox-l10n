@@ -91,6 +91,7 @@ csp-unsupported-directive = Content-Security-Policy: La diretive ‘{ $directive
 csp-duplicate-directive = Content-Security-Policy: Rilevade diretivis { $directive } duplicadis.  Dome la prime istance e vignarà considerade.
 csp-ignoring-directive-without-values = Content-Security-Policy: Si ignore ‘{ $directive }’ viodût che nol conten nissun parametri.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Si ignore srcs pe diretive ‘{ $directive }’
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorâts ‘unsafe-eval’ o ‘wasm-unsafe-eval’ in “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: La peraule clâf ‘strict-dynamic’ in “{ $directive }” cence nonce o hash valits e podarès blocâ il cjariament di ducj i scripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Al ven ignorât ‘{ $directive }’ parcè che l'inzornament de visualizazion pai contignûts miscliçâts al rint sorpassât block-all-mixed-content.
 # Variables:
@@ -106,6 +107,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Si ignore ‘{ $igno
 csp-ignoring-duplicate-source = Content-Security-Policy: Si ignore la sorzint duplicade { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorât “{ $source }” in { $directive }: al è stât specificât nonce-source o hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorât “{ $source }” in { $directive }: al è stât specificât ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Si ignore la sorzint “{ $source }” (operazion supuartade dome dentri di script-src).
 csp-unrecognized-source = Content-Security-Policy: No si à podût analizâ la sorzint no cognossude { $source }
 csp-invalid-source = Content-Security-Policy: Impussibil analizâ la sorzint no valide { $source }
 csp-invalid-port = Content-Security-Policy: Impussibil analizâ la puarte in { $source }
