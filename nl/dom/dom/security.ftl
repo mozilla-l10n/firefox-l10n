@@ -17,3 +17,5 @@ security-check-same-origin-error = Beveiligingsfout: inhoud op { $source } mag g
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Geen toestemming om wrapper voor object van klasse { $className } te maken
+security-create-wrapper-denied-for-origin = Geen toestemming voor <{ $origin }> om wrapper voor object van klasse { $className } te maken
