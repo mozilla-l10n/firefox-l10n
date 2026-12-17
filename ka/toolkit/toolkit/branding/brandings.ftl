@@ -75,3 +75,10 @@
         [true] გონიერი ფანჯრები
        *[false] გონიერი ფანჯარა
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla-ანგარიში
+       *[title] Mozilla-ანგარიში
+    }

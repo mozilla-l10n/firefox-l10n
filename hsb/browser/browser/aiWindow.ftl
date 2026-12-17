@@ -618,6 +618,10 @@ smartwindow-tasks-form-required-note = * Trěbny
 
 smartwindow-tasks-page-title = Nadawki
 smartwindow-tasks-page-create-button = Nadawk wutworić
+smartwindow-tasks-page-unavailable-title = Nadawki { -smart-window-brand-name } we wašim regionje k dispoziciji njejsu
+smartwindow-tasks-page-unavailable-message = Dalše informacije <a data-l10n-name="smart-window-link">wo { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Nadawki { -smart-window-brand-name } so we wodźenskich elementach KI blokuja
+smartwindow-tasks-page-empty-title = Wobchowajće we wóčku, štož je wažne
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiwny
 # Heading for the group of paused tasks on the Tasks page.
@@ -680,6 +684,12 @@ smartwindow-tasks-details-condition = Mje informować, hdyž
 
 smartwindow-tasks-details-schedule-daily = Kóždy dźeń w { DATETIME($time, timeStyle: "short") } kontrolować
 smartwindow-tasks-details-schedule-weekly-sunday = Kóždy tydźeń njedźelu w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-monday = Kóždy tydźeń póndźelu w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-tuesday = Kóždy tydźeń wutoru w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-wednesday = Kóždy tydźeń srjedu w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-thursday = Kóždy tydźeń štwórtk w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-friday = Kóždy tydźeń pjatk w { DATETIME($time, timeStyle: "short") } kontrolować
+smartwindow-tasks-details-schedule-weekly-saturday = Kóždy tydźeń sobotu w { DATETIME($time, timeStyle: "short") } kontrolować
 
 ## Status chip shown on a task
 

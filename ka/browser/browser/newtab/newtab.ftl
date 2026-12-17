@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } მეთვალყურე შეიზღუდა. არსებითი წინსვლაა თქვენი პირადულობის უზრუნველყოფისკენ.
     }
 newtab-privacy-message-milestone-total-cta = დაცვის შესახებ
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = ნაკლები მეთვალყურე ნიშნავს მეტ პირადულობას.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ მეთვალყურე შეიზღუდა დღეს). ნაკლები მეთვალყურე მეტი პირადულობაა.
 newtab-privacy-message-daily-cap-cta = დაცვის შესახებ
@@ -1372,6 +1375,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = საჭიროებს გადახდას ან გამოწერას
 newtab-report-content-requires-payment-subscription-learn-more = ვრცლად
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = მოხსენება
 newtab-report-cancel = გაუქმება
 newtab-report-submit = გაგზავნა
 newtab-toast-thanks-for-reporting =
