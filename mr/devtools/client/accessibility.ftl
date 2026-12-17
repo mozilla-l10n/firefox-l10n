@@ -8,9 +8,13 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = सुलभता लोगो
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = पृष्ठावरून उपलब्ध ऑब्जेक्ट निवडा
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = समस्या तपासा:
@@ -54,6 +58,8 @@ accessibility-tree-print-to-json = JSON मुद्रण करा
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = भूमिका
+accessibility-tree-header-name = नाव
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -64,6 +70,7 @@ accessibility-tree-print-to-json = JSON मुद्रण करा
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = तपास
+accessibility-sidebar-properties-header = गुणधर्म
 
 ## Color and contrast check
 
