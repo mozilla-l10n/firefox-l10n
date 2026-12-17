@@ -10,9 +10,12 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Turvaviga: sisu aadressil { $source } ei tohi laadida ega linkida aadressile { $target }.
+security-check-same-origin-error = Turvaviga: sisu aadressil { $source } ei tohi laadida andmeid aadressilt { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = Klassi { $className } objektile ei ole lubatud käivitajat luua
+security-create-wrapper-denied-for-origin = <{ $origin }> jaoks keelati käivitaja loomine klassi { $className } objektile
