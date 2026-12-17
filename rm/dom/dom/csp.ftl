@@ -71,6 +71,10 @@ csp-report-uri-not-http = Content-Security-Policy: La URI che rapporta ({ $uri }
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Questa website ({ $origin }) ha ina directiva Report-Only senza in criteri report-uri u report-to. CSP na vegn betg a bloccar questa directiva e na po betg rapportar violaziuns da questa directiva.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorà la directiva «report-to» per la gruppa «{ $group }» cun il token nunvalid «{ $character }».
 
 ## Requests upgraded or blocked by a policy.
 
@@ -97,6 +101,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: La funtauna '{ $dire
 csp-ignoring-unsafe-eval = Content-Security-Policy: «unsafe-eval» u «wasm-unsafe-eval» entaifer «{ $directive }» vegn ignorà.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Il chavazzin «strict-dynamic» en «{ $directive }» senza nonce u hash valid po impedir che tut ils scripts chargian
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorà «{ $directive }» perquai che l'actualisaziun da la visualisaziun da cuntegn maschadà renda obsolet block-all-mixed-content.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: La directiva «{ $directive }» vegn ignorada perquai ch’il token cuntegna caracters nunvalids «{ $token }»
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: «{ $ignored }» vegn ignorà pervia da la directiva «{ $directive }».
