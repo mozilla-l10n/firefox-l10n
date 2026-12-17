@@ -11,9 +11,19 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Контраст:
+# Label of the contrast ratio, used when the criteria used to evaluate it is the
+# one for large text.
+# Variables:
+#   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
+colorpicker-tooltip-contrast-label-large-text = Контраст { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = большой текст
     .title = Размер шрифта текста 14 пунктов и жирный или больше, или 18 пунктов или больше.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Не удалось вычислить
+    .title = Выберите непрозрачный цвет.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Подробнее
 
@@ -22,3 +32,6 @@ colorpicker-tooltip-contrast-learn-more = Подробнее
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Соответствует стандартам WCAG AA для доступного текста. Вычислено относительно фона: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Соответствует стандартам WCAG AAA для доступного текста. Вычислено относительно фона: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Не соответствует стандартам WCAG для доступного текста. Вычислено относительно фона: { $backgroundColor }
