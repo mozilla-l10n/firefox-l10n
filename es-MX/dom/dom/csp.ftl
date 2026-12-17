@@ -25,6 +25,10 @@
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de una evaluación de JavaScript ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }” (Falta 'eval-insegura')
+csp-report-only-eval-violation = Content-Security-Policy: (Política de solo informe) La configuración de la página bloquearía la ejecución de una evaluación de JavaScript ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }” (Falta 'evaluación insegura')
+csp-wasm-eval-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de WebAssembly ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }” (Falta 'wasm-unsafe-eval' o 'unsafe-eval')
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (Política de solo informe) La configuración de la página bloquearía la ejecución de WebAssembly ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }” (Falta 'wasm-unsafe-eval' o 'unsafe-eval')
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
