@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Sikkerhedsfejl: Indholdet af { $source } må ikke hente eller linke til { $target }.
+security-check-same-origin-error = Sikkerhedsfejl: Indholdet af { $source } må ikke hente eller linke til { $target }.
 security-external-data-error = Sikkerhedsfejl: Indholdet af { $source } forsøgte at indlæse { $target }, men har ikke tilladelse til at indlæse eksterne data, når det bruges som et billede.
 
 ## Variables:
