@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Erişilebilirlik logosu
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Erişilebilirlik denetçisi, açık sayfanın ekran okuyucuları ve diğer yardımcı teknolojiler tarafından kullanılan erişilebilirlik ağacını incelemenize olanak sağlar. <a>Daha fazla bilgi al</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Belgelendirme…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Erişilebilirlik ağacı
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON’a yazdır
@@ -75,6 +79,8 @@ accessibility-badges-label = Erişilebilirlik denetimleri
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rol
+accessibility-tree-header-name = Adı
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = metin etiketi
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kontroller
+accessibility-sidebar-properties-header = Özellikler
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Bu düğümde denetim yapılmadı.
