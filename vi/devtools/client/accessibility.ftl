@@ -116,6 +116,7 @@ accessibility-contrast-large-text = văn bản lớn
 
 accessibility-contrast-annotation-aa = Đạt tiêu chuẩn WCAG AA cho văn bản có thể truy cập. <a>Tìm hiểu thêm</a>
 accessibility-contrast-annotation-aaa = Đạt tiêu chuẩn WCAG AAA cho văn bản có thể truy cập. <a>Tìm hiểu thêm</a>
+accessibility-contrast-annotation-fail = Không đạt tiêu chuẩn WCAG cho văn bản có thể truy cập. <a>Tìm hiểu thêm</a>
 
 ## Text labels and keyboard checks
 

@@ -34,3 +34,4 @@ colorpicker-tooltip-contrast-learn-more = Tìm hiểu thêm
 
 colorpicker-tooltip-contrast-aa = Đạt tiêu chuẩn WCAG AA cho văn bản có thể truy cập. Được tính toán dựa trên màu nền: { $backgroundColor }
 colorpicker-tooltip-contrast-aaa = Đạt tiêu chuẩn WCAG AAA cho văn bản có thể truy cập. Được tính toán dựa trên màu nền: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Không đạt tiêu chuẩn WCAG cho văn bản có thể truy cập. Được tính toán dựa trên màu nền: { $backgroundColor }
