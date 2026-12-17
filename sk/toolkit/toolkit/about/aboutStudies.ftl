@@ -12,3 +12,7 @@ about-studies-study-status-active = Aktívna
 # Displayed for a study that is already complete
 about-studies-study-status-complete = Dokončená
 about-studies-study-remove-button-label = Odstrániť
+# { $preferenceName } is the name of a preference (such as "stream.improvesearch.topSiteSearchShortcuts"),
+# and { $preferenceValue } is the value of that preference. Both values will be formatted differently
+# than the surrounding text.
+about-studies-preference-study-description = Táto štúdia nastavuje predvoľbu { $preferenceName } na hodnotu { $preferenceValue }.
