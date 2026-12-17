@@ -49,6 +49,9 @@ csp-too-many-reports = Content-Security-Policy: Evitouse que se enviaran demasia
 #   $uri (String) - The report URI that couldn’t be parsed.
 csp-report-uri-parse-error = Content-Security-Policy: Non foi posíbel analizar o URI do informe: { $uri }
 # Variables:
+#   $uri (String) - The report URI that isn’t HTTP or HTTPS.
+csp-report-uri-not-http = Content-Security-Policy: O URI do informe ({ $uri }) debe ser de tipo HTTP ou HTTPS.
+# Variables:
 #   $group (String) - Name of the report group.
 #   $character (String) - The invalid character (e.g. “/” or “$”).
 csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorando o grupo de directivas report-to «{ $group }» co token inválido «{ $character }».
@@ -75,6 +78,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Ignorase a dire
 csp-ignoring-sources-for-directive = Content-Security-Policy: Atributos src ignorados para a directiva '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorase a orixe «{ $directive }» (Non se permite cando se indica a través do elemento meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorando «unsafe-eval» ou «wasm-unsafe-eval» dentro de «{ $directive }».
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: A palabra clave «strict-dynamic» dentro de «{ $directive }» cun «nonce» ou «hash» non válidos pode bloquear a carga de todos os scripts.
 # Variables:
 #   $token (String) - The token containing invalid characters.
 csp-ignoring-invalid-token = Content-Security-Policy: Ignorando a directiva «{ $directive }’» porque o token contén caracteres non válidos «{ $token }»
@@ -88,6 +93,7 @@ csp-ignoring-invalid-token = Content-Security-Policy: Ignorando a directiva «{ 
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignorando orixe duplicada { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorando «{ $source }» dentro de { $directive }: indicáronse «nonce-source» ou «hash-source»
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorando «{ $source }» dentro de { $directive }: indicouse «strict-dynamic»
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ignorase a orixe «{ $source }» (Só se permite con script-src).
 
 ## Other invalid values in a policy.
 
