@@ -17,3 +17,4 @@ security-check-same-origin-error = பாதுகாப்பு பிழை: 
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = வகுப்பு { $className }க்கு ரேப்பர் பொருளை உருவாக்க அனுமதி மறுக்கப்பட்டுள்ளது
