@@ -60,9 +60,12 @@ eyedropper-color-copied = kopiita
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = Kontrasto:
 # Used when the criteria used to evaluate the contrast ratio is the one for
 # large text.
 accessibility-infobar-contrast-label-large-text = Kontrasto (granda teksto):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Ne kalkuleblas
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.

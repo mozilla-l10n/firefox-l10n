@@ -82,6 +82,7 @@ accessibility-badge-text-label = teksta etikedo
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Kontroloj
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Neniu kontrolo por tiu ĉi nodo.
