@@ -55,6 +55,9 @@ csp-too-many-reports = Content-Security-Policy: Uniemożliwiono wysłanie zbyt w
 #   $uri (String) - The report URI that couldn’t be parsed.
 csp-report-uri-parse-error = Content-Security-Policy: nie udało się przetworzyć URI zgłoszenia: { $uri }
 # Variables:
+#   $uri (String) - The report URI that isn’t HTTP or HTTPS.
+csp-report-uri-not-http = Content-Security-Policy: URI zgłoszenia („{ $uri }”) powinno używać protokołu HTTP lub HTTPS.
+# Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Strona „{ $origin }” stosuje zasadę „tylko zgłaszanie” bez dyrektywy „report-uri” ani „report-to”. Mechanizm CSP nie zablokuje ani nie może zgłaszać naruszeń tej zasady.
 
@@ -78,6 +81,8 @@ csp-unsupported-directive = Content-Security-Policy: Nieobsługiwana dyrektywa �
 csp-duplicate-directive = Content-Security-Policy: Wykryto zduplikowane dyrektywy { $directive }. Wszystkie oprócz pierwszej z nich zostaną zignorowane.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignorowanie „{ $directive }”, ponieważ nie zawiera żadnych parametrów.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorowanie atrybutów src dla dyrektywy „{ $directive }”
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorowanie „unsafe-eval” lub „wasm-unsafe-eval” w „{ $directive }”.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Dyrektywa „strict-dynamic” w „{ $directive }” bez prawidłowego atrybutu „nonce” lub „hash” może zablokować wczytywanie wszystkich skryptów
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorowanie „{ $directive }”, ponieważ zmienianie wyświetlania mieszanych treści zastępuje blokowanie wszystkich mieszanych treści.
 
 ## Sources ignored or invalid in a policy.
@@ -89,6 +94,7 @@ csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorowanie „{
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignorowanie duplikatu źródła „{ $source }”
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorowanie „{ $source }” w { $directive }: określono „nonce-source” lub „hash-source”
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorowanie „{ $source }” w { $directive }: określono „strict-dynamic”
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ignorowanie źródła „{ $source }” (obsługiwane wyłącznie w „script-src”).
 csp-unrecognized-source = Content-Security-Policy: Nie udało się przetworzyć nierozpoznanego źródła { $source }
 csp-invalid-source = Content-Security-Policy: Nie udało się przetworzyć nieprawidłowego źródła { $source }
 csp-invalid-port = Content-Security-Policy: Nie udało się przetworzyć portu w { $source }
