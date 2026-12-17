@@ -8,15 +8,27 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = ප්‍රවේශ්‍යතා ලාංඡනය
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = ප්‍රවේශ්‍යතා සේවාව සක්‍රිය කළ නොහැකිය. එය ප්‍රවේශ්‍යතා සේවා පෞද්ගලිකත්‍ව අභිප්‍රේත හරහා ක්‍රියාවිරහිත කර ඇත.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = පිටුවෙන් ප්‍රවේශ විය හැකි වස්තුවක් තෝරන්න
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = ගැටළු සඳහා පරීක්‍ෂාව:
 # Tooltip of the button used to open the menu with the preferences of the
 # Accessibility panel.
 accessibility-prefs-button-tooltip = අභිප්‍රේත වින්‍යාසය
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = ප්‍රලේඛනය…
+    .title = තව දැනගන්න
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -37,6 +49,11 @@ accessibility-simulation-documentation = ප්‍රලේඛනය…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = ප්‍රවේශ්‍යතා රුක
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = JSON වෙත මුද්‍රණය
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = ප්‍රවේශ්‍යතා පරීක්‍ෂා
@@ -44,6 +61,8 @@ accessibility-badges-label = ප්‍රවේශ්‍යතා පරීක�
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = භූමිකාව
+accessibility-tree-header-name = නම
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -58,6 +77,9 @@ accessibility-badge-text-label = පෙළ නම්පත
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = පරික්‍ෂා
+accessibility-sidebar-properties-header = ගුණාංග
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = ප්‍රවේශ විය හැකි තොරතුරු නොතිබේ
 
 ## Color and contrast check
 
@@ -69,6 +91,9 @@ accessibility-contrast-error = ගණනය කළ නොහැකිය
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = ප්‍රවේශ විය හැකි පෙළ සඳහා WCAG AA ප්‍රමිති සපුරාලයි. <a>තව දැනගන්න</a>
+accessibility-contrast-annotation-aaa = ප්‍රවේශ විය හැකි පෙළ සඳහා WCAG AAA ප්‍රමිති සපුරාලයි. <a>තව දැනගන්න</a>
+accessibility-contrast-annotation-fail = ප්‍රවේශ විය හැකි පෙළ සඳහා WCAG ප්‍රමිති සපුරාලන්නේ නැත. <a>තව දැනගන්න</a>
 
 ## Text labels and keyboard checks
 

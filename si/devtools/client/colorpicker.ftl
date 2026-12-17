@@ -11,10 +11,13 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = විලක්‍ෂණය:
 # Displayed instead of the contrast ratio when it can’t be calculated, because
 # the text color is transparent.
 colorpicker-tooltip-contrast-error = ගණනය කළ නොහැකිය
     .title = විනිවිද නොපෙනෙන වර්ණයක් තෝරන්න.
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = තව දැනගන්න
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
