@@ -11,6 +11,13 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = texto grande
+    .title = El texto es de 14 puntos y en negrita o más grande, o de 18 puntos o más grande.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Imposible de calcular
+    .title = Elija un color que no sea transparente.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Saber más
 

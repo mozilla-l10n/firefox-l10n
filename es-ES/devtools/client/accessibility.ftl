@@ -11,21 +11,42 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = El inspector de accesibilidad le permite examinar el árbol de accesibilidad de la página actual, que es utilizado por los lectores de pantalla y otras tecnologías de asistencia. <a>Saber más</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = No se puede activar el servicio de accesibilidad. Se ha desactivado mediante la preferencia de privacidad de los servicios de accesibilidad.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Elegir un objeto accesible de la página
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Mostrar orden de tabulación
+    .title = Mostrar el orden de tabulación de los elementos y su índice de tabulación.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Ninguno
+accessibility-filter-all = Todos los problemas
+accessibility-filter-contrast = Contraste
+accessibility-filter-keyboard = Teclado
+accessibility-filter-text-label = Etiquetas de texto
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-achromatopsia = Acromatopsia (sin color)
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Imprimir en JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Comprobación de accesibilidad
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,14 +60,34 @@ accessibility-description-general = El inspector de accesibilidad le permite exa
 
 ## Sidebar displaying the details of the selected accessible object
 
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = No hay verificaciones para este nodo.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Información de accesibilidad no disponible
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Clic para seleccionar el nodo en el árbol de accesibilidad
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Clic para seleccionar el nodo en el inspector
 
 ## Color and contrast check
 
+accessibility-contrast-header = Color y contraste
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Imposible de calcular
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = texto grande
+    .title = El texto es de 14 puntos y en negrita o más grande, o de 18 puntos o más grande.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Cumple con las normas WCAG AA para texto accesible. <a>Saber más</a>
+accessibility-contrast-annotation-aaa = Cumple con las normas AAA de WCAG para texto accesible. <a>Saber más</a>
 accessibility-contrast-annotation-fail = No cumple con los estándares de WCAG sobre texto accesible. <a>Saber más</a>
 
 ## Text labels and keyboard checks
