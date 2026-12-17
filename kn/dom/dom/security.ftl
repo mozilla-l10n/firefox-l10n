@@ -17,3 +17,5 @@ security-check-same-origin-error = ಸುರಕ್ಷತಾ ದೋಷ: { $source
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = ವರ್ಗ  { $className }ದ ವಸ್ತುವಿಗೆ (ಆಬ್ಜೆಕ್ಟ್‍) ಕವಚವನ್ನು(ವ್ರಾಪರ್) ರಚಿಸಲು ಅನುಮತಿಯು ನಿರಾಕರಿಸಲ್ಪಟ್ಟಿದೆ
+security-create-wrapper-denied-for-origin = <{ $origin }> ಗೆ { $className } ವರ್ಗದ ಆಬ್ಜೆಕ್ಟಿಗಾಗಿ ವ್ರಾಪರ್ ಅನ್ನು ರಚಿಸುವುದನ್ನು ನಿರಾಕರಿಸಲಾಗಿದೆ.
