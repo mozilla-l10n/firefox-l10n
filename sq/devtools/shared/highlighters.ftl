@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Hap Rregullimet
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = u kopjua
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (tekst i madh):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = S’arrihet të përllogaritet
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Për të etiketuar elementë “area” që kanë atributin “href”, përdorni atributin “alt”.
+accessibility-infobar-text-label-issue-dialog = Dialogët duhen etiketuar.
+accessibility-infobar-text-label-issue-document-title = Dokumentet duhet të kenë një titull.
+accessibility-infobar-text-label-issue-embed = Lënda e trupëzuar duhet etiketuar.
+accessibility-infobar-text-label-issue-figure = Figurat me tituj opsionalë duhen etiketuar.
+accessibility-infobar-text-label-issue-fieldset = Elementët “fieldset” duhen etiketuar.
+accessibility-infobar-text-label-issue-fieldset-legend = Për të etiketuar një “fieldset” përdorni një element “legend”.
+accessibility-infobar-text-label-issue-form = Elementët e formularit duhen etiketuar.
+accessibility-infobar-text-label-issue-form-visible = Elementë formularësh duhet të kenë një etiketë teksti të dukshëm.
+accessibility-infobar-text-label-issue-frame = Elementët “frame” duhen etiketuar.
+accessibility-infobar-text-label-issue-glyph = Për të etiketuar elementë “mglyph”, përdorni atribut “alt”.
+accessibility-infobar-text-label-issue-heading = Kryet duhen etiketuar.
+accessibility-infobar-text-label-issue-heading-content = Kryet duhet të kenë lëndë tekst të dukshme.
+accessibility-infobar-text-label-issue-iframe = Për të përshkruar lëndë “iframe” përdorni atributin “title”.
+accessibility-infobar-text-label-issue-image = Lënda me figura duhet etiketuar.
+accessibility-infobar-text-label-issue-interactive = Elementët ndërveprues duhet të etiketohen.
+accessibility-infobar-text-label-issue-optgroup-label = Për të etiketuar një “optgroup” përdorni një atribut “label”.
+accessibility-infobar-text-label-issue-toolbar = Kur ka më shumë se një panel, panelet duhen etiketuar.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elementët e fokusueshëm duhet të kenë semantika ndërvepruese.
+accessibility-infobar-keyboard-issue-tabindex = Shmangni përdorimin e atributit “tabindex” më të madh se zero.
+accessibility-infobar-keyboard-issue-action = Elementët ndërveprues duhet të jenë në gjendje të aktivizohen duke përdorur tastierë.
+accessibility-infobar-keyboard-issue-focusable = Elementët ndërveprues duhet të jenë të fokusueshëm.
+accessibility-infobar-keyboard-issue-focus-visible = Elementi të fokusueshëm mund të jetë duke i munguar stilizim fokusi.
+accessibility-infobar-keyboard-issue-mouse-only = Elementët e klikueshëm duhet të jenë të fokusueshëm dhe të kenë semantika ndërvepruese.
