@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Erabilgarritasunaren logoa
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Erabilgarritasunaren ikuskatzailearekin uneko orriaren erabilgarritasun-zuhaitza azter dezakezu, pantaila-irakurgailu eta bestelako laguntza-teknologiek erabiltzen dutena. <a>Argibide gehiago</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dokumentazioa…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Erabilgarritasun-zuhaitza
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Inprimatu JSON gisa
@@ -75,6 +79,8 @@ accessibility-badges-label = Erabilgarritasun-egiaztapenak
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rola
+accessibility-tree-header-name = Izena
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = testu-etiketa
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Egiaztapenak
+accessibility-sidebar-properties-header = Propietateak
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Egiaztapenik ez nodo honetarako.
