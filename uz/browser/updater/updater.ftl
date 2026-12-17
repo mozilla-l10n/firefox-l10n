@@ -19,3 +19,7 @@
 updater-window-title = { $BrandShortName }`ni yangilash
 # Text shown in the window while an update is being installed.
 updater-installing-message = { $BrandShortName } yangilanishlarni oʻrnatmoqda. U bir necha soniyadan keyin ishga tushadi…
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = Mozilla xizmat markazi kompyuteringizdada yangi va xavfsiz Mozilla Firefox versiyasi oʻrnatilganligiga amin emas.Onlayn xavfsizligingiz uchun  "Mozilla Firefoxni" yangilash juda muhim, shuning uchun Mozilla ushbu xizmatni yoqib qoʻyishni tavsiya qiladi.
