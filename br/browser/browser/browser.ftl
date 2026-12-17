@@ -671,7 +671,7 @@ urlbar-view-context-menu-open-in-container-tab2 = Digeriñ en un ivinell endalc�
 urlbar-view-context-menu-search-in-tab = Klask e-barzh un ivinell nevez
     .accesskey = K
 urlbar-view-context-menu-search-in-container-tab = Klask en un ivinell endalc’her
-    .accesskey = i
+    .accesskey = d
 
 ## Labels shown above groups of urlbar results
 
@@ -916,6 +916,13 @@ toolbar-button-zoom-reset-without-shortcut-tooltip = Adderaouekaat al live zoum
 toolbar-button-zoom-in-without-shortcut =
     .label = Zoum brasaat
     .tooltiptext = Zoum brasaat
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+# Variables:
+#  $domain (String): The current page's domain used in the suggested filename.
+qrcode-save-filename-with-domain-base = kodqr-{ $domain }
 
 ## EME notification panel
 
@@ -1212,3 +1219,8 @@ trustpanel-clear-cookies-subview-button-clear = Skarzhañ
 trustpanel-clear-cookies-subview-button-cancel = Nullañ
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
 trustpanel-blocker-see-all = Gwelet pep tra
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
+reduced-protection-infobar-never-show-button = Na ziskouez din en-dro
+    .accesskey = N
