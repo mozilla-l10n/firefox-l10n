@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Accessibility Inspector lets you examine the current page’s accessibility tree, which is used by screen readers and other assistive technologies. <a>Les meir</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Accessibility service can not be turned on. It is turned off via accessibility services privacy preference.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Pick accessible object from the page
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Check for issues:
@@ -90,6 +95,14 @@ accessibility-sidebar-checks-header = Kontrollar
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No checks for this node.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Accessible Information Unavailable
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Click to select the node in the Accessibility Tree
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Click to select the node in the inspector
 
 ## Color and contrast check
 
