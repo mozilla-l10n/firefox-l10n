@@ -57,6 +57,8 @@ accessibility-filter-text-label = Tekstlabels
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Gjin
 accessibility-simulation-protanopia = Protanopia (gjin read)
 accessibility-simulation-deuteranopia = Deuteranopia (gjin grien)
 accessibility-simulation-tritanopia = Tritanopia (gjin blau)
