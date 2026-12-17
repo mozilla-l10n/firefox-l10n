@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = خطأ أمني: لا يمكن للمحتوى في { $source } أن يحمّل أو يربط إلى { $target }.
+security-check-same-origin-error = خطأ أمني: لا يمكن للمحتوى في { $source } أن يحمّل بيانات من { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
