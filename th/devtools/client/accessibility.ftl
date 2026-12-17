@@ -49,9 +49,19 @@ accessibility-badges-label = การตรวจสอบการช่วย
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = การตรวจสอบ
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = ไม่มีการตรวจสอบสำหรับโหนดนี้
 
 ## Color and contrast check
 
+accessibility-contrast-header = สีและความเปรียบต่าง
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = ไม่สามารถคำนวณ
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = ข้อความขนาดใหญ่
+    .title = ข้อความมีขนาด 14 จุดและหนาหรือใหญ่กว่า หรือมีขนาด 18 จุดหรือใหญ่กว่า
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
