@@ -14,6 +14,24 @@ accessibility-description-general = ตัวตรวจสอบการช�
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = ตรวจสอบปัญหา:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = กำหนดค่าปรับแต่ง
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = เลื่อนไปในมุมมอง
+    .title = เลื่อนโหนดที่เลือกไปในมุมมองโดยอัตโนมัติ
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = เอกสารประกอบ…
+    .title = เรียนรู้เพิ่มเติม
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = จำลอง:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -29,6 +47,12 @@ accessibility-filter-text-label = ป้ายชื่อข้อความ
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = ตาบอดสีแดง
+accessibility-simulation-deuteranopia = ตาบอดสีเขียว
+accessibility-simulation-tritanopia = ตาบอดสีน้ำเงิน
+accessibility-simulation-contrast-loss = การสูญเสียความเปรียบต่าง
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = เอกสารประกอบ…
 
 ## Accessibility tree
 
@@ -48,6 +72,13 @@ accessibility-badges-label = การตรวจสอบการช่วย
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = ความเปรียบต่าง
+    .aria-label = คำเตือนความเปรียบต่าง
+    .title = ไม่ตรงตามมาตรฐาน WCAG สำหรับข้อความที่เข้าถึงได้
+accessibility-badge-keyboard = แป้นพิมพ์
+    .title = ไม่ตรงตามมาตรฐาน WCAG สำหรับการช่วยการเข้าถึงแป้นพิมพ์
+accessibility-badge-text-label = ป้ายชื่อข้อความ
+    .title = ไม่ตรงตามมาตรฐาน WCAG สำหรับข้อความแสดงแทน
 
 ## Sidebar displaying the details of the selected accessible object
 
