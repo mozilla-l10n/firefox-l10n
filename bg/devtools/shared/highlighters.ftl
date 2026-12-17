@@ -16,3 +16,15 @@ grid-row-column-positions = ред { $row } / колона { $column }
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = копиран
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Използвайте атрибута „alt“, за да етикетирате елементи „area“ с атрибут „href“.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
