@@ -102,6 +102,8 @@ enterprise-close-prompt-message-with-tabcount = Fermer { -brand-short-name } vou
 enterprise-close-prompt-message-reauth = Pour utiliser à nouveau { -brand-short-name }, vous devrez vous réauthentifier via le fournisseur SSO de votre organisation.
 enterprise-close-prompt-checkbox-label = M’avertir si la fermeture de { -brand-short-name } entraîne ma déconnexion
 enterprise-close-prompt-tabs-checkbox-label = M’avertir avant de fermer plusieurs onglets
+enterprise-close-prompt-primary-btn-2 =
+    .label = Fermer et se déconnecter
 enterprise-close-prompt-primary-btn-label = Fermer et se déconnecter
 # Shown instead of the sign-out variants when the session is locked (persisted)
 # on close rather than signed out.
@@ -116,6 +118,8 @@ enterprise-close-prompt-message-with-tabcount-and-lock-warning =
 enterprise-close-prompt-message-with-tabcount-lock = La fermeture de { -brand-short-name } verrouillera votre session.
 enterprise-close-prompt-message-lock-reauth = Vous pourrez reprendre votre session après vous être authentifié·e sur cet appareil.
 enterprise-close-prompt-checkbox-label-lock = M’avertir si la fermeture de { -brand-short-name } verrouille ma session
+enterprise-close-prompt-primary-btn-lock-2 =
+    .label = Fermer et verrouiller
 enterprise-close-prompt-primary-btn-label-lock = Fermer et verrouiller
 enterprise-quit-shortcut-prompt-title-with-tabs = Quitter { -brand-short-name } ou fermer l’onglet actuel ?
 enterprise-quit-shortcut-prompt-title = Fermer la fenêtre et quitter { -brand-short-name } ?
