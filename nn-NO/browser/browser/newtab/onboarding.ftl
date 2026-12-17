@@ -575,6 +575,9 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Eit nettlesarvindauge som viser faner som små ikon langs sida av skjermen, i ein minimert sidestolpe.
+onboarding-refresh-ai-killswitch-use-label = Bruk { -brand-short-name } KI-funksjonar
+onboarding-refresh-ai-killswitch-block-notice-link = Få meir informasjon
+onboarding-refresh-primary-button-save-start = Lagre og begynn å surfe
 
 ## Smart window switcher callout
 

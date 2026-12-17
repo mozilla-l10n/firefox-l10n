@@ -59,6 +59,7 @@ customkeys-nav-select-last-tab = Gå til siste fane
 customkeys-nav-toggle-mute = Lyd av/på
 customkeys-edit-find-previous = Søk etter føregåande
 customkeys-tools-screenshot = Ta eit skjermbilde
+customkeys-tools-lock-windows = Lås private vindauge
 customkeys-category-split-view =
     .heading = Delt visning
 customkeys-split-view-add-split-view = Legg til delt visning

@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Opne sider relatert til dette skjema
 ai-smart-form-fill-close-review-button =
     .label = Lat att
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } kjelde
+       *[other] { $count } kjelder
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Rediger kjelder
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Rediger kjelder
+ai-smart-form-fill-saved-addresses-heading = Lagra adresser
 ai-smart-form-fill-suggested-tabs-heading = Føreslåtte faner
 ai-smart-form-fill-other-tabs-heading = Andre faner
 # Variables:
@@ -515,11 +523,14 @@ smartwindow-tasks-panel-manage = Handsam oppgåver
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Treff funne
 smartwindow-tasks-notification-snooze = Slumre
+smartwindow-tasks-notification-dismiss = Ignorer
 smartwindow-tasks-notification-resume = Fortset
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
+smartwindow-tasks-form-name =
+    .label = Oppgåvenamn
 smartwindow-tasks-form-day-label = Dag
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -558,6 +569,9 @@ smartwindow-tasks-pause-button = Pause
 smartwindow-tasks-resume-button = Fortset
 smartwindow-tasks-check-now-button =
     .label = Kontroller no
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Skriv det for meg
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Prøv igjen
@@ -585,6 +599,8 @@ smartwindow-tasks-page-group-count-of-limit = { $count } av { $limit }
 # Variables:
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Vis mindre
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -594,6 +610,10 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultat
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Slette denne oppgåva?
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
