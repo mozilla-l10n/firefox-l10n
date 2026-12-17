@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Befeiligingsflater: ynhâld op { $source } laadt of ferwiist miskien net nei { $target }.
 security-check-same-origin-error = Befeiligingsflater: ynhâld op { $source } laadt miskien gjin gegevens fan { $target }.
+security-external-data-error = Befeiligingsflater: ynhâld op { $source } probearre { $target } te laden, mar mei gjin eksterne gegevens lade as dizze as in ôfbylding brûkt wurdt.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

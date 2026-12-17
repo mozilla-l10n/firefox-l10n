@@ -108,6 +108,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ w
 csp-ignoring-duplicate-source = Content-Security-Policy: Dûbele boarne { $source } wurdt negearre
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: ‘{ $source }’ wurdt negearre binnen { $directive }: nonce-source of hash-source spesifisearre
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: ‘{ $source }’ binnen { $directive } wurdt negearre: ‘strict-dynamic’ spesifisearre
+csp-ignoring-strict-dynamic = Content-Security-Policy: Boarne ‘{ $source }’ wurdt negearre (Allinnich stipe yn script-src).
 csp-unrecognized-source = Content-Security-Policy: Mislearre om ûnbekende boarne { $source } te ferwurkjen
 csp-invalid-source = Content-Security-Policy: Koe ûnjildige boarne { $source } net ferwurkje
 csp-invalid-port = Content-Security-Policy: Koe poarte yn { $source } net ferwurkje
