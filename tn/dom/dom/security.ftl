@@ -17,3 +17,4 @@ security-check-same-origin-error = Phoso ya Pabalesego: Diteng kwa { $source } g
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = Tetlelelo e kganetswe go <{ $origin }> go tlhama sephuthelo sa mofuta wa sengwe { $className }
