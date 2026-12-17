@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Security Error: Hindi maaring magload o mag-link ang content sa { $source } sa { $target }.
 security-check-same-origin-error = Security Error: Hindi maaring mag-load ng data ang content sa { $source } mula sa { $target }.
+security-external-data-error = Security Error: Nagtangkang mag-load ang content sa { $source } ng { $target }, pero hindi maaaring mag-load ng external data kapag ginagamit bilang larawan.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Pinagbawalan ang paggawa ng wrapper sa object na class { $className }
+security-create-wrapper-denied-for-origin = Pinagbawalan ang <{ $origin }> na gumawa ng wrapper sa object na class { $className }
