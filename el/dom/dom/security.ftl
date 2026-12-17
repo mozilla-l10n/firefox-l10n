@@ -16,3 +16,4 @@
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = Άρνηση πρόσβασης για τη δημιουργία wrapper for object of class { $className }
+security-create-wrapper-denied-for-origin = Άρνηση δικαιώματος στο <{ $origin }> για δημιουργία wrapper για το αντικείμενο της κλάσης { $className }
