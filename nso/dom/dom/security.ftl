@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Phošo ya Tšhireletšo: Teng go { $source } e ka no se hlahlele goba go kgokagana go { $target }.
+security-check-same-origin-error = Phošo ya Tšhireletšo: Teng go { $source } e ka no se hlahlele tshedimošo go tšwa go { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
