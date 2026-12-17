@@ -57,6 +57,14 @@ mr1-onboarding-theme-label-dark = 어둡게
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = 완료
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-play-button =
+    .label = 애니메이션 재생
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.

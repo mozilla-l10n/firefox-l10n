@@ -6,6 +6,11 @@ about-studies-page-title = 연구
 about-studies-status-enabled = 이게 뭔가요? { -brand-short-name }가 때때로 연구를 설치하고 실행합니다.
 about-studies-status-disabled = 참여했던 연구 목록입니다. 새로운 연구는 실행되지 않습니다.
 about-studies-learn-more = 더 알아보기
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] 설정 변경
+       *[other] 설정 변경
+    }
 about-studies-list-no-studies = 연구에 참여하고 있지 않습니다.
 # Title above a list of active studies
 about-studies-list-active-title = 진행 중인 연구들

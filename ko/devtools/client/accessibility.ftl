@@ -57,6 +57,8 @@ accessibility-filter-text-label = 텍스트 레이블
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = 없음
 accessibility-simulation-protanopia = 제1색각이상 (적색맹)
 accessibility-simulation-deuteranopia = 제2색각이상 (녹색맹)
 accessibility-simulation-tritanopia = 제3색각이상 (청색맹)
