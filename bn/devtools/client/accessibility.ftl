@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = অ্যাক্সেসিবিলিটি লোগো
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = অ্যাক্সেসিবিলিটি পরিদর্শক আপনাকে বর্তমান পেজের অ্যাক্সেসিবিলিটি ট্রি পরীক্ষা করতে দেয় যা স্ক্রিন রিডার এবং অন্যান্য সহায়ক প্রযুক্তি ব্যবহার করে। <a>আরও জানুন</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = অভিগম্যতা সেবা চালু করা যাবে না। গোপনীয়তার পছন্দসমূহর দ্বারা অভিগম্যতা সেবা বন্ধু করা হয়েছে।
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = পাতা থেকে সুলভ অবজেক্ট নির্বাচন করুন
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = সমস্যাগুলো যাচাই করুন:
@@ -60,6 +67,8 @@ accessibility-simulation-documentation = ডকুমেন্টেশন…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = অ্যাক্সেসিবিলিটি ট্রি
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON এ মুদ্রণ করুন
@@ -70,6 +79,8 @@ accessibility-badges-label = অ্যাক্সেসিবিলিটি �
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = ভূমিকা
+accessibility-tree-header-name = নাম
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -87,9 +98,18 @@ accessibility-badge-text-label = টেক্সট লেবেল
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = টিক দিন
+accessibility-sidebar-properties-header = বৈশিষ্ট্যাবলী
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = এই নোডের জন্য কোনও চেক নেই।
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = ব্যবহার করার মত কোন তথ্য নেই
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = অ্যাক্সেসিবিলিটি ট্রিতে নোড নির্বাচন করতে ক্লিক করুন
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = পরিদর্শক মধ্যে নোড নির্বাচন করতে ক্লিক করুন
 
 ## Color and contrast check
 
