@@ -11,21 +11,43 @@
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = ਮਸਲਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = ਸੰਰਚਨਾ ਪਸੰਦਾਂ
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = ਦਸਤਾਵੇਜ਼…
+    .title = ਹੋਰ ਜਾਣੋ
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = ਕੋਈ ਵੀ ਨਹੀਂ
+accessibility-filter-all = ਸਾਰੇ ਮੁੱਦੇ
+accessibility-filter-contrast = ਕਨਟਰਾਸਟ
+accessibility-filter-keyboard = ਕੀਬੋਰਡ
+accessibility-filter-text-label = ਲਿਖਤ ਲੇਬਲ
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = ਦਸਤਾਵੇਜ਼…
 
 ## Accessibility tree
 
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON ਵਜੋਂ ਪਰਿੰਟ ਕਰੋ
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = ਅਸੈਸਬਿਲਟੀ ਜਾਂਚ
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
