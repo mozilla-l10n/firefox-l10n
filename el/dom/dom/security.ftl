@@ -10,6 +10,7 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-external-data-error = Σφάλμα ασφαλείας: Το περιεχόμενο στο { $source } προσπάθησε να φορτώσει το { $target }, αλλά ενδέχεται να μην είναι δυνατή η φόρτωση εξωτερικών δεδομένων όταν χρησιμοποιούνται ως εικόνα.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
