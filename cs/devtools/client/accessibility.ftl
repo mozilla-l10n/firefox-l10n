@@ -26,6 +26,9 @@ accessibility-description-general = Průzkumník přístupnosti webových strán
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Tisk do souboru JSON
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,6 +42,7 @@ accessibility-description-general = Průzkumník přístupnosti webových strán
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Kontroly
 
 ## Color and contrast check
 
