@@ -11,8 +11,3 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Gire' sa dugumin: sa nu riña { $source } na'e nayi'nin ma 'ngà { $target }.
-
-## Variables:
-##   $className (String) - Name of the class of the object.
-##   $origin (String) - Origin of the content that attempted to create the wrapper.
-

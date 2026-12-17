@@ -26,6 +26,3 @@ accessibility-infobar-contrast-error = गणना करने में अ�
 
 accessibility-infobar-text-label-issue-dialog = संवादों को लेबल किया जाना चाहिए।
 accessibility-infobar-text-label-issue-document-title = दस्तावेजों में एक शीर्षक होना चाहिए।
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

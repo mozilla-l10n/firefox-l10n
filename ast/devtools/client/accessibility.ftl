@@ -6,9 +6,6 @@
 ### These strings are used inside the Accessibility panel.
 
 
-## Landing page, displayed when accessibility features are turned off.
-
-
 ## Toolbar of the Accessibility panel
 
 # Tooltip of the button used to open the menu with the preferences of the

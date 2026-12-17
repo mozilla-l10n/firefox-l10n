@@ -46,26 +46,12 @@ accessibility-tree-label = Daj gatu'
 accessibility-tree-header-role = Rôl
 accessibility-tree-header-name = Si yuguit
 
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
-
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Natsij
 accessibility-sidebar-properties-header = Sa nikaj ñu'un ma
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Nitaj si huaj ni'iajt nuguan' na
-
-## Color and contrast check
-
-
-## Descriptions of how the contrast ratio rates against the Web Content
-## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
-## the documentation about color contrast.
-
 
 ## Text labels and keyboard checks
 
@@ -87,13 +73,3 @@ accessibility-fail =
     .alt = Nitaj si hua hue'ej
 accessibility-best-practices =
     .alt = Nej sa ahui hue'ê doj
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has an accessibility issue
-## with its text label or accessible name.
-
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has a keyboard accessibility
-## issue.
-

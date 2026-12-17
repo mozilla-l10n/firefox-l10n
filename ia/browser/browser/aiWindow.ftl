@@ -779,7 +779,8 @@ smartwindow-tasks-chat-setup = Que nos crea un carga pro surveliar iste pagina. 
 smartwindow-tasks-chat-page-not-watchable =
     Io non pote surveliar iste pagina, le surveliantia functiona sur paginas web regular, non sur paginas proprietari de { -brand-short-name }.<br/>
     Aperi le pagina que tu vole controlate e typa { $command } illac.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Surveliantia de pagina
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is

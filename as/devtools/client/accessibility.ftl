@@ -20,36 +20,15 @@ accessibility-tree-filters-label = সমস্যা আছেনে চাও�
 # Accessibility panel.
 accessibility-prefs-button-tooltip = পছন্দ কন্‌ফিগাৰ কৰক
 
-## Items of the menu used to filter the accessibility tree, displaying only
-## nodes with specific accessibility issues. The selected filters are also
-## displayed as the label of the menu button.
-
-
-## Items of the menu used to simulate vision deficiencies. The selected option
-## is also displayed as the label of the menu button.
-
-
-## Accessibility tree
-
-
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
 accessibility-tree-header-role = ভূমিকা
 accessibility-tree-header-name = নাম
 
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
-
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-properties-header = বৈশিষ্ট্যসমূহ
-
-## Color and contrast check
-
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
@@ -78,8 +57,3 @@ accessibility-fail =
 ## with its text label or accessible name.
 
 accessibility-text-label-issue-image = ছবি থকা সমল লেবেলযুক্ত কৰিবই লাগিব। <a>অধিক জানক</a>
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has a keyboard accessibility
-## issue.
-

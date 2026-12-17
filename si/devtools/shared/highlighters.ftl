@@ -53,6 +53,3 @@ accessibility-infobar-contrast-error = ගණනය කළ නොහැකිය
 ## object.
 
 accessibility-infobar-text-label-issue-heading = ශ්‍රීර්ෂවලට නම්පත් යෙදිය යුතුය.
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

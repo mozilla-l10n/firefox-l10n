@@ -6,9 +6,6 @@
 ### These strings are used inside the Accessibility panel.
 
 
-## Landing page, displayed when accessibility features are turned off.
-
-
 ## Toolbar of the Accessibility panel
 
 # Tooltip of the button used to open the menu with the preferences of the
@@ -52,12 +49,6 @@ accessibility-badges-label = Verìficas de atzessibilidade
 accessibility-tree-header-role = Rolu
 accessibility-tree-header-name = Nòmine
 
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
-
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Verìficas
@@ -71,11 +62,6 @@ accessibility-checks-empty = Nissuna verìfica pro custu nodu.
 accessibility-contrast-header = Colore e cuntrastu
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-contrast-error = Impossìbile carculare
-
-## Descriptions of how the contrast ratio rates against the Web Content
-## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
-## the documentation about color contrast.
-
 
 ## Text labels and keyboard checks
 

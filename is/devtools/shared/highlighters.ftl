@@ -32,6 +32,3 @@ accessibility-infobar-contrast-error = Getur ekki reiknað
 ## object.
 
 accessibility-infobar-text-label-issue-toolbar = Verkfærastikur verða að vera merktar þegar fleiri en ein verkfærastika er í notkun.
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

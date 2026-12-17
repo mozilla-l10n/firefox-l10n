@@ -37,9 +37,6 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (Chính sách Rep
 
 csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Chính sách Report-Only) Cài đặt của trang sẽ chặn việc tạo chính sách Trusted Types vì nó vi phạm directive sau: “{ $directive }“
 
-##
-
-
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.

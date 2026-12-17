@@ -43,6 +43,3 @@ accessibility-infobar-contrast-error = לא ניתן לחשב
 
 accessibility-infobar-text-label-issue-document-title = למסמכים חייבת להיות כותרת.
 accessibility-infobar-text-label-issue-fieldset-legend = נא להשתמש ברכיב “legend” לתיוג “fieldset”.
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

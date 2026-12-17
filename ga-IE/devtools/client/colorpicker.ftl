@@ -13,9 +13,3 @@
 
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Tuilleadh eolais
-
-## Tooltips of the contrast ratio, describing how it rates against the Web
-## Content Accessibility Guidelines (WCAG).
-## Variables:
-##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
-

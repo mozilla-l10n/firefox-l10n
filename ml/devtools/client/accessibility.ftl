@@ -6,9 +6,6 @@
 ### These strings are used inside the Accessibility panel.
 
 
-## Landing page, displayed when accessibility features are turned off.
-
-
 ## Toolbar of the Accessibility panel
 
 # Item in the preferences menu, used to open the Accessibility Inspector
@@ -45,24 +42,10 @@ accessibility-tree-print-to-json = JSON-ലോട്ടു് അച്ചടി
 accessibility-tree-header-role = പങ്കു്
 accessibility-tree-header-name = പേരു്
 
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
-
-## Sidebar displaying the details of the selected accessible object
-
-
 ## Color and contrast check
 
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-contrast-error = കണക്കുക്കൂട്ടാൻ പറ്റുന്നില്ല
-
-## Descriptions of how the contrast ratio rates against the Web Content
-## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
-## the documentation about color contrast.
-
 
 ## Text labels and keyboard checks
 
@@ -82,13 +65,3 @@ accessibility-fail =
     .alt = പിഴവു്
 accessibility-best-practices =
     .alt = മികച്ചമട്ടുകൾ
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has an accessibility issue
-## with its text label or accessible name.
-
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has a keyboard accessibility
-## issue.
-

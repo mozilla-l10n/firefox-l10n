@@ -36,9 +36,6 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (politika Report-
 csp-trusted-types-policy-violation = Content-Security-Policy: Nastavitve strani so prepovedale stvaritev pravilnika Trusted Types, ker krši naslednje navodilo: “{ $directive }“
 csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale stvaritev pravilnika Trusted Types, ker krši naslednje navodilo: “{ $directive }“
 
-##
-
-
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.

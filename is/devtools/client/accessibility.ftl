@@ -68,12 +68,6 @@ accessibility-badges-label = Prófanir á auknu aðgengi
 accessibility-tree-header-role = Hlutverk
 accessibility-tree-header-name = Name
 
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
-
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Athuganir
@@ -86,11 +80,6 @@ accessibility-accessible-not-available = Accessible Information Unavailable
 accessibility-contrast-header = Litur og birtuskil
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-contrast-error = Getur ekki reiknað
-
-## Descriptions of how the contrast ratio rates against the Web Content
-## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
-## the documentation about color contrast.
-
 
 ## Text labels and keyboard checks
 
@@ -119,8 +108,3 @@ accessibility-best-practices =
 ## with its text label or accessible name.
 
 accessibility-text-label-issue-toolbar = Verkfærastikur verða að vera merktar þegar fleiri en ein verkfærastika er í notkun. <a>Frekari upplýsingar</a>
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has a keyboard accessibility
-## issue.
-

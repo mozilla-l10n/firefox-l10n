@@ -779,7 +779,8 @@ smartwindow-tasks-chat-setup = Lit ús in taak oanmeitsje om dizze side te folgj
 smartwindow-tasks-chat-page-not-watchable =
     Ik kin dizze side net folgje – folgjen wurket op reguliere websiden, net op eigen skermen fan { -brand-short-name }.<br/>
     Iepenje de side dy’t jo kontrolearje wolle en typ dêr { $command }.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Side folgje
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is

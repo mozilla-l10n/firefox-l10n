@@ -17,9 +17,3 @@ colorpicker-tooltip-contrast-label = Contrast:
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = Contrast { $largeText }:
-
-## Tooltips of the contrast ratio, describing how it rates against the Web
-## Content Accessibility Guidelines (WCAG).
-## Variables:
-##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
-

@@ -756,7 +756,8 @@ smartwindow-tasks-chat-setup = בואו ניצור משימה למעקב בדף 
 smartwindow-tasks-chat-page-not-watchable =
     אני לא יכול לעקב אחר הדף הזה - המעקב עובד בדפי אינטרנט רגילים, לא בדפים של { -brand-short-name } עצמו.<br/>
     יש לפתוח את הדף שברצונך שיהיה במעקב ולהקליד שם { $command }.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = מעקב אחר דפים
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is

@@ -20,9 +20,3 @@ colorpicker-tooltip-alpha-slider-title = Opacidá
 colorpicker-tooltip-contrast-label = Contraste:
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Lleer más
-
-## Tooltips of the contrast ratio, describing how it rates against the Web
-## Content Accessibility Guidelines (WCAG).
-## Variables:
-##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
-

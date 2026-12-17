@@ -51,6 +51,3 @@ accessibility-infobar-text-label-issue-dialog = Is diàlogos si depent etichetar
 accessibility-infobar-text-label-issue-document-title = Is documentos depent tènnere unu tìtulu.
 accessibility-infobar-text-label-issue-embed = Cun cuntenutu integradu depet èssere etichetadu.
 accessibility-infobar-text-label-issue-fieldset = Is elementos ”fieldset” si depent etichetare.
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

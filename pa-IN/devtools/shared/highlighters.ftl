@@ -48,10 +48,3 @@ eyedropper-color-copied = ਕਾਪੀ ਕੀਤਾ
 accessibility-infobar-contrast-label = ਧੁੱਪ ਛਾਂ:
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = ਗਿਣਨ ਮਿਣਨ ਵਿੱਚ ਅਸਮਰੱਥ
-
-## Issues with the text label or accessible name of the highlighted accessible
-## object.
-
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

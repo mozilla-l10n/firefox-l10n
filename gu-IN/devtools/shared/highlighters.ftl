@@ -26,10 +26,3 @@ accessibility-infobar-contrast-label = કોન્ટ્રાસ્ટ:
 accessibility-infobar-contrast-label-large-text = તફાવત (મોટા અક્ષરો):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = ગણતરી કરવામાં અસમર્થ
-
-## Issues with the text label or accessible name of the highlighted accessible
-## object.
-
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

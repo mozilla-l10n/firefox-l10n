@@ -17,9 +17,3 @@ colorpicker-tooltip-contrast-large-text = વિશાળ લખાણ
     .title = ટેક્સ્ટ 14 પોઇન્ટ અને બોલ્ડ અથવા મોટો, અથવા 18 પોઇન્ટ અથવા મોટો છે.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = વધુ શીખો
-
-## Tooltips of the contrast ratio, describing how it rates against the Web
-## Content Accessibility Guidelines (WCAG).
-## Variables:
-##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
-

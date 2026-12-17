@@ -779,7 +779,8 @@ smartwindow-tasks-chat-setup = Erstellen wir eine Aufgabe, um diese Seite zu üb
 smartwindow-tasks-chat-page-not-watchable =
     Ich kann diese Seite nicht überwachen – das funktioniert nur auf normalen Webseiten, nicht auf den internen Seiten von { -brand-short-name }.<br/>
     Öffnen Sie die gewünschte Seite und geben Sie dort { $command } ein.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Überwachte Seite
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is

@@ -734,7 +734,8 @@ smartwindow-tasks-chat-setup = 이 페이지를 감시하는 작업을 만들어
 smartwindow-tasks-chat-page-not-watchable =
     이 페이지는 감시할 수 없습니다. 감시 기능은 { -brand-short-name } 자체 화면이 아닌 일반 웹 페이지에서만 작동합니다.<br/>
     확인하고 싶은 페이지를 연 다음, 그곳에서 { $command } 명령어를 입력해 보세요.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = 페이지 감시
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is

@@ -22,15 +22,6 @@ accessibility-enable-disabled-by-pref = ઍક્સેસિબિલિટી 
 # Tooltip of the toolbox button used to pick accessible objects from the page.
 accessibility-pick-button-tooltip = પૃષ્ઠથી સુલભ ઑબ્જેક્ટ ચૂંટો
 
-## Items of the menu used to filter the accessibility tree, displaying only
-## nodes with specific accessibility issues. The selected filters are also
-## displayed as the label of the menu button.
-
-
-## Items of the menu used to simulate vision deficiencies. The selected option
-## is also displayed as the label of the menu button.
-
-
 ## Accessibility tree
 
 # Accessible name of the accessibility tree.
@@ -44,12 +35,6 @@ accessibility-tree-print-to-json = JSON પર છાપો
 
 accessibility-tree-header-role = ભૂમિકા
 accessibility-tree-header-name = નામ
-
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
 
 ## Sidebar displaying the details of the selected accessible object
 
@@ -73,22 +58,3 @@ accessibility-contrast-large-text = વિશાળ લખાણ
 ## the documentation about color contrast.
 
 accessibility-contrast-annotation-aa = સુલભ ટેક્સ્ટ માટે WCAG AA ધોરણો મળે છે. <a>વધુ શીખો</a>
-
-## Text labels and keyboard checks
-
-
-## These strings are used in the overlay displayed when running an audit in the accessibility panel
-
-
-## Text entries that are used as text alternative for icons that depict accessibility issues.
-
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has an accessibility issue
-## with its text label or accessible name.
-
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has a keyboard accessibility
-## issue.
-

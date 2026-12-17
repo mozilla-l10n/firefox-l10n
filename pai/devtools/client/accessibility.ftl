@@ -5,4 +5,7 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Terabum ŕpo

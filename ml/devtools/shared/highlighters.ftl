@@ -34,6 +34,3 @@ accessibility-infobar-contrast-error = കണക്കുക്കൂട്ട�
 ## object.
 
 accessibility-infobar-text-label-issue-document-title = ചാൎത്തുകളിൽ തലക്കെട്ടുണ്ടാവണം
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

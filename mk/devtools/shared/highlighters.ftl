@@ -24,10 +24,3 @@ accessibility-infobar-contrast-label = Контраст:
 accessibility-infobar-contrast-label-large-text = Контраст (голем текст):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = Не можам да пресметам
-
-## Issues with the text label or accessible name of the highlighted accessible
-## object.
-
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

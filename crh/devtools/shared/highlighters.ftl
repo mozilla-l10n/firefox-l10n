@@ -26,10 +26,3 @@ accessibility-infobar-contrast-label = Tezat:
 accessibility-infobar-contrast-label-large-text = Tezat (büyük metin):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = Esaplayalmayım
-
-## Issues with the text label or accessible name of the highlighted accessible
-## object.
-
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

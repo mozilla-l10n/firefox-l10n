@@ -682,7 +682,8 @@ smartwindow-tasks-status-paused = Zastajeny
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Stronu wobkedźbować
 
 ## Alert deletion confirmation

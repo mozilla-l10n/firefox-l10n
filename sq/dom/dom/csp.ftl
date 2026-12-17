@@ -42,9 +42,6 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (Rregull Report-O
 csp-trusted-types-policy-violation = Content-Security-Policy: Rregullimet e faqes bllokuan krijimin e një rregulli Lloje të Besuar, ngaqë shkel direktivën vijuese: “{ $directive }“
 csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Rregull Vetëm-Raportim) Rregullimet e faqes do të bllokonin krijimin e një rregulli Lloje të Besuar, ngaqë shkel direktivën vijuese: “{ $directive }“
 
-##
-
-
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.

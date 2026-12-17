@@ -17,12 +17,6 @@
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
-##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
-##   $hash (String) - SHA-256 hash of the blocked content.
-
-
-## Variables:
-##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
 csp-eval-violation = Content-Security-Policy: Pengaturan halaman memblokir eksekusi JavaScript eval ({ $effectiveDirective }) karena menyalahi direktif berikut: “{ $directive }” (Tidak ada 'unsafe-eval')

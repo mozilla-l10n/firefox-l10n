@@ -60,6 +60,3 @@ accessibility-infobar-text-label-issue-form-visible = ফর্ম উপাদ�
 accessibility-infobar-text-label-issue-frame = "ফ্রেম" উপাদানগুলি অবশ্যই লেবেল করা উচিত।
 accessibility-infobar-text-label-issue-glyph = লেবেল "mglyph" উপাদানের জন্য "alt" বৈশিষ্ট্য ব্যবহার করুন।
 accessibility-infobar-text-label-issue-heading = শিরোনাম লেবেল করা আবশ্যক.
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

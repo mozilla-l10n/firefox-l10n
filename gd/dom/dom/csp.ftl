@@ -15,30 +15,6 @@
 ###   - The feature names “Trusted Types” and “WebAssembly”.
 
 
-## Variables:
-##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
-##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
-##   $hash (String) - SHA-256 hash of the blocked content.
-
-
-## Variables:
-##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
-##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
-
-
-## Variables:
-##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
-
-
-##
-
-
-## Variables:
-##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
-##   $source (String) - URL of the blocked resource.
-##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
-
-
 ## Violation reports.
 
 # Variables:

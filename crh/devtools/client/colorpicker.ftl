@@ -17,9 +17,3 @@ colorpicker-tooltip-contrast-large-text = balaban metin
     .title = Metin 14 punto ve qoyu yaki daa balaban, ya da 18 punto yaki daa büyük.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Daa çoq ögren
-
-## Tooltips of the contrast ratio, describing how it rates against the Web
-## Content Accessibility Guidelines (WCAG).
-## Variables:
-##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
-

@@ -11,8 +11,3 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Prubblema di sicurizza: u cuntinutu di { $source } nun po carricari o aviri lijami a { $target }.
-
-## Variables:
-##   $className (String) - Name of the class of the object.
-##   $origin (String) - Origin of the content that attempted to create the wrapper.
-

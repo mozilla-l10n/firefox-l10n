@@ -12,7 +12,7 @@
 
 security-check-load-uri-error = Güvenlik hatası: { $source } içeriği { $target } yükleyemez veya başka yere bağlanamaz.
 security-check-same-origin-error = Güvenlik hatası: { $source } içeriği { $target } üzerinden veri yükleyemez.
-security-external-data-error = Güvenlik hatası: { $source } üzerindeki içerik { $target } yüklemeye çalıştı ama içerik resim olarak kullanıldığında dışarıdan veri yükleyemez. 
+security-external-data-error = Güvenlik hatası: { $source } üzerindeki içerik { $target } yüklemeye çalıştı ama içerik resim olarak kullanıldığında dışarıdan veri yükleyemez.{ " " }
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

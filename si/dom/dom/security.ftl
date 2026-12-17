@@ -12,8 +12,3 @@
 
 security-check-load-uri-error = ආරක්‍ෂණ දෝෂයකි: { $source } හි අන්තර්ගතයට { $target } වෙතින් දත්ත පූරණය නොකරනවා හෝ සබැඳී නැත.
 security-check-same-origin-error = ආරක්‍ෂණ දෝෂයකි: { $source } හි අන්තර්ගතයට { $target } වෙතින් දත්ත පූරණය නොකරනවා විය හැකිය.
-
-## Variables:
-##   $className (String) - Name of the class of the object.
-##   $origin (String) - Origin of the content that attempted to create the wrapper.
-

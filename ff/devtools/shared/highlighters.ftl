@@ -49,6 +49,3 @@ accessibility-infobar-contrast-error = Horiima hiisaade
 ## object.
 
 accessibility-infobar-text-label-issue-document-title = Piilanɗe ina poti jogaade tiitoonde.
-
-## Keyboard accessibility issues of the highlighted accessible object.
-

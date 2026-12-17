@@ -773,7 +773,8 @@ smartwindow-tasks-chat-setup = Créons une tâche pour surveiller cette page. Pl
 #     leading "/". It's the first keyword from smartbar-command-watch-keywords,
 #     e.g. "/watch".
 smartwindow-tasks-chat-page-not-watchable = Je ne peux pas regarder cette page. Je regarde des œuvres sur des pages web normales, pas sur les écrans de { -brand-short-name }.<br/> Ouvrez la page en question et saisissez { $command }.
-# Fallback name used for $monitorName when the watched page has no title.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Page surveillée
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is

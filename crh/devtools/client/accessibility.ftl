@@ -22,15 +22,6 @@ accessibility-enable-disabled-by-pref = İrişilebilirlik hızmeti açılalmay. 
 # Tooltip of the toolbox button used to pick accessible objects from the page.
 accessibility-pick-button-tooltip = Saifeden irişilebilir bir nesne seç
 
-## Items of the menu used to filter the accessibility tree, displaying only
-## nodes with specific accessibility issues. The selected filters are also
-## displayed as the label of the menu button.
-
-
-## Items of the menu used to simulate vision deficiencies. The selected option
-## is also displayed as the label of the menu button.
-
-
 ## Accessibility tree
 
 # Accessible name of the accessibility tree.
@@ -44,12 +35,6 @@ accessibility-tree-print-to-json = JSON'ğa Bastır
 
 accessibility-tree-header-role = Rol
 accessibility-tree-header-name = İsim
-
-## Badges displayed in a row of the accessibility tree when the accessible object
-## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
-## title is used as its tooltip. These are lowercase because they’re displayed as
-## tags.
-
 
 ## Sidebar displaying the details of the selected accessible object
 
@@ -74,22 +59,3 @@ accessibility-contrast-large-text = balaban metin
 
 accessibility-contrast-annotation-aa = İrişilebilir metinler içün WCAG AA standartlarını qarşılay. <a>Daa çoq ögren</a>
 accessibility-contrast-annotation-aaa = İrişilebilir metinler içün WCAG AAA standartlarını qarşılay. <a>Daa çoq ögren</a>
-
-## Text labels and keyboard checks
-
-
-## These strings are used in the overlay displayed when running an audit in the accessibility panel
-
-
-## Text entries that are used as text alternative for icons that depict accessibility issues.
-
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has an accessibility issue
-## with its text label or accessible name.
-
-
-## Text entries for a paragraph used in the accessibility panel sidebar's checks section
-## that describe that currently selected accessible object has a keyboard accessibility
-## issue.
-
