@@ -61,6 +61,9 @@ eyedropper-color-copied = copiée
 ## accessible object in the Accessibility panel.
 
 accessibility-infobar-contrast-label = Contraste :
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Contraste (texte de grande taille) :
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = Impossible à calculer
 
