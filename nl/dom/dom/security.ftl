@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Beveiligingsfout: inhoud op { $source } mag { $target } niet laden of hiernaar verwijzen.
 security-check-same-origin-error = Beveiligingsfout: inhoud op { $source } mag geen gegevens van { $target } laden.
+security-external-data-error = Beveiligingsfout: inhoud op { $source } probeerde { $target } te laden, maar mag geen externe gegevens laden als deze als een afbeelding wordt gebruikt.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

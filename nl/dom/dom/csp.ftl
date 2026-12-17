@@ -93,6 +93,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: ‘{ $directive
 csp-ignoring-sources-for-directive = Content-Security-Policy: Srcs voor instructie ‘{ $directive }’ worden genegeerd
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Bron ‘{ $directive }’ wordt genegeerd (Niet ondersteund wanneer geleverd via meta-element).
+csp-ignoring-unsafe-eval = Content-Security-Policy: ‘unsafe-eval’ of ‘wasm-unsafe-eval’ binnen ‘{ $directive }’ wordt genegeerd.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Sleutelwoord ‘strict-dynamic’ binnen ‘{ $directive }’ zonder geldige nonce of hash kan het laden van alle scripts blokkeren
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive }’ wordt genegeerd, omdat het upgraden van de weergave van gemengde inhoud het blokkeren van alle gemengde inhoud overbodig maakt.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
@@ -107,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ w
 csp-ignoring-duplicate-source = Content-Security-Policy: Dubbele bron { $source } wordt genegeerd
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: ‘{ $source }’ binnen { $directive } wordt genegeerd: nonce-source of hash-source opgegeven
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: ‘{ $source }’ binnen { $directive } wordt genegeerd: ‘strict-dynamic’ opgegeven
+csp-ignoring-strict-dynamic = Content-Security-Policy: Bron ‘{ $source }’ wordt genegeerd (Alleen ondersteund binnen script-src).
 csp-unrecognized-source = Content-Security-Policy: Parsen van niet-herkende bron { $source } mislukt
 csp-invalid-source = Content-Security-Policy: Kon ongeldige bron { $source } niet parsen
 csp-invalid-port = Content-Security-Policy: Kon poort in { $source } niet parsen
