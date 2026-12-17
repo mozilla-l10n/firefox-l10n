@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo accesibilitate
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Inspectorul de accesibilitate permite examinarea arborelui de accesibilitate a paginii actuale, folosit de cititoarele de ecran și alte tehnologii de asistență. <a>Află mai multe</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Nu se poate activa serviciul de accesibilitate. Este dezactivat din preferințele de confidențialitate a serviciilor de accesibilitate.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Alege obiect accesibil de pe pagină
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Caută probleme:
@@ -60,6 +67,11 @@ accessibility-simulation-documentation = Documentație…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Arbore de accesibilitate
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Printează în format JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Verificări de accesibilitate
@@ -67,6 +79,8 @@ accessibility-badges-label = Verificări de accesibilitate
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rol
+accessibility-tree-header-name = Nume
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -84,9 +98,18 @@ accessibility-badge-text-label = etichetă text
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Verificări
+accessibility-sidebar-properties-header = Proprietăți
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Nicio verificare pentru acest nod.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informații de accesibilitate indisponibile
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Dă clic pentru a selecta nodul în arborele de accesibilitate
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Clic pentru a selecta nodul în inspector
 
 ## Color and contrast check
 

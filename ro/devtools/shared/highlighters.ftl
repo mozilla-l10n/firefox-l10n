@@ -87,6 +87,13 @@ accessibility-infobar-text-label-issue-iframe = Folosește atributul „title”
 accessibility-infobar-text-label-issue-image = Conținuturile cu imagini trebuie etichetate.
 accessibility-infobar-text-label-issue-interactive = Elementele interactive trebuie etichetate.
 accessibility-infobar-text-label-issue-optgroup-label = Folosește atributul „label” pentru etichetarea unui „optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Barele de instrumente trebuie etichetate când există mai mult de o bară de instrumente.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Elementele focalizabile trebuie să aibă semantică interactivă.
+accessibility-infobar-keyboard-issue-tabindex = Evită utilizarea unui atribut „tabindex” mai mare decât zero.
+accessibility-infobar-keyboard-issue-action = Elementele interactive trebuie să poată fi activate din tastatură.
+accessibility-infobar-keyboard-issue-focusable = Elementele interactive trebuie să fie focalizabile.
+accessibility-infobar-keyboard-issue-focus-visible = Este posibil ca unui element focalizabil să îi lipsească stilul de focalizare.
+accessibility-infobar-keyboard-issue-mouse-only = Elementele pe care se poate da clic trebuie să fie focalizabile și să aibă semantică interactivă.
