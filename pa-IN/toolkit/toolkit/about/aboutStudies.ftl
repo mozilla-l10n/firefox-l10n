@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = ਅਧਿਐਨ
 about-studies-status-enabled = ਇਹ ਕੀ ਹੈ? { -brand-short-name } ਸਮੇਂ ਸਮੇਂ ਉੱਤੇ ਅਧਿਐਨ ਇੰਸਟਾਲ ਅਤੇ ਚਲਾ ਸਕਦਾ ਹੈ।
 about-studies-status-disabled = ਇਹ ਅਧਿਐਨਾਂ ਦੀ ਸੂਚੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਤੁਸੀਂ ਹਿੱਸਾ ਲਿਆ ਹੈ। ਕੋਈ ਨਵਾਂ ਅਧਿਐਨ ਨਹੀਂ ਚੱਲੇਗਾ।
 about-studies-learn-more = ਹੋਰ ਜਾਣੋ
