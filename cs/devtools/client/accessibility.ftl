@@ -83,14 +83,26 @@ accessibility-badge-text-label = textový popisek
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kontroly
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Žádné kontroly tohoto uzlu.
 
 ## Color and contrast check
 
+accessibility-contrast-header = Barvy a kontrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Nelze vypočítat
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = velký text
+    .title = Text je (14 bodů a tučný) nebo větší, nebo 18 bodů nebo větší.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Splňuje standardy WCAG AA pro přístupný text. <a>Zjistit více</a>
+accessibility-contrast-annotation-aaa = Splňuje standardy WCAG AAA pro přístupný text. <a>Zjistit více</a>
 
 ## Text labels and keyboard checks
 

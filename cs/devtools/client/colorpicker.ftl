@@ -17,6 +17,9 @@ colorpicker-tooltip-contrast-label = Kontrast:
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = Kontrast { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = velký text
+    .title = Text je (14 bodů a tučný) nebo větší, nebo 18 bodů nebo větší.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Zjistit více
 
@@ -25,3 +28,5 @@ colorpicker-tooltip-contrast-learn-more = Zjistit více
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Splňuje standardy WCAG AA pro přístupný text. Vypočteno oproti pozadí: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Splňuje standardy WCAG AAA pro přístupný text. Vypočteno oproti pozadí: { $backgroundColor }
