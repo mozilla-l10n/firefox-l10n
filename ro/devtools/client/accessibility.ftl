@@ -51,6 +51,7 @@ accessibility-simulation-protanopia = Protanopie (fără roșu)
 accessibility-simulation-deuteranopia = Deuteranopie (fără verde)
 accessibility-simulation-tritanopia = Tritanopie (fără albastru)
 accessibility-simulation-contrast-loss = Pierdere de contrast
+accessibility-simulation-achromatopsia = Acromatopsie (nicio culoare)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Documentație…
 
