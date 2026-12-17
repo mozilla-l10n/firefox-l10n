@@ -32,6 +32,9 @@ accessibility-prefs-documentation =
     .title = আরও জানুন
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = অনুকরণ:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = ট্যাবিং অর্ডার দেখান
+    .title = উপাদানগুলির ট্যাবিং ক্রম এবং তাদের ট্যাবিং সূচক দেখান।
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +54,7 @@ accessibility-simulation-protanopia = Protanopia (লাল নেই)
 accessibility-simulation-deuteranopia = Deuteranopia (সবুজ নেই)
 accessibility-simulation-tritanopia = Tritanopia (নীল নেই)
 accessibility-simulation-contrast-loss = কনট্রাস্ট লস
+accessibility-simulation-achromatopsia = অ্যাক্রোমাটোপসিয়া (কোন রঙ নয়)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = ডকুমেন্টেশন…
 
