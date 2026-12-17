@@ -10,9 +10,12 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = নিরাপত্তা জড়িত ত্রুটি: { $source }-এ উপস্থিত বিষয়বস্তু { $target }-র সাথে সংযোগ করতে অথবা তথ্য লোড না করতে পারে।
+security-check-same-origin-error = নিরাপত্তা জড়িত ত্রুটি: { $source }-এ উপস্থিত বিষয়বস্তু { $target } থেকে তথ্য লোড না করতে পারে।
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = { $className } ক্লাসের অবজেক্টের জন্য wrapper নির্মাণ করার অনুমতি প্রত্যাখ্যান করা হয়েছে
+security-create-wrapper-denied-for-origin = <{ $origin }> দ্বারা { $className } ক্লাসের অবজেক্টের জন্য wrapper নির্মাণ করার অনুমতি প্রত্যাখ্যান করা হয়েছে
