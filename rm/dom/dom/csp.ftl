@@ -94,6 +94,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: La directiva �
 csp-ignoring-sources-for-directive = Content-Security-Policy: srcs per la directiva '{ $directive }' vegn ignorà
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: La funtauna '{ $directive }' vegn ignorada (betg sustegnì sch'ella vegn furnida via in element meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy: «unsafe-eval» u «wasm-unsafe-eval» entaifer «{ $directive }» vegn ignorà.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Il chavazzin «strict-dynamic» en «{ $directive }» senza nonce u hash valid po impedir che tut ils scripts chargian
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorà «{ $directive }» perquai che l'actualisaziun da la visualisaziun da cuntegn maschadà renda obsolet block-all-mixed-content.
 # Variables:
@@ -109,6 +110,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: «{ $ignored }» veg
 csp-ignoring-duplicate-source = Content-Security-Policy: La funtauna dubla { $source } vegn ignorada
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: «{ $source }» entaifer { $directive } vegn ignorà: nonce-source u hash-source è specifitgà
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: «{ $source }» en { $directive } è vegnì ignorà: «strict-dynamic» è specifitgà
+csp-ignoring-strict-dynamic = Content-Security-Policy: La funtauna «{ $source }» è vegnida ignorada (mo sustegnì entaifer script-src).
 csp-unrecognized-source = Content-Security-Policy: Errur cun elavurar la funtauna { $source } nunenconuschenta
 csp-invalid-source = Content-Security-Policy: Impussibel dad elavurar la funtauna nunvalida { $source }
 csp-invalid-port = Content-Security-Policy: Impussibel dad elavurar il port en { $source }
