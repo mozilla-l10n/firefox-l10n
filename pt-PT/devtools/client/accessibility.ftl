@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = O Inspetor de acessibilidade permite-lhe examinar a árvore de acessibilidade da página atual, que é utilizada por leitores de ecrã e outras tecnologias assistivas. <a>Saber mais</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = O serviço de acessibilidade não pode ser ligado. Está desligado via a preferência de privacidade de serviços de acessibilidade.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Escolher objeto acessível a partir da página
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Verifique por problemas:
@@ -32,6 +37,9 @@ accessibility-prefs-documentation =
     .title = Saber mais
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simular:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Mostrar ordem de tabulação
+    .title = Mostra a ordem de tabulação dos elementos e o respetivo índice de tabulação.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +59,7 @@ accessibility-simulation-protanopia = Protanopia (sem vermelho)
 accessibility-simulation-deuteranopia = Deuteranopia (sem verde)
 accessibility-simulation-tritanopia = Tritanopia (sem azul)
 accessibility-simulation-contrast-loss = Perda de contraste
+accessibility-simulation-achromatopsia = Acromatopsia (sem cor)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Documentação…
 
@@ -86,6 +95,14 @@ accessibility-sidebar-checks-header = Verificações
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Nenhuma verificação para este nó.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informação acessível indisponível
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Clique para selecionar o nó na Árvore de acessibilidade
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Clique para selecionar o nó no inspetor
 
 ## Color and contrast check
 
@@ -103,6 +120,7 @@ accessibility-contrast-large-text = texto grande
 
 accessibility-contrast-annotation-aa = Atende aos padrões WCAG AA para texto acessível. <a>Saber mais</a>
 accessibility-contrast-annotation-aaa = Atende aos padrões WCAG AAA para texto acessível. <a>Saber mais</a>
+accessibility-contrast-annotation-fail = Não cumpre os padrões WCAG para texto acessível. <a>Saber mais</a>
 
 ## Text labels and keyboard checks
 

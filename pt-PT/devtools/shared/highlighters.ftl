@@ -76,6 +76,24 @@ accessibility-infobar-text-label-issue-document-title = Documentos devem ter um 
 accessibility-infobar-text-label-issue-embed = Conteúdo embutido deve ser rotulado.
 accessibility-infobar-text-label-issue-figure = Figuras com legendas opcionais devem ser rotuladas.
 accessibility-infobar-text-label-issue-fieldset = Elementos “fieldset” devem ser rotulados.
+accessibility-infobar-text-label-issue-fieldset-legend = Utilize um elemento “legend” para etiquetar um “fieldset”.
+accessibility-infobar-text-label-issue-form = Elementos de formulário devem ser rotulados.
+accessibility-infobar-text-label-issue-form-visible = Elementos de formulário devem ter um rótulo de texto visível.
+accessibility-infobar-text-label-issue-frame = Elementos “frame” devem ser rotulados.
+accessibility-infobar-text-label-issue-glyph = Utilize o atributo “alt” para rotular os elementos “mglyph”.
+accessibility-infobar-text-label-issue-heading = Cabeçalhos devem ser rotulados.
+accessibility-infobar-text-label-issue-heading-content = Cabeçalhos devem ter conteúdo de texto visível.
+accessibility-infobar-text-label-issue-iframe = Utilize o atributo “title” para descrever o conteúdo “iframe”.
+accessibility-infobar-text-label-issue-image = Conteúdo com imagens deve ser rotulado.
+accessibility-infobar-text-label-issue-interactive = Elementos interativos devem ser rotulados.
+accessibility-infobar-text-label-issue-optgroup-label = Utilize um atributo “label” para etiquetar um “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Barras de ferramentas devem ser rotuladas quando houver mais de uma barra de ferramentas.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Os elementos focáveis ​​deverão ter semântica interativa.
+accessibility-infobar-keyboard-issue-tabindex = Evite utilizar o atributo “tabindex” maior do que zero.
+accessibility-infobar-keyboard-issue-action = Deve ser possível ativar os elementos interativos com recurso a um teclado.
+accessibility-infobar-keyboard-issue-focusable = Os elementos interativos devem ser focáveis.
+accessibility-infobar-keyboard-issue-focus-visible = O elemento focável pode não ter um estilo de foco.
+accessibility-infobar-keyboard-issue-mouse-only = Os elementos clicáveis devem ser focáveis e deverão ter semântica interativa.
