@@ -31,19 +31,35 @@ csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only 
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = Content-Security-Policy: Подешавања странице су блокирала извршавање JavaScript eval-а ({ $effectiveDirective }) јер тиме крши следећу директиву: „{ $directive }” (недостаје 'unsafe-eval')
+csp-report-only-eval-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала извршавање JavaScript eval-а ({ $effectiveDirective }) јер тиме крши следећу директиву: „{ $directive }” (недостаје 'unsafe-eval')
+csp-wasm-eval-violation = Content-Security-Policy: Подешавања странице су блокирала извршавање WebAssembly-а ({ $effectiveDirective }) јер тиме крши следећу директиву: „{ $directive }” (недостаје 'wasm-unsafe-eval' или 'unsafe-eval')
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала извршавање WebAssembly-а ({ $effectiveDirective }) јер тиме крши следећу директиву: „{ $directive }” (недостаје 'wasm-unsafe-eval' или 'unsafe-eval')
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
+csp-trusted-types-policy-violation = Content-Security-Policy: Подешавања странице су блокирала прављење Trusted Types смернице јер тиме крши следећу директиву: „{ $directive }“
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала прављење Trusted Types смернице јер тиме крши следећу директиву: „{ $directive }“
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: Подешавања странице су блокирала додељивање изворишту убризгавања (injection sink) јер тиме крши следећу директиву: „require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала додељивање изворишту убризгавања (injection sink) јер тиме крши следећу директиву: „require-trusted-types-for ’script’“
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Подешавања странице су блокирала примену стила ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала примену стила ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-script-violation = Content-Security-Policy: Подешавања странице су блокирала извршавање скрипте ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала извршавање скрипте ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-worker-violation = Content-Security-Policy: Подешавања странице су блокирала извршавање скрипте радника ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала извршавање скрипте радника ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-generic-violation = Content-Security-Policy: Подешавања странице су блокирала учитавање ресурса ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Report-Only policy) Подешавања странице би блокирала учитавање ресурса ({ $effectiveDirective }) на { $source } јер тиме крши следећу директиву: „{ $directive }”
 
 ## Violation reports.
 
@@ -93,6 +109,9 @@ csp-obsolete-block-all-mixed-content = Content-Security-Policy: Игнорише
 # Variables:
 #   $token (String) - The token containing invalid characters.
 csp-ignoring-invalid-token = Content-Security-Policy: Занемарујем директиву „{ $directive }” јер жетон садржи неисправне карактере „{ $token }”
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Игноришем ‘{ $ignored }’ због ‘{ $directive }’ директиве.
 
 ## Sources ignored or invalid in a policy.
 ##
