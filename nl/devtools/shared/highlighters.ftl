@@ -70,6 +70,29 @@ accessibility-infobar-contrast-error = Kan niet berekenen
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Gebruik het attribuut ‘alt’ om ‘area’-elementen die het attribuut ‘href’ hebben te labelen.
+accessibility-infobar-text-label-issue-dialog = Dialogen moeten worden gelabeld.
+accessibility-infobar-text-label-issue-document-title = Documenten moeten een titel hebben.
+accessibility-infobar-text-label-issue-embed = Ingesloten inhoud moet worden gelabeld.
+accessibility-infobar-text-label-issue-figure = Afbeeldingen met optionele bijschriften moeten worden gelabeld.
+accessibility-infobar-text-label-issue-fieldset = ‘fieldset’-elementen moeten worden gelabeld.
+accessibility-infobar-text-label-issue-fieldset-legend = Gebruik een element ‘legend’ om een ‘fieldset’ te labelen.
+accessibility-infobar-text-label-issue-form = Formulierelementen moeten worden gelabeld.
+accessibility-infobar-text-label-issue-form-visible = Formulierelementen moeten een zichtbaar tekstlabel hebben.
+accessibility-infobar-text-label-issue-frame = ‘frame’-elementen moeten worden gelabeld.
+accessibility-infobar-text-label-issue-glyph = Gebruik het attribuut ‘alt’ om ‘mglyph’-elementen te labelen.
+accessibility-infobar-text-label-issue-heading = Kopteksten moeten worden gelabeld.
+accessibility-infobar-text-label-issue-heading-content = Kopteksten moeten zichtbare tekstinhoud hebben.
+accessibility-infobar-text-label-issue-iframe = Gebruik het attribuut ‘title’ om ‘iframe’-inhoud te beschrijven.
+accessibility-infobar-text-label-issue-image = Inhoud met afbeeldingen moet worden gelabeld.
+accessibility-infobar-text-label-issue-interactive = Interactieve elementen moeten worden gelabeld.
+accessibility-infobar-text-label-issue-optgroup-label = Gebruik een attribuut ‘label’ om een ‘optgroup’ te labelen.
+accessibility-infobar-text-label-issue-toolbar = Werkbalken moeten worden gelabeld als er meer dan een werkbalk is.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Focusbare elementen moeten interactieve semantiek hebben.
+accessibility-infobar-keyboard-issue-tabindex = Vermijd het gebruik van een ‘tabindex’-attribuut groter dan nul.
+accessibility-infobar-keyboard-issue-action = Interactieve elementen moeten geactiveerd kunnen worden met behulp van een toetsenbord.
+accessibility-infobar-keyboard-issue-focusable = Interactieve elementen moeten een focus kunnen krijgen.
+accessibility-infobar-keyboard-issue-focus-visible = Een element dat een focus kan krijgen mist mogelijk de focusstijl.

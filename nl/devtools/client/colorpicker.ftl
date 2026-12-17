@@ -12,6 +12,13 @@
 ## ratio of the text color against its background.
 
 colorpicker-tooltip-contrast-label = Contrast:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = grote tekst
+    .title = Tekst is 14-punts en vet of groter, of 18-punts of groter.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Kan niet berekenen
+    .title = Kies een ondoorzichtige kleur.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Meer info
 
@@ -20,3 +27,6 @@ colorpicker-tooltip-contrast-learn-more = Meer info
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Voldoet aan WCAG AA-standaarden voor toegankelijke tekst. Berekend tegen de achtergrond: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Voldoet aan WCAG AAA-standaarden voor toegankelijke tekst. Berekend tegen de achtergrond: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Voldoet niet aan WCAG-standaarden voor toegankelijke tekst. Berekend tegen de achtergrond: { $backgroundColor }
