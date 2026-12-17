@@ -701,6 +701,8 @@ smartwindow-tasks-page-group-show-less = Vis mindre
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Skriv inn et navn for denne oppgaven.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Skriv inn hva du vil følge med på.
 
 ## Used in the header to show the last check result
 
@@ -720,3 +722,4 @@ smartwindow-tasks-history-could-not-check = Kunne ikke sjekke
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } kunne ikke koble til denne siden, så ingenting ble sammenlignet. Denne oppgaven vil prøve på nytt ved neste planlagte tidspunkt.
 smartwindow-tasks-history-error-timeout = Siden tok for lang tid å svare. Denne oppgaven vil prøve på nytt ved neste planlagte tidspunkt.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } har nådd den ukentlige grensen for antall sjekker. Denne oppgaven vil prøve igjen ved neste planlagte tidspunkt.
