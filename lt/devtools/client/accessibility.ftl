@@ -5,6 +5,126 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+accessibility-logo =
+    .alt = Pritaikymo neįgaliesiems logotipas
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Pritaikymo neįgaliesiems tyriklis leidžia peržiūrėti esamo tinklalapio pritaikymo medį, kurį naudoja ekrano skaitytuvai ir kitos pagalbinės technologijos. <a>Sužinoti daugiau</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Nepavyko įjungti pritaikymo neįgaliesiems tarnybos. Ji yra išjungta per pritaikymo neįgaliesiems privatumo nuostatą.
+
+## Toolbar of the Accessibility panel
+
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Rinktis pritaikymo neįgaliesiems objektą tinklalapyje
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Ieškoti problemų:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Tvarkyti nuostatas
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Paslinkti į matomą sritį
+    .title = Automatiškai paslinkti pasirinktą elementą į matomą sritį
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentacija…
+    .title = Sužinoti daugiau
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simuliuoti:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Rodyti perėjimo eiliškumą
+    .title = Rodyti perėjimo tarp elementų eiliškumą ir jų numerius
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Niekas
+accessibility-filter-all = Visos problemos
+accessibility-filter-contrast = Kontrastas
+accessibility-filter-keyboard = Klaviatūra
+accessibility-filter-text-label = Tekstinės žymės
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopija (nėra raudonos)
+accessibility-simulation-deuteranopia = Deuteranopija (nėra žalios)
+accessibility-simulation-tritanopia = Tritanopija (nėra mėlynos)
+accessibility-simulation-contrast-loss = Kontrasto netekimas
+accessibility-simulation-achromatopsia = Achromatopsija (be spalvų)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentacija…
+
+## Accessibility tree
+
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Pritaikymo neįgaliesiems medis
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Spausdinti į JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Pritaikymo neįgaliesiems tikrinimai
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+accessibility-tree-header-role = Rolė
+accessibility-tree-header-name = Pavadinimas
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = kontrastas
+    .aria-label = įspėjimas dėl kontrasto
+    .title = Neatitinka WCAG standartų prieinamam tekstui.
+accessibility-badge-keyboard = klaviatūra
+    .title = Neatitinka WCAG standartų prieinamumui su klaviatūra.
+accessibility-badge-text-label = tekstinė žymė
+    .title = Neatitinka „WCAG“ alternatyvaus teksto standartų.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Vertinimai
+accessibility-sidebar-properties-header = Savybės
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Šiam elementui patikrų nėra.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Nėra pritaikymo neįgaliesiems informacijos
+
+## Color and contrast check
+
+accessibility-contrast-header = Spalva ir kontrastas
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Apskaičiuoti nepavyko
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = didelis tekstas
+    .title = Tekstas yra 14 taškų ir pastorintas arba didesnis, arba 18 taškų arba didesnis.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Atitinka WCAG AA standartus prieinamam tekstui. <a>Sužinoti daugiau</a>
+accessibility-contrast-annotation-aaa = Atitinka WCAG AAA standartus prieinamam tekstui. <a>Sužinoti daugiau</a>
+accessibility-contrast-annotation-fail = Neatitinka WCAG standartų prieinamam tekstui. <a>Sužinoti daugiau</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Sužinoti daugiau
 accessibility-text-label-header = Tekstinės žymės ir pavadinimai
 accessibility-keyboard-header = Klaviatūra

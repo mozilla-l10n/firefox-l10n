@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Ireki ezarpenak
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopiatuta
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrastea:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrastea (testu handia):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Ezin da kalkulatu
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Erabili "alt" atributua "href" atributua duten "area" elementuak etiketatzeko.
+accessibility-infobar-text-label-issue-dialog = Elkarrizketa-koadroak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-document-title = Dokumentuek izenburua izan behar dute.
+accessibility-infobar-text-label-issue-embed = Kapsulatutako edukia etiketatu egin behar da.
+accessibility-infobar-text-label-issue-figure = Aukerako epigrafeak dituzten irudiak etiketatu egin beharko lirateke.
+accessibility-infobar-text-label-issue-fieldset = "fieldset" elementuak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-fieldset-legend = Erabili "legend" elementua "fieldset" elementua etiketatzeko.
+accessibility-infobar-text-label-issue-form = Inprimaki-elementuak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-form-visible = Inprimaki-elementuek ikusteko moduko testu-etiketa izan behar dute.
+accessibility-infobar-text-label-issue-frame = "frame" elementuak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-glyph = Erabili "alt" atributua "mglyph" elementuak etiketatzeko.
+accessibility-infobar-text-label-issue-heading = Izenburuak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-heading-content = Izenburuek ikusgai dagoen testu-edukia izan behar lukete.
+accessibility-infobar-text-label-issue-iframe = Erabili "title" atributua "iframe" elementuaren edukia deskribatzeko.
+accessibility-infobar-text-label-issue-image = Irudiak dituzten edukiak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-interactive = Elementu interaktiboak etiketatu egin behar dira.
+accessibility-infobar-text-label-issue-optgroup-label = Erabili "label" atributua "optgroup" elementua etiketatzeko.
+accessibility-infobar-text-label-issue-toolbar = Tresna-barra bat baino gehiago dagoenean, etiketatu egin behar dira.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Fokua har dezaketen elementuek esanahi interaktiboa izan behar lukete.
+accessibility-infobar-keyboard-issue-tabindex = Saihestu zero baino handiagoa den "tabindex" atributua erabiltzea.
+accessibility-infobar-keyboard-issue-action = Elementu interaktiboak teklatua erabiliz aktibatzeko modukoak izan behar dute.
+accessibility-infobar-keyboard-issue-focusable = Elementu interaktiboek fokua onartu behar dute.
+accessibility-infobar-keyboard-issue-focus-visible = Fokua har dezakeen elementuak fokuaren estiloak falta ditu agian.
+accessibility-infobar-keyboard-issue-mouse-only = Klik egin daitezken eta fokua har dezaketen elementuek esanahi interaktiboa izan behar lukete.

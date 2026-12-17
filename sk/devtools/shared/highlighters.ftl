@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Otvoriť nastavenia
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = skopírovaná
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (veľký text):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nebolo možné vypočítať
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Na označenie prvkov “area”, ktoré majú atribút “href” použite atribút “alt”.
+accessibility-infobar-text-label-issue-dialog = Dialógy by mali byť označené štítkom.
+accessibility-infobar-text-label-issue-document-title = Dokumenty musia mať atribút title.
+accessibility-infobar-text-label-issue-embed = Vložený obsah musí byť označený štítkom.
+accessibility-infobar-text-label-issue-figure = Čísla s voliteľnými titulkami by mali byť označené štítkom.
+accessibility-infobar-text-label-issue-fieldset = Prvky “fieldset” musia byť označené štítkom.
+accessibility-infobar-text-label-issue-fieldset-legend = Na označenie prvkov “fieldset” použite prvok “legend”.
+accessibility-infobar-text-label-issue-form = Prvky formulára musia byť označené štítkom.
+accessibility-infobar-text-label-issue-form-visible = Prvky formulára by mali mať viditeľný textový štítok.
+accessibility-infobar-text-label-issue-frame = Prvky “frame” musia byť označené štítkom.
+accessibility-infobar-text-label-issue-glyph = Na označenie prvkov “mglyph” použite atribút “alt”.
+accessibility-infobar-text-label-issue-heading = Nadpisy musia byť označené štítkom.
+accessibility-infobar-text-label-issue-heading-content = Nadpisy by mali mať viditeľný textový obsah.
+accessibility-infobar-text-label-issue-iframe = Na popis obsahu prvku “iframe” použite atribút “title”.
+accessibility-infobar-text-label-issue-image = Obsah s obrázkami musí byť označený štítkom.
+accessibility-infobar-text-label-issue-interactive = Interaktívne prvky musia byť označené štítkom.
+accessibility-infobar-text-label-issue-optgroup-label = Prvok “optgroup” označíte pomocou atribútu “label”.
+accessibility-infobar-text-label-issue-toolbar = Panely s nástrojmi musia byť označené štítkom, ak existuje viac ako jeden panel s nástrojmi.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Prvky dosiahnuteľné klávesnicou by mali mať interaktívnu sémantiku.
+accessibility-infobar-keyboard-issue-tabindex = Nepoužívajte atribút “tabindex” s hodnotou väčšou ako nula.
+accessibility-infobar-keyboard-issue-action = Interaktívne prvky musia byť aktivovateľné pomocou klávesnice.
+accessibility-infobar-keyboard-issue-focusable = Interaktívne prvky musia byť dosiahnuteľné klávesnicou.
+accessibility-infobar-keyboard-issue-focus-visible = Pre prvok dosiahnuteľný klávesnicou nie je zrejme nastavený štýl v prípade jeho aktivovania.
+accessibility-infobar-keyboard-issue-mouse-only = Klikateľné prvky musia byť dosiahnuteľné klávesnicou a mali by mať interaktívnu sémantiku.

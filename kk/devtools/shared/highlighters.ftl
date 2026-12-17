@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Баптаулары ашу
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = көшірілген
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Контраст:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Контраст (үлкен мәтін):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Есептеу мүмкін емес
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = "href" атрибуты бар "area" элементтерін белгілеу үшін, "alt" атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-dialog = Dialog элементтерінде балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-document-title = Құжаттарда title атрибуты болуы тиіс.
+accessibility-infobar-text-label-issue-embed = Ендірілген мазмұнының балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-figure = Міндетті емес caption атрибуты бар Figure элементтерінде балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-fieldset = "fieldset" элементтерінде балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-fieldset-legend = "fieldset" элементін белгілеу үшін, "legend" элементін қолданыңыз.
+accessibility-infobar-text-label-issue-form = Форма элементтерінде балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-form-visible = Форма элементтерінде көрінетін мәтіндік белгісі бар болуы тиіс.
+accessibility-infobar-text-label-issue-frame = "frame" элементтерінде балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-glyph = "mglyph" элементтерін белгілеу үшін, "alt" атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-heading = Тақырыптамалардың балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-heading-content = Тақырыптамаларда көрінетін мәтіндік белгісі бар болуы тиіс.
+accessibility-infobar-text-label-issue-iframe = "iframe" мазмұнын сипаттау үшін, "title" атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-image = Суреттері бар мазмұнының балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-interactive = Интерактивті элементтерінің балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-optgroup-label = "optgroup" элементін белгілеу үшін, "label" элементін қолданыңыз.
+accessibility-infobar-text-label-issue-toolbar = Бірден көп құралдар панелі бар болса, олардың балама мәтіні болуы тиіс.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Фокус ала алатын элементтердің интерактивті семантикасы бар болуы тиіс.
+accessibility-infobar-keyboard-issue-tabindex = Нөлден жоғары "tabindex" атрибутын қолданбаңыз.
+accessibility-infobar-keyboard-issue-action = Интерактивті элементтерді пернетақтаның көмегімен іске қосу мүмкіндігі болуы тиіс.
+accessibility-infobar-keyboard-issue-focusable = Интерактивті элементтер фокус ала алатындай болуы тиіс.
+accessibility-infobar-keyboard-issue-focus-visible = Фокус ала алатын элементтің фокусталған стильдері жоқ болуы мүмкін.
+accessibility-infobar-keyboard-issue-mouse-only = Шертілетін элементтер фокус ала алатындай болуы тиіс және интерактивті семантикасы бар болуы тиіс.

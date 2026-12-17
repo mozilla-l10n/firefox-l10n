@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Buka Pengaturan
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = disalin
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontras:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontras (teks besar):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Tidak dapat menghitung
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Gunakan atribut “alt” untuk memberi label elemen “area” yang memiliki atribut “href”.
+accessibility-infobar-text-label-issue-dialog = Dialog harus diberi label.
+accessibility-infobar-text-label-issue-document-title = Dokumen harus diberi judul.
+accessibility-infobar-text-label-issue-embed = Konten yang disematkan harus diberi label.
+accessibility-infobar-text-label-issue-figure = Gambar dengan teks opsional harus diberi label.
+accessibility-infobar-text-label-issue-fieldset = Elemen “fieldset” harus diberi label.
+accessibility-infobar-text-label-issue-fieldset-legend = Gunakan elemen “legend” untuk memberi label “fieldset”.
+accessibility-infobar-text-label-issue-form = Elemen formulir harus diberi label.
+accessibility-infobar-text-label-issue-form-visible = Elemen formulir harus memiliki label teks yang terlihat.
+accessibility-infobar-text-label-issue-frame = Elemen “frame” harus diberi label.
+accessibility-infobar-text-label-issue-glyph = Gunakan atribut “alt” untuk memberi label elemen “mglyph”.
+accessibility-infobar-text-label-issue-heading = Judul harus diberi label.
+accessibility-infobar-text-label-issue-heading-content = Judul harus memiliki konten teks yang terlihat.
+accessibility-infobar-text-label-issue-iframe = Gunakan atribut “title” untuk menjelaskan konten “iframe”.
+accessibility-infobar-text-label-issue-image = Konten dengan gambar harus diberi label.
+accessibility-infobar-text-label-issue-interactive = Elemen interaktif harus diberi label.
+accessibility-infobar-text-label-issue-optgroup-label = Gunakan atribut “label” untuk memberi label “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Jika ada lebih dari satu, bilah alat harus diberi label.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elemen yang bisa diberi fokus harus memiliki semantik interaktif.
+accessibility-infobar-keyboard-issue-tabindex = Hindari menggunakan atribut “tabindex” yang lebih besar dari nol.
+accessibility-infobar-keyboard-issue-action = Elemen interaktif harus dapat diaktifkan menggunakan papan ketik.
+accessibility-infobar-keyboard-issue-focusable = Elemen interaktif harus bisa diberi fokus.
+accessibility-infobar-keyboard-issue-focus-visible = Elemen yang dapat diberi fokus mungkin tidak memiliki gaya focus.
+accessibility-infobar-keyboard-issue-mouse-only = Elemen yang bisa diklik harus bisa diberi fokus dan harus memiliki semantik interaktif.

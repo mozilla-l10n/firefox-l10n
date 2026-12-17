@@ -56,3 +56,44 @@ simple-highlighters-settings-button = 打开设置
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = 已复制
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = 对比度：
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = 对比度（大号文本）：
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = 无法计算
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = 使用“alt”属性给带有“href”属性的“area”元素提供文本标签。
+accessibility-infobar-text-label-issue-dialog = 对话框应该有文本标签。
+accessibility-infobar-text-label-issue-document-title = 文档（Documents）必须有一个 title（标题）。
+accessibility-infobar-text-label-issue-embed = 嵌入式内容必须有文本标签。
+accessibility-infobar-text-label-issue-figure = 带有可选说明文字的图应附有文本标签。
+accessibility-infobar-text-label-issue-fieldset = “fieldset”元素必须有文本标签。
+accessibility-infobar-text-label-issue-fieldset-legend = 使用“legend”元素为“fieldset”提供文本标签。
+accessibility-infobar-text-label-issue-form = 表单元素必须有文本标签。
+accessibility-infobar-text-label-issue-form-visible = 表单元素应该有一个可见的文本标签。
+accessibility-infobar-text-label-issue-frame = “frame”元素必须有文本标签。
+accessibility-infobar-text-label-issue-glyph = 使用“alt”属性给“mglyph”元素提供文本标签。
+accessibility-infobar-text-label-issue-heading = 标题（Heading）必须有文本标签。
+accessibility-infobar-text-label-issue-heading-content = 标题（Heading）应该有可见的文本内容。
+accessibility-infobar-text-label-issue-iframe = 使用“title”属性描述“iframe”的内容。
+accessibility-infobar-text-label-issue-image = 包含图像的内容必须有文本标签。
+accessibility-infobar-text-label-issue-interactive = 交互式元素必须有文本标签。
+accessibility-infobar-text-label-issue-optgroup-label = 使用“label”属性为“optgroup”提供文本标签。
+accessibility-infobar-text-label-issue-toolbar = 当有超过一个工具栏时，工具栏必须有文本标签。
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = 可聚焦元素应有交互式语义。
+accessibility-infobar-keyboard-issue-tabindex = 避免使用大于 0 的“tabindex”属性。
+accessibility-infobar-keyboard-issue-action = 交互式元素必须可用键盘激活。
+accessibility-infobar-keyboard-issue-focusable = 交互式元素必须可被聚焦。
+accessibility-infobar-keyboard-issue-focus-visible = 可聚焦元素可能缺少聚焦样式。
+accessibility-infobar-keyboard-issue-mouse-only = 可点击元素必须可被聚焦，且应有交互式语义。

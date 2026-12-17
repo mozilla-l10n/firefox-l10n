@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Ayarları aç
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopyalandı
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (büyük metin):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Hesaplanamadı
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = “href” özniteliğine sahip “area” elemanlarını etiketlemek için “alt” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-dialog = İletişim kutuları etiketlenmelidir.
+accessibility-infobar-text-label-issue-document-title = Belgelerin başlığı olmalıdır.
+accessibility-infobar-text-label-issue-embed = Gömülü içerikler etiketlenmelidir.
+accessibility-infobar-text-label-issue-figure = İsteğe bağlı caption’ları olan figürler etiketlenmelidir.
+accessibility-infobar-text-label-issue-fieldset = “fieldset” elemanları etiketlenmelidir.
+accessibility-infobar-text-label-issue-fieldset-legend = Bir “fieldset”i etiketlemek için “legend” elemanını kullanın.
+accessibility-infobar-text-label-issue-form = Form elemanları etiketlenmelidir.
+accessibility-infobar-text-label-issue-form-visible = Form elemanlarının görünür metin etiketleri olmalıdır.
+accessibility-infobar-text-label-issue-frame = “frame” elemanları etiketlenmelidir.
+accessibility-infobar-text-label-issue-glyph = “mglyph” elemanlarını etiketlemek için “alt” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-heading = Başlıklar etiketlenmelidir.
+accessibility-infobar-text-label-issue-heading-content = Başlıkların görünür metin içerikleri olmalıdır.
+accessibility-infobar-text-label-issue-iframe = “iframe” içeriğini tanımlamak için “title” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-image = Resimli içerik etiketlenmelidir.
+accessibility-infobar-text-label-issue-interactive = İnteraktif elemanlar etiketlenmelidir.
+accessibility-infobar-text-label-issue-optgroup-label = Bir “optgroup”u etiketlemek için “label” özniteliğini kullanın.
+accessibility-infobar-text-label-issue-toolbar = Birden fazla araç çubuğu varsa araç çubukları etiketlenmelidir.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Odaklanabilir elemanlar etkileşimli semantiğe sahip olmalıdır.
+accessibility-infobar-keyboard-issue-tabindex = Sıfırdan büyük “tabindex” özniteliğini kullanmaktan kaçının.
+accessibility-infobar-keyboard-issue-action = Etkileşimli elemanlar klavye ile etkinleştirilebilmelidir.
+accessibility-infobar-keyboard-issue-focusable = Etkileşimli elemanlar odaklanabilir olmalıdır.
+accessibility-infobar-keyboard-issue-focus-visible = Odaklanabilir elemanın focus stili eksik olabilir.
+accessibility-infobar-keyboard-issue-mouse-only = Tıklanabilir elemanlar odaklanabilir olmalı ve etkileşimli semantiğe sahip olmalıdır.

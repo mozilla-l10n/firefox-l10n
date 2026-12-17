@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Nastajenja wócyniś
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopěrowany
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (wjeliki tekst):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Njedajo se wulicyś
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Wužywajśo atribut “alt”, aby elementy “area” wóznamjenił, kótarež atribut “href” maju.
+accessibility-infobar-text-label-issue-dialog = Dialogi měli se wóznamjeniś.
+accessibility-infobar-text-label-issue-document-title = Dokumenty muse titel měś.
+accessibility-infobar-text-label-issue-embed = Zasajźone wopśimjeśe musy se wóznamjeniś.
+accessibility-infobar-text-label-issue-figure = Wobraze z opcionelnymi pópisanjami měli se wóznamjeniś.
+accessibility-infobar-text-label-issue-fieldset = Elementy “fieldset” muse se wóznamjeniś.
+accessibility-infobar-text-label-issue-fieldset-legend = Wužywajśo element “legend”, aby element “fieldset” pópisał.
+accessibility-infobar-text-label-issue-form = Formularne elementy muse se wóznamjeniś.
+accessibility-infobar-text-label-issue-form-visible = Formularne elementy měli widobne tekstowe wóznamjenjenje měś.
+accessibility-infobar-text-label-issue-frame = Elementy “frame” muse se wóznamjeniś.
+accessibility-infobar-text-label-issue-glyph = Wužywajśo atribut “alt”, aby elementy “mglyph” wóznamjenił.
+accessibility-infobar-text-label-issue-heading = Nadpisma muse se wóznamjeniś.
+accessibility-infobar-text-label-issue-heading-content = Nadpisma měli widźobne tekstowe wopśimjeśe měś.
+accessibility-infobar-text-label-issue-iframe = Wužywajśo atribut “title”, aby wopśimjeśe “iframe” wopisał.
+accessibility-infobar-text-label-issue-image = Wopśimjeśe z wobrazami musy se wóznamjeniś.
+accessibility-infobar-text-label-issue-interactive = Interaktiwne elementy muse se wóznamjeniś.
+accessibility-infobar-text-label-issue-optgroup-label = Wužywajśo atribut “label”, aby element “optgroup” pópisał.
+accessibility-infobar-text-label-issue-toolbar = Symbolowe rědki muse se wóznamjeniś, gaž dajo wěcej ako jadneje symboloweje rědki.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Fokusěrujobne elementy měli interaktiwnu semantiku měś.
+accessibility-infobar-keyboard-issue-tabindex = Njewužywajśo atribut „tabindex“ z gódnotu, kótaraž jo wětša ako nul.
+accessibility-infobar-keyboard-issue-action = Interaktiwne elementy muse se z tastaturu aktiwěrowaś daś.
+accessibility-infobar-keyboard-issue-focusable = Interaktiwne elementy muse se fokusěrowaś daś.
+accessibility-infobar-keyboard-issue-focus-visible = Zda se, až fokusěrujobnemu elementoju fokusowy stil felujo.
+accessibility-infobar-keyboard-issue-mouse-only = Klikajobne elementy musy se fokusěrowaś daś a měli interaktiwnu semantiku měś.

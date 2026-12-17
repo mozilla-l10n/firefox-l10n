@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Abrir configurações
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = cor copiada
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Contraste:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Contraste (texto grande):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Não foi possível calcular
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Use o atributo “alt” para rotular elementos “area” que têm o atributo “href”.
+accessibility-infobar-text-label-issue-dialog = Diálogos devem ser rotulados.
+accessibility-infobar-text-label-issue-document-title = Documentos devem ter um título.
+accessibility-infobar-text-label-issue-embed = Conteúdo incorporado deve ser rotulado.
+accessibility-infobar-text-label-issue-figure = Figuras com legendas opcionais devem ser rotuladas.
+accessibility-infobar-text-label-issue-fieldset = Elementos “fieldset” devem ser rotulados.
+accessibility-infobar-text-label-issue-fieldset-legend = Use um elemento “legend” para rotular um “fieldset”.
+accessibility-infobar-text-label-issue-form = Elementos de formulário devem ser rotulados.
+accessibility-infobar-text-label-issue-form-visible = Elementos de formulário devem ter um rótulo de texto visível.
+accessibility-infobar-text-label-issue-frame = Elementos “frame” devem ser rotulados.
+accessibility-infobar-text-label-issue-glyph = Use o atributo “alt” para rotular elementos “mglyph”.
+accessibility-infobar-text-label-issue-heading = Cabeçalhos devem ser rotulados.
+accessibility-infobar-text-label-issue-heading-content = Cabeçalhos devem ter conteúdo de texto visível.
+accessibility-infobar-text-label-issue-iframe = Use o atributo “title” para descrever conteúdo “iframe”.
+accessibility-infobar-text-label-issue-image = Conteúdo com imagens deve ser rotulado.
+accessibility-infobar-text-label-issue-interactive = Elementos interativos devem ser rotulados.
+accessibility-infobar-text-label-issue-optgroup-label = Use um atributo “label” para rotular um “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Barras de ferramentas devem ser rotuladas quando houver mais de uma barra de ferramentas.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elementos focalizáveis devem ter semântica interativa.
+accessibility-infobar-keyboard-issue-tabindex = Evite usar o atributo “tabindex” maior que zero.
+accessibility-infobar-keyboard-issue-action = Elementos interativos devem poder ser ativados usando teclado.
+accessibility-infobar-keyboard-issue-focusable = Elementos interativos devem ser focalizáveis.
+accessibility-infobar-keyboard-issue-focus-visible = Elemento focalizável pode estar sem estilo de foco.
+accessibility-infobar-keyboard-issue-mouse-only = Elementos clicáveis devem ser focalizáveis e devem ter semântica interativa.

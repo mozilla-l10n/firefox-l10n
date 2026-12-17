@@ -43,3 +43,38 @@ simple-highlighters-settings-button = افتح الإعدادات
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = نُسخ
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = التباين:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = التباين (النصوص الكبيرة):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = تعذّر الحساب
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = استعمل صفة ”alt“ لإضافة اللصائق على عناصر ”area“ التي لها صفات ”href“.
+accessibility-infobar-text-label-issue-dialog = يجب عنونة المربعات الحوارية.
+accessibility-infobar-text-label-issue-document-title = يجب عنونة المستندات بعنوان.
+accessibility-infobar-text-label-issue-embed = يجب عنونة المحتوى المضمّن.
+accessibility-infobar-text-label-issue-figure = يجب عنونة الأشكال التي لها نصوص توضيحية اختيارية.
+accessibility-infobar-text-label-issue-fieldset = يجب عنونة عناصر ”fieldset“.
+accessibility-infobar-text-label-issue-form = يجب عنونة عناصر الاستمارات.
+accessibility-infobar-text-label-issue-form-visible = يجب أن يكون لعناصر الاستمارة نص عنوان ظاهر.
+accessibility-infobar-text-label-issue-frame = يجب عنونة عناصر ”frame“.
+accessibility-infobar-text-label-issue-glyph = استعمل الصفة ”alt“ لعنونة عناصر ”mglyph“.
+accessibility-infobar-text-label-issue-iframe = استعمل ”title“ لوصف محتوى ”iframe“.
+accessibility-infobar-text-label-issue-image = يجب عنونة المحتوى الذي يحتوي على صور.
+accessibility-infobar-text-label-issue-interactive = يجب عنونة العناصر التفاعلية.
+accessibility-infobar-text-label-issue-optgroup-label = استعمل صفة ”label“ لعنونة ”optgroup“.
+accessibility-infobar-text-label-issue-toolbar = يجب عنونة أشرطة الأدوات إن كان هناك أكثر من واحد.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-tabindex = تجنّب استعمال قيمة أكبر من صفر للصفة ”tabindex“.
+accessibility-infobar-keyboard-issue-focusable = يجب أن تكون العناصر التفاعلية قابلة للتركيز.
+accessibility-infobar-keyboard-issue-focus-visible = قد لا يكون للعنصر القابل للتركيز أيّ أنماط تركيز.

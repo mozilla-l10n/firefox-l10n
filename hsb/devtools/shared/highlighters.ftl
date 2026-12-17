@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Nastajenja wočinić
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopěrowany
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (wulki tekst):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Njeda so wuličić
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Wužiwajće atribut “alt”, zo byšće elementy “area” woznamjenił, kotrež atribut “href” maja.
+accessibility-infobar-text-label-issue-dialog = Dialogi měli so woznamjenić.
+accessibility-infobar-text-label-issue-document-title = Dokumenty dyrbja titul měć.
+accessibility-infobar-text-label-issue-embed = Zasadźeny wobsah dyrbi so woznamjenić.
+accessibility-infobar-text-label-issue-figure = Wobrazy z opcionelnymi popisami měli so woznamjenić.
+accessibility-infobar-text-label-issue-fieldset = Elementy “fieldset” dyrbja so woznamjenić.
+accessibility-infobar-text-label-issue-fieldset-legend = Wužiwajće element “legend”, zo byšće element “fieldset” popisał.
+accessibility-infobar-text-label-issue-form = Formularne elementy dyrbja so woznamjenić.
+accessibility-infobar-text-label-issue-form-visible = Formularne elementy měli widźomne tekstowe woznamjenjenje měć.
+accessibility-infobar-text-label-issue-frame = Elementy “frame” dyrbja so woznamjenić.
+accessibility-infobar-text-label-issue-glyph = Wužiwajće atribut “alt”, zo byšće elementy “mglyph” woznamjenił.
+accessibility-infobar-text-label-issue-heading = Nadpisma dyrbja so woznamjenić.
+accessibility-infobar-text-label-issue-heading-content = Nadpisma měli widźomny tekstowy wobsah měć.
+accessibility-infobar-text-label-issue-iframe = Wužiwajće atribut “title”, zo byšće wobsah “iframe” wopisał.
+accessibility-infobar-text-label-issue-image = Wobsah z wobrazami dyrbi so woznamjenić.
+accessibility-infobar-text-label-issue-interactive = Interaktiwne elementy dyrbja so woznamjenić.
+accessibility-infobar-text-label-issue-optgroup-label = Wužiwajće atribut “label”, zo byšće element “optgroup” popisał.
+accessibility-infobar-text-label-issue-toolbar = Symbolowe lajsty dyrbja so woznamjenić, hdyž je wjace hač jedneje symboloweje lajsty.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Fokusujomne elementy měli interaktiwnu semantiku měć.
+accessibility-infobar-keyboard-issue-tabindex = Njewužiwajće atribut „tabindex“ z hódnotu, kotraž je wjetša hač nul.
+accessibility-infobar-keyboard-issue-action = Interaktiwne elementy dyrbja so z tastaturu aktiwizować dać.
+accessibility-infobar-keyboard-issue-focusable = Interaktiwne elementy dyrbja so fokusować dać.
+accessibility-infobar-keyboard-issue-focus-visible = Zda so, zo fokusujomnemu elementej fokusowy stil faluje.
+accessibility-infobar-keyboard-issue-mouse-only = Klikajomne elementy dyrbi so fokusować dać a měli interaktiwnu semantiku měć.

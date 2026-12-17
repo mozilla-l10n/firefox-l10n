@@ -38,3 +38,21 @@ simple-highlighters-settings-button = සැකසුම් අරින්න
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = පිටපත් විය
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = විලක්‍ෂණය:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = විලක්‍ෂණය (විශාල පෙළ):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = ගණනය කළ නොහැකිය
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-heading = ශ්‍රීර්ෂවලට නම්පත් යෙදිය යුතුය.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+

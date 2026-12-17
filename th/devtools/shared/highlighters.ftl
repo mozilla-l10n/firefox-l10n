@@ -56,3 +56,44 @@ simple-highlighters-settings-button = เปิดการตั้งค่า
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = คัดลอกแล้ว
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = ความเปรียบต่าง:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = ความเปรียบต่าง (ข้อความขนาดใหญ่):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = ไม่สามารถคำนวณ
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = ใช้แอตทริบิวต์ “alt” เพื่อกำหนดป้ายกำกับให้กับอิลิเมนต์ “area” ที่มีแอตทริบิวต์ “href”
+accessibility-infobar-text-label-issue-dialog = กล่องโต้ตอบควรมีป้ายกำกับ
+accessibility-infobar-text-label-issue-document-title = เอกสารต้องมีชื่อเรื่อง
+accessibility-infobar-text-label-issue-embed = เนื้อหาที่ฝังต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-figure = รูปภาพที่มีคำอธิบายภาพเพิ่มเติมควรมีป้ายกำกับ
+accessibility-infobar-text-label-issue-fieldset = องค์ประกอบ “fieldset” ต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-fieldset-legend = ใช้องค์ประกอบ “legend” เพื่อกำหนดป้ายกำกับให้กับ “fieldset”
+accessibility-infobar-text-label-issue-form = อิลิเมนต์แบบฟอร์มต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-form-visible = อิลิเมนต์แบบฟอร์มควรมีป้ายกำกับข้อความแบบมองเห็นได้
+accessibility-infobar-text-label-issue-frame = อิลิเมนต์ “frame” ต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-glyph = ใช้แอตทริบิวต์ “alt” เพื่อกำหนดป้ายกำกับให้กับอิลิเมนต์ “mglyph”
+accessibility-infobar-text-label-issue-heading = หัวเรื่องต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-heading-content = หัวเรื่องควรมีบริบทข้อความที่มองเห็นได้
+accessibility-infobar-text-label-issue-iframe = ใช้แอตทริบิวต์ “title” เพื่ออธิบายเนื้อหา “iframe”
+accessibility-infobar-text-label-issue-image = เนื้อหาที่มีภาพต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-interactive = อิลิเมนต์แบบโต้ตอบต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-optgroup-label = ใช้แอตทริบิวต์ “label” เพื่อกำหนดป้ายกำกับให้กับ “optgroup”
+accessibility-infobar-text-label-issue-toolbar = แถบเครื่องมือต้องมีป้ายกำกับเมื่อมีแถบเครื่องมือมากกว่าหนึ่งแถบ
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = อิลิเมนต์แบบโฟกัสได้ควรมีการสื่อความหมายเชิงโต้ตอบ
+accessibility-infobar-keyboard-issue-tabindex = หลีกเลี่ยงการใช้แอตทริบิวต์ “tabindex” ที่มีค่ามากกว่าศูนย์
+accessibility-infobar-keyboard-issue-action = อิลิเมนต์แบบโต้ตอบต้องสามารถเรียกใช้งานโดยใช้แป้นพิมพ์ได้
+accessibility-infobar-keyboard-issue-focusable = อิลิเมนต์แบบโต้ตอบต้องสามารถโฟกัสได้
+accessibility-infobar-keyboard-issue-focus-visible = อิลิเมนต์แบบโฟกัสได้อาจขาดการกำหนดสไตล์สำหรับการโฟกัส
+accessibility-infobar-keyboard-issue-mouse-only = อิลิเมนต์แบบคลิกได้ต้องสามารถโฟกัสได้และควรมีการสื่อความหมายเชิงโต้ตอบ

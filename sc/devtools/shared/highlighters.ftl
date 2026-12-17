@@ -32,3 +32,25 @@ simple-highlighters-settings-button = Aberi sa cunfiguratzione
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copiadu
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Cuntrastu:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Cuntrastu (testu mannu):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Impossìbile carculare
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Imprea s’atributu ”alt” pro etichetare is elementos ”area” chi tenent s’atributu ”href”.
+accessibility-infobar-text-label-issue-dialog = Is diàlogos si depent etichetare.
+accessibility-infobar-text-label-issue-document-title = Is documentos depent tènnere unu tìtulu.
+accessibility-infobar-text-label-issue-embed = Cun cuntenutu integradu depet èssere etichetadu.
+accessibility-infobar-text-label-issue-fieldset = Is elementos ”fieldset” si depent etichetare.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+

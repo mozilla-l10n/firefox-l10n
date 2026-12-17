@@ -56,3 +56,40 @@ simple-highlighters-settings-button = Mở cài đặt
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = đã sao chép
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Độ tương phản:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Độ tương phản (văn bản lớn):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Không thể tính toán
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Sử dụng thuộc tính “alt” để gắn nhãn các phần tử “area” có các thuộc tính “href”.
+accessibility-infobar-text-label-issue-dialog = Hộp thoại nên được dán nhãn.
+accessibility-infobar-text-label-issue-document-title = Tài liệu phải có tiêu đề.
+accessibility-infobar-text-label-issue-embed = Nội dung nhúng phải được dán nhãn.
+accessibility-infobar-text-label-issue-figure = Số liệu với chú thích tùy chọn nên được dán nhãn.
+accessibility-infobar-text-label-issue-fieldset = Các phần tử của “fieldset” phải được dán nhãn.
+accessibility-infobar-text-label-issue-fieldset-legend = Sử dụng phần tử “legend” để gắn nhãn cho “fieldset”.
+accessibility-infobar-text-label-issue-form = Các yếu tố hình thức phải được dán nhãn.
+accessibility-infobar-text-label-issue-form-visible = Các yếu tố hình thức nên có một nhãn văn bản có thể nhìn thấy.
+accessibility-infobar-text-label-issue-frame = Các phần tử “frame” phải được dán nhãn.
+accessibility-infobar-text-label-issue-glyph = Sử dụng thuộc tính “alt” để ghi nhãn các yếu tố “mglyph”.
+accessibility-infobar-text-label-issue-heading = Headings phải được dán nhãn.
+accessibility-infobar-text-label-issue-heading-content = Headings nên có nội dung văn bản hiển thị.
+accessibility-infobar-text-label-issue-iframe = Sử dụng thuộc tính “title” để mô tả nội dung của “iframe”.
+accessibility-infobar-text-label-issue-image = Nội dung với hình ảnh phải được dán nhãn.
+accessibility-infobar-text-label-issue-interactive = Các yếu tố tương tác phải được dán nhãn.
+accessibility-infobar-text-label-issue-optgroup-label = Sử dụng thuộc tính “label” để gắn nhãn “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Thanh công cụ phải được dán nhãn khi có nhiều hơn một thanh công cụ.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-tabindex = Tránh sử dụng thuộc tính “tabindex” lớn hơn 0.
+accessibility-infobar-keyboard-issue-action = Các yếu tố tương tác phải có thể được kích hoạt bằng bàn phím.

@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Otevřít nastavení
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = zkopírováno
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (velký text):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nelze vypočítat
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Použijte atribut “alt” k označení prvků “area”, které mají atribut “href”.
+accessibility-infobar-text-label-issue-dialog = Dialogy by měly být označeny.
+accessibility-infobar-text-label-issue-document-title = Dokumenty musí mít title.
+accessibility-infobar-text-label-issue-embed = Vložený obsah musí být označen.
+accessibility-infobar-text-label-issue-figure = Obrázky s nepovinnými popisky by měly být označeny.
+accessibility-infobar-text-label-issue-fieldset = Prvky “fieldset” musí být označeny.
+accessibility-infobar-text-label-issue-fieldset-legend = Na označení prvku “fieldset” použijte prvek “legend”.
+accessibility-infobar-text-label-issue-form = Prvky formuláře musí být označeny.
+accessibility-infobar-text-label-issue-form-visible = Prvky formuláře by měli mít viditelný textový štítek.
+accessibility-infobar-text-label-issue-frame = Prvky “frame” musí být označeny.
+accessibility-infobar-text-label-issue-glyph = Pro označení prvků “mglyph” použijte atribut “alt”.
+accessibility-infobar-text-label-issue-heading = Nadpisy musí být označeny.
+accessibility-infobar-text-label-issue-heading-content = Nadpisy by měly mít viditelný textový obsah.
+accessibility-infobar-text-label-issue-iframe = Na popis obsahu prvku “iframe” použijte atribut “title”.
+accessibility-infobar-text-label-issue-image = Obsah s obrázky musí být označený.
+accessibility-infobar-text-label-issue-interactive = Neaktivní prvky musí být označeny.
+accessibility-infobar-text-label-issue-optgroup-label = Prvek “optgroup” označte pomocí atributu “label”.
+accessibility-infobar-text-label-issue-toolbar = Nástrojové lišty musí být označeny, jestliže existuje více než jedna nástrojová lišta.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Prvky dosažitelné klávesnicí by měly mít interaktivní sémantiku.
+accessibility-infobar-keyboard-issue-tabindex = Nepoužívejte atribut “tabindex” s hodnotou větší než nula.
+accessibility-infobar-keyboard-issue-action = Interaktivní prvky musí být aktivovatelné pomocí klávesnice.
+accessibility-infobar-keyboard-issue-focusable = Interaktivní prvky musí být dosažitelné klávesnicí.
+accessibility-infobar-keyboard-issue-focus-visible = Pro prvek dosažitelný klávesnicí není zřejmě nastavený styl pro případ jeho aktivování.
+accessibility-infobar-keyboard-issue-mouse-only = Prvky, na které lze klepnout, musí být dosažitelné klávesnicí a měly by mít interaktivní sémantiku.

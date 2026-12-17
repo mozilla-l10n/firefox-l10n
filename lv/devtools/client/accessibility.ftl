@@ -5,6 +5,132 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+accessibility-logo =
+    .alt = Piekļūstamības logo
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Piekļūstamības izpētītājs ļauj izpētīt pašreizējās lapas piekļūstamības koku, ko izmanto ekrāna lasītāji un citas palīgtehnoloģijas. <a>Uzzināt vairāk</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Piekļūstamības pakalpojumu nevar ieslēgt. Tas ir izslēgts ar piekļūstamības pakalpojuma iestatījumu.
+
+## Toolbar of the Accessibility panel
+
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Izvēlieties piekļūstamības objektu lapā
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Pārbaudi iespējamās nebūšanas:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Konfigurēt iestatījumus
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Ieritināt skatā
+    .title = Automātiski ieritināt atlasīto mezglu skatā
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentācija…
+    .title = Uzzināt vairāk
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulēt:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Rādīt tabulēšanas secību
+    .title = Rādīt elementu tabulēšanas secību un to ciļņu indeksu.
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Nav
+accessibility-filter-all = Visas problēmas
+accessibility-filter-contrast = Kontrasts
+accessibility-filter-keyboard = Tastatūra
+accessibility-filter-text-label = Teksta etiķetes
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopija (nav sarkanās krāsas)
+accessibility-simulation-deuteranopia = Deuteranopija (nav zaļās krāsas)
+accessibility-simulation-tritanopia = Tritanopija (nav zilās krāsas)
+accessibility-simulation-contrast-loss = Kontrasta zudums
+accessibility-simulation-achromatopsia = Ahromatopsija (nav krāsu)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentācija…
+
+## Accessibility tree
+
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Piekļūstamības koks
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Drukāt uz JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Piekļūstamības pārbaudes
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+accessibility-tree-header-role = Loma
+accessibility-tree-header-name = Nosaukums
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = kontrasts
+    .aria-label = kontrasta brīdinājums
+    .title = Neatbilst WCAG standartiem attiecībā uz piekļūstamu tekstu.
+accessibility-badge-keyboard = tastatūra
+    .title = Neatbilst WCAG standartiem attiecībā uz piekļūstamību ar tastatūru.
+accessibility-badge-text-label = teksta etiķete
+    .title = Neatbilst WCAG paskaidrojošā teksta standartiem.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Pārbaudes
+accessibility-sidebar-properties-header = Īpašības
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Šim mezglam nav pārbaužu.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informācija par piekļūstamo objektu nav pieejama
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Klikšķiniet, lai pieejamības kokā atlasītu mezglu
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Klikšķiniet, lai atlasītu aplūkojamo elementu
+
+## Color and contrast check
+
+accessibility-contrast-header = Krāsa un kontrasts
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Nevar aprēķināt
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = liels teksts
+    .title = Teksts ir vismaz 14 punktu lielumā un treknrakstā, vai vismaz 18 punktu lielumā.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = Atbilst WCAG AA standartiem attiecībā uz piekļūstamu tekstu. <a>Uzzināt vairāk</a>
+accessibility-contrast-annotation-aaa = Atbilst WCAG AAA standartiem attiecībā uz piekļūstamu tekstu. <a>Uzzināt vairāk</a>
+accessibility-contrast-annotation-fail = Neatbilst WCAG standartiem attiecībā uz piekļūstamu tekstu. <a>Uzzināt vairāk</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Uzzināt vairāk
 accessibility-text-label-header = Teksta etiķetes un nosaukumi
 accessibility-keyboard-header = Tastatūra

@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Åbn Indstillinger
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopieret
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (stor tekst):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Kunne ikke beregne
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Brug attributten "alt" for at markere "area"-elementer, der har attributten "href".
+accessibility-infobar-text-label-issue-dialog = Dialog-bokse bør markeres.
+accessibility-infobar-text-label-issue-document-title = Dokumenter skal have en titel
+accessibility-infobar-text-label-issue-embed = Indlejret indhold skal markeres.
+accessibility-infobar-text-label-issue-figure = Figurer og eventuelle billedtekster skal markeres.
+accessibility-infobar-text-label-issue-fieldset = "fieldset"-elementer skal markeres.
+accessibility-infobar-text-label-issue-fieldset-legend = Brug elementet "legend" til at markere et "fieldset".
+accessibility-infobar-text-label-issue-form = Formular-elementer skal markeres.
+accessibility-infobar-text-label-issue-form-visible = Formular-elementer skal have en synlig tekst-etiket.
+accessibility-infobar-text-label-issue-frame = "frame"-elementer skal markeres.
+accessibility-infobar-text-label-issue-glyph = Brug attributten "alt" til at markere "mglyph"-elementer.
+accessibility-infobar-text-label-issue-heading = Overskrifter skal markeres.
+accessibility-infobar-text-label-issue-heading-content = Overskrifter skal have synligt tekst-indhold.
+accessibility-infobar-text-label-issue-iframe = Brug attributten "title" til at beskrive "iframe"-elementer.
+accessibility-infobar-text-label-issue-image = Indhold med billeder skal markeres.
+accessibility-infobar-text-label-issue-interactive = Interaktive elementer skal markeres.
+accessibility-infobar-text-label-issue-optgroup-label = Brug attributten "label" til at markere en "optgroup".
+accessibility-infobar-text-label-issue-toolbar = Værktøjslinjer skal markeres, når der er mere end én værktøjslinje.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elementer, der kan komme i fokus, bør have interaktiv semantik.
+accessibility-infobar-keyboard-issue-tabindex = Undgå at bruge tal større end 0 som attribut for <code>tabindex</code>.
+accessibility-infobar-keyboard-issue-action = Interaktive elementer skal kunne aktiveres med et tastatur.
+accessibility-infobar-keyboard-issue-focusable = Interaktive elementer skal kunne komme i fokus.
+accessibility-infobar-keyboard-issue-focus-visible = Elementer, der kan komme i fokus, behøver ikke at have specifikke CSS-regler for fokus.
+accessibility-infobar-keyboard-issue-mouse-only = Klikbare elementer skal kunne komme i fokus og bør have interaktiv semantik.

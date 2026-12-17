@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Кушодани танзимот
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = нусха бардошта шуд
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Тазод:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Тазод (матни калон):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Ҳисоб карда наметавонад
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Барои номгузории унсурҳои «area», ки дорои сифати «href» мебошанд, аз сифати «alt» истифода баред.
+accessibility-infobar-text-label-issue-dialog = Равзанаҳои гуфтугӯ бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-document-title = Ҳуҷҷат бояд сарлавҳа дошта бошад.
+accessibility-infobar-text-label-issue-embed = Муҳтавои дарунсохт бояд номгузорӣ карда шавад.
+accessibility-infobar-text-label-issue-figure = Шаклҳо бо зернависҳои интихобӣ бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-fieldset = Унсурҳои «fieldset» бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-fieldset-legend = Барои номгузории «fieldset» аз унсури «legend» истифода баред.
+accessibility-infobar-text-label-issue-form = Унсурҳои шакл бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-form-visible = Унсурҳои шакл бояд номҳои матнии намоён дошта бошанд.
+accessibility-infobar-text-label-issue-frame = Унсурҳои «frame» бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-glyph = Барои номгузории унсурҳои «mglyph» аз сифати «alt» истифода баред.
+accessibility-infobar-text-label-issue-heading = Сарлавҳаҳо бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-heading-content = Сарлавҳаҳо бояд муҳтавои матнии намоён дошта бошанд.
+accessibility-infobar-text-label-issue-iframe = Барои тавсиф кардани муҳтавои «iframe» аз сифати «title» истифода баред.
+accessibility-infobar-text-label-issue-image = Муҳтаво бо аксҳо бояд номгузорӣ карда шавад.
+accessibility-infobar-text-label-issue-interactive = Унсурҳои дусӯягӣ бояд номгузорӣ карда шаванд.
+accessibility-infobar-text-label-issue-optgroup-label = Барои номгузории «optgroup» аз сифати «label» истифода баред.
+accessibility-infobar-text-label-issue-toolbar = Вақте ки зиёда аз як навори абзорҳо мавҷуданд, наворҳои абзорҳо бояд номгузорӣ карда шаванд.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Унсурҳои марказонидашаванда бояд мафҳумҳои дусӯягиро дар бар гиранд.
+accessibility-infobar-keyboard-issue-tabindex = Аз истифодаи сифати «tabindex», ки зиёда аз сифр мебошад, худдорӣ намоед.
+accessibility-infobar-keyboard-issue-action = Унсурҳои дусӯягӣ бояд дорои қобилияти фаъолсозӣ тавассути клавиатура бошанд.
+accessibility-infobar-keyboard-issue-focusable = Унсурҳои дусӯягӣ бояд марказонида шаванд.
+accessibility-infobar-keyboard-issue-focus-visible = Эҳтимол аст, ки унсури марказонидашаванда дорои услубсозии марказонӣ намебошад.
+accessibility-infobar-keyboard-issue-mouse-only = Унсурҳои зершаванда бояд марказонидашаванд бошанд ва бояд мафҳумҳои дусӯягиро дар бар гиранд.

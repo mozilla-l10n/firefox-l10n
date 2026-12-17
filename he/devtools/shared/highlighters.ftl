@@ -27,3 +27,22 @@ simple-highlighters-settings-button = פתיחת הגדרות
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = הועתק
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = ניגודיות:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = ניגודיות (טקסט גדול):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = לא ניתן לחשב
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-document-title = למסמכים חייבת להיות כותרת.
+accessibility-infobar-text-label-issue-fieldset-legend = נא להשתמש ברכיב “legend” לתיוג “fieldset”.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+

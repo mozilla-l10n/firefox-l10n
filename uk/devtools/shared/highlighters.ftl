@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Відкрити налаштування
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = скопійовано
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Контраст:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Контраст (великий текст):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Не вдалося розрахувати
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Використовуйте атрибут “alt”, щоб вказати альтернативний текст для елементів “area” з атрибутом “href”.
+accessibility-infobar-text-label-issue-dialog = Діалоги повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-document-title = Документи повинні мати атрибут title.
+accessibility-infobar-text-label-issue-embed = Вбудований вміст повинен мати альтернативний текст.
+accessibility-infobar-text-label-issue-figure = Фігури з необов'язковими заголовками повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-fieldset = Елементи “fieldset” повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-fieldset-legend = Використовуйте елемент “legend”, щоб задати альтернативний текст для елементів “fieldset”.
+accessibility-infobar-text-label-issue-form = Елементи форм повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-form-visible = Елементи форм повинні мати видиму текстову мітку.
+accessibility-infobar-text-label-issue-frame = Елементи “frame” повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-glyph = Використовуйте атрибут “alt”, щоб вказати альтернативний текст для елементів “mglyph”.
+accessibility-infobar-text-label-issue-heading = Заголовки повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-heading-content = Заголовки повинні мати видиму текстову мітку.
+accessibility-infobar-text-label-issue-iframe = Використовуйте атрибут “title”, щоб описати вміст “iframe”.
+accessibility-infobar-text-label-issue-image = Вміст із зображеннями повинен мати альтернативний текст.
+accessibility-infobar-text-label-issue-interactive = Інтерактивні елементи повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-optgroup-label = Використовуйте атрибут “label”, щоб задати альтернативний текст для елементів “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Панелі інструментів повинні мати альтернативний текст, коли їх більше однієї.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Фокусовані елементи повинні мати інтерактивну семантику.
+accessibility-infobar-keyboard-issue-tabindex = Уникайте використання значення атрибуту “tabindex” більше нуля.
+accessibility-infobar-keyboard-issue-action = Інтерактивні елементи повинні мати можливість активуватися клавіатурою.
+accessibility-infobar-keyboard-issue-focusable = Інтерактивні елементи повинні бути фокусованими.
+accessibility-infobar-keyboard-issue-focus-visible = У фокусованому елементі може бути відсутній styling фокусу.
+accessibility-infobar-keyboard-issue-mouse-only = Елементи, які можна натиснути, повинні бути фокусовані і мати інтерактивну семантику.
