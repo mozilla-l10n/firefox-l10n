@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Lis impostazions de pagjine a àn blocât la aplicazion di un stîl in linie ({ $effectiveDirective }) parcè che al viole cheste diretive: “{ $directive }”. Considere di doprâ un hash ('sha256-{ $hash }', al domande la utilizazion di 'unsafe-hashes' fai atribûts di stîl) o un “nonce”.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Politiche Report-Only) Lis impostazions de pagjine a blocaressin la aplicazion di un stîl in linie ({ $effectiveDirective }) parcè che al viole cheste diretive: “{ $directive }”. Considere di doprâ un hash (“sha256-{ $hash }”, al domande la utilizazion di un “unsafe-hashes” pai atribûts di stîl) o un “nonce”.
+csp-inline-script-violation = Content-Security-Policy: Lis impostazions de pagjine a àn blocât la esecuzion di un script in linea ({ $effectiveDirective }) parcè che al viole cheste diretive: “{ $directive }”. Considere di doprâ un hash (“sha256-{ $hash }”) o un “nonce”.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Politiche Report-Only) Lis impostazions de pagjine a blocaressin la esecuzion di un script in linie ({ $effectiveDirective }) parcè che al viole cheste diretive: “{ $directive }”. Considere di doprâ un hash ('sha256-{ $hash }') o un “nonce”.
+csp-event-handler-violation = Content-Security-Policy: Lis impostazions de pagjine a àn blocât la esecuzion di un gjestôr di events ({ $effectiveDirective }) parcè che al viole cheste diretive: “{ $directive }”. Considere di doprâ un hash ('sha256-{ $hash }') adun cun 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Politiche Report-Only) Lis impostazions de pagjine a blocaressin la esecuzion di un gjestôr di events ({ $effectiveDirective }) parcè che al viole cheste diretive: “{ $directive }”. Considere di doprâ un hash ('sha256-{ $hash }') adun cun 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: L'URI dal rapuart ({ $uri }) 
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Chest sît ({ $origin }) al à une politiche Report-Only cence une diretive report-uri ni une diretive report-to. CSP nol blocarà e nol podarà segnalâ violazions di cheste politiche.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Si ignore la diretive “report-to“ pal grup “{ $group }” cun gjeton “{ $character }” no valit.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -91,9 +101,14 @@ csp-unsupported-directive = Content-Security-Policy: La diretive ‘{ $directive
 csp-duplicate-directive = Content-Security-Policy: Rilevade diretivis { $directive } duplicadis.  Dome la prime istance e vignarà considerade.
 csp-ignoring-directive-without-values = Content-Security-Policy: Si ignore ‘{ $directive }’ viodût che nol conten nissun parametri.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Si ignore srcs pe diretive ‘{ $directive }’
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = Content-Security-Policy: Si ignore la sorzint ‘{ $directive }’ (operazion no supuartade cuant che e ven disponude a mieç di meta-element).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorâts ‘unsafe-eval’ o ‘wasm-unsafe-eval’ in “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: La peraule clâf ‘strict-dynamic’ in “{ $directive }” cence nonce o hash valits e podarès blocâ il cjariament di ducj i scripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Al ven ignorât ‘{ $directive }’ parcè che l'inzornament de visualizazion pai contignûts miscliçâts al rint sorpassât block-all-mixed-content.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Diretive “{ $directive }” ignorade stant che il gjeton al conten caratars che no son valits “{ $token }”
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Si ignore ‘{ $ignored }’ par vie de diretive ‘{ $directive }’.
