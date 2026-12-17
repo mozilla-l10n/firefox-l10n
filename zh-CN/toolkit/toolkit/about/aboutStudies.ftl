@@ -1,0 +1,14 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+about-studies-learn-more = 详细了解
+# Title above a list of active studies
+about-studies-list-active-title = 正在进行的研究
+# Title above a list of completed studies
+about-studies-list-completed-title = 已完成的研究
+# Displayed for an active study
+about-studies-study-status-active = 进行中
+# Displayed for a study that is already complete
+about-studies-study-status-complete = 已完成
+about-studies-study-remove-button-label = 移除
