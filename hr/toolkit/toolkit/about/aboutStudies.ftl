@@ -3,6 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 about-studies-status-disabled = Ovo je popis studija u kojima ste sudjelovali. Nove studije se neće pokretati.
+about-studies-learn-more = Saznaj više
+about-studies-list-no-studies = Niste sudjelovali u niti jednoj studiji.
 # Title above a list of active studies
 about-studies-list-active-title = Aktivne studije
 # Title above a list of completed studies
