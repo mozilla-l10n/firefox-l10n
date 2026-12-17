@@ -1927,6 +1927,8 @@ newtab-seasonal-wallpaper-callout-summer-header = Новыя шпалеры пр
 # calendar year. Translate the meaning, not the words, and keep summer and the
 # new year equally important.
 newtab-seasonal-wallpaper-callout-summer-message = Выберыце свой настрой, каб пагрэцца на сонцы ці сустрэць новы год.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Азнаёміцца з шпалерамі
 
 ## Strings for the Clock widget
 
