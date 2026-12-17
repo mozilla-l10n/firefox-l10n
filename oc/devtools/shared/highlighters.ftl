@@ -52,3 +52,41 @@ simple-highlighters-settings-button = Dobrir los paramètres
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copiat
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Contrast (tèxt grand) :
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Utilizar l’atribut « alt » per etiquetar los elements « area » qu’an l’atribut « href ».
+accessibility-infobar-text-label-issue-dialog = Los dialòges devon èsser etiquetats.
+accessibility-infobar-text-label-issue-document-title = Los documents devon aver un títol.
+accessibility-infobar-text-label-issue-embed = Los elements embarcats devon èsser etiquetats.
+accessibility-infobar-text-label-issue-figure = Las illustracions amb legendas facultativas devon èsser etiquetadas.
+accessibility-infobar-text-label-issue-fieldset = Los elements « fieldset » devon èsser etiquetats.
+accessibility-infobar-text-label-issue-fieldset-legend = Utilizatz un element « legend » per etiquetar un element « fieldset ».
+accessibility-infobar-text-label-issue-form = Los elements de formulari devon èsser etiquetats.
+accessibility-infobar-text-label-issue-form-visible = Los elements de formulari devon aver una etiqueta de tèxt visibla.
+accessibility-infobar-text-label-issue-frame = Los elements « frame » devon èsser etiquetats.
+accessibility-infobar-text-label-issue-glyph = Utilizatz l’atribut « alt » per etiquetar los elements « mglyph ».
+accessibility-infobar-text-label-issue-heading = Los títols devon èsser etiquetats.
+accessibility-infobar-text-label-issue-heading-content = Los títols devon aver un contengut tèxt visible.
+accessibility-infobar-text-label-issue-iframe = Utilizatz l’atribut « title » per descriure lo contengut d’una « iframe ».
+accessibility-infobar-text-label-issue-image = Lo contengut amb d’imatges deu èsser etiquetat.
+accessibility-infobar-text-label-issue-interactive = Los elements interactius devon èsser etiquetats.
+accessibility-infobar-text-label-issue-optgroup-label = Utilizatz un atribut « label » per etiquetar un element « optgroup ».
+accessibility-infobar-text-label-issue-toolbar = Las barras d’aisinas devon èsser etiquetadas quand n’i a mai d’una.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Los elements que pòdon aver lo fòcus devon téner una semantica interactiva.
+accessibility-infobar-keyboard-issue-tabindex = Evitatz d’utilizar per l’atribut « tabindex » superior a zèro.
+accessibility-infobar-keyboard-issue-action = Los elements interactius devon poder s’activar en utilizant un clavièr.
+accessibility-infobar-keyboard-issue-focusable = Los elements interactius devon èsser poder obténer lo fòcus.
+accessibility-infobar-keyboard-issue-focus-visible = Un element que pòt obténer lo fòcus sembla aver pas cap d’estil associat.
+accessibility-infobar-keyboard-issue-mouse-only = Los elements clicables devon poder obténer lo fòcus e téner una semantica interactiva.
