@@ -32,6 +32,8 @@ accessibility-pick-button-tooltip = Izvēlieties piekļūstamības objektu lapā
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Loma
+accessibility-tree-header-name = Nosaukums
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
