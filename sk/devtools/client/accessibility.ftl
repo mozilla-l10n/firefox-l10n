@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo zjednodušenia ovládania
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Inšpektor zjednodušenia ovládania vám umožní pozrieť si strom pre zjednodušenie ovládania danej stránky, ktorý je používaný čítačkami obrazovky a ďalšími asistenčnými technológiami. <a>Ďalšie informácie</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dokumentácia…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Strom pre zjednodušenie ovládania
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Vytlačiť do JSONu
@@ -75,6 +79,8 @@ accessibility-badges-label = Kontrola zjednodušeného ovládania
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Postavenie
+accessibility-tree-header-name = Názov
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,10 @@ accessibility-badge-text-label = textový štítok
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kontroly
+accessibility-sidebar-properties-header = Vlastnosti
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Žiadne kontroly tohto uzla.
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Informácie o zjednodušení ovládania nie sú dostupné
 # Tooltip of the button displayed next to accessible objects in the relations
@@ -103,11 +113,20 @@ accessibility-select-in-inspector-tooltip = Kliknutím zvolíte uzol v prieskumn
 
 ## Color and contrast check
 
+accessibility-contrast-header = Farba a kontrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Nie je možné vypočítať
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = veľký text
+    .title = Text má buď 14 bodov a je tučný alebo väčší alebo má 18 alebo viac bodov.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Spĺňa štandardy WCAG AA pre text. <a>Ďalšie informácie</a>
+accessibility-contrast-annotation-aaa = Spĺňa štandardy WCAG AAA pre text. <a>Ďalšie informácie</a>
 accessibility-contrast-annotation-fail = Nespĺňa normy WCAG pre prístupný text. <a>Ďalšie informácie</a>
 
 ## Text labels and keyboard checks

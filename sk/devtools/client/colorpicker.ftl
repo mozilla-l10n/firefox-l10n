@@ -17,6 +17,13 @@ colorpicker-tooltip-contrast-label = Kontrast:
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = Kontrast { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = veľký text
+    .title = Text má buď 14 bodov a je tučný alebo väčší alebo má 18 alebo viac bodov.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Nie je možné vypočítať
+    .title = Vyberte farbu, ktorá nie je priesvitná.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Ďalšie informácie
 
@@ -25,4 +32,6 @@ colorpicker-tooltip-contrast-learn-more = Ďalšie informácie
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Spĺňa štandardy WCAG AA pre text. Vypočítané oproti pozadiu: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Spĺňa štandardy WCAG AAA pre text. Vypočítané oproti pozadiu: { $backgroundColor }
 colorpicker-tooltip-contrast-fail = Nespĺňa normy WCAG pre prístupný text. Vypočítané oproti pozadiu: { $backgroundColor }
