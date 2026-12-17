@@ -72,6 +72,10 @@ accessibility-infobar-contrast-error = Kan inte beräkna
 
 accessibility-infobar-text-label-issue-area = Använd attributet "alt" för att namnge elementet "area" som har attributet "href".
 accessibility-infobar-text-label-issue-dialog = Dialoger ska namnges.
+accessibility-infobar-text-label-issue-document-title = Dokument måste ha en titel.
+accessibility-infobar-text-label-issue-embed = Inbäddat innehåll måste namnges.
+accessibility-infobar-text-label-issue-figure = Siffror med valfria bildtexter ska märkas med namn.
+accessibility-infobar-text-label-issue-fieldset = Elementen "fieldset" måste märkas med namn.
 accessibility-infobar-text-label-issue-fieldset-legend = Använd elementet "legend" för att märka ett "fieldset".
 accessibility-infobar-text-label-issue-form = Element Form måste namnges.
 accessibility-infobar-text-label-issue-form-visible = Element Form bör ha en synlig textetikett.
