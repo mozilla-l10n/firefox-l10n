@@ -35,3 +35,9 @@ primary-password-prompt-message = Inserire la password principale.
 password-manager-no-username-placeholder = Nessun nome utente
 password-manager-confirm-password-change = Conferma cambio password
 password-manager-select-username = Selezionare le credenziali di accesso da aggiornare:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })
