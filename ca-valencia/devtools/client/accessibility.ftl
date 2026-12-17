@@ -8,15 +8,30 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logotip d'accessibilitat
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = L'inspector d'accessibilitat permet examinar l'arbre d'accessibilitat de la pàgina actual, que utilitzen els lectors de pantalla i altres tecnologies d'assistència. <a>Més informació</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = El servei d'accessibilitat no es pot activar. S'ha desactivat mitjançant les preferències de privadesa dels serveis d'accessibilitat.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Trieu un objecte accessible de la pàgina
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Comprova si hi ha problemes:
 # Tooltip of the button used to open the menu with the preferences of the
 # Accessibility panel.
 accessibility-prefs-button-tooltip = Configura les preferències
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentació…
+    .title = Més informació
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simula:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -47,6 +62,11 @@ accessibility-simulation-documentation = Documentació…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Arbre d'accessibilitat
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Imprimeix en JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Comprovacions d'accessibilitat
@@ -54,6 +74,8 @@ accessibility-badges-label = Comprovacions d'accessibilitat
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rol
+accessibility-tree-header-name = Nom
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -63,9 +85,19 @@ accessibility-badges-label = Comprovacions d'accessibilitat
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Comprovacions
+accessibility-sidebar-properties-header = Propietats
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = No hi ha cap comprovació per a este node.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = No hi ha informació d'accessibilitat
 
 ## Color and contrast check
 
+accessibility-contrast-header = Color i contrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = No es pot calcular
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
