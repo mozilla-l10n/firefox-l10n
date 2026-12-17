@@ -63,6 +63,24 @@ accessibility-infobar-text-label-issue-document-title = Փաստաթղթերը �
 accessibility-infobar-text-label-issue-embed = Ներկառուցուած բովանդակութիւնը պիտի պիտակաւորուի։
 accessibility-infobar-text-label-issue-figure = Ընտրովի վերնագրերով գծագրերը պէտք է պիտակաւորել։
 accessibility-infobar-text-label-issue-fieldset = “fieldset” բաղադրիչները պէտք է պիտակաւորել։
+accessibility-infobar-text-label-issue-fieldset-legend = Աւգտագործէք «legend» բաղադրիչը «fildset»-ը նշելու համար։
+accessibility-infobar-text-label-issue-form = Ձեւի բաղադրիչները պէտք է նշուած լինեն։
+accessibility-infobar-text-label-issue-form-visible = Ձեւի բաղադրիչները պէտք է ունենան տեսանելի գրոյթային պիտակ։
+accessibility-infobar-text-label-issue-frame = «frame» բաղադրիչները պէտք է պիտակաւորուեն։
+accessibility-infobar-text-label-issue-glyph = Աւգտագործէք «alt» յատկանիշը «mglyph» բաղադրիչները նշելու համար։
+accessibility-infobar-text-label-issue-heading = Գլխագրերը պիտի պիտակաւորուեն։
+accessibility-infobar-text-label-issue-heading-content = Գլխագրերը պիտի ունենան տեսանելի գրոյթային բովանդակութիւն։
+accessibility-infobar-text-label-issue-iframe = Աւգտագործէք «title» յատկանիշը «iframe» բովանդակութիւնը նկարագրելու համար։
+accessibility-infobar-text-label-issue-image = Նկարների բովանդակութիւնը պիտի պիտակաւորուի։
+accessibility-infobar-text-label-issue-interactive = Փոխգործուն բաղադրիչները պէտք է պիտակաւորուեն։
+accessibility-infobar-text-label-issue-optgroup-label = Աւգտագործել «label» յատկանիշը «optgroup» նշելու համար։
+accessibility-infobar-text-label-issue-toolbar = Գործիքագաւտիները պիտի նշուեն, երբ կայ աւելի քան մեկ գործիքագաւտի։
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Կենտրոնացուած բաղադրիչները պէտք է ունենան փոխգործուն իմաստաբանութիւն:
+accessibility-infobar-keyboard-issue-tabindex = Խուսափեք զրոյից մեծ «tabindex» յատկանիշի աւգտագործումից:
+accessibility-infobar-keyboard-issue-action = Փոխգործուն բաղադրիչները պիտի աշխատեցուեն ստեղնաշարի միջոցով:
+accessibility-infobar-keyboard-issue-focusable = Փոխգործուն բաղադրիչները պէտք է կենտրոնացուող լինեն։
+accessibility-infobar-keyboard-issue-focus-visible = Կիզակէտային տարրը հնարաւոր է չունենայ ոճային կիզակէտ։
+accessibility-infobar-keyboard-issue-mouse-only = Հպելի բաղադրիչները պէտք է կիզակիտելի լինեն եւ ունենան փոխգործուն իմաստաբանութիւն:
