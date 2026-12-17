@@ -15,6 +15,19 @@ browser-main-private-window-title =
         [macos] { -brand-full-name } — Merdeiñ prevez
        *[other] { -brand-full-name } Merdeiñ prevez
     }
+# macOS-only item that opens the system share picker, used when a single link
+# is shared. "AirDrop" and "Messages" are names of macOS apps, so they should
+# match the macOS translation of those names where possible.
+menu-share-mac-picker-single =
+    .label = AirDrop, kemennadennoù hag all…
+    .accesskey = k
+# macOS-only item that opens the system share picker, used when more than one
+# link is shared. AirDrop is not mentioned here because it can only share a
+# single URL. "Messages" and "Mail" are names of macOS apps, so they should
+# match the macOS translation of those names where possible.
+menu-share-mac-picker-multiple =
+    .label = Kemennadennoù, posteloù hag all…
+    .accesskey = K
 urlbar-identity-button =
     .aria-label = Gwelout titouroù al lec'hienn
 
@@ -575,6 +588,16 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Paeroniet
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -638,10 +661,17 @@ urlbar-result-action-open-saved-tabgroup = Digeriñ { $group }
 urlbar-view-context-menu-open-in-tab =
     .label = Digeriñ e-barzh un ivinell nevez
     .accesskey = D
+urlbar-view-context-menu-open-in-container-tab =
+    .label = Digeriñ en un ivinell endalc’her
+    .accesskey = D
 urlbar-view-context-menu-open-in-tab2 = Digeriñ e-barzh un ivinell nevez
+    .accesskey = D
+urlbar-view-context-menu-open-in-container-tab2 = Digeriñ en un ivinell endalc’her
     .accesskey = D
 urlbar-view-context-menu-search-in-tab = Klask e-barzh un ivinell nevez
     .accesskey = K
+urlbar-view-context-menu-search-in-container-tab = Klask en un ivinell endalc’her
+    .accesskey = i
 
 ## Labels shown above groups of urlbar results
 
