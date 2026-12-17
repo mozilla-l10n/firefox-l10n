@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Параметры страницы заблокировали применение встроенного стиля ({ $effectiveDirective }), так как он нарушает следующую директиву: «{ $directive }». Рассмотрите возможность использования хеша ('sha256-{ $hash }', требует 'unsafe-hashes' для атрибутов стиля) или одноразового номера.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Политика Report-Only) Параметры страницы блокируют применение встроенного стиля ({ $effectiveDirective }), поскольку он нарушает следующую директиву: «{ $directive }». Рассмотрите возможность использования хеша ('sha256-{ $hash }', требует 'unsafe-hashes' для атрибутов стиля) или одноразового номера.
+csp-inline-script-violation = Content-Security-Policy: Параметры страницы заблокировали выполнение inline-скрипта ({ $effectiveDirective }), поскольку он нарушает следующую директиву: «{ $directive }». Попробуйте использовать хеш ('sha256-{ $hash }') или одноразовый номер.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Политика Report-Only) Настройки страницы блокируют выполнение inline-скрипта ({ $effectiveDirective }), поскольку он нарушает следующую директиву: «{ $directive }». Попробуйте использовать хеш ('sha256-{ $hash }') или одноразовый номер.
+csp-event-handler-violation = Content-Security-Policy: Параметры страницы заблокировали выполнение обработчика события ({ $effectiveDirective }), поскольку он нарушает следующую директиву: «{ $directive }». Попробуйте использовать хеш ('sha256-{ $hash }') вместе с 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Политика Report-Only) Параметры страницы блокируют выполнение обработчика события ({ $effectiveDirective }), поскольку он нарушает следующую директиву: «{ $directive }». Попробуйте использовать хеш ('sha256-{ $hash }') вместе с 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -48,6 +54,10 @@ csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Пол�
 
 csp-style-violation = Content-Security-Policy: Параметры страницы заблокировали применение стиля ({ $effectiveDirective }) на { $source }, поскольку он нарушает следующую директиву: «{ $directive }»
 csp-report-only-style-violation = Content-Security-Policy: (Политика Report-Only) Параметры страницы блокируют применение стиля ({ $effectiveDirective }) на { $source }, поскольку он нарушает следующую директиву: «{ $directive }»
+csp-script-violation = Content-Security-Policy: Параметры страницы заблокировали выполнение скрипта ({ $effectiveDirective }) на { $source }, поскольку он нарушает следующую директиву: «{ $directive }»
+csp-report-only-script-violation = Content-Security-Policy: (Политика Report-Only) Настройки страницы будут блокировать скрипт ({ $effectiveDirective }) на { $source } от выполнения, поскольку он нарушает следующую директиву: «{ $directive }»
+csp-worker-violation = Content-Security-Policy: Параметры страницы заблокировали выполнение скрипта обработчика ({ $effectiveDirective }) на { $source }, поскольку он нарушает следующую директиву: «{ $directive }»
+csp-report-only-worker-violation = Content-Security-Policy: (Политика Report-Only) Настройки страницы блокируют выполнение скрипта обработчика ({ $effectiveDirective }) на { $source }, поскольку он нарушает следующую директиву: «{ $directive }»
 csp-generic-violation = Content-Security-Policy: Параметры страницы заблокировали загрузку ресурса ({ $effectiveDirective }) на { $source }, поскольку это нарушает следующую директиву: «{ $directive }»
 csp-report-only-generic-violation = Content-Security-Policy: (Политика Report-Only) Параметры страницы будут блокировать загрузку ресурса ({ $effectiveDirective }) на { $source }, поскольку это нарушает следующую директиву: «{ $directive }»
 
@@ -66,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI отчёта ({ $uri }) �
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Этот сайт ({ $origin }) имеет политику Report-Only без директив report-uri или report-to. CSP не будет блокировать и не может сообщать о нарушениях этой политики.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Игнорирую группу директив report-to «{ $group }» с некорректным токеном «{ $character }».
 
 ## Requests upgraded or blocked by a policy.
 
@@ -87,9 +101,14 @@ csp-unsupported-directive = Content-Security-Policy: Директива «{ $dir
 csp-duplicate-directive = Content-Security-Policy: Обнаружены дублирующиеся директивы { $directive }.  Все директивы кроме первой будут проигнорированы.
 csp-ignoring-directive-without-values = Content-Security-Policy: Игнорирую «{ $directive }», так как он не содержит каких-либо параметров.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Игнорируем srcs для директивы «{ $directive }»
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = Content-Security-Policy: Игнорирую источник «{ $directive }» (Не поддерживается при доставке через элемент meta).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Игнорирую «unsafe-eval» или «wasm-unsafe-eval» внутри «{ $directive }».
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ключевое слово «strict-dynamic» внутри «{ $directive }» без действительного nonce или hash может блокировать загрузку всех скриптов
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Игнорирую «{ $directive }», так как обновление отображения смешанного содержимого делает блокирование всего смешанного содержимого устаревшим.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Игнорирую директиву «{ $directive }», так как токен содержит недопустимые символы «{ $token }»
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Игнорирую «{ $ignored }» из-за директивы «{ $directive }».
@@ -135,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Получен �
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Игнорирую директиву песочницы при её доставке в политике Только-Отчёт «{ $policy }»
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Политика защиты содержимого только для отчёта «{ $policy }» была доставлена через элемент <meta>, что не разрешено. Политика была проигнорирована.
