@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Зерттеулер
 about-studies-status-enabled = Бұл не? { -brand-short-name } кейде зерттеулерді орнатып, орындай алады.
 about-studies-status-disabled = Бұл - сіз қатысқан зерттеулер тізімі. Жаңа зерттеулер орындалмайды.
 about-studies-learn-more = Көбірек білу
