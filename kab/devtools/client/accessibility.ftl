@@ -8,6 +8,9 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Amaswaḍ n unekcum ittak tagnit i usenqed n useklu n unekcum ɣer usebter amiran, iseqdac ameɣri n ugdil akked titiknulujiyen-nniḍen n tallelt. <a>Issin ugar</a>
 
 ## Toolbar of the Accessibility panel
 
@@ -63,6 +66,9 @@ accessibility-contrast-large-text = aḍris ahrawan
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Imṣada akked WCAG s uswir AA i tnekcumt n yiḍirsen. <a>Issin ugar</a>
+accessibility-contrast-annotation-aaa = Imṣada akked WCAG s uswir AAA i tnekcumt n yiḍirsen. <a>Issin ugar</a>
+accessibility-contrast-annotation-fail = Ur imṣada ara akked WCAG i tnekcumt n yiḍirsen. <a>Issin ugar</a>
 
 ## Text labels and keyboard checks
 
