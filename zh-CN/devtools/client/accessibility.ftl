@@ -32,6 +32,9 @@ accessibility-prefs-documentation =
     .title = 详细了解
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = 模拟：
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = 显示 Tab 键顺序
+    .title = 显示元素的 Tab 键顺序和编号
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
