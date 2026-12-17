@@ -76,6 +76,9 @@ csp-report-only-without-reporting = Content-Security-Policy: Iste sito ({ $origi
 #   $url (String) - URL of the upgraded request.
 #   $scheme (String) - The upgraded scheme (e.g. “https”).
 csp-upgrade-insecure-request = Content-Security-Policy: Actualisation del requesta non secur ‘{ $url }’ pro usar ‘{ $scheme }’
+# Variables:
+#   $url (String) - URL of the blocked request.
+csp-block-all-mixed-content = Content-Security-Policy: Le requesta non secur ‘{ $url }’ ha essite blocate.
 
 ## Directives ignored or invalid in a policy.
 ##
@@ -85,6 +88,7 @@ csp-upgrade-insecure-request = Content-Security-Policy: Actualisation del reques
 csp-unknown-directive = Content-Security-Policy: Impossibile processar le directiva incognite ‘{ $directive }’
 csp-unsupported-directive = Content-Security-Policy: Directiva ‘{ $directive }’ non supportate. Le directiva e le valores essera ignorate.
 csp-duplicate-directive = Content-Security-Policy: Directivas duplicate { $directive } revelate.  Tote le instantias, salvo le prime, sera ignorate.
+csp-ignoring-directive-without-values = Content-Security-Policy: On ignora ‘{ $directive }’ perque illo non contine ulle parametros.
 csp-ignoring-sources-for-directive = Content-Security-Policy: srcs ignorate per le directiva ‘{ $directive }’
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: On ignora ‘{ $directive }’ (Non supportate quando transmittite per un meta-elemento).
