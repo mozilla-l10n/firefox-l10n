@@ -782,6 +782,10 @@ smartwindow-tasks-history-error-timeout = La página tardó demasiado en respond
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } alcanzó su límite de pedidos por ahora. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } alcanzó su límite de capacidad. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } está procesando demasiadas solicitudes en este momento. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } bloqueó temporalmente los pedidos provenientes de esta conexión. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } bloqueó este pedido por razones de seguridad. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } no pudo procesar este pedido. Esta tarea volverá a intentarlo  en el próximo horario programado.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } alcanzó su límite de uso. Esta tarea volverá a intentarlo en el próximo horario programado.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
