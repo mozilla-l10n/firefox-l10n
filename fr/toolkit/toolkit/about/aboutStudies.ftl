@@ -8,7 +8,7 @@ about-studies-status-disabled = Voici une liste des études auxquelles vous avez
 about-studies-learn-more = En savoir plus
 about-studies-update-preferences-button-label =
     { PLATFORM() ->
-        [windows] Mettre à jour les paramètres
+        [windows] Modifier les paramètres
        *[other] Modifier les préférences
     }
 about-studies-list-no-studies = Vous n’avez participé à aucune étude.
