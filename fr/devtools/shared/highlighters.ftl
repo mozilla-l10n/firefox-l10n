@@ -90,3 +90,9 @@ accessibility-infobar-text-label-issue-toolbar = Les barres d’outils doivent �
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Les éléments pouvant obtenir le focus doivent disposer d’une sémantique interactive.
+accessibility-infobar-keyboard-issue-tabindex = Évitez d’utiliser une valeur d’attribut « tabindex » supérieure à zéro.
+accessibility-infobar-keyboard-issue-action = Les éléments interactifs doivent pouvoir être activés à l’aide d’un clavier.
+accessibility-infobar-keyboard-issue-focusable = Les éléments interactifs doivent être pouvoir obtenir le focus.
+accessibility-infobar-keyboard-issue-focus-visible = Un élément pouvant obtenir le focus ne semble pas avoir de style associé.
+accessibility-infobar-keyboard-issue-mouse-only = Les éléments cliquables doivent pouvoir obtenir le focus et avoir une sémantique interactive.
