@@ -8,9 +8,30 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Inšpektor zjednodušenia ovládania vám umožní pozrieť si strom pre zjednodušenie ovládania danej stránky, ktorý je používaný čítačkami obrazovky a ďalšími asistenčnými technológiami. <a>Ďalšie informácie</a>
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Kontrolovať problémy:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Spravovať nastavenia
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Prejsť na vybraný uzol
+    .title = Automaticky prejsť na vybraný uzol
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentácia…
+    .title = Ďalšie informácie
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulovať:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Zobraziť poradie pre ovládanie tabulátorom
     .title = Zobrazí poradie prvkov pre ovládanie tabulátorom a ich index
@@ -19,14 +40,32 @@ accessibility-display-tabbing-order = Zobraziť poradie pre ovládanie tabuláto
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Nič
+accessibility-filter-all = Všetky problémy
+accessibility-filter-contrast = Kontrast
+accessibility-filter-keyboard = Klávesnica
+accessibility-filter-text-label = Textové štítky
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopia (bez červenej)
+accessibility-simulation-deuteranopia = Deuteranopia (bez zelenej)
+accessibility-simulation-tritanopia = Tritanopia (bez modrej)
+accessibility-simulation-contrast-loss = Strata kontrastu
 accessibility-simulation-achromatopsia = Achromatopsia (bez farieb)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentácia…
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Vytlačiť do JSONu
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Kontrola zjednodušeného ovládania
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -37,9 +76,17 @@ accessibility-simulation-achromatopsia = Achromatopsia (bez farieb)
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = kontrast
+    .aria-label = upozornenie na kontrast
+    .title = Nespĺňa štandardy WCAG pre text.
+accessibility-badge-keyboard = klávesnica
+    .title = Nespĺňa štandardy WCAG pre prístupnosť klávesnicou.
+accessibility-badge-text-label = textový štítok
+    .title = Nespĺňa štandardy WCAG pre alternatívny text.
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Kontroly
 
 ## Color and contrast check
 
@@ -48,6 +95,7 @@ accessibility-simulation-achromatopsia = Achromatopsia (bez farieb)
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-fail = Nespĺňa normy WCAG pre prístupný text. <a>Ďalšie informácie</a>
 
 ## Text labels and keyboard checks
 
