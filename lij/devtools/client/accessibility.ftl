@@ -39,9 +39,13 @@ accessibility-tree-print-to-json = Mostra comme JSON
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Contròlli
 
 ## Color and contrast check
 
+accessibility-contrast-header = Coî e contrasto
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Imposcibile calcolâ
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
