@@ -5,6 +5,113 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = 輔助功能檢測器可讓您檢測目前頁面當中，螢幕閱讀器與其他輔助技術會用到的輔助功能樹。<a>了解更多</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = 已在輔助功能服務隱私設定中強制關閉，無法開啟。
+
+## Toolbar of the Accessibility panel
+
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = 挑選頁面中的輔助功能物件
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = 檢查問題:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = 管理偏好設定
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = 將畫面捲動至此節點
+    .title = 自動將畫面捲動到選擇的節點
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = 文件…
+    .title = 了解更多
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = 模擬:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = 顯示 Tab 鍵跳轉順序
+    .title = 顯示元素的 Tab 鍵跳轉順序與編號。
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = 無
+accessibility-filter-all = 所有問題
+accessibility-filter-contrast = 對比
+accessibility-filter-keyboard = 鍵盤
+accessibility-filter-text-label = 文字標籤
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = 紅色色盲
+accessibility-simulation-deuteranopia = 綠色色盲
+accessibility-simulation-tritanopia = 藍色色盲
+accessibility-simulation-contrast-loss = 對比損失
+accessibility-simulation-achromatopsia = 完全色盲
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = 文件…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = 列印為 JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = 輔助功能檢查
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = 對比
+    .aria-label = 對比警告
+    .title = 不符合 WCAG 標準的無障礙輔助文字。
+accessibility-badge-keyboard = 鍵盤
+    .title = 不符合 WCAG 的鍵盤無障礙輔助標準。
+accessibility-badge-text-label = 文字標籤
+    .title = 不符合 WCAG 標準的替代文字。
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = 檢查
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = 無法提供輔助功能資訊
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = 點擊選擇輔助功能樹當中的節點
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = 點擊以在檢測器中選擇節點
+
+## Color and contrast check
+
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-fail = 不符合 WCAG 標準的無障礙輔助文字。<a>了解更多</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = 了解更多
 accessibility-text-label-header = 文字標籤與名稱
 accessibility-keyboard-header = 鍵盤

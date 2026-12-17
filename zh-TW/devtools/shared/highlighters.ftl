@@ -56,3 +56,44 @@ simple-highlighters-settings-button = 開啟選項
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = 已複製
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = 對比:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = 對比（放大文字）:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = 無法計算
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = 使用「alt」屬性來標示含有「href」屬性的「area」元素。
+accessibility-infobar-text-label-issue-dialog = 對話框中應該加入標籤。
+accessibility-infobar-text-label-issue-document-title = 文件必須有標題。
+accessibility-infobar-text-label-issue-embed = 嵌入內容必須加入標籤。
+accessibility-infobar-text-label-issue-figure = 含有標題的圖表項目應該加入標籤。
+accessibility-infobar-text-label-issue-fieldset = 「fieldset」元素必須加入標籤。
+accessibility-infobar-text-label-issue-fieldset-legend = 使用「legend」元素來為「fieldset」加上標籤。
+accessibility-infobar-text-label-issue-form = 表單元素必須加入標籤。
+accessibility-infobar-text-label-issue-form-visible = 表單元素應該含有可見的文字標籤。
+accessibility-infobar-text-label-issue-frame = 「frame」元素必須加入標籤。
+accessibility-infobar-text-label-issue-glyph = 使用「alt」屬性來為「mglyph」元素加入標籤。
+accessibility-infobar-text-label-issue-heading = 標題必須含有標籤。
+accessibility-infobar-text-label-issue-heading-content = 標題應該有可見的文字內容。
+accessibility-infobar-text-label-issue-iframe = 使用「title」屬性來說明「iframe」當中的內容。
+accessibility-infobar-text-label-issue-image = 包含圖片的內容必須加入標籤。
+accessibility-infobar-text-label-issue-interactive = 互動式元素必須加入標籤。
+accessibility-infobar-text-label-issue-optgroup-label = 使用「label」屬性來為「optgroup」加上標籤。
+accessibility-infobar-text-label-issue-toolbar = 有超過一個工具列時，必須為所有工具列加入標籤。
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = 可聚焦的元素，應有互動語意。
+accessibility-infobar-keyboard-issue-tabindex = 避免使用大於 0 的「tabindex」屬性。
+accessibility-infobar-keyboard-issue-action = 互動式元素必須可用鍵盤作動。
+accessibility-infobar-keyboard-issue-focusable = 互動式元素必須可聚焦。
+accessibility-infobar-keyboard-issue-focus-visible = 可聚焦元素可能缺少聚焦樣式。
+accessibility-infobar-keyboard-issue-mouse-only = 可點擊的元素需可聚焦，且應有互動語意。
