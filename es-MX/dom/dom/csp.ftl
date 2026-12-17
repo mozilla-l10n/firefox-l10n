@@ -129,3 +129,6 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Se ha rec
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: Se ha recibido un token no válido para la directiva ‘trusted-types‘: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorando directiva de sandbox al enviar en una política de solo reporte ‘{ $policy }’
