@@ -84,6 +84,8 @@ csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: ᱢᱩᱞᱟ
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
 csp-ignoring-duplicate-source = Content-Security-Policy: ᱰᱤᱯᱞᱤᱠᱮᱴ ᱥᱨᱚᱛ { $source } ᱮᱨᱮᱲ ᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ
+csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: “{ $source }” ᱵᱷᱤᱛᱨᱤ { $directive }: nonce-source ᱥᱮ hash-source ᱵᱟᱛᱟᱣᱟᱜ ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ
+csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: “{ $source }” ᱵᱷᱤᱛᱨᱤ { $directive }: ‘strict-dynamic’ ᱵᱟᱛᱟᱣᱟᱜ ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ
 csp-ignoring-strict-dynamic = Content-Security-Policy: ᱥᱨᱚᱛ “{ $source }” ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ (ᱠᱷᱟᱹᱥᱤ script-src ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱥᱚᱦᱚᱫ ᱢᱮᱱᱟᱜᱼᱟ) ᱾
 csp-unrecognized-source = Content-Security-Policy: ᱵᱟᱝ ᱪᱤᱱᱦᱟᱹᱣᱟᱜ ᱥᱨᱚᱛ { $source } ᱵᱮᱭᱟᱱ ᱞᱟᱹᱜᱤᱫ ᱰᱤᱜᱟᱹᱣᱮᱱᱟ
 
