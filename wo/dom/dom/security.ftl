@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Njumte karange: ëmb gi nekk ci { $source } mënul yeb rootaan yi walla jokkoo ci { $target }.
+security-check-same-origin-error = Njumte karange: ëmb gi nekk ci { $source } mënul yeb rootaan yi walla jokkoo ci { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
