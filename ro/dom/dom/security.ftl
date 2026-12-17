@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Eroare de securitate: Conținutul de la { $source } nu poate încărca sau face referințe la { $target }.
 security-check-same-origin-error = Eroare de securitate: Conținutul de la { $source } nu poate încărca date de la { $target }.
+security-external-data-error = Eroare de securitate: Conținutul de la { $source } a încercat să încarce { $target }, însă nu poate încărca date externe atunci când este folosit ca o imagine.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
