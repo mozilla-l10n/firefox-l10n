@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = 調査
 about-studies-status-enabled = これは何？ { -brand-short-name } は時折、調査をインストールして実行することがあります。
 about-studies-status-disabled = 参加している調査の一覧です。新しい調査は実行してません。
 about-studies-learn-more = 詳細
