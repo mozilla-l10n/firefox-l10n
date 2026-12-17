@@ -56,3 +56,36 @@ simple-highlighters-settings-button = ᱥᱟᱡᱟᱣ ᱠᱚ ᱡᱷᱤᱜ ᱢᱮ
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = ᱱᱚᱠᱚᱞᱮᱱᱟ
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-document-title = ᱫᱚᱞᱤᱞ ᱨᱮ ᱢᱤᱫᱴᱟᱝ ᱧᱩᱛᱩᱢ ᱛᱟᱦᱮᱸᱱ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-embed = ᱵᱟᱹᱭᱥᱟᱹᱣ ᱠᱟᱱ ᱡᱤᱱᱤᱥ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-figure = ᱪᱤᱛᱟᱹᱨ ᱥᱟᱶ ᱚᱯᱥᱚᱱᱟᱞ ᱠᱚᱯᱥᱚᱱ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱠᱟᱜ ᱠᱟᱛᱷᱟ ᱾
+accessibility-infobar-text-label-issue-fieldset = “fieldset” ᱱᱚᱢᱩᱱᱟ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-fieldset-legend = ᱢᱤᱫᱴᱟᱝ “fieldset” ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱛᱮ ᱢᱤᱫᱴᱟᱝ “legend” ᱱᱚᱢᱩᱱᱟ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
+accessibility-infobar-text-label-issue-form = ᱯᱷᱚᱨᱢ ᱱᱚᱢᱩᱱᱟ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-form-visible = ᱯᱷᱚᱨᱢ ᱱᱚᱢᱩᱱᱟ ᱴᱷᱮᱱ ᱢᱤᱫᱴᱟᱝ ᱧᱮᱞᱚᱜ ᱪᱤᱱᱦᱟᱹ ᱛᱟᱦᱮᱸᱱ ᱢᱟᱸ ᱾
+accessibility-infobar-text-label-issue-frame = “frame” ᱱᱚᱢᱩᱱᱟᱠᱚ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-glyph = “mglyph” ᱱᱚᱢᱩᱱᱟ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱛᱮ “alt” ᱮᱴᱨᱤᱵᱭᱩᱴ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
+accessibility-infobar-text-label-issue-heading = ᱦᱮᱰᱤᱝ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-heading-content = ᱦᱮᱰᱤᱝ ᱴᱷᱮᱱ ᱫᱚ ᱧᱮᱞᱚᱜ ᱚᱞ ᱡᱤᱱᱤᱥ ᱛᱟᱦᱮᱸᱱ ᱢᱟᱸ ᱾
+accessibility-infobar-text-label-issue-iframe = “iframe” ᱡᱤᱱᱤᱥ ᱵᱟᱛᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱛᱮ “title” ᱮᱴᱨᱤᱵᱭᱩᱴ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
+accessibility-infobar-text-label-issue-image = ᱡᱤᱱᱤᱥ ᱥᱟᱶ ᱪᱤᱛᱟᱹᱨ ᱫᱚ ᱞᱮᱵᱮᱞ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-interactive = ᱤᱱᱴᱮᱨᱟᱠᱴᱤᱵᱷ ᱱᱚᱢᱩᱱᱟ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
+accessibility-infobar-text-label-issue-optgroup-label = ᱢᱤᱫᱴᱟᱝ “optgroup” ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱛᱮ “label” ᱮᱴᱨᱤᱵᱭᱩᱴ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱾
+accessibility-infobar-text-label-issue-toolbar = ᱦᱟᱹᱛᱤᱭᱟᱹᱨᱵᱟᱨ ᱫᱚ ᱩᱱ ᱡᱷᱚᱜ ᱪᱤᱱᱦᱟᱹ ᱠᱟᱛᱷᱟ ᱛᱤᱧ ᱡᱷᱚᱜ ᱢᱤᱫ ᱠᱷᱚᱱ ᱡᱟᱹᱥᱛᱤ ᱦᱟᱹᱛᱤᱭᱟᱹᱨᱵᱟᱨ ᱛᱟᱦᱮᱸᱱᱟ ᱾
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = ᱫᱷᱭᱚᱱ ᱮᱢ ᱱᱟᱹᱢᱩᱱᱟ ᱠᱚ ᱴᱷᱮᱱ ᱫᱚ ᱤᱱᱴᱮᱨᱟᱠᱴᱤᱵᱷ ᱥᱤᱢᱮᱱᱴᱤᱠᱥ ᱛᱟᱦᱮᱸᱱ ᱠᱟᱛᱷᱟ ᱾
+accessibility-infobar-keyboard-issue-tabindex = “tabindex” ᱮᱴᱨᱤᱵᱭᱩᱴ ᱫᱚ ᱥᱩᱱ ᱠᱷᱚᱱ ᱰᱷᱮᱨ ᱵᱮᱵᱷᱟᱨ ᱴᱚᱞᱟᱣ ᱢᱮ ᱾
+accessibility-infobar-keyboard-issue-action = ᱤᱱᱴᱮᱨᱟᱠᱴᱤᱵᱷ ᱱᱟᱹᱢᱩᱱᱟᱠᱚ ᱫᱚ ᱢᱤᱫᱴᱟᱝ ᱠᱟᱹᱴᱷᱤ ᱵᱚᱰ ᱛᱮ ᱮᱠᱴᱤᱵᱷ ᱠᱟᱛᱷᱟ ᱾
+accessibility-infobar-keyboard-issue-focusable = ᱤᱱᱴᱮᱨᱟᱠᱴᱤᱵᱷ ᱱᱚᱢᱩᱱᱟ ᱫᱚ ᱫᱷᱭᱟᱱ ᱮᱢ ᱞᱟᱹᱠᱛᱤ ᱛᱟᱦᱮᱸᱱ ᱠᱟᱛᱷᱟ ᱾
+accessibility-infobar-keyboard-issue-focus-visible = ᱫᱷᱭᱟᱱ ᱮᱢ ᱱᱚᱢᱩᱱᱟ ᱫᱚ ᱟᱫ ᱫᱷᱭᱟᱱ ᱥᱴᱟᱭᱤᱞᱤᱝ ᱛᱟᱦᱮᱸ ᱠᱚᱜ ᱢᱮ ᱾
+accessibility-infobar-keyboard-issue-mouse-only = ᱚᱛᱟ ᱜᱟᱱᱚᱜ ᱠᱟᱱ ᱱᱟᱹᱢᱩᱱᱟ ᱫᱚ ᱫᱷᱭᱚᱱ ᱮᱢ ᱜᱟᱱᱚᱜ ᱢᱟᱸ ᱟᱨ ᱤᱱᱴᱮᱨᱟᱠᱴᱤᱵᱷ ᱥᱮᱢᱮᱱᱴᱤᱠᱥ ᱛᱟᱦᱮᱸᱱ ᱢᱟᱸ ᱾
