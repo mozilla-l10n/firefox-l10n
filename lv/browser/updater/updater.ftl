@@ -17,3 +17,9 @@
 
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName } atjauninājums
+# Text shown in the window while an update is being installed.
+updater-installing-message = { $BrandShortName } uzstāda atjauninājumus un sāks darboties pēc īsa brīža…
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = Mozilla apkopes rīks rūpējas, lai jūsu datorā būtu jaunākā un drošākā Mozilla Firefox versija. Firefox uzlabojumi ir svarīgi, lai jūs internetā būtu drošībā, mēs rekomendējam turēt šo rīku ieslēgtu.
