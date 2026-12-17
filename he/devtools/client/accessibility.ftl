@@ -10,23 +10,62 @@
 
 accessibility-logo =
     .alt = סמל נגישות
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = חוקר הנגישות מאפשר לך לבחון את עץ הנגישות של העמוד הנוכחי, בו משתמשים קוראי מסך ושלל טכנולוגיות מסייעות נוספות. <a>מידע נוסף</a>
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = בדיקה אחר בעיות:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = הגדרת העדפות
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = גלילה לתוך התצוגה
+    .title = גלילה אוטומטית של הצומת הנבחר לתצוגה
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = תיעוד…
+    .title = מידע נוסף
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = הדמייה:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = ללא
+accessibility-filter-all = כל הבעיות
+accessibility-filter-contrast = ניגודיות
+accessibility-filter-keyboard = מקלדת
+accessibility-filter-text-label = תוויות טקסט
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = עיוורון לאדום
+accessibility-simulation-deuteranopia = עיוורון לירוק
+accessibility-simulation-tritanopia = עיוורון לכחול
+accessibility-simulation-contrast-loss = אובדן ניגודיות
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = תיעוד…
 
 ## Accessibility tree
 
 # Accessible name of the accessibility tree.
 accessibility-tree-label = עץ נגישות
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = סידור כ־JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = בדיקות נגישות
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,18 +78,39 @@ accessibility-tree-header-name = שם
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = ניגודיות
+    .aria-label = אזהרת ניגודיות
+    .title = לא עומד בתקני WCAG לטקסט נגיש.
+accessibility-badge-keyboard = מקלדת
+    .title = לא עומד בתקני WCAG לנגישות מקלדת.
+accessibility-badge-text-label = תווית טקסט
+    .title = לא עומד בתקני WCAG לחלופת טקסט.
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = בדיקות
 accessibility-sidebar-properties-header = מאפיינים
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = אין בדיקות עבור הצומת הזה.
 
 ## Color and contrast check
 
+accessibility-contrast-header = צבע וניגודיות
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = לא ניתן לחישוב
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = כתב גדול
+    .title = מלל מודגש בגודל 14 נקודות ומעלה, או 18 נקודות ומעלה.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = עומד בתקני WCAG AA לטקסט נגיש. <a>מידע נוסף</a>
+accessibility-contrast-annotation-aaa = עומד בתקני WCAG AAA לטקסט נגיש. <a>מידע נוסף</a>
+accessibility-contrast-annotation-fail = לא עומד בתקני WCAG לטקסט נגיש. <a>מידע נוסף</a>
 
 ## Text labels and keyboard checks
 

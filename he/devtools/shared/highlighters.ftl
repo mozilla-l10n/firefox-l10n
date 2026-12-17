@@ -32,6 +32,9 @@ eyedropper-color-copied = הועתק
 ## accessible object in the Accessibility panel.
 
 accessibility-infobar-contrast-label = ניגודיות:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = ניגודיות (טקסט גדול):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = לא ניתן לחשב
 
