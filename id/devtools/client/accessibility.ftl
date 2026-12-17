@@ -83,14 +83,26 @@ accessibility-badge-text-label = label teks
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Periksa
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Tidak ada pemeriksaan untuk node ini.
 
 ## Color and contrast check
 
+accessibility-contrast-header = Warna dan Kontras
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Tidak dapat menghitung
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = teks besar
+    .title = Teks sebesar 14 poin dan tebal atau lebih besar, atau 18 poin atau lebih besar.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Memenuhi WCAG AA standar untuk teks aksesibilitas. <a>Pelajari lebih lanjut</a>
+accessibility-contrast-annotation-aaa = Memenuhi WCAG AAA standar untuk teks aksesibilitas. <a>Pelajari lebih lanjut</a>
 accessibility-contrast-annotation-fail = Tidak memenuhi standard WCAG untuk teks yang dapat diakses. <a>Pelajari lebih lanjut</a>
 
 ## Text labels and keyboard checks
