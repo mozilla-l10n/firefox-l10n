@@ -11,6 +11,13 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = голям текст
+    .title = Текстът е 14 пункта и удебелен или по-голям, или 18 пункта и по-голям.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Не може да бъде изчислено
+    .title = Изберете цвят, който не е прозрачен.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Научете повече
 
