@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Accessibility Logo
 
 ## Toolbar of the Accessibility panel
 
@@ -48,6 +50,8 @@ accessibility-simulation-documentation = Documentation…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Accessibility Tree
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Accessibility checks
@@ -55,6 +59,8 @@ accessibility-badges-label = Accessibility checks
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Role
+accessibility-tree-header-name = Name
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -72,6 +78,7 @@ accessibility-badge-text-label = text label
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Checks
+accessibility-sidebar-properties-header = Properties
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No checks for this node.
