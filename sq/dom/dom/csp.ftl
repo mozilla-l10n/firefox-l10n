@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Rregullimet e faqes bllokuan aplikimin e një stili brendazi ({ $effectiveDirective }), ngaqë cenon direktivën vijuese: “{ $directive }”. Shihni mundësinë e përdorimit të një hashi ('sha256-{ $hash }', lyp 'unsafe-hashes' për atribute stili), ose një “nonce”.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Rregull Report-Only) Rregullimet e faqes do të bllokonin aplikimin e një stili brendazi ({ $effectiveDirective }), ngaqë cenon direktivën vijuese: “{ $directive }”. Shihni mundësinë e përdorimit të një hashi ('sha256-{ $hash }', lyp 'unsafe-hashes' për atribute stili), ose një “nonce”.
+csp-inline-script-violation = Content-Security-Policy: Rregullimet e faqes bllokuan ekzekutimin e një programthi brendazi ({ $effectiveDirective }), ngaqë shkel direktivën vijuese: “{ $directive }”. Shihni mundësinë e përdorimit të një hashi ('sha256-{ $hash }'), ose një nonce-i.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Rregull Report-Only) Rregullimet e faqes do të bllokonin ekzekutimin e një programthi brendazi ({ $effectiveDirective }), ngaqë shkel direktivën vijuese: “{ $directive }”. Shihni mundësinë e përdorimit të një hashi ('sha256-{ $hash }'), ose një nonce-i.
+csp-event-handler-violation = Content-Security-Policy: Rregullimet e faqes bllokuan ekzekutimin e një trajtuesi aktesh ({ $effectiveDirective }), ngaqë shkel direktivën vijuese: “{ $directive }”. Shihni mundësinë e përdorimit të një hashi ('sha256-{ $hash }') tok me 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Rregull Report-Only) Rregullimet e faqes do të bllokonin ekzekutimin e një trajtuesi aktesh ({ $effectiveDirective }), ngaqë shkel direktivën vijuese: “{ $directive }”. Shihni mundësinë e përdorimit të një hashi ('sha256-{ $hash }') tok me 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -68,6 +74,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI e njoftimit ({ $uri }) du
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Ky sajt ({ $origin }) ka një rregull Report-Only pa direktivë report-uri, apo direktivë report-to. CSP-ja nuk do ta bllokojë dhe s’mund të njoftojë shkelje të këtij rregulli.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Po shpërfillet grup “report-to directive” ‘{ $group }’ me token të pavlefshëm ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -94,6 +104,12 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Po shpërfillet buri
 csp-ignoring-unsafe-eval = Content-Security-Policy: Po shpërfillet ‘unsafe-eval’ ose ‘wasm-unsafe-eval’ brenda “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Fjalëkyçi ‘strict-dynamic’ brenda “{ $directive }” pa nonce ose hash të vlefshëm mund të bllokojë ngarkimin e krejt skripteve
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Po shpërfillet ‘{ $directive }’, sepse përmirësimi i shfaqjes së lëndës së përzierë e bën të vjetruar parametrin “block-all-mixed-content”.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Po shpërfillet direktiva ‘{ $directive }’, ngaqë token-i përmban shenja të pavlefshme ‘{ $token }’
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Po shpërfillet ‘{ $ignored }’, për shkak të udhëzimit ‘{ $directive }’.
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -133,3 +149,6 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: U mor nj�
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: U mor një token i pavlefshëm për direktivën ‘trusted-types‘: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Po shpërfillet udhëzim bankëprove, kur jepet në një rregull report-only ‘{ $policy }’
