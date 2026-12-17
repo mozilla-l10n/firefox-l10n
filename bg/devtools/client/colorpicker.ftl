@@ -11,6 +11,7 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Контраст:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = голям текст
     .title = Текстът е 14 пункта и удебелен или по-голям, или 18 пункта и по-голям.

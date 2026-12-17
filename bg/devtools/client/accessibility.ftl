@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Логотип на достъпност
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Инспекторът за достъпност ви позволява да разгледате дървото на достъпността за текущата страница, което се използва от екранните четци и други помощни технологии. <a>Научете повече</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Услугата за достъпност не може да бъде включена. Изключена е, чрез настройките за поверителност на услугата.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Избиране на елемент по достъпността от страницата
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Проверка за проблеми:
@@ -56,6 +63,8 @@ accessibility-simulation-documentation = Документация…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Дърво на достъпност
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Отпечатване на JSON
@@ -66,6 +75,8 @@ accessibility-badges-label = Проверки на достъпността
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Роля
+accessibility-tree-header-name = Наименование
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -83,9 +94,18 @@ accessibility-badge-text-label = текстове етикет
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Проверки
+accessibility-sidebar-properties-header = Свойства
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = За този възел няма проверки.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Няма информация са достъпността
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Щракнете, за да изберете възела в дървото на достъпността
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Щракнете, за да изберете възел в инспектора
 
 ## Color and contrast check
 
