@@ -101,6 +101,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: 由於有「{ $direc
 csp-ignoring-duplicate-source = Content-Security-Policy: 忽略重複的來源 { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: 忽略 { $directive } 當中的「{ $source }」：指定了 nonce-source 或 hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: 忽略 { $directive } 當中的「{ $source }」：指定了「strict-dynamic」
+csp-ignoring-strict-dynamic = Content-Security-Policy: 忽略來源「{ $source }」（僅支援來自 script-src 的來源）。
 csp-unrecognized-source = Content-Security-Policy: 無法剖析未知的來源 { $source }
 csp-invalid-source = Content-Security-Policy: 無法剖析無效來源 { $source }
 csp-invalid-port = Content-Security-Policy: 無法剖析 { $source } 當中的埠號
