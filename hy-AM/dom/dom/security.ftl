@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Անվտանգության բացառում։ { $source }-­ի պարունակությունը իրավասու չէ բեռնավորել հղում { $target }­-ում։
 security-check-same-origin-error = Անվտանգության բացառում: { $source }­ի պարունակությունն իրավասու չէ { $target }­ից տվյալներ բեռնավորել։
+security-external-data-error = Անվտանգության սխալ. { $source }-ի բովանդակությունը փորձում է բեռնել { $target }-ը, բայց չի կարող բեռնել արտաքին տվյալ, երբ օգտագործվում է որպես պատկեր։
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
