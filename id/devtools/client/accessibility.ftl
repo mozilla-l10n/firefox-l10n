@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo Aksesibilitas
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Inspektur aksesibilitas dapat digunakan untuk memeriksa pohon aksesibilitas halaman aktif, yang digunakan oleh pembaca layar dan teknologi bantu lainnya. <a>Pelajari lebih lanjut</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dokumentasi…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Struktur Aksesibilitas
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Cetak ke JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Periksa aksesibilitas
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Peran
+accessibility-tree-header-name = Nama
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = label teks
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Periksa
+accessibility-sidebar-properties-header = Properti
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Tidak ada pemeriksaan untuk node ini.
