@@ -11,6 +11,11 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+# Label of the contrast ratio, used when the criteria used to evaluate it is the
+# one for large text.
+# Variables:
+#   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
+colorpicker-tooltip-contrast-label-large-text = Contraste { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = texto grande
     .title = O texto é de 14 puntos e en grosa ou maior ou 18 puntos ou maior.
@@ -24,3 +29,6 @@ colorpicker-tooltip-contrast-error = Imposíbel calcular
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Atende aos estándares WCAG AA para texto accesible. Calculado contra o fondo: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Cumpre os estándares WCAG AAA para texto accesible. Calculado contra o fondo: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Non cumpre os estándares de WCAG para texto accesible. Calculado contra o fondo: { $backgroundColor }
