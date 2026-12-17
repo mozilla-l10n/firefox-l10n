@@ -495,6 +495,7 @@ smartwindow-tasks-button =
 smartwindow-tasks-panel-title = Görevler
 # Label above tasks that newly met their condition since the panel was last opened
 smartwindow-tasks-panel-new-matches = Yeni eşleşmeler
+smartwindow-tasks-panel-empty-title = Kontrole daha az zaman ayırın
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Bu sayfayı izle
@@ -528,6 +529,24 @@ smartwindow-tasks-notification-created-body =
         [one] { $site } ve { $extraCount } diğer sayfa izleniyor. Eşleşme olduğunda bunun gibi bir bildirim alacaksınız.
        *[other] { $site } ve { $extraCount } diğer sayfa izleniyor. Eşleşme olduğunda bunun gibi bir bildirim alacaksınız.
     }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] { $days } gün boyunca eşleşme bulunamadığı için bu görev otomatik olarak duraklatıldı. İstediğiniz zaman yeniden sürdürebilirsiniz.
+       *[other] { $days } gün boyunca eşleşme bulunamadığı için bu görev otomatik olarak duraklatıldı. İstediğiniz zaman yeniden sürdürebilirsiniz.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Bu görev { $days } günün ardından otomatik olarak duraklatıldı. İstediğiniz zaman yeniden sürdürebilirsiniz.
+       *[other] Bu görev { $days } günün ardından otomatik olarak duraklatıldı. İstediğiniz zaman yeniden sürdürebilirsiniz.
+    }
+smartwindow-tasks-notification-resume = Sürdür
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
 # notification title, so the body does not repeat it.
@@ -538,6 +557,18 @@ smartwindow-tasks-notification-error-body = Bu görev çalıştırılamadı. Lü
 
 smartwindow-tasks-form-name =
     .label = Görev adı
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] En fazla { $maxPages } sayfa ekleyebilirsiniz.
+           *[other] En fazla { $maxPages } sayfa ekleyebilirsiniz.
+        }
+    .label = İzlenecek sayfalar
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Kontrol sıklığı
+smartwindow-tasks-form-time-label = Kontrol zamanı
 
 ## Day labels for dropdown list for weekly scheduling
 
@@ -600,6 +631,10 @@ smartwindow-tasks-page-group-show-less = Daha az göster
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Bu göreve bir ad verin.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Geçerli bir adres girin.
+smartwindow-tasks-form-error-duplicate-url = Bu adres daha önce eklenmiş.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -614,6 +649,15 @@ smartwindow-tasks-details-history = Sonuç
 
 smartwindow-tasks-delete-dialog-title = Bu görev silinsin mi?
 smartwindow-tasks-delete-dialog-confirm-button = Sil
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-no-match = Eşleşme bulunamadı
+    .title = Eşleşme bulunamadı
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-no-match = Eşleşme bulunamadı
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

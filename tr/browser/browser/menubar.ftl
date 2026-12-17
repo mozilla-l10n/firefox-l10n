@@ -91,6 +91,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Pencereyi kapat
     .accesskey = P
+menu-file-close-all-windows =
+    .label = Tüm pencereleri kapat
 menu-file-save-page =
     .label = Sayfayı farklı kaydet…
     .accesskey = f
@@ -143,6 +145,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Bul
+menu-edit-find-next =
+    .label = Sonrakini bul
+menu-edit-find-previous =
+    .label = Öncekini bul
 menu-edit-use-selection-for-find =
     .label = Seçimi kullanarak bul
 
