@@ -8,9 +8,13 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = ਅਸੈਸਬਿਲਟੀ ਲੋਗੋ
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = ਸਫ਼ੇ ਤੋਂ ਪਹੁੰਚਯੋਗ ਚੀਜ਼ ਨੂੰ ਚੁਣੋ
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = ਮਸਲਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ:
@@ -42,6 +46,8 @@ accessibility-simulation-documentation = ਦਸਤਾਵੇਜ਼…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = ਅਸੈਸਬਿਲਟੀ ਲੜੀ
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON ਵਜੋਂ ਪਰਿੰਟ ਕਰੋ
@@ -52,6 +58,8 @@ accessibility-badges-label = ਅਸੈਸਬਿਲਟੀ ਜਾਂਚ
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = ਭੂਮਿਕਾ
+accessibility-tree-header-name = ਨਾਂ
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -62,9 +70,15 @@ accessibility-badges-label = ਅਸੈਸਬਿਲਟੀ ਜਾਂਚ
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = ਜਾਂਚ
+accessibility-sidebar-properties-header = ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = ਇਸ ਨੋਡ ਲਈ ਕੋਈ ਜਾਂਚ ਨਹੀਂ ਹੈ।
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = ਪਹੁੰਚਯੋਗ ਜਾਣਕਾਰੀ ਉਪਲਬਧ ਨਹੀਂ
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = ਇੰਸਪੈਕਟਰ ਵਿੱਚ ਨੋਡ ਨੂੰ ਚੁਣਨ ਲਈ ਕਲਿੱਕ ਕਰੋ
 
 ## Color and contrast check
 
