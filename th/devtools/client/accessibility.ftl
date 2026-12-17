@@ -5,6 +5,61 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = ไม่มี
+accessibility-filter-all = ปัญหาทั้งหมด
+accessibility-filter-contrast = ความเปรียบต่าง
+accessibility-filter-keyboard = แป้นพิมพ์
+accessibility-filter-text-label = ป้ายชื่อข้อความ
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = พิมพ์เป็น JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = การตรวจสอบการช่วยการเข้าถึง
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = การตรวจสอบ
+
+## Color and contrast check
+
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = เรียนรู้เพิ่มเติม
 accessibility-text-label-header = ป้ายชื่อและชื่อข้อความ
 accessibility-keyboard-header = แป้นพิมพ์
