@@ -17,4 +17,5 @@ security-check-same-origin-error = Нууцлалын алдаа: { $source }-д
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = { $className }-н объектын багтаагчийг үүсгэх эрх дутагдаж байна
 security-create-wrapper-denied-for-origin = { $className } класын обьектод зориулсан орлуулга <{ $origin }> үүсгэхэд эрх дутсан.
