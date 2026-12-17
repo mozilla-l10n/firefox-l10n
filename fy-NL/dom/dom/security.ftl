@@ -17,3 +17,5 @@ security-check-same-origin-error = Befeiligingsflater: ynhâld op { $source } la
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Gjin tastimming om wrapper foar objekt fan klasse { $className } te meitsjen
+security-create-wrapper-denied-for-origin = Gjin tastimming foar <{ $origin }> om wrapper foar objekt fan klasse { $className } te meitsjen
