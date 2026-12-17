@@ -91,6 +91,7 @@ csp-unsupported-directive = Content-Security-Policy: Непадтрыманая 
 csp-duplicate-directive = Content-Security-Policy: Выяўлены падвойныя дырэктывы { $directive }. Усе асобнікі, акрамя першага, будуць ігнаравацца.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ігнаруецца ‘{ $directive }’, бо не ўтрымлівае ніякіх параметраў.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ігнаруюцца srcs для дырэктывы ‘{ $directive }’
+csp-ignoring-unsafe-eval = Content-Security-Policy: Ігнаруецца ‘unsafe-eval’ або ‘wasm-unsafe-eval’ унутры “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ключавое слова ‘strict-dynamic’ унутры “{ $directive }” з невалідным nonce або hash можа заблакаваць загрузку ўсіх скрыптаў
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ігнаруецца ‘{ $directive }’, бо абнаўленне адлюстравання змешанага змесціва робіць block-all-mixed-content састарэлым.
 # Variables:
@@ -106,6 +107,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ігнараванн
 csp-ignoring-duplicate-source = Content-Security-Policy: Ігнаруецца дублікатная крыніца { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ігнаруецца “{ $source }” у межах { $directive }: указаны nonce-source або hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ігнаруецца “{ $source }” унутры { $directive }: зададзены ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ігнаруецца крыніца “{ $source }” (Падтрымліваецца толькі ўнутры script-src).
 csp-unrecognized-source = Content-Security-Policy: Няўдача разбору нераспазнанага зыходніка { $source }
 csp-invalid-source = Content-Security-Policy: Немагчыма разабраць няспраўны зыходнік { $source }
 csp-invalid-port = Content-Security-Policy: Немагчыма разабраць порт у { $source }
