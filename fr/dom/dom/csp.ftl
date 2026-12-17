@@ -38,6 +38,7 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy : (Pol
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy : Les paramètres de la page ont empêché l’assignation à un point d’injection, car cela enfreint la directive suivante : « require-trusted-types-for “script” »
 csp-report-only-trusted-types-sink-violation = Content-Security-Policy : (Politique Report-Only) Les paramètres de la page pourraient empêcher l’assignation à un point d’injection, car cela enfreint la directive suivante : « require-trusted-types-for “script” »
 
 ## Variables:
@@ -59,6 +60,10 @@ csp-report-only-generic-violation = Content-Security-Policy : (Politique Report
 # Variables:
 #   $uri (String) - URI the report was sent to.
 csp-report-invalid-uri = Content-Security-Policy : Tentative d’envoi du rapport de l’URI invalide : « { $uri } »
+csp-too-many-reports = Content-Security-Policy : L’envoi de trop nombreux rapports CSP pendant un court laps de temps a été empêché.
+# Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy : Impossible d’analyser l’URI du rapport : { $uri }
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy : L’URI du rapport ({ $uri }) doit être de type HTTP ou HTTPS.
