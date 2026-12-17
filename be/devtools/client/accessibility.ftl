@@ -64,6 +64,9 @@ accessibility-simulation-documentation = Дакументацыя…
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Надрукаваць у JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Праверкі даступнасці
