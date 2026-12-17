@@ -21,15 +21,20 @@
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
 csp-inline-script-violation = Content-Security-Policy: Nastavitve strani so prepovedale izvajanje znotrajvrstičnega skripta ({ $effectiveDirective }), ker krši naslednje navodilo: "{ $directive }". Svetujemo uporabo "hash" ('sha256-{ $hash }') ali "nonce".
+csp-report-only-inline-script-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale izvajanje znotrajvrstičnega skripta ({ $effectiveDirective }), ker krši naslednje navodilo: "{ $directive }". Svetujemo uporabo "hash" ('sha256-{ $hash }') ali "nonce".
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-wasm-eval-violation = Content-Security-Policy: Nastavitve strani so prepovedale izvajanje kode WebAssembly ({ $effectiveDirective }), ker krši naslednje navodilo: “{ $directive }” (manjka 'wasm-unsafe-eval' ali 'unsafe-eval')
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale izvajanje kode WebAssembly ({ $effectiveDirective }), ker krši naslednje navodilo: “{ $directive }” (manjka 'wasm-unsafe-eval' ali 'unsafe-eval')
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
+csp-trusted-types-policy-violation = Content-Security-Policy: Nastavitve strani so prepovedale stvaritev pravilnika Trusted Types, ker krši naslednje navodilo: “{ $directive }“
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale stvaritev pravilnika Trusted Types, ker krši naslednje navodilo: “{ $directive }“
 
 ##
 
@@ -39,6 +44,14 @@ csp-inline-script-violation = Content-Security-Policy: Nastavitve strani so prep
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Nastavitve strani so prepovedale uporabo sloga ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: “{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale uporabo sloga ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
+csp-script-violation = Content-Security-Policy: Nastavitve strani so prepovedale izvedbo skripta ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
+csp-report-only-script-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale izvedbo skripta ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
+csp-worker-violation = Content-Security-Policy: Nastavitve strani so prepovedale izvajanje skripta workerja ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
+csp-report-only-worker-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale izvajanje skripta workerja ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
+csp-generic-violation = Content-Security-Policy: Nastavitve strani so prepovedale nalaganje vira ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
+csp-report-only-generic-violation = Content-Security-Policy: (politika Report-Only) Nastavitve strani bi prepovedale nalaganje vira ({ $effectiveDirective }) na { $source }, ker krši naslednje navodilo: »{ $directive }«
 
 ## Violation reports.
 
