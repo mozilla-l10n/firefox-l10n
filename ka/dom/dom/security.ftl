@@ -17,3 +17,5 @@ security-check-same-origin-error = უსაფრთხოების შე�
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = ნაკრების შექმნის უფლება უარყოფილია { $className } კლასის ობიექტისთვის
+security-create-wrapper-denied-for-origin = <{ $origin }> – ნაკრების შექმნის უფლება უარყოფილია { $className } კლასის ობიექტისთვის
