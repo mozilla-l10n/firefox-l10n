@@ -5,6 +5,71 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Comprova si hi ha problemes:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Configura les preferències
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simula:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Cap
+accessibility-filter-all = Tots els problemes
+accessibility-filter-contrast = Contrast
+accessibility-filter-keyboard = Teclat
+accessibility-filter-text-label = Etiquetes de text
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopia (sense roig)
+accessibility-simulation-deuteranopia = Deuteranopia (sense verd)
+accessibility-simulation-tritanopia = Tritanopia (sense blau)
+accessibility-simulation-contrast-loss = Pèrdua de contrast
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Documentació…
+
+## Accessibility tree
+
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Comprovacions d'accessibilitat
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+
+## Color and contrast check
+
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Més informació
 accessibility-text-label-header = Etiquetes de text i noms
 accessibility-keyboard-header = Teclat
