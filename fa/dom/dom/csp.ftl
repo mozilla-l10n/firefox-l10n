@@ -47,6 +47,10 @@ csp-report-uri-not-http = Content-Security-Policy: نشانی اینترنتی �
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: این سایت ({ $origin }) دارای یک خط‌مشی Report-Only بدون هیچ‌کدام از دستورالعمل‌های report-uri یا report-to است. CSP هیچ نقضی از این خط‌مشی را مسدود نمی‌کند و قادر به گزارش آن نخواهد بود.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: نادیده گرفتن گروه دستورالعمل report-to «{ $group }» با توکن نامعتبر «{ $character }».
 
 ## Requests upgraded or blocked by a policy.
 
@@ -65,6 +69,7 @@ csp-block-all-mixed-content = Content-Security-Policy: مسدود کردن در�
 
 csp-unsupported-directive = Content-Security-Policy: دستورالعمل «{ $directive }» پشتیبانی نمی‌شود. این دستورالعمل و مقادیر آن نادیده گرفته خواهند شد.
 csp-duplicate-directive = Content-Security-Policy: دستورالعمل‌های تکراری { $directive } شناسایی شد. همه به‌جز اولین مورد نادیده گرفته خواهند شد.
+csp-ignoring-directive-without-values = Content-Security-Policy: نادیده گرفتن «{ $directive }» به دلیل عدم وجود هرگونه پارامتر.
 csp-ignoring-sources-for-directive = Content-Security-Policy: نادیده گرفتن srcها برای دستورالعمل «{ $directive }»
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: نادیده گرفتن منبع «{ $directive }» (در صورت تحویل از طریق عنصر meta پشتیبانی نمی‌شود).
