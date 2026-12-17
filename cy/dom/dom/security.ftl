@@ -10,6 +10,7 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Gwall Diogelwch: Efallai na fydd cynnwys { $source } yn llwytho na chysylltu â { $target }.
 security-check-same-origin-error = Gwall Diogelwch: Efallai na fydd cynnwys { $source } yn llwytho data o { $target }.
 
 ## Variables:
