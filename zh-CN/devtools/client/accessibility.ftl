@@ -14,21 +14,54 @@ accessibility-description-general = 无障碍环境检查器使您可以检查�
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = 检查问题：
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = 配置首选项
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = 将画面滚动到节点
+    .title = 自动将画面滚动到所选节点
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = 文档…
+    .title = 详细了解
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = 模拟：
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = 无
+accessibility-filter-all = 所有问题
+accessibility-filter-contrast = 对比度
+accessibility-filter-keyboard = 键盘
+accessibility-filter-text-label = 文本标签
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = 红色盲
+accessibility-simulation-deuteranopia = 绿色盲
+accessibility-simulation-tritanopia = 蓝色盲
+accessibility-simulation-contrast-loss = 对比度损失
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = 文档…
 
 ## Accessibility tree
 
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = 打印为 JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = 无障碍环境检查
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,18 +72,38 @@ accessibility-tree-print-to-json = 打印为 JSON
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = 对比度
+    .aria-label = 对比度警告
+    .title = 不符合 WCAG 无障碍文本标准。
+accessibility-badge-keyboard = 键盘
+    .title = 不符合 WCAG 键盘无障碍标准。
+accessibility-badge-text-label = 文本标签
+    .title = 不符合 WCAG 替换文本标准。
 
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = 检查
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = 不检查此节点。
 
 ## Color and contrast check
 
+accessibility-contrast-header = 颜色和对比度
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = 无法计算
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = 大号文本
+    .title = 文本为 14 点及以上的粗体，或 18 点及以上的大小。
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = 符合 WCAG AA 无障碍文本标准。<a>详细了解</a>
+accessibility-contrast-annotation-aaa = 符合 WCAG AAA 无障碍文本标准。<a>详细了解</a>
+accessibility-contrast-annotation-fail = 不符合 WCAG 无障碍文本标准。<a>详细了解</a>
 
 ## Text labels and keyboard checks
 
