@@ -1078,6 +1078,16 @@ urlbar-view-context-menu-search-in-tab = Пошук у новій вкладці
     .accesskey = л
 urlbar-view-context-menu-search-in-container-tab = Пошук у новій вкладці контейнера
     .accesskey = к
+urlbar-view-context-menu-search-in-window = Шукати в новому вікні
+    .accesskey = н
+urlbar-view-context-menu-search-in-private-window = Шукати в новому приватному вікні
+    .accesskey = п
+# A checkable menu item that controls whether pressing the Tab key while
+# navigating the address bar results stops on each result's menu button. When
+# checked, the Tab key moves straight from one result to the next, skipping the
+# menu button that opens this menu.
+urlbar-view-context-menu-skip-menu-with-tab = Пропустити це меню під час використання клавіші Tab
+    .accesskey = П
 
 ## Labels shown above groups of urlbar results
 
@@ -1099,6 +1109,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Недавні пошуки
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Ярлики
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1272,6 +1287,7 @@ qrcode-save-button =
     .label = Зберегти
 qrcode-window-title = QR-код
 qrcode-dialog-title = QR-код
+qrcode-dialog-title-download-mobile = Завантажити { -brand-product-name } для мобільних пристроїв
 qrcode-image =
     .aria-label = QR-код
 qrcode-close-button =
@@ -1529,6 +1545,9 @@ tabs-toolbar =
     .aria-label = Вкладки браузера
 tabs-toolbar-new-tab =
     .label = Нова вкладка
+tabs-toolbar-list-all-tabs-2 =
+    .label = Пошук вкладок і керування ними
+    .tooltiptext = Пошук вкладок і керування ними
 tabs-toolbar-list-all-tabs =
     .label = Список усіх вкладок
     .tooltiptext = Список усіх вкладок
@@ -1546,6 +1565,17 @@ restore-session-startup-suggestion-button = Покажіть як
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = Ваша організація заблокувала доступ до локальних файлів на цьому комп'ютері
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+urlbar-addons-shortcut-moved-title = { $searchTabsShortcut } тепер шукає у вкладках
+urlbar-addons-shortcut-moved-description = Щоб відкрити розширення і теми, використовуйте { $addonsShortcut }.
+urlbar-addons-shortcut-moved-change-shortcuts = Керування комбінаціями клавіш
+urlbar-addons-shortcut-moved-dismiss = Зрозуміло
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1571,6 +1601,10 @@ private-browsing-info-panel-description = Ця функція допомагає
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
     .tooltiptext = Запобігання втраті даних (DLP) від { $agentName }. Натисніть, щоб дізнатися більше.
+content-analysis-panel-title2 = Запобігання втраті даних
+# Variables:
+#   $agentName (String): The name of the DLP agent that is connected
+content-analysis-panel-text-styled2 = Ваша організація використовує <b>{ $agentName }</b> для контролю обміну конфіденційними даними. <a data-l10n-name=«info»>Докладніше</a>
 content-analysis-panel-title = Захист даних
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
@@ -1612,6 +1646,7 @@ unified-extensions-button-blocklisted =
 ## Private browsing reset button
 
 reset-pbm-panel-heading2 = Стерти дані та почати новий приватний сеанс?
+reset-pbm-panel-description3 = Це призведе до очищення історії та файлів cookie, а також до виходу з облікових записів на вебсайтах. Ваші приватні вікна закриються, і відкриється нове приватне вікно.
 reset-pbm-panel-description2 = Ця дія видаляє історію, файли cookie та всі інші дані сайтів, не закриваючи вікно приватного перегляду.
 reset-pbm-panel-always-ask-checkbox =
     .label = Завжди запитувати мене
@@ -1630,6 +1665,20 @@ reset-pbm-toolbar-button2 =
 ## Fire button. Clears the whole browsing session, then closes every window and
 ## opens a new one.
 
+fire-button-panel-heading = Видалити всі дані перегляду?
+fire-button-panel-description = Це призведе до видалення історії, файлів cookie та даних сайтів, а також до виходу з облікових записів на вебсайтах. Це вікно закриється, і { -brand-short-name } відкриє нове.
+fire-button-panel-choose-description = Якщо ви не хочете видаляти все, виберіть натомість певні дані.
+# Opens the "Delete browsing data" dialog, where the user picks
+# which kinds of data to delete. The trailing ellipsis marks that a dialog
+# follows rather than the action happening immediately.
+fire-button-panel-choose-link = Вибрати…
+fire-button-panel-cancel-button =
+    .label = Скасувати
+    .accesskey = С
+fire-button-panel-confirm-button =
+    .label = Видалити все
+    .accesskey = В
+fire-button-panel-complete = Дані перегляду видалено
 fire-button-toolbar-button2 =
     .label = Видалити деякі або всі дані
     .tooltiptext = Видалити деякі або всі дані перегляду
@@ -1770,6 +1819,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Розширений захист від стеження увімкнено
 trustpanel-etp-label-disabled = Розширений захист від стеження вимкнено
+trustpanel-etp-label-redesign = Розширений захист від стеження
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1780,6 +1830,9 @@ trustpanel-etp-toggle-off =
     .aria-label = Розширений захист від стеження: вимкнено для { $host }
 trustpanel-etp-description-enabled = Якщо на цьому сайті щось не працює, спробуйте вимкнути захист.
 trustpanel-etp-description-disabled = { -brand-product-name } вважає, що компанії повинні менше стежити за вами. Ми блокуємо якомога більше елементів стеження, коли ви вмикаєте захист.
+trustpanel-trackercount-label = Показувати заблоковані елементи стеження в панелі адреси
+trustpanel-trackercount-toggle =
+    .aria-label = Показувати заблоковані елементи стеження в панелі адреси
 trustpanel-connection-label-secure = Захищене з'єднання
 trustpanel-connection-label-insecure = Незахищене з'єднання
 trustpanel-header-enabled = { -brand-product-name } на сторожі
@@ -1789,7 +1842,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } помітив
 trustpanel-header-disabled = Ви вимкнули захист
 trustpanel-description-disabled = { -brand-product-name } не працює. Ми пропонуємо знову ввімкнути захист.
 trustpanel-clear-cookies-button = Стерти файли cookie та дані сайту
+trustpanel-delete-site-data-button = Видалити дані сайтів
+trustpanel-fix-site-issue-button = Усунути проблему з сайтом
 trustpanel-privacy-link = Налаштування приватності
+trustpanel-manage-settings-button = Керувати налаштуваннями
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1799,10 +1855,23 @@ trustpanel-clear-cookies-subview-button-clear = Стерти
 trustpanel-clear-cookies-subview-button-cancel = Скасувати
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Видалити дані сайту для { $host }
+trustpanel-clear-cookies-description-redesign = Ви вийдете з облікових записів на вебсайтах. Ця дія може очистити кошики для покупок.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Захист з'єднання для { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Інформація про з'єднання для { $host }
+trustpanel-connection-secure = З'єднання з цим сайтом захищене.
+trustpanel-connection-not-secure = З'єднання з цим сайтом не захищене.
+trustpanel-connection-not-secure-description = Уникайте введення паролів або даних кредитних карток, щоб захистити їх від крадіжки.
 trustpanel-siteinformation-morelink = Більше інформації про сайт
 trustpanel-blocker-see-all = Показати все
+trustpanel-blocker-see-trackers-button = Переглянути вистежувачі
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
