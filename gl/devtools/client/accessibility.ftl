@@ -24,6 +24,9 @@ accessibility-pref-scroll-into-view =
     .title = Desprácese automaticamente ao nó seleccionado á vista
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simular:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Mostrar a orde de tabulacións
+    .title = Mostrar a orde de tabulación dos elementos e o seu índice de tabulación.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
