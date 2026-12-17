@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } sporere blokkert. Det er et stort skritt mot personvern på dine premisser.
     }
 newtab-privacy-message-milestone-total-cta = Vis beskyttelser
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Færre sporere betyr mer personvern.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Over 100 sporere blokkert i dag.) Færre sporere betyr mer personvern.
 newtab-privacy-message-daily-cap-cta = Vis beskyttelser

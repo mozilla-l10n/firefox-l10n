@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Toś ta tasta jo južo { $conflict } pśipokazana.
 customkeys-reset-all-confirm = Sćo se wěsty, až cośo wšykne tastowe skrotconki na jich standard slědk stajiś?
 customkeys-file-duplicate-tab = Rejtarik pódwójś
 customkeys-file-copy-tab-url = URL rejtarika kopěrowaś
+customkeys-file-unload-tab = Rejtarik pušćiś
 customkeys-file-focus-search = Fokusěrujśo pytańsku rědku
 customkeys-history-reopen-tab = Zacynjony rejtarik znowego wótnowiś
 customkeys-history-reopen-window = Slědne zacynjone wokno zasej wócyniś

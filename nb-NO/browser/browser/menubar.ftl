@@ -90,6 +90,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Lukk vindu
     .accesskey = L
+menu-file-close-all-windows =
+    .label = Lukk alle vinduer
 menu-file-save-page =
     .label = Lagre side som …
     .accesskey = a
@@ -142,6 +144,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Søk
+menu-edit-find-next =
+    .label = Søk etter neste
+menu-edit-find-previous =
+    .label = Søk etter forrige
 menu-edit-use-selection-for-find =
     .label = Bruk utvalg for søk
 

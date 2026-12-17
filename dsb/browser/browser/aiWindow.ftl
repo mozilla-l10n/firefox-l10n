@@ -561,3 +561,103 @@ smartwindow-tasks-notification-dismiss = Zachyśiś
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
 smartwindow-tasks-notification-created-single-body = Něnto se { $site } wobglědujo. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
 smartwindow-tasks-notification-resume = Pókšacowaś
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Toś ten nadawk njedajo se wuwjasć. Pšosym kontrolěrujśo.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Mě nadawka
+smartwindow-tasks-form-frequency-label = Cestosć kontrolow
+smartwindow-tasks-form-time-label = Cas kontrole
+smartwindow-tasks-form-day-label = Źeń
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Kuždy źeń
+smartwindow-tasks-form-schedule-weekly =
+    .label = Kuždy tyźeń
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Njeźela
+smartwindow-tasks-form-weekday-monday =
+    .label = Pónjeźela
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Wałtora
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Srjoda
+smartwindow-tasks-form-weekday-thursday =
+    .label = Stwórtk
+smartwindow-tasks-form-weekday-friday =
+    .label = Pětk
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sobota
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Napóraś
+smartwindow-tasks-form-cancel-button = Pśetergnuś
+smartwindow-tasks-form-save-button = Změny składowaś
+smartwindow-tasks-delete-button =
+    .aria-label = Nadawk wulašowaś
+smartwindow-tasks-edit-button = Wobźěłaś
+smartwindow-tasks-pause-button = Pawza
+smartwindow-tasks-resume-button = Pókšacowaś
+smartwindow-tasks-check-now-button =
+    .label = Něnto kontrolěrowaś
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktiwny
+smartwindow-tasks-status-paused = Zastajony
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Bok wobglědowaś
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Toś ten nadawk lašowaś?
+smartwindow-tasks-delete-dialog-confirm-button = Lašowaś
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Wótpowědnik
+    .title = Wótpowědnik
+smartwindow-tasks-last-result-no-match = Žeden wótpowědnik
+    .title = Žeden wótpowědnik
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Njedajo se kontrolěrowaś
+    .title = Njedajo se kontrolěrowaś
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Wótpowědnik
+smartwindow-tasks-history-no-match = Žeden wótpowědnik
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Njedajo se kontrolěrowaś
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Nadawki
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = wobglědowaś
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Wěcej nadawkowych typow skóro pśiźo
