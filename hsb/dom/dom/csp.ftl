@@ -93,6 +93,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: ‘{ $directive
 csp-ignoring-sources-for-directive = Content-Security-Policy: Žórła za směrnicu '{ $directive }' so ignoruje
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Žórło '{ $directive }' so ignoruje (njepodpěruje so, hdyž so přez metaelement k dispoziciji staja).
+csp-ignoring-unsafe-eval = Content-Security-Policy: ‘unsafe-eval’ abo ‘wasm-unsafe-eval’ so znutřka “{ $directive }” ignoruje.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Klučowe słowo ‘strict-dynamic’ znutřka “{ $directive }” bjez płaćiweho jónkróćneho słowa abo haša móhło wšě skripty při začitowanju haćić
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive }’ so ignoruje, dokelž přez aktualizowanje pokazowanja měšaneho wobsaha block-all-mixed-content je zestarjeny.
 # Variables:
@@ -108,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ s
 csp-ignoring-duplicate-source = Content-Security-Policy: Dwójne žórło { $source } so ignoruje
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: “{ $source }” so znutřka { $directive } ignoruje: nonce-source abo hash-source podaty
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: “{ $source }” so znutřka { $directive } ignoruje: ‘strict-dynamic’ podaty
+csp-ignoring-strict-dynamic = Content-Security-Policy: Žórło “{ $source }” so ignoruje (Podpěruje so jenož znutřka script-src).
 csp-unrecognized-source = Content-Security-Policy: Parsowanje njespóznateho žórła { $source } njeje so poradźiło
 csp-invalid-source = Content-Security-Policy: Njepłaćiwe žórło { $source } njeda so parsować
 csp-invalid-port = Content-Security-Policy: Port w { $source } njeda so parsować
