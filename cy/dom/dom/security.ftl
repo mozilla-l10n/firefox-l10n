@@ -16,3 +16,4 @@ security-check-same-origin-error = Gwall Diogelwch: Efallai na fydd cynnwys { $s
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = Gwrthodwyd caniatâd i <{ $origin }> greu amlapiwr i wrthrych dosbarth { $className }
