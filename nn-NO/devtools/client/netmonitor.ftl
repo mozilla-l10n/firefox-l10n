@@ -60,6 +60,12 @@ network-request-list-copy-request-data =
 network-request-list-copy-data-as-text =
     .label = Copy as text
     .accesskey = T
+network-request-list-copy-data-as-b64 =
+    .label = Copy as Base64
+    .accesskey = C
+network-request-list-copy-data-as-hex =
+    .label = Copy as HEX
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
