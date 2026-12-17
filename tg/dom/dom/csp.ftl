@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Танзимоти саҳифа татбиқи услуби дохилиро ({ $effectiveDirective }) манъ кард, зеро ки он дастури зеринро вайрон мекунад: «{ $directive }». Истифодаи хэш («sha256-{ $hash }», барои сифатҳои услубӣ «unsafe-hashes»-ро талаб мекунад) ё рамзи якдафъаинаро ба назар гиред.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Сиёсати «Танҳо гузориш») Танзимоти саҳифа татбиқи услуби дохилиро ({ $effectiveDirective }) манъ мекунад, зеро ки он дастури зеринро вайрон мекунад: «{ $directive }». Истифодаи хэш ('sha256-{ $hash }', барои сифатҳои услубӣ «unsafe-hashes»-ро талаб мекунад) ё рамзи якдафъаинаро ба назар гиред.
+csp-inline-script-violation = Content-Security-Policy: Танзимоти саҳифа иҷрои скрипти дарунсохтро ({ $effectiveDirective }) манъ кард, зеро ки он қоидаҳои дастури зеринро вайрон мекунад: «{ $directive }». Истифодаи хэш ('sha256-{ $hash }') ё рамзи якдафъаинаро ба назар гиред.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Сиёсати «Танҳо гузориш») Танзимоти саҳифа иҷрои скрипти дарунсохтро ({ $effectiveDirective }) манъ мекунад, зеро ки он қоидаҳои дастури зеринро вайрон мекунад: «{ $directive }». Истифодаи хэш ('sha256-{ $hash }') ё рамзи якдафъаинаро ба назар гиред.
+csp-event-handler-violation = Content-Security-Policy: Танзимоти саҳифа иҷрои дастгузори рӯйдодро ({ $effectiveDirective }) манъ кард, зеро ки он қоидаҳои дастури зеринро вайрон мекунад: «{ $directive }». Истифодаи хэш ('sha256-{ $hash }')-ро дар якҷоягӣ бо 'unsafe-hashes' ба назар гиред.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Сиёсати «Танҳо гузориш») Танзимоти саҳифа иҷрои дастгузори рӯйдодро ({ $effectiveDirective }) манъ мекунад, зеро ки он қоидаҳои дастури зеринро вайрон мекунад: «{ $directive }». Истифодаи хэш ('sha256-{ $hash }')-ро дар якҷоягӣ бо 'unsafe-hashes' ба назар гиред.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: Нишонии URI-и гуз�
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Ин сомона ({ $origin }) дорои сиёсати «Report-Only» бе дастурҳои «report-uri» ё «report-to» мебошад. CSP манъ карда намешавад ва дар бораи вайроншавии ин сиёсат гузоришро ирсол карда наметавонад.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Рад кардани гурӯҳи дастурҳои «report-to» дар «{ $group }» бо нишони нодурусти «{ $character }».
 
 ## Requests upgraded or blocked by a policy.
 
@@ -91,9 +101,14 @@ csp-unsupported-directive = Content-Security-Policy: Дастури «{ $directi
 csp-duplicate-directive = Content-Security-Policy: Дастури такрории «{ $directive }» муайян карда шуд.  Ҳамаи дастурҳо, ба ғайр аз дастури аввалин, рад карда мешаванд.
 csp-ignoring-directive-without-values = Content-Security-Policy: «{ $directive }» рад карда мешавад, зеро ки он дорои ягон танзим намебошад.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Радкунии «srcs» барои дастури «{ $directive }»
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = Content-Security-Policy: Радкунии манбаи «{ $directive }» (Дастгирӣ намешавад, агар тавассути унсури маълумоти васеъ интиқол дода шавад).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Радкунии «unsafe-eval» ё «wasm-unsafe-eval» дар дохили «{ $directive }».
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Калимаи калидии «strict-dynamic» дохили «{ $directive }» бе истифодаи «nonce» ё «hash»-и боэътибор метавонад ҳамаи скриптҳоро аз боркунӣ манъ кунад
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Манбаи «{ $directive }» рад карда мешавад, зеро ки навсозии намоиши муҳтавои омехта қимати «block-all-mixed-content»-ро аз истифода мебарорад.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Дастури «{ $directive }» рад карда мешавад, зеро ки нишон дорои аломатҳои нодуруст «{ $token }» мебошад
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: «{ $ignored }» ба сабаби дастури «{ $directive }» рад карда мешавад.
@@ -105,6 +120,8 @@ csp-ignored-because-of-directive = Content-Security-Policy: «{ $ignored }» б�
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
 csp-ignoring-duplicate-source = Content-Security-Policy: Радкунии манбаи такрории { $source }
+csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Радкунии «{ $source }» дар ҳудуди «{ $directive }»: «nonce-source» ё «hash-source» муайян шудаанд
+csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Радкунии «{ $source }» дар ҳудуди «{ $directive }»: «strict-dynamic» муайян шудааст
 csp-ignoring-strict-dynamic = Content-Security-Policy: Радкунии манбаи «{ $source }» (Танҳо дар ҳудуди «script-src» дастгирӣ мешавад).
 csp-unrecognized-source = Content-Security-Policy: Таҷзияи манбаи эътирофнашудаи «{ $source }» иҷро нашуд
 csp-invalid-source = Content-Security-Policy: Манбаи нодурусти «{ $source }» таҷзия карда нашуд
