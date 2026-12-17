@@ -63,6 +63,9 @@ csp-too-many-reports = Content-Security-Policy: U pengua dërgimi i shumë rapor
 #   $uri (String) - The report URI that couldn’t be parsed.
 csp-report-uri-parse-error = Content-Security-Policy: s’u përtyp dot URI i raportimit: { $uri }
 # Variables:
+#   $uri (String) - The report URI that isn’t HTTP or HTTPS.
+csp-report-uri-not-http = Content-Security-Policy: URI e njoftimit ({ $uri }) duhet të jetë një URI HTTP ose HTTPS.
+# Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Ky sajt ({ $origin }) ka një rregull Report-Only pa direktivë report-uri, apo direktivë report-to. CSP-ja nuk do ta bllokojë dhe s’mund të njoftojë shkelje të këtij rregulli.
 
@@ -88,6 +91,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Po shpërfillet
 csp-ignoring-sources-for-directive = Content-Security-Policy: Po shpërfillet srcs për udhëzimin '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Po shpërfillet burimi '{ $directive }' (Nuk mbulohet, kur sillet përmes elementi meta).
+csp-ignoring-unsafe-eval = Content-Security-Policy: Po shpërfillet ‘unsafe-eval’ ose ‘wasm-unsafe-eval’ brenda “{ $directive }”.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Fjalëkyçi ‘strict-dynamic’ brenda “{ $directive }” pa nonce ose hash të vlefshëm mund të bllokojë ngarkimin e krejt skripteve
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Po shpërfillet ‘{ $directive }’, sepse përmirësimi i shfaqjes së lëndës së përzierë e bën të vjetruar parametrin “block-all-mixed-content”.
 
 ## Sources ignored or invalid in a policy.
@@ -99,6 +104,7 @@ csp-obsolete-block-all-mixed-content = Content-Security-Policy: Po shpërfillet 
 csp-ignoring-duplicate-source = Content-Security-Policy: Po shpërfillet burimi i përsëdytur { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Po shpërfillet “{ $source }” brenda { $directive }: është specifikuar “nonce-source” ose “hash-source”
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Po shpërfillet “{ $source }” brenda { $directive }: është specifikuar ‘strict-dynamic’
+csp-ignoring-strict-dynamic = Content-Security-Policy: Po shpërfillet burimi “{ $source }” (Mbulohet vetëm brenda script-src).
 csp-unrecognized-source = Content-Security-Policy: S’u arrit të përtypej burim i papranuar { $source }
 csp-invalid-source = Content-Security-Policy: S’u përtyp dot burimi i pavlefshëm { $source }
 csp-invalid-port = Content-Security-Policy: S’u përtyp dot porta te { $source }
