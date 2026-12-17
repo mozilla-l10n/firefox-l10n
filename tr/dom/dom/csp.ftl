@@ -84,6 +84,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Hiçbir paramet
 csp-ignoring-sources-for-directive = Content-Security-Policy: ‘{ $directive }’ direktifi için srcs görmezden geliniyor
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: ‘{ $directive }’ kaynağı görmezden geliniyor. (meta elemanı aracılığıyla aktarıldığında desteklenmiyor.)
+csp-ignoring-unsafe-eval = Content-Security-Policy: “{ $directive }” içindeki ‘unsafe-eval’ veya ‘wasm-unsafe-eval’ yok sayılıyor.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: “{ $directive }” içinde geçerli bir nonce veya hash’i olmayan ‘strict-dynamic’ anahtar kelimesi tüm betiklerin yüklenmesini engelleyebilir
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Karma içerik görüntüleme yükseltmesi nedeniyle block-all-mixed-content geçersiz hale geldiği için ‘{ $directive }’ yok sayılıyor.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
@@ -98,6 +100,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $directive }’
 csp-ignoring-duplicate-source = Content-Security-Policy: Çift kaynak olan { $source } görmezden geliniyor
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: { $directive } içindeki “{ $source }” yok sayılıyor: nonce-source veya hash-source belirtildi
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: { $directive } içindeki “{ $source }” yok sayılıyor: ‘strict-dynamic’ belirtildi
+csp-ignoring-strict-dynamic = Content-Security-Policy: “{ $source }” kaynağı görmezden geliniyor. (Yalnızca script-src içinde destekleniyor.)
 csp-unrecognized-source = Content-Security-Policy: Tanınmayan { $source } kaynağının işlenmesi başarısız oldu
 csp-invalid-source = Content-Security-Policy: Geçersiz { $source } kaynağı işlenemedi
 csp-invalid-port = Content-Security-Policy: { $source } portu işlenemedi
