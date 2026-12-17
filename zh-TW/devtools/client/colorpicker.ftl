@@ -17,6 +17,13 @@ colorpicker-tooltip-contrast-label = 對比:
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = 對比 { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = 大型文字
+    .title = 文字大於 14 點加粗體，或 18 點以上
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = 無法計算
+    .title = 挑選一種不透明的顏色。
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = 了解更多
 
@@ -25,4 +32,6 @@ colorpicker-tooltip-contrast-learn-more = 了解更多
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = 符合 WCAG AA 標準的無障礙輔助文字。根據背景色計算: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = 符合 WCAG AAA 標準的無障礙輔助文字。根據背景色計算: { $backgroundColor }
 colorpicker-tooltip-contrast-fail = 不符合 WCAG 標準的無障礙輔助文字。根據背景色計算: { $backgroundColor }

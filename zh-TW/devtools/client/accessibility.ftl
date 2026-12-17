@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = 無障礙輔助功能圖示
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = 輔助功能檢測器可讓您檢測目前頁面當中，螢幕閱讀器與其他輔助技術會用到的輔助功能樹。<a>了解更多</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = 文件…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = 輔助功能樹
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = 列印為 JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = 輔助功能檢查
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = 角色
+accessibility-tree-header-name = 名稱
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,10 @@ accessibility-badge-text-label = 文字標籤
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = 檢查
+accessibility-sidebar-properties-header = 屬性
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = 此節點沒有檢查結果。
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = 無法提供輔助功能資訊
 # Tooltip of the button displayed next to accessible objects in the relations
@@ -103,11 +113,20 @@ accessibility-select-in-inspector-tooltip = 點擊以在檢測器中選擇節點
 
 ## Color and contrast check
 
+accessibility-contrast-header = 顏色與對比
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = 無法計算
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = 大型文字
+    .title = 文字大於 14 點加粗體，或 18 點以上
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = 符合 WCAG AA 標準的無障礙輔助文字。<a>了解更多</a>
+accessibility-contrast-annotation-aaa = 符合 WCAG AAA 標準的無障礙輔助文字。<a>了解更多</a>
 accessibility-contrast-annotation-fail = 不符合 WCAG 標準的無障礙輔助文字。<a>了解更多</a>
 
 ## Text labels and keyboard checks
