@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = مطالعے
 about-studies-status-enabled = ایہ کیا ہے؟ { -brand-short-name } وقتاً فوقتاً سٹڈیز انسٹال تے چلا سڳدا ہے۔
 about-studies-status-disabled = ایہ انہاں مطالعات دی تندیر ہے جنہاں وِچ تساں حصہ گھدا ہے۔ کوئی نویں اسٹڈیز کائنا چلسن۔
 about-studies-learn-more = ٻیا سِکھو
