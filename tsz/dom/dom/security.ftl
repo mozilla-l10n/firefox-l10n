@@ -10,6 +10,7 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-same-origin-error = No sesi jarhajti kuajchaperakua: Jatanhekua { $source } no jatanheasinti mitatajperakueechani { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
