@@ -8,6 +8,9 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = ตัวตรวจสอบการช่วยการเข้าถึงให้คุณตรวจสอบโครงสร้างการช่วยการเข้าถึงของหน้าปัจจุบัน ซึ่งถูกใช้โดยโปรแกรมอ่านหน้าจอและเทคโนโลยีช่วยเหลืออื่นๆ <a>เรียนรู้เพิ่มเติม</a>
 
 ## Toolbar of the Accessibility panel
 
@@ -67,6 +70,9 @@ accessibility-contrast-large-text = ข้อความขนาดใหญ�
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = ตรงตามมาตรฐาน WCAG AA สำหรับข้อความที่เข้าถึงได้ <a>เรียนรู้เพิ่มเติม</a>
+accessibility-contrast-annotation-aaa = ตรงตามมาตรฐาน WCAG AAA สำหรับข้อความที่เข้าถึงได้ <a>เรียนรู้เพิ่มเติม</a>
+accessibility-contrast-annotation-fail = ไม่ตรงตามมาตรฐาน WCAG สำหรับข้อความที่เข้าถึงได้ <a>เรียนรู้เพิ่มเติม</a>
 
 ## Text labels and keyboard checks
 

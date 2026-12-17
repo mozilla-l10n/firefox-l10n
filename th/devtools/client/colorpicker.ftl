@@ -14,6 +14,8 @@
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = ข้อความขนาดใหญ่
     .title = ข้อความมีขนาด 14 จุดและหนาหรือใหญ่กว่า หรือมีขนาด 18 จุดหรือใหญ่กว่า
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = เรียนรู้เพิ่มเติม
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
