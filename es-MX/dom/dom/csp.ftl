@@ -1,0 +1,130 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Content Security Policy (CSP) messages reported to the Web Console.
+###
+### Don't translate:
+###   - CSP directives, keywords and sources, such as “default-src”,
+###     “require-trusted-types-for”, “'unsafe-eval'” or “'strict-dynamic'”,
+###     including the single quotes around them.
+###   - “Content-Security-Policy” at the start of each message, and “Report-Only”
+###     in “(Report-Only policy)”, which refers to the
+###     Content-Security-Policy-Report-Only header.
+###   - The feature names “Trusted Types” and “WebAssembly”.
+
+
+## Variables:
+##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
+##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
+##   $hash (String) - SHA-256 hash of the blocked content.
+
+
+## Variables:
+##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
+##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
+
+
+## Variables:
+##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
+
+csp-trusted-types-policy-violation = Content-Security-Policy: La configuración de la página bloqueó la creación de una política de Trusted Types porque infringe la siguiente directiva: “{ $directive }“
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la creación de una política Trusted Types porque viola la siguiente directiva: “{ $directive }“
+
+##
+
+csp-trusted-types-sink-violation = Content-Security-Policy: La configuración de la página bloqueó la asignación a un punto de inyección porque viola la siguiente directiva: “require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la asignación a un injection sink porque viola la siguiente directiva: “require-trusted-types-for ’script’“
+
+## Variables:
+##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
+##   $source (String) - URL of the blocked resource.
+##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
+
+csp-style-violation = Content-Security-Policy: La configuración de la página bloqueó la aplicación de un estilo ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Política de solo informe) La configuración de la página bloquearía la aplicación de un estilo ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-script-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de un script ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la ejecución de un script ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-worker-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de un worker script ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la ejecución de un worker script ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-generic-violation = Content-Security-Policy: La configuración de la página bloqueó la carga de un recurso ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la carga de un recurso ({ $effectiveDirective }) en { $source } porque viola la siguiente directiva: “{ $directive }”
+
+## Violation reports.
+
+# Variables:
+#   $uri (String) - URI the report was sent to.
+csp-report-invalid-uri = Content-Security-Policy: Tried to send report to invalid URI: "{ $uri }"
+csp-too-many-reports = Content-Security-Policy: Se ha evitado que se enviaran demasiados informes de CSP en un período corto de tiempo.
+# Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy: couldn't parse report URI: { $uri }
+# Variables:
+#   $uri (String) - The report URI that isn’t HTTP or HTTPS.
+csp-report-uri-not-http = Content-Security-Policy: La URI de informe ({ $uri }) debe ser una URI HTTP o HTTPS.
+# Variables:
+#   $origin (String) - Origin of the page with the policy.
+csp-report-only-without-reporting = Content-Security-Policy: Este sitio ({ $origin }) tiene una política Report-Only sin directiva report-uri ni una directiva report-to. CSP no bloqueará y no puede informar violaciones de esta política.
+
+## Requests upgraded or blocked by a policy.
+
+# Variables:
+#   $url (String) - URL of the upgraded request.
+#   $scheme (String) - The upgraded scheme (e.g. “https”).
+csp-upgrade-insecure-request = Content-Security-Policy: Actualizando solicitud insegura '{ $url }' para usar '{ $scheme }'
+# Variables:
+#   $url (String) - URL of the blocked request.
+csp-block-all-mixed-content = Content-Security-Policy: Bloqueando solicitud insegura '{ $url }'.
+
+## Directives ignored or invalid in a policy.
+##
+## Variables:
+##   $directive (String) - Name of the directive (e.g. “script-src”).
+
+csp-unknown-directive = Content-Security-Policy: Couldn't process unknown directive '{ $directive }'
+csp-unsupported-directive = Content-Security-Policy: La directiva '{ $directive }' no está implementada. Se ignorarán la directiva y los valores.
+csp-duplicate-directive = Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.
+csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorando srcs para directiva '{ $directive }'
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = Content-Security-Policy: Origen '{ $directive }' ignorado (no se permite cuando se indica a través del elemento meta).
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Palabra clave ‘strict-dynamic’ dentro de “{ $directive }” con un nonce o hash no válido puede bloquear la carga de todos los scripts
+csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorando ‘{ $directive }’ porque la actualización de visualización de contenido mezclado hace obsoleto block-all-mixed-content.
+
+## Sources ignored or invalid in a policy.
+##
+## Variables:
+##   $source (String) - The source as written in the policy (e.g. “'unsafe-inline'” or “https://example.com:80”).
+##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
+
+csp-ignoring-duplicate-source = Content-Security-Policy: Ignorando fuente duplicada { $source }
+csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorando “{ $source }” dentro de { $directive }: nonce-source o hash-source especificado
+csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorando “{ $source }” dentro de { $directive }: ‘estricto-dinámico’ especificado
+csp-unrecognized-source = Content-Security-Policy: Failed to parse unrecognized source { $source }
+csp-invalid-source = Content-Security-Policy: Couldn't parse invalid source { $source }
+csp-invalid-port = Content-Security-Policy: Couldn't parse port in { $source }
+
+## Other invalid values in a policy.
+
+# Variables:
+#   $host (String) - The invalid host.
+csp-invalid-host = Content-Security-Policy: Couldn't parse invalid host { $host }
+# Variables:
+#   $hostname (String) - The hostname in the policy (e.g. “SELF”).
+#   $keyword (String) - The keyword it resembles (e.g. “self”).
+csp-hostname-might-be-keyword = Content-Security-Policy: Interpretando { $hostname } como nombre de servidor, no como palabra clave. si pretendías que fuera una palabra clave, usa '{ $keyword }' (entre comillas simples).
+# Variables:
+#   $option (String) - The option that couldn’t be understood.
+csp-ignoring-unknown-option = Content-Security-Policy: Ignorando opción desconocida { $option }
+# Variables:
+#   $flag (String) - The sandbox flag that couldn’t be understood.
+csp-invalid-sandbox-flag = Content-Security-Policy: No se puede interpretar la bandera de sandbox ‘{ $flag }’
+# Variables:
+#   $count (String) - The number of values received.
+csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Se ha recibido una cantidad no válida de tokens para la directiva ‘require-trusted-types-for‘: { $count }; esperado 1
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Se ha recibido un token no válido para la directiva ‘require-trusted-types-for‘: { $token }; esperado ‘script‘
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-trusted-types-expression = Content-Security-Policy: Se ha recibido un token no válido para la directiva ‘trusted-types‘: { $token }
