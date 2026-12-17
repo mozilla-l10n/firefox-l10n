@@ -76,6 +76,10 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: ᱰᱟᱭᱨᱮᱠ
 csp-ignoring-directive-from-meta = Content-Security-Policy: ᱥᱨᱚᱛ ‘{ $directive }’ ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ (ᱢᱮᱴᱟ ᱱᱟᱹᱢᱩᱱᱟ ᱛᱮ ᱵᱷᱮᱡᱟ ᱡᱷᱚᱜ ᱥᱚᱦᱚᱫ ᱵᱟᱭ ᱛᱦᱮᱸᱱᱟ) ᱾
 csp-ignoring-unsafe-eval = Content-Security-Policy: ‘unsafe-eval’ ᱥᱮ ‘wasm-unsafe-eval’ ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱢᱮᱱᱟᱜ “{ $directive }” ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: ᱢᱩᱞᱟᱹᱲᱟᱹ ‘strict-dynamic’ ᱡᱟᱦᱟᱸ ᱫᱚ  “{ $directive }” ᱵᱷᱤᱛᱤᱨ ᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱨᱮ ᱴᱷᱤᱠ nonce ᱥᱮ ᱯᱮᱥ ᱫᱚ ᱡᱷᱚᱛᱚ ᱥᱠᱨᱤᱯᱴ ᱞᱟᱫᱮ ᱠᱷᱟᱱ ᱟᱠᱚᱴ ᱠᱚᱣᱟᱭ
+csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive }’ ᱫᱚ ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ ᱪᱮᱫᱟᱜ ᱥᱮ ᱢᱮᱥᱟ ᱡᱤᱱᱤᱥ ᱫᱮᱠᱷᱟᱣ ᱦᱟᱹᱞᱤᱭᱟᱹᱠ ᱫᱚ ᱡᱷᱚᱛᱚ  block-all-mixed-content ᱵᱮᱠᱟᱨ ᱩᱛᱟᱹᱨ ᱟᱭ ᱾
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ ᱫᱚ  ‘{ $directive }’ ᱰᱟᱭᱨᱮᱠᱴᱤᱵᱷ ᱞᱟᱹᱜᱤᱫ ᱛᱮ ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ ᱾
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -88,9 +92,14 @@ csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: “{ $source }
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: “{ $source }” ᱵᱷᱤᱛᱨᱤ { $directive }: ‘strict-dynamic’ ᱵᱟᱛᱟᱣᱟᱜ ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ
 csp-ignoring-strict-dynamic = Content-Security-Policy: ᱥᱨᱚᱛ “{ $source }” ᱮᱨᱮᱲᱜᱤᱰᱤᱜ ᱠᱟᱱᱟ (ᱠᱷᱟᱹᱥᱤ script-src ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱥᱚᱦᱚᱫ ᱢᱮᱱᱟᱜᱼᱟ) ᱾
 csp-unrecognized-source = Content-Security-Policy: ᱵᱟᱝ ᱪᱤᱱᱦᱟᱹᱣᱟᱜ ᱥᱨᱚᱛ { $source } ᱵᱮᱭᱟᱱ ᱞᱟᱹᱜᱤᱫ ᱰᱤᱜᱟᱹᱣᱮᱱᱟ
+csp-invalid-source = Content-Security-Policy: ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱥᱚᱛ ᱵᱟᱝ ᱵᱮᱭᱟᱱ ᱫᱟᱲᱮᱭᱟᱜ ᱟ { $source }
+csp-invalid-port = Content-Security-Policy: { $source } ᱨᱮ ᱯᱚᱨᱴ ᱵᱟᱝ ᱵᱮᱭᱟᱱ ᱫᱟᱲᱮᱭᱟᱜ ᱟ
 
 ## Other invalid values in a policy.
 
+# Variables:
+#   $host (String) - The invalid host.
+csp-invalid-host = Content-Security-Policy: ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱦᱩᱭ ᱦᱚᱪᱚᱣᱟᱜ { $host } ᱵᱮᱭᱟᱱ ᱵᱟᱝ ᱫᱟᱲᱮᱭᱟᱜ ᱟ
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
