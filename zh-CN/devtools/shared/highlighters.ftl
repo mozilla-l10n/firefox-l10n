@@ -60,6 +60,9 @@ eyedropper-color-copied = 已复制
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = 对比度（大号文本）：
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
