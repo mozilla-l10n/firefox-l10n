@@ -6,7 +6,7 @@
 ## Messages reported to the Web Console by DOM code.
 
 dom-get-element-by-id-empty-param = Prazan izraz poslan ka getElementById().
-dom-document-write-ignored = Poziv prema document.write() iz asinkrono učitane vanjske skripte je ignoriran.
+dom-document-write-ignored = Poziv prema document.write() iz asinkrono učitanog eksternog skripta je ignoriran.
 # Do not translate "entryTypes".
 # Variables:
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.
