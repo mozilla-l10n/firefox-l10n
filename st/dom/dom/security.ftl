@@ -11,8 +11,10 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Phoso ya Tshireletseho: Dikateng ho { $source } di ke ke tsa jarwa kapa tsa hokahana le { $target }.
+security-check-same-origin-error = Phoso ya Tshireletseho: Dikateng ho { $source } di ke ke tsa jara data e tswang ho { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Tumello e hanetswe ho etsa sephuthedi bakeng sa ntho e sehlopheng sa { $className }
