@@ -59,6 +59,7 @@ accessibility-simulation-protanopia = Пратанапія (няма ўспры�
 accessibility-simulation-deuteranopia = Дэйтранапія (няма ўспрыняцця зялёнага)
 accessibility-simulation-tritanopia = Трытанапія (няма ўспрыняцця сіняга)
 accessibility-simulation-contrast-loss = Страта кантрасту
+accessibility-simulation-achromatopsia = Ахраматапсія (без колеру)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Дакументацыя…
 
