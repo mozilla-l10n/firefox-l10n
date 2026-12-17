@@ -67,6 +67,9 @@ csp-report-uri-parse-error = Content-Security-Policy: Bericht-URI kann nicht ver
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: Die Bericht-URI ({ $uri }) sollte eine HTTP- oder HTTPS-URI sein.
+# Variables:
+#   $origin (String) - Origin of the page with the policy.
+csp-report-only-without-reporting = Content-Security-Policy: Diese Website ({ $origin }) hat eine Nur-Bericht-Regel (report-only) ohne eine report-uri-Direktive oder report-to-Direktive. CSP wird nichts blockieren und kann keine Verstöße gegen diese Regel melden.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -104,6 +107,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: '{ $ignored }' wird 
 csp-ignoring-duplicate-source = Content-Security-Policy: Doppelte Quelle { $source } wird ignoriert
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorieren von "{ $source }" innerhalb { $directive }: nonce-source oder hash-source angegeben
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorieren von "{ $source }" innerhalb { $directive }: 'strict-dynamic' angegeben
+csp-unrecognized-source = Content-Security-Policy: Unbekannte Quelle { $source } konnte nicht verarbeitet werden
 csp-invalid-source = Content-Security-Policy: Ungültige Quelle { $source } kann nicht verarbeitet werden
 csp-invalid-port = Content-Security-Policy: Port in { $source } kann nicht verarbeitet werden
 
@@ -122,6 +126,15 @@ csp-ignoring-unknown-option = Content-Security-Policy: Ignoriere unbekannte Opti
 # Variables:
 #   $flag (String) - The sandbox flag that couldn’t be understood.
 csp-invalid-sandbox-flag = Content-Security-Policy: Ungültige Sandbox-Kennzeichnung '{ $flag }' kann nicht verarbeitet werden
+# Variables:
+#   $count (String) - The number of values received.
+csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Eine ungültige Anzahl Token für die 'require-trusted-types-for'-Direktive erhalten: { $count }; erwartet: 1
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Ungültiges Token für die 'require-trusted-types-for'-Direktive erhalten: { $token }; erwartet: 'script'
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-trusted-types-expression = Content-Security-Policy: Ungültiges Token für die 'trusted-types'-Direktive erhalten: { $token }
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Sandbox-Direktive wird ignoriert, wenn sie in einer Nur-Bericht-Regel (report-only) '{ $policy }' erteilt wird
