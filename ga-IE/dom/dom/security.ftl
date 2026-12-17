@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Earráid slándála: Ní cheadaítear ábhar ag { $source } a lódáil nó nasc a dhéanamh le { $target }.
+security-check-same-origin-error = Earráid slándála: Ní cheadaítear ábhar ag { $source } sonraí a lódáil ó { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
