@@ -4,6 +4,14 @@
 
 about-studies-status-enabled = Kaj je to? { -brand-short-name } lahko občasno namešča ali izvaja raziskave.
 about-studies-status-disabled = To je seznam raziskav, v katerih ste sodelovali. Namestila se ne bo nobena nova raziskava.
+about-studies-learn-more = Več o tem
+about-studies-list-no-studies = Sodelovali niste še v nobeni raziskavi.
+# Title above a list of active studies
+about-studies-list-active-title = Raziskave v teku
+# Title above a list of completed studies
+about-studies-list-completed-title = Končane raziskave
 # Displayed for an active study
 about-studies-study-status-active = V teku
+# Displayed for a study that is already complete
+about-studies-study-status-complete = Dokončana
 about-studies-study-remove-button-label = Odstrani
