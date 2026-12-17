@@ -11,6 +11,7 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = કોન્ટ્રાસ્ટ:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = વિશાળ લખાણ
     .title = ટેક્સ્ટ 14 પોઇન્ટ અને બોલ્ડ અથવા મોટો, અથવા 18 પોઇન્ટ અથવા મોટો છે.
