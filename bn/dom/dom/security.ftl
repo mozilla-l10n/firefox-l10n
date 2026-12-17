@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = নিরাপত্তা ত্রুটি: { $source } এর কন্টেন্ট { $target } এর সাথে সংযোগ করতে অথবা তথ্য লোড করতে অনুমোদিত নয়।
+security-check-same-origin-error = নিরাপত্তা ত্রুটি: { $source } এর কন্টেন্ট { $target } থেকে তথ্য লোড করতে অনুমোদিত নয়।
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
