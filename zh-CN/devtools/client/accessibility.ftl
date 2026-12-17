@@ -26,6 +26,9 @@ accessibility-description-general = 无障碍环境检查器使您可以检查�
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = 打印为 JSON
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,6 +42,7 @@ accessibility-description-general = 无障碍环境检查器使您可以检查�
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = 检查
 
 ## Color and contrast check
 
