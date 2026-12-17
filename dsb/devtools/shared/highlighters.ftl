@@ -91,4 +91,9 @@ accessibility-infobar-text-label-issue-toolbar = Symbolowe rědki muse se wózna
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Fokusěrujobne elementy měli interaktiwnu semantiku měś.
+accessibility-infobar-keyboard-issue-tabindex = Njewužywajśo atribut „tabindex“ z gódnotu, kótaraž jo wětša ako nul.
+accessibility-infobar-keyboard-issue-action = Interaktiwne elementy muse se z tastaturu aktiwěrowaś daś.
+accessibility-infobar-keyboard-issue-focusable = Interaktiwne elementy muse se fokusěrowaś daś.
+accessibility-infobar-keyboard-issue-focus-visible = Zda se, až fokusěrujobnemu elementoju fokusowy stil felujo.
 accessibility-infobar-keyboard-issue-mouse-only = Klikajobne elementy musy se fokusěrowaś daś a měli interaktiwnu semantiku měś.
