@@ -56,3 +56,18 @@ simple-highlighters-settings-button = 打开设置
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = 已复制
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = 使用“alt”属性给带有“href”属性的“area”元素提供文本标签。
+accessibility-infobar-text-label-issue-dialog = 对话框应该有文本标签。
+accessibility-infobar-text-label-issue-document-title = 文档（Documents）必须有一个 title（标题）。
+accessibility-infobar-text-label-issue-embed = 嵌入式内容必须有文本标签。
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
