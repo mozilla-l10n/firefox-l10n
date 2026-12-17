@@ -13,3 +13,7 @@ about-studies-study-status-active = Virkt
 # Displayed for a study that is already complete
 about-studies-study-status-complete = Lokið
 about-studies-study-remove-button-label = Fjarlægja
+# { $preferenceName } is the name of a preference (such as "stream.improvesearch.topSiteSearchShortcuts"),
+# and { $preferenceValue } is the value of that preference. Both values will be formatted differently
+# than the surrounding text.
+about-studies-preference-study-description = Könnunin setur gildið úr { $preferenceName } í { $preferenceValue }.
