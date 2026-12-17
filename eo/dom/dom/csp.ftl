@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: La agordoj de la paĝo blokas la aplikon de enteksta stilo ({ $effectiveDirective }) ĉar ĝi malobeas la jenan direktivon: “{ $directive }”. Konsideru uzi haketaĵon ('sha256-{ $hash }', kiu postulas 'unsafe-hashes' por stilaj atributoj) aŭ 'nonce'.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Politiko Report-Only) La agordoj de la paĝo blokus la aplikon de enteksta stilo ({ $effectiveDirective }) ĉar ĝi malobeas la jenan direktivon: “{ $directive }”. Konsideru uzi haketaĵon ('sha256-{ $hash }', kiu postulas 'unsafe-hashes' por stilaj atributoj) aŭ 'nonce'.
+csp-inline-script-violation = Content-Security-Policy: La agordoj de la paĝo blokas la ruladon de enteksta skripto ({ $effectiveDirective }) ĉar ĝi malobeas la jenan direktivon: “{ $directive }”. Konsideru uzi haketaĵon ('sha256-{ $hash }') aŭ 'nonce'.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Politiko Report-Only) La agordoj de la paĝo blokus la ruladon de enteksta skripto ({ $effectiveDirective }) ĉar ĝi malobeas la jenan direktivon: “{ $directive }”. Konsideru uzi haketaĵon ('sha256-{ $hash }') aŭ 'nonce'.
+csp-event-handler-violation = Content-Security-Policy: La agordoj de la paĝo blokis la ruladon de aŭskultanto de evento ({ $effectiveDirective }) ĉar ĝi malobeas la jenan direktivon: “{ $directive }”. Konsideru uzi haketaĵon ('sha256-{ $hash }') kune kun 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Politiko Report-Only) La agordoj de la paĝo blokus la ruladon de aŭskultanto de evento ({ $effectiveDirective }) ĉar ĝi malobeas la jenan direktivon: “{ $directive }”. Konsideru uzi haketaĵon ('sha256-{ $hash }') kune kun 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: La URI de raporto ({ $uri }) 
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Tiu ĉi retejo ({ $origin }) havas 'Report-Only' politikon sen direktivo report-uri aŭ report-to. CSP ne blokos kaj ne povas raporti malobservojn de tiu ĉi politiko.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: La direktivo report-to de la grupo { $group }’ estis ignorita pro nevalida ĵetono ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Fonto '{ $directive 
 csp-ignoring-unsafe-eval = Content-Security-Policy: ‘unsafe-eval’ aŭ ‘wasm-unsafe-eval’ ignoritaj ene de “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: La ŝlosilvorto ‘strict-dynamic’ ene de “{ $directive }” sen valida 'nonce' aŭ 'hash' povus eviti la ŝargadon de ĉiuj skriptoj
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive }’ ignorata ĉar la ŝango en montro de miksita enhavo igis block-all-mixed-content kaduka.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: La direktivo ‘{ $directive }’ estis ignorita ĉar la ĵetono enhavas nevalidajn signojn ‘{ $token }’
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ ignorata pro la instrukcio ‘{ $directive }’.
@@ -138,3 +151,10 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Ricevo de
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: Ricevo de nevalida ĵetono por la direktivo ‘trusted-types‘: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Izoleja direktivo ‘{ $policy }’ ignorata kiam ĝi estas en politiko report-only
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: La Content-Security-Policy-Report-Only “{ $policy }” estis liverita de elemento <meta>, kio ne estas permesata. La politiko estis ignorita.
