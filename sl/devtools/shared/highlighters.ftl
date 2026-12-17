@@ -70,6 +70,30 @@ accessibility-infobar-contrast-error = Izračun ni mogoč
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Uporabite atribut "alt" , da označite elemente "area", ki imajo atribut "href".
+accessibility-infobar-text-label-issue-dialog = Pogovorna okna morajo biti označena.
+accessibility-infobar-text-label-issue-document-title = Dokumenti morajo imeti naslov.
+accessibility-infobar-text-label-issue-embed = Vdelana vsebina mora biti označena.
+accessibility-infobar-text-label-issue-figure = Slike z izbirnimi napisi morajo biti označene.
+accessibility-infobar-text-label-issue-fieldset = Elementi "fieldset" morajo biti označeni.
+accessibility-infobar-text-label-issue-fieldset-legend = Uporabite element "legend", da označite "fieldset".
+accessibility-infobar-text-label-issue-form = Elementi obrazca morajo biti označeni.
+accessibility-infobar-text-label-issue-form-visible = Elementi obrazca morajo imeti vidno oznako besedila.
+accessibility-infobar-text-label-issue-frame = Elementi "frame" morajo biti označeni.
+accessibility-infobar-text-label-issue-glyph = Uporabite atribut "alt", da označite elemente "mglyph".
+accessibility-infobar-text-label-issue-heading = Naslovi morajo biti označeni.
+accessibility-infobar-text-label-issue-heading-content = Naslovi bi morali imeti vidno vsebino besedila.
+accessibility-infobar-text-label-issue-iframe = Uporabite atribut "title", da opišete vsebino "iframe".
+accessibility-infobar-text-label-issue-image = Vsebina s slikami mora biti označena.
+accessibility-infobar-text-label-issue-interactive = Interaktivni elementi morajo biti označeni.
+accessibility-infobar-text-label-issue-optgroup-label = Uporabite atribut "label", da označite "optgroup".
+accessibility-infobar-text-label-issue-toolbar = Če obstaja več kot ena orodna vrstica, morajo biti orodne vrstice označene.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-semantics = Osredotočeni elementi bi morali imeti interaktivno semantiko.
+accessibility-infobar-keyboard-issue-tabindex = Izogibajte se uporabi atributa "tabindex", ki je večji od nič.
+accessibility-infobar-keyboard-issue-action = Interaktivne elemente mora biti mogoče aktivirati s tipkovnico.
+accessibility-infobar-keyboard-issue-focusable = Interaktivni elementi morajo biti osredotočeni.
+accessibility-infobar-keyboard-issue-focus-visible = Osredotočen element morda nima sloga za fokus.
+accessibility-infobar-keyboard-issue-mouse-only = Elementi, na katere je mogoče klikniti, morajo biti osredotočeni in bi morali meti interaktivno semantiko.

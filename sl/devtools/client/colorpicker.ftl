@@ -12,6 +12,18 @@
 ## ratio of the text color against its background.
 
 colorpicker-tooltip-contrast-label = Kontrast:
+# Label of the contrast ratio, used when the criteria used to evaluate it is the
+# one for large text.
+# Variables:
+#   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
+colorpicker-tooltip-contrast-label-large-text = Kontrast { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = veliko besedilo
+    .title = Besedilo je veliko najmanj 14 točk in krepko ali veliko najmanj 18 točk.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Izračun ni mogoč
+    .title = Izberite barvo, ki ni prosojna.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Več o tem
 
@@ -20,3 +32,6 @@ colorpicker-tooltip-contrast-learn-more = Več o tem
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Ustreza standardom WCAG AA za dostopna besedila. Izračunano glede na ozadje: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Ustreza standardom WCAG AAA za dostopna besedila. Izračunano glede na ozadje: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Ne ustreza standardom WCAG za dostopna besedila. Izračunano glede na ozadje: { $backgroundColor }
