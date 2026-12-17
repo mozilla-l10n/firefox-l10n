@@ -39,6 +39,9 @@ accessibility-prefs-documentation =
     .title = מידע נוסף
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = הדמייה:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = הצגת סדר המעבר בין רכיבים באמצעות מקש ה־Tab
+    .title = הצגת סדר המעבר בין רכיבים באמצעות מקש ה־Tab והאינדקס של כל רכיב בסדר הזה.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -54,6 +57,8 @@ accessibility-filter-text-label = תוויות טקסט
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = ללא
 accessibility-simulation-protanopia = עיוורון לאדום
 accessibility-simulation-deuteranopia = עיוורון לירוק
 accessibility-simulation-tritanopia = עיוורון לכחול

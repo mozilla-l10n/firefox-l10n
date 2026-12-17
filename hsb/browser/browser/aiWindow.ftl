@@ -459,6 +459,10 @@ ai-smart-form-fill-other-tabs-heading = Druhe rajtarki
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Wuběr rajtarkow za „{ $tabTitle }“ přepinać
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Wuběranje składowaneje adresy za “{ $address }” přepinać
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Přetorhnyć
 ai-smart-form-fill-accept-tab-select-button =
@@ -514,6 +518,7 @@ smartwindow-tasks-panel-title = Nadawki
 smartwindow-tasks-panel-new-matches = Nowe wotpowědniki
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Najnowši
+smartwindow-tasks-panel-empty-title = Mjenje časa za kontrolowanje
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Tutu stronu wobkedźbować
@@ -576,6 +581,17 @@ smartwindow-tasks-notification-error-body = Tutón nadawk njeda so wuwjesć. Pro
 
 smartwindow-tasks-form-name =
     .label = Mjeno nadawka
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Wopisajće podrobnje změnu, kotruž chceće wobkedźbować
+    .label = Mje informować, hdyž
+    .placeholder =
+        Přikłady:
+        Nahłowne słuchatka JBL Tune 670NC pod 50 € (njeponowjene).
+        recept za lazanju so na startowej stronje bloga zjewi.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
@@ -588,6 +604,8 @@ smartwindow-tasks-form-pages =
         }
     .label = Strony, kotrež so maja wobkedźbować
     .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Častosć kontrolow
+smartwindow-tasks-form-time-label = Čas kontrole
 smartwindow-tasks-form-day-label = Dźeń
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -626,6 +644,9 @@ smartwindow-tasks-pause-button = Přestawka
 smartwindow-tasks-resume-button = Pokročować
 smartwindow-tasks-check-now-button =
     .label = Nětko kontrolować
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Za mnje pisać
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = Generuje so…

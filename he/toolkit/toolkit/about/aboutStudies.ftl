@@ -6,6 +6,11 @@ about-studies-page-title = מחקרים
 about-studies-status-enabled = מה זה? { -brand-short-name } עשוי להתקין ולהריץ מחקרים מדי פעם בפעם.
 about-studies-status-disabled = זו רשימת המחקרים בהם השתתפת. מחקרים חדשים לא ירוצו.
 about-studies-learn-more = מידע נוסף
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] עדכון הגדרות
+       *[other] עדכון העדפות
+    }
 about-studies-list-no-studies = לא השתתפת באף מחקר.
 # Title above a list of active studies
 about-studies-list-active-title = מחקרים פעילים
