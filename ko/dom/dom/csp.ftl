@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: 다음 지시자를 위반하기 때문에 페이지 설정에서 인라인 스타일({ $effectiveDirective })이 적용되지 않도록 차단했습니다: "{ $directive }". 해시 ('sha256-{ $hash }', 스타일 속성에 'unsafe-hashes' 필요) 또는 nonce 사용을 고려하세요.
+csp-report-only-inline-style-violation = Content-Security-Policy: (보고 전용 정책) 다음 지시자를 위반하기 때문에 페이지 설정에서 인라인 스타일({ $effectiveDirective })이 적용되지 않도록 차단합니다: "{ $directive }". 해시 ('sha256-{ $hash }', 스타일 속성에 'unsafe-hashes' 필요) 또는 nonce 사용을 고려하세요.
+csp-inline-script-violation = Content-Security-Policy: 다음 지시자를 위반하기 때문에 페이지 설정에서 인라인 스크립트({ $effectiveDirective })가 실행되지 않도록 차단했습니다: "{ $directive }". 해시('sha256-{ $hash }')나 nonce 사용을 고려하세요.
+csp-report-only-inline-script-violation = Content-Security-Policy: (보고 전용 정책) 다음 지시자를 위반하기 때문에 페이지 설정에 따라 인라인 스크립트({ $effectiveDirective })가 실행되지 않도록 차단합니다: "{ $directive }". 해시('sha256-{ $hash }')나 nonce 사용을 고려하세요.
+csp-event-handler-violation = Content-Security-Policy: 다음 지시자를 위반하기 때문에 페이지 설정에서 이벤트 핸들러({ $effectiveDirective })가 실행되지 않도록 차단했습니다: "{ $directive }". 해시 ('sha256-{ $hash }')를 'unsafe-hashes'와 함께 사용하는 것이 좋습니다.
+csp-report-only-event-handler-violation = Content-Security-Policy: (보고 전용 정책) 다음 지시자를 위반하기 때문에 페이지 설정에서 이벤트 핸들러({ $effectiveDirective })가 실행되지 않도록 차단합니다: "{ $directive }". 해시 ('sha256-{ $hash }')를 'unsafe-hashes'와 함께 사용하는 것이 좋습니다.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: 보고서 URI ({ $uri })는 H
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: 이 사이트({ $origin })에는 보고-uri 지시문이나 보고 대상 지시문이 없는 보고 전용 정책이 있습니다. CSP는 이 정책 위반을 차단하거나 보고할 수 없습니다.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: 유효하지 않은 ‘{ $character }’ 토큰을 가진 ‘{ $group }’ 보고 지시자 그룹을 무시합니다.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: '{ $directive }' 소
 csp-ignoring-unsafe-eval = Content-Security-Policy: “{ $directive }” 안의 ‘unsafe-eval’ 또는 ‘wasm-unsafe-eval’을 무시합니다.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: 유효하지 않은 nonce나 hash가 없는 “{ $directive }” 안의 ‘strict-dynamic’ 키워드는 모든 스크립트 로드를 막을 수 있음
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: 혼합 콘텐츠 표시 업그레이드로 인해 block-all-mixed-content가 더 이상 사용되지 않으므로 ‘{ $directive }’를 무시합니다.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: 토큰에 유효하지 않은 문자 ‘{ $token }’가 포함되어 있기 때문에 ‘{ $directive }’ 지시자를 무시
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $directive }’ 지시자로 인해 ‘{ $ignored }’를 무시합니다.
@@ -141,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: 'trusted-types' 
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: 보고서 유일 정책 ‘{ $policy }’ 전송시 샌드박스 지시자 무시
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: 보고 전용 콘텐츠 보안 정책 “{ $policy }”은 <meta> 요소를 통해 전달되었으므로 허용되지 않습니다. 정책이 무시되었습니다.
