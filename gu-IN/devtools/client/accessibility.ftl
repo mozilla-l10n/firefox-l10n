@@ -39,14 +39,23 @@ accessibility-description-general = ઍક્સેસિબિલિટી ઇ�
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = ચકાસો
 
 ## Color and contrast check
 
+accessibility-contrast-header = રંગ અને કોન્ટ્રાસ્ટ
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = ગણતરી કરવામાં અસમર્થ
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = વિશાળ લખાણ
+    .title = ટેક્સ્ટ 14 પોઇન્ટ અને બોલ્ડ અથવા મોટો, અથવા 18 પોઇન્ટ અથવા મોટો છે.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = સુલભ ટેક્સ્ટ માટે WCAG AA ધોરણો મળે છે. <a>વધુ શીખો</a>
 
 ## Text labels and keyboard checks
 
