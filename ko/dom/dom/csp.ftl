@@ -93,6 +93,7 @@ csp-ignoring-directive-without-values = Content-Security-Policy: 매개 변수�
 csp-ignoring-sources-for-directive = Content-Security-Policy: ‘{ $directive }’ 지시자에 대한 소스를 무시
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: '{ $directive }' 소스 무시(메타 요소로 전달되면 지원하지 않음).
+csp-ignoring-unsafe-eval = Content-Security-Policy: “{ $directive }” 안의 ‘unsafe-eval’ 또는 ‘wasm-unsafe-eval’을 무시합니다.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: 유효하지 않은 nonce나 hash가 없는 “{ $directive }” 안의 ‘strict-dynamic’ 키워드는 모든 스크립트 로드를 막을 수 있음
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: 혼합 콘텐츠 표시 업그레이드로 인해 block-all-mixed-content가 더 이상 사용되지 않으므로 ‘{ $directive }’를 무시합니다.
 # Variables:
@@ -108,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $directive }’
 csp-ignoring-duplicate-source = Content-Security-Policy: 중복된 출처 { $source } 무시
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: { $directive } 안의 "{ $source }" 무시함: nonce-source나 hash-source 명시됨
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: { $directive } 안의 “{ $source }” 무시함: ‘strict-dynamic’이 명시됨
+csp-ignoring-strict-dynamic = Content-Security-Policy: “{ $source }” 소스 무시함(script-src 안에서만 지원됨).
 csp-unrecognized-source = Content-Security-Policy: 알 수 없는 소스 { $source } 파싱 실패
 csp-invalid-source = Content-Security-Policy: 유효하지 않은 소스 { $source }를 파싱할 수 없음
 csp-invalid-port = Content-Security-Policy: { $source }에서 포트를 파싱할 수 없음
