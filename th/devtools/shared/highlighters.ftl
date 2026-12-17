@@ -60,6 +60,12 @@ eyedropper-color-copied = คัดลอกแล้ว
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = ความเปรียบต่าง:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = ความเปรียบต่าง (ข้อความขนาดใหญ่):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = ไม่สามารถคำนวณ
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
@@ -69,6 +75,12 @@ accessibility-infobar-text-label-issue-dialog = กล่องโต้ตอ�
 accessibility-infobar-text-label-issue-document-title = เอกสารต้องมีชื่อเรื่อง
 accessibility-infobar-text-label-issue-embed = เนื้อหาที่ฝังต้องมีป้ายกำกับ
 accessibility-infobar-text-label-issue-figure = รูปภาพที่มีคำอธิบายภาพเพิ่มเติมควรมีป้ายกำกับ
+accessibility-infobar-text-label-issue-fieldset = องค์ประกอบ “fieldset” ต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-fieldset-legend = ใช้องค์ประกอบ “legend” เพื่อกำหนดป้ายกำกับให้กับ “fieldset”
+accessibility-infobar-text-label-issue-form = อิลิเมนต์แบบฟอร์มต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-form-visible = อิลิเมนต์แบบฟอร์มควรมีป้ายกำกับข้อความแบบมองเห็นได้
+accessibility-infobar-text-label-issue-frame = อิลิเมนต์ “frame” ต้องมีป้ายกำกับ
+accessibility-infobar-text-label-issue-glyph = ใช้แอตทริบิวต์ “alt” เพื่อกำหนดป้ายกำกับให้กับอิลิเมนต์ “mglyph”
 accessibility-infobar-text-label-issue-heading = หัวเรื่องต้องมีป้ายกำกับ
 accessibility-infobar-text-label-issue-heading-content = หัวเรื่องควรมีบริบทข้อความที่มองเห็นได้
 accessibility-infobar-text-label-issue-iframe = ใช้แอตทริบิวต์ “title” เพื่ออธิบายเนื้อหา “iframe”
