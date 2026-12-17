@@ -12,9 +12,11 @@
 
 security-check-load-uri-error = Segurtasun Errorea: Agian { $source }-ko edukia ez da kargatzen edo ez du { $target }-ra lotura.
 security-check-same-origin-error = Segurtasun Errorea: Agian { $source }-ko edukiak ez ditu { $target }-ko datuak kargatzen.
+security-external-data-error = Segurtasun-errorea: { $source } helbideko edukia { $target } kargatzen saiatu da, baina ezin da kanpoko daturik kargatu irudi gisa erabiltzean.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = { $className } klaseko objektuarentzako wrapperra sortzeko baimenik ez.
 security-create-wrapper-denied-for-origin = <{ $origin }>-ri { $className } klaseko objektuari bildukia sortzeko baimenik ez.
