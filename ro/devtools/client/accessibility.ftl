@@ -8,6 +8,9 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Inspectorul de accesibilitate permite examinarea arborelui de accesibilitate a paginii actuale, folosit de cititoarele de ecran și alte tehnologii de asistență. <a>Află mai multe</a>
 
 ## Toolbar of the Accessibility panel
 
@@ -22,6 +25,11 @@ accessibility-prefs-button-tooltip = Configurează preferințele
 accessibility-pref-scroll-into-view =
     .label = Derulează înspre vizualizare
     .title = Derulează automat nodul selectat înspre vizualizare
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentație…
+    .title = Află mai multe
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulează:
 
