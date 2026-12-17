@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Alugu n tuffart
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Amaswaḍ n unekcum ittak tagnit i usenqed n useklu n unekcum ɣer usebter amiran, iseqdac ameɣri n ugdil akked titiknulujiyen-nniḍen n tallelt. <a>Issin ugar</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Tasemlit…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Aseklu n tuffart
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Siggez ɣer JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Asenqed n tnekcumt
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Tamlilt
+accessibility-tree-header-name = Isem
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = tacreḍt n uḍris
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Isenqad
+accessibility-sidebar-properties-header = Taɣaṛa
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Ulac asenqed i tkerrist-a.
