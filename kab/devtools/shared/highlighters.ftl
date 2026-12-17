@@ -57,6 +57,9 @@ eyedropper-color-copied = inɣel
 ## accessible object in the Accessibility panel.
 
 accessibility-infobar-contrast-label = Agnil:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Agnil (aḍris ahrawan):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = Asiḍen d awezɣi
 

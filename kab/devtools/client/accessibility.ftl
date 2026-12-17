@@ -32,6 +32,9 @@ accessibility-filter-text-label = Ticraḍ n uḍris
 
 ## Accessibility tree
 
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Siggez ɣer JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Asenqed n tnekcumt
@@ -48,6 +51,7 @@ accessibility-badges-label = Asenqed n tnekcumt
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Isenqad
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Ulac asenqed i tkerrist-a.

@@ -20,6 +20,10 @@ colorpicker-tooltip-contrast-label-large-text = Agnil { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = aḍris ahrawan
     .title = Aḍris n 14 n tneqqiḍin daɣen zur neɣ hraw, neɣ 18 n tneqqiḍin daɣen zur neɣ hraw.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Asiḍen d awezɣi
+    .title = Ddem ini ur nelli ara d afrawan.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Issin ugar
 
