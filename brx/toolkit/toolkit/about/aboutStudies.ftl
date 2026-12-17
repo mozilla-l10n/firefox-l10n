@@ -3,5 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 about-studies-learn-more = गोबां सोलों
+# Displayed for an active study
+about-studies-study-status-active = मावथि
 # Displayed for a study that is already complete
 about-studies-study-status-complete = आबुं
+about-studies-study-remove-button-label = बोखार
