@@ -57,7 +57,13 @@ csp-report-only-generic-violation = Content-Security-Policy: (Report-Only policy
 
 ## Violation reports.
 
+# Variables:
+#   $uri (String) - URI the report was sent to.
+csp-report-invalid-uri = Content-Security-Policy: Tried to send report to invalid URI: “{ $uri }”
 csp-too-many-reports = Content-Security-Policy: Prevented too many CSP reports from being sent within a short period of time.
+# Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy: couldn’t parse report URI: { $uri }
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: The report URI ({ $uri }) should be an HTTP or HTTPS URI.
@@ -80,11 +86,13 @@ csp-block-all-mixed-content = Content-Security-Policy: Blocking insecure request
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unknown-directive = Content-Security-Policy: Couldn’t process unknown directive “{ $directive }”
 csp-unsupported-directive = Content-Security-Policy: Not supporting directive “{ $directive }”. Directive and values will be ignored.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignoring “{ $directive }” since it does not contain any parameters.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoring srcs for directive “{ $directive }”
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignoring source “{ $directive }” (Not supported when delivered via meta element).
+csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ignoring ‘{ $ignored }’ because of ‘{ $directive }’ directive.
@@ -99,9 +107,14 @@ csp-ignoring-duplicate-source = Content-Security-Policy: Ignoring duplicate sour
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignoring “{ $source }” within { $directive }: nonce-source or hash-source specified
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified
 csp-unrecognized-source = Content-Security-Policy: Failed to parse unrecognized source { $source }
+csp-invalid-source = Content-Security-Policy: Couldn’t parse invalid source { $source }
+csp-invalid-port = Content-Security-Policy: Couldn’t parse port in { $source }
 
 ## Other invalid values in a policy.
 
+# Variables:
+#   $host (String) - The invalid host.
+csp-invalid-host = Content-Security-Policy: Couldn’t parse invalid host { $host }
 # Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Ignoring unknown option { $option }
