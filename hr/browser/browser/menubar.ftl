@@ -140,6 +140,18 @@ menu-edit-bidi-switch-text-direction =
     .label = Promijeni smjer teksta
     .accesskey = t
 
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-find-submenu =
+    .label = Pronađi
+menu-edit-find-next =
+    .label = Pronađi sljedeće
+menu-edit-find-previous =
+    .label = Pronađi prethodno
+menu-edit-use-selection-for-find =
+    .label = Koristi odabir za traženje
+
 ## View Menu
 
 menu-view =

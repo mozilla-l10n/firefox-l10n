@@ -6,6 +6,11 @@ about-studies-page-title = Istraživanja
 about-studies-status-enabled = Što je ovo? { -brand-short-name } može s vremena na vrijeme instalirati i pokretati studije.
 about-studies-status-disabled = Ovo je popis studija u kojima ste sudjelovali. Nove studije se neće pokretati.
 about-studies-learn-more = Saznaj više
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Aktualiziraj postavke
+       *[other] Aktualiziraj postavke
+    }
 about-studies-list-no-studies = Niste sudjelovali u niti jednoj studiji.
 # Title above a list of active studies
 about-studies-list-active-title = Aktivne studije
