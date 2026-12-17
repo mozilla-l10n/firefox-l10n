@@ -8,9 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = نشان دسترسی‌پذیری
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = بازرس دسترسی‌پذیری به شما امکان می‌دهد تا درخت دسترسی‌پذیری صفحهٔ جاری را بررسی کنید؛ درختی که توسط صفحه‌خوان‌ها و سایر فناوری‌های کمکی استفاده می‌شود. <a>بیشتر بدانید</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = سرویس دسترسی‌پذیری قابل فعال‌سازی نیست؛ زیرا از طریق تنظیمات حریم خصوصی سرویس‌های دسترسی‌پذیری خاموش شده است.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = انتخاب شیء دسترس‌پذیر از صفحه
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = بررسی مشکلات:
@@ -22,6 +32,11 @@ accessibility-prefs-button-tooltip = پیکربندی تنظیمات
 accessibility-pref-scroll-into-view =
     .label = پیمایش تا قرارگیری در دید
     .title = پیمایش خودکار تا قرار گرفتن گره انتخابی در دید
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = مستندات…
+    .title = بیشتر بدانید
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = شبیه‌سازی:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -52,6 +67,8 @@ accessibility-simulation-documentation = مستندات…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = درخت دسترسی‌پذیری (Accessibility Tree)
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = چاپ در قالب JSON
@@ -62,6 +79,8 @@ accessibility-badges-label = بررسی‌های دسترسی‌پذیری
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = نقش (Role)
+accessibility-tree-header-name = نام
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -79,9 +98,18 @@ accessibility-badge-text-label = برچسب متنی
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = بررسی‌ها
+accessibility-sidebar-properties-header = ویژگی‌ها (Properties)
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = هیچ بررسی‌ای برای این گره وجود ندارد.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = اطلاعات دسترسی‌پذیری در دسترس نیست
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = برای انتخاب گره در درخت دسترسی‌پذیری کلیک کنید
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = برای انتخاب گره در بازرس (Inspector) کلیک کنید
 
 ## Color and contrast check
 
@@ -97,6 +125,9 @@ accessibility-contrast-large-text = متن بزرگ
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = با استانداردهای WCAG AA برای متن دسترس‌پذیر مطابقت دارد. <a>بیشتر بدانید</a>
+accessibility-contrast-annotation-aaa = با استانداردهای WCAG AAA برای متن دسترس‌پذیر مطابقت دارد. <a>بیشتر بدانید</a>
+accessibility-contrast-annotation-fail = با استانداردهای WCAG برای متن دسترس‌پذیر مطابقت ندارد. <a>بیشتر بدانید</a>
 
 ## Text labels and keyboard checks
 

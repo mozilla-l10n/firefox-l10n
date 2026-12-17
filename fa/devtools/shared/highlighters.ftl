@@ -56,3 +56,44 @@ simple-highlighters-settings-button = باز کردن تنظیمات
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = رونوشت برداشته شد
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = کنتراست:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = کنتراست (متن بزرگ):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = محاسبه امکان‌پذیر نیست
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = برای برچسب‌گذاری عنصرهای «area» که دارای صفت «href» هستند، از صفت «alt» استفاده کنید.
+accessibility-infobar-text-label-issue-dialog = پنجره‌های گفتگو (Dialogs) باید برچسب داشته باشند.
+accessibility-infobar-text-label-issue-document-title = اسناد باید دارای عنوان (title) باشند.
+accessibility-infobar-text-label-issue-embed = محتوای تعبیه‌شده (Embedded) باید برچسب‌گذاری شده باشد.
+accessibility-infobar-text-label-issue-figure = شکل‌ها (Figures) با زیرنویس اختیاری باید برچسب‌گذاری شوند.
+accessibility-infobar-text-label-issue-fieldset = عنصرهای «fieldset» باید برچسب‌گذاری شوند.
+accessibility-infobar-text-label-issue-fieldset-legend = از یک عنصر «legend» برای برچسب‌گذاری «fieldset» استفاده کنید.
+accessibility-infobar-text-label-issue-form = عنصرهای فرم باید برچسب‌گذاری شوند.
+accessibility-infobar-text-label-issue-form-visible = عنصرهای فرم باید دارای یک برچسب متنیِ مرئی باشند.
+accessibility-infobar-text-label-issue-frame = عنصرهای «frame» باید برچسب‌گذاری شوند.
+accessibility-infobar-text-label-issue-glyph = برای برچسب‌گذاری عنصرهای «mglyph» از صفت «alt» استفاده کنید.
+accessibility-infobar-text-label-issue-heading = سربرگ‌ها (Headings) باید برچسب‌گذاری شوند.
+accessibility-infobar-text-label-issue-heading-content = سربرگ‌ها باید دارای محتوای متنیِ مرئی باشند.
+accessibility-infobar-text-label-issue-iframe = برای توصیف محتوای «iframe» از صفت «title» استفاده کنید.
+accessibility-infobar-text-label-issue-image = محتوای دارای تصویر باید برچسب‌گذاری شود.
+accessibility-infobar-text-label-issue-interactive = عنصرهای تعاملی باید برچسب‌گذاری شوند.
+accessibility-infobar-text-label-issue-optgroup-label = از صفت «label» برای برچسب‌گذاری یک «optgroup» استفاده کنید.
+accessibility-infobar-text-label-issue-toolbar = هنگامی که بیش از یک نوارابزار در سند وجود دارد، نوارابزارها باید برچسب‌گذاری شوند.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = عنصرهای با قابلیت دریافت فوکوس باید معناشناسیِ (Semantics) تعاملی داشته باشند.
+accessibility-infobar-keyboard-issue-tabindex = از به‌کارگیری صفت «tabindex» با مقدار بزرگ‌تر از صفر خودداری کنید.
+accessibility-infobar-keyboard-issue-action = عنصرهای تعاملی باید از طریق صفحه‌کلید قابل فعال‌سازی باشند.
+accessibility-infobar-keyboard-issue-focusable = عنصرهای تعاملی باید با صفحه‌کلید قابل فوکوس باشند.
+accessibility-infobar-keyboard-issue-focus-visible = عنصر با قابلیت فوکوس ممکن است فاقد استایل مناسبِ حالت فوکوس باشد.
+accessibility-infobar-keyboard-issue-mouse-only = عنصرهای قابل کلیک باید با صفحه‌کلید قابل فوکوس باشند و معناشناسیِ تعاملی داشته باشند.
