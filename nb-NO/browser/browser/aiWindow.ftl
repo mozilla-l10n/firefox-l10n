@@ -542,3 +542,107 @@ smartwindow-tasks-notification-match-body =
     }
 smartwindow-tasks-notification-snooze = Slumre
 smartwindow-tasks-notification-dismiss = Ignorer
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Følger nå med på { $site }. Du får et varsel som dette når det er et treff.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Følger nå med på { $site } og { $extraCount } annen side. Du får et varsel som dette når det er et treff.
+       *[other] Følger nå med på { $site } og { $extraCount } andre sider. Du får et varsel som dette når det er et treff.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Denne oppgaven ble automatisk satt på pause etter { $days } dag uten treff. Du kan gjenoppta den når som helst.
+       *[other] Denne oppgaven ble automatisk satt på pause etter { $days } dager uten treff. Du kan gjenoppta den når som helst.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Denne oppgaven ble automatisk satt på pause etter { $days } dag. Du kan gjenoppta den når som helst.
+       *[other] Denne oppgaven ble automatisk satt på pause etter { $days } dager. Du kan gjenoppta den når som helst.
+    }
+smartwindow-tasks-notification-resume = Fortsett
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Denne oppgaven kunne ikke kjøres. Kontroller den.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Oppgavenavn
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Beskriv i detalj hvilken endring du ønsker å se etter.
+    .label = Varsle meg når
+    .placeholder =
+        Eksempler:
+        Nye JBL Tune 670NC-hodetelefoner under 500 NOK (ikke overhalt).
+        Lasagneoppskriften finnes på bloggens hjemmeside.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Legg til opptil { $maxPages } side.
+           *[other] Legg til opptil { $maxPages } sider.
+        }
+    .label = Sider å følge med på
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-day-label = Dag
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Daglig
+smartwindow-tasks-form-schedule-weekly =
+    .label = Ukentlig
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Søndag
+smartwindow-tasks-form-weekday-monday =
+    .label = Mandag
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Tirsdag
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Onsdag
+smartwindow-tasks-form-weekday-thursday =
+    .label = Torsdag
+smartwindow-tasks-form-weekday-friday =
+    .label = Fredag
+smartwindow-tasks-form-weekday-saturday =
+    .label = Lørdag
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Opprett
+smartwindow-tasks-form-cancel-button = Avbryt
+smartwindow-tasks-form-save-button = Lagre endringer
+smartwindow-tasks-delete-button =
+    .aria-label = Slett oppgave
+smartwindow-tasks-edit-button = Rediger
+smartwindow-tasks-pause-button = Pause
+smartwindow-tasks-resume-button = Fortsett
+smartwindow-tasks-check-now-button =
+    .label = Sjekk nå
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Skriv det for meg
