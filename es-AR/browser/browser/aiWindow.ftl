@@ -611,6 +611,9 @@ smartwindow-tasks-delete-button =
 smartwindow-tasks-edit-button = Editar
 smartwindow-tasks-pause-button = Pausar
 smartwindow-tasks-resume-button = Continuar
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Escribilo por mí
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = Generando…
@@ -633,6 +636,7 @@ smartwindow-tasks-page-description = { -smart-window-brand-name } puede seguir l
 smartwindow-tasks-page-unavailable-title = Las tareas de { -smart-window-brand-name } no están disponibles en su región
 smartwindow-tasks-page-unavailable-message = Conocer más <a data-l10n-name="smart-window-link">sobre { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = Las tareas de { -smart-window-brand-name } están bloqueadas en los controles de IA
+smartwindow-tasks-page-empty-title = Seguir lo que importa
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Activa
 # Heading for the group of paused tasks on the Tasks page.
@@ -680,6 +684,8 @@ smartwindow-tasks-form-error-max-urls =
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.
 smartwindow-tasks-error-active-limit = Se alcanzó el límite de tareas activas. Hay que pausar o borrar una para agregar o reanudar otra.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = No se pudo escribir una sugerencia. Intente nuevamente.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -691,8 +697,22 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultado
+smartwindow-tasks-details-pages = Páginas para seguir
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Notificarme cuando
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Revisar diariamente a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Revisar semanalmente los domingos a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Revisar semanalmente los lunes a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Revisar semanalmente los martes a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Revisar semanalmente los miércoles a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Revisar semanalmente los jueves a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Revisar semanalmente los viernes a las { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Revisar semanalmente los sábados a las { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 
