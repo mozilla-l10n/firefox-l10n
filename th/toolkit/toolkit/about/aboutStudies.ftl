@@ -4,6 +4,8 @@
 
 about-studies-status-enabled = สิ่งนี้คืออะไร? { -brand-short-name } อาจติดตั้งและเรียกใช้การศึกษาเป็นครั้งคราว
 about-studies-status-disabled = นี่คือรายการของการศึกษาที่คุณเข้าร่วม ไม่มีการศึกษาใหม่ที่จะทำงาน
+about-studies-learn-more = เรียนรู้เพิ่มเติม
+about-studies-list-no-studies = คุณไม่ได้เข้าร่วมในการศึกษาใด ๆ
 # Title above a list of active studies
 about-studies-list-active-title = การศึกษาที่ใช้งานอยู่
 # Title above a list of completed studies
