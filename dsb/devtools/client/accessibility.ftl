@@ -57,6 +57,8 @@ accessibility-filter-text-label = Tekstowe pópisanja
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Žeden
 accessibility-simulation-protanopia = Protanopija (čerwjenoslěposć)
 accessibility-simulation-deuteranopia = Deuteranopija (zelenoslěposć)
 accessibility-simulation-tritanopia = Tritanopija (módroslěposć)

@@ -6,6 +6,11 @@ about-studies-page-title = Studije
 about-studies-status-enabled = Što to je? { -brand-short-name } móže hdys a hdys studije instalować a přewjesć.
 about-studies-status-disabled = To je lisćina studijow, na kotrychž sće so wobdźělił. Nowe studije so njepřewjedu.
 about-studies-learn-more = Dalše informacije
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Nastajenja aktualizować
+       *[other] Nastajenja aktualizować
+    }
 about-studies-list-no-studies = Njejsće so na žanej studiji wobdźělił.
 # Title above a list of active studies
 about-studies-list-active-title = Aktiwne studije

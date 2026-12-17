@@ -61,3 +61,10 @@
         [true] Inteligentne wokno
        *[false] Inteligentne wokno
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Konto Mozilla
+       *[title] Konto Mozilla
+    }

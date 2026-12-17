@@ -64,6 +64,8 @@ onboarding-theme-primary-button-label = Dokónčeny
 
 onboarding-animations-pause-button =
     .label = Animacije zastajić
+onboarding-animations-play-button =
+    .label = Animacije wothrać
 
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation

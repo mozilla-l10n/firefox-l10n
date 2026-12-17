@@ -653,6 +653,42 @@ smartwindow-tasks-pause-button = Apstādināt
 smartwindow-tasks-resume-button = Atsākt
 smartwindow-tasks-check-now-button =
     .label = Pārbaudīt tagad
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Iesaki formulējumu
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Tiek ģenerēts…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Ieteikt vēlreiz
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Izveidot uzdevumu
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Obligāti
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Uzdevumi
+smartwindow-tasks-page-create-button = Izveidot uzdevumu
+smartwindow-tasks-page-description = { -smart-window-brand-name } var skatīties cenas un saturu jūsu izvēlētajās lapās. Jūs saņemsiet paziņojumu, kad tiks atrasta atbilstība.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name } uzdevumi jūsu reģionā nav pieejami
+smartwindow-tasks-page-unavailable-message = Uzziniet vairāk <a data-l10n-name="smart-window-link">par { -smart-window-brand-name } </a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name } uzdevumi ir bloķēti AI vadīklās
+smartwindow-tasks-page-empty-description = Izveidojiet uzdevumu, lai izsekotu cenas vai saturu izvēlētajās lapās. Jūs saņemsiet paziņojumu, kad { -smart-window-brand-name } atradīs atbilstību.
+smartwindow-tasks-page-empty-title = Skatieties, kas ir svarīgs
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktīvs
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Apturēts
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } no { $limit }
 
 ## Schedule shown on a task's details
 ## Variables:

@@ -759,6 +759,14 @@ smartwindow-tasks-status-paused = Zastajony
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Bok wobglědowaś
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Njewobglědujom wěcej { $monitorName } a som wótwónoźeł toś ten nadawk.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Pśetergnjone. Dajo něco druge, z kótarymž móžom wam pomagaś?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Pśeglědane, njewótpowědujo wašomu nadawkoju. Pśeglědajśo pózdźej hyšći raz.
 
 ## Alert deletion confirmation
 
