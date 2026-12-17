@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: การตั้งค่าของหน้าได้ปิดกั้นสไตล์แบบอินไลน์ ({ $effectiveDirective }) จากการนำไปใช้เนื่องจากละเมิดคำสั่งต่อไปนี้: “{ $directive }” โปรดพิจารณาใช้แฮช ('sha256-{ $hash }' ต้องการ 'unsafe-hashes' สำหรับแอตทริบิวต์ของสไตล์) หรือ nonce
+csp-report-only-inline-style-violation = Content-Security-Policy: (นโยบาย Report-Only) การตั้งค่าของหน้าจะปิดกั้นสไตล์แบบอินไลน์ ({ $effectiveDirective }) จากการนำไปใช้เนื่องจากละเมิดคำสั่งต่อไปนี้: “{ $directive }” โปรดพิจารณาใช้แฮช ('sha256-{ $hash }' ต้องการ 'unsafe-hashes' สำหรับแอตทริบิวต์ของสไตล์) หรือ nonce
+csp-inline-script-violation = Content-Security-Policy: การตั้งค่าของหน้าได้ปิดกั้นสคริปต์แบบอินไลน์ ({ $effectiveDirective }) จากการเรียกใช้งานเนื่องจากละเมิดคำสั่งต่อไปนี้: “{ $directive }” โปรดพิจารณาใช้แฮช ('sha256-{ $hash }') หรือ nonce
+csp-report-only-inline-script-violation = Content-Security-Policy: (นโยบาย Report-Only) การตั้งค่าของหน้าจะปิดกั้นสคริปต์แบบอินไลน์ ({ $effectiveDirective }) จากการเรียกใช้งานเนื่องจากละเมิดคำสั่งต่อไปนี้: “{ $directive }” โปรดพิจารณาใช้แฮช ('sha256-{ $hash }') หรือ nonce
+csp-event-handler-violation = Content-Security-Policy: การตั้งค่าของหน้าได้ปิดกั้นตัวจัดการเหตุการณ์ ({ $effectiveDirective }) จากการเรียกใช้งานเนื่องจากละเมิดคำสั่งต่อไปนี้: “{ $directive }” โปรดพิจารณาใช้แฮช ('sha256-{ $hash }') ร่วมกับ 'unsafe-hashes'
+csp-report-only-event-handler-violation = Content-Security-Policy: (นโยบาย Report-Only) การตั้งค่าของหน้าจะปิดกั้นตัวจัดการเหตุการณ์ ({ $effectiveDirective }) จากการเรียกใช้งานเนื่องจากละเมิดคำสั่งต่อไปนี้: “{ $directive }” โปรดพิจารณาใช้แฮช ('sha256-{ $hash }') ร่วมกับ 'unsafe-hashes'
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI ของรายงา�
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: ไซต์ ({ $origin }) มีนโยบาย Report-Only ที่ไม่มีคำสั่ง report-uri หรือ report-to-directive  CSP จะไม่ปิดกั้นและไม่สามารถรายงานการละเมิดนโยบายนี้ได้
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: กำลังเพิกเฉยกลุ่มคำสั่ง report-to ‘{ $group }’ ซึ่งมีโทเค็น ‘{ $character }’ ที่ไม่ถูกต้อง
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: ละเลยต�
 csp-ignoring-unsafe-eval = Content-Security-Policy: ละเลย ‘unsafe-eval’ หรือ ‘wasm-unsafe-eval’ ที่อยู่ภายใน “{ $directive }”
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: คำสำคัญ ‘strict-dynamic’ ที่อยู่ภายใน “{ $directive }” ที่ไม่มี nonce หรือแฮชที่ถูกต้องอาจปิดกั้นสคริปต์ทั้งหมดไม่ให้โหลดได้
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: ละเลย ‘{ $directive }’ เนื่องจากการอัปเกรดการแสดงผลเนื้อหาแบบผสมทำให้ block-all-mixed-content ถูกเลิกใช้
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: กำลังละเว้นคำสั่ง ‘{ $directive }’ เนื่องจากโทเค็นมีอักขระ ‘{ $token }’ ซึ่งไม่ถูกต้อง
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: ละเลย ‘{ $ignored }’ เนื่องจากคำสั่ง ‘{ $directive }’
