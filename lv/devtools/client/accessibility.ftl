@@ -5,6 +5,61 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Piekļūstamības pakalpojumu nevar ieslēgt. Tas ir izslēgts ar piekļūstamības pakalpojuma iestatījumu.
+
+## Toolbar of the Accessibility panel
+
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Izvēlieties piekļūstamības objektu lapā
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+
+## Accessibility tree
+
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informācija par piekļūstamo objektu nav pieejama
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Klikšķiniet, lai pieejamības kokā atlasītu mezglu
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Klikšķiniet, lai atlasītu aplūkojamo elementu
+
+## Color and contrast check
+
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Uzzināt vairāk
 accessibility-text-label-header = Teksta etiķetes un nosaukumi
 accessibility-keyboard-header = Tastatūra
