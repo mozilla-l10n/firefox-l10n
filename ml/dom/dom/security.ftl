@@ -17,3 +17,4 @@ security-check-same-origin-error = സുരക്ഷാപിശക്: { $sour
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = { $className } എന്ന ക്ലാസ്സിന്റെ ഒബ്ജക്ടിനുള്ള റാപ്പര്‍ ഉണ്ടാക്കുവാനുള്ള അനുവാദം <{ $origin }>-നു് ലഭ്യമല്ല.
