@@ -5,8 +5,58 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = कोई नहीं
+accessibility-filter-keyboard = कीबोर्ड
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+
+## Accessibility tree
+
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+
+## Color and contrast check
+
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = गणना करने में असमर्थ
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = अधिक जानें
 accessibility-keyboard-header = कीबोर्ड
+
+## These strings are used in the overlay displayed when running an audit in the accessibility panel
+
 
 ## Text entries that are used as text alternative for icons that depict accessibility issues.
 
@@ -21,3 +71,8 @@ accessibility-fail =
 
 accessibility-text-label-issue-dialog = संवादों को लेबल किया जाना चाहिए। <a>अधिक जानें</a>
 accessibility-text-label-issue-document-title = दस्तावेजों में एक <code> शीर्षक </code> होना चाहिए। <a>अधिक जानें</a>
+
+## Text entries for a paragraph used in the accessibility panel sidebar's checks section
+## that describe that currently selected accessible object has a keyboard accessibility
+## issue.
+

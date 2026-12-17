@@ -12,6 +12,10 @@
 ## ratio of the text color against its background.
 
 colorpicker-tooltip-contrast-label = निरूपण:
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = गणना करने में असमर्थ
+    .title = ऐसा रंग चुनें जो पारदर्शी ना हो।
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = अधिक जानें
 
