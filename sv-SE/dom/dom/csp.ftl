@@ -25,6 +25,10 @@
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = Content-Security-Policy: Sidans inställningar blockerade en JavaScript-eval ({ $effectiveDirective }) från att köras eftersom den bryter mot följande direktiv: “{ $directive }” ( Saknar 'unsafe-eval')
+csp-report-only-eval-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en JavaScript-eval ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: “{ $directive }” ( Saknar 'unsafe-eval')
+csp-wasm-eval-violation = Content-Security-Policy: Sidans inställningar blockerade WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” ( Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” ( Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
@@ -34,12 +38,21 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Repor
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: Sidans inställningar blockerade tilldelning till en injektionssink eftersom den bryter mot följande direktiv: "require-trusted-types-for 'script'"
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera tilldelning till en injektionssink eftersom den bryter mot följande direktiv: "require-trusted-types-for 'script'"
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Sidans inställningar blockerade en stil ({ $effectiveDirective }) på { $source } från att tillämpas eftersom den bryter mot följande direktiv: "{ $directive }"
+csp-report-only-style-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en stil ({ $effectiveDirective }) på { $source } från att tillämpas eftersom den bryter mot följande direktiv: "{ $directive }"
+csp-script-violation = Content-Security-Policy: Sidans inställningar blockerade ett skript ({ $effectiveDirective }) på { $source } från att exekveras eftersom det bryter mot följande direktiv: “{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera ett skript ({ $effectiveDirective }) vid { $source } från att exekveras eftersom det bryter mot följande direktiv: “{ $directive }”
+csp-worker-violation = Content-Security-Policy: Sidans inställningar blockerade ett arbetsskript ({ $effectiveDirective }) på { $source } från att exekveras eftersom det bryter mot följande direktiv: “{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera ett arbetsskript ({ $effectiveDirective }) på { $source } från att exekveras eftersom det bryter mot följande direktiv: “{ $directive }”
+csp-generic-violation = Content-Security-Policy: Sidans inställningar blockerade laddningen av en resurs ({ $effectiveDirective }) på { $source } eftersom den bryter mot följande direktiv: "{ $directive }"
 csp-report-only-generic-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera laddningen av en resurs ({ $effectiveDirective }) på { $source } eftersom den bryter mot följande direktiv: "{ $directive }"
 
 ## Violation reports.
@@ -54,6 +67,9 @@ csp-report-uri-parse-error = Content-Security-Policy: kunde inte tolka rapport-U
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: Rapport-URI:n ({ $uri }) ska vara en HTTP eller HTTPS URI.
+# Variables:
+#   $origin (String) - Origin of the page with the policy.
+csp-report-only-without-reporting = Content-Security-Policy: Den här webbplatsen ({ $origin }) har en Report-Only-policy utan ett report-uri-direktiv eller ett report-to-direktiv. CSP kommer inte att blockera och kan inte rapportera överträdelser av denna policy.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -90,6 +106,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ignorerar ‘{ $igno
 
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignorerar duplikat källa { $source }
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorerar "{ $source }" inom { $directive }: 'strict-dynamic' specificerad
+csp-unrecognized-source = Content-Security-Policy: Kunde inte tolka okänd källa { $source }
 csp-invalid-source = Content-Security-Policy: Kunde inte tolka ogiltig källa { $source }
 csp-invalid-port = Content-Security-Policy: Kan inte tolka porten i { $source }
 
@@ -114,6 +131,9 @@ csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Mottog et
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Mottog en ogiltig token för direktivet ‘require-trusted-types-for‘: { $token }; väntade ‘script’
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-trusted-types-expression = Content-Security-Policy: Mottog en ogiltig token för direktivet ‘trusted-types‘: { $token }
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorerar sandbox direktiv när de levereras i en report-only policy ‘{ $policy }’
