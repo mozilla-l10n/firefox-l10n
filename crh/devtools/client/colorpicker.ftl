@@ -11,6 +11,7 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Tezat:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = balaban metin
     .title = Metin 14 punto ve qoyu yaki daa balaban, ya da 18 punto yaki daa büyük.
