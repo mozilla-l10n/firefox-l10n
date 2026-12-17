@@ -56,3 +56,38 @@ simple-highlighters-settings-button = سیٹنگز کھولو
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = نقل شدہ
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = "علاقہ" عناصر کوں لیبل کرݨ کیتے "alt" وصف استعمال کرو جنہاں وِچ "href" وصف ہے۔
+accessibility-infobar-text-label-issue-dialog = مکالمیاں کوں لیبال لاوݨا چاہیدا ہے
+accessibility-infobar-text-label-issue-document-title = دستاویزات دا ہک عنوان ہووݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-embed = ایمبیڈڈ مواد کوں لیبل لاوݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-figure = اختیاری کیپشن والے اعداد و شمار تے لیبل لاوݨا چاہیدا ہے۔
+accessibility-infobar-text-label-issue-fieldset = "فیلڈ سیٹ" عناصر کوں لیبل لاوݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-fieldset-legend = "فیلڈ سیٹ" کوں لیبل کرݨ کیتے "لیجنڈ" عنصر دا استعمال کرو۔
+accessibility-infobar-text-label-issue-form = فارم دے عناصر کوں لیبل لاوݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-form-visible = فارم دے عناصر وِچ نشابر ٹیکسٹ لیبل ہووݨا چاہیدا ہے۔
+accessibility-infobar-text-label-issue-frame = "فریم" عناصر کوں لیبل لاوݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-glyph = "mglyph" عناصر کوں لیبل کرݨ کیتے "alt" وصف استعمال کرو۔
+accessibility-infobar-text-label-issue-heading = عنواناں تے لیبل لاوݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-heading-content = عنواناں وِچ نشابر متن دا مواد ہووݨا چاہیدا ہے۔
+accessibility-infobar-text-label-issue-iframe = "iframe" مواد کوں بیان کرݨ کیتے "عنوان" وصف استعمال کرو۔
+accessibility-infobar-text-label-issue-image = تصویراں دے نال مواد تے لیبل لڳا ہووݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-interactive = انٹرایکٹو عناصر دا لیبل لڳا ہووݨ ضروری ہے۔
+accessibility-infobar-text-label-issue-optgroup-label = "آپٹ گروپ" کوں لیبل کرݨ کیتے "لیبل" وصف استعمال کرو۔
+accessibility-infobar-text-label-issue-toolbar = ہک کنوں زیادہ ٹول بار ہووݨ تے ٹول بار تے لیبل لاوݨ ضروری ہے۔
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = فوکس ایبل عناصر وِچ انٹرایکٹو سیمنٹکس ہووݨا چاہیدا ہے۔
+accessibility-infobar-keyboard-issue-tabindex = صفر کنوں زیادہ "tabindex" وصف استعمال کرݨ کنوں گریز کرو۔
+accessibility-infobar-keyboard-issue-action = کی بورڈ دا استعمال کریندے ہوئے انٹرایکٹو عناصر کوں چالو کرݨ دے قابل ہووݨا چاہیدا ہے۔
+accessibility-infobar-keyboard-issue-focusable = انٹرایکٹو عناصر توجہ دے قابل ہووݨے چاہیدے ہن۔
+accessibility-infobar-keyboard-issue-focus-visible = فوکس ایبل عنصر وِچ فوکس اسٹائل غائب تھی سڳدا ہے۔
+accessibility-infobar-keyboard-issue-mouse-only = کلک کرݨ دے قابل عناصر توجہ دے قابل ہووݨے چاہیدے ہن تے انہاں وِچ انٹرایکٹو سیمنٹکس ہووݨا چاہیدا ہے۔
