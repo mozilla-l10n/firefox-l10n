@@ -79,14 +79,28 @@ accessibility-badge-text-label = etichetă text
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Verificări
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Nicio verificare pentru acest nod.
 
 ## Color and contrast check
 
+accessibility-contrast-header = Culoare și contrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Imposibil de calculat
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = text mare
+    .title = Textul este cu caractere aldine, de 14 puncte sau mai mare ori de 18 puncte sau mai mare.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Întrunește standardele WCAG AA pentru accesibilitatea textelor. <a>Află mai multe</a>
+accessibility-contrast-annotation-aaa = Întrunește standardele WCAG AAA pentru accesibilitatea textelor. <a>Află mai multe</a>
+accessibility-contrast-annotation-fail = Nu întrunește standardele WCAG pentru accesibilitatea textelor. <a>Află mai multe</a>
 
 ## Text labels and keyboard checks
 

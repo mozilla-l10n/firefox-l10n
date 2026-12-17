@@ -11,11 +11,19 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Contrast:
 # Label of the contrast ratio, used when the criteria used to evaluate it is the
 # one for large text.
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = Contrast { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = text mare
+    .title = Textul este cu caractere aldine, de 14 puncte sau mai mare ori de 18 puncte sau mai mare.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Imposibil de calculat
+    .title = Alege o culoare care să nu fie transparentă.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Află mai multe
 
@@ -24,3 +32,6 @@ colorpicker-tooltip-contrast-learn-more = Află mai multe
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Întrunește standardele WCAG AA pentru accesibilitatea textelor. Calculat în raport cu fundalul: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Întrunește standardele WCAG AAA pentru accesibilitatea textelor. Calculat în raport cu fundalul: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Nu întrunește standardele WCAG pentru accesibilitatea textelor. Calculat în raport cu fundalul: { $backgroundColor }
