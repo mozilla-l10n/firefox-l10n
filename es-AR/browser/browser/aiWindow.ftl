@@ -722,12 +722,44 @@ smartwindow-tasks-status-paused = Pausada
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+smartwindow-tasks-chat-setup = Vamos a crear una tarea para seguir esta página. Cuantos más detalles se incluyan sobre lo que se está buscando, mejor.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    No se puede seguir esta página — El seguimiento funciona en páginas web normales, no en las pantallas internas de { -brand-short-name }.<br/>
+    Abra la página que quiere seguir y escriba { $command } allí.
+# Fallback name used for $monitorName when the watched page has no title.
+smartwindow-tasks-chat-default-name = Seguimiento de página
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Revisaré { $monitorName } diariamente a las { DATETIME($time, hour: "numeric", minute: "2-digit") }. Avisaré cuando encuentre contenido que coincida con la tarea. Se puede ver o editar esta tarea en cualquier momento en <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Revisaré { $monitorName } semanalmente cada { DATETIME($time, weekday: "long") } a las { DATETIME($time, hour: "numeric", minute: "2-digit") }. Avisaré cuando encuentre contenido que coincida con la tarea. Se puede ver o editar esta tarea en cualquier momento en <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Dejé de seguir { $monitorName } y eliminé esta tarea.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Cancelada. ¿Hay algo más en lo que pueda ayudar?
 
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = ¿Borrar esta tarea?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } ya no seguirá estas páginas. Para dejar de seguir temporalmente, se debe pausar en su lugar.
 smartwindow-tasks-delete-dialog-confirm-button = Borrar
 
 ## Used in the header to show the last check result
@@ -745,8 +777,11 @@ smartwindow-tasks-history-no-match = Sin coincidencia
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } no pudo conectarse a esta página, así que no se comparó nada. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-timeout = La página tardó demasiado en responder. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } alcanzó su límite de pedidos por ahora. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } alcanzó su límite de capacidad. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } está procesando demasiadas solicitudes en este momento. Esta tarea volverá a intentarlo en el próximo horario programado.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
