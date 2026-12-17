@@ -7,6 +7,18 @@
 ### Inspector’s color picker tooltip and by color inputs in web pages
 ### (<input type="color">).
 
+# A title text for the spectrum dragger panel in the color picker tooltip.
+colorpicker-tooltip-spectrum-dragger-title = Spectre
+# A title text for the eyedropper in the color picker tooltip.
+colorpicker-tooltip-eyedropper-title = Sélectionner une couleur sur la page
+# A title text for the closest color name shown in the color picker tooltip, used together with the actual color.
+# Variables:
+#   $colorName (String): the color name the current color is closest to.
+colorpicker-tooltip-color-name-title = Couleur la plus proche : { $colorName }
+# A title text for the hue slider in the color picker tooltip.
+colorpicker-tooltip-hue-slider-title = Teinte
+# A title text for the alpha slider in the color picker tooltip.
+colorpicker-tooltip-alpha-slider-title = Opacité
 
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
