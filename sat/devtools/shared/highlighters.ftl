@@ -60,10 +60,18 @@ eyedropper-color-copied = ᱱᱚᱠᱚᱞᱮᱱᱟ
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = ᱠᱚᱱᱴᱨᱟᱥᱴ ᱺ
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = ᱠᱚᱱᱴᱨᱟᱥᱴ (ᱢᱟᱨᱟᱝ ᱚᱞ)
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = ᱞᱮᱠᱷᱟ ᱵᱟᱭ ᱜᱚᱱᱚᱜ ᱠᱟᱱᱟ
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = “alt” ᱮᱴᱨᱤᱵᱭᱩᱴ ᱵᱮᱵᱷᱟᱨ ᱢᱮ “area” ᱱᱚᱢᱩᱱᱟ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱡᱟᱦᱟᱸ ᱴᱷᱮᱱ “href” ᱮᱴᱨᱤᱵᱭᱩᱴ ᱢᱮᱱᱟᱜᱼᱟ ᱾
+accessibility-infobar-text-label-issue-dialog = ᱰᱟᱭᱞᱚᱜᱽ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
 accessibility-infobar-text-label-issue-document-title = ᱫᱚᱞᱤᱞ ᱨᱮ ᱢᱤᱫᱴᱟᱝ ᱧᱩᱛᱩᱢ ᱛᱟᱦᱮᱸᱱ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
 accessibility-infobar-text-label-issue-embed = ᱵᱟᱹᱭᱥᱟᱹᱣ ᱠᱟᱱ ᱡᱤᱱᱤᱥ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾
 accessibility-infobar-text-label-issue-figure = ᱪᱤᱛᱟᱹᱨ ᱥᱟᱶ ᱚᱯᱥᱚᱱᱟᱞ ᱠᱚᱯᱥᱚᱱ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱠᱟᱜ ᱠᱟᱛᱷᱟ ᱾

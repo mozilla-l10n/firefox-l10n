@@ -11,14 +11,27 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = ᱠᱚᱱᱴᱨᱟᱥᱴ ᱺ
 # Label of the contrast ratio, used when the criteria used to evaluate it is the
 # one for large text.
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
 colorpicker-tooltip-contrast-label-large-text = ᱠᱚᱱᱴᱨᱟᱥᱴ { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = ᱢᱟᱨᱟᱝ ᱚᱞ
+    .title = ᱚᱞ ᱫᱚ 14 ᱫᱷᱟᱯ ᱟᱨ ᱵᱚᱞᱰ ᱥᱮ ᱢᱟᱨᱟᱝ ᱜᱮᱭᱟ, ᱥᱮ 18 ᱫᱷᱟᱯ ᱥᱮ ᱢᱟᱨᱟᱝ ᱜᱮᱭᱟ ᱾
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = ᱞᱮᱠᱷᱟ ᱵᱟᱭ ᱜᱚᱱᱚᱜ ᱠᱟᱱᱟ
+    .title = ᱢᱤᱫᱴᱟᱝ ᱨᱚᱝ ᱵᱟᱪᱷᱟᱣ ᱢᱮ ᱡᱟᱦᱟᱸ ᱫᱚ ᱯᱟᱨᱫᱚᱨᱥᱤ ᱜᱮᱭᱟ ᱾
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = ᱰᱷᱮᱨ ᱥᱮᱬᱟᱭ ᱢᱮ
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = ᱫᱚ WCAG AA ᱢᱟᱱᱚᱠ ᱢᱟᱱᱟᱣᱮᱫᱟᱭ ᱮᱠᱥᱮᱥᱤᱵᱚᱞ ᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱛᱮ ᱾ ᱵᱮᱠᱜᱽᱨᱟᱣᱱᱰ ᱵᱤᱨᱩᱫᱷ ᱦᱤᱥᱟᱹᱵ ᱮᱱᱟ ᱺ { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = ᱫᱚ WCAG AAA ᱢᱟᱱᱚᱠ ᱢᱟᱱᱟᱣᱮᱫᱟᱭ ᱮᱠᱥᱮᱥᱤᱵᱚᱞ ᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱛᱮ ᱾ ᱵᱮᱠᱜᱽᱨᱟᱣᱱᱰ ᱵᱤᱨᱩᱫᱷ ᱦᱤᱥᱟᱹᱵ ᱮᱱᱟ ᱺ { $backgroundColor }
+colorpicker-tooltip-contrast-fail = ᱮᱠᱥᱮᱥᱤᱵᱚᱞ ᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱛᱮ WCAG ᱢᱟᱱᱚᱠ ᱵᱟᱭ ᱢᱟᱱᱟᱣᱮᱫᱟᱭ ᱾ ᱵᱮᱠᱜᱽᱨᱟᱣᱱᱰ ᱵᱤᱨᱩᱫᱷ ᱦᱤᱥᱟᱹᱵ ᱮᱱᱟ ᱺ { $backgroundColor }
