@@ -93,6 +93,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy : La directive 
 csp-ignoring-sources-for-directive = Content-Security-Policy : Attributs src ignorés pour la directive « { $directive } »
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy : La source « { $directive } » a été ignorée (Non pris en charge lorsque transmis par un élément « meta »).
+csp-ignoring-unsafe-eval = Content-Security-Policy : Les attributs « unsafe-eval » ou « wasm-unsafe-eval » sont ignorés dans « { $directive } ».
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy : Le mot clé « strict-dynamic » dans « { $directive } » sans nonce ni empreinte valides peut bloquer le chargement de l’ensemble des scripts.
 csp-obsolete-block-all-mixed-content = Content-Security-Policy : La source « { $directive } » est ignorée, car la mise à niveau de l’affichage du contenu mixte rend obsolète la directive block-all-mixed-content.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
@@ -107,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy : « { $ignored } 
 csp-ignoring-duplicate-source = Content-Security-Policy : La source dupliquée « { $source } » a été ignorée.
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy : « { $source } » ignoré à l’intérieur de { $directive } : l’attribut « nonce-source » ou « hash-source » est spécifié
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy : « { $source } » ignoré à l’intérieur de { $directive } : l’attribut « strict-dynamic » est spécifié
+csp-ignoring-strict-dynamic = Content-Security-Policy : La source « { $source } » a été ignorée (Uniquement prise en charge dans script-src).
 csp-unrecognized-source = Content-Security-Policy : Impossible d’analyser la source non-reconnue { $source }
 csp-invalid-source = Content-Security-Policy : Impossible d’analyser la source invalide { $source }
 csp-invalid-port = Content-Security-Policy : Impossible d’analyser le port dans { $source }
