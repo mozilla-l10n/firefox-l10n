@@ -44,6 +44,10 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Csak 
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-worker-violation = Content-Security-Policy: Az oldal beállításai letiltották egy worker parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy worker parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-generic-violation = Content-Security-Policy: Az oldal beállításai letiltották egy erőforrás ({ $effectiveDirective }) betöltését itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy erőforrás ({ $effectiveDirective }) betöltését itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 
 ## Violation reports.
 
