@@ -82,6 +82,7 @@ csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ar ger-alc'h
 ##   $directive (String) - Name of the directive containing the source (e.g. “script-src-elem”).
 
 csp-ignoring-duplicate-source = Content-Security-Policy: O leuskel a-gostez mammennoù eilet { $source }
+csp-ignoring-strict-dynamic = Content-Security-Policy: O leuskel an tarzh “{ $source }” a-gostez (N'eo skoret e script-src nemetken).
 csp-unrecognized-source = Content-Security-Policy: C'hwitadenn war dezrannañ an tarzh dianav { $source }
 csp-invalid-source = Content-Security-Policy: N'haller ket dezrannañ an tarzh didalvoudek { $source }
 csp-invalid-port = Content-Security-Policy: N'haller ket dezrannañ ar porzh e-barzh { $source }
