@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Turvaviga: sisu aadressil { $source } ei tohi laadida ega linkida aadressile { $target }.
 security-check-same-origin-error = Turvaviga: sisu aadressil { $source } ei tohi laadida andmeid aadressilt { $target }.
+security-external-data-error = Turvaviga: sisu aadressil { $source } üritas laadida andmeid aadressilt { $target }, kuid ei tohi seda teha, kui teda kasutatakse pildina.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
