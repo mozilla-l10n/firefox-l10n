@@ -12,6 +12,8 @@
 ## ratio of the text color against its background.
 
 colorpicker-tooltip-contrast-label = Ceerungal:
+# Link to the documentation about color contrast.
+colorpicker-tooltip-contrast-learn-more = Jokku taro
 
 ## Tooltips of the contrast ratio, describing how it rates against the Web
 ## Content Accessibility Guidelines (WCAG).
