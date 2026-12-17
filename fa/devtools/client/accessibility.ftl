@@ -5,6 +5,101 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = بررسی مشکلات:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = پیکربندی تنظیمات
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = پیمایش تا قرارگیری در دید
+    .title = پیمایش خودکار تا قرار گرفتن گره انتخابی در دید
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = شبیه‌سازی:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = نمایش ترتیب فوکوس کلید Tab
+    .title = نمایش ترتیب حرکت کلید Tab میان عنصرها و شاخص Tab (tabindex) آن‌ها.
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = هیچ‌کدام
+accessibility-filter-all = همهٔ موارد
+accessibility-filter-contrast = کنتراست
+accessibility-filter-keyboard = صفحه‌کلید
+accessibility-filter-text-label = برچسب‌های متنی
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = پروتانوپیا (بدون رنگ قرمز)
+accessibility-simulation-deuteranopia = دوترانوپیا (بدون رنگ سبز)
+accessibility-simulation-tritanopia = تریتانوپیا (بدون رنگ آبی)
+accessibility-simulation-contrast-loss = افت کنتراست
+accessibility-simulation-achromatopsia = آکروماتوپسی (بدون رنگ)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = مستندات…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = چاپ در قالب JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = بررسی‌های دسترسی‌پذیری
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = کنتراست
+    .aria-label = هشدار کنتراست
+    .title = با استانداردهای WCAG برای متن دسترس‌پذیر مطابقت ندارد.
+accessibility-badge-keyboard = صفحه‌کلید
+    .title = با استانداردهای WCAG برای دسترسی‌پذیری صفحه‌کلید مطابقت ندارد.
+accessibility-badge-text-label = برچسب متنی
+    .title = با استانداردهای WCAG برای جایگزین متنی مطابقت ندارد.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = بررسی‌ها
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = هیچ بررسی‌ای برای این گره وجود ندارد.
+
+## Color and contrast check
+
+accessibility-contrast-header = رنگ و کنتراست
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = محاسبه امکان‌پذیر نیست
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = متن بزرگ
+    .title = متن ۱۴ پوینت و درشت (bold) یا بزرگ‌تر، و یا ۱۸ پوینت یا بزرگ‌تر است.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = بیش‌تر بدانید
 accessibility-text-label-header = نام‌ها و برچسب‌های متنی
 accessibility-keyboard-header = صفحه‌کلید
