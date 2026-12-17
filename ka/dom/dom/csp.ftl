@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: გვერდის პარამეტრებით შეიზღუდა ხაზობრივი სტილის ({ $effectiveDirective }) მისადაგება, ვინაიდან ეწინააღმდეგება მოცემულ მითითებას: „{ $directive }“. სანაცვლოდ გამოიყენება ჰეში ('sha256-{ $hash }', სტილის მახასიათებლებისთვის დასჭირდება 'unsafe-hashes') ან nonce.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Report-Only-დებულება) გვერდის პარამეტრებით შეიზღუდებოდა ხაზობრივი სტილის ({ $effectiveDirective }) მისადაგება, ვინაიდან ეწინააღმდეგება მოცემულ მითითებას: „{ $directive }“. სანაცვლოდ გამოიყენება ჰეში ('sha256-{ $hash }', სტილის მახასიათებლებისთვის დასჭირდება 'unsafe-hashes') ან nonce.
+csp-inline-script-violation = Content-Security-Policy: გვერდის პარამეტრებით შეიზღუდა ხაზობრივი სკრიპტის ({ $effectiveDirective }) გაშვება, ვინაიდან ეწინააღმდეგება მოცემულ მითითებას: „{ $directive }“. სანაცვლოდ გამოიყენება ჰეში ('sha256-{ $hash }') ან nonce.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Report-Only-დებულება) გვერდის პარამეტრებით იზღუდება ხაზობრივი სკრიპტის ({ $effectiveDirective }) გაშვება, ვინაიდან ეწინააღმდეგება მოცემულ მითითებას: „{ $directive }“. სანაცვლოდ გამოიყენება ჰეში ('sha256-{ $hash }') ან nonce.
+csp-event-handler-violation = Content-Security-Policy: გვერდის პარამეტრებით შეიზღუდა ხაზობრივი ხდომილობის დამმუშავებლის ({ $effectiveDirective }) გაშვება, ვინაიდან ეწინააღმდეგება მოცემულ მითითებას: „{ $directive }“. სანაცვლოდ გამოიყენება ჰეში ('sha256-{ $hash }') და 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only-დებულება) გვერდის პარამეტრებით იზღუდება ხაზობრივი ხდომილობის დამმუშავებლის ({ $effectiveDirective }) გაშვება, ვინაიდან ეწინააღმდეგება მოცემულ მითითებას: „{ $directive }“. სანაცვლოდ გამოიყენება ჰეში ('sha256-{ $hash }') და 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: ანგარიშგე�
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: ამ საიტს ({ $origin }) გააჩნია მხოლოდ მოხსენების (Report-Only) დებულება report-uri და report-to მითითებების გარეშე. CSP ვერ შეზღუდავს და ვერ შეძლებს მოხსენებას ამ დებულების დარღვევების შესახებ.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: უგულებელყოფილია მოხსენების მითითების ჯგუფი ‘{ $group }’ არამართებული საშვით ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: '{ $directive }' წ
 csp-ignoring-unsafe-eval = Content-Security-Policy: „{ $directive }“-ში უგულებელყოფილი იქნება „unsafe-eval“ ან „wasm-unsafe-eval“.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: საკვანძო სიტყვა ‘strict-dynamic’-მა “{ $directive }”-ში, არამართებული კოდით ან ჰეშით შეიძლება ყველა სკრიპტის გაშვება შეაჩეროს
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: უგულებელყოფილია „{ $directive }“, ვინაიდან შერეული საჩვენებელი შიგთავსის ჩანაცვლებით აზრი ეკარგება ყველა სახის შერეული შიგთავსის შეზღუდვას.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: უგულებელყოფილია მითითება „{ $directive }“, ვინაიდან საშვი უმართებულო სიმბოლოებითაა „{ $token }“
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ უგულებელყოფილია ‘{ $directive }’ მითითების გამო.
@@ -141,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: მიღებ�
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignoring sandbox directive when delivered in a report-only policy ‘{ $policy }’
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: The report-only Content Security Policy “{ $policy }” was delivered via a <meta> element, which is disallowed. The policy has been ignored.
