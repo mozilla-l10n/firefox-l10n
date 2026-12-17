@@ -120,6 +120,12 @@ csp-ignoring-unknown-option = Content-Security-Policy: Παράβλεψη άγν
 # Variables:
 #   $flag (String) - The sandbox flag that couldn’t be understood.
 csp-invalid-sandbox-flag = Content-Security-Policy: Δεν ήταν δυνατή η λήψη μη έγκυρης σημαίας sandbox «{ $flag }»
+# Variables:
+#   $count (String) - The number of values received.
+csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Ελήφθη μη έγκυρος αριθμός διακριτικών για την οδηγία ‘require-trusted-types-for‘ : { $count }; αναμενόμενο 1
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Ελήφθη μη έγκυρο διακριτικό για την οδηγία ‘require-trusted-types-for‘: { $token }; αναμενόμενο ‘script’
 # Don't translate “<meta>”.
 # Variables:
 #   $policy (String) - The ignored policy.
