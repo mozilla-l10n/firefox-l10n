@@ -605,6 +605,8 @@ smartwindow-tasks-form-pages =
         }
     .label = Sider å følge med på
     .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Hvor ofte det skal sjekkes
+smartwindow-tasks-form-time-label = Tidspunkt for sjekk
 smartwindow-tasks-form-day-label = Dag
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -646,3 +648,21 @@ smartwindow-tasks-check-now-button =
 # Button in the create form. Pressing it fills in the task name and the
 # "Notify me when" field with a suggestion, replacing what is there.
 smartwindow-tasks-form-suggest-button = Skriv det for meg
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Genererer…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Prøv på nytt
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Opprett en oppgave
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Påkrevd
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Oppgaver
+smartwindow-tasks-page-create-button = Opprett oppgave
