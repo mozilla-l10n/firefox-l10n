@@ -5,6 +5,67 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Ula yiwen
+accessibility-filter-all = Akk uguren
+accessibility-filter-contrast = Agnil
+accessibility-filter-keyboard = Anasiw
+accessibility-filter-text-label = Ticraḍ n uḍris
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+
+## Accessibility tree
+
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Asenqed n tnekcumt
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Ulac asenqed i tkerrist-a.
+
+## Color and contrast check
+
+accessibility-contrast-header = Ini d ugnil
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Asiḍen d awezɣi
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = aḍris ahrawan
+    .title = Aḍris n 14 n tneqqiḍin daɣen zur neɣ hraw, neɣ 18 n tneqqiḍin daɣen zur neɣ hraw.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Issin ugar
 accessibility-text-label-header = Tibzimin d yismawen n uḍris
 accessibility-keyboard-header = Anasiw

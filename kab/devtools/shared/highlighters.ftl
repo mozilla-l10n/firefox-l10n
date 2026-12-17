@@ -52,3 +52,31 @@ simple-highlighters-settings-button = Ldi iɣewwaren
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = inɣel
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Agnil:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Asiḍen d awezɣi
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-dialog = Idiwenniyen issefk ad sɛun tibzimin.
+accessibility-infobar-text-label-issue-document-title = Isemliyen sran azwel.
+accessibility-infobar-text-label-issue-embed = Agbur usliɣ yessefk ad yesɛu tabzimt.
+accessibility-infobar-text-label-issue-figure = Udlifen s tneffust tifrayanin ilaq ad sɛun ticraḍ.
+accessibility-infobar-text-label-issue-image = Agbur yesɛan tugniwin issefk ad yesɛu tibzimin.
+accessibility-infobar-text-label-issue-interactive = Iferdusen imyuganen yessefk ad ttwacerḍen.
+accessibility-infobar-text-label-issue-optgroup-label = Seqdec imyerr “label” i ucraḍ n yiferdisen “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Ifeggagen n yifecka yessefk ad ttwacerḍen ticki yella ugar n ufeggag n yifecka.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Iferdisen izemren  ad sɛun afukus yessefk ad sɛun tasnamka tamyigawant.
+accessibility-infobar-keyboard-issue-tabindex = Ɛreḍ ur seqdac ara azal n yimyerr “tabindex” ugar n ulac.
+accessibility-infobar-keyboard-issue-action = Yessefk iferdisen imyigawanen ad izmiren ad remden s useqdec n unasiw.
+accessibility-infobar-keyboard-issue-focusable = Iferdisen imyuganen yessefk ad sɛun afukus.
+accessibility-infobar-keyboard-issue-focus-visible = Iferdisen isemren ad sɛun afukus ttbanen am akken ur cudden ara ɣer uɣanib.
+accessibility-infobar-keyboard-issue-mouse-only = Iferdisen yettwatekkayen ilaq ad izemren ad sɛun afukus daɣen ad sɛun tasnamka tamyigawant.
