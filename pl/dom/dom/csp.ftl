@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Ustawienia strony zablokowały zastosowanie wbudowanego stylu ({ $effectiveDirective }), ponieważ narusza on następującą dyrektywę: „{ $directive }”. Rozważ użycie „hash” („sha256-{ $hash }”, wymaga „unsafe-hashes” dla atrybutów stylów) lub „nonce”.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby zastosowanie wbudowanego stylu ({ $effectiveDirective }), ponieważ narusza on następującą dyrektywę: „{ $directive }”. Rozważ użycie „hash” („sha256-{ $hash }”, wymaga „unsafe-hashes” dla atrybutów stylów) lub „nonce”.
+csp-inline-script-violation = Content-Security-Policy: Ustawienia strony zablokowały wykonanie wbudowanego skryptu ({ $effectiveDirective }), ponieważ narusza on następującą dyrektywę: „{ $directive }”. Rozważ użycie „hash” („sha256-{ $hash }”) lub „nonce”.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby wykonanie wbudowanego skryptu ({ $effectiveDirective }), ponieważ narusza on następującą dyrektywę: „{ $directive }”. Rozważ użycie „hash” („sha256-{ $hash }”) lub „nonce”.
+csp-event-handler-violation = Content-Security-Policy: Ustawienia strony zablokowały wykonanie procedury obsługi zdarzeń ({ $effectiveDirective }), ponieważ narusza ona następującą dyrektywę: „{ $directive }”. Rozważ użycie „hash” („sha256-{ $hash }”) razem z „unsafe-hashes”.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby wykonanie procedury obsługi zdarzeń ({ $effectiveDirective }), ponieważ narusza ona następującą dyrektywę: „{ $directive }”. Rozważ użycie „hash” („sha256-{ $hash }”) razem z „unsafe-hashes”.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI zgłoszenia („{ $uri }�
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Strona „{ $origin }” stosuje zasadę „tylko zgłaszanie” bez dyrektywy „report-uri” ani „report-to”. Mechanizm CSP nie zablokuje ani nie może zgłaszać naruszeń tej zasady.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorowanie grupy dyrektyw „report-to” „{ $group }” o nieprawidłowym tokenie „{ $character }”.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -91,9 +101,17 @@ csp-unsupported-directive = Content-Security-Policy: Nieobsługiwana dyrektywa �
 csp-duplicate-directive = Content-Security-Policy: Wykryto zduplikowane dyrektywy { $directive }. Wszystkie oprócz pierwszej z nich zostaną zignorowane.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignorowanie „{ $directive }”, ponieważ nie zawiera żadnych parametrów.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorowanie atrybutów src dla dyrektywy „{ $directive }”
+# $directive is a directive not supported in a <meta> element, even if the text says “source”.
+csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorowanie źródła „{ $directive }” (nieobsługiwane, gdy dostarczone poprzez znacznik meta).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorowanie „unsafe-eval” lub „wasm-unsafe-eval” w „{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Dyrektywa „strict-dynamic” w „{ $directive }” bez prawidłowego atrybutu „nonce” lub „hash” może zablokować wczytywanie wszystkich skryptów
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorowanie „{ $directive }”, ponieważ zmienianie wyświetlania mieszanych treści zastępuje blokowanie wszystkich mieszanych treści.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ignorowanie dyrektywy „{ $directive }”, ponieważ token zawiera nieprawidłowe znaki „{ $token }”
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Ignorowanie „{ $ignored }” z powodu dyrektywy „{ $directive }”.
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -133,6 +151,9 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Otrzymano
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: Otrzymano nieprawidłowy token dla dyrektywy „trusted-types”: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorowanie dyrektywy „sandbox”, ponieważ została dostarczona w nagłówku Content-Security-Policy-Report-Only „{ $policy }”
 # Don't translate “<meta>”.
 # Variables:
 #   $policy (String) - The ignored policy.
