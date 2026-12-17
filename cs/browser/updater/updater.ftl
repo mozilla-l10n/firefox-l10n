@@ -19,3 +19,7 @@
 updater-window-title = Aktualizace aplikace { $BrandShortName }
 # Text shown in the window while an update is being installed.
 updater-installing-message = { $BrandShortName } instaluje aktualizace a za chvíli se spustí…
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = Služba údržby aplikací Mozilla se stará o to, abyste měli ve svém počítači nejnovější a nejbezpečnější verzi Firefoxu. Udržování Firefoxu aktualizovaného je velice důležité pro vaše online bezpečí, a proto důrazně doporučujeme ponechat tuto službu zapnutou.
