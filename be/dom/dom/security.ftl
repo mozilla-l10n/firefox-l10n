@@ -16,3 +16,4 @@ security-check-load-uri-error = Памылка бяспекі: Змест на {
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = <{ $origin }> не мае дазволу для стварэння абгорткі для аб'екту класа { $className }
