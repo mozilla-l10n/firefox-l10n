@@ -83,14 +83,26 @@ accessibility-badge-text-label = rótulo de texto
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Verificações
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Nenhuma verificação para este nó.
 
 ## Color and contrast check
 
+accessibility-contrast-header = Cor e contraste
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Não é possível calcular
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = texto grande
+    .title = O texto tem 14 pontos e em negrito ou maior, ou 18 pontos ou maior.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Atende aos padrões WCAG AA para texto acessível. <a>Saber mais</a>
+accessibility-contrast-annotation-aaa = Atende aos padrões WCAG AAA para texto acessível. <a>Saber mais</a>
 
 ## Text labels and keyboard checks
 
