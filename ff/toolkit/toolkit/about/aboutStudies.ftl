@@ -15,3 +15,7 @@ about-studies-study-status-active = Coftuɗo
 # Displayed for a study that is already complete
 about-studies-study-status-complete = Timmii
 about-studies-study-remove-button-label = Ittu
+# { $preferenceName } is the name of a preference (such as "stream.improvesearch.topSiteSearchShortcuts"),
+# and { $preferenceValue } is the value of that preference. Both values will be formatted differently
+# than the surrounding text.
+about-studies-preference-study-description = Ndee jaŋde suɓiima { $preferenceName } to { $preferenceValue }.
