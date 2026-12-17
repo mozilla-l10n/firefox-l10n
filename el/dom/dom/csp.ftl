@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν την εφαρμογή μιας ενσωματωμένης μορφοποίησης ({ $effectiveDirective }) επειδή παραβιάζει την εξής οδηγία: «{ $directive }». Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε ένα hash («sha256-{ $hash }», απαιτεί τη χρήση του «unsafe-hashes» για ιδιότητες μορφοποίησης) ή ένα nonce.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν την εφαρμογή μιας ενσωματωμένης μορφοποίησης ({ $effectiveDirective }) επειδή παραβιάζει την εξής οδηγία: «{ $directive }». Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε ένα hash («sha256-{ $hash }», απαιτεί τη χρήση του «unsafe-hashes» για ιδιότητες μορφοποίησης) ή ένα nonce.
+csp-inline-script-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν την εκτέλεση ενός ενσωματωμένου σεναρίου ({ $effectiveDirective }) επειδή παραβιάζει την εξής οδηγία: «{ $directive }». Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε ένα hash («sha256-{ $hash }») ή ένα nonce.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν την εκτέλεση ενός ενσωματωμένου σεναρίου ({ $effectiveDirective }) επειδή παραβιάζει την εξής οδηγία: «{ $directive }». Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε ένα hash («sha256-{ $hash }») ή ένα nonce.
+csp-event-handler-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν την εκτέλεση μιας υπηρεσίας χειρισμού συμβάντων ({ $effectiveDirective }) επειδή παραβιάζει την εξής οδηγία: «{ $directive }». Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε ένα hash («sha256-{ $hash }») μαζί με το «unsafe-hashes».
+csp-report-only-event-handler-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν την εκτέλεση μιας υπηρεσίας χειρισμού συμβάντων ({ $effectiveDirective }) επειδή παραβιάζει την εξής οδηγία: «{ $directive }». Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε ένα hash («sha256-{ $hash }») μαζί με το «unsafe-hashes».
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -46,6 +52,14 @@ csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Πολ�
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν την εφαρμογή μιας μορφοποίησης ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-report-only-style-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν την εφαρμογή ενός στυλ ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-script-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν την εκτέλεση ενός σεναρίου ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-report-only-script-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν την εκτέλεση ενός σεναρίου ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-worker-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν την εκτέλεση ενός σεναρίου worker ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-report-only-worker-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν την εκτέλεση ενός σεναρίου worker ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-generic-violation = Content-Security-Policy: Οι ρυθμίσεις της σελίδας απέτρεψαν τη φόρτωση ενός πόρου ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
+csp-report-only-generic-violation = Content-Security-Policy: (Πολιτική «Report-Only») Οι ρυθμίσεις της σελίδας θα απέτρεπαν τη φόρτωση ενός πόρου ({ $effectiveDirective }) στο { $source } επειδή παραβιάζει την εξής οδηγία: «{ $directive }»
 
 ## Violation reports.
 
@@ -62,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: Η αναφορά URI ({ $uri
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Αυτός ο ιστότοπος ({ $origin }) έχει μια πολιτική Report-Only χωρίς οδηγία «report-uri» ούτε οδηγία «report-to». Το CSP δεν αποκλείει και δεν μπορεί να αναφέρει παραβιάσεις αυτής της πολιτικής.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Παράβλεψη οδηγίας «report-to» για την ομάδα «{ $group }» με το μη έγκυρο διακριτικό «{ $character }».
 
 ## Requests upgraded or blocked by a policy.
 
@@ -78,6 +96,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Αποκλεισμός ε
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unknown-directive = Content-Security-Policy: Δεν ήταν δυνατή η επεξεργασία της άγνωστης οδηγίας «{ $directive }»
 csp-unsupported-directive = Content-Security-Policy: Δεν υποστηρίζεται η οδηγία «{ $directive }». Η οδηγία και οι τιμές θα αγνοηθούν.
 csp-duplicate-directive = Content-Security-Policy: Ανιχνεύθηκαν διπλοί κατάλογοι «{ $directive }». Θα αγνοηθούν όλοι εκτός από τον πρώτο.
 csp-ignoring-directive-without-values = Content-Security-Policy: Παράβλεψη του «{ $directive }» αφού δεν περιέχει παραμέτρους.
@@ -87,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Παράβλεψη �
 csp-ignoring-unsafe-eval = Content-Security-Policy: Παράβλεψη του «unsafe-eval» ή του «wasm-unsafe-eval» εντός του «{ $directive }».
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Η λέξη-κλειδί «strict-dynamic» εντός του «{ $directive }» χωρίς έγκυρο nonce ή hash ενδέχεται να αποκλείσει τη φόρτωση όλων των σεναρίων
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Παράβλεψη του «{ $directive }» επειδή η αναβάθμιση της προβολής μικτού περιεχομένου καθιστά παρωχημένο το «block-all-mixed-content».
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Παράβλεψη της οδηγίας «{ $directive }» επειδή το διακριτικό περιέχει μη έγκυρους χαρακτήρες «{ $token }»
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Παράβλεψη του «{ $ignored }» λόγω της οδηγίας «{ $directive }».
@@ -126,6 +148,12 @@ csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Ελήφ�
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-require-trusted-types-for-value = Content-Security-Policy: Ελήφθη μη έγκυρο διακριτικό για την οδηγία ‘require-trusted-types-for‘: { $token }; αναμενόμενο ‘script’
+# Variables:
+#   $token (String) - The value received.
+csp-invalid-trusted-types-expression = Content-Security-Policy: Ελήφθη μη έγκυρο διακριτικό για την οδηγία «trusted-types»: { $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Παράβλεψη οδηγίας sandbox όταν διανέμεται σε μια πολιτική μόνο για αναφορά «{ $policy }»
 # Don't translate “<meta>”.
 # Variables:
 #   $policy (String) - The ignored policy.
