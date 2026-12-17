@@ -56,3 +56,20 @@ simple-highlighters-settings-button = Відкрити налаштування
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = скопійовано
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Використовуйте атрибут “alt”, щоб вказати альтернативний текст для елементів “area” з атрибутом “href”.
+accessibility-infobar-text-label-issue-dialog = Діалоги повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-document-title = Документи повинні мати атрибут title.
+accessibility-infobar-text-label-issue-embed = Вбудований вміст повинен мати альтернативний текст.
+accessibility-infobar-text-label-issue-figure = Фігури з необов'язковими заголовками повинні мати альтернативний текст.
+accessibility-infobar-text-label-issue-fieldset = Елементи “fieldset” повинні мати альтернативний текст.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
