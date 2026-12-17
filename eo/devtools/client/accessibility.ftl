@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = La inspektilo de alirebleco permesas al vi ekzameni la nunan alireblecan arbon de la paĝo, kiu estas uzata de ekranlegiloj kaj aliaj helpaj teknologioj. <a>Pli da informo</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = La alirebleca servo ne povas esti ŝaltita. Ĝi estas malŝaltita de la privateca prefero pri alireblecaj servoj.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Elekti alireblan objekton el la paĝo
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Serĉi problemojn:
@@ -32,6 +37,9 @@ accessibility-prefs-documentation =
     .title = Pli da informo
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Ŝajnigi:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Montri ordon de tabklavo
+    .title = Montri la ordon kaj indicojn de elementoj por tabklavo
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +59,7 @@ accessibility-simulation-protanopia = Kolorblindeco (sen ruĝo)
 accessibility-simulation-deuteranopia = Kolorblindeco (sen verdo)
 accessibility-simulation-tritanopia = Kolorblindeco (sen bluo)
 accessibility-simulation-contrast-loss = Manko da kontrasto
+accessibility-simulation-achromatopsia = Plena kolorblindeco (sen koloro)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentaro…
 
@@ -86,6 +95,14 @@ accessibility-sidebar-checks-header = Kontroloj
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Neniu kontrolo por tiu ĉi nodo.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Ne disponeblas alirebleca informo
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Alklaku por vidi la nodon en la arbo de alirebleco
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Alklaku por elekti nodon en la inspektilo
 
 ## Color and contrast check
 
