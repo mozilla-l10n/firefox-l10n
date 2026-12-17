@@ -19,6 +19,24 @@ accessibility-enable-disabled-by-pref = Toegankelijkheidsservice kan niet worden
 
 # Tooltip of the toolbox button used to pick accessible objects from the page.
 accessibility-pick-button-tooltip = Een toegankelijk object van de pagina kiezen
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Controleren op problemen:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Voorkeuren instellen
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = In beeld scrollen
+    .title = Geselecteerde node automatisch in beeld scrollen
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentatie…
+    .title = Meer info
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simuleren:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Tabulatievolgorde tonen
     .title = De tabulatievolgorde van elementen en hun tabulatie-index tonen.
@@ -37,7 +55,13 @@ accessibility-filter-text-label = Tekstlabels
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopie (geen rood)
+accessibility-simulation-deuteranopia = Deuteranopie (geen groen)
+accessibility-simulation-tritanopia = Tritanopie (geen blauw)
+accessibility-simulation-contrast-loss = Contrastverlies
 accessibility-simulation-achromatopsia = Achromatopsie (geen kleur)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Documentatie…
 
 ## Accessibility tree
 
@@ -57,6 +81,13 @@ accessibility-badges-label = Toegankelijkheidscontroles
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = contrast
+    .aria-label = contrastwaarschuwing
+    .title = Voldoet niet aan WCAG-standaarden voor toegankelijke tekst.
+accessibility-badge-keyboard = toetsenbord
+    .title = Voldoet niet aan WCAG-standaarden voor toetsenbordtoegankelijkheid.
+accessibility-badge-text-label = tekstlabel
+    .title = Voldoet niet aan WCAG-standaarden voor alternatieve tekst.
 
 ## Sidebar displaying the details of the selected accessible object
 

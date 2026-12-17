@@ -12,6 +12,11 @@
 ## ratio of the text color against its background.
 
 colorpicker-tooltip-contrast-label = Contrast:
+# Label of the contrast ratio, used when the criteria used to evaluate it is the
+# one for large text.
+# Variables:
+#   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
+colorpicker-tooltip-contrast-label-large-text = Contrast { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = grote tekst
     .title = Tekst is 14-punts en vet of groter, of 18-punts of groter.

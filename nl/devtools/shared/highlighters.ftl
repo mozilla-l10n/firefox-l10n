@@ -96,3 +96,4 @@ accessibility-infobar-keyboard-issue-tabindex = Vermijd het gebruik van een ‘t
 accessibility-infobar-keyboard-issue-action = Interactieve elementen moeten geactiveerd kunnen worden met behulp van een toetsenbord.
 accessibility-infobar-keyboard-issue-focusable = Interactieve elementen moeten een focus kunnen krijgen.
 accessibility-infobar-keyboard-issue-focus-visible = Een element dat een focus kan krijgen mist mogelijk de focusstijl.
+accessibility-infobar-keyboard-issue-mouse-only = Klikbare elementen moeten focus kunnen krijgen en interactieve semantiek hebben.
