@@ -2,7 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-status-enabled = Ano ito? Paminsan-minsan, maaaring mag-install at magpatakbo ang { -brand-short-name } ng mga pag-aaral.
+about-studies-status-disabled = Ito ang listahan ng mga pag-aaral na nasalihan mo na. Walang mga bagong pag-aaral na tatakbo.
 about-studies-learn-more = Alamin
+about-studies-list-no-studies = Hindi ka pa nakasama sa kahit anong pag-aaral.
 # Title above a list of active studies
 about-studies-list-active-title = Mga aktibong pag-aaral
 # Title above a list of completed studies
