@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Inspektur aksesibilitas dapat digunakan untuk memeriksa pohon aksesibilitas halaman aktif, yang digunakan oleh pembaca layar dan teknologi bantu lainnya. <a>Pelajari lebih lanjut</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Layanan aksesibilitas tidak dapat diaktifkan. Layanan telah dinonaktifkan melalui preferensi privasi layanan aksesibilitas.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Pilih objek aksesibilitas dari laman
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Periksa masalah:
@@ -90,6 +95,14 @@ accessibility-sidebar-checks-header = Periksa
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Tidak ada pemeriksaan untuk node ini.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Informasi Aksesibilitas Tidak Tersedia
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Klik untuk memilih simpul di Pohon Aksesibilitas
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Klik untuk memilih simpul di inspektur
 
 ## Color and contrast check
 
