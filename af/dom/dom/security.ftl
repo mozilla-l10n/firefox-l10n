@@ -16,3 +16,4 @@ security-check-load-uri-error = Sekuriteitsfout: Inhoud in { $source } sal moont
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = Toestemming vir <{ $origin }> geweier om omvouer vir objek van klas { $className } te skep
