@@ -2,4 +2,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-status-enabled = Kio estas tio ĉi? { -brand-short-name } povas de tempo al tempo instali kaj fari studojn.
+# Title above a list of active studies
+about-studies-list-active-title = Aktivaj studoj
+# Title above a list of completed studies
+about-studies-list-completed-title = Finitaj studoj
+# Displayed for an active study
+about-studies-study-status-active = Aktiva
+# Displayed for a study that is already complete
+about-studies-study-status-complete = Kompleta
 about-studies-study-remove-button-label = Forigi
