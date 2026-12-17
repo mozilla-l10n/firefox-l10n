@@ -10,6 +10,7 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Çewtiya Ewlekariyê: Naveroka { $source } 'yê li { $target } 'yê nayê barkirin an jî girêdan.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
