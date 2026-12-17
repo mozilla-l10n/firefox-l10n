@@ -5,6 +5,74 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = El servicio de accesibilidad no puede activarse. Se desactivará a través de las preferencias de privacidad de servicios de accesibilidad.
+
+## Toolbar of the Accessibility panel
+
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Seleccionar un objeto accesible de la página
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+
+## Accessibility tree
+
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Verificación de accesibilidad
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = No hay verificaciones para este nodo.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Sin información disponible
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Clic para seleccionar el nodo en el árbol de accesibilidad
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Clic para seleccionar el nodo en el inspector
+
+## Color and contrast check
+
+accessibility-contrast-header = Color y contraste
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = No se puede calcular
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = texto grande
+    .title = El texto es de 14 puntos y en negrita o más grande, o de 18 puntos o más grande.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Conocer más
 accessibility-text-label-header = Etiquetas de texto y de nombres
 accessibility-keyboard-header = Teclado
