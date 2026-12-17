@@ -10,9 +10,11 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-external-data-error = Sikkerhedsfejl: Indholdet af { $source } forsøgte at indlæse { $target }, men har ikke tilladelse til at indlæse eksterne data, når det bruges som et billede.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Adgang nægtet til at oprette en wrapper for objekter af klasse { $className }
 security-create-wrapper-denied-for-origin = Adgang nægtet for <{ $origin }> at oprettet en wrapper for objekter af klasse { $className }

@@ -109,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: Ignorerer '{ $ignore
 csp-ignoring-duplicate-source = Content-Security-Policy: Ignorerer den dobbelte kilde { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignorerer "{ $source }" i { $directive }: nonce-source eller hash-source er angivet
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignorerer "{ $source }" i { $directive }: 'strict-dynamic' er specificeret
+csp-ignoring-strict-dynamic = Content-Security-Policy: Ignorerer kilden '{ $source }' (kun understøttet inde i script-src).
 csp-unrecognized-source = Content-Security-Policy: Kunne ikke fortolke den ukendte kilde { $source }
 csp-invalid-source = Content-Security-Policy: Kunne ikke fortolke den ugyldige kilde { $source }
 csp-invalid-port = Content-Security-Policy: Kunne ikke fortolke porten i { $source }
