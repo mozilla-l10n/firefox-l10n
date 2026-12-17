@@ -16,3 +16,4 @@ security-check-load-uri-error = Güvenlik hatası: { $source } içeriği { $targ
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = { $className } sınıfının nesnesi için Wrapper oluşturulması <{ $origin }> isteği engellendi
