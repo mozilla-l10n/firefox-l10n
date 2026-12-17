@@ -60,10 +60,17 @@ eyedropper-color-copied = copiât
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
+accessibility-infobar-contrast-label = Contrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Contrast (test grant):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Impussibil calcolâ
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Dopre l'atribût “alt” par etichetâ i elements “area” che a àn l'atribût “href”.
 accessibility-infobar-text-label-issue-dialog = I dialics a àn di vê une etichete.
 accessibility-infobar-text-label-issue-document-title = I documents a scugnin vê un titul.
 accessibility-infobar-text-label-issue-embed = I contignûts incorporâts a scugnin vê une etichete.
