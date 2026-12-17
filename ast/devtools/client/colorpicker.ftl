@@ -7,6 +7,12 @@
 ### Inspector’s color picker tooltip and by color inputs in web pages
 ### (<input type="color">).
 
+# A title text for the spectrum dragger panel in the color picker tooltip.
+colorpicker-tooltip-spectrum-dragger-title = Espectru
+# A title text for the hue slider in the color picker tooltip.
+colorpicker-tooltip-hue-slider-title = Tonu
+# A title text for the alpha slider in the color picker tooltip.
+colorpicker-tooltip-alpha-slider-title = Opacidá
 
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
