@@ -8,9 +8,16 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Huaj gatu logo
 
 ## Toolbar of the Accessibility panel
 
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Nuguan' gimàn chre'e…
+    .title = Gahuin chrūn doj
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -30,10 +37,14 @@ accessibility-simulation-documentation = Nuguan' gimàn chre'e…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Daj gatu'
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rôl
+accessibility-tree-header-name = Si yuguit
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -44,6 +55,9 @@ accessibility-simulation-documentation = Nuguan' gimàn chre'e…
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Natsij
+accessibility-sidebar-properties-header = Sa nikaj ñu'un ma
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Nitaj si huaj ni'iajt nuguan' na
 
 ## Color and contrast check
 
