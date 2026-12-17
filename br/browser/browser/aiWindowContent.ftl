@@ -6,11 +6,15 @@
 ## Error messages in the chat content
 
 smartwindow-retry-btn = Klask en-dro
+smartwindow-clear-btn = Kaozeadenn nevez
 smartwindow-signin-btn = Kennaskañ
 
 ## Assistant Message footer
 
+aiwindow-memories-used = Eñvorioù implijet
 aiwindow-memories-learn-more = Gouzout hiroc’h
+aiwindow-manage-memories =
+    .label = Arventennoù an eñvorioù
 aiwindow-retry =
     .aria-label = Klask en-dro
     .tooltiptext = Klask en-dro
@@ -198,3 +202,10 @@ action-log-checking-memories = O wiriañ an eñvorennoù
 action-log-checked-memories = Gwiriet an eñvorennoù
 action-log-searching-settings = O klask en arventennoù
 action-log-searched-settings = Klask er arventennoù
+
+## Citations
+
+# Label for the button that reveals overflowing citation sources.
+# Variables:
+#   $count (Number) - Number of the additional hidden sources
+smartwindow-assistant-citations-more-label = +{ $count } ouzhpenn

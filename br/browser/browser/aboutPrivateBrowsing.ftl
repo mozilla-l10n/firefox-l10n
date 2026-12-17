@@ -77,4 +77,10 @@ about-private-browsing-nova-info-header = Ne vo ket enrollet ho roll istor merde
 
 ## Strings for the Private Window basics spotlight
 
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing information about what users should know about Private Windows.
+about-private-browsing-spotlight-basics-what-to-know = Petra a zleer gouzout
+# This is a section header in the Private Window basics spotlight dialog,
+# introducing additional privacy protection features available in { -brand-short-name }.
+about-private-browsing-spotlight-basics-more-privacy = Muioc’h a warezioù buhez prevez
 about-private-browsing-spotlight-basics-learn-more = Gouzout hiroc’h
