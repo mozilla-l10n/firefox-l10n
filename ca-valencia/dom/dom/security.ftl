@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Error de seguretat: és possible que el contingut de { $source } no es puga carregar o enllaçar a { $target }.
 security-check-same-origin-error = Error de seguretat: és possible que el contingut de { $source } no puga carregar dades des de { $target }.
+security-external-data-error = Error de seguretat: el contingut de { $source } ha intentat carregar { $target }, però és possible que no carregue dades externes quan s'utilitza com una imatge.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = S'ha denegat el permís per crear l'embolcall per l'objecte de classe { $className }
+security-create-wrapper-denied-for-origin = S'ha denegat el permís a <{ $origin }> per crear l'embolcall per l'objecte de classe { $className }
