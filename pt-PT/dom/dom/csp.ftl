@@ -38,12 +38,22 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Polí
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: As definições da página bloquearam a atribuição de um tipo de injeção porque este viola a seguinte diretiva: “require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Política Report-Only) As definições da página bloqueariam a atribuição de um tipo de injeção porque esta viola a seguinte diretiva: “require-trusted-types-for ’script’“
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: As definições da página bloquearam a aplicação de um estilo ({ $effectiveDirective }) em { $source } porque viola a seguinte diretiva: “{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Política Report-Only) As definições da página impedirão que um estilo ({ $effectiveDirective }) em { $source } seja aplicado porque viola a seguinte diretiva: “{ $directive }”
+csp-script-violation = Content-Security-Policy: As definições da página impediram que um script ({ $effectiveDirective }) em { $source } fosse executado porque viola a seguinte diretiva: “{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Política Report-Only) As definições da página podem impedir que um script ({ $effectiveDirective }) em { $source } seja executado porque viola a seguinte diretiva: “{ $directive }”
+csp-worker-violation = Content-Security-Policy: As definições da página bloquearam a execução de um script worker ({ $effectiveDirective }) em { $source } porque viola a seguinte diretiva: “{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Política Report-Only) As definições da página podem impedir que um script worker ({ $effectiveDirective }) em { $source } seja executado porque viola a seguinte diretiva: “{ $directive }”
+csp-generic-violation = Content-Security-Policy: As definições da página bloquearam o carregamento de um recurso ({ $effectiveDirective }) em { $source } porque este viola a seguinte diretiva: “{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Política Report-Only) As definições da página podem bloquear o carregamento de um recurso ({ $effectiveDirective }) em { $source } porque viola a seguinte diretiva: “{ $directive }”
 
 ## Violation reports.
 
