@@ -54,12 +54,16 @@ csp-report-uri-not-http = Content-Security-Policy: URI отчёта ({ $uri }) �
 #   $url (String) - URL of the upgraded request.
 #   $scheme (String) - The upgraded scheme (e.g. “https”).
 csp-upgrade-insecure-request = Content-Security-Policy: Обновление незащищённого запроса «{ $url }» для использования «{ $scheme }»
+# Variables:
+#   $url (String) - URL of the blocked request.
+csp-block-all-mixed-content = Content-Security-Policy: Блокирую незащищённый запрос «{ $url }».
 
 ## Directives ignored or invalid in a policy.
 ##
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unsupported-directive = Content-Security-Policy: Директива «{ $directive }» не поддерживается. Директива и значения будут проигнорированы.
 csp-duplicate-directive = Content-Security-Policy: Обнаружены дублирующиеся директивы { $directive }.  Все директивы кроме первой будут проигнорированы.
 csp-ignoring-directive-without-values = Content-Security-Policy: Игнорирую «{ $directive }», так как он не содержит каких-либо параметров.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Игнорируем srcs для директивы «{ $directive }»
@@ -85,6 +89,10 @@ csp-invalid-port = Content-Security-Policy: Не удалось распарси
 # Variables:
 #   $host (String) - The invalid host.
 csp-invalid-host = Content-Security-Policy: Не удалось распарсить некорректный хост { $host }
+# Variables:
+#   $hostname (String) - The hostname in the policy (e.g. “SELF”).
+#   $keyword (String) - The keyword it resembles (e.g. “self”).
+csp-hostname-might-be-keyword = Content-Security-Policy: { $hostname } интерпретируется как имя сервера, а не ключевое слово. Если вы хотите сделать его ключевым словом, используйте ‘{ $keyword }’ (заключённое в одинарные кавычки).
 # Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Игнорирую неизвестный параметр { $option }
