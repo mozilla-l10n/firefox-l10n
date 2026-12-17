@@ -56,3 +56,32 @@ simple-highlighters-settings-button = Otwórz ustawienia
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = Skopiowano
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-fieldset-legend = Użyj elementu „legend”, aby nadać etykietę elementowi „fieldset”.
+accessibility-infobar-text-label-issue-form = Elementy formularzy muszą mieć etykiety.
+accessibility-infobar-text-label-issue-form-visible = Elementy formularzy powinny mieć widoczne etykiety tekstowe.
+accessibility-infobar-text-label-issue-frame = Elementy „frame” muszą mieć etykiety.
+accessibility-infobar-text-label-issue-glyph = Użyj atrybutu „alt”, aby nadać etykiety elementom „mglyph”.
+accessibility-infobar-text-label-issue-heading = Nagłówki muszą mieć etykiety.
+accessibility-infobar-text-label-issue-heading-content = Nagłówki powinny mieć widoczną treść tekstową.
+accessibility-infobar-text-label-issue-iframe = Użyj atrybutu „title”, aby opisać zawartość „iframe”.
+accessibility-infobar-text-label-issue-image = Treść z obrazami musi mieć etykiety.
+accessibility-infobar-text-label-issue-interactive = Elementy interaktywne muszą mieć etykiety.
+accessibility-infobar-text-label-issue-optgroup-label = Użyj atrybutu „label”, aby nadać etykietę elementowi „optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Paski narzędzi muszą mieć etykiety, jeśli jest więcej niż jeden pasek.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elementy z możliwością aktywacji powinny mieć interaktywną semantykę.
+accessibility-infobar-keyboard-issue-tabindex = Unikaj używania atrybutu „tabindex” większego niż zero.
+accessibility-infobar-keyboard-issue-action = Elementy interaktywne muszą być możliwe do aktywacji za pomocą klawiatury.
+accessibility-infobar-keyboard-issue-focusable = Elementy interaktywne muszą mieć możliwość aktywacji.
+accessibility-infobar-keyboard-issue-focus-visible = W elemencie z możliwością aktywacji może brakować stylu aktywacji.
+accessibility-infobar-keyboard-issue-mouse-only = Elementy, które można kliknąć, muszą mieć możliwość aktywacji i powinny mieć interaktywną semantykę.
