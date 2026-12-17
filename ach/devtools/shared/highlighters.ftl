@@ -10,3 +10,18 @@
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = ki poro
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Contrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Contrast (coc madit):
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+
+## Keyboard accessibility issues of the highlighted accessible object.
+

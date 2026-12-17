@@ -8,9 +8,13 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Cal me nongo
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Kwany gin ma nonge ki ii pot buk
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -29,6 +33,7 @@ accessibility-simulation-contrast-loss = Rwenyo pa contrast
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-name = Nying
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -38,6 +43,8 @@ accessibility-simulation-contrast-loss = Rwenyo pa contrast
 
 ## Sidebar displaying the details of the selected accessible object
 
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Ngec ma nonge pe tye
 
 ## Color and contrast check
 
