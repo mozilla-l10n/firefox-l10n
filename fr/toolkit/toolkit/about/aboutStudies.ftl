@@ -6,4 +6,12 @@ about-studies-status-enabled = De quoi s’agit-il ? { -brand-short-name } peut
 about-studies-status-disabled = Voici une liste des études auxquelles vous avez participé. Aucune nouvelle étude ne sera lancée.
 about-studies-learn-more = En savoir plus
 about-studies-list-no-studies = Vous n’avez participé à aucune étude.
+# Title above a list of active studies
+about-studies-list-active-title = Études en cours
+# Title above a list of completed studies
+about-studies-list-completed-title = Études terminées
+# Displayed for an active study
+about-studies-study-status-active = Active
+# Displayed for a study that is already complete
+about-studies-study-status-complete = Terminée
 about-studies-study-remove-button-label = Supprimer
