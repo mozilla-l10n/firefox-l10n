@@ -19,6 +19,10 @@ colorpicker-tooltip-contrast-label-large-text = কন্ট্রাস্ট {
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = বড় লেখা
     .title = টেক্সট 14 পয়েন্ট এবং গাঢ় বা বড়, অথবা 18 পয়েন্ট বা বড়।
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = হিসাব করতে অক্ষম
+    .title = এমন রঙ বাছাই করুন যা স্বচ্ছ নয়।
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = আরও জানুন
 

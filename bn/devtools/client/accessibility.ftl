@@ -14,21 +14,54 @@ accessibility-description-general = অ্যাক্সেসিবিলি�
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = সমস্যাগুলো যাচাই করুন:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = পছন্দগুলি কনফিগার করুন
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = ভিউতে স্ক্রল করুন
+    .title = নির্বাচিত নোডটি স্বয়ংক্রিয়ভাবে ভিউতে স্ক্রোল করুন
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = ডকুমেন্টেশন…
+    .title = আরও জানুন
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = অনুকরণ:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = কোনোটি নয়
+accessibility-filter-all = সব সমস্যা
+accessibility-filter-contrast = রঙ-পার্থক্য
+accessibility-filter-keyboard = কীবোর্ড
+accessibility-filter-text-label = টেক্সট লেবেল
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopia (লাল নেই)
+accessibility-simulation-deuteranopia = Deuteranopia (সবুজ নেই)
+accessibility-simulation-tritanopia = Tritanopia (নীল নেই)
+accessibility-simulation-contrast-loss = কনট্রাস্ট লস
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = ডকুমেন্টেশন…
 
 ## Accessibility tree
 
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON এ মুদ্রণ করুন
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = অ্যাক্সেসিবিলিটি চেক
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,6 +72,13 @@ accessibility-tree-print-to-json = JSON এ মুদ্রণ করুন
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = কন্ট্রাস্ট
+    .aria-label = কন্ট্রাস্ট সতর্কতা
+    .title = অ্যাক্সেসযোগ্য টেক্সটের জন্য WCAG মান পূরণ করে না।
+accessibility-badge-keyboard = কীবোর্ড
+    .title = কীবোর্ড অ্যাক্সেসযোগ্যতার জন্য WCAG মান পূরণ করে না।
+accessibility-badge-text-label = টেক্সট লেবেল
+    .title = টেক্সটের বিকল্পের জন্য WCAG মান পূরণ করে না।
 
 ## Sidebar displaying the details of the selected accessible object
 
