@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Erabilgarritasunaren ikuskatzailearekin uneko orriaren erabilgarritasun-zuhaitza azter dezakezu, pantaila-irakurgailu eta bestelako laguntza-teknologiek erabiltzen dutena. <a>Argibide gehiago</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Ezin da erabilgarritasun-zerbitzua aktibatu. Erabilgarritasun-zerbitzuen pribatutasun-hobespenen bitartez dago desaktibatuta.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Hautatu erabilgarritasun-objektua orritik
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Egiaztatu arazorik dagoen:
@@ -32,6 +37,9 @@ accessibility-prefs-documentation =
     .title = Argibide gehiago
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulatu:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Erakutsi tabulazio-ordena
+    .title = Erakutsi elementuen tabulazio-ordena eta beraien tabulazio-indizea.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +59,7 @@ accessibility-simulation-protanopia = Protanopia (gorririk ez)
 accessibility-simulation-deuteranopia = Deuteranopia (berderik ez)
 accessibility-simulation-tritanopia = Tritanopia (urdinik ez)
 accessibility-simulation-contrast-loss = Kontraste galera
+accessibility-simulation-achromatopsia = Akromatopsia (kolorerik ez)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentazioa…
 
@@ -86,6 +95,14 @@ accessibility-sidebar-checks-header = Egiaztapenak
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Egiaztapenik ez nodo honetarako.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Erabilgarritasunaren informazioa ez dago erabilgarri
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Egin klik erabilgarritasun-zuhaitzeko nodoa hautatzeko
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Egin klik ikuskatzaileko nodoa hautatzeko
 
 ## Color and contrast check
 
@@ -103,6 +120,7 @@ accessibility-contrast-large-text = testu handia
 
 accessibility-contrast-annotation-aa = Testu erabilgarrirako WCAG AA estandarren baldintzak betetzen ditu. <a>Argibide gehiago</a>
 accessibility-contrast-annotation-aaa = Testu erabilgarrirako WCAG AAA estandarren baldintzak betetzen ditu. <a>Argibide gehiago</a>
+accessibility-contrast-annotation-fail = Ez ditu testu erabilgarrirako WCAG estandarren baldintzak betetzen. <a>Argibide gehiago</a>
 
 ## Text labels and keyboard checks
 

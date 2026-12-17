@@ -20,6 +20,10 @@ colorpicker-tooltip-contrast-label-large-text = Kontrastea { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = testu handia
     .title = Testua lodia da eta 14 puntu edo handiagoa da, edo 18 puntu edo handiagoa da.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Ezin da kalkulatu
+    .title = Hautatu gardena ez den kolore bat.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Argibide gehiago
 
@@ -30,3 +34,4 @@ colorpicker-tooltip-contrast-learn-more = Argibide gehiago
 
 colorpicker-tooltip-contrast-aa = Testu erabilgarrirako WCAG AA estandarren baldintzak betetzen ditu. Atzeko planoa kontuan izanda kalkulatuta: { $backgroundColor }
 colorpicker-tooltip-contrast-aaa = Testu erabilgarrirako WCAG AAA estandarren baldintzak betetzen ditu. Atzeko planoa kontuan izanda kalkulatuta: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Ez ditu testu erabilgarrirako WCAG estandarren baldintzak betetzen. Atzeko planoa kontuan izanda kalkulatuta: { $backgroundColor }
