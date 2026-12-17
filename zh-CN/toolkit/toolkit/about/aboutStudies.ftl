@@ -2,7 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = 研究
+about-studies-status-enabled = 这是什么？{ -brand-short-name } 会不时地安装并运行一些研究项目。
+about-studies-status-disabled = 以下是您参与过的研究。不会将您列入新的研究。
 about-studies-learn-more = 详细了解
+about-studies-list-no-studies = 您未参与任何研究。
 # Title above a list of active studies
 about-studies-list-active-title = 正在进行的研究
 # Title above a list of completed studies
