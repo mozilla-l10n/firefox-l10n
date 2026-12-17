@@ -2,7 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-status-enabled = რა არის ეს? { -brand-short-name } დროდადრო ამატებს და ატარებს კვლევებს.
+about-studies-status-disabled = იმ კვლევების ჩამონათვალი, რომლებშიც მიგიღიათ მონაწილეობა. ახალი კვლევები არ გაეშვება.
 about-studies-learn-more = იხილეთ ვრცლად
+about-studies-list-no-studies = თქვენ არცერთ კვლევაში არ მიგიღიათ მონაწილეობა.
 # Title above a list of active studies
 about-studies-list-active-title = მოქმედი კვლევები
 # Title above a list of completed studies
