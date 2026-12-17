@@ -56,3 +56,36 @@ simple-highlighters-settings-button = Otvori postavke
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopirano
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Koristite atribut "alt" za označavanje elemenata "area" koji imaju atribut "href".
+accessibility-infobar-text-label-issue-dialog = Dijalozi trebaju biti označeni.
+accessibility-infobar-text-label-issue-document-title = Dokumenti moraju imati naslov.
+accessibility-infobar-text-label-issue-embed = Ugrađeni sadržaj mora biti označen.
+accessibility-infobar-text-label-issue-fieldset-legend = Koristi "legend" element za označavanje objekta za "fieldset".
+accessibility-infobar-text-label-issue-form = Elementi obrasca moraju biti označeni.
+accessibility-infobar-text-label-issue-form-visible = Elementi obrasca trebaju imati vidljivu tekstualnu oznaku.
+accessibility-infobar-text-label-issue-frame = “frame” elementi moraju biti označeni.
+accessibility-infobar-text-label-issue-glyph = Koristi atribut "alt" za označavanje "mglyph" elemenata.
+accessibility-infobar-text-label-issue-heading = Naslovi moraju biti označeni.
+accessibility-infobar-text-label-issue-heading-content = Naslovi trebaju imati vidljiv tekstualni sadržaj.
+accessibility-infobar-text-label-issue-iframe = Koristi atribut "title" za opisivanje "iframe" sadržaja.
+accessibility-infobar-text-label-issue-image = Sadržaj sa slikama mora biti označen.
+accessibility-infobar-text-label-issue-interactive = Interaktivni elementi moraju biti označeni.
+accessibility-infobar-text-label-issue-optgroup-label = Koristi atribut “label” za označavanje “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Alatne trake moraju biti označene, ako ima više od jedne alatne trake.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Fokusirajući elementi trebaju imati interaktivnu semantiku.
+accessibility-infobar-keyboard-issue-tabindex = Izbjegavaj koristiti atribut "tabindex" veći od nule.
+accessibility-infobar-keyboard-issue-action = Interaktivni elementi se moraju moći aktivirati pomoću tipkovnice.
+accessibility-infobar-keyboard-issue-focusable = Interaktivni elementi se moraju moći fokusirati.
+accessibility-infobar-keyboard-issue-focus-visible = Fokusirajućem elementu možda nedostaje stil fokusa.
+accessibility-infobar-keyboard-issue-mouse-only = Elementi koje je moguće kliknuti, moraju se moći fokusirati i trebali bi imati interaktivnu semantiku.
