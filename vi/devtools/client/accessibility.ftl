@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo trợ năng
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Trình kiểm tra khả năng truy cập cho phép bạn kiểm tra cây khả năng truy cập trang hiện tại, được sử dụng bởi trình đọc màn hình và các công nghệ hỗ trợ khác. <a>Tìm hiểu thêm</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Tài liệu…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Cây tiếp cận
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = In bằng JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Kiểm tra khả năng tiếp cận
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Vai trò
+accessibility-tree-header-name = Tên
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = nhãn văn bản
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Kiểm tra
+accessibility-sidebar-properties-header = Thuộc tính
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Không kiểm tra nút này.

@@ -80,6 +80,16 @@ accessibility-infobar-text-label-issue-fieldset-legend = Sử dụng phần tử
 accessibility-infobar-text-label-issue-form = Các yếu tố hình thức phải được dán nhãn.
 accessibility-infobar-text-label-issue-form-visible = Các yếu tố hình thức nên có một nhãn văn bản có thể nhìn thấy.
 accessibility-infobar-text-label-issue-frame = Các phần tử “frame” phải được dán nhãn.
+accessibility-infobar-text-label-issue-glyph = Sử dụng thuộc tính “alt” để ghi nhãn các yếu tố “mglyph”.
+accessibility-infobar-text-label-issue-heading = Headings phải được dán nhãn.
+accessibility-infobar-text-label-issue-heading-content = Headings nên có nội dung văn bản hiển thị.
+accessibility-infobar-text-label-issue-iframe = Sử dụng thuộc tính “title” để mô tả nội dung của “iframe”.
+accessibility-infobar-text-label-issue-image = Nội dung với hình ảnh phải được dán nhãn.
+accessibility-infobar-text-label-issue-interactive = Các yếu tố tương tác phải được dán nhãn.
+accessibility-infobar-text-label-issue-optgroup-label = Sử dụng thuộc tính “label” để gắn nhãn “optgroup”.
+accessibility-infobar-text-label-issue-toolbar = Thanh công cụ phải được dán nhãn khi có nhiều hơn một thanh công cụ.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
+accessibility-infobar-keyboard-issue-tabindex = Tránh sử dụng thuộc tính “tabindex” lớn hơn 0.
+accessibility-infobar-keyboard-issue-action = Các yếu tố tương tác phải có thể được kích hoạt bằng bàn phím.
