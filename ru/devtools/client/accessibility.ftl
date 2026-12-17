@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Лого поддержки доступности
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Инспектор поддержки доступности позволяет вам исследовать дерево поддержки доступности страницы, которое используется программами чтения с экрана и прочими вспомогательными технологиями. <a>Подробнее</a>
@@ -60,6 +62,8 @@ accessibility-simulation-documentation = Документация…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Дерево поддержки доступности
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Вывести в JSON-формате
@@ -70,6 +74,8 @@ accessibility-badges-label = Проверки доступности
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Роль
+accessibility-tree-header-name = Имя
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -87,6 +93,7 @@ accessibility-badge-text-label = текстовое поле
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Проверка
+accessibility-sidebar-properties-header = Свойства
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Нет проверок для этого узла.
