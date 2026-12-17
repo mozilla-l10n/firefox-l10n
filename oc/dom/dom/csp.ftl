@@ -76,6 +76,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy : La font «{ $direc
 csp-ignoring-unsafe-eval = Content-Security-Policy : Los atributs « unsafe-eval » o « wasm-unsafe-eval » son ignorats dins « { $directive } ».
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy : Es possible que, « strict-dynamic » dins « { $directive } » amb un "nonce" o "hash" non valid, bloque lo cargament de l’ensemble dels escripts
 csp-obsolete-block-all-mixed-content = Content-Security-Policy : La font « { $directive } » es ignorada, perque la mesa a nivèl de l’afichatge del contengut mixte va venir obsolèt la directiva block-all-mixed-content.
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy : « { $ignored } » ignorat a causa de la directiva « { $directive } ».
 
 ## Sources ignored or invalid in a policy.
 ##
