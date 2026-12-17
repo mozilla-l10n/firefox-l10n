@@ -560,6 +560,17 @@ smartwindow-tasks-notification-dismiss = Zachyśiś
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
 smartwindow-tasks-notification-created-single-body = Něnto se { $site } wobglědujo. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Něnto se { $site } a { $extraCount } dalšny bok wobglědujotej. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
+        [two] Něnto se { $site } a { $extraCount } dalšnej boka wobglědujuju. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
+        [few] Něnto se { $site } a { $extraCount } dalšne boki wobglěduju. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
+       *[other] Něnto se { $site } a { $extraCount } dalšnych bokow wobglěduju. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
+    }
 smartwindow-tasks-notification-resume = Pókšacowaś
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
@@ -571,6 +582,29 @@ smartwindow-tasks-notification-error-body = Toś ten nadawk njedajo se wuwjasć.
 
 smartwindow-tasks-form-name =
     .label = Mě nadawka
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Wopišćo pódrobnje změnu, kótaruž cośo wobglědowaś
+    .label = Mě informěrowaś, gaž
+    .placeholder =
+        Pśikłady:
+        Nagłowne słuchatka JBL Tune 670NC pód 50 € (njepśepórěźone).
+        Recept za lazanju se na startowem boku bloga zjawijo.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Pśidajśo až do { $maxPages } boka.
+            [two] Pśidajśo až do { $maxPages } bokowu.
+            [few] Pśidajśo až do { $maxPages } bokow.
+           *[other] Pśidajśo až do { $maxPages } bokow.
+        }
+    .label = Boki, kótarež se maju wobglědowaś
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Cestosć kontrolow
 smartwindow-tasks-form-time-label = Cas kontrole
 smartwindow-tasks-form-day-label = Źeń
@@ -611,6 +645,57 @@ smartwindow-tasks-pause-button = Pawza
 smartwindow-tasks-resume-button = Pókšacowaś
 smartwindow-tasks-check-now-button =
     .label = Něnto kontrolěrowaś
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Za mnjo pisaś
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generěrujo se…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Hyšći raz wopytaś
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Nadawk napóraś
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Trjebny
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Nadawki
+smartwindow-tasks-page-create-button = Nadawk napóraś
+smartwindow-tasks-page-unavailable-title = Nadawki { -smart-window-brand-name } njejsu we wašom regionje k dispoziciji
+smartwindow-tasks-page-unavailable-message = Dalšne informacije <a data-l10n-name="smart-window-link">wó { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Nadawki { -smart-window-brand-name } se we wóźeńskich elementach KI blokěruju
+smartwindow-tasks-page-empty-title = Wobchowajśo we wócku, což jo wažne
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktiwny
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Zastajony
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } z { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] { $count } wěcej pokazaś
+        [two] { $count } wěcej pokazaś
+        [few] { $count } wěcej pokazaś
+       *[other] { $count } wěcej pokazaś
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mjenjej pokazaś
 
 ## Status chip shown on a task
 

@@ -592,7 +592,7 @@ smartwindow-tasks-form-condition =
     .placeholder =
         Přikłady:
         Nahłowne słuchatka JBL Tune 670NC pod 50 € (njeponowjene).
-        recept za lazanju so na startowej stronje bloga zjewi.
+        Recept za lazanju so na startowej stronje bloga zjewi.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
