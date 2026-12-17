@@ -56,3 +56,20 @@ simple-highlighters-settings-button = Open Settings
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copied
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Use “alt” attribute to label “area” elements that have the “href” attribute.
+accessibility-infobar-text-label-issue-dialog = Dialogs should be labeled.
+accessibility-infobar-text-label-issue-document-title = Documents must have a title.
+accessibility-infobar-text-label-issue-embed = Embedded content must be labeled.
+accessibility-infobar-text-label-issue-figure = Figures with optional captions should be labeled.
+accessibility-infobar-text-label-issue-fieldset = “fieldset” elements must be labeled.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
