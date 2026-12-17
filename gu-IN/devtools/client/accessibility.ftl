@@ -8,12 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = ઍક્સેસિબિલિટી લોગો
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = ઍક્સેસિબિલિટી ઇન્સ્પેક્ટર તમારા અત્યારના પાનાંના ઍક્સેસિબિલિટી શાખા નું પરીક્ષણ કરે છે, જેનો ઉપયોગ સ્ક્રીન વાચકો અને અન્ય સહાયક તકનીકો દ્વારા થાય છે. <a>વધુ શીખો</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = ઍક્સેસિબિલિટી સેવાને ચાલુ કરી શકાતી નથી. તે ઍક્સેસિબિલિટી સેવાઓ ગોપનીયતા પસંદગી દ્વારા બંધ છે.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = પૃષ્ઠથી સુલભ ઑબ્જેક્ટ ચૂંટો
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -26,6 +33,8 @@ accessibility-description-general = ઍક્સેસિબિલિટી ઇ�
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = ઍક્સેસિબિલિટી ટ્રી
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = JSON પર છાપો
@@ -33,6 +42,8 @@ accessibility-tree-print-to-json = JSON પર છાપો
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = ભૂમિકા
+accessibility-tree-header-name = નામ
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -43,6 +54,9 @@ accessibility-tree-print-to-json = JSON પર છાપો
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = ચકાસો
+accessibility-sidebar-properties-header = ગુણધર્મો
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = ઍક્સેસિબલ માહિતી અનુપલબ્ધ
 
 ## Color and contrast check
 
