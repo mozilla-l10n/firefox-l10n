@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Kesalahan pada Keamanan: Isi dari { $source } tidak boleh memuat atau tersambung ke { $target }.
 security-check-same-origin-error = Kesalahan pada Keamanan: Isi dari { $source } tidak boleh memuat data dari { $target }.
+security-external-data-error = Kesalahan pada Keamanan: Isi pada { $source } mencoba memuat { $target } tetapi mungkin tidak memuat data eksternal saat digunakan sebagai gambar.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
