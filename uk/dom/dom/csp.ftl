@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Налаштування сторінки заблокували застосування вбудованого стилю ({ $effectiveDirective }), оскільки він порушує таку директиву: “{ $directive }”. Спробуйте використати хеш ('sha256-{ $hash }', для атрибутів стилю потрібні 'unsafe-hashes') або разове число.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Політика Report-Only) Налаштування сторінки блокують застосування вбудованого стилю ({ $effectiveDirective }), оскільки він порушує таку директиву: “{ $directive }”. Спробуйте використати хеш ('sha256-{ $hash }', вимагає 'unsafe-hashes' для атрибутів стилю) або разове число.
+csp-inline-script-violation = Content-Security-Policy: Налаштування сторінки заблокували виконання вбудованого скрипту ({ $effectiveDirective }), оскільки він порушує таку директиву: “{ $directive }”. Спробуйте використати хеш ('sha256-{ $hash }') або разове число.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Політика Report-Only) Налаштування сторінки блокують виконання вбудованого скрипту ({ $effectiveDirective }), оскільки він порушує таку директиву: “{ $directive }”. Спробуйте використати хеш ('sha256-{ $hash }') або разове число.
+csp-event-handler-violation = Content-Security-Policy: Налаштування сторінки заблокували виконання обробника подій ({ $effectiveDirective }), оскільки він порушує таку директиву: “{ $directive }”. Спробуйте використати хеш ('sha256-{ $hash }') разом з 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Політика Report-Only) Налаштування сторінки блокують виконання обробника подій ({ $effectiveDirective }), оскільки він порушує таку директиву: “{ $directive }”. Спробуйте використати хеш ('sha256-{ $hash }') разом з 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI звіту ({ $uri }) п�
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Цей сайт ({ $origin }) має політику Report-Only без директиви report-uri або report-to. CSP не блокуватиме й не може повідомити про порушення цієї політики.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ігнорування групи директив report-to ‘{ $group }’ з недійсним токеном ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -96,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: Ігноруванн
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ігнорування ‘unsafe-eval’ або ‘wasm-unsafe-eval’ всередині “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ключове слово ‘strict-dynamic’ в межах “{ $directive }” з недійсним поточним часом або хешем могли заблокувати завантаження всіх скриптів
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ігнорування ‘{ $directive }’, оскільки оновлення показу змішаного вмісту робить block-all-mixed-content застарілим.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Ігнорування директиви ‘{ $directive }’, оскільки токен містить недійсні символи ‘{ $token }’
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ігнорування ‘{ $ignored }’ у зв'язку з директивою ‘{ $directive }’.
