@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Der Inspektor für Barrierefreiheit (Accessibility) ermöglicht das Untersuchen des Barrierefreiheitsbaums der aktuellen Seite. Dieser wird von Screenreadern und anderen Hilfen verwendet. <a>Weitere Informationen</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Der Dienst für Barrierefreiheit kann nicht aktiviert werden. Er ist in den Datenschutz-Einstellungen deaktiviert.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Wählen Sie ein barrierefreies Objekt der Seite aus
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Überprüfung auf Probleme:
@@ -32,6 +37,9 @@ accessibility-prefs-documentation =
     .title = Weitere Informationen
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulieren:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Tab-Reihenfolge anzeigen
+    .title = Tab-Reihenfolge der Elemente und deren Tab-Index anzeigen
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +59,7 @@ accessibility-simulation-protanopia = Protanopie (kein Rot)
 accessibility-simulation-deuteranopia = Deuteranopie (kein Grün)
 accessibility-simulation-tritanopia = Tritanopie (kein Blau)
 accessibility-simulation-contrast-loss = verringerter Kontrast
+accessibility-simulation-achromatopsia = Achromatopsie (keine Farben)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentation…
 
@@ -86,6 +95,14 @@ accessibility-sidebar-checks-header = Überprüfungen
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Keine Überprüfung für diesen Knoten verfügbar
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Keine Informationen zur Barrierefreiheit verfügbar
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Zur Anzeige des Knotens im Barrierefreiheitsbaum anklicken
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Zur Anzeige des Knotens im Inspektor anklicken
 
 ## Color and contrast check
 
