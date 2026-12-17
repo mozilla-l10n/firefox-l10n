@@ -1,0 +1,17 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+about-studies-status-enabled = ਇਹ ਕੀ ਹੈ? { -brand-short-name } ਸਮੇਂ ਸਮੇਂ ਉੱਤੇ ਅਧਿਐਨ ਇੰਸਟਾਲ ਅਤੇ ਚਲਾ ਸਕਦਾ ਹੈ।
+about-studies-status-disabled = ਇਹ ਅਧਿਐਨਾਂ ਦੀ ਸੂਚੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਤੁਸੀਂ ਹਿੱਸਾ ਲਿਆ ਹੈ। ਕੋਈ ਨਵਾਂ ਅਧਿਐਨ ਨਹੀਂ ਚੱਲੇਗਾ।
+about-studies-learn-more = ਹੋਰ ਜਾਣੋ
+about-studies-list-no-studies = ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਅਧਿਐਨ ਵਿੱਚ ਹਿੱਸਾ ਨਹੀਂ ਲਿਆ ਹੈ।
+# Title above a list of active studies
+about-studies-list-active-title = ਸਰਗਰਮ ਅਧਿਐਨ
+# Title above a list of completed studies
+about-studies-list-completed-title = ਪੂਰੇ ਹੋਏ ਅਧਿਐਨ
+# Displayed for an active study
+about-studies-study-status-active = ਸਰਗਰਮ
+# Displayed for a study that is already complete
+about-studies-study-status-complete = ਪੂਰੇ
+about-studies-study-remove-button-label = ਹਟਾਓ
