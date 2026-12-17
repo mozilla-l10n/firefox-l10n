@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = 安全错误：位于 { $source } 的内容不可以加载或者链接至 { $target }。
 security-check-same-origin-error = 安全错误：位于 { $source } 的内容不可以加载来自 { $target } 的数据。
+security-external-data-error = 安全错误：{ $source } 上的内容试图加载 { $target }，但当被用作图像时，可能无法加载外部数据。
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
