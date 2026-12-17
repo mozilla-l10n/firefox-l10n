@@ -72,6 +72,9 @@ csp-ignoring-directive-without-values = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ
 csp-ignoring-sources-for-directive = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਡਾਇਰੈਕਟਿਵ '{ $directive }' ਲਈ srcs ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਸਰੋਤ '{ $directive }' ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ (ਸਹਾਇਕ ਨਹੀਂ ਹੈ, ਜਦੋਂ ਕਿ ਮੇਟਾ ਐਲੀਮੈਂਟ ਰਾਹੀਂ ਪਹੁੰਚਾਇਆ ਜਾਂਦਾ ਹੈ)।
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ‘{ $directive }’ ਡਿਰੈਕਟਿਵ ਦੇ ਕਰਕੇ ‘{ $ignored }’ ਨੂੰ ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -81,9 +84,14 @@ csp-ignoring-directive-from-meta = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪ�
 
 csp-ignoring-duplicate-source = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਡੁਪਲੀਕੇਟ ਸਰੋਤ { $source } ਅਣਡਿੱਠਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
 csp-unrecognized-source = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਬੇਪਛਾਣ ਸਰੋਤ { $source } ਨੂੰ ਪਾਰਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
+csp-invalid-source = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: ਗਲਤ ਸਰੋਤ { $source } ਨੂੰ ਪਾਰਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
+csp-invalid-port = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: { $source } ਵਿੱਚ ਪੋਰਟ ਪਾਰਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
 
 ## Other invalid values in a policy.
 
+# Variables:
+#   $host (String) - The invalid host.
+csp-invalid-host = ਸਮੱਗਰੀ-ਸੁਰੱਖਿਆ-ਪਾਲਸੀ: { $host } ਗਲਤ ਹੋਸਟ ਨੂੰ ਪਾਰਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
