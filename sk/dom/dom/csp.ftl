@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: Nastavenia stránky blokujú použitie vloženého štýlu ({ $effectiveDirective }), pretože porušuje nasledujúcu direktívu: “{ $directive }”. Zvážte použitie hashu ('sha256-{ $hash }', pre atribúty štýlu vyžaduje 'unsafe-hashes') alebo nonce.
+csp-report-only-inline-style-violation = Content-Security-Policy: (Politika Report-Only) Nastavenia stránky by zablokovali použitie vloženého štýlu ({ $effectiveDirective }), pretože porušuje nasledujúcu direktívu: “{ $directive }”. Zvážte použitie hashu ('sha256-{ $hash }', vyžaduje 'unsafe-hashes' pre atribúty štýlu) alebo nonce.
+csp-inline-script-violation = Content-Security-Policy: Nastavenia stránky zablokovali spustenie vloženého skriptu ({ $effectiveDirective }), pretože porušuje nasledujúcu direktívu: “{ $directive }”. Zvážte použitie hashu ('sha256-{ $hash }') alebo nonce.
+csp-report-only-inline-script-violation = Content-Security-Policy: (Politika Report-Only) Nastavenia stránky by zablokovali spustenie vloženého skriptu ({ $effectiveDirective }), pretože porušuje nasledujúcu direktívu: “{ $directive }”. Zvážte použitie hashu ('sha256-{ $hash }') alebo nonce.
+csp-event-handler-violation = Content-Security-Policy: Nastavenia stránky zablokovali spustenie obslužného programu udalosti ({ $effectiveDirective }), pretože porušuje nasledujúcu direktívu: “{ $directive }”. Zvážte použitie hashu ('sha256-{ $hash }') spolu s 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Politika Report-Only) Nastavenia stránky by zablokovali spustenie obslužného programu udalosti ({ $effectiveDirective }), pretože porušuje nasledujúcu direktívu: “{ $directive }”. Zvážte použitie hashu ('sha256-{ $hash }') spolu s 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -70,6 +76,10 @@ csp-report-uri-not-http = Content-Security-Policy: URI správy ({ $uri }) musí 
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: Táto stránka ({ $origin }) má politiku Report-Only bez direktív report-uri alebo report-to. CSP nebude blokovať jej porušenia, ani ich nebude hlásiť.
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignoruje sa skupina príkazov ‘{ $group }’ s neplatným tokenom ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -90,11 +100,15 @@ csp-unknown-directive = Content-Security-Policy: Nebolo možné spracovať nezn�
 csp-unsupported-directive = Content-Security-Policy: Nepodporovaná direktíva ‘{ $directive }’. Direktíva a jej hodnoty budú ignorované.
 csp-duplicate-directive = Content-Security-Policy: Bola zistená duplicitná direktíva { $directive }. Všetky inštancie mimo prvej budú ignorované.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignorovanie ‘{ $directive }‘ pre nedostatok parametrov.
+csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoruje sa src pre direktívu '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorovanie zdroja ‘{ $directive }’ (Nepodporovaný pri dodaní prostredníctvom prvku meta).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorujú sa hodnoty ‘unsafe-eval’ alebo ‘wasm-unsafe-eval’ v direktíve “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Kľúčové slovo ‘strict-dynamic’ obsiahnuté v “{ $directive }” s neplatným nonce a hash môže zablokovať načítanie všetkých skriptov
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoruje sa ‘{ $directive }’, pretože inováciou spôsobu zobrazenia zmiešaného obsahu sa stala direktíva block-all-mixed-content zastaranou.
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: Direktíva ‘{ $directive }’ sa ignoruje, pretože token obsahuje neplatné znaky ‘{ $token }’.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: Ignorovanie ‘{ $ignored }’ kvôli direktíve ‘{ $directive }’.
@@ -140,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Prijatý neplatn
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorovanie direktívy sandboxu kvôli nastavenej politike report-only ‘{ $policy }’
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Zásada Content-Security-Policy-Report-Only “{ $policy }” bola doručená prostredníctvom prvku <meta>, čo nie je povolené. Táto zásada bola ignorovaná.
