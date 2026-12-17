@@ -8,9 +8,19 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Accessibility Logo
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Hinahayaan ng Accessibility Inspector na makilatis mo ang accessibility tree ng kasalukuyang pahina, na ginagamit ng mga screen reader at ibang mga assistive technology. <a>Alamin</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Ang accessibility service ay hindi mabuksan. Ito ay nakasara sa privacy preference ng accessibility services.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Pumili ng accessible object mula sa page
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Maghanap ng mga issue:
@@ -22,6 +32,11 @@ accessibility-prefs-button-tooltip = I-configure ang mga preference
 accessibility-pref-scroll-into-view =
     .label = Scroll into view
     .title = Automatically scroll selected node into view
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Documentation…
+    .title = Alamin
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = i-Simulate:
 
@@ -49,6 +64,11 @@ accessibility-simulation-documentation = Documentation…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Accessibility Tree
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = I print sa JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Mga accessibility check
@@ -56,6 +76,8 @@ accessibility-badges-label = Mga accessibility check
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Tungkulin
+accessibility-tree-header-name = Pangalan
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -72,14 +94,31 @@ accessibility-badge-text-label = text label
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Mga Pagsusuri
+accessibility-sidebar-properties-header = Mga katangian
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Walang mga check sa node na ito.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Ang accessible information ay unavailable
 
 ## Color and contrast check
 
+accessibility-contrast-header = Color at Contrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Nabigo sa pag calculate
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = malaking text
+    .title = Ang text ay 14 point at bold o mas malaki, o 18 point o mas malaki.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Na meet ang WCAG AA standards para sa accessible na text. <a>Alamin</a>
+accessibility-contrast-annotation-aaa = Na meet ang WCAG AAA standards ng accessible text. <a>Alamin</a>
+accessibility-contrast-annotation-fail = Hindi natutugunan ang pamantayan ng WCAG para sa accessible text. <a>Alamin</a>
 
 ## Text labels and keyboard checks
 
