@@ -697,6 +697,57 @@ smartwindow-tasks-page-group-show-more =
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Mjenjej pokazaś
 
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Zapódajśo mě za toś ten nadawk.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Zapódajśo, což cośo wobglědowaś.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Zapódajśo płaśiwy URL.
+smartwindow-tasks-form-error-duplicate-url = Toś ten URL jo se južo pśidał.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Pśidajśo nanejmjenjej jaden bok, kótaryž se ma wobglědowaś.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Móžośo až do { $maxUrls } boka wobglědowaś. Wulašujśo jen, aby drugi pśidał.
+        [two] Móžośo až do { $maxUrls } bokowu wobglědowaś. Wulašujśo jen, aby drugi pśidał.
+        [few] Móžośo až do { $maxUrls } bokow wobglědowaś. Wulašujśo jen, aby drugi pśidał.
+       *[other] Móžośo až do { $maxUrls } bokow wobglědowaś. Wulašujśo jen, aby drugi pśidał.
+    }
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Njedajo se naraźenje pisaś. Wopytajśo hyšći raz.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Drobnostki nadawka pokazaś
+smartwindow-tasks-form-add-page =
+    .aria-label = Bok pśidaś
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Wuslědk
+smartwindow-tasks-details-pages = Boki, kótarež se maju wobglědowaś
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Mě informěrowaś, gaž
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Kuždy źeń w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-sunday = Kuždy tyźeń njeźelu w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-monday = Kuždy tyźeń pónjeźele w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-tuesday = Kuždy tyźeń wałtoru w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-wednesday = Kuždy tyźeń srjodu w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-thursday = Kuždy tyźeń stwórtk w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-friday = Kuždy tyźeń pětk w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+smartwindow-tasks-details-schedule-weekly-saturday = Kuždy tyźeń sobotu w { DATETIME($time, timeStyle: "short") } kontrolěrowaś
+
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Aktiwny
