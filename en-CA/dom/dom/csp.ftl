@@ -88,6 +88,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Blocking insecure request
 
 csp-unknown-directive = Content-Security-Policy: Couldn’t process unknown directive “{ $directive }”
 csp-unsupported-directive = Content-Security-Policy: Not supporting directive “{ $directive }”. Directive and values will be ignored.
+csp-duplicate-directive = Content-Security-Policy: Duplicate { $directive } directives detected. All but the first instance will be ignored.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignoring “{ $directive }” since it does not contain any parameters.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoring srcs for directive “{ $directive }”
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
@@ -122,6 +123,9 @@ csp-hostname-might-be-keyword = Content-Security-Policy: Interpreting { $hostnam
 # Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Ignoring unknown option { $option }
+# Variables:
+#   $flag (String) - The sandbox flag that couldn’t be understood.
+csp-invalid-sandbox-flag = Content-Security-Policy: Couldn’t parse invalid sandbox flag ‘{ $flag }’
 # Variables:
 #   $count (String) - The number of values received.
 csp-invalid-require-trusted-types-for-count = Content-Security-Policy: Received an invalid number of tokens for the ‘require-trusted-types-for‘ directive: { $count }; expected 1
