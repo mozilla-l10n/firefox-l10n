@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Güvenlik hatası: { $source } içeriği { $target } yükleyemez veya başka yere bağlanamaz.
+security-check-same-origin-error = Güvenlik hatası: { $source } içeriği { $target } üzerinden veri yükleyemez.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
