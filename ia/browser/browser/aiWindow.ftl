@@ -794,7 +794,7 @@ smartwindow-tasks-chat-watching-daily = Io controlara { $monitorName } cata die 
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time, on the scheduled day of the week
-smartwindow-tasks-chat-watching-weekly = Io controlara { $monitorName } septimanalmente le { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+smartwindow-tasks-chat-watching-weekly = Io controlara { $monitorName } septimanalmente le { DATETIME($time, weekday: "long") } a { DATETIME($time, hour: "numeric", minute: "2-digit") }. Io te avisara quando io trovara contento correspondente a tu carga. Vide o modifica iste carga quandocunque a <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
