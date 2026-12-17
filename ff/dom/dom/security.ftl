@@ -12,8 +12,11 @@
 
 security-check-load-uri-error = Juumre Kisal: Loowdi to { $source } waawaa loowaade walla jokkaade e { $target }.
 security-check-same-origin-error = Juumre Kisal: Loowdi to { $source } waawaa loowde keɓe iwɗe e { $target }.
+security-external-data-error = Juumre kisal: loowdi { $source } etiima loowde { $target }, kono waawaa loowde keɓe booweeje so huutoriraama no natal nii.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Yamiroore salaaama ngam sosde soomtorde piiyol kalaas { $className }
+security-create-wrapper-denied-for-origin = Yamiroore salaanaama <{ $origin }> ngam sosde soomtorde piiyol kalaas { $className }
