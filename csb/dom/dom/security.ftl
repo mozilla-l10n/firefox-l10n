@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Fela bezpiekù: Zamkłosc z { $source } ni mòże bëc wladowónô abò dowiązónô do { $target }.
+security-check-same-origin-error = Fela bezpiekù: Zamkłosc z { $source } ni mòże  wladowac pòdôwków z { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
