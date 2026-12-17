@@ -16,3 +16,5 @@ security-check-load-uri-error = Phošo ya Tšhireletšo: Teng go { $source } e k
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Tumelelo e gannwe go hlama sephuthelwana sa selo sa legoro { $className }
+security-create-wrapper-denied-for-origin = Tumelelo e gannwe bakeng sa <{ $origin }> go hlama sephuthedi sa sedirišwa sa legoro la { $className }
