@@ -74,6 +74,9 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: O leuskel an tarzh
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: An tarzh '{ $directive }' a zo bet laosket a-gostez (Ne vez ket skoret p’eo degaset gant un elfenn meta).
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Ar ger-alc'hwez ‘strict-dynamic’ e  “{ $directive }” hep nonce pe hash talvoudek a c'hall stankañ an holl skriptoù da gargañ
+# Variables:
+#   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
+csp-ignored-because-of-directive = Content-Security-Policy: Laosket ‘{ $ignored }’ a-gostez abalamour d'ur sturiad ‘{ $directive }’.
 
 ## Sources ignored or invalid in a policy.
 ##
