@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = خطأ أمني: لا يمكن للمحتوى في { $source } أن يحمّل أو يربط إلى { $target }.
 security-check-same-origin-error = خطأ أمني: لا يمكن للمحتوى في { $source } أن يحمّل بيانات من { $target }.
+security-external-data-error = خطأ أمني: حاول المحتوى في { $source } أن يحمّل { $target }، لكن ليس مسموحًا بتحميل بيانات خارجية عند استخدامه كصورة.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
