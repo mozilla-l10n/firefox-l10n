@@ -56,3 +56,31 @@ simple-highlighters-settings-button = Ouvrir les paramètres
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = copiée
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Utiliser l’attribut « alt » pour étiqueter les éléments « area » qui ont l’attribut « href ».
+accessibility-infobar-text-label-issue-dialog = Les dialogues doivent être étiquetés.
+accessibility-infobar-text-label-issue-document-title = Les documents doivent avoir un titre.
+accessibility-infobar-text-label-issue-embed = Les éléments intégrés doivent être étiquetés.
+accessibility-infobar-text-label-issue-figure = Les illustrations avec des légendes facultatives doivent être étiquetées.
+accessibility-infobar-text-label-issue-fieldset-legend = Utilisez un élément « legend » pour étiqueter un élément « fieldset ».
+accessibility-infobar-text-label-issue-form = Les éléments de formulaire doivent être étiquetés.
+accessibility-infobar-text-label-issue-form-visible = Les éléments de formulaire doivent avoir une étiquette de texte visible.
+accessibility-infobar-text-label-issue-frame = Les éléments « frame » doivent être étiquetés.
+accessibility-infobar-text-label-issue-glyph = Utilisez l’attribut « alt » pour étiqueter les éléments « mglyph ».
+accessibility-infobar-text-label-issue-heading = Les titres doivent être étiquetés.
+accessibility-infobar-text-label-issue-heading-content = Les titres doivent avoir un contenu textuel visible.
+accessibility-infobar-text-label-issue-iframe = Utilisez l’attribut « title » pour décrire le contenu d’un « iframe ».
+accessibility-infobar-text-label-issue-image = Le contenu avec des images doit être étiqueté.
+accessibility-infobar-text-label-issue-interactive = Les éléments interactifs doivent être étiquetés.
+accessibility-infobar-text-label-issue-optgroup-label = Utilisez un attribut « label » pour étiqueter un élément « optgroup ».
+accessibility-infobar-text-label-issue-toolbar = Les barres d’outils doivent être étiquetées lorsqu’il y a plus d’une barre d’outils.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
