@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Nghiên cứu
 about-studies-status-enabled = Đây là gì? { -brand-short-name } có thể cài đặt và chạy các nghiên cứu theo thời gian.
 about-studies-status-disabled = Đây là danh sách các nghiên cứu mà bạn đã tham gia. Không có nghiên cứu mới nào sẽ chạy.
 about-studies-learn-more = Tìm hiểu thêm
