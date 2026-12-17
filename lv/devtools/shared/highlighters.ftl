@@ -56,3 +56,24 @@ simple-highlighters-settings-button = Atvērt iestatījumus
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = nokopēts
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrasts:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrasts (liels teksts):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nevar aprēķināt
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Izmantojiet atribūtu “alt”, lai etiķetētu “area” elementus, kuriem ir atribūts “href”.
+accessibility-infobar-text-label-issue-dialog = Dialogiem jābūt etiķetētiem.
+accessibility-infobar-text-label-issue-document-title = Dokumentiem jābūt ar nosaukumu.
+accessibility-infobar-text-label-issue-embed = Iegultais saturs ir jāetiķetē.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
