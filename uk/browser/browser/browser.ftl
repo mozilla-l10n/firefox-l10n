@@ -1889,6 +1889,16 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [few] Заблоковано { $count } елементи стеження
        *[many] Заблоковано { $count } елементів стеження
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] На цьому сайті заблоковано { $count } вистежувач
+        [few] На цьому сайті заблоковано { $count } вистежувачі
+       *[many] На цьому сайті заблоковано { $count } вистежувачів
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = На цьому сайті не знайдено вистежувачів
+urlbar-trust-icon-tracking-protection-off-tooltip = Захист від стеження вимкнено для цього сайту
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1899,6 +1909,16 @@ trustpanel-tracking-header = Щоб не пошкодити сайти, { -brand
 trustpanel-tracking-description = Без елементів стеження деякі кнопки, форми та поля входу можуть не працювати.
 trustpanel-insecure-section-header = Ваше з'єднання не захищене
 trustpanel-insecure-description = Дані, які ви надсилаєте на цей сайт, не зашифровані. Їх можуть переглянути, викрасти або змінити.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Сайт не працює? Спробуйте виконати ці дії.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = Щоб перевірити, чи зникне проблема, вимкніть ці функції:
+trustpanel-report-broken-site-button = Повідомити про пошкоджений сайт
+trustpanel-report-broken-site-description = Ваш звіт допомагає нам покращити { -brand-short-name } для всіх.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } файл cookie для стеження між сайтами
@@ -1998,6 +2018,32 @@ trustpanel-blocker-section-header2 =
         [few] <span data-l10n-name="count">{ $count }</span> елементи стеження заблоковано на цьому сайті
        *[many] <span data-l10n-name="count">{ $count }</span> елементів стеження заблоковано на цьому сайті
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = Ваша приватність під захистом
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } ускладнює стеження компаній за вами. Відкрийте щит, щоб побачити заблоковані вистежувачі.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = Розширення
+trustpanel-site-issue-step-vpn = Вбудована VPN
+trustpanel-site-issue-step-etp = Розширений захист від стеження
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name=«count»>{ $count }</span> вистежувач
+        [few] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name=«count»>{ $count }</span> вистежувачі
+       *[many] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name=«count»>{ $count }</span> вистежувачів
+    }
+trustpanel-blocker-description-redesign = Цим вистежувачам заблоковано збір інформації про ваш перегляд вебсторінок.
+trustpanel-no-trackers-header-redesign = На цьому сайті не виявлено стеження
+trustpanel-no-trackers-description-redesign = { -brand-short-name } не виявив відомих елементів стеження.
+trustpanel-etp-off-description-redesign = Увімкніть захист, і { -brand-short-name } заблокує відомі елементи стеження та не дозволить збір інформації про ваш перегляд вебсторінок.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

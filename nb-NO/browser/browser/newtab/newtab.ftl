@@ -1122,6 +1122,19 @@ newtab-wallpaper-firefox-sky-light = Lyse åser under en myk himmel
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Wrexham AFC-våpenskjoldet på rød bakgrunn
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit flyter på en badering i et basseng på dagtid, med solbriller på
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit flyter på en badering i et basseng om natten, med solbriller på
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit blåser i en festfløyte mens fyrverkeri eksploderer over byens silhuett på en lys himmel
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit blåser i en festfløyte mens fyrverkeri lyser opp nattehimmelen over byens silhuett
+newtab-wallpaper-firefox-seasonal-winter-light = Kit med strikkelue, ser på en reveformet snømann i snøen på dagtid
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit med strikkelue, ser på en reveformet snømann i snøen om natten
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1375,6 +1388,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Krever betaling eller abonnement
 newtab-report-content-requires-payment-subscription-learn-more = Les mer
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Rapporter
 newtab-report-cancel = Avbryt
 newtab-report-submit = Send
 newtab-toast-thanks-for-reporting =
@@ -1867,6 +1884,32 @@ newtab-nova-customization-callout-header = Sett den siste finishen på { -brand-
 newtab-nova-customization-callout-message = Utforsk lyse eller mørke temaer og bakgrunner som får den nye { -brand-product-name } til å føles mer som din.
 newtab-nova-customization-callout-primary-button =
     .label = Velg ditt utseende
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Nye bakgrunnsbilder for en koselig vinter
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Velg stemningen som passer deg på snørike vinterdager eller til glitrende nyttårsfeiringer.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Nye bakgrunnsbilder gir et snev av sommer
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Velg stemningen som passer deg når du nyter solen eller feirer inngangen til det nye året.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Utforsk bakgrunnsbilder
 
 ## Strings for the Clock widget
 
