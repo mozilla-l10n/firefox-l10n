@@ -17,3 +17,5 @@ security-check-same-origin-error = Turvallisuusvirhe: Sisältö kohteessa { $sou
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Ei lupaa luoda pakettia luokan { $className } objektille
+security-create-wrapper-denied-for-origin = <{ $origin }>:lla ei ole lupaa luoda pakettia luokan { $className } objektille
