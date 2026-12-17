@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Kajian
 about-studies-status-enabled = Apakah ini? { -brand-short-name } bisa memasang dan menjalankan kajian dari waktu ke waktu.
 about-studies-status-disabled = Ini adalah daftar kajian di mana Anda pernah berpartisipasi. Tidak ada kajian baru yang akan dilaksanakan.
 about-studies-learn-more = Pelajari lebih lanjut
