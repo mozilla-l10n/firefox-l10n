@@ -144,6 +144,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Find
+menu-edit-find-next =
+    .label = Find Next
+menu-edit-find-previous =
+    .label = Find Previous
 menu-edit-use-selection-for-find =
     .label = Use Selection for Find
 
