@@ -17,3 +17,5 @@ security-check-same-origin-error = Saugumo klaida. „{ $source }“ negali įke
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Nepavyko sukurti „wrapper“ klasės { $className } objekto „wrapper“
+security-create-wrapper-denied-for-origin = <{ $origin }> nepavyko sukurti klasės { $className } objekto „wrapper“
