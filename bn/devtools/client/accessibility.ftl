@@ -5,6 +5,63 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = অ্যাক্সেসিবিলিটি পরিদর্শক আপনাকে বর্তমান পেজের অ্যাক্সেসিবিলিটি ট্রি পরীক্ষা করতে দেয় যা স্ক্রিন রিডার এবং অন্যান্য সহায়ক প্রযুক্তি ব্যবহার করে। <a>আরও জানুন</a>
+
+## Toolbar of the Accessibility panel
+
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+
+## Accessibility tree
+
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+
+## Sidebar displaying the details of the selected accessible object
+
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = এই নোডের জন্য কোনও চেক নেই।
+
+## Color and contrast check
+
+accessibility-contrast-header = রঙ ও কনট্রাস্ট
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = হিসাব করতে অক্ষম
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = বড় লেখা
+    .title = টেক্সট 14 পয়েন্ট এবং গাঢ় বা বড়, অথবা 18 পয়েন্ট বা বড়।
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+accessibility-contrast-annotation-aa = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG AA মানদণ্ড পূরণ করে। <a>আরও জানুন</a>
+accessibility-contrast-annotation-aaa = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG AAA মানদণ্ড পূরণ করে। <a>আরও জানুন</a>
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = আরও জানুন
 accessibility-text-label-header = টেক্সট লেবেল এবং নাম
 accessibility-keyboard-header = কীবোর্ড
