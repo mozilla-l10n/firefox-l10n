@@ -1337,7 +1337,7 @@ newtab-section-manage-topics-button-v2 =
 newtab-section-mangage-topics-followed-topics = Sekotājs
 newtab-section-mangage-topics-followed-topics-empty-state = Jūs vēl nesekojat nevienai tēmai.
 newtab-section-mangage-topics-blocked-topics = Liegts
-newtab-section-mangage-topics-blocked-topics-empty-state = Jūs vēl neesat bloķējis nevienu tēmu.
+newtab-section-mangage-topics-blocked-topics-empty-state = Te vēl nav nevienas liegtas tēmas.
 newtab-custom-wallpaper-title = Pielāgotas tapetes ir šeit
 # 'Make firefox yours" means to customize or personalize
 newtab-custom-wallpaper-subtitle = Augšupielādējiet savu fona attēlu vai izvēlieties pielāgotu krāsu, lai padarītu { -brand-product-name } par savu.

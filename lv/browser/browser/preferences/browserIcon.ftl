@@ -37,11 +37,11 @@ appearance-browser-icon-bonus-group2 =
 
 # “Bonus” means “additional” in this context
 appearance-browser-icon-requirement =
-    .message = Pabeidziet un atbloķējiet papildus lapsas ikonas, lai personalizētu { -brand-short-name }.
+    .message = Pabeidz un atslēdz papildu lapsas ikonas, lai pielāgotu { -brand-short-name }!
 # Shown in place of appearance-browser-icon-requirement once the bonus icons are
 # unlocked (the browser is both the default and pinned to the taskbar).
 appearance-browser-icon-unlocked =
-    .message = Jūs atbloķējāt visas papildus ikonas!
+    .message = Tu atslēdzi visas papildus ikonas.
 appearance-browser-icon-set-default-button =
     .label = Iestatīt noklusējuma vērtību
 appearance-browser-icon-pin-button =

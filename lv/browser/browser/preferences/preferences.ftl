@@ -1832,11 +1832,11 @@ content-blocking-unvisited-cookies = Sīkdatnes no neapmeklētām vietnēm
 content-blocking-all-windows-tracking-content = Izsekojošs saturs visos logos
 content-blocking-all-cross-site-cookies = Visas starpvietņu sīkdatnes
 content-blocking-cryptominers = Kriptovalūtu ieguves rīki
-content-blocking-fingerprinters = Nospiedumi
+content-blocking-fingerprinters = Ciparnospiedumi
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
-content-blocking-known-and-suspected-fingerprinters = Zināmi un varbūtēji ciparu nospiedumi
+content-blocking-known-and-suspected-fingerprinters = Zināmi un varbūtēji ciparnospiedumi
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Totālā Sīkdatņu Aizsardzība neļauj sīkdatnēm izkļūt ārpus vietnes, kurā atrodaties, tāpēc izsekotāji nevar tos izmantot, lai sekotu jums starp vietnēm.
 content-blocking-etp-standard-tcp-rollout-learn-more = Uzzināt vairāk

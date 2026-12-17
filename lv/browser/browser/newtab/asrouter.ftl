@@ -181,7 +181,7 @@ cookie-banner-blocker-onboarding-learn-more = Uzzināt vairāk
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Mums ir viss, kas tev ir vajadzīgs
-july-jam-body = Katru mēnesi { -brand-short-name } vienam lietotājam bloķē vidēji 3000+ izsekotāju, nodrošinot drošu un ātru piekļuvi labam internetam.
+july-jam-body = Katru mēnesi { -brand-short-name } vienam lietotājam aiztur vidēji vismaz 3000 izsekotāju, nodrošinot drošu un ātru piekļuvi labam internetam.
 july-jam-set-default-primary = Atvērt manas saites ar { -brand-short-name }
 fox-doodle-pin-headline = Prieks jūs atkal redzēt!
 # “indie” is short for the term “independent”.
@@ -384,7 +384,7 @@ windows-10-eos-challenger-sync-callout-subtitle = Kad dublējat savas { -brand-p
 windows-10-eos-challenger-pin-callout-subtitle = Piespraudiet { -brand-shorter-name } uzdevumjoslai, lai izvēlētā pārlūkprogramma vienmēr būtu pieejama, kad tā nepieciešama.
 windows-10-eos-challenger-sync-primary-button = Dublēt { -brand-shorter-name }
 windows-10-eos-challenger-pin-primary-button = Piespraust { -brand-shorter-name }
-windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } bloķē kriptovalūtu ieguves programmas, sociālo mediju izsekotājus un pirkstu nospiedumu lasītājus.
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } aiztur kriptovalūtu ieguvējus, sabiedrisko mediju izsekotājus un lietotājus nosakošu datu vācējus.
 windows-10-eos-sync-callout-privacy-screen-1-subtitle = Izsekošanas ierīces nevar identificēt jūsu ierīci vai sekot jums tīmeklī — jo mēs tām to neļaujam.
 windows-10-eos-sync-callout-privacy-screen-2-title = Nodrošiniet savas paroles un grāmatzīmes nākamajai ierīcei.
 windows-10-eos-sync-callout-privacy-screen-2-subtitle = { -brand-shorter-name } dublēšana atvieglo datu un privātuma iestatījumu saglabāšanu.

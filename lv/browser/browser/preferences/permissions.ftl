@@ -150,7 +150,7 @@ permissions-site-notification-window2 =
 permissions-site-notification-desc = Šīs tīmekļvietnes ir pieprasījušas sūtīt paziņojumus. Var norādīt, kurām tīmekļvietnēm ir atļauts sūtīt paziņojumus. Tāpat var liegt jaunus pieprasījumus, kuros tiek lūgts atļaut paziņojumu sūtīšanu.
 permissions-site-notification-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts atļaut paziņojumu sūtīšanu
-permissions-site-notification-disable-desc = Tas liegs jebkurām lapām, kas nav uzskaitītas zemāk, iesniedzēju lūgt paziņojumu sūtīšanas atļauju. Paziņojumu bloķēšana var kaitēt daļai no konkrētās lapas lapas funkcionalitātes.
+permissions-site-notification-disable-desc = Tas novērsīs jebkurām tīmekļvietnēm, kas nav uzskaitītas augstāk, pieprasīt atļauju sūtīt paziņojumus. Paziņojumu liegšana var salauzt atsevišķas tīmekļvietnes iespējas.
 # Shown only where notifications can be delivered while the browser is closed.
 permissions-site-notification-closed-delivery-label =
     .label = Atļaut tīmekļvietņu paziņojumus, kad { -brand-short-name } ir aizvērts
@@ -176,7 +176,7 @@ permissions-site-xr-window2 =
 permissions-site-xr-desc = Šīs tīmekļvietnes ir pieprasījušas piekļuvi virtuālās realitātes ierīcēm. Var norādīt, kurām vietnēm ir atļauts tām piekļūt. Var arī liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt virtuālās realitātes ierīcēm.
 permissions-site-xr-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt virtuālās realitātes ierīcēm
-permissions-site-xr-disable-desc = Tas liegs vietnēm, kas nav norādītas iepriekš, pieprasīt atļauju piekļūt jūsu virtuālās realitātes ierīcēm. Bloķējot piekļuvi virtuālās realitātes ierīcēm, var nestrādāt dažu vietņu funkcijas.
+permissions-site-xr-disable-desc = Tas liegs jebkādām timekļvietnēm, kas nav uzskaitītas augstāk, pieprasīt atļauju piekļūt virtuālās realitātes ierīcēm. Piekļuves liegšana virtuālās realitātes ierīcēm var salauzt atsevišķas tīmekļvietnes iespējas.
 
 ## Site Permissions - App Links
 ## App links are links that a website can ask to open for you, like email

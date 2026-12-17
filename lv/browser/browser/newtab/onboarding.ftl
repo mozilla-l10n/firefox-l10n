@@ -521,7 +521,7 @@ onboarding-personalization-motivation-other-option = Citi
 
 ## Onboarding 2026 brand refresh
 
-onboarding-refresh-pin-set-default-subtitle = Mēs automātiski aizsargājam jūsu datus un bloķējam uzņēmumiem jūsu klikšķu izspiegošanu.
+onboarding-refresh-pin-set-default-subtitle = Mēs automātiski aizsargājam Tavus datus un liedzam uzņēmumiem Tavu klikšķu izspiegošanu.
 # "safe paws" is a play on "safe hands", meaning you're being well taken care of or protected
 # If it doesn’t translate well, you can use the alternative: “You’re safe with Firefox.”
 onboarding-refresh-pin-set-default-title = Tu esi drošās ķepās
