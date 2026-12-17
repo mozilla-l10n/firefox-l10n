@@ -56,3 +56,44 @@ simple-highlighters-settings-button = Otvori postavke
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = kopirano
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = Kontrast:
+# Used when the criteria used to evaluate the contrast ratio is the one for
+# large text.
+accessibility-infobar-contrast-label-large-text = Kontrast (veliki tekst):
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = Nije moguće izračunati
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Koristite atribut „alt“ za označavanje elemenata „area“ koji imaju atribut „href“.
+accessibility-infobar-text-label-issue-dialog = Dijalozi trebaju biti označeni.
+accessibility-infobar-text-label-issue-document-title = Dokumenti moraju imati naslov.
+accessibility-infobar-text-label-issue-embed = Ugrađeni sadržaj mora biti označen.
+accessibility-infobar-text-label-issue-figure = Slike s opcionalnim natpisima trebaju biti označene.
+accessibility-infobar-text-label-issue-fieldset = Elementi “fieldset” moraju biti označeni.
+accessibility-infobar-text-label-issue-fieldset-legend = Koristite element „legenda“ za označavanje „skupa polja“.
+accessibility-infobar-text-label-issue-form = Elementi obrasca moraju biti označeni.
+accessibility-infobar-text-label-issue-form-visible = Elementi obrasca trebaju imati vidljivu tekstualnu oznaku.
+accessibility-infobar-text-label-issue-frame = Elementi “okvira” moraju biti označeni.
+accessibility-infobar-text-label-issue-glyph = Koristite atribut „alt“ za označavanje elemenata „mglyph“.
+accessibility-infobar-text-label-issue-heading = Naslovi moraju biti označeni.
+accessibility-infobar-text-label-issue-heading-content = Naslovi trebaju imati vidljiv tekstualni sadržaj.
+accessibility-infobar-text-label-issue-iframe = Koristite atribut „title“ za opis sadržaja „iframe-a“.
+accessibility-infobar-text-label-issue-image = Sadržaj sa slikama mora biti označen.
+accessibility-infobar-text-label-issue-interactive = Interaktivni elementi moraju biti označeni.
+accessibility-infobar-text-label-issue-optgroup-label = Koristite atribut „label“ da označite „optgroup“.
+accessibility-infobar-text-label-issue-toolbar = Alatne trake moraju biti označene kada postoji više od jedne alatne trake.
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Elementi koji se mogu fokusirati trebaju imati interaktivnu semantiku.
+accessibility-infobar-keyboard-issue-tabindex = Izbjegavajte korištenje atributa “tabindex” većeg od nule.
+accessibility-infobar-keyboard-issue-action = Interaktivni elementi moraju se moći aktivirati pomoću tastature.
+accessibility-infobar-keyboard-issue-focusable = Interaktivni elementi moraju biti fokusirani.
+accessibility-infobar-keyboard-issue-focus-visible = Elementu koji se može fokusirati možda nedostaje stil fokusiranja.
+accessibility-infobar-keyboard-issue-mouse-only = Elementi na koje se može kliknuti moraju biti fokusirani i trebaju imati interaktivnu semantiku.
