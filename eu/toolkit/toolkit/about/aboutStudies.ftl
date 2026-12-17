@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+about-studies-page-title = Esperimentuak
 about-studies-status-enabled = Zer da hau? Noizean behin esperimentuak instala eta exekuta litzake { -brand-short-name }(e)k.
 about-studies-status-disabled = Parte hartu duzun esperimentuen zerrenda da hau. Ez da ikerketa berririk exekutatuko.
 about-studies-learn-more = Argibide gehiago
