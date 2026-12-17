@@ -17,3 +17,9 @@
 
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName } আপডেট
+# Text shown in the window while an update is being installed.
+updater-installing-message = { $BrandShortName } দ্বারা আপডেট ইনস্টল করা হচ্ছে এবং কয়েক মুহূর্তে তা পুনরায় আরম্ভ করা হবে…
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = Mozilla মেইন্টিনেন্স সার্ভিস অর্থাৎ পরিচালনা পরিসেবার সাহায্যে, নিজের কম্পিউটারে আপনি Mozilla Firefox-র সাম্প্রতিক ও সবচেয়ে নিরাপদ সংস্করণ বজায় রাখতে পারবেন। অন-লাইন অবস্থায় নিরাপত্তার জন্য Firefox আপ-টু-ডেট রাখা অত্যন্ত জরুরী ও এই পরিসেবাটি সক্রিয় রাখার জন্য Mozilla-র পক্ষ থেকে বিশেষ পরামর্শ দেওয়া হয়।
