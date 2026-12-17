@@ -10,6 +10,9 @@
 
 accessibility-logo =
     .alt = 접근성 로고
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = 접근성 검사기로 스크린 리더나 다른 보조 기기들이 사용하는 현재 페이지의 접근성 트리를 확인할 수 있습니다. <a>더 알아보기</a>
 
 ## Toolbar of the Accessibility panel
 

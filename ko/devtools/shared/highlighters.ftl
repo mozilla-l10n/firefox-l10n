@@ -56,3 +56,17 @@ simple-highlighters-settings-button = 설정 열기
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = 복사함
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+accessibility-infobar-contrast-label = 대비:
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-infobar-contrast-error = 계산할 수 없음
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
