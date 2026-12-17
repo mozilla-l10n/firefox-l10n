@@ -305,6 +305,9 @@ newtab-privacy-message-milestone-total =
        *[many] Заблакіравана { $count } трэкераў. Гэта значны прагрэс у кірунку прыватнасці на вашых умовах.
     }
 newtab-privacy-message-milestone-total-cta = Паглядзець ахову
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Менш трэкераў азначае больш прыватнасці.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Сёння заблакавана больш за 100 трэкераў). Менш трэкераў азначае больш прыватнасці.
 newtab-privacy-message-daily-cap-cta = Паглядзець ахову
@@ -1129,6 +1132,19 @@ newtab-wallpaper-firefox-sky-light = Светлыя пагоркі пад ціх
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Герб футбольнага клуба Рэксем на чырвоным фоне
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Кіт плавае на надуўной камеры ў басейне днём у сонцаахоўных акулярах
+newtab-wallpaper-firefox-seasonal-summer-dark = Кіт плавае на надуўной камеры ў басейне ўначы ў сонцаахоўных акулярах
+newtab-wallpaper-firefox-seasonal-new-year-light = Кіт трубіць у святочны рог, калі ў ясным начным небе над горадам узлятаюць феерверкі
+newtab-wallpaper-firefox-seasonal-new-year-dark = Кіт трубіць у святочны рог, пакуль феерверк асвятляе начное неба над горадам
+newtab-wallpaper-firefox-seasonal-winter-light = Кіт у вязанай шапцы глядзіць на снегавіка ў форме лісы на снезе ўдзень
+newtab-wallpaper-firefox-seasonal-winter-dark = Кіт у вязанай шапцы глядзіць на снегавіка ў форме лісы ў снезе ўначы
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
@@ -1382,6 +1398,10 @@ newtab-report-content-spam-misleading =
 newtab-report-content-requires-payment-subscription =
     .label = Патрэбна аплата або падпіска
 newtab-report-content-requires-payment-subscription-learn-more = Даведацца больш
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = Паведаміць
 newtab-report-cancel = Скасаваць
 newtab-report-submit = Даслаць
 newtab-toast-thanks-for-reporting =
@@ -1883,6 +1903,30 @@ newtab-nova-customization-callout-header = Дадайце апошні штры�
 newtab-nova-customization-callout-message = Азнаёмцеся са светлымі або цёмнымі тэмамі і шпалерамі, якія зробяць новы { -brand-product-name } больш падобным на ваш.
 newtab-nova-customization-callout-primary-button =
     .label = Выберыце свой вобраз
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Новыя шпалеры для ўтульнага сезона
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Выберыце свой настрой для снежных зімовых дзён або бліскучых навагодніх святаў.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Новыя шпалеры прыносяць летні настрой
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Выберыце свой настрой, каб пагрэцца на сонцы ці сустрэць новы год.
 
 ## Strings for the Clock widget
 
