@@ -17,3 +17,4 @@ security-check-same-origin-error = Säkerhetsfel: Innehåll på { $source } får
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = <{ $origin }> förvägrades att skapa bindning för objekt av klassen { $className }
