@@ -32,9 +32,15 @@ ai-window-smart-cursor-in-smart-window =
 smart-window-model-section =
     .description = Odaberi model na temelju toga što ti je bitno.
     .label = Model asistenta
+smart-window-model-section-v2 =
+    .description = Modeli su ono što pokreće razgovore i akcije.
+    .label = Model
 smart-window-model-radio-group =
     .aria-label = Model asistenta
 smart-window-model-learn-link = Saznaj više o modelima
+smart-window-model-auto =
+    .description = { -smart-window-brand-name } bira najbolji model za tvoj zadatak
+    .label = Automatski model
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection
@@ -60,6 +66,9 @@ smart-window-model-custom-save-confirmation = Pojedinosti o modelu su spremljene
 ai-window-memories-section =
     .description = { -brand-short-name } može učiti iz tvoje aktivnosti i stvarati sjećanja. Ona se koriste kao pomoć pri personalizaciji odgovora i pohranjuju se lokalno na ovome uređaju.
     .label = Sjećanja
+ai-window-memories-section-v2 =
+    .description = { -brand-short-name } može učiti iz tvoje aktivnosti za stvaranje uspomena. Koriste se za prilagodbu tvog iskustva i spremaju se lokalno na tvom uređaju.
+    .label = Uspomene
 ai-window-learn-from-chat-activity =
     .label = Uči iz razgovora u značajci { -smart-window-brand-name }
 ai-window-manage-memories-button =
@@ -97,4 +106,10 @@ smart-window-model-personal-v2 =
     .label = { $shortName }: osobno
 smart-window-model-qwen =
     .description = Spreman za razne zadatke. Puni naziv: { $model } tvrtke { $ownerName }
+    .label = { $shortName }
+smart-window-model-mistral =
+    .description = Dobro je ako razgovaraš i pregledavaš na više jezika. Potpuno ime: { $model } od vlasnika { $ownerName }
+    .label = { $shortName }
+smart-window-model-gemini =
+    .description = Brzi odgovori kada se brzo krećeš. Potpuno ime: { $model } od vlasnika { $ownerName }
     .label = { $shortName }
