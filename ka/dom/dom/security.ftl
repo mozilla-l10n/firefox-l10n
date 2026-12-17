@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = უსაფრთხოების შეცდომა: შიგთავსი { $source }-დან არ შეიძლება ჩამოიტვირთოს ან მიებას { $target }-ს.
 security-check-same-origin-error = უსაფრთხოების შეცდომა: შიგთავსში { $source }-ზე არ შეიძლება ჩამოიტვირთოს მონაცემები { $target }-დან.
+security-external-data-error = უსაფრთხოების შეცდომა: შიგთავსმა { $source }-ში ცადა ჩამოეტვირთა { $target }, მაგრამ გარე მონაცემები ვერჩამოტვირთა, რადგან ის გამოიყენება როგორც სურათი.  
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.

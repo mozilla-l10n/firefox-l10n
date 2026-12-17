@@ -65,6 +65,9 @@ csp-too-many-reports = Content-Security-Policy: აღიკვეთა ზე�
 #   $uri (String) - The report URI that couldn’t be parsed.
 csp-report-uri-parse-error = Content-Security-Policy: ანგარიშგების URI-ს გაგება ვერ მოხერხდა: { $uri }
 # Variables:
+#   $uri (String) - The report URI that isn’t HTTP or HTTPS.
+csp-report-uri-not-http = Content-Security-Policy: ანგარიშგების URI ({ $uri }) უნდა იყოს HTTP ან HTTPS URI.
+# Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: ამ საიტს ({ $origin }) გააჩნია მხოლოდ მოხსენების (Report-Only) დებულება report-uri და report-to მითითებების გარეშე. CSP ვერ შეზღუდავს და ვერ შეძლებს მოხსენებას ამ დებულების დარღვევების შესახებ.
 
@@ -90,6 +93,8 @@ csp-ignoring-directive-without-values = Content-Security-Policy: Ignoring ‘{ $
 csp-ignoring-sources-for-directive = Content-Security-Policy: src-ების უგულებელყოფა '{ $directive }' მითითებისთვის
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: '{ $directive }' წყაროს უგულებელყოფა (მეტა ელემენტით გადაცემისას მხარდაჭერილი არაა).
+csp-ignoring-unsafe-eval = Content-Security-Policy: „{ $directive }“-ში უგულებელყოფილი იქნება „unsafe-eval“ ან „wasm-unsafe-eval“.
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: საკვანძო სიტყვა ‘strict-dynamic’-მა “{ $directive }”-ში, არამართებული კოდით ან ჰეშით შეიძლება ყველა სკრიპტის გაშვება შეაჩეროს
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: უგულებელყოფილია „{ $directive }“, ვინაიდან შერეული საჩვენებელი შიგთავსის ჩანაცვლებით აზრი ეკარგება ყველა სახის შერეული შიგთავსის შეზღუდვას.
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
@@ -104,6 +109,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ �
 csp-ignoring-duplicate-source = Content-Security-Policy: იდენტური წყაროს უგულებელყოფა { $source }
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: „{ $directive }“-ში უგულებელყოფილი იქნება „{ $source }“: მითითებულია nonce-source ან hash-source
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: „{ $directive }“-ში უგულებელყოფილი იქნება „{ $source }“: მითითებულია „strict-dynamic“
+csp-ignoring-strict-dynamic = Content-Security-Policy: “{ $source }” წყაროს უგულებელყოფა (მხოლოდ მხარდაჭერილ script-src-ში).
 csp-unrecognized-source = Content-Security-Policy: ამოუცნობი წყაროს გაგება ვერ მოხერხდა { $source }
 csp-invalid-source = Content-Security-Policy: არასწორი წყაროს { $source } გაგება ვერ მოხერხდა
 csp-invalid-port = Content-Security-Policy: არასწორი პორტის { $source } გაგება ვერ მოხერხდა
