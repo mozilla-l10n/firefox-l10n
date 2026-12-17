@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = பாதுகாப்பு பிழை: { $source }இல் உள்ள உள்ளடக்கம் { $target }இலிருந்து தரவை ஏற்றாமல் அல்லது இணைக்காமல் இருக்கலாம்.
 security-check-same-origin-error = பாதுகாப்பு பிழை: { $source }இல் உள்ள உள்ளடக்கம் { $target }இலிருந்து தரவை ஏற்றலாம்.
+security-external-data-error = பாதுகாப்பு பிழை: { $source } என்பதில் இருக்கும் உள்ளடக்கம் { $target } என்பதை ஏற்ற முயற்சித்தது, ஆனால் உருவமாகப் பயன்படும் பொழுது புற தரவை ஏற்றாமல் இருக்கலாம்.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
