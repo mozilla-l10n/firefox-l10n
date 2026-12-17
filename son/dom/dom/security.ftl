@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Saajaw firka: Gundekuna { $source } ga ši hin ka { $target } zumandi wala k'a dobu.
 security-check-same-origin-error = Saajaw firka: Gundekuna { $source } ga ši hin ka bayhayey zumandi ka hun { $target } ga.
+security-external-data-error = Saajaw firka: Gundekuna { $source } ga ceeci ka { $target } zumandi, amma a ši hima ka tarayhere bayhaya zumandi nda bii no.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
