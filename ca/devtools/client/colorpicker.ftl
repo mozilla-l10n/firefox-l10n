@@ -11,6 +11,12 @@
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
 
+colorpicker-tooltip-contrast-label = Contrast:
+# Label of the contrast ratio, used when the criteria used to evaluate it is the
+# one for large text.
+# Variables:
+#   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
+colorpicker-tooltip-contrast-label-large-text = Contrast { $largeText }:
 # Displayed instead of the contrast ratio when it can’t be calculated, because
 # the text color is transparent.
 colorpicker-tooltip-contrast-error = No es pot calcular
