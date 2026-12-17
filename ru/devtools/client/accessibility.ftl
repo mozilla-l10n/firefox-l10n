@@ -13,9 +13,14 @@ accessibility-logo =
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Инспектор поддержки доступности позволяет вам исследовать дерево поддержки доступности страницы, которое используется программами чтения с экрана и прочими вспомогательными технологиями. <a>Подробнее</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Служба поддержки доступности не может быть включена. Он отключена через настройку приватности поддержки доступности.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Выбрать со страницы объект поддержки доступности
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Проверка на проблемы:
@@ -97,6 +102,14 @@ accessibility-sidebar-properties-header = Свойства
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Нет проверок для этого узла.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Информация о поддержке доступности отсутствует
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Щёлкните, чтобы выбрать узел в дереве «Поддержка доступности»
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Щёлкните, чтобы выбрать узел в инспекторе
 
 ## Color and contrast check
 
