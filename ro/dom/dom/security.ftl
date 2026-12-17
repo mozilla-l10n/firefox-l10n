@@ -18,3 +18,4 @@ security-check-same-origin-error = Eroare de securitate: Conținutul de la { $so
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
 security-create-wrapper-denied = Crearea unui wrapper pentru un obiect de clasă { $className } nu este permisă
+security-create-wrapper-denied-for-origin = Permisiune refuzată pentru <{ $origin }> de a crea un „wrapper” pentru obiectul de clasă { $className }
