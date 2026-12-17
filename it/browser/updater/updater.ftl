@@ -23,3 +23,4 @@ updater-installing-message = { $BrandShortName } sta installando gli aggiornamen
 # console. The service is shared by all versions of Firefox installed on the
 # computer.
 updater-maintenance-service-description = Mozilla Maintenance Service garantisce che sul computer sia sempre installata la versione più recente e più sicura di Mozilla Firefox. Mantenere Firefox costantemente aggiornato è fondamentale per la sicurezza durante la navigazione, per questo motivo Mozilla consiglia di lasciare attivo questo servizio.
+
