@@ -11,6 +11,7 @@
 ##   $target (String) - URL of the content that was blocked.
 
 security-check-load-uri-error = Iphutha Ekuvikelekeni: Okuqukethwe i-{ $source } kungase kungalayishi noma kuxhume ku-{ $target }.
+security-check-same-origin-error = Iphutha Ekuvikelekeni: Okuqukethwe i-{ $source } kungase kungakulayishi ukwaziswa okuvela ku-{ $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
