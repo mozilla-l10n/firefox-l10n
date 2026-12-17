@@ -14,21 +14,54 @@ accessibility-description-general = Průzkumník přístupnosti webových strán
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Kontrolovat problémy:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Nastavit předvolby
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Posunout na zobrazení
+    .title = Automaticky posouvat vybraný uzel do zobrazení
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentace…
+    .title = Zjistit více
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulovat:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Žádné
+accessibility-filter-all = Všechny problémy
+accessibility-filter-contrast = Kontrast
+accessibility-filter-keyboard = Klávesnice
+accessibility-filter-text-label = Textové štítky
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopie (bez červené)
+accessibility-simulation-deuteranopia = Deuteranopie (bez zelené)
+accessibility-simulation-tritanopia = Tritanopie (bez modré)
+accessibility-simulation-contrast-loss = Ztráta kontrastu
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentace…
 
 ## Accessibility tree
 
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Tisk do souboru JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Kontrola přístupnosti
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -39,6 +72,13 @@ accessibility-tree-print-to-json = Tisk do souboru JSON
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = kontrast
+    .aria-label = upozornění na kontrast
+    .title = Nesplňuje standardy WCAG pro přístupný text.
+accessibility-badge-keyboard = klávesnice
+    .title = Nesplňuje standardy WCAG pro dostupnost klávesnicí.
+accessibility-badge-text-label = textový popisek
+    .title = Nesplňuje standardy WCAG pro alternativní texty.
 
 ## Sidebar displaying the details of the selected accessible object
 
