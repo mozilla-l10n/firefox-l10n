@@ -17,3 +17,7 @@
 
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName } হালনাগাদ
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = Mozilla রক্ষণাবেক্ষণ সেবা নিশ্চিত করছে যে আপনি Mozilla Firefox এর একদম নতুন এবং সবচেয়ে নিরাপদ সংস্করণ আপনার কম্পিউটারে ব্যবহার করছেন। আপনার অনলাইন নিরাপত্তার জন্য Firefox হালনাগাদ করে রাখা খুবই গুরুত্বপূর্ণ, এবং Mozilla এই সেবা সক্রিয় রাখতে সুপারিশ করে।
