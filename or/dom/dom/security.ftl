@@ -16,3 +16,5 @@ security-check-load-uri-error = ସୁରକ୍ଷା ତ୍ରୁଟି: { $sou
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = ବସ୍ତୁ ଶ୍ରେଣୀ  { $className } ପାଇଁ ଆବରଣ ତିଆରି କରିବାକୁ ଅନୁମତି ରଦ୍ଦକରାଯାଇଛି
+security-create-wrapper-denied-for-origin = { $className } ଶ୍ରେଣୀର ବସ୍ତୁ ପାଇଁ ଆବରଣ ପ୍ରସ୍ତୁତ କରିବାକୁ <{ $origin }>କୁ ଅନୁମତି ଦିଆଯାଇନାହିଁ।
