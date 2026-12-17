@@ -70,6 +70,11 @@ accessibility-infobar-contrast-error = Nebolo možné vypočítať
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Na označenie prvkov “area”, ktoré majú atribút “href” použite atribút “alt”.
+accessibility-infobar-text-label-issue-dialog = Dialógy by mali byť označené štítkom.
+accessibility-infobar-text-label-issue-document-title = Dokumenty musia mať atribút title.
+accessibility-infobar-text-label-issue-embed = Vložený obsah musí byť označený štítkom.
+accessibility-infobar-text-label-issue-figure = Čísla s voliteľnými titulkami by mali byť označené štítkom.
 accessibility-infobar-text-label-issue-fieldset = Prvky “fieldset” musia byť označené štítkom.
 accessibility-infobar-text-label-issue-fieldset-legend = Na označenie prvkov “fieldset” použite prvok “legend”.
 accessibility-infobar-text-label-issue-form = Prvky formulára musia byť označené štítkom.
