@@ -17,3 +17,4 @@ security-check-same-origin-error = ਸੁਰੱਖਿਆ ਗਲਤੀ: { $source
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied-for-origin = <{ $origin }> ਲਈ { $className } ਕਲਾਸ ਦਾ ਆਬਜੈਕਟ ਲਈ ਰੈਪਰ ਬਣਾਉਣ ਵਾਸਤੇ ਅਧਿਕਾਰ ਪਾਬੰਦੀ ਹੈ।
