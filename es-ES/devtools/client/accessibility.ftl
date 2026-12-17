@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo de accesibilidad
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = El inspector de accesibilidad le permite examinar el árbol de accesibilidad de la página actual, que es utilizado por los lectores de pantalla y otras tecnologías de asistencia. <a>Saber más</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Documentación…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Esquema de accesibilidad
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Imprimir en JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Comprobación de accesibilidad
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rol
+accessibility-tree-header-name = Nombre
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = etiqueta de texto
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Verificaciones
+accessibility-sidebar-properties-header = Propiedades
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No hay verificaciones para este nodo.
