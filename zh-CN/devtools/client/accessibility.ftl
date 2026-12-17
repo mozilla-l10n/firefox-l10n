@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = 无障碍环境检查器使您可以检查当前页面的无障碍功能树，屏幕阅读器和其他无障碍技术（辅助功能）使用这些信息。<a>详细了解</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = 无法打开无障碍服务。无障碍服务隐私偏好设置中强制关闭了这项功能。
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = 从页面中选择无障碍对象
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = 检查问题：
@@ -90,6 +95,14 @@ accessibility-sidebar-checks-header = 检查
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = 不检查此节点。
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = 没有无障碍环境信息
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = 单击以选择无障碍元素树中的节点
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = 单击以选择查看器中的节点
 
 ## Color and contrast check
 
