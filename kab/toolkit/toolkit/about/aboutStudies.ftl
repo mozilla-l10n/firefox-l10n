@@ -4,5 +4,14 @@
 
 about-studies-status-enabled = D acu-t? { -brand-short-name } yezmer ad isbedd sakin ad isenker tazrawt si sya ar da.
 about-studies-status-disabled = Tagi d tabdart n tizrawin anida i tettekkad? Ula d yiwet n tmaynut ur tbeddu.
+about-studies-learn-more = Issin ugar
 about-studies-list-no-studies = Ur tettekkaḍ ara deg tizrawin.
+# Title above a list of active studies
+about-studies-list-active-title = tizrawin turmidin
+# Title above a list of completed studies
+about-studies-list-completed-title = Tizrawin yemden
+# Displayed for an active study
+about-studies-study-status-active = Urmid
+# Displayed for a study that is already complete
+about-studies-study-status-complete = Immed
 about-studies-study-remove-button-label = Kkes
