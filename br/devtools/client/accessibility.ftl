@@ -35,8 +35,8 @@ accessibility-pref-scroll-into-view =
 # Item in the preferences menu, used to open the Accessibility Inspector
 # documentation.
 accessibility-prefs-documentation =
-    .label = Documentation…
-    .title = Learn more
+    .label = Teuliadur…
+    .title = Gouzout hiroc’h
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulate:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -48,22 +48,24 @@ accessibility-display-tabbing-order = Show Tabbing Order
 ## displayed as the label of the menu button.
 
 # Resets all filters.
-accessibility-filter-none = None
-accessibility-filter-all = All Issues
+accessibility-filter-none = Hini ebet
+accessibility-filter-all = An holl kudennoù
 accessibility-filter-contrast = Contrast
-accessibility-filter-keyboard = Keyboard
+accessibility-filter-keyboard = Klavier
 accessibility-filter-text-label = Text Labels
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Hini ebet
 accessibility-simulation-protanopia = Protanopia (no red)
 accessibility-simulation-deuteranopia = Deuteranopia (no green)
 accessibility-simulation-tritanopia = Tritanopia (no blue)
 accessibility-simulation-contrast-loss = Contrast loss
 accessibility-simulation-achromatopsia = Achromatopsia (no color)
 # Opens the documentation about vision deficiency simulations.
-accessibility-simulation-documentation = Documentation…
+accessibility-simulation-documentation = Teuliadur…
 
 ## Accessibility tree
 
@@ -79,8 +81,8 @@ accessibility-badges-label = Accessibility checks
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
-accessibility-tree-header-role = Role
-accessibility-tree-header-name = Name
+accessibility-tree-header-role = Roll
+accessibility-tree-header-name = Anv
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -98,7 +100,7 @@ accessibility-badge-text-label = text label
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Gwiriadurioù
-accessibility-sidebar-properties-header = Properties
+accessibility-sidebar-properties-header = Perzhioù
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = No checks for this node.

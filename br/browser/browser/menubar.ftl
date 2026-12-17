@@ -117,6 +117,16 @@ menu-edit-bidi-switch-text-direction =
     .label = Kemmañ tuadur an destenn
     .accesskey = d
 
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-find-submenu =
+    .label = Klask
+menu-edit-find-next =
+    .label = Klask an hini war-lerc’h
+menu-edit-find-previous =
+    .label = Klask an hini kent
+
 ## View Menu
 
 menu-view =

@@ -38,6 +38,8 @@ pane-privacy-title3 = Buhez prevez & Diogelroez
 pane-privacy-section =
     .heading = Buhez prevez & Diogelroez
 pane-sync-title3 = Goubredañ
+pane-accessibility-title = Haezadusted
+    .title = { pane-accessibility-title }
 settings-pane-labs-title2 = { -firefoxlabs-brand-name }
     .title = { -firefoxlabs-brand-name }
 pane-experimental-reset =
@@ -414,6 +416,8 @@ browsing-cfr-features =
     .accesskey = E
 browsing-group =
     .label = Furchal
+preferences-accessibility-header =
+    .heading = Haezadusted
 
 ## Home Section
 
