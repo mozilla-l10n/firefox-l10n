@@ -1422,7 +1422,7 @@ autofill-addresses-manage-addresses-title =
     .heading = Керувати адресами й іншими даними
 # This message is displayed when no addresses are stored in Firefox
 addresses-no-addresses-stored-message =
-    .label = Адрес не додано
+    .label = Адреси не додано
 pane-passwords-autofill-title2 = Паролі й автозаповнення
     .title = Паролі й автозаповнення
 preferences-passwords-autofill-header =

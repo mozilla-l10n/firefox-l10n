@@ -123,7 +123,7 @@ item-site-prefs =
     .label = Настройки сайтов
     .accesskey = ш
 item-formdata-prefs =
-    .label = Информация о сохранённой форме
+    .label = Информация о сохранённых формах
     .accesskey = щ
 # Description for the "Saved form info" item, which can be selected for deletion
 item-formdata-description2 = Имена, адреса электронной почты и данные форм
