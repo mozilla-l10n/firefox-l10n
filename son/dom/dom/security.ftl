@@ -17,3 +17,5 @@ security-check-same-origin-error = Saajaw firka: Gundekuna { $source } ga ši hi
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Duɲeyan wanjandi ka kunkunikaw tee { $className } haya kuray še
+security-create-wrapper-denied-for-origin = Duɲeyan wanjandi <{ $origin }> se ka kunkunikaw tee { $className } haya kuray še
