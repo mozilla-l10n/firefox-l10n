@@ -41,3 +41,38 @@ simple-highlighters-settings-button = Բացել կարգավորումները
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
 eyedropper-color-copied = պատճենված
+
+## Infobar displayed by the accessibility highlighter, when hovering an
+## accessible object in the Accessibility panel.
+
+
+## Issues with the text label or accessible name of the highlighted accessible
+## object.
+
+accessibility-infobar-text-label-issue-area = Օգտագործել “alt” հատկանիշը, որ նշել արդյոք “area” մասնիկները ունեն “href” հատկանիշը։
+accessibility-infobar-text-label-issue-dialog = Երկխոսությունները պիտի նշվեն։
+accessibility-infobar-text-label-issue-document-title = Փաստաթղթերը պիտի պարունակեն վերնագիր։
+accessibility-infobar-text-label-issue-embed = Ներկառուցված բովանդակությունը պիտի պիտակավորվի։
+accessibility-infobar-text-label-issue-figure = Ընտրովի վերնագրերով ձևերը պիտի նշվեն:
+accessibility-infobar-text-label-issue-fieldset = “fildset” բաղադրիչները պիտի նշվեն։
+accessibility-infobar-text-label-issue-fieldset-legend = Օգտագործեք “legend” բաղադրիչը “fildset”-ը նշելու համար։
+accessibility-infobar-text-label-issue-form = Ձևի բաղադրիչները պիտի լինեն նշված։
+accessibility-infobar-text-label-issue-form-visible = Ձևի բաղադրիչները պիտի ունենան տեսանելի գրույթային պիտակ։
+accessibility-infobar-text-label-issue-frame = “frame” բաղադրիչները պիտի նշվեն։
+accessibility-infobar-text-label-issue-glyph = Օգտագործեք “alt” հատկանիշը “mglyph” բաղադրիչները նշելու համար։
+accessibility-infobar-text-label-issue-heading = Գլխագրերը պիտի նշվեն։
+accessibility-infobar-text-label-issue-heading-content = Գլխագրերը պիտի ունենան տեսաննելի գրույթային բովանդակություն։
+accessibility-infobar-text-label-issue-iframe = Օգտագործեք “title” հատկանիշը “iframe” բովանդակությունը նկարագրելու համար։
+accessibility-infobar-text-label-issue-image = Նկարների բովանդակությւնը պիտի նշվի։
+accessibility-infobar-text-label-issue-interactive = Փոխգործուն բաղդրիչները պիտի նշվեն։
+accessibility-infobar-text-label-issue-optgroup-label = Օգտագործեք “label” հատկանիշը “optgroup” նշելու համար։
+accessibility-infobar-text-label-issue-toolbar = Գործիքագոտիները պիտի նշվեն, երբ կա ավելի քան մեկ գործիքագոտի։
+
+## Keyboard accessibility issues of the highlighted accessible object.
+
+accessibility-infobar-keyboard-issue-semantics = Կենտրոնացված բաղադրիչները պիտի ունենան փոխգործուն իմաստաբանություն:
+accessibility-infobar-keyboard-issue-tabindex = Խուսափեք զրոյից մեծ “tabindex” հատկանիշի օգտագործումից:
+accessibility-infobar-keyboard-issue-action = Փոխգործուն բաղադրիչները պիտի աշխատեցվեն ստեղնաշարի միջոցով:
+accessibility-infobar-keyboard-issue-focusable = Փոխգործուն բաղադրիչները պիտի կենտրոնացվող լինեն։
+accessibility-infobar-keyboard-issue-focus-visible = Կիզակետային տարրը հնարավոր է չունենա ոճային կիզակետ։
+accessibility-infobar-keyboard-issue-mouse-only = Կտտվող բաղադրիչները պիտի լինեն կենտրոնացվող և ունենան փոխգործուն իմաստաբանություն:
