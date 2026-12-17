@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = 无障碍环境标志
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = 无障碍环境检查器使您可以检查当前页面的无障碍功能树，屏幕阅读器和其他无障碍技术（辅助功能）使用这些信息。<a>详细了解</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = 文档…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = 无障碍元素树
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = 打印为 JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = 无障碍环境检查
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = 角色
+accessibility-tree-header-name = 名称
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = 文本标签
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = 检查
+accessibility-sidebar-properties-header = 属性
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = 不检查此节点。
