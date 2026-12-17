@@ -8,6 +8,8 @@
 
 ## Landing page, displayed when accessibility features are turned off.
 
+accessibility-logo =
+    .alt = Logo Hygyrchedd
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Mae'r arolygydd hygyrchedd yn gadael i chi archwilio'r goeden hygyrchedd y dudalen gyfredol, sy'n cael ei ddefnyddio gan ddarllenwyr sgrin a thechnolegau cymorth eraill . <a>Darllen rhagor</a>
@@ -65,6 +67,8 @@ accessibility-simulation-documentation = Dogfennaeth…
 
 ## Accessibility tree
 
+# Accessible name of the accessibility tree.
+accessibility-tree-label = Coeden Hygyrchedd
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
 accessibility-tree-print-to-json = Argraffu i JSON
@@ -75,6 +79,8 @@ accessibility-badges-label = Gwiriadau hygyrchedd
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
 
+accessibility-tree-header-role = Rôl
+accessibility-tree-header-name = Enw
 
 ## Badges displayed in a row of the accessibility tree when the accessible object
 ## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
@@ -92,6 +98,7 @@ accessibility-badge-text-label = label testun
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Gwiriadau
+accessibility-sidebar-properties-header = Priodoleddau…
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Dim gwiriadau ar gyfer y nod hwn.
