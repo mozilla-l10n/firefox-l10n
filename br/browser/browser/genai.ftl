@@ -16,6 +16,8 @@ genai-menu-open-provider =
 genai-menu-remove-provider =
     .label = Lemel { $provider }
 genai-menu-new-badge = Nevez
+genai-menu-summarize-page = Diverrañ ar bajenn
+genai-menu-summarize-with-ai = Diverrañ gan an IA
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Goulenn digant { $provider }…
@@ -27,6 +29,10 @@ genai-header-close-button =
 # $provider (string) - name of the provider
 genai-options-reload-provider =
     .label = Adkargañ { $provider }
+
+## Chatbot footer
+
+genai-page-button-summarize = Diverrañ ar bajenn
 
 ## Chatbot onboarding
 
@@ -44,6 +50,8 @@ genai-onboarding-huggingchat-tooltip =
     .title = HuggingChat
 genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
+genai-chatbot-summarize-title = Nevez! Diverrit pajennoù en ur c'hlik
+genai-chatbot-summarize-button = Diverrañ ar bajenn
 
 ## Model Optin Component
 
