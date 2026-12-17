@@ -10,6 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
+security-check-load-uri-error = Грешка в сигурността: Съдържанието от { $source } не може да бъде зареждано или свързано от { $target }.
+security-check-same-origin-error = Грешка в сигурността: Съдържанието от { $source } не трябва да зарежда данни от { $target }.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
