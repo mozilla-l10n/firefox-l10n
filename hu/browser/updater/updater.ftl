@@ -17,3 +17,9 @@
 
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName }-frissítés
+# Text shown in the window while an update is being installed.
+updater-installing-message = A { $BrandShortName } telepíti a frissítéseket, és pár pillanat múlva elindul…
+# Description of the Windows service, shown in the Windows Services management
+# console. The service is shared by all versions of Firefox installed on the
+# computer.
+updater-maintenance-service-description = A Mozilla karbantartási szolgáltatás biztosítja, hogy a számítógépén található Mozilla Firefox verzió a legújabb és legbiztonságosabb. A Firefox naprakészen tartása nagyon fontos az online biztonság érdekében, és a Mozilla kifejezetten javasolja, hogy hagyja engedélyezve ezt a szolgáltatást.
