@@ -32,6 +32,9 @@ accessibility-prefs-documentation =
     .title = Pelajari lebih lanjut
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simulasi:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Tampilkan Urutan Tab
+    .title = Tampilkan urutan tab elemen dan indeks tabnya.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +54,7 @@ accessibility-simulation-protanopia = Protanopia (tanpa merah)
 accessibility-simulation-deuteranopia = Deuteranopia (tanpa hijau)
 accessibility-simulation-tritanopia = Tritanopia (tanpa biru)
 accessibility-simulation-contrast-loss = Kehilangan kontras
+accessibility-simulation-achromatopsia = Akromatopsia (tanpa warna)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentasi…
 
