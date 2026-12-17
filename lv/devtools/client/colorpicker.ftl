@@ -12,6 +12,18 @@
 ## ratio of the text color against its background.
 
 colorpicker-tooltip-contrast-label = Kontrasts:
+# Label of the contrast ratio, used when the criteria used to evaluate it is the
+# one for large text.
+# Variables:
+#   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
+colorpicker-tooltip-contrast-label-large-text = Kontrasts { $largeText }:
+# This is lowercase because it’s displayed as a tag.
+colorpicker-tooltip-contrast-large-text = liels teksts
+    .title = Teksts ir vismaz 14 punktu lielumā un treknrakstā, vai vismaz 18 punktu lielumā.
+# Displayed instead of the contrast ratio when it can’t be calculated, because
+# the text color is transparent.
+colorpicker-tooltip-contrast-error = Nevar aprēķināt
+    .title = Izvēlieties necaurspīdīgu krāsu.
 # Link to the documentation about color contrast.
 colorpicker-tooltip-contrast-learn-more = Uzzināt vairāk
 
@@ -20,3 +32,6 @@ colorpicker-tooltip-contrast-learn-more = Uzzināt vairāk
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
+colorpicker-tooltip-contrast-aa = Atbilst WCAG AA standartiem attiecībā uz piekļūstamu tekstu. Aprēķināts pret fonu: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Atbilst WCAG AAA standartiem attiecībā uz piekļūstamu tekstu. Aprēķināts pret fonu: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Neatbilst WCAG standartiem attiecībā uz piekļūstamu tekstu. Aprēķināts pret fonu: { $backgroundColor }
