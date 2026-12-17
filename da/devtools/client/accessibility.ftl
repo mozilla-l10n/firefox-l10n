@@ -11,9 +11,14 @@
 # The text between <a> and </a> is a link to the Accessibility Inspector
 # documentation.
 accessibility-description-general = Med tilgængeligheds-inspektøren kan du undersøge den nuværende sides tilgængeligheds-træ (accessibility tree), der bruges af skærmlæsere og andre tilgængeligheds-teknologier. <a>Læs mere</a>
+# Displayed when accessibility features can’t be turned on because of a privacy
+# preference.
+accessibility-enable-disabled-by-pref = Tilgængeligheds-tjenester kan ikke aktiveres, da de er deaktiveret i privatlivs-indstillingerne.
 
 ## Toolbar of the Accessibility panel
 
+# Tooltip of the toolbox button used to pick accessible objects from the page.
+accessibility-pick-button-tooltip = Vælg tilgængeligheds-objekter fra siden
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Undersøg problemer:
@@ -90,6 +95,14 @@ accessibility-sidebar-checks-header = Checks
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
 accessibility-checks-empty = Ingen checks for denne node.
+# Displayed when there is no accessible object to show.
+accessibility-accessible-not-available = Der er ingen information om tilgængelighed
+# Tooltip of the button displayed next to accessible objects in the relations
+# section, used to select the object in the accessibility tree.
+accessibility-select-in-tree-tooltip = Klik for at markere noden i tilgængeligheds-træet
+# Tooltip of the button displayed next to DOM nodes, used to select the node
+# in the Inspector panel.
+accessibility-select-in-inspector-tooltip = Klik for at markere noden i inspektøren
 
 ## Color and contrast check
 
