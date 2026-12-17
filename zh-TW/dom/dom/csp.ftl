@@ -20,6 +20,12 @@
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src-elem”).
 ##   $hash (String) - SHA-256 hash of the blocked content.
 
+csp-inline-style-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，未讓頁面中的行內樣式（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」，且必須對樣式屬性設定「unsafe-hashes」）或 nonce。
+csp-report-only-inline-style-violation = Content-Security-Policy: （Report-Only 政策）由於違反了下列指示：「{ $directive }」，未讓頁面中的行內樣式（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」，且必須對樣式屬性設定「unsafe-hashes」）或 nonce。
+csp-inline-script-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，未讓頁面中的行內指令碼（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」）或 nonce。
+csp-report-only-inline-script-violation = Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，將不會讓頁面中的行內指令碼（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」）或 nonce。
+csp-event-handler-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，未讓頁面中的事件監聽器（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」）與「unsafe-hashes」。
+csp-report-only-event-handler-violation = Content-Security-Policy: （Report-Only 政策）由於違反了下列指示：「{ $directive }」，未讓頁面中的事件監聽器（{ $effectiveDirective }）生效。請考慮使用 Hash（「sha256-{ $hash }」）與「unsafe-hashes」。
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -46,6 +52,10 @@ csp-report-only-trusted-types-sink-violation = Content-Security-Policy: （Repor
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，位於 { $source } 的樣式（{ $effectiveDirective }）無法套用
+csp-report-only-style-violation = Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的行內樣式（{ $effectiveDirective }）將無法套用
+csp-script-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，位於 { $source } 的指令碼（{ $effectiveDirective }）無法執行
+csp-report-only-script-violation = Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的行內指令碼（{ $effectiveDirective }）將無法執行
 csp-worker-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，位於 { $source } 的 worker 指令碼（{ $effectiveDirective }）無法執行
 csp-report-only-worker-violation = Content-Security-Policy: （Report-Only 政策）由於會違反下列指示：「{ $directive }」，位於 { $source } 的 worker 指令碼（{ $effectiveDirective }）將無法執行
 csp-generic-violation = Content-Security-Policy: 由於違反了下列指示：「{ $directive }」，位於 { $source } 的資源（{ $effectiveDirective }）無法載入
@@ -58,11 +68,18 @@ csp-report-only-generic-violation = Content-Security-Policy: （Report-Only 政�
 csp-report-invalid-uri = Content-Security-Policy: 嘗試傳送報表至無效 URI:「{ $uri }」
 csp-too-many-reports = Content-Security-Policy: 已防止於短時間內送出太多 CSP 回報。
 # Variables:
+#   $uri (String) - The report URI that couldn’t be parsed.
+csp-report-uri-parse-error = Content-Security-Policy: 無法剖析回報 URI：{ $uri }
+# Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: 回報網址（{ $uri }）應為 HTTP 或 HTTPS 網址。
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
 csp-report-only-without-reporting = Content-Security-Policy: 此網站（{ $origin }）含有 Report-Only 政策卻未指定 report-uri 或 report-to 指示。CSP 將不會封鎖，且無法回報此政策違反情形。
+# Variables:
+#   $group (String) - Name of the report group.
+#   $character (String) - The invalid character (e.g. “/” or “$”).
+csp-ignoring-invalid-report-group = Content-Security-Policy: report-to 指令組「{ $group }」的 token「{ $character }」無效，將忽略。
 
 ## Requests upgraded or blocked by a policy.
 
@@ -79,6 +96,7 @@ csp-block-all-mixed-content = Content-Security-Policy: 封鎖不安全的請求�
 ## Variables:
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
+csp-unknown-directive = Content-Security-Policy: 無法處理未知指示「{ $directive }」
 csp-unsupported-directive = Content-Security-Policy: 不支援指示「{ $directive }」，將忽略該指示與指示值。
 csp-duplicate-directive = Content-Security-Policy: 偵測到重複的 { $directive } 指示。將忽略第一個以外的指示。
 csp-ignoring-directive-without-values = Content-Security-Policy: 由於不含任何參數，忽略「{ $directive }」。
@@ -88,6 +106,9 @@ csp-ignoring-directive-from-meta = Content-Security-Policy: 忽略來源「{ $di
 csp-ignoring-unsafe-eval = Content-Security-Policy: 忽略「{ $directive }」當中的「unsafe-eval」或「wasm-unsafe-eval」。
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: 「{ $directive }」當中不含有效 nonce 或雜湊的 ‘strict-dynamic’ 關鍵字可能會封鎖所有指令碼載入
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: 由於升級混和式內容顯示，會造成 block-all-mixed-content 無效，忽略「{ $directive }」。
+# Variables:
+#   $token (String) - The token containing invalid characters.
+csp-ignoring-invalid-token = Content-Security-Policy: 由於 token 包含無效字元「{ $token }」，將忽略指示「{ $directive }」
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
 csp-ignored-because-of-directive = Content-Security-Policy: 由於有「{ $directive }」指示，將忽略「{ $ignored }」。
@@ -130,3 +151,10 @@ csp-invalid-require-trusted-types-for-value = Content-Security-Policy: 「requir
 # Variables:
 #   $token (String) - The value received.
 csp-invalid-trusted-types-expression = Content-Security-Policy: 「trusted-types」指令收到的 token 無效：{ $token }
+# Variables:
+#   $policy (String) - The full policy.
+csp-ignoring-sandbox-in-report-only = Content-Security-Policy: 在以 Report-Only 政策「{ $policy }」傳遞時，忽略沙盒指示
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: Report-Only 的內容安全政策「{ $policy }」是透過 <meta> 元素提供，但這是不允許使用的做法，因此已忽略此政策。
