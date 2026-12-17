@@ -519,6 +519,7 @@ smartwindow-tasks-panel-new-matches = Nowe wotpowědniki
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Najnowši
 smartwindow-tasks-panel-empty-title = Mjenje časa za kontrolowanje
+smartwindow-tasks-panel-empty-description = Wopisajće změnu, kotruž chceće wobkedźbować, na stronach, kotrež wuběraće. { -smart-window-brand-name } budźe was informować, hdyž ju namaka.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Tutu stronu wobkedźbować
