@@ -144,8 +144,14 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Atrast
+menu-edit-find-next =
+    .label = Atrast nākamo
+menu-edit-find-previous =
+    .label = Atrast iepriekšējo
 menu-edit-use-selection-for-find =
-    .label = Izmantot iezīmēto meklēšanai
+    .label = Izmantot atlasi atrašanai
 
 ## View Menu
 

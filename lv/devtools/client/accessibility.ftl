@@ -20,13 +20,13 @@ accessibility-enable-disabled-by-pref = Piekļūstamības pakalpojumu nevar iesl
 ## Toolbar of the Accessibility panel
 
 # Tooltip of the toolbox button used to pick accessible objects from the page.
-accessibility-pick-button-tooltip = Izvēlieties piekļūstamības objektu lapā
+accessibility-pick-button-tooltip = Izvēlies piekļūstamības objektu lapā
 # Label displayed before the menu button used to filter the accessibility tree
 # by type of accessibility issue.
 accessibility-tree-filters-label = Pārbaudi iespējamās nebūšanas:
 # Tooltip of the button used to open the menu with the preferences of the
 # Accessibility panel.
-accessibility-prefs-button-tooltip = Konfigurēt iestatījumus
+accessibility-prefs-button-tooltip = Konfigurēt izvēles
 # Checkbox in the preferences menu, used to automatically scroll the
 # selected node into view.
 accessibility-pref-scroll-into-view =
@@ -38,7 +38,7 @@ accessibility-prefs-documentation =
     .label = Dokumentācija…
     .title = Uzzināt vairāk
 # Label displayed before the menu button used to simulate vision deficiencies.
-accessibility-simulation-label = Simulēt:
+accessibility-simulation-label = Atdarināt:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Rādīt tabulēšanas secību
     .title = Rādīt elementu tabulēšanas secību un to ciļņu indeksu.
@@ -49,18 +49,20 @@ accessibility-display-tabbing-order = Rādīt tabulēšanas secību
 
 # Resets all filters.
 accessibility-filter-none = Nav
-accessibility-filter-all = Visas problēmas
-accessibility-filter-contrast = Kontrasts
+accessibility-filter-all = Visas nepilnības
+accessibility-filter-contrast = Pretstats
 accessibility-filter-keyboard = Tastatūra
-accessibility-filter-text-label = Teksta etiķetes
+accessibility-filter-text-label = Teksta iezīmes
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Nav
 accessibility-simulation-protanopia = Protanopija (nav sarkanās krāsas)
 accessibility-simulation-deuteranopia = Deuteranopija (nav zaļās krāsas)
 accessibility-simulation-tritanopia = Tritanopija (nav zilās krāsas)
-accessibility-simulation-contrast-loss = Kontrasta zudums
+accessibility-simulation-contrast-loss = Pretstata zudums
 accessibility-simulation-achromatopsia = Ahromatopsija (nav krāsu)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentācija…
@@ -71,7 +73,7 @@ accessibility-simulation-documentation = Dokumentācija…
 accessibility-tree-label = Piekļūstamības koks
 # Context menu item of a row of the accessibility tree, used to print the
 # accessible object and its descendants as JSON.
-accessibility-tree-print-to-json = Drukāt uz JSON
+accessibility-tree-print-to-json = Drukāt JSON
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
 accessibility-badges-label = Piekļūstamības pārbaudes
@@ -87,11 +89,11 @@ accessibility-tree-header-name = Nosaukums
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
-accessibility-badge-contrast = kontrasts
-    .aria-label = kontrasta brīdinājums
-    .title = Neatbilst WCAG standartiem attiecībā uz piekļūstamu tekstu.
+accessibility-badge-contrast = pretstats
+    .aria-label = pretstata brīdinājums
+    .title = Neatbilst WCAG piekļūstama teksta standartiem.
 accessibility-badge-keyboard = tastatūra
-    .title = Neatbilst WCAG standartiem attiecībā uz piekļūstamību ar tastatūru.
+    .title = Neatbilst WCAG piekļūstamības ar tastatūru standartiem.
 accessibility-badge-text-label = teksta etiķete
     .title = Neatbilst WCAG paskaidrojošā teksta standartiem.
 

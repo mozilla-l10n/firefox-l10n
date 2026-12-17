@@ -527,7 +527,7 @@ smartwindow-tasks-panel-create = Izveidot uzdevumu
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
 smartwindow-tasks-panel-create-at-limit = Izveidot uzdevumu
-    .title = Jūs esat sasniedzis aktīvo uzdevumu ierobežojumu. Lai pievienotu citu, apturiet vai izdzēsiet vienu uzdevumu.
+    .title = Tu sasniedzi darbojošos uzdevumu ierobežojumu. Jāaptur vai jāizdzēš kāds, lai pievienotu vēl kādu uzdevumu.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Izveidot uzdevumu
 smartwindow-tasks-panel-manage = Pārvaldīt uzdevumus
@@ -542,10 +542,8 @@ smartwindow-tasks-notification-match-title = Atrasta atbilstība
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] { -smart-window-brand-name } atrada atbilstību lapā, kuru skatāties.
-        [zero] { -smart-window-brand-name } atrada atbilstību lapās, kuras skatāties.
-        [one] { -smart-window-brand-name } atrada atbilstību lapās, kuras skatāties.
-       *[other] { -smart-window-brand-name } atrada atbilstību lapās, kuras skatāties.
+        [1] { -smart-window-brand-name } atrada atbilstību lapā, kuru vēro.
+       *[other] { -smart-window-brand-name } atrada atbilstību lapās, kuras vēro.
     }
 smartwindow-tasks-notification-snooze = Atlikt
 smartwindow-tasks-notification-dismiss = Noraidīt
@@ -553,7 +551,7 @@ smartwindow-tasks-notification-dismiss = Noraidīt
 # watches a single page. The notification title is the monitor's name.
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
-smartwindow-tasks-notification-created-single-body = Tagad skatos { $site }. Jūs saņemsiet šādu paziņojumu, kad būs sakritība.
+smartwindow-tasks-notification-created-single-body = Tagad vēro { $site }. Tu saņemsi šādu paziņojumu, kad būs atbilstība.
 # Same as above, for a monitor that watches more than one page.
 # Variables:
 #   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"

@@ -22,4 +22,4 @@ updater-installing-message = { $BrandShortName } uzstāda atjauninājumus un sā
 # Description of the Windows service, shown in the Windows Services management
 # console. The service is shared by all versions of Firefox installed on the
 # computer.
-updater-maintenance-service-description = Mozilla apkopes rīks rūpējas, lai jūsu datorā būtu jaunākā un drošākā Mozilla Firefox versija. Firefox uzlabojumi ir svarīgi, lai jūs internetā būtu drošībā, mēs rekomendējam turēt šo rīku ieslēgtu.
+updater-maintenance-service-description = Mozilla apkopes pakalpojums nodrošina, ka datorā būtu jaunākā un drošākā Mozilla Firefox versija. Firefox atjaunināšana ir ļoti svarīga Tavai tiešsaistes drošībai, un Mozilla stingri iesaka turēt šo pakalpojumu iespējotu.
