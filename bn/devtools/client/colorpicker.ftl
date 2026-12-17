@@ -33,3 +33,4 @@ colorpicker-tooltip-contrast-learn-more = আরও জানুন
 
 colorpicker-tooltip-contrast-aa = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG AA মানদণ্ড পূরণ করে। ব্যাকগ্রাউন্ডের বিপরীতে গণনা করা হয়েছে: { $backgroundColor }
 colorpicker-tooltip-contrast-aaa = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG AAA মানদণ্ড পূরণ করে। ব্যাকগ্রাউন্ডের বিপরীতে গণনা করা হয়েছে: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG মান পূরণ করে না। ব্যাকগ্রাউন্ডের বিপরীতে গণনা করা হয়েছে: { $backgroundColor }

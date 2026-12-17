@@ -103,6 +103,7 @@ accessibility-contrast-large-text = বড় লেখা
 
 accessibility-contrast-annotation-aa = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG AA মানদণ্ড পূরণ করে। <a>আরও জানুন</a>
 accessibility-contrast-annotation-aaa = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG AAA মানদণ্ড পূরণ করে। <a>আরও জানুন</a>
+accessibility-contrast-annotation-fail = অ্যাক্সেসযোগ্য পাঠ্যের জন্য WCAG মান পূরণ করে না। <a>আরও জানুন</a>
 
 ## Text labels and keyboard checks
 
