@@ -1,0 +1,17 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+about-studies-status-enabled = O que é isto? O { -brand-short-name } pode instalar e executar estudos de vez em quando.
+about-studies-status-disabled = Esta é uma lista dos estudos em que participou. Nenhum novo estudo irá ser executado.
+about-studies-learn-more = Saber mais
+about-studies-list-no-studies = Não participou em quaisquer estudos.
+# Title above a list of active studies
+about-studies-list-active-title = Estudos ativos
+# Title above a list of completed studies
+about-studies-list-completed-title = Estudos concluídos
+# Displayed for an active study
+about-studies-study-status-active = Ativo
+# Displayed for a study that is already complete
+about-studies-study-status-complete = Concluído
+about-studies-study-remove-button-label = Remover
