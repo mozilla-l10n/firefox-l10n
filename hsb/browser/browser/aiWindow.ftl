@@ -537,6 +537,16 @@ smartwindow-tasks-panel-manage = Nadawki rjadować
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Wotpowědnik namakany
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } je wotpowědnik na stronje namakało, kotruž wobkedźbujeće.
+        [one] { -smart-window-brand-name } je wotpowědnik na stronje namakało, kotruž wobkedźbujeće.
+        [two] { -smart-window-brand-name } je wotpowědnik na stronomaj namakało, kotrejž wobkedźbujeće.
+        [few] { -smart-window-brand-name } je wotpowědnik na stronach namakało, kotrež wobkedźbujeće.
+       *[other] { -smart-window-brand-name } je wotpowědnik na stronach namakało, kotrež wobkedźbujeće.
+    }
 smartwindow-tasks-notification-snooze = Drěmać
 smartwindow-tasks-notification-dismiss = Zaćisnyć
 smartwindow-tasks-notification-resume = Pokročować
@@ -661,6 +671,15 @@ smartwindow-tasks-form-error-invalid-url = Zapodajće płaćiwy URL.
 smartwindow-tasks-form-error-duplicate-url = Tutón URL je so hižo přidał.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Přidajće znajmjeńša jednu stronu, kotraž so ma wobkedźbować.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Móžeće hač do { $maxUrls } strony wobkedźbować. Zhašejće ju, zo byšće druhu přidał.
+        [two] Móžeće hač do { $maxUrls } stronow wobkedźbować. Zhašejće jednu, zo byšće druhu přidał.
+        [few] Móžeće hač do { $maxUrls } stronow wobkedźbować. Zhašejće jednu, zo byšće druhu přidał.
+       *[other] Móžeće hač do { $maxUrls } stronow wobkedźbować. Zhašejće jednu, zo byšće druhu přidał.
+    }
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Njeda so namjet pisać. Spytajće hišće raz.
 
@@ -702,6 +721,14 @@ smartwindow-tasks-status-paused = Zastajeny
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Stronu wobkedźbować
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Njewobkedźbuju hižo { $monitorName } a sym tutón nadawk wotstronił.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Přetorhnjene. Je něšto druhe, z kotrymž móžu wam pomhać?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Přepruwowane, njewotpowěduje wašemu nadawkej. Přepruwujće pozdźišo hišće raz.
 
 ## Alert deletion confirmation
 
