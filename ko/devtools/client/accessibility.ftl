@@ -30,6 +30,9 @@ accessibility-description-general = 접근성 검사기로 스크린 리더나 �
 
 # Accessible name of the accessibility tree.
 accessibility-tree-label = 접근성 트리
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = JSON으로 출력
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
