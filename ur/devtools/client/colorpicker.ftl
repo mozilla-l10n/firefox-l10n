@@ -7,6 +7,14 @@
 ### Inspector’s color picker tooltip and by color inputs in web pages
 ### (<input type="color">).
 
+# A title text for the eyedropper in the color picker tooltip.
+colorpicker-tooltip-eyedropper-title = صفحے پر رنگ کا انتخاب کریں
+# A title text for the closest color name shown in the color picker tooltip, used together with the actual color.
+# Variables:
+#   $colorName (String): the color name the current color is closest to.
+colorpicker-tooltip-color-name-title = کے  قریب ترین: { $colorName }
+# A title text for the alpha slider in the color picker tooltip.
+colorpicker-tooltip-alpha-slider-title = ‏‏دُھندلا پن
 
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
