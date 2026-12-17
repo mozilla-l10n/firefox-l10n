@@ -70,6 +70,23 @@ accessibility-infobar-contrast-error = Nelze vypočítat
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Použijte atribut “alt” k označení prvků “area”, které mají atribut “href”.
+accessibility-infobar-text-label-issue-dialog = Dialogy by měly být označeny.
+accessibility-infobar-text-label-issue-document-title = Dokumenty musí mít title.
+accessibility-infobar-text-label-issue-embed = Vložený obsah musí být označen.
+accessibility-infobar-text-label-issue-figure = Obrázky s nepovinnými popisky by měly být označeny.
+accessibility-infobar-text-label-issue-fieldset = Prvky “fieldset” musí být označeny.
+accessibility-infobar-text-label-issue-fieldset-legend = Na označení prvku “fieldset” použijte prvek “legend”.
+accessibility-infobar-text-label-issue-form = Prvky formuláře musí být označeny.
+accessibility-infobar-text-label-issue-form-visible = Prvky formuláře by měli mít viditelný textový štítek.
+accessibility-infobar-text-label-issue-frame = Prvky “frame” musí být označeny.
+accessibility-infobar-text-label-issue-glyph = Pro označení prvků “mglyph” použijte atribut “alt”.
+accessibility-infobar-text-label-issue-heading = Nadpisy musí být označeny.
+accessibility-infobar-text-label-issue-heading-content = Nadpisy by měly mít viditelný textový obsah.
+accessibility-infobar-text-label-issue-iframe = Na popis obsahu prvku “iframe” použijte atribut “title”.
+accessibility-infobar-text-label-issue-image = Obsah s obrázky musí být označený.
+accessibility-infobar-text-label-issue-interactive = Neaktivní prvky musí být označeny.
+accessibility-infobar-text-label-issue-optgroup-label = Prvek “optgroup” označte pomocí atributu “label”.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
