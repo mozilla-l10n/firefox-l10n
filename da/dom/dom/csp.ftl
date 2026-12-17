@@ -25,6 +25,7 @@
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
+csp-eval-violation = Content-Security-Policy: Sidens indstillinger blokerede eksekveringen af en JavaScript eval ({ $effectiveDirective }), fordi den bryder følgende direktiv: "{ $directive }" (Manglende 'unsafe-eval')
 csp-report-only-eval-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere eksekveringen af en JavaScript eval ({ $effectiveDirective }), fordi den bryder følgende direktiv: "{ $directive }" (Manglende 'unsafe-eval')
 csp-wasm-eval-violation = Content-Security-Policy: Sidens indstillinger blokerede eksekveringen af WebAssembly ({ $effectiveDirective }), fordi den bryder følgende direktiv: "{ $directive }" (Manglende 'wasm-unsafe-eval' eller 'unsafe-eval')
 csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere eksekveringen af WebAssembly ({ $effectiveDirective }), fordi den bryder følgende direktiv: "{ $directive }" (Manglende 'wasm-unsafe-eval' eller 'unsafe-eval')
@@ -32,15 +33,27 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only-poli
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
+csp-trusted-types-policy-violation = Content-Security-Policy: Sidens indstillinger blokerede oprettelsen af en Trusted Types-politik, fordi den bryder følgende direktiv: “{ $directive }“
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere oprettelsen af en Trusted Types-politik, fordi den bryder følgende direktiv: “{ $directive }“
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: Sidens indstillinger blokerede tildeling til en injection sink, fordi den bryder følgende direktiv: “require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere tildeling til en injection sink, fordi den bryder følgende direktiv: “require-trusted-types-for ’script’“
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Sidens indstillinger blokerede anvendelsen af en stil ({ $effectiveDirective }) på { $source }, fordi den bryder følgende direktiv: "{ $directive }"
+csp-report-only-style-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere anvendelsen af en stil ({ $effectiveDirective }) på { $source }, fordi den bryder følgende direktiv: "{ $directive }"
+csp-script-violation = Content-Security-Policy: Sidens indstillinger blokerede eksekveringen af et script ({ $effectiveDirective }) på { $source }, fordi det bryder følgende direktiv: "{ $directive }"
+csp-report-only-script-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere eksekveringen af et script ({ $effectiveDirective }) på { $source }, fordi det bryder følgende direktiv: "{ $directive }"
+csp-worker-violation = Content-Security-Policy: Sidens indstillinger blokerede eksekveringen af et worker-script ({ $effectiveDirective }) på { $source }, fordi det bryder følgende direktiv: "{ $directive }"
+csp-report-only-worker-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere eksekveringen af et worker-script ({ $effectiveDirective }) på { $source }, fordi det bryder følgende direktiv: "{ $directive }"
+csp-generic-violation = Content-Security-Policy: Sidens indstillinger blokerede hentning af ressourcen ({ $effectiveDirective }) på { $source }, fordi den bryder følgende direktiv: "{ $directive }"
+csp-report-only-generic-violation = Content-Security-Policy: (Report-Only-politik) Sidens indstillinger ville blokere hentning af ressourcen ({ $effectiveDirective }) på { $source }, fordi den bryder følgende direktiv: "{ $directive }"
 
 ## Violation reports.
 
