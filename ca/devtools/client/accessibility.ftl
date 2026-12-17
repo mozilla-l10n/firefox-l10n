@@ -32,6 +32,9 @@ accessibility-prefs-documentation =
     .title = Més informació
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Simula:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Mostra l'ordre de tabulació
+    .title = Mostra l'ordre de tabulació dels elements i el seu índex de tabulació.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -51,6 +54,7 @@ accessibility-simulation-protanopia = Protanopia (sense vermell)
 accessibility-simulation-deuteranopia = Deuteranopia (sense verd)
 accessibility-simulation-tritanopia = Tritanopia (sense blau)
 accessibility-simulation-contrast-loss = Pèrdua de contrast
+accessibility-simulation-achromatopsia = Acromatòpsia (sense color)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Documentació…
 
