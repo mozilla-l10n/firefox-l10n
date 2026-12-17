@@ -66,10 +66,20 @@ accessibility-infobar-contrast-error = Asiḍen d awezɣi
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
+accessibility-infobar-text-label-issue-area = Seqdec imyerr "alt" i ucraḍ n yiferdisen "area" yeɛan imyerr "href".
 accessibility-infobar-text-label-issue-dialog = Idiwenniyen issefk ad sɛun tibzimin.
 accessibility-infobar-text-label-issue-document-title = Isemliyen sran azwel.
 accessibility-infobar-text-label-issue-embed = Agbur usliɣ yessefk ad yesɛu tabzimt.
 accessibility-infobar-text-label-issue-figure = Udlifen s tneffust tifrayanin ilaq ad sɛun ticraḍ.
+accessibility-infobar-text-label-issue-fieldset = Iferdisen "fieldset" ilaq ad sɛun ticraḍ.
+accessibility-infobar-text-label-issue-fieldset-legend = Seqdec aferdis "legend" i ucraḍ n yiferdisen "fieldset".
+accessibility-infobar-text-label-issue-form = Iferdisen n tfelwit yessefk ad ttwacerḍen.
+accessibility-infobar-text-label-issue-form-visible = Iferdisen n tfelwit yessefk ad sɛun tacreḍt n uḍris yettbanen.
+accessibility-infobar-text-label-issue-frame = Iferdisen "frame" yessefk ad ttwacerḍen.
+accessibility-infobar-text-label-issue-glyph = Seqdec imyerr “alt” i ucraḍ n yiferdisen “mglyph”.
+accessibility-infobar-text-label-issue-heading = Izwal issefk ad sɛun tibzimin.
+accessibility-infobar-text-label-issue-heading-content = Yessefk izwal ad sɛun agbur umniḍ yettbanen.
+accessibility-infobar-text-label-issue-iframe = Seqdec imyerr "title" i useglem n ugbur "iframe".
 accessibility-infobar-text-label-issue-image = Agbur yesɛan tugniwin issefk ad yesɛu tibzimin.
 accessibility-infobar-text-label-issue-interactive = Iferdusen imyuganen yessefk ad ttwacerḍen.
 accessibility-infobar-text-label-issue-optgroup-label = Seqdec imyerr “label” i ucraḍ n yiferdisen “optgroup”.

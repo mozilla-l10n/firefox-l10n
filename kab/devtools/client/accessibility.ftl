@@ -14,6 +14,24 @@ accessibility-description-general = Amaswaḍ n unekcum ittak tagnit i usenqed n
 
 ## Toolbar of the Accessibility panel
 
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Muqel ma llan wuguren:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Swel ismenyifen
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Adrurem di tmeẓri
+    .title = Sedrurem s wudem awurman timeẓri arma d tikerrist yettwafernen
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Tasemlit…
+    .title = Issin ugar
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Serwes:
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -29,6 +47,12 @@ accessibility-filter-text-label = Ticraḍ n uḍris
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopia (ulac azeggaɣ)
+accessibility-simulation-deuteranopia = Deuteranopia (ulac azegzaw)
+accessibility-simulation-tritanopia = Tritanopia (ulac anili)
+accessibility-simulation-contrast-loss = Ṛwaḥ n ugnil
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Tasemlit…
 
 ## Accessibility tree
 
@@ -48,6 +72,13 @@ accessibility-badges-label = Asenqed n tnekcumt
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = agnil
+    .aria-label = alɣu ɣef ugnil
+    .title = Ur imṣada ara akked WCAG i tnekcumt n yiḍirsen.
+accessibility-badge-keyboard = anasiw
+    .title = Ur imṣada ara akked ilugan WCAG i tnekcumt s unasiw.
+accessibility-badge-text-label = tacreḍt n uḍris
+    .title = Ur imṣada ara akked WCAG i uḍris-nniḍen.
 
 ## Sidebar displaying the details of the selected accessible object
 
