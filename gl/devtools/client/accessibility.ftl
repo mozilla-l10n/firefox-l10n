@@ -5,6 +5,98 @@
 
 ### These strings are used inside the Accessibility panel.
 
+
+## Landing page, displayed when accessibility features are turned off.
+
+
+## Toolbar of the Accessibility panel
+
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Comprobe se hai problemas:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Configure as preferencias
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Desprácese ata a vista
+    .title = Desprácese automaticamente ao nó seleccionado á vista
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simular:
+
+## Items of the menu used to filter the accessibility tree, displaying only
+## nodes with specific accessibility issues. The selected filters are also
+## displayed as the label of the menu button.
+
+# Resets all filters.
+accessibility-filter-none = Nada
+accessibility-filter-all = Todos os problemas
+accessibility-filter-contrast = Contraste
+accessibility-filter-keyboard = Teclado
+accessibility-filter-text-label = Etiquetas de texto
+
+## Items of the menu used to simulate vision deficiencies. The selected option
+## is also displayed as the label of the menu button.
+
+accessibility-simulation-protanopia = Protanopia (sen vermello)
+accessibility-simulation-deuteranopia = Deuteranopia (sen verde)
+accessibility-simulation-tritanopia = Tritanopia (sen azul)
+accessibility-simulation-contrast-loss = Perda de contraste
+accessibility-simulation-achromatopsia = Acromatopsia (sen cores)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Documentación…
+
+## Accessibility tree
+
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Imprimir en JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Comprobacións de accesibilidade
+
+## Headers of the columns of the accessibility tree, displaying the role and the
+## name of each accessible object.
+
+
+## Badges displayed in a row of the accessibility tree when the accessible object
+## doesn’t meet a WCAG guideline. The value is displayed in the badge, and the
+## title is used as its tooltip. These are lowercase because they’re displayed as
+## tags.
+
+accessibility-badge-contrast = contraste
+    .aria-label = advertencia de contraste
+    .title = Non cumpre os estándares de WCAG para texto accesible.
+accessibility-badge-keyboard = teclado
+    .title = Non cumpre os estándares de WCAG para accesibilidade do teclado.
+accessibility-badge-text-label = etiqueta de texto
+    .title = Non cumpre os estándares de WCAG para a alternativa de texto.
+
+## Sidebar displaying the details of the selected accessible object
+
+accessibility-sidebar-checks-header = Comprobacións
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = Non hai comprobacións para este nó.
+
+## Color and contrast check
+
+accessibility-contrast-header = Cor e contraste
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Imposíbel calcular
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = texto grande
+    .title = O texto é de 14 puntos e en grosa ou maior ou 18 puntos ou maior.
+
+## Descriptions of how the contrast ratio rates against the Web Content
+## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
+## the documentation about color contrast.
+
+
+## Text labels and keyboard checks
+
 accessibility-learn-more = Máis información
 accessibility-text-label-header = Etiquetas de texto e nomes
 accessibility-keyboard-header = Teclado
