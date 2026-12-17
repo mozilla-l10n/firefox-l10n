@@ -38,12 +38,22 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Zasad
 
 ##
 
+csp-trusted-types-sink-violation = Content-Security-Policy: Ustawienia strony zablokowały przydzielenie do ujścia wstrzykiwania, ponieważ narusza ono następującą dyrektywę: „require-trusted-types-for 'script'”
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby przydzielenie do ujścia wstrzykiwania, ponieważ narusza ono następującą dyrektywę: „require-trusted-types-for 'script'”
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
+csp-style-violation = Content-Security-Policy: Ustawienia strony zablokowały zastosowanie stylu ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby zastosowanie stylu ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-script-violation = Content-Security-Policy: Ustawienia strony zablokowały wykonanie skryptu ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-report-only-script-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby wykonanie skryptu ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-worker-violation = Content-Security-Policy: Ustawienia strony zablokowały wykonanie skryptu roboczego ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-report-only-worker-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby wykonanie skryptu roboczego ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-generic-violation = Content-Security-Policy: Ustawienia strony zablokowały wczytanie zasobu ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
+csp-report-only-generic-violation = Content-Security-Policy: (Zasada „tylko zgłaszanie”) Ustawienia strony zablokowałyby wczytanie zasobu ({ $effectiveDirective }) na { $source }, ponieważ narusza on następującą dyrektywę: „{ $directive }”
 
 ## Violation reports.
 
