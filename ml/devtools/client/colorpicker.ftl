@@ -7,6 +7,10 @@
 ### Inspector’s color picker tooltip and by color inputs in web pages
 ### (<input type="color">).
 
+# A title text for the eyedropper in the color picker tooltip.
+colorpicker-tooltip-eyedropper-title = താളിൽ നിറം തിരഞ്ഞെടുക്കുക
+# A title text for the alpha slider in the color picker tooltip.
+colorpicker-tooltip-alpha-slider-title = ഇരുൾ
 
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.
