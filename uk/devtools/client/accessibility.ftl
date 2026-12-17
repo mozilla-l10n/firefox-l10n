@@ -10,6 +10,9 @@
 
 accessibility-logo =
     .alt = Лого підтримки доступності
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Інспектор доступності дозволяє вам досліджувати дерево доступності поточної сторінки, що використовується засобами читання з екрана та іншими технологіями доступності. <a>Докладніше</a>
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
 accessibility-enable-disabled-by-pref = Служба підтримки доступності не може бути увімкнена. Вона вимкнена через налаштування приватності служб підтримки доступності.
@@ -29,6 +32,11 @@ accessibility-prefs-button-tooltip = Налаштувати параметри
 accessibility-pref-scroll-into-view =
     .label = Прокрутити до елемента
     .title = Автоматично прокручувати до обраного елемента
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Документація…
+    .title = Докладніше
 # Label displayed before the menu button used to simulate vision deficiencies.
 accessibility-simulation-label = Симулювати:
 # Checkbox used to display focusable elements of the page with their tabbing order.
@@ -39,6 +47,12 @@ accessibility-display-tabbing-order = Показати порядок табул
 ## nodes with specific accessibility issues. The selected filters are also
 ## displayed as the label of the menu button.
 
+# Resets all filters.
+accessibility-filter-none = Немає
+accessibility-filter-all = Усі проблеми
+accessibility-filter-contrast = Контраст
+accessibility-filter-keyboard = Клавіатура
+accessibility-filter-text-label = Текстові мітки
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
@@ -54,6 +68,12 @@ accessibility-simulation-documentation = Документація…
 
 # Accessible name of the accessibility tree.
 accessibility-tree-label = Дерево підтримки доступності
+# Context menu item of a row of the accessibility tree, used to print the
+# accessible object and its descendants as JSON.
+accessibility-tree-print-to-json = Друк в JSON
+# Accessible name of the group of badges displayed in a row of the
+# accessibility tree when one or more accessibility checks fail.
+accessibility-badges-label = Перевірки доступності
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.
@@ -66,11 +86,17 @@ accessibility-tree-header-name = Назва
 ## title is used as its tooltip. These are lowercase because they’re displayed as
 ## tags.
 
+accessibility-badge-contrast = контраст
+    .aria-label = попередження про контрастність
+    .title = Не відповідає стандартам WCAG для доступності тексту.
+accessibility-badge-keyboard = клавіатура
+    .title = Не відповідає стандартам WCAG для доступності клавіатури.
 accessibility-badge-text-label = текстова мітка
     .title = Не відповідає стандартам WCAG для альтернативного тексту.
 
 ## Sidebar displaying the details of the selected accessible object
 
+accessibility-sidebar-checks-header = Перевірки
 accessibility-sidebar-properties-header = Властивості
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Інформація про підтримку доступності відсутня
@@ -85,6 +111,7 @@ accessibility-select-in-inspector-tooltip = Натисніть, щоб вибр�
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-fail = Не відповідає стандартам WCAG для доступного тексту. <a>Докладніше</a>
 
 ## Text labels and keyboard checks
 
