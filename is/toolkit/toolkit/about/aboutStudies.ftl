@@ -4,6 +4,8 @@
 
 about-studies-status-enabled = Hvað er þetta? { -brand-short-name } má bæta inn og keyra kannanir endrum og eins.
 about-studies-status-disabled = Þetta er upptalning þeirra kannanna sem þú hefur tekið þátt í. Engin ný könnun verður keyrð.
+about-studies-learn-more = Frekari upplýsingar
+about-studies-list-no-studies = Þú hefur ekki tekið þátt í neinni könnun.
 # Title above a list of active studies
 about-studies-list-active-title = Virkar kannanir
 # Title above a list of completed studies
