@@ -10,6 +10,9 @@
 
 accessibility-logo =
     .alt = Piekļūstamības logo
+# The text between <a> and </a> is a link to the Accessibility Inspector
+# documentation.
+accessibility-description-general = Piekļūstamības izpētītājs ļauj izpētīt pašreizējās lapas piekļūstamības koku, ko izmanto ekrāna lasītāji un citas palīgtehnoloģijas. <a>Uzzināt vairāk</a>
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
 accessibility-enable-disabled-by-pref = Piekļūstamības pakalpojumu nevar ieslēgt. Tas ir izslēgts ar piekļūstamības pakalpojuma iestatījumu.
@@ -18,6 +21,27 @@ accessibility-enable-disabled-by-pref = Piekļūstamības pakalpojumu nevar iesl
 
 # Tooltip of the toolbox button used to pick accessible objects from the page.
 accessibility-pick-button-tooltip = Izvēlieties piekļūstamības objektu lapā
+# Label displayed before the menu button used to filter the accessibility tree
+# by type of accessibility issue.
+accessibility-tree-filters-label = Pārbaudi iespējamās nebūšanas:
+# Tooltip of the button used to open the menu with the preferences of the
+# Accessibility panel.
+accessibility-prefs-button-tooltip = Konfigurēt iestatījumus
+# Checkbox in the preferences menu, used to automatically scroll the
+# selected node into view.
+accessibility-pref-scroll-into-view =
+    .label = Ieritināt skatā
+    .title = Automātiski ieritināt atlasīto mezglu skatā
+# Item in the preferences menu, used to open the Accessibility Inspector
+# documentation.
+accessibility-prefs-documentation =
+    .label = Dokumentācija…
+    .title = Uzzināt vairāk
+# Label displayed before the menu button used to simulate vision deficiencies.
+accessibility-simulation-label = Simulēt:
+# Checkbox used to display focusable elements of the page with their tabbing order.
+accessibility-display-tabbing-order = Rādīt tabulēšanas secību
+    .title = Rādīt elementu tabulēšanas secību un to ciļņu indeksu.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -33,6 +57,13 @@ accessibility-filter-text-label = Teksta etiķetes
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+accessibility-simulation-protanopia = Protanopija (nav sarkanās krāsas)
+accessibility-simulation-deuteranopia = Deuteranopija (nav zaļās krāsas)
+accessibility-simulation-tritanopia = Tritanopija (nav zilās krāsas)
+accessibility-simulation-contrast-loss = Kontrasta zudums
+accessibility-simulation-achromatopsia = Ahromatopsija (nav krāsu)
+# Opens the documentation about vision deficiency simulations.
+accessibility-simulation-documentation = Dokumentācija…
 
 ## Accessibility tree
 
@@ -61,6 +92,8 @@ accessibility-badge-contrast = kontrasts
     .title = Neatbilst WCAG standartiem attiecībā uz piekļūstamu tekstu.
 accessibility-badge-keyboard = tastatūra
     .title = Neatbilst WCAG standartiem attiecībā uz piekļūstamību ar tastatūru.
+accessibility-badge-text-label = teksta etiķete
+    .title = Neatbilst WCAG paskaidrojošā teksta standartiem.
 
 ## Sidebar displaying the details of the selected accessible object
 
