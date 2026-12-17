@@ -16,3 +16,4 @@ security-check-load-uri-error = Iphutha Ekuvikelekeni: Okuqukethwe i-{ $source }
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
+security-create-wrapper-denied = Yenqatshiwe imvume yokwakha okokusonga into yekilasi { $className }
