@@ -51,6 +51,7 @@ accessibility-simulation-protanopia = Protanópia (nincs vörös)
 accessibility-simulation-deuteranopia = Deuteranópia (nincs zöld)
 accessibility-simulation-tritanopia = Tritanópia (nincs kék)
 accessibility-simulation-contrast-loss = Kontrasztveszteség
+accessibility-simulation-achromatopsia = Akromatopszia (nincs szín)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentáció…
 
