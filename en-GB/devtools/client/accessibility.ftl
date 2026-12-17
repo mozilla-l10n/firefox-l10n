@@ -92,6 +92,9 @@ accessibility-badge-text-label = text label
 ## Sidebar displaying the details of the selected accessible object
 
 accessibility-sidebar-checks-header = Checks
+# Displayed in the checks section when the selected node has no
+# accessibility issues.
+accessibility-checks-empty = No checks for this node.
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Accessible Information Unavailable
 # Tooltip of the button displayed next to accessible objects in the relations
@@ -103,11 +106,20 @@ accessibility-select-in-inspector-tooltip = Click to select the node in the insp
 
 ## Color and contrast check
 
+accessibility-contrast-header = Colour and Contrast
+# Displayed instead of the contrast ratio when it can’t be calculated.
+accessibility-contrast-error = Unable to calculate
+# Displayed next to the contrast ratio, when the criteria used to evaluate it is
+# the one for large text. This is lowercase because it’s displayed as a tag.
+accessibility-contrast-large-text = large text
+    .title = Text is 14 point and bold or larger, or 18 point or larger.
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
+accessibility-contrast-annotation-aa = Meets WCAG AA standards for accessible text. <a>Learn more</a>
+accessibility-contrast-annotation-aaa = Meets WCAG AAA standards for accessible text. <a>Learn more</a>
 accessibility-contrast-annotation-fail = Does not meet WCAG standards for accessible text. <a>Learn more</a>
 
 ## Text labels and keyboard checks
