@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Mearachd tèarainteach: Chan eil e ceadaichte do shusbaint aig { $source } a luchdadh no a cheangal ri { $target }.
 security-check-same-origin-error = Mearachd tèarainteachd: Chan eil e ceadaichte do shusbaint aig { $source } dàta a luchdadh o { $target }.
+security-external-data-error = Mearachd tèarainteachd: Bha susbaint aig { $source } airson { $target } a luchdadh ach dh’fhaoidte nach luchdaich e dàta on taobh a-muigh ma chleachdar e mar dhealbh.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
