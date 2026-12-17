@@ -396,7 +396,7 @@ support-remote-settings-sync-history-infos = Informacije
 
 support-remote-experiments-title = Udaljeni eksperimenti
 support-remote-experiments-name = Ime
-support-remote-features-title = Udaljene značajke
+support-remote-features-title = Udaljene funkcije
 support-remote-features-name = Ime
 support-remote-features-status = Status
 

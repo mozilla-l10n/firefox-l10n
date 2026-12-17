@@ -124,7 +124,7 @@ sync-account-in-use-description-merge = E-mail adresa { $acctEmail } je prijavlj
 #   $profileName (String) - Name of the profile to switch to
 sync-button-switch-profile = Prebaci na „{ $profileName }”
 sync-button-create-profile = Stvori novi profil
-sync-button-sync-and-merge = Sinkroniziraj i sjedini podatke
+sync-button-sync-and-merge = Sinkroniziraj i spoji podatke
 # Variables:
 #   $profileName (String) - Name of the profile to switch to
 sync-button-sync-profile = Sinkroniziraj „{ $profileName }”

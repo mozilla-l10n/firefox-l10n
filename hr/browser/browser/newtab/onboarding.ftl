@@ -615,7 +615,7 @@ onboarding-theme-picker-button-label = Spremi i nastavi
 # Default accessible name for the row of pills used to move between carousel
 # cards. String means `Highlights of a feature` (feature is a noun).
 onboarding-carousel-nav =
-    .aria-label = Istaknute značajke
+    .aria-label = Istaknute funkcije
 
 ## Welcome Back Onboarding
 

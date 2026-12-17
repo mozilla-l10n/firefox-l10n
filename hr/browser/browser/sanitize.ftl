@@ -126,7 +126,7 @@ item-formdata-prefs =
     .label = Spremljene informacije obrasca
     .accesskey = o
 # Description for the "Saved form info" item, which can be selected for deletion
-item-formdata-description2 = Imena, adrese e-pošte i unosi u obrasce
+item-formdata-description2 = Imena, e-mail adrese i unosi u obrascima
 # Description for the "Site settings" item, which can be selected for deletion
 item-site-prefs-description2 = Dozvole i postavke web stranice
 item-formdata-description = Briše stvari kao što su imena, e-mail adrese i druge stvari koje upisuješ u obrasce

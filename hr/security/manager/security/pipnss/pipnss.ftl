@@ -27,7 +27,7 @@ pipnss-fips140-slot-description = FIPS 140 kriptografske i usluge ključeva i ce
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $commonName } { $caName } ID
 pipnss-p12-default-nickname = Uvezeni certifikat
-pipnss-cert-no-email-address = (bez adrese e-pošte)
+pipnss-cert-no-email-address = (bez e-mail adrese)
 pipnss-cert-org-unknown = (Nepoznat)
 pipnss-cert-not-stored = (Nije spremljeno)
 

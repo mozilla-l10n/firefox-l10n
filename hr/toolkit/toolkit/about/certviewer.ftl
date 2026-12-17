@@ -15,7 +15,7 @@ certificate-viewer-algorithm = Algoritam
 certificate-viewer-certificate-authority = Certifikacijsko tijelo
 certificate-viewer-cipher-suite = Skup šifratora
 certificate-viewer-common-name = Uobičajeno ime
-certificate-viewer-email-address = Adresa e-pošte
+certificate-viewer-email-address = E-mail adresa
 # Variables:
 #   $firstCertName (String) - Common Name for the displayed certificate
 certificate-viewer-tab-title = Certifikat za { $firstCertName }
