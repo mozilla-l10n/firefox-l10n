@@ -18,7 +18,7 @@ about-pdf-browse-files =
 # Title of the system file picker opened by the “Browse files” button.
 about-pdf-file-picker-title = Otvori PDF
 about-pdf-promo =
-    .heading = Postavi { -brand-short-name } kao zadani uređivač PDF-ova
+    .heading = Postaviti { -brand-short-name } kao standardni uređivač PDF-ova
     .message = Otvori PDF-ove u { -brand-short-name(case: "loc") } i barataj osnovama na jednom mjestu, od označavanja i potpisivanja do spajanja datoteka i komentiranja.
 about-pdf-set-default =
     .label = Postavi kao standardno

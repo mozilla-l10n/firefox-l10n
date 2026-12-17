@@ -5,4 +5,4 @@
 pdf-features-notification =
     .aria-label = Obavijest
     .heading = PDF-ovi su upravo postali jednostavniji u { -brand-short-name(case: "loc") }.
-pdf-features-notification-message = Razdvajaj, spajaj i još mnogo toga. <a data-l10n-name="features-link">Pogledaj značajke za PDF-ove</a>
+pdf-features-notification-message = Rastavi, spoji i još mnogo toga. <a data-l10n-name="features-link">Pogledaj funkcije za PDF-ove</a>

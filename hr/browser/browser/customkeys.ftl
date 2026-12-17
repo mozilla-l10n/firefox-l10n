@@ -63,6 +63,9 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Dodaj podijeljeni prikaz
 # Separate is a verb
 customkeys-split-view-separate-split-view = Rastavi podijeljeni prikaz
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Obrni kartice podijeljenog prikaza
+customkeys-split-view-close-tabs-split-view = Zatvori kartice podijeljenog prikaza
 customkeys-category-navigation-2 =
     .heading = Navigacija
 customkeys-caution-message = Ovo je eksperimentalna funkcija i možda neće raditi kako se očekuje.
