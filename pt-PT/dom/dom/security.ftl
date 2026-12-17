@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Erro de segurança: o conteúdo em { $source } pode não carregar ou vincular a { $target }.
 security-check-same-origin-error = Erro de segurança: o conteúdo em { $source } pode não carregar dados de { $target }.
+security-external-data-error = Erro de segurança: o conteúdo em { $source } tentou carregar { $target }, mas pode não carregar dados externos se estiver a ser utilizado como imagem.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
