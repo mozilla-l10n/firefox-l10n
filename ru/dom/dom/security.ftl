@@ -12,6 +12,7 @@
 
 security-check-load-uri-error = Попытка нарушения системы безопасности: содержимое «{ $source }» не имеет права загружать { $target } или ссылаться на него.
 security-check-same-origin-error = Попытка нарушения системы безопасности: содержимое «{ $source }» не имеет права загружать данные из { $target }.
+security-external-data-error = Попытка нарушения системы безопасности: содержимое на «{ $source }» попыталось загрузить «{ $target }», но оно не имеет права загружать внешние данные, когда используется в качестве изображения.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
