@@ -801,6 +801,10 @@ dynamic-shortcut-tooltip-new-window = ఒక కొత్త విండోన�
 dynamic-shortcut-tooltip-new-tab = ఒక కొత్త ట్యాబుని తెరువు ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = జూమ్ స్థాయిని పునరుద్ధరించు ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = జూమ్ స్థాయి పునరుద్ధరించు ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = జూమ్ పెంచు ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = జూమ్ తగ్గించు ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
