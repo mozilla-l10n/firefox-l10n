@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Izmantot noklusējuma mapi
     .accesskey = I
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Izvēlieties profila mapi
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Spiest “Gatavs”, lai izveidotu šo jauno profilu.
+       *[other] Spiest “Pabeigt”, lai izveidotu šo jauno profilu.
+    }
+create-profile-name-empty = Tukšs profila nosaukums nav atļauts.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Rakstzīmes "{ $character }" nav atļautas profila nosaukumā. Lūdzu, izvēlieties citu nosaukumu.
+create-profile-name-exists = Profils ar tādu nosaukumu jau eksistē. Lūdzu, izvēlieties citu nosaukumu.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Neizdevās izveidot profilu
+create-profile-creation-failed-message = Neizdevās izveidot profilu. Iespējams, nevar rakstīt izvēlētajā mapē.
