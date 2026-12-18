@@ -769,11 +769,11 @@ smartwindow-tasks-status-paused = Apstādināts
 #   $count (number) - The maximum number of watch tasks allowed
 smartwindow-tasks-chat-limit-reached =
     { $count ->
-        [one] Jums ir { $count } aktīvs vērošanas uzdevums, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
-        [zero] Jums ir { $count } aktīvi vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
-       *[other] Jums ir { $count } aktīvi vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu uzdevumu, dodieties uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un izdzēsiet to uzdevumu, kas vairs nav nepieciešams.
+        [one] Tev ir { $count } darbībā esošs vērošanas uzdevums, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu, jādodas uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un jāizdzēš uzdevums, kas vairs nav nepieciešams.
+        [zero] Tev ir { $count } darbība esošu vērošanas uzdevumu, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu, jādodas uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un jāidzēš uzdevums, kas vairs nav nepieciešams.
+       *[other] Tev ir { $count } darbībā esoši vērošanas uzdevumi, kas ir pašreizējais ierobežojums. Lai izveidotu jaunu, jādodas uz <a data-l10n-name="tasks">about:smartwindowtasks</a> un jāizdzēš uzdevums, kas vairs nav nepieciešams.
     }
-smartwindow-tasks-chat-setup = Izveidosim uzdevumu, lai novērotu šo lapu. Jo sīkāk aprakstīsiet meklēto, jo labāk.
+smartwindow-tasks-chat-setup = Izveidosim uzdevumu, lai vērotu šo lapu! Jo izvērstāk aprakstīsi meklēto, jo labāk.
 # Shown when the user runs the watch command from a page that has no address
 # to watch (for example an internal page or a blank tab). The <br/> starts a
 # new line on display; the line break after it is only for readability.

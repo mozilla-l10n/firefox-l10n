@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Iespējamā en
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Kļūda CSS apstrādē.
 css-declaration-dropped = Deklarācija atmesta.
 css-declaration-skipped = Izlaists līdz nākamai deklarācijai.
 css-declaration-expected = Tika gaidīta deklarācija, bet atradās '{ $snippet }'.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Negaidīta virkne @namespace likumā: '{ $snipp
 css-keyframes-bad-name = Tika gaidīts @keyframes noteikuma vārda identifikators.
 css-import-rule-disallowed = @import noteikumi vēl nav derīgi veidotajās stila lapās.
 css-unknown-font-face-descriptor = Nezināms aprakstītājs '{ $snippet }' fonta @font-face likumā.
+css-unknown-view-transition-descriptor = Nezināms aprakstītājs ‘{ $snippet }’ @view-translation kārtulā.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

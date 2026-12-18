@@ -127,6 +127,9 @@ about-webauthn-auth-option-null = Ikke støttet
 
 about-webauthn-auth-info-vendor-prototype-config-commands = Leverandørprototypekonfigurasjonskommandoer
 about-webauthn-auth-info-attestation-formats = Attesteringsformater
+about-webauthn-auth-info-uv-count-since-last-pin-entry = Antall brukerbekreftelser siden forrige inntasting av PIN-kode
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = Langt trykk for nullstilling
 about-webauthn-auth-info-remaining-discoverable-credentials = Gjenværende oppdagbar innloggingsinformasjon
 about-webauthn-auth-info-certifications = Sertifiseringer
 about-webauthn-auth-info-uv-modality = Modalitet for brukerbekreftelse
