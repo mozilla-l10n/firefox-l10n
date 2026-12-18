@@ -63,7 +63,10 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Le animazioni 
 
 css-declaration-dropped = Dichiarazione tralasciata.
 css-declaration-skipped = Saltato alla dichiarazione successiva.
+css-declaration-expected = Prevista una dichiarazione, invece è stato rilevato “{ $snippet }”.
 css-unknown-property = Proprietà sconosciuta “{ $snippet }”.
+css-keyframes-bad-name = Previsto identificatore per il nome della regola @keyframe.
+css-unknown-font-face-descriptor = Descrittore sconosciuto “{ $snippet }” nella regola @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -72,10 +75,28 @@ css-unknown-property = Proprietà sconosciuta “{ $snippet }”.
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Insieme di regole ignorato a causa del selettore errato.
+css-selector-expected = Selettore previsto.
+css-selector-dangling-combinator = Combinatore non terminato.
+css-class-selector-not-identifier = Previsto un identificatore per selettore di classe invece è stato rilevato “{ $snippet }”.
+css-type-selector-not-type = Previsto un nome elemento o “*”, invece è stato rilevato “{ $snippet }”.
+css-unknown-namespace-prefix = Prefisso namespace sconosciuto “{ $snippet }”.
+css-attribute-name-expected = Previsto un identificatore per il nome attributo, invece è stato rilevato “{ $snippet }”.
+css-attribute-name-or-namespace-expected = Previsto un nome attributo o un namespace, invece è stato rilevato “{ $snippet }”.
+css-attribute-selector-no-bar = Previsto “|”, invece è stato rilevato “{ $snippet }”.
+css-attribute-selector-unexpected-token = Token non previsto nel selettore attributi: “{ $snippet }”.
+css-attribute-selector-bad-value = Previsto un identificatore o una stringa per il valore nel selettore attributo, invece è stato rilevato “{ $snippet }”.
+css-pseudo-selector-bad-name = Previsto un identificatore per pseudo-classi o pseudo-elementi, invece è stato rilevato “{ $snippet }”.
+css-pseudo-selector-end-or-user-action = Prevista fine del selettore o pseudo-classe user action dopo pseudo-elemento, invece è stato trovato “{ $snippet }”.
+css-pseudo-selector-unknown = Pseudo-classe o pseudo-elemento sconosciuto “{ $snippet }”.
+css-pseudo-class-argument-not-identifier = Previsto un identificatore per il parametro di pseudo-classe, invece è stato rilevato “{ $snippet }”.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Previsto un media feature name, trovato “{ $snippet }”.
+css-media-query-min-max-without-value = Un media feature con min- o max- deve avere un valore.
+css-media-query-invalid-feature-value = Rilevato valore non valido per media feature.
 
 ## CSS rendering warnings, reported in the web console.
 
