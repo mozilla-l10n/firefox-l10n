@@ -1333,6 +1333,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Mostra les adreces d'interès ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Actualitza la pàgina actual ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Atura la càrrega d'aquesta pàgina ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Mostra el progrés de les baixades en curs ({ $shortcut })
