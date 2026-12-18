@@ -1367,6 +1367,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = 확대/축소 초기화 ({ $shortcu
 dynamic-shortcut-tooltip-zoom-reset = 확대/축소 초기화 ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = 확대 ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = 축소 ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = 읽기 모드 표시/숨기기 ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
