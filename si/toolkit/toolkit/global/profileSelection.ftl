@@ -30,3 +30,44 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = වෙනත් පැතිකඩ වලට සබැඳි පැතිකඩක් මැකීමට නොහැකිය
 profile-has-selectable-profiles-message = මෙම පැතිකඩ මැකීමට, එය විවෘත කර { -brand-short-name } වට්ටෝරුවේ පැතිකඩ කොටසෙන් "පැතිකඩ කළමනාකරණය" තෝරන්න. ඔබ මෙහි සාදන ලද අතිරේක පැතිකඩ මැකීමෙන් පසු ඔබට about:profiles වෙත ආපසු ගොස් මෙම පැතිකඩ මැකීමට හැකිය.
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = පැතිකඩ: ‘{ $name }’ — මාර්ගය: ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = පැතිකඩ තෝරන්න
+profile-selection-no-profile-selected-message = { -brand-short-name } ඇරඹීමට පැතිකඩක් තෝරන්න, හෝ නව පැතිකඩක් සාදන්න.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = පැතිකඩ නාමය සංශෝධනය
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = “{ $name }” පැතිකඩ නාමය සංශෝධනය:
+profile-selection-invalid-name-title = වැරදි පැතිකඩ නාමයකි
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = “{ $name }” පැතිකඩ නාමයට ඉඩ නොදේ.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = පැතිකඩ මකන්න
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    පැතිකඩක් මැකීමෙන් එය පවතින පැතිකඩ ලේඛනයෙන් ඉවත් වන අතර අප්‍රතිවර්ත්‍ය වේ.
+    ඔබගේ සැකසුම්, සහතික හා අනෙකුත් ආශ්‍රිත පෞද්ගලික දත්ත ඇතුළුව පැතිකඩ දත්ත ගොනු මැකීමට ද තේරීමට හැකිය. මෙම විකල්පය “{ $path }” යන බහාලුම මකන අතර එය අප්‍රතිවර්ත්‍යයි.
+    පැතිකඩ දත්ත ගොනු මැකීමට කැමතිද?
+profile-selection-delete-files-button = ගොනු මකන්න
+profile-selection-dont-delete-files-button = ගොනු මකන්න එපා
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = වෙනස්කම් සුරැකී නැත
+profile-selection-flush-failed-restart-button = { -brand-short-name } යළි අරඹන්න
+profile-selection-flush-failed-exit-button = පිටවන්න
