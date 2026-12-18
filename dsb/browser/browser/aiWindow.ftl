@@ -571,6 +571,27 @@ smartwindow-tasks-notification-created-body =
         [few] Něnto se { $site } a { $extraCount } dalšne boki wobglěduju. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
        *[other] Něnto se { $site } a { $extraCount } dalšnych bokow wobglěduju. Dostanjośo powěźeńku kaž toś tu, gaž dajo wótpowědnik.
     }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnju bźez wótpowědnika. Móžośo jen kuždy cas pókšacowaś.
+        [two] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnjoma bźez wótpowědnika. Móžośo jen kuždy cas pókšacowaś.
+        [few] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnjach bźez wótpowědnika. Móžośo jen kuždy cas pókšacowaś.
+       *[other] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnjach bźez wótpowědnika. Móžośo jen kuždy cas pókšacowaś.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnju. Móžośo jen kuždy cas pókšacowaś.
+        [two] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnjoma. Móžośo jen kuždy cas pókšacowaś.
+        [few] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnjach. Móžośo jen kuždy cas pókšacowaś.
+       *[other] Toś ten nadawk jo se awtomatiski zastajił pó { $days } dnjach. Móžośo jen kuždy cas pókšacowaś.
+    }
 smartwindow-tasks-notification-resume = Pókšacowaś
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
@@ -666,9 +687,11 @@ smartwindow-tasks-form-required-note = * Trjebny
 
 smartwindow-tasks-page-title = Nadawki
 smartwindow-tasks-page-create-button = Nadawk napóraś
+smartwindow-tasks-page-description = { -smart-window-brand-name } móžo płaśizny a wopśimjeśe na wubranych bokach wobglědowaś. Dostanjośo powěźeńku, gaž wótpowědnik namakajo.
 smartwindow-tasks-page-unavailable-title = Nadawki { -smart-window-brand-name } njejsu we wašom regionje k dispoziciji
 smartwindow-tasks-page-unavailable-message = Dalšne informacije <a data-l10n-name="smart-window-link">wó { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = Nadawki { -smart-window-brand-name } se we wóźeńskich elementach KI blokěruju
+smartwindow-tasks-page-empty-description = Napórajśo nadawk, aby płaśiznam abo wopśimjeśeju na wubranych bokach slědowaś. Dostanjośo powěźeńku, gaž { -smart-window-brand-name } wótpowědnik namakajo.
 smartwindow-tasks-page-empty-title = Wobchowajśo we wócku, což jo wažne
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiwny
