@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Ní féidir an bheo
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Ligeadh an fógra ar lár.
+css-declaration-skipped = Imithe ar aghaidh go dtí an chéad fhógra eile.
+css-declaration-expected = Bhíothas ag súil le fógra ach fuarthas ‘{ $snippet }’.
+css-unknown-property = Airí anaithnid ‘{ $snippet }’.
+css-value-parsing-error = Earráid i luach parsála le haghaidh ‘{ $snippet }’.
+css-unknown-at-rule = @-riail anaithnid, nó earráid pharsála san @-riail ‘{ $snippet }’.
+css-namespace-unexpected-token = Téacschomhartha nach rabhthas ag súil leis i @namespace: "{ $snippet }".
+css-keyframes-bad-name = Bhíothas ag súil le haitheantóir mar ainm ar riail @keyframes.
+css-unknown-font-face-descriptor = Tuarascálaí anaithnid ‘{ $snippet }’ i riail @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,30 @@ layout-compositor-animation-warning-has-rendering-observer = Ní féidir an bheo
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Tugadh neamhaird ar thacar rialacha de bharr roghnóra mícheart.
+css-selector-expected = Bhíothas ag súil le roghnóir.
+css-selector-dangling-combinator = Comhcheanglóir ar liobarna.
+css-class-selector-not-identifier = Bhíothas ag súil le haitheantóir le haghaidh roghnóir aicme ach fuarthas ‘{ $snippet }’.
+css-type-selector-not-type = Bhíothas ag súil le hainm eiliminte nó ‘*’ ach fuarthas ‘{ $snippet }’.
+css-unknown-namespace-prefix = Réimír anaithnid ainmspáis ‘{ $snippet }’.
+css-attribute-name-expected = Bhíothas ag súil le haitheantóir le haghaidh ainm aitreabúide ach fuarthas ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Bhíothas ag súil le hainm tréithe nó ainmspás ach fuarthas ‘{ $snippet }’.
+css-attribute-selector-no-bar = Bhíothas ag súil le ‘|’ ach fuarthas ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Téacschomhartha nach rabhthas ag súil leis i roghnóir aitreabúide: "{ $snippet }".
+css-attribute-selector-bad-value = Bhíothas ag súil le haitheantóir nó teaghrán mar luach i roghnóir aitreabúide ach fuarthas ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Bhíothas ag súil le haitheantóir bréagaicme nó bréageiliminte ach fuarthas ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Bhíothas ag súil le deireadh roghnóra nó bréagaicme ghnímh úsáideora tar éis bréageiliminte, ach fuarthas ‘{ $snippet }’.
+css-pseudo-selector-unknown = Bréagaicme nó bréageilimint anaithnid: ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Bhíothas ag súil le haitheantóir mar pharaiméadar na bréagaicme ach fuarthas ‘{ $snippet }’.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Bhíothas ag súil le hainm gné meáin ach fuarthas ‘{ $snippet }’.
+css-media-query-min-max-without-value = Caithfear luach a bheith ag gnéithe meán le min- nó max-.
+css-media-query-invalid-feature-value = Fuarthas luach neamhbhailí le haghaidh gné meáin.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Ní féidir an stíl ‘daiseanna’ a úsáid toisc go bhfuil ga na himlíne rómhór (is é 100000pct an uasteorainn). Á rindreáil mar líne neamhbhriste.
+css-border-radius-too-large-dotted = Ní féidir an stíl ‘poncanna’ a úsáid toisc go bhfuil ga na himlíne rómhór (is é 100000pct an uasteorainn). Á rindreáil mar líne neamhbhriste.
