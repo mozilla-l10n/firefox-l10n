@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Yaise Staunart Folder
     .accesskey = Y
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Wale Profile Folder
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Click Duin tae mak this new profile.
+       *[other] Click Feenish tae mak this new profile.
+    }
+create-profile-name-empty = A tuim profile nemme isnae allooed.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = The character “{ $character }” isnae allooed in profile nemmes. Gonnae wale anither nemme.
+create-profile-name-exists = A profile wi this nemme awready exists. Gonnae wale anither nemme.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profile Makkin didnae wirk
+create-profile-creation-failed-message = Profile couldnae be makkit. Like as no, the folder ye've waled cannae be scrieved tae.
