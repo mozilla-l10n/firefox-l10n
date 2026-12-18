@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Defnyddiwch Gyfrinair sydd wedi ei Gynhyrc
 autocomplete-generated-password-will-be-saved = Bydd { -brand-shorter-name } yn cadw'r cyfrinair hwn ar gyfer y wefan hon.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = O'r wefan hon
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Golygu'r mewngofnod
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Rheoli Cyfrineiriau
 
