@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Jëfandikoo wayndare bi ci ñakk ndigal
     .accesskey = J
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Tànn wayndare jëmmalin
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Cuqal ci sottal ngir sos jëmmalin bu bees.
+       *[other] Cuqal ci sottal ngir sos jëmmalin bu bees.
+    }
+create-profile-name-empty = Turu jëmmalin mënul weyëŋ.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Araf"{ $character }" nangu wu ñu ko ci turu jëmmalin. Tànnal beneen tur.
+create-profile-name-exists = Jëmmalin bu am tur bile am na ba noppi. Tànnal beneen tur.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Sosum jëmmalin bi lajj na
+create-profile-creation-failed-message = Jëmmalin bi sosuwul. Xëyna wayndare bi ñu tànn da ñu ko aar ci bind.
