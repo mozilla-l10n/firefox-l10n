@@ -25,6 +25,11 @@ autocomplete-import-learn-more = Көбірек білу
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Бұл байланыс қауіпсіз емес. Осында енгізілген логиндер ұрлануы мүмкін.
 
+## Login autocomplete
+
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Бұл веб-сайттан
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
