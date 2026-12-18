@@ -1350,9 +1350,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Hiển thị các dấu trang của bạn ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Tải lại trang này ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Dừng tải trang này ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Hiển thị tiến độ tải xuống ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Hiển thị cửa sổ chiếm toàn màn hình ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Mở một cửa sổ mới ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Mở thẻ mới ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Mở một thẻ mới ({ $shortcut })
+    Nhấp và giữ để mở ngăn chứa thẻ mới
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Đặt lại mức độ thu phóng ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
@@ -1364,6 +1372,7 @@ dynamic-shortcut-tooltip-reader-mode = Chuyển đến chế độ đọc sách 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Chọn ngăn chứa để mở một thẻ mới
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
