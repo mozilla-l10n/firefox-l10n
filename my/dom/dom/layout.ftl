@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုဟာ "left,top,right,bottom" အမျိုးအစားထဲမှာ မပါဘူး။
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုဟာ "center-x,center-y,radius" အမျိုးအစားထဲမှာ မပါဘူး။
+layout-image-map-circle-negative-radius = <area shape="circle"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုမှာ ဆန့်ကျင်ဖက် အချင်း၀က်တခု ရှိတယ်။
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုဟာ "x1,y1,x2,y2 …" အမျိုးအစားထဲမှာ မရှိဘူး။
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုမှာ နောက်ဆုံး "y" ဆုံချက် ပျောက်ဆုံးနေတယ် (အမျိုးအစား အမှန်က "x1,y1,x2,y2 …" ဖြစ်တယ်)။
 
 ##
 
