@@ -24,6 +24,10 @@ layout-forced-layout-start = 페이지가 완전히 로드되기 전에 레이�
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
 # Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = 프레임 크기({ NUMBER($frameArea, useGrouping: "false") })가 뷰포트({ NUMBER($limitArea, useGrouping: "false") } 이상)에 비해 너무 커서 애니메이션을 컴포지터에서 실행할 수 없음
+# Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
