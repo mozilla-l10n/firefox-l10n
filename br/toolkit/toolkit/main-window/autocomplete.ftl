@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Implijout ur ger-tremen savet en un doare 
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } a enrollo ger-tremen al lec'hienn-mañ.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Eus al lec'hienn-mañ
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Merañ ar gerioù-tremen
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
