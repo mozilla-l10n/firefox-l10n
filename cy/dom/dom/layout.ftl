@@ -61,18 +61,64 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Does dim modd 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Datganiad wedi ei hepgor.
+css-declaration-skipped = Neidio i'r datganiad nesaf.
+css-declaration-expected = Disgwyl cyhoeddiad ond canfod ‘{ $snippet }’.
+css-unknown-property = Priodwedd anhysbys ‘{ $snippet }’.
+css-value-parsing-error = Gwall didoli gwerth priodwedd ‘{ $snippet }’.
+css-important-declaration-error = Nid oes modd datgan fod priodwedd yn bwysig yn y cyd-destun hwn.
+css-unknown-at-rule = At-rule anhysbys neu wall didoli at-rule ‘{ $snippet }’.
+css-namespace-unexpected-token = Tocyn annisgwyl o fewn @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = Dynodwr disgwyliedig @rheolau keyframes.
+css-import-rule-disallowed = Nid yw rheolau @import yn ddilys eto mewn taflenni arddull wedi'u hadeiladu.
+css-unknown-font-face-descriptor = Disgrifiad anhysbys ‘{ $snippet }’ yn @font-face rule.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Mae disgrifydd cystrawen @property ar goll.
+css-property-syntax-empty = Mae disgrifydd cystrawen @property yn wag.
+css-property-syntax-expected-pipe = Mae disgrifydd cystrawen @property ‘{ $snippet }’ yn cynnwys cydrannau heb bibell rhyngddynt.
+css-property-syntax-invalid-name-start = Mae disgrifydd cystrawen @property ‘{ $snippet }’ yn cynnwys enw cydran sy’n dechrau gyda nod annilys.
+css-property-syntax-invalid-name = Mae disgrifydd cystrawen @property ‘{ $snippet }’ yn cynnwys enw cydran gyda nod annilys.
+css-property-syntax-unclosed-data-type-name = Mae disgrifydd cystrawen @property ‘{ $snippet }’ yn cynnwys enw math data heb ei gau.
+css-property-syntax-unexpected-eof = Mae disgrifydd cystrawen @eiddo ‘{ $snippet }’ yn anghyflawn.
+css-property-syntax-unknown-data-type-name = Mae disgrifydd cystrawen @property ‘{ $snippet }’ yn cynnwys enw math data anhysbys.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Mae @property yn etifeddu disgrifydd ar goll.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Nid yw @property yn etifeddu disgrifydd ‘{ $snippet }’ yn cyfateb i’r gystrawen benodedig.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Anwybyddwyd set rheolau oherwydd dewisydd gwallus.
+css-selector-expected = Disgwyl dewisydd.
+css-selector-dangling-combinator = Cyfuniadur rhydd.
+css-class-selector-not-identifier = Disgwyl dynodydd dewisydd dosbarth ond canfod ‘{ $snippet }’.
+css-type-selector-not-type = Disgwyl enw elfen neu '*' ond canfod ‘{ $snippet }’.
+css-unknown-namespace-prefix = Rhagddodiad bwlch enw anhysbys ‘{ $snippet }’.
+css-attribute-name-expected = Disgwyl dynodydd enw priodoledd ond canfod ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Disgwyl enw priodoledd neu gyswllt ond canfod ‘{ $snippet }’.
+css-attribute-selector-no-bar = Disgwyl '|' ond canfod ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Dewisydd priodoledd mewn tocyn annisgwyl: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Disgwyl dynodydd neu linyn gwerth mewn dewisydd priodoledd ond canfod ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Disgwyl dynodydd ffug ddosbarth neu ffug elfen ond canfod ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Disgwyl diwedd dewisydd neu gweithred defnyddiwr siwdo ddosbarth ar ôl siwdo elfen ond canfod ‘{ $snippet }’.
+css-pseudo-selector-unknown = Ffug ddosbarth neu ffug elfen ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Disgwyl dynodwr paramedr ffug-ddosbarth ond wedi canfod ‘{ $snippet }’.
+css-never-matching-host-selector = nid yw :host selector yn ‘{ $snippet }’ yn ddi-nodwedd ac ni fydd byth yn cyfateb. Efallai eich bod wedi bwriadu defnyddio :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Gweithredwr annisgwyl yn y rhestr cyfrwng.
+css-media-query-unexpected-token = Tocyn anniagwyl ‘{ $snippet }’ yn y rhestr cyfrwng.
+css-media-query-expected-feature-name = Disgwyl enw nodwedd cyfrwng ond wedi canfod '‘{ $snippet }’.
+css-media-query-min-max-without-value = Rhaid i nodweddion cyfrwng sydd â min- neu max- fod â gwerth.
+css-media-query-invalid-feature-value = Canfod gwerth annilys ar gyfer nodwedd cyfrwng.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Mae radiws yr ymyl yn rhy fawr ar gyfer arddull toredig (y terfyn yw 100000px). Rendro fel solet.
+css-border-radius-too-large-dotted = Mae radiws yr ymyl yn rhy fawr ar gyfer arddull dotiog (y terfyn yw 100000px). Rendro fel solet.
