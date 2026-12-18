@@ -1,0 +1,69 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Messages reported to the Web Console by layout code.
+
+
+## Warnings for invalid values of the “coords” attribute of <area> elements.
+## Do not translate the attribute name (“coords”) and the HTML markup.
+
+
+##
+
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Podczas wyświetlania elementu <html> wartości właściwości CSS „writing-mode”, „direction” i „text-orientation” używane na elemencie <html> są brane z wyliczonych wartości elementu <body>, nie z własnych wartości elementu <html>. Rozważ ustawienie tych właściwości na pseudoklasie CSS „:root”. Rozdział „The Principal Writing Mode” na { $url } zawiera więcej informacji
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Zakotwiczenie przewijania zostało wyłączone w kontenerze przewijania z powodu zbyt wielu wielokrotnych korekcji ({ $adjustments }) przy zbyt małej całkowitej odległości (średnia { $average } px, całkowita { $total } px).
+layout-forced-layout-start = Układ został wymuszony przed pełnym wczytaniem strony. Jeśli arkusze stylów nie są jeszcze wczytane, może spowodować to miganie treści bez nałożonych stylów.
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Animacja nie może zostać uruchomiona w kompozytorze, ponieważ obszar ramki ({ NUMBER($frameArea, useGrouping: "false") }) jest zbyt duży w odniesieniu do „viewport“ (większy od { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Animacja nie może zostać uruchomiona w kompozytorze, ponieważ rozmiar ramki ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) jest zbyt duży w odniesieniu do „viewport“ (większy od { NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) lub przekracza największą dozwoloną wartość ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Animacje „transform” treści zawierających nieskalowalne kreski nie mogą zostać uruchomione w kompozytorze
+layout-compositor-animation-warning-transform-svg = Animacje „transform” elementów z przekształceniami SVG nie mogą zostać uruchomione w kompozytorze
+layout-compositor-animation-warning-transform-frame-inactive = Animacje nie mogą zostać uruchomione w kompozytorze, ponieważ ramka nie została oznaczona jako aktywna dla animacji „transform”
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Animacje przekształceń nie mogą zostać uruchomione w kompozytorze, ponieważ właściwości związane z przekształceniami są zastępowane przez reguły „!important”
+layout-compositor-animation-warning-opacity-frame-inactive = Animacje nie mogą zostać uruchomione w kompozytorze, ponieważ ramka nie została oznaczona jako aktywna dla animacji „opacity”
+layout-compositor-animation-warning-has-rendering-observer = Animacje nie mogą zostać uruchomione w kompozytorze, ponieważ element ma obserwatory wyświetlania (-moz-element lub clipping/masking SVG)
+layout-compositor-animation-warning-has-current-color = Animacje „background-color” nie mogą zostać uruchomione w kompozytorze za pomocą klatki kluczowej „current-color”.
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
