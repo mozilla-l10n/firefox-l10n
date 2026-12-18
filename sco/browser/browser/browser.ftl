@@ -685,12 +685,17 @@ toolbar-button-zoom-in-without-shortcut =
 
 dynamic-shortcut-tooltip-bookmarks-menu = Kythe yer buikmerks ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Kythe the progress o ongaun doonloads ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Kythe the windae in hale screen ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Open a new windae ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Open a new tab ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Open a new tab ({ $shortcut })
     Press and haud fur tae open a new conteener tab
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reset zoom level ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom in ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom oot ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
