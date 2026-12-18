@@ -61,18 +61,62 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animaties van 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declaratie genegeerd.
+css-declaration-skipped = Naar volgende declaratie gesprongen.
+css-declaration-expected = ‘{ $snippet }’ gevonden waar declaratie verwacht.
+css-unknown-property = Onbekende eigenschap ‘{ $snippet }’.
+css-value-parsing-error = Fout tijdens het parsen van waarde voor ‘{ $snippet }’.
+css-important-declaration-error = Eigenschap kan in deze context niet als !important worden gedeclareerd.
+css-unknown-at-rule = Niet-herkende at-regel of fout bij parsen van at-regel ‘{ $snippet }’.
+css-namespace-unexpected-token = Onverwacht token in @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = identificator voor naam van @keyframes-regel verwacht.
+css-import-rule-disallowed = @import-regels zijn nog niet geldig in geconstrueerde stylesheets.
+css-unknown-font-face-descriptor = Onbekende descriptor ‘{ $snippet }’ in @font-face-regel.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property syntaxisbeschrijving ontbreekt.
+css-property-syntax-empty = @property syntaxisbeschrijving is leeg.
+css-property-syntax-expected-pipe = @property syntaxisbeschrijving ‘{ $snippet }’ bevat componenten zonder een sluis ertussen.
+css-property-syntax-invalid-name-start = @property syntaxisbeschrijving ‘{ $snippet }’ bevat een componentnaam die begint met een ongeldig teken.
+css-property-syntax-invalid-name = @property syntaxisbeschrijving ‘{ $snippet }’ bevat een componentnaam met een ongeldig teken.
+css-property-syntax-unclosed-data-type-name = @property syntaxisbeschrijving ‘{ $snippet }’ bevat een niet-gesloten gegevenstypenaam.
+css-property-syntax-unexpected-eof = @property syntaxisbeschrijving ‘{ $snippet }’ is onvolledig.
+css-property-syntax-unknown-data-type-name = @property syntaxisbeschrijving ‘{ $snippet }’ bevat een onbekende gegevenstypenaam.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property inheritsbeschrijving ontbreekt.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property inheritsbeschrijving ‘{ $snippet }’ komt niet overeen met opgegeven syntaxis.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Regelset genegeerd vanwege foute selector.
+css-selector-expected = Selector verwacht.
+css-selector-dangling-combinator = Overblijvende combinator.
+css-class-selector-not-identifier = ‘{ $snippet }’ gevonden waar identificator voor klasseselector verwacht.
+css-type-selector-not-type = ‘{ $snippet }’ gevonden waar elementnaam of ‘*’ verwacht.
+css-unknown-namespace-prefix = Onbekende namespace-prefix ‘{ $snippet }’.
+css-attribute-name-expected = ‘{ $snippet }’ gevonden waar identificator voor attribuutnaam verwacht.
+css-attribute-name-or-namespace-expected = ‘{ $snippet }’ gevonden waar attribuutnaam of namespace verwacht.
+css-attribute-selector-no-bar = ‘{ $snippet }’ gevonden waar ‘|’ verwacht.
+css-attribute-selector-unexpected-token = Onverwacht token in attribuutselector: ‘{ $snippet }’.
+css-attribute-selector-bad-value = ‘{ $snippet }’ gevonden voor waarde in attribuutselector waar identificator of string verwacht.
+css-pseudo-selector-bad-name = ‘{ $snippet }’ gevonden waar identificator voor pseudo-klasse of pseudo-element verwacht.
+css-pseudo-selector-end-or-user-action = ‘{ $snippet }’ gevonden waar einde van selector of een gebruikersactie-pseudo-klasse na pseudo-element verwacht.
+css-pseudo-selector-unknown = Onbekende pseudo-klasse of pseudo-element ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = ‘{ $snippet }’ gevonden waar identificator voor parameter voor pseudo-klasse verwacht.
+css-never-matching-host-selector = :host-selector in ‘{ $snippet }’ is niet functieloos en zal nooit overeenkomen. Misschien wilde u :host() gebruiken?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Onverwachte operator in medialijst.
+css-media-query-unexpected-token = Onverwacht token ‘{ $snippet }’ in medialijst.
+css-media-query-expected-feature-name = ‘{ $snippet }’ gevonden waar naam van mediafunctie verwacht.
+css-media-query-min-max-without-value = Mediafuncties met min- of max- moeten een waarde hebben.
+css-media-query-invalid-feature-value = Ongeldige waarde voor mediafunctie gevonden.
 
 ## CSS rendering warnings, reported in the web console.
 
