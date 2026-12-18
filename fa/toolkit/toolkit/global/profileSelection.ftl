@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = ف
 profile-has-selectable-profiles-title = نمایه‌ای را که به نمایه‌های دیگر پیوند دارد نمی‌توان حذف کرد
 profile-has-selectable-profiles-message = برای حذف این نمایه، آن را باز کنید و از بخش نمایه‌های منوی { -brand-short-name }، «مدیریت نمایه‌ها» را انتخاب کنید. پس از حذف نمایه‌های دیگری که اینجا ساخته‌اید، می‌توانید به about:profiles برگردید و این نمایه را حذف کنید.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = راه‌اندازی مجدد { -brand-short-name }
+profile-selection-flush-failed-exit-button = خروج
