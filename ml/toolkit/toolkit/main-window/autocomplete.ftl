@@ -27,6 +27,12 @@ autocomplete-insecure-login-warning = ഈ ബന്ധം സുരക്ഷി�
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = സുരക്ഷിതായി ഉണ്ടാക്കിയ ഒളിവാക്കു് ഉപയോഗിക്കുക
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = ഈ വെബിടത്തിനുള്ള ഒളിവാക്കു് { -brand-shorter-name } കരുതിവയ്ക്കും.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = ഈ വെബിടത്തിൽ നിന്നു്
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = ഒളിവാക്കുകൾ കൈകാര്യം ചെയ്യുക
 
