@@ -29,6 +29,7 @@ layout-image-map-poly-odd-number-of-coords = Dika tša "coords" tša tshwayo ya 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Kgoeletšo e lahlilwe.
 css-declaration-skipped = Tabogetše go kgoeletšo e latelago.
 css-declaration-expected = Kgoeletšo ye e letetšwego eupša gwa hwetšwa '{ $snippet }'.
 css-unknown-property = Diteng tše sa tsebjego '{ $snippet }'.
