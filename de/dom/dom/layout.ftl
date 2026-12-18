@@ -31,6 +31,7 @@ layout-principal-writing-mode-propagation-warning = Beim Darstellen des <html>-E
 #   $average (Number) - Average distance adjusted, in CSS pixels.
 #   $total (Number) - Total distance adjusted, in CSS pixels.
 layout-scroll-anchoring-disabled-in-container = Die fixierte Bildlauf-Position (Scroll Anchoring) wurde in einem Scroll-Container deaktiviert, weil zu viele aufeinanderfolgende Korrekturen ({ $adjustments }) mit zu wenig Abstand ({ $average } Pixel im Durchschnitt, { $total } Pixel insgesamt) vorgenommen wurden.
+layout-forced-layout-start = Layout-Darstellung wurde erzwungen, bevor die Seite vollständig geladen war. Falls Stylesheets noch nicht geladen sind, kann dies zu einer kurzzeitigen Darstellung des Inhalts ohne Formatierung führen.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
@@ -52,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Animation kann nicht auf dem Compositor ausgeführt werden, da der Frame nicht als aktiv für eine 'opacity'-Animation markiert wurde.
 layout-compositor-animation-warning-has-rendering-observer = Animation kann nicht auf dem Compositor ausgeführt werden, da das Element durch Rendering-Observers (-moz-element oder SVG clipping/masking) beobachtet wird.
 layout-compositor-animation-warning-has-current-color = Animationen mit "background-color" können nicht auf dem Compositor mit "current-color"-Keyframes ausgeführt werden.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animationen eines möglichen Ankerelements und seiner übergeordneten Elemente können nicht im Compositor ausgeführt werden
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
