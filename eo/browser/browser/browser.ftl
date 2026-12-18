@@ -1384,6 +1384,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Montri viajn legosignojn ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Reŝargi nunan paĝon ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Halti ŝargadon de ĉi tiu paĝo ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Montri la progreson de kurantaj elŝutoj ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Montri la fenestron plenekrane ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Malfermi novan fenestron ({ $shortcut })
@@ -1392,6 +1394,9 @@ dynamic-shortcut-tooltip-new-tab = Malfermi novan langeton ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Malfermi novan langeton ({ $shortcut })
     Premi kaj teni por malfermi novan ingan langeton
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Remeti normalan grandon ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Ŝalti/malŝalti legilan vidon ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
