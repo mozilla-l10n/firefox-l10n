@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = এই সংযোগ নিরাপদ 
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = একটি সুরক্ষিতভাবে তৈরি পাসওয়ার্ড ব্যাবহার করুন
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } এই ওয়েবসাইটটির জন্য পাসওয়ার্ডটি সংরক্ষণ করবে।
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = এই ওয়েবসাইট থেকে
 
