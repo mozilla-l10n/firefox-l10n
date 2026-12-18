@@ -1374,6 +1374,7 @@ dynamic-shortcut-tooltip-bookmarks-menu = Ցուցադրել էջանիշերը 
 dynamic-shortcut-tooltip-reload = Կրկին բեռնել ընթացիկ էջը ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Կանգնեցնել էջի բեռնումը ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Ցուցադրել ներբեռնումների ընթացքը ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Ցուցադրել պատուհանը լիաէկրան ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Բացել նոր պատուհան ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Բացել նոր ներդիր ({ $shortcut })
@@ -1382,6 +1383,9 @@ dynamic-shortcut-tooltip-new-tab-container =
     Սեղմեք և պահեք նոր բեռնարկղի ներդիրը բացելու համար
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Վերակայել դիտափոխելու մակարդակը ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Վերակայել չափափոխելու մակարդակը ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Խոշորացնել ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Փոքրացնել ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Փոխարկել ընթերցելու տեսքին ({ $shortcut })
 
