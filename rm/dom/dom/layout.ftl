@@ -9,9 +9,29 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = L'attribut "coords" dal tag <area shape="rect"> n'è betg en il format "sanester,sura,dretg,sut".
+layout-image-map-circle-wrong-number-of-coords = L'attribut "coords" dal tag <area shape="circle"> n'è betg en il format "center-x,center-y,radius".
+layout-image-map-circle-negative-radius = L'attribut "coords" dal tag <area shape="circle"> ha in radius negativ.
+layout-image-map-poly-wrong-number-of-coords = L'attribut "coords" dal tag <area shape="poly"> n'è betg en il format "x1,y1,x2,y2 ...".
+layout-image-map-poly-odd-number-of-coords = L'attribut "coords" dal tag <area shape="poly"> n'ha betg l'ultima coordinata "y" (il format correct è: "x1,y1,x2,y2 ...").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Questa website utilisescha apparentamain in effect da posiziunament collià cun la defilada. Quai po chaschunar problems en connex cun il panning asincron; vesair { $url } per ulteriuras infurmaziuns e sa participar a la discussiun davart funcziuns ed utensils pertutgads!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Cun visualisar l'element <html> vegnan las valurs utilisadas da las caracteristicas CSS «writing-mode», «direction» e «text-orientation» extratgas da las valurs calculadas da l'element <body>, betg da las atgnas valurs da l'element <html>. Considerescha da definir questas caracteristicas en la pseudo-classa :root da CSS. Per ulteriuras infurmaziuns vesair «The Principal Writing Mode» sin { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = La defilada fixada («scroll anchoring») è vegnida deactivada en in container da defilada pervia da memia bleras correcturas consecutivas ({ $adjustments }) cun memia pitschnas distanzas en total ({ $average } pixels en media, { $total } pixels en total).
+layout-forced-layout-start = Il layout è vegnì applitgà cun forza avant che la pagina è stada chargiada cumplettamain. Sche stylesheets n'èn anc betg chargiads po quai chaschunar in chametg da cuntegn betg formatà.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
