@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Animering kan inte köras på kompositören eftersom ramen inte är markerad aktiv för ‘opacity’ animeringar
 layout-compositor-animation-warning-has-rendering-observer = Animering kan inte köras på kompositören eftersom elementet har renderingsobservatörer (-moz-element eller SVG klippning/maskering)
 layout-compositor-animation-warning-has-current-color = Animeringar av ‘background-color’ kan inte köras på kompositören med ‘current-color’ keyframe.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animeringar av ett möjligt ankare och dess överordnade element kan inte köras i kompositionsprocessen
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
