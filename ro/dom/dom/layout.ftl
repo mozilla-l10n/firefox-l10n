@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Atributul „coords” al etichetei <area shape="rect"> nu este de forma „stânga,sus,dreapta,jos”.
+layout-image-map-circle-wrong-number-of-coords = Atributul „coords” al etichetei <area shape="circle"> nu este de forma „x-centru,y-centru,rază”.
+layout-image-map-circle-negative-radius = Atributul „coords” al etichetei <area shape="circle"> are raza negativă.
+layout-image-map-poly-wrong-number-of-coords = Atributul „coords” al etichetei <area shape="poly"> nu este de forma „x1,y1,x2,y2 …”.
+layout-image-map-poly-odd-number-of-coords = Atributului „coords” al etichetei <area shape="poly"> îi lipsește ultima coordonată „y” (forma corectă este „x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Acest site pare că folosește un efect de poziționare legat de derulare. S-ar putea să nu meargă bine cu panoramare asincronă; vezi { $url } pentru mai multe detalii și pentru a te alătura discuției despre instrumente și funcționalități aferente!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -45,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Anima
 layout-compositor-animation-warning-opacity-frame-inactive = Animația nu poate rula pe compozitor deoarece cadrul nu a fost marcat ca activ pentru animația „opacity”
 layout-compositor-animation-warning-has-rendering-observer = Animația nu poate rula pe compozitor deoarece elementul are observatori de randare (-moz-element sau clipping/masking SVG)
 layout-compositor-animation-warning-has-current-color = Animațiile cu „culoare de fundal” nu pot fi rulate pe compozitor cu cadrul-cheie „culoare actuală”.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animațiile unei potențiale ancore și ale elementelor sale ascendente nu pot fi executate în compozitor
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
