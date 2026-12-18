@@ -62,21 +62,62 @@ layout-compositor-animation-warning-has-current-color = Animasi  ‘background-c
 
 css-declaration-dropped = Deklarasi ditiadakan.
 css-declaration-skipped = Loncat ke deklarasi berikutnya.
+css-declaration-expected = Diharapkan deklarasi tetapi ditemukan '{ $snippet }'.
 css-unknown-property = Properti '{ $snippet }' tidak diketahui.
+css-value-parsing-error = Kesalahan saat menguraikan nilai untuk '{ $snippet }'.
+css-important-declaration-error = Properti tidak dapat dideklarasikan sebagai !important dalam konteks ini.
+css-unknown-at-rule = at-rule yang tidak dikenali atau kesalahan menguraikan at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Token tak diharapkan dalam qnamespace: '{ $snippet }'.
+css-keyframes-bad-name = Diharapkan identifier untuk nama rule @keyframes.
+css-import-rule-disallowed = @import rules belum valid di stylesheet yang dibuat.
+css-unknown-font-face-descriptor = Deskriptor '{ $snippet }' yang tidak diketahui pada rule @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
 css-property-syntax-missing = Pendeskripsi sintaks @property tidak ada.
 css-property-syntax-empty = Pendeskripsi sintaks @property kosong.
+css-property-syntax-expected-pipe = Pendeskripsi sintaks @property '{ $snippet }' berisi komponen tanpa pipa di antaranya.
+css-property-syntax-invalid-name-start = Pendeskripsi sintaks @property '{ $snippet }' berisi nama komponen yang dimulai dengan karakter yang tidak valid.
+css-property-syntax-invalid-name = Pendeskripsi sintaks @property '{ $snippet }' berisi nama komponen dengan karakter yang tidak valid.
+css-property-syntax-unclosed-data-type-name = Pendeskripsi sintaks @property '{ $snippet }' berisi nama tipe data yang tidak tertutup.
+css-property-syntax-unexpected-eof = Pendeskripsi sintaks @property '{ $snippet }' tidak lengkap.
+css-property-syntax-unknown-data-type-name = Pendeskripsi sintaks @property '{ $snippet }' berisi nama tipe data yang tidak dikenal.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Kurang @property yang mewarisi deskriptor.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property yang mewarisi deskriptor '{ $snippet }' tidak cocok dengan sintaks yang ditentukan.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Himpunan rule diabaikan karena selector yang salah.
+css-selector-expected = Selector diharapkan.
+css-selector-dangling-combinator = Pengkombinasi Dangling.
+css-class-selector-not-identifier = Diharapkan identifier pada selektor class tetapi ditemukan ‘{ $snippet }’.
+css-type-selector-not-type = Diharapkan nama elemen atau '*' tetapi ditemukan '{ $snippet }'.
+css-unknown-namespace-prefix = Prefiks namespace '{ $snippet }' tidak diketahui.
+css-attribute-name-expected = Diharapkan identifier untuk nama atribut tetapi ditemukan '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Diharapkan nama atribut atau namespace tetapi ditemukan '{ $snippet }'.
+css-attribute-selector-no-bar = Diharapkan '|' tetapi ditemukan '{ $snippet }'.
+css-attribute-selector-unexpected-token = Token yang tidak diharapkan pada selector atribut: '{ $snippet }'.
+css-attribute-selector-bad-value = Diharapkan identifier atau nilai string pada selector atribut tetapi ditemukan '{ $snippet }'.
+css-pseudo-selector-bad-name = Diharapkan identifier untuk pseudo-class atau pseudo-element tetapi ditemukan '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Diharapkan akhir selektor atau pseudo-class aksi pengguna setelah pseudo-element tetapi ditemukan '{ $snippet }'.
+css-pseudo-selector-unknown = Pseudo-class atau pseudo-element yang tidak diketahui '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Diharapkan identifier untuk parameter pseudo-class tetapi ditemukan '{ $snippet }'.
+css-never-matching-host-selector = Selektor :host pada ‘{ $snippet }’ tidak berfungsi dan tidak akan pernah cocok. Mungkin Anda berniat untuk menggunakan :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operator yang tidak diharapkan di dalam daftar media.
+css-media-query-unexpected-token = Token ‘{ $snippet }’ tidak diharapkan di dalam daftar media.
+css-media-query-expected-feature-name = Diharapkan nama fitur media tetapi ditemukan '{ $snippet }'.
+css-media-query-min-max-without-value = Fitur media yang menggunakan min- atau max- wajin memiliki sebuah nilai.
+css-media-query-invalid-feature-value = Ditemukan nilai yang tidak sah untuk fitur media.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Batas radius terlalu besar untuk gaya ‘dashed’ (batasnya adalah 100000 px). Dirender sebagai solid.
+css-border-radius-too-large-dotted = Batas radius terlalu besar untuk gaya ‘dotted’ (batasnya adalah 100000 px). Dirender sebagai solid.
