@@ -1419,6 +1419,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Dangos eich nodau tudalen ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Ail lwytho'r dudalen gyfredol ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Peidio llwytho'r dudalen hon ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Dangos cynnydd y llwytho i lawr cyfredol ({ $shortcut })
@@ -1434,6 +1435,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Ailosod lefel chwyddo ({ $shortcut 
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Ailosod lefel chwyddo ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Cynyddu ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Lleihau ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Toglo golwg darllenydd ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
