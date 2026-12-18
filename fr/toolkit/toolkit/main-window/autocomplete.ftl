@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Utiliser un mot de passe généré de mani
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } enregistrera le mot de passe de ce site web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Depuis ce site web
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Gérer les mots de passe
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
