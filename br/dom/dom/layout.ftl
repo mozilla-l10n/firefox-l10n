@@ -42,6 +42,16 @@ layout-compositor-animation-warning-has-rendering-observer = N'haller ket erouni
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Diskleriadur dilezet.
+css-declaration-skipped = Lammat betek an diskleriadur war-lerc'h.
+css-declaration-expected = Diskleriadur gortozet met kavet eo bet '{ $snippet }'.
+css-unknown-property = Perzh dianav '{ $snippet }'.
+css-value-parsing-error = Fazi en ur zezrannañ ar werzh evit '{ $snippet }'.
+css-unknown-at-rule = Reolenn "at" dianavezet pe fazi en ur zezrannañ ar reolenn "at" '{ $snippet }'.
+css-namespace-unexpected-token = Reveziadenn dic'hortoz e @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Gortozet e oa un naoudi evit anv ar reolenn @keyframes.
+css-import-rule-disallowed = Ar reolennoù @import n'int ket talvoudek evit ar poent er follennoù stil savet.
+css-unknown-font-face-descriptor = Taolenner '{ $snippet }' dianav e-barzh ar reolenn @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +60,32 @@ layout-compositor-animation-warning-has-rendering-observer = N'haller ket erouni
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Reolennaoueg laosket a-gostez en abeg d'un diuzer fall.
+css-selector-expected = Diuzer gortozet.
+css-selector-dangling-combinator = Kedaozerez vomedus.
+css-class-selector-not-identifier = Gortozet e oa un naoudi evit an diuzer rummad met kavet eo bet '{ $snippet }'.
+css-type-selector-not-type = Gortozet e oa anv an elfenn pe '*' met kavet eo bet '{ $snippet }'.
+css-unknown-namespace-prefix = Rakger anv domani dianav '{ $snippet }'.
+css-attribute-name-expected = Gortozet e oa un naoudi evit un anv doareenn met kavet eo bet '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Gortozet e oa anv an doareenn pe anv an domani met kavet eo bet '{ $snippet }'.
+css-attribute-selector-no-bar = Gortozet e oa '|' met kavet eo bet '{ $snippet }'.
+css-attribute-selector-unexpected-token = Reveziadenn dic'hortoz en diuzer doareenn: '{ $snippet }'.
+css-attribute-selector-bad-value = Gortozet e oa un naoudi pe un hedad evit ar werzh e diuzer an doareenn met kavet eo bet '{ $snippet }'.
+css-pseudo-selector-bad-name = Gortozet e oa un naoudi evit ar brizhrummad pe vrizhelfenn met kavet eo bet '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Gortozet e oa dibenn an diuzer pe ur brizhrummad gwezh arveriad goude ar brizhelfenn met kavet eo bet '{ $snippet }'.
+css-pseudo-selector-unknown = Brizhrummad pe vrizhelfenn dianav '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Naoudi gortozet evit an arventenn brizhrummad met kavez eo bet '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Oberataer dic'hortoz e-barzh ar roll mediaoù.
+css-media-query-unexpected-token = Odeer dic'hortoz ‘{ $snippet }’ e-barzh ar roll mediaoù.
+css-media-query-expected-feature-name = Gortozet e oa anv keweriuster ur media met kavet eo bet '{ $snippet }'.
+css-media-query-min-max-without-value = Ret eo da geweriusterioù ar media gant min- pe max- kaout ur werzh.
+css-media-query-invalid-feature-value = Kavet ez eus bet ur werzh didalvoudek evit ar c'heweriuster media.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Re ledan eo skin ar riblenn evit ar stil ‘dashed’ (100000piksel eo ar vevenn). Deouezañ evel unvan .
+css-border-radius-too-large-dotted = Re ledan eo skin ar riblenn evit ar stil ‘dotted’ (100000piksel eo ar vevenn). Deouezañ evel unvan.
