@@ -29,6 +29,12 @@ layout-image-map-poly-odd-number-of-coords = "coords" ya kutlwano ya <area shape
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Phatlalatso e lahlilwe.
+css-declaration-skipped = Ho fetetswe phatlalatsong e latelang.
+css-declaration-expected = Ho ne ho lebeletswe phatlalatso empa ho fumanwe '{ $snippet }'.
+css-unknown-property = Semelo se sa tsejweng '{ $snippet }'.
+css-unknown-at-rule = Molawana-wa o sa tsehahatswang kapa phoso ho kenngweng ha molawana-wa '{ $snippet }'.
+css-namespace-unexpected-token = Tlotlo e sa lebellwang kahara @namespace: '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,6 +43,19 @@ layout-image-map-poly-odd-number-of-coords = "coords" ya kutlwano ya <area shape
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Sete ya molao ha e a natswa ka baka la sekgethi se sebe.
+css-selector-expected = Sekgethi se lebeletswe.
+css-selector-dangling-combinator = Sehokahanyi se leketlang.
+css-class-selector-not-identifier = Ho ne ho lebeletswe setsebahatsi sa mophato empa ho fumanwe '{ $snippet }'.
+css-type-selector-not-type = Ho ne ho lebeletswe lebitso la elemente kapa '*' empa ho fumanwe '{ $snippet }'.
+css-unknown-namespace-prefix = Sehlongwapele sa lebitsosebaka le sa tsejweng '{ $snippet }'.
+css-attribute-name-expected = Ho ne ho lebeletswe setsebahatsi kapa bakeng sa lebitso la popeho empa ho fumanwe '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Ho ne ho lebitso la popeho kapa lebitsosebaka empa ho fumanwe '{ $snippet }'.
+css-attribute-selector-no-bar = Ho ne ho lebeletswe '|' empa ho fumanwe '{ $snippet }'.
+css-attribute-selector-unexpected-token = Tlotlo e sa lebellwang sekgething sa popeho: '{ $snippet }'.
+css-attribute-selector-bad-value = Ho ne ho lebeletswe setsebahatsi kapa mola bakeng sa palo sekgething sa popeho empa ho fumanwe '{ $snippet }'.
+css-pseudo-selector-bad-name = Ho ne ho lebeletswe sekgethi sa sekatlelase kapa sekaelemente empa ho fumanwe '{ $snippet }'.
+css-pseudo-selector-unknown = Sekaelemente kapa sekatlelase se sa tsejweng '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
