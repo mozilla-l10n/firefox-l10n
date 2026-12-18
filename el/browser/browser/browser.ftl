@@ -1382,8 +1382,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Προβολή σελιδοδεικτών ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Ανανέωση τρέχουσας σελίδας ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Διακοπή φόρτωσης σελίδας ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Προβολή προόδου τρεχουσών λήψεων ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Προβολή παραθύρου σε πλήρη οθόνη ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Άνοιγμα νέου παραθύρου ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Άνοιγμα νέας καρτέλας ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Άνοιγμα νέας καρτέλας ({ $shortcut })
+    Πατήστε παρατεταμένα για άνοιγμα νέας θεματικής καρτέλας
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Επαναφορά επιπέδου ζουμ ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
