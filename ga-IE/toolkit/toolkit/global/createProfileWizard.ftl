@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Úsáid Fillteán Réamhshocraithe
     .accesskey = s
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Roghnaigh Fillteán Próifíle
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Cliceáil "Déanta" chun an phróifíl nua a chruthú.
+       *[other] Cliceáil Críochnaigh chun an phróifíl nua a chruthú.
+    }
+create-profile-name-empty = Ní cheadaítear ainm próifíle folamh.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Ní cheadaítear an carachtar “{ $character }” in ainmneacha na bpróifílí.  Cuir ainm difriúil air.
+create-profile-name-exists = Tá próifíl ann leis an ainm seo cheana. Roghnaigh ainm eile, le do thoil.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Theip ar Chruthú Próifíle
+create-profile-creation-failed-message = Níorbh fhéidir próifíl a chruthú. Is dócha nach bhfuil an fillteán atá roghnaithe inscríofa.
