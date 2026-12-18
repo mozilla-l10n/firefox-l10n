@@ -762,6 +762,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Kuva järjehoidjaid ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Laadi leht uuesti ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Peata selle lehe laadimine ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Kuva käimasolevate allalaadimiste edenemist ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Kuva akent täisekraanirežiimis ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Ava uus aken ({ $shortcut })
@@ -770,6 +772,8 @@ dynamic-shortcut-tooltip-new-tab = Ava uus kaart ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Ava uus kaart ({ $shortcut })
     Konteineris avamiseks hoia nuppu all
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Lähtesta suurendamine ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Lähtesta suurendamine ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Suurenda ({ $shortcut })
