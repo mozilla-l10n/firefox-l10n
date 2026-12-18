@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Kozesa foloda Esangibwamu
     .accesskey = K
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Londa Ebaasa ya Pulofailo
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Koona ku Maliriza okutondawo pulofailo empya.
+       *[other] Koona ku Maliriza okutondawo pulofailo empya.
+    }
+create-profile-name-empty = Erinya lya pulofailo elikalu ttelikirizidwa.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Enukuta "{ $character }" tekirizibwa mumanya ga pulofailo. Bambi londa erinya edala.
+create-profile-name-exists = Pulofailo erina elinya lino werii. Bambi londa erinnya edala.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Ebikikwatako bitondedwa tebisobose
+create-profile-creation-failed-message = Ebikukwatako tebisobose kutondwako. Oyiza kusanga akasanduku akalonddwa tebiwandikemu.
