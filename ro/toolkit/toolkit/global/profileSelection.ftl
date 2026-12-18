@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = Nu poți șterge un profil legat la alte profiluri
 profile-has-selectable-profiles-message = Pentru ștergerea profilului, deschide-l și selecționează „Gestionează profilurile” din secțiunea de profiluri din meniul { -brand-short-name }. După ștergerea oricăror profiluri suplimentare pe care le-ai creat aici, poți reveni la about:profiles și să ștergi acest profil.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Repornește { -brand-short-name }
+profile-selection-flush-failed-exit-button = Ieși
