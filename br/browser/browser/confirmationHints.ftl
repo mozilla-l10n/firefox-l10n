@@ -11,14 +11,17 @@ confirmation-hint-password-created = Ger-tremen enrollet
 confirmation-hint-password-updated = Ger-tremen hizivaet
 confirmation-hint-address-created = Chomlec'h enrollet
 confirmation-hint-address-updated = Chomlec'h hizivaet
+confirmation-hint-payment-method-saved = Doare paeañ enrollet
 confirmation-hint-credit-card-created = Kartenn enrollet
 confirmation-hint-credit-card-updated = Kartenn hizivaet
+confirmation-hint-passport-created = Paseporzh enrollet
 confirmation-hint-pin-tab = Spilhennet!
 confirmation-hint-pin-tab-description = Klikit dehou war an ivinell evit e zispilhennañ.
 confirmation-hint-send-to-device = Kaset!
 confirmation-hint-firefox-relay-mask-created = Alias nevez krouet!
 confirmation-hint-firefox-relay-mask-reused = Alias adimplijet!
 confirmation-hint-screenshot-copied = Tapadenn skramm eilet!
+confirmation-hint-tab-group-saved = Strollad ivinelloù enrollet
 # Variables:
 #   $tabCount (Number): The number of duplicate tabs closed, at least 1.
 confirmation-hint-duplicate-tabs-closed =

@@ -256,6 +256,9 @@ pdfjs-editor-stamp-add-image-button =
 pdfjs-editor-stamp-add-image-button-label = Ouzhpennañ ur skeudenn
 # This refers to the thickness of the line used for free highlighting (not bound to text)
 pdfjs-editor-free-highlight-thickness-input = Tevded
+pdfjs-editor-signature-add-signature-button =
+    .title = Ouzhpennañ ur sinadur nevez
+pdfjs-editor-signature-add-signature-button-label = Ouzhpennañ ur sinadur nevez
 
 ## Alt-text dialog
 
@@ -305,3 +308,14 @@ pdfjs-editor-add-signature-cancel-button = Nullañ
 ##  Edit a comment dialog
 
 pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
+
+## The view manager is a sidebar displaying different views:
+##  - thumbnails;
+##  - outline;
+##  - attachments;
+##  - layers.
+## The thumbnails view is used to edit the pdf: remove/insert pages, ...
+
+# Badge used to promote a new feature in the UI, keep it as short as possible.
+# It's spelled uppercase for English, but it can be translated as usual.
+pdfjs-new-badge-content = NEVEZ

@@ -24,3 +24,12 @@ autocomplete-import-logins-chromium-edge =
 autocomplete-import-learn-more = Gouzout hiroc’h
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Arvarus eo ar c'hennask. Gallout a ra an titouroù kennaskañ enanket amañ bezañ treuzvarc'het.
+
+## Device sign-in prompt shown before a password is removed from the autocomplete
+## dropdown. The -win and -macosx variants are selected at runtime; other platforms
+## do not support device sign-in and fall back to the Primary Password dialog.
+
+# The macOS strings are preceded by the operating system with "Firefox is trying to "
+# and includes subtitle of "Enter password for the user "xxx" to allow this." These
+# strings together will be presented by the operating system.
+autocomplete-remove-password-os-auth-dialog-message-macosx = dilemel ar ger-tremen enrollet

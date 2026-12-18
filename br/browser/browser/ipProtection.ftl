@@ -14,6 +14,9 @@ ipprotection-connection-status-generic-error-try-again = Klaskit en-dro diwezhat
 
 ## IP Protection dialogs
 
+ip-protection-edit-site-rule-dialog =
+    .buttonlabelaccept = Enrollañ
+    .buttonaccesskeyaccept = E
 ip-protection-delete-site-rule-cancel =
     .label = Nullañ
 

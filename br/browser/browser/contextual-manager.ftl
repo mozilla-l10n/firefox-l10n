@@ -133,6 +133,8 @@ contextual-manager-passwords-password-already-exists-error-button = Mont d’ar 
 contextual-manager-passwords-update-password-success-heading =
     .heading = Ger-tremen enrollet
 contextual-manager-passwords-update-password-success-button = Graet
+contextual-manager-passwords-update-username-success-heading-3 =
+    .heading = Anv implijer enrollet
 # Message to confirm successful removal of a password/passwords.
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-password-success-heading =
@@ -232,6 +234,12 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Ger-tremen ebet kavet
+
+## When the user has no saved passwords, we display the following messages to inform the user they can save
+## their passwords safely and securely in Firefox:
+
+# This string encourages the user to save their passwords in Firefox (the "safe spot").
+contextual-manager-passwords-no-passwords-header-2 = Gwarezit ho kerioù-tremen en ul lec’h sur
 
 ## When the user cancels a login that's currently being edited, we display a message to confirm whether
 ## or not the user wants to discard their current edits to the login.

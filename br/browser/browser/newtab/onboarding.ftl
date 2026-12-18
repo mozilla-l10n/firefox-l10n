@@ -287,3 +287,20 @@ multi-profile-callout-cta = Krouiñ ur profil
 ## Desktop to Mobile Adoption feature callout strings
 
 dismiss-button-label = Argas
+
+## These strings appear as a confirmation of which items will or won't be included as part of the selected backup method.
+
+fx-backup-confirmation-screen-all-data-item-text-2 = Enrollet war ho trevnad
+fx-backup-confirmation-screen-easy-setup-item-text-2 = Enrollet war ho trevnad
+
+## Restored from Backup spotlight
+
+restored-from-backup-success-with-checklist-primary-button = Enrollañ ha kenderc’hel
+
+## First Run Onboarding refresh strings
+
+onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
+
+## Theme Picker screen strings
+
+onboarding-theme-picker-button-label = Enrollañ ha kenderc’hel

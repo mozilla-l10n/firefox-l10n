@@ -40,6 +40,8 @@ smart-window-model-learn-link = Gouzout hiroc'h a-zivout ar patromoù
 
 smart-window-model-custom =
     .label = Personelaet: Implijit ho LLM deoc'h c'hwi
+smart-window-model-custom-save =
+    .label = Enrollañ
 ai-window-delete-all-memories-button =
     .label = Dilemel pep tra
 ai-window-delete-all-memories-title = Dilemel an holl eñvorioù?

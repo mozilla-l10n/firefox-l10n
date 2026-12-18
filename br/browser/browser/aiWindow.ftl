@@ -190,6 +190,8 @@ aiwindow-starter-dismiss =
 ## Single-page onboarding
 
 smartwindow-onboarding-model-label = Dibabit ho patrom IA
+smartwindow-onboarding-save =
+    .label = Enrollañ ha kenderc’hel
 
 ## Smart Form Fill
 ## Generates values for form fields from tabs and saved addresses.

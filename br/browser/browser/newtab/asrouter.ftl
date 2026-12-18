@@ -227,6 +227,13 @@ launch-on-login-infobar-final-message = <strong>Digeriñ { -brand-short-name } b
 launch-on-login-infobar-final-reject-button = Ket
     .accesskey = K
 
+## Launch on login spotlight
+##
+## Shown as a spotlight message when the user closes the browser, offering to set
+## { -brand-short-name } to launch when the computer starts up.
+
+launch-on-login-spotlight-primary-button = Enrollañ ha serriñ { -brand-short-name }
+
 ## Tail Fox Set Default Spotlight
 
 tail-fox-spotlight-primary-button = Digeriñ ma ereoù gant { -brand-short-name }
@@ -268,6 +275,16 @@ windows-10-eos-feature-toast-whats-new-button = Gwelout ar pezh a zo nevez
 
 nova-early-access-share-feedback-link = Reiñ hoc’h ali
     .accesskey = R
+
+## Firefox launch options spotlight
+##
+## Shown as a spotlight prompt on browser close or launch, offering
+## launch-on-login, taskbar pinning, and session restore.
+
+# Primary button on the browser-close prompt
+launch-options-spotlight-primary-button-close = Enrollañ ha serriñ { -brand-short-name }
+# Primary button on the browser-launch prompt
+launch-options-spotlight-primary-button-launch = Enrollañ ha kenderc’hel
 
 ## Lapsed-user Windows toast notification for the Nova Fall 2026 campaign
 ##

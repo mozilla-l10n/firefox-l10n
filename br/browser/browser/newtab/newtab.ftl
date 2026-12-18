@@ -484,6 +484,7 @@ newtab-sports-widget-match-aria-label-upcoming-cancelled =
 ## Strings for the Clock widget
 
 newtab-clock-widget-button-cancel = Nullañ
+newtab-clock-widget-button-save = Enrollañ
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = New York

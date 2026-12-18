@@ -26,16 +26,24 @@ autofill-options-link = Dibarzhioù leuniañ emgefreek ar furmskridoù
 
 ##
 
+credit-card-save-doorhanger-header = Enrollañ ar gartenn-mañ e surentez?
 credit-card-capture-save-button =
     .label = Enrollañ
     .accessKey = E
 credit-card-capture-cancel-button =
     .label = Diwezhatoc’h
     .accessKey = D
+credit-card-capture-save-new-button =
+    .label = Enrollañ evel ur gartenn nevez
+    .accessKey = C
 # Label for the button in the dropdown menu used to clear the populated form.
 autofill-clear-form-label = Skarzhañ ar furmskrid emleunius
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-addresses-label = Merañ ar chomlec’hioù
+
+## Used on the doorhanger when users submit a new card and security codes can be saved.
+
+credit-card-save-payment-method-doorhanger-header = Enrollañ an doare paeañ-mañ?
 
 ## These are brand names and should only be translated when a locale-specific name for that brand is in common use
 

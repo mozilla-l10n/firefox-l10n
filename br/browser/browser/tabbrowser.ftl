@@ -406,6 +406,9 @@ tab-group-context-open-saved-group-in-new-window =
 tab-note-editor-button-cancel =
     .label = Nullañ
     .accesskey = N
+tab-note-editor-button-save =
+    .label = Enrollañ
+    .accesskey = E
 tab-note-panel-add-note-new-badge =
     .label = Nevez
 

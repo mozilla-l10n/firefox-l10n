@@ -685,6 +685,10 @@ sync-engine-passwords =
     .label = Gerioù-tremen
     .tooltiptext = Gerioù tremen ho peus enrollet
     .accesskey = G
+sync-engine-payment-methods3 =
+    .label = Doareoù paeañ
+    .tooltiptext = Doareoù paeañ ho peus enrollet
+    .accesskey = D
 sync-engine-addresses =
     .label = Chomlec'hioù
     .tooltiptext = Chomlec'hioù post enrollet (burev hepken)
@@ -760,6 +764,9 @@ forms-fill-usernames-and-passwords =
 forms-saved-passwords =
     .label = Gerioù-tremen enrollet
     .accesskey = e
+forms-saved-passwords-2 =
+    .label = Merañ ar gerioù-tremen enrollet
+    .accesskey = d
 forms-primary-pw-use =
     .label = Ober gant ur ger-tremen pennañ
     .accesskey = O
@@ -800,10 +807,33 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 autofill-payment-methods-add-button = Ouzhpennañ un doare paeañ nevez
 payments-delete-payment-prompt-cancel-button = Nullañ
+autofill-addresses-checkbox-message =
+    .label = Enrollañ ha leuniañ ar chomlec’hioù en un doare emgefreek
+    .accesskey = E
 addresses-delete-address-prompt-cancel-button = Nullañ
 autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
 passports-delete-passport-prompt-cancel-button = Nullañ
 autofill-passports-add-button = Ouzhpennañ ur paseporzh nevez
+# Used in place of payment-moz-box-item when a security code is saved alongside
+# the card. Only the presence of a saved security code is ever shown, never the
+# code itself.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-with-security-code-3 =
+    .description = { $expDate } | { $securityCode } enrollet
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item-with-security-code-3 for a card that has
+# a saved security code but no expiry date to show alongside it.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-security-code-only-3 =
+    .description = { $securityCode } enrollet
+    .label = { $cardNumber }
 
 ## Privacy Section - History
 

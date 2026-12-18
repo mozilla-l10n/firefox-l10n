@@ -29,6 +29,17 @@ neterror-try-again-button-2 = Klask en-dro
 neterror-add-exception-button = Bepred kenderc’hel evit al lec’hienn-mañ
 neterror-view-certificate-link = Gwelout an testeni
 
+## Search call-to-action shown on the online dnsNotFound error page when
+## browser.netError.searchCTA.enabled is true. Offers a one-click web search
+## derived from the address that failed to resolve.
+
+# .tooltiptext doubles as the button's accessible description, so it explains
+# that results open in a new tab.
+neterror-search-cta-search-button =
+    .label = Klask
+    .tooltiptext = Digeriñ a ra disoc’hoù ar c’hlask en un ivinell nevez
+    .accesskey = C
+
 ##
 
 neterror-pref-reset = Gallout a ra hoc'h arventennoù rouedad bezañ kaoz eus kement-se. Fellout a ra deoc'h assav an arventennoù dre ziouer?

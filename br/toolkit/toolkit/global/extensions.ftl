@@ -12,6 +12,11 @@
 
 webext-perms-sideload-header = { $extension } ouzhpennet
 
+## Headers used in the webextension permissions dialog, inside the content.
+
+webext-perms-header-update-required-perms = Aotreoù rekis nevez:
+webext-perms-header-optional-required-perms = Aotreoù nevez:
+
 ##
 
 webext-perms-add =

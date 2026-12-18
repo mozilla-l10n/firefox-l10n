@@ -30,6 +30,11 @@ about-logging-preset-custom-label = Personelaet
 # Error handling
 about-logging-error = Fazi:
 
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+
+about-logging-save-button = Enrollañ
+
 ## Uploaded Profiles section
 
 about-logging-share-uploaded-profile = Rannañ

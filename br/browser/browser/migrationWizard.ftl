@@ -186,6 +186,8 @@ migration-wizard-progress-icon-in-progress =
 migration-wizard-progress-icon-completed =
     .aria-label = Echuet
 migration-safari-password-import-header = Enporzhiañ gerioù-tremen Safari
+migration-safari-password-import-post-sequoia-step3 = Enrollañ ar restr
+migration-safari-password-import-post-sequoia-step4 = Diuzit ar restr ho peus enrollet
 migration-safari-password-import-steps-header = Evit enporzhiañ gerioù-tremen Safari:
 migration-safari-password-import-step1 = E Safari, digorit al lañser "Safari" ha kit er Gwellvezioù (Réglages) > Gerioù-tremen (Mots de passe)
 migration-safari-password-import-step2 = Klikit war an afell <img data-l10n-name="safari-icon-3dots"/> ha dibabit "Ezporzhiañ an holl c’herioù-tremen" (Exporter tous les mots de passe)
