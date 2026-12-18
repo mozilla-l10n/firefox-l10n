@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Ni al
 layout-compositor-animation-warning-opacity-frame-inactive = Nid oes modd rhedeg animeiddiadau yn y cyfansoddwr gan nad oedd y ffrâm wedi ei nodi'n fyw ar gyfer animeiddio 'opacity'
 layout-compositor-animation-warning-has-rendering-observer = Nid oes modd rhedeg animeiddio ar y cyfosodwr gan fod gan yr elfen wylwyr rendro (-moz-element neu glipio/masgio SVG)
 layout-compositor-animation-warning-has-current-color = Nid oes modd rhedeg animeiddiadau o ‘background-color’ ar y cyfansoddwr gyda keyframe ‘current-colour’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Does dim modd rhedeg animeiddiadau o angor potensial a'u hynafiaid ar y cyfansoddwr
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
