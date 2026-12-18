@@ -153,4 +153,3 @@ html-parser-error-end-tag-did-not-match-current-open-element = Il tag di chiusur
 html-parser-error-end-tag-violates-nesting-rules = Il tag di chiusura “{ $name }” viola le regole di annidamento.
 html-parser-error-end-with-unclosed-elements = Rilevato un tag di chiusura per “{ $name }”, ma sono presenti elementi non chiusi.
 html-parser-error-list-unclosed-start-tags = Uno o più elementi non chiusi.
-

@@ -85,4 +85,3 @@ site-permissions-name-serial = Accedere alle porte seriali
 site-permissions-name-open-protocol-handler = Avviare applicazioni
 # Whether the site may ask to open app links for you, like email (mailto:) links.
 site-permissions-name-register-protocol-handler = Chiedi se aprire i link alle app
-

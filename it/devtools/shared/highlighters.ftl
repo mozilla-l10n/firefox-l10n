@@ -97,4 +97,3 @@ accessibility-infobar-keyboard-issue-action = Dovrebbe essere possibile attivare
 accessibility-infobar-keyboard-issue-focusable = Gli elementi interattivi devono poter essere attivati (“focusable”).
 accessibility-infobar-keyboard-issue-focus-visible = Gli elementi che possono essere attivati (“focusable”) potrebbero non avere uno stile associato per il focus.
 accessibility-infobar-keyboard-issue-mouse-only = Gli elementi selezionabili (“clickable”) devono poter essere attivati (“focusable”) e avere una semantica interattiva.
-

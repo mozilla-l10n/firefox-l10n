@@ -92,4 +92,3 @@ source-search-key = CmdOrCtrl+F
 # Accessible label of the bar separating the two panels of a split view. It can
 # be moved with the arrow keys to give more room to either panel.
 splitter-label = Ridimensiona pannelli
-

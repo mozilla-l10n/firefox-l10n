@@ -47,4 +47,3 @@ colorpicker-tooltip-contrast-learn-more = Ulteriori informazioni
 colorpicker-tooltip-contrast-aa = Rispetta gli standard WCAG AA per l’accessibilità del testo. Calcolato in relazione allo sfondo: { $backgroundColor }
 colorpicker-tooltip-contrast-aaa = Rispetta gli standard WCAG AAA per l’accessibilità del testo. Calcolato in relazione allo sfondo: { $backgroundColor }
 colorpicker-tooltip-contrast-fail = Non rispetta gli standard WCAG per l’accessibilità del testo. Calcolato in relazione allo sfondo: { $backgroundColor }
-

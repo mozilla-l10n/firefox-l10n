@@ -158,4 +158,3 @@ csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorata direttiv
 # Variables:
 #   $policy (String) - The ignored policy.
 csp-report-only-meta-ignored = Content-Security-Policy: Il criterio sulla sicurezza dei contenuti Report-Only “{ $policy }” è stato trasmesso tramite un elemento <meta> e questo non è consentito. Il criterio è stato ignorato.
-
