@@ -1467,6 +1467,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Znovu načte aktuální stránku ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Zastaví načítání stránky ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Zobrazí průběh stahování ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Zobrazí okno v režimu celé obrazovky ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Otevře nové okno ({ $shortcut })
@@ -1475,6 +1477,8 @@ dynamic-shortcut-tooltip-new-tab = Otevře nový panel ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Otevře nový panel ({ $shortcut })
     Podržením stisknutého tlačítka otevře nový kontejnerový panel
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Obnoví velikost stránky ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Obnoví velikost stránky ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zvětší velikost stránky ({ $shortcut })
