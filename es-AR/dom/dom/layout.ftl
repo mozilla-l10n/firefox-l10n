@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = Las animaciones de "colo
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declaración ignorada.
+css-declaration-skipped = Salteando a la próxima declaración.
+css-declaration-expected = Se esperaba declaración pero se encontró '{ $snippet }'.
+css-unknown-property = Propiedad desconocida '{ $snippet }'.
+css-value-parsing-error = Error al leer el valor de '{ $snippet }'.
+css-important-declaration-error = La propiedad no puede declararse como !important en este contexto.
+css-unknown-at-rule = Regla at no reconocida o error al leer regla at '{ $snippet }'.
+css-namespace-unexpected-token = Símbolo no esperado dentro de @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Se esperaba identificador para nombre de regla @keyframes.
+css-import-rule-disallowed = Las reglas de @import todavía no son válidas en las hojas de estilo construidas.
+css-unknown-font-face-descriptor = Descriptor desconocido '{ $snippet }' en regla @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Falta el descriptor de sintaxis @property.
+css-property-syntax-empty = El descriptor de sintaxis @property está vacío.
+css-property-syntax-expected-pipe = El descriptor de sintaxis @property '{ $snippet }' contiene componentes sin una conexión entre ellos.
+css-property-syntax-invalid-name-start = El descriptor de sintaxis @property '{ $snippet }' contiene un nombre de componente que comienza con un carácter inválido.
+css-property-syntax-invalid-name = El descriptor de sintaxis @property '{ $snippet }' contiene un nombre de componente que comienza con un carácter inválido.
+css-property-syntax-unclosed-data-type-name = El descriptor de sintaxis @property '{ $snippet }' contiene un nombre de tipo de datos desconocido.
+css-property-syntax-unexpected-eof = El descriptor de sintaxis de @property '{ $snippet }' está incompleto.
+css-property-syntax-unknown-data-type-name = El descriptor de sintaxis @property '{ $snippet }' contiene un nombre de tipo de datos desconocido.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Falta el descriptor @property inherits.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = El descriptor @property inherits ‘{ $snippet }’ no coincide con la sintaxis especificada.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Grupo de reglas ignorado por un mal selector.
+css-selector-expected = Se esperaba selector.
+css-selector-dangling-combinator = Dangling combinator.
+css-class-selector-not-identifier = Se esperaba identificador para selector de clase pero se encontró '{ $snippet }'.
+css-type-selector-not-type = Se esperaba nombre de elemento o '*' pero se encontró '{ $snippet }'.
+css-unknown-namespace-prefix = Prefijo de namespace desconocido '{ $snippet }'.
+css-attribute-name-expected = Se esperaba identificador para nombre de atributo pero se encontró '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Se esperaba nombre de atributo o namespace pero se encontró '{ $snippet }'.
+css-attribute-selector-no-bar = Se esperaba '|' pero se encontró '{ $snippet }'.
+css-attribute-selector-unexpected-token = Token no esperado en selector de atributo: '{ $snippet }'.
+css-attribute-selector-bad-value = Se esperaba identificador o cadena para valor en selector de atributo pero se encontró '{ $snippet }'.
+css-pseudo-selector-bad-name = Se esperaba identifier for pseudo-class or pseudo-element pero se encontró '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Se esperaba el fin de un selector una pseudo-class de acción del usuario después de pseudo-element pero se encontró '{ $snippet }'.
+css-pseudo-selector-unknown = Pseudo-clase o pseudo-elemento desconocido '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Se esperaba identificador para parámetro de seudo-clase pero se encontró '{ $snippet }'.
+css-never-matching-host-selector = El selector :host en ‘{ $snippet }’ no carece de funciones y nunca coincidirá. ¿Quizás pensaba usar :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operador inesperado en la lista de medios.
+css-media-query-unexpected-token = Símbolo inesperado ‘{ $snippet }’ en la lista de medios.
+css-media-query-expected-feature-name = Expected media feature name but found '{ $snippet }'.
+css-media-query-min-max-without-value = Características de medios con min- o max- deben tener un valor.
+css-media-query-invalid-feature-value = Se encontró un valor no válido para característica de medios.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = El radio de borde es demasiado grande para el estilo ‘dashed’ (el límite es 100000 px). Dibujando como sólido.
+css-border-radius-too-large-dotted = El radio de borde es demasiado grande para el estilo ‘dotted’ (el límite es 100000 px). Dibujando como sólido.
