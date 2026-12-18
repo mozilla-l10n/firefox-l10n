@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = कंपोसि�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = जाहीरनामा वगळला.
+css-declaration-skipped = पुढील जाहीरनाम्यावर जा.
+css-declaration-expected = जाहीरनामा अपेक्षित परंतु '{ $snippet }' आढळले.
+css-unknown-property = अपरिचीत गुणधर्म '{ $snippet }'.
+css-value-parsing-error = '{ $snippet }' करीता मुल्य वाचतेवेळी त्रुटी आढळली.
+css-unknown-at-rule = विनापंजीकृत at-rule किंवा at-rule '{ $snippet }' वाचतेवेळी चूक.
+css-namespace-unexpected-token = @namespace: अंतर्गत अनपेक्षित टोकन '{ $snippet }'.
+css-keyframes-bad-name = @keyframes नियमाचे अपेक्षीत आइडेंटिफायर.
+css-unknown-font-face-descriptor = @font-face नियम अंतर्गत अपरिचीत वरणकर्ता '{ $snippet }' आढळले.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,30 @@ layout-compositor-animation-warning-has-rendering-observer = कंपोसि�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = चूकीच्या निवडकामुळे नियमावलीला दुर्लक्ष केले गेले.
+css-selector-expected = निवडक अपेक्षित.
+css-selector-dangling-combinator = डॅंगलिंग कॉम्बिनेटर.
+css-class-selector-not-identifier = वर्ग निवडकाकर्ता ओळखकार अपेक्षित परंतु '{ $snippet }' आढळले.
+css-type-selector-not-type = घटकाचे नाव किंवा '*' अपेक्षित परंतु '{ $snippet }' आढळले.
+css-unknown-namespace-prefix = अपरिचीत नामक्षेत्र पूर्वपद '{ $snippet }'.
+css-attribute-name-expected = ओळखकार कर्ता गुणधर्माचे नाव अपेक्षित परंतु '{ $snippet }' आढळले.
+css-attribute-name-or-namespace-expected = गुणधर्माचे नाव किंवा नामक्षेत्र अपेक्षित परंतु '{ $snippet }' आढळले.
+css-attribute-selector-no-bar = '|' अपेक्षित परंतु '{ $snippet }' आढळले.
+css-attribute-selector-unexpected-token = गुणधर्म निवडक: च्या अंतर्गत अनपेक्षित टोकन '{ $snippet }'.
+css-attribute-selector-bad-value = गुणधर्म निवडकाअंतर्गत संख्येकर्ता ओळखकार किंवा अक्षरमाला अपेक्षित परंतु '{ $snippet }' आढळले.
+css-pseudo-selector-bad-name = स्युडो-वर्ग किंवा स्युडो-घटकाकर्ता ओळखकार अपेक्षित परंतु '{ $snippet } आढळले' .
+css-pseudo-selector-end-or-user-action = सिलेक्टरची समाप्ति किंवा स्युडो-एलिमेंटनंतर युजर ॲक्शन स्युडो-क्लास अपेक्षित परंतु '{ $snippet }' आढळली.
+css-pseudo-selector-unknown = अपरिचीत स्युडो-वर्ग किंवा स्युडो-घटक '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = pseudo-class बाब करीता ओळखकर्ता अपेक्षीत परंतु '{ $snippet }' आढळले.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = मिडीया गुणविशेष नाव अपेक्षीत परंतु '{ $snippet }' आढळले.
+css-media-query-min-max-without-value = min- किंवा max- नुरूप मिडीया गुणविशेषला मुल्य असणे आवश्यक आहे.
+css-media-query-invalid-feature-value = मिडीया गुणविशेष करीता अवैध मुल्य आढळले.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = सीमा त्रिज्या ‘dashed’ साठी फार मोठी आहे(100000px पर्यंत मर्यादा आहे). सॉलिड म्हणून रेंडरिंग.
+css-border-radius-too-large-dotted = सीमा त्रिज्या ‘dotted’ साठी फार मोठी आहे(100000px पर्यंत मर्यादा आहे). सॉलिड म्हणून रेंडरिंग.
