@@ -60,6 +60,10 @@ layout-compositor-animation-warning-has-current-color = この ‘current-color�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = このスタイル宣言は無視されました。
+css-declaration-skipped = これを無視して次のスタイル宣言を処理します。
+css-unknown-property = 不明なプロパティ ‘{ $snippet }’ が使用されています。
+css-important-declaration-error = このコンテキストではプロパティに !important を宣言できません。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -68,6 +72,7 @@ layout-compositor-animation-warning-has-current-color = この ‘current-color�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-never-matching-host-selector = ‘{ $snippet }’ の :host セレクターは Shadow ルートを対象とするため一致しません。これは :host() の使用を意図していますか？
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
@@ -75,3 +80,5 @@ layout-compositor-animation-warning-has-current-color = この ‘current-color�
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ‘dashed’ スタイルの border radius が大きすぎます (最大 100000px まで)。実線で描画します。
+css-border-radius-too-large-dotted = ‘dotted’ スタイルの border radius が大きすぎます (最大 100000px まで)。実線で描画します。
