@@ -1386,6 +1386,11 @@ dynamic-shortcut-tooltip-reload = Ανανέωση τρέχουσας σελίδ
 dynamic-shortcut-tooltip-stop = Διακοπή φόρτωσης σελίδας ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Επαναφορά επιπέδου ζουμ ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Επαναφορά επιπέδου ζουμ ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Μεγέθυνση ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Σμίκρυνση ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Εναλλαγή προβολής ανάγνωσης ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
