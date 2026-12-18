@@ -1026,6 +1026,7 @@ toolbar-button-zoom-in-without-shortcut =
 
 dynamic-shortcut-tooltip-reload = Recargar a páxina actual ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Deter a carga desta páxina ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Amosar a xanela en pantalla completa ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Restabelecer a ampliación ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Reducir ({ $shortcut })
