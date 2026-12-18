@@ -60,10 +60,26 @@ layout-compositor-animation-warning-has-current-color = Τα εφέ κίνηση
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Η δήλωση ακυρώθηκε.
+css-declaration-skipped = Έγινε μετάβαση στην επόμενη δήλωση.
+css-unknown-property = Άγνωστη ιδιότητα «{ $snippet }».
+css-value-parsing-error = Σφάλμα στην ανάλυση της αξίας για ‘{ $snippet }’.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Απουσιάζει η παράμετρος περιγραφής σύνταξης @property.
+css-property-syntax-empty = Η παράμετρος περιγραφής σύνταξης @property είναι κενή.
+css-property-syntax-expected-pipe = Η παράμετρος περιγραφής σύνταξης @property «{ $snippet }» περιέχει στοιχεία χωρίς σύνδεση μεταξύ τους.
+css-property-syntax-invalid-name-start = Η παράμετρος περιγραφής σύνταξης @property «{ $snippet }» περιέχει ένα όνομα στοιχείου που ξεκινά με μη έγκυρο χαρακτήρα.
+css-property-syntax-invalid-name = Η παράμετρος περιγραφής σύνταξης @property «{ $snippet }» περιέχει ένα όνομα στοιχείου με μη έγκυρο χαρακτήρα.
+css-property-syntax-unclosed-data-type-name = Η παράμετρος περιγραφής σύνταξης @property «{ $snippet }» περιέχει ένα όνομα τύπου δεδομένων που δεν έχει κλείσει.
+css-property-syntax-unexpected-eof = Η παράμετρος περιγραφής σύνταξης @property «{ $snippet }» δεν είναι πλήρης.
+css-property-syntax-unknown-data-type-name = Η παράμετρος περιγραφής σύνταξης @property «{ $snippet }» περιέχει ένα άγνωστο όνομα τύπου δεδομένων.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Απουσιάζει η παράμετρος περιγραφής @property inherits.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Η παράμετρος περιγραφής @property inherits «{ $snippet }» δεν ταιριάζει με την καθορισμένη σύνταξη.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
