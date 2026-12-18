@@ -29,6 +29,8 @@ autocomplete-insecure-login-warning = Diese Verbindung ist nicht verschlüsselt.
 
 # Fills a newly generated password into the password field.
 autocomplete-use-generated-password = Sicher erzeugtes Passwort verwenden
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } wird dieses Passwort für diese Website speichern.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Von dieser Website
 
