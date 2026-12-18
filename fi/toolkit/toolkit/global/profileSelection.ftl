@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = K
 profile-has-selectable-profiles-title = Profiilia, joka on linkitetty muihin profiileihin, ei voi poistaa
 profile-has-selectable-profiles-message = Voit poistaa tämän profiilin avaamalla sen ja valitsemalla { -brand-short-name }-valikon Profiilit-osiosta ”Hallitse profiileja”. Kun olet poistanut kaikki luomasi lisäprofiilit, voit palata about:profiles-sivulle ja poistaa tämän profiilin.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Käynnistä { -brand-short-name } uudestaan
+profile-selection-flush-failed-exit-button = Sulje
