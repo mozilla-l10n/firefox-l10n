@@ -62,19 +62,62 @@ layout-compositor-animation-warning-has-current-color = Impussibil eseguî sul p
 
 css-declaration-dropped = Declarazion lassade di bande.
 css-declaration-skipped = Saltât ae declarazion sucessive.
+css-declaration-expected = Si spietave une declarazion ma si à cjatât '{ $snippet }'.
 css-unknown-property = Proprietât no cognossude '{ $snippet }'.
+css-value-parsing-error = Erôr tal interpretâ il valôr par '{ $snippet }'.
+css-important-declaration-error = Impussibil declarâ la proprietât come !important in chest contest.
+css-unknown-at-rule = at-rule no ricognossût o erôr tal analizâ at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Gjeton inspietât intal @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Si spietave l'identificadôr pal non de regule @keyframes.
+css-import-rule-disallowed = Lis regulis @import no son ancjemò validis intai sfueis di stîl costruîts.
+css-unknown-font-face-descriptor = Descritôr '{ $snippet }' no cognossût te regule @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Al mancje il descritôr di sintassi @property.
+css-property-syntax-empty = Il descritôr di sintassi @property al è vueit.
+css-property-syntax-expected-pipe = Il descritôr di sintassi “{ $snippet }” al conten components cence un operadôr di concatenazion (vâl a dî la pipe |) tra di lôr.
+css-property-syntax-invalid-name-start = Il descritôr di sintassi “{ $snippet }” al conten un non di component che al scomence cuntun caratar che nol è valit.
+css-property-syntax-invalid-name = Il descritôr di sintassi “{ $snippet }” al conten un non di component che al à un caratar no valit.
+css-property-syntax-unclosed-data-type-name = Il descritôr di sintassi “{ $snippet }” al conten un non di gjenar di dâts cence sieradure.
+css-property-syntax-unexpected-eof = Il descritôr di sintassi “{ $snippet }” nol è complet.
+css-property-syntax-unknown-data-type-name = Il descritôr di sintassi “{ $snippet }” al inclût un non di gjenar di dâts no cognossût.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Al mancje il descritôr @property inherits.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Il descritôr @property inherits “{ $snippet }” nol corispuint ae sintassi specificade.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Complès di regulis ignorât par vie di un seletôr sbaliât.
+css-selector-expected = Si spietave un seletôr.
+css-selector-dangling-combinator = Cumbinadôr pindulant.
+css-class-selector-not-identifier = Si spietave un identificadôr pal seletôr di classe ma si à cjatât '{ $snippet }'.
+css-type-selector-not-type = Si spietave un non di element o '*' ma si à cjatât '{ $snippet }'.
+css-unknown-namespace-prefix = Prefìs namespace no cognossût '{ $snippet }'.
+css-attribute-name-expected = Si spietave un identificadôr pal non dal atribût ma si à cjatât '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Si spietave un non di atribût o un namespace ma si à cjatât '{ $snippet }'.
+css-attribute-selector-no-bar = Si spietave '|' ma si à cjatât '{ $snippet }'.
+css-attribute-selector-unexpected-token = Gjeton inspietât tal seletôr di atribût: '{ $snippet }'.
+css-attribute-selector-bad-value = Si spietave un identificadôr o une stringhe pal valôr dal seletôr di atribût, ma si à cjatât '{ $snippet }'.
+css-pseudo-selector-bad-name = Si spietave un identificadôr pe pseudo-classe o pal pseudo-element ma si à cjatât '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Si spietave la fin dal seletôr o une pseudo-classe di azion utent dopo dal pseudo-element, ma si à cjatât ‘{ $snippet }’.
+css-pseudo-selector-unknown = Pseudo-classe o pseudo-element '{ $snippet }' no cognossût.
+css-pseudo-class-argument-not-identifier = Si spietave un identificatôr pal parametri de pseudo-classe ma si à cjatât '{ $snippet }'.
+css-never-matching-host-selector = Il seletôr :host in ‘{ $snippet }’ nol è cence carateristichis e nol corispuindarà mai. Intindistu forsit doprâ :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operadôr inspietât te liste dai media.
+css-media-query-unexpected-token = Gjeton ‘{ $snippet }’ inspietât te liste dai media.
+css-media-query-expected-feature-name = Si spietave un non di carateristiche media ma si à cjatât '{ $snippet }'.
+css-media-query-min-max-without-value = Lis carateristichis media cun min- o max- a scugnin vê un valôr.
+css-media-query-invalid-feature-value = Cjatât valôr no valit pe carateristiche media.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Il rai dal ôr al supere la dimension massime ametude (100000px) pal stîl ‘dashed’. L'ôr al vignarà visualizât come une linie continue.
+css-border-radius-too-large-dotted = Il rai dal ôr al supere la dimension massime ametude (100000px) pal stîl ‘dotted’. L'ôr al vignarà visualizât come une linie continue.
