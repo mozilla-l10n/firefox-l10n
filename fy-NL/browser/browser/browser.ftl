@@ -1384,6 +1384,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Jo blêdwizers toane ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Aktuele side fernije ({ $shortcut })
+dynamic-shortcut-tooltip-stop = It laden fan dizze side stopje ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = De foartgong fan aktive downloads werjaan ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = It finster yn folslein skerm werjaan ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = In nij finster iepenje ({ $shortcut })
@@ -1392,6 +1394,8 @@ dynamic-shortcut-tooltip-new-tab = Nij ljepblêd iepenje ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Iepenje in nij ljepblêd ({ $shortcut })
     Hâld yndrukt om in nij kontenerljepblêd te iepenjen
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Zoomnivo weromsette ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Zoomnivo weromsette ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Ynzoome ({ $shortcut })
