@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Attributten "coords"  til mærket <area shape="rect"> har ikke formatet "left,top,right,bottom".
+layout-image-map-circle-wrong-number-of-coords = Attributten "coords" til <area shape="circle"> mærket er ikke i "center-x,center-y,radius" format.
+layout-image-map-circle-negative-radius = Attributten "coords" til <area shape="circle"> mærket har en negativ radius.
+layout-image-map-poly-wrong-number-of-coords = Attributten "coords" til <area shape="poly"> mærket er ikke i "x1,y1,x2,y2 …" format.
+layout-image-map-poly-odd-number-of-coords = Attributten "coords" til <area shape="poly"> mærket mangler det sidste "y" koordinat (det korrekte format er "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Dette websted bruger tilsyneladende en scroll-afhængig positionseffekt. Dette virker muligvis ikke godt sammen med asynkron panorering. Læs artiklen { $url } for flere detaljer, og deltag i debatten om relaterede værktøjer og funktioner!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
