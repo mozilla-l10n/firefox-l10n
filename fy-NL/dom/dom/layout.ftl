@@ -61,18 +61,55 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animaasjes fan
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaraasje negearre.
+css-declaration-skipped = Nei folgjende deklaraasje ljeppe.
+css-declaration-expected = ‘{ $snippet }’ fûn wêr deklaraasje ferwachte.
+css-unknown-property = Unbekende eigenskip ’{ $snippet }’.
+css-value-parsing-error = Flater by it parsen fan wearde foar ‘{ $snippet }’.
+css-unknown-at-rule = Net-bekende at-rige of flater by parsen at-rige ‘{ $snippet }’.
+css-namespace-unexpected-token = Unferwacht teken yn @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = identifikator foar namme fan @keyframes-rige ferwacht.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property syntaksisbeskriuwing ûntbrekt.
+css-property-syntax-empty = @property syntaksisbeskriuwing is leech.
+css-property-syntax-expected-pipe = @property syntaksisbeskriuwing ‘{ $snippet }’ befettet komponinten sûnder in slûs dertusken.
+css-property-syntax-invalid-name-start = @property syntaksisbeskriuwing ‘{ $snippet }’ befettet in komponintnamme dy’t begjint mei in ûnjildich teken.
+css-property-syntax-invalid-name = @property syntaksisbeskriuwing ‘{ $snippet }’ befettet in komponintnamme mei in ûnjildich teken.
+css-property-syntax-unclosed-data-type-name = @property syntaksisbeskriuwing ‘{ $snippet }’ befettet in net-sletten gegevenstypenamme.
+css-property-syntax-unexpected-eof = @property syntaksisbeskriuwing ‘{ $snippet }’ is ûnfolslein.
+css-property-syntax-unknown-data-type-name = @property syntaksisbeskriuwing ‘{ $snippet }’ befettet in ûnbekende gegevenstypenamme.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property inheritsbeskriuwing ûntbrekt.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property inheritsbeskriuwing ‘{ $snippet }’ komt net oerien mei opjûne syntaksis.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Rigeset negearre fanwegen net korrekte selektor.
+css-selector-expected = Selektor ferwachte.
+css-selector-dangling-combinator = Oerbliuwende kombinator.
+css-class-selector-not-identifier = ‘{ $snippet }’ fûn wêr identifikator foar klasseselektor ferwachte.
+css-type-selector-not-type = ‘{ $snippet }’ fûn wêr elemintnamme of ‘*’ ferwachte.
+css-unknown-namespace-prefix = Unbekende namespace-prefix ‘{ $snippet }’.
+css-attribute-name-expected = ‘{ $snippet }’ fûn wêr identifikator foar attribuutnamme ferwachte.
+css-attribute-name-or-namespace-expected = ‘{ $snippet }’ fûn wêr attribuutnamme of namespace ferwachte.
+css-attribute-selector-no-bar = ‘{ $snippet }’ fûn wêr ‘|’ ferwachte.
+css-attribute-selector-unexpected-token = Unferwacht teken yn attribuutselector: ‘{ $snippet }’.
+css-attribute-selector-bad-value = ‘{ $snippet }’ fûn foar wearde yn attribuutselektor wêr identifikator of string ferwachte.
+css-pseudo-selector-bad-name = ‘{ $snippet }’ fûn wêr identifikator foar pseudo-klasse of pseudo-elemint ferwachte.
+css-pseudo-selector-end-or-user-action = ‘{ $snippet }’ fûn wêr ein fan selector of in brûkeraksje pseudo-klasse nei pseudo-elemint ferwachte.
+css-pseudo-selector-unknown = Unbekende pseudo-klasse of pseudo-elemint ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = ‘{ $snippet }’ fûn wer ydentifikator foar parameter foar pseudo-klasse ferwacht.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Unfewachte operator yn medialist.
+css-media-query-unexpected-token = Unfewachte token ‘{ $snippet }’ yn medialist.
 
 ## CSS rendering warnings, reported in the web console.
 
