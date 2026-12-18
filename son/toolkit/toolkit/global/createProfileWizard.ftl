@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Tilasu foolo goyandi
     .accesskey = T
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Alhaali foolo suuba
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Tee ka ben naagu k'alhaali taagaa woo tee.
+       *[other] Ben naagu k'alhaali taaga tee.
+    }
+create-profile-name-empty = Alhaali maa koonu ši duu fondo.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" harfu ši duu fondo alhaali maawey ra. Taare wa maa waanante suuba.
+create-profile-name-exists = Alhaali ga bara nda maawoo woo. Taare wa maa foo dam.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Alhaali teeyan kayri
+create-profile-creation-failed-message = Alhaali ši hin ka tee. A ga hin ka tee foolo suubantaa ši hin ka hantumandi.
