@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Uporabi privzeto mapo
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Izberite mapo profila
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Kliknite gumb Končaj za ustvaritev tega profila.
+       *[other] Kliknite gumb Končaj za ustvaritev tega profila.
+    }
+create-profile-name-empty = Prazno ime profila ni dovoljeno.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Znak "{ $character }" ni dovoljen v imenih profilov. Prosim, izberite drugo ime.
+create-profile-name-exists = Profil s tem imenom že obstaja. Prosim, izberite drugo ime.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Ustvarjevanje profila neuspešno
+create-profile-creation-failed-message = Profila ni bilo mogoče ustvariti. Najbrž ni mogoče pisanje v izbrano mapo.
