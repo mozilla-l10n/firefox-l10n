@@ -1390,7 +1390,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Parādīt visas grāmatzīmes ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Parādīt lejupielāžu progresu ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Parādīt logu pa visu ekrānu ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Atvērt jaunu logu ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Atvērt jaunu cilni ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Atiestatīt tālummaiņas līmeni ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Pietuvināt ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Attālināt ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Pārslēgt lasītāja skatu ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
