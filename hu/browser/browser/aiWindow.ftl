@@ -706,6 +706,21 @@ smartwindow-tasks-form-error-condition-required = Adja meg a figyelendő tartalm
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Adjon meg egy érvényes webcímet.
+smartwindow-tasks-form-error-duplicate-url = Ez a webcím már hozzá lett adva.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Adjon hozzá legalább egy figyelendő oldalt.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Legfeljebb { $maxUrls } oldalt figyelhet. Törölje, ha egy másikat szeretne hozzáadni.
+       *[other] Legfeljebb { $maxUrls } oldalt figyelhet. Töröljön egyet, hogy hozzáadhasson egy másikat.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Elérte az aktív feladatok korlátját. Szüneteltesse vagy törölje az egyiket egy másik hozzáadásához vagy folytatásához.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Nem sikerült javaslatot írni. Próbálja újra.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -773,6 +788,10 @@ smartwindow-tasks-chat-default-name = Oldalfigyelés
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = A(z) { $monitorName } ellenőrzését naponta { DATETIME($time, hour: "numeric", minute: "2-digit") }-kor fogom végezni. Értesíteni fogom, ha a feladatának megfelelő tartalmat találok. Bármikor megtekintheti vagy szerkesztheti a feladatot az <a data-l10n-name="tasks">about:smartwindowtasks</a> oldalon.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Megszakítva. Segíthetek még valamiben?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Ellenőrizve, nem teljesítette a feladatot. Ellenőrizze újra később.
 
 ## Alert deletion confirmation
 
@@ -804,6 +823,7 @@ smartwindow-tasks-history-error-network = Az { -smart-window-brand-name(case: "l
 smartwindow-tasks-history-error-timeout = Az oldal nem válaszolt időben. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-budget = Az { -smart-window-brand-name(case: "lower") } elérte a heti ellenőrzési keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-rate-limit = Az { -smart-window-brand-name(case: "lower") } elérte a kérési keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-too-large = Túl sok oldaltartalom volt ahhoz, hogy egy ellenőrzés alatt összehasonlítsa. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-capacity = Az { -smart-window-brand-name(case: "lower") } elérte a keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-upstream-rate-limit = Az { -smart-window-brand-name(case: "lower") } ideiglenesen túl sok kérést kezel. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-connection-blocked = Az { -smart-window-brand-name(case: "lower") } ideiglenesen blokkolta a kapcsolatából származó kéréseket. A feladat újrapróbálkozik a következő ütemezett alkalommal.
