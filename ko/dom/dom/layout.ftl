@@ -28,6 +28,13 @@ layout-forced-layout-start = 페이지가 완전히 로드되기 전에 레이�
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = 프레임 크기({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") })가 뷰포트(({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) 이상)보다 크거나 최대 허용 값({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })보다 커서 애니메이션을 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-non-scaling-stroke = non-scaling- stroke 요소를 포함하는 콘텐츠의 ‘transform’ 애니메이션은 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-transform-svg = SVG 트랜스폼 된 요소에 대한 ‘transform’ 애니메이션은 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-transform-frame-inactive = ‘transform’ 애니메이션에 대해서 프레임이 활성화 표시가 되어 있지 않기 때문에 애니메이션을 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-transform-blocked-by-important-rules = 변형 관련 속성이 !important 규칙에 의해 무시되므로 변형 애니메이션을 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-opacity-frame-inactive = ‘opacity’ 애니메이션에 대해서 프레임이 활성화 표시가 되어 있지 않기 때문에 애니메이션을 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-has-rendering-observer = 요소가 관찰자(-moz-elemen나 SVG clipping/masking)를 랜더링했기 때문에 애니메이션을 컴포지터에서 실행할 수 없음
+layout-compositor-animation-warning-has-current-color = ‘current-color’ 키프레임으로 컴포지터에서 ‘background-color’ 애니메이션을 실행할 수 없습니다.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
