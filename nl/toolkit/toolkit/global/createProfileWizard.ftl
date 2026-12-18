@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Standaardmap gebruiken
     .accesskey = S
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Een profielmap kiezen
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klik op Gereed om het nieuwe profiel aan te maken.
+       *[other] Klik op Voltooien om het nieuwe profiel aan te maken.
+    }
+create-profile-name-empty = Een lege profielnaam is niet toegestaan.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Het teken ‘{ $character }’ is niet toegestaan in profielnamen. Kies een andere naam.
+create-profile-name-exists = Er bestaat al een profiel met deze naam. Kies een andere naam.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Aanmaken van het profiel is mislukt
+create-profile-creation-failed-message = Profiel kon niet worden aangemaakt. Waarschijnlijk kan er niet in de gekozen map worden geschreven.
