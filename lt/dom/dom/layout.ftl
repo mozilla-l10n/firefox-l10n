@@ -59,6 +59,16 @@ layout-compositor-animation-warning-has-current-color = „background-colo“ an
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Nėra aprašo.
+css-declaration-skipped = Pereita prie tolesnio aprašo.
+css-declaration-expected = Turėtų būti aprašas, bet yra „{ $snippet }“.
+css-unknown-property = Savybė „{ $snippet }“ nėra žinoma.
+css-value-parsing-error = Klaida analizuojant „{ $snippet }“ reikšmę.
+css-unknown-at-rule = Neatpažinta @-taisyklė arba klaida analizuojant @-taisyklę „{ $snippet }“.
+css-namespace-unexpected-token = Netikėta „@namespace“ leksema: „{ $snippet }“.
+css-keyframes-bad-name = Turėtų būti „@keyframes“ taisyklės pavadinimas – identifikatorius.
+css-import-rule-disallowed = Kol kas „@import“ taisyklės nėra galimos konstruotuose stilių aprašuose.
+css-unknown-font-face-descriptor = Nežinomas aprašas „{ $snippet }“ „@font-face“ taisyklėje.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -67,10 +77,33 @@ layout-compositor-animation-warning-has-current-color = „background-colo“ an
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Taisyklių rinkinys ignoruojamas dėl netinkamo selektoriaus.
+css-selector-expected = Turėtų būti selektorius.
+css-selector-dangling-combinator = Perteklinis kombinatorius.
+css-class-selector-not-identifier = Turėtų būti klasės selektoriaus vardas, bet yra „{ $snippet }“.
+css-type-selector-not-type = Turėtų būti elemento vardas arba „*“, bet yra „{ $snippet }“.
+css-unknown-namespace-prefix = Neatpažintas vardų srities prefiksas „{ $snippet }“.
+css-attribute-name-expected = Turėtų būti požymio vardo identifikatorius, bet yra „{ $snippet }“.
+css-attribute-name-or-namespace-expected = Turėtų būti požymio vardas ar vardų sritis, bet yra „{ $snippet }“.
+css-attribute-selector-no-bar = Turėtų būti „|“, bet yra „{ $snippet }“.
+css-attribute-selector-unexpected-token = Netikėta požymio selektoriaus leksema: „{ $snippet }“.
+css-attribute-selector-bad-value = Turėtų būti vardas ar eilutės reikšmė požymio selektoriuje, bet yra „{ $snippet }“.
+css-pseudo-selector-bad-name = Turėtų būti pseudoklasės ar pseudoelemento vardas, bet yra „{ $snippet }“.
+css-pseudo-selector-end-or-user-action = Po pseudoelemento turėtų būti selektoriaus pabaiga arba naudotojo veiksmo pseudoklasė, bet yra „{ $snippet }“.
+css-pseudo-selector-unknown = Nežinoma pseudoklasė ar pseudoelementas „{ $snippet }“.
+css-pseudo-class-argument-not-identifier = Turėtų būti pseudoklasės parametro vardas, bet yra „{ $snippet }“.
+css-never-matching-host-selector = :host selektorius, esantis „{ $snippet }“, nėra be funkcijų ir niekada neatitiks. Gal norėjote naudoti :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Netikėtas operatorius medijų sąraše.
+css-media-query-unexpected-token = Netikėta leksema „{ $snippet }“ medijų sąraše.
+css-media-query-expected-feature-name = Turėtų būti medijos savybės pavadinimas, bet yra „{ $snippet }“.
+css-media-query-min-max-without-value = Medijos savybėms su min- ir max- prefiksais privaloma nurodyti reikšmę.
+css-media-query-invalid-feature-value = Rasta netinkama medijos savybės reikšmė.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Rėmelio spindulys yra per didelis „dashed“ stiliui (riba yra 100000 taškų). Atvaizduojamas kaip vientisas.
+css-border-radius-too-large-dotted = Rėmelio spindulys yra per didelis „dotted“ stiliui (riba yra 100000 taškų). Atvaizduojamas kaip vientisas.
