@@ -62,8 +62,15 @@ layout-compositor-animation-warning-has-current-color = Animacioj de ‘backgrou
 
 css-declaration-dropped = Deklaro rifuzita.
 css-declaration-skipped = Pretersaltis al la sekvanta deklaro.
+css-declaration-expected = Deklaro atendita, sed ‘{ $snippet }’ trovita.
 css-unknown-property = Nekonata atributo'{ $snippet }'.
 css-value-parsing-error = Error in parsing value for '{ $snippet }'.
+css-important-declaration-error = Ne eblas deklari la atributon kiel !important en tiu ĉi kunteksto.
+css-unknown-at-rule = Nerekonita "at" regulo aŭ eraro dum analizo de "at" regulo '{ $snippet }'.
+css-namespace-unexpected-token = Neatendita ĵetono ene de @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = Identigilo atendita kiel nomo de @keyframes regulo.
+css-import-rule-disallowed = reguloj @import ankoraŭ ne validas en konstruitaj stilfolioj.
+css-unknown-font-face-descriptor = Unknown descriptor '{ $snippet }' in @font-face rule.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -84,10 +91,33 @@ css-property-inherits-invalid = La priskribilo de @property inherits ‘{ $snipp
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Aro de reguloj ignorita pro malĝusta elektilo.
+css-selector-expected = Elektilo atendita.
+css-selector-dangling-combinator = Pendanta kombinaĵo.
+css-class-selector-not-identifier = Identigilo atendita kiel elektilo de klaso, sed ‘{ $snippet }’ trovita.
+css-type-selector-not-type = Nomo de elemento aŭ ’*’ atendita, sed ‘{ $snippet }’ trovita.
+css-unknown-namespace-prefix = Nekonata prefikso de nomspaco ‘{ $snippet }’.
+css-attribute-name-expected = Identigilo atendita kiel nomo de atributo sed ‘{ $snippet }’ trovita.
+css-attribute-name-or-namespace-expected = Nomo de atributo aŭ nomspaco atendita sed ‘{ $snippet }’ trovita.
+css-attribute-selector-no-bar = ‘|’ atendita, sed ‘{ $snippet }’ trovita.
+css-attribute-selector-unexpected-token = Neatendita ĵetono en elektilo de atributo: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Identigilo aŭ teksto estis atendita kiel valoro en elektilo de atributo sed ‘{ $snippet }’ estis trovita.
+css-pseudo-selector-bad-name = Estis atendita identigilo por pseŭdoklaso aŭ pseŭdoelemento, sed ‘{ $snippet }’ estis trovita.
+css-pseudo-selector-end-or-user-action = Post pseŭdoelemento estis atendita fino de elektilo aŭ pseŭdoklaso de ago de uzanto, sed ‘{ $snippet }’ estis trovita.
+css-pseudo-selector-unknown = Nekonata pseŭdoklaso aŭ pseŭdoelemento ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Estis atendita Identigilo por pseŭdoklasa parametro, sed ‘{ $snippet }’ estis trovita.
+css-never-matching-host-selector = la elektilo de :host en ‘{ $snippet }’ ne estas sentrajta kaj ĝi neniam kongruos. Ĉu vi eble celis :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Neatendita operaciilo en listo de aŭdvidaĵoj.
+css-media-query-unexpected-token = Neatendita ĵetono ‘{ $snippet }’ en listo de aŭdvidaĵoj.
+css-media-query-expected-feature-name = Aŭdvida trajto atendita, sed ‘{ $snippet }’ trovita.
+css-media-query-min-max-without-value = Media features with min- or max- must have a value.
+css-media-query-invalid-feature-value = Nevalida valoro por aŭdvida trajto.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = La radiuso de la rando estas tro granda por la stilo ‘dashed’ (la limo estas 100000px). Ĝi videblos kiel solida rando.
+css-border-radius-too-large-dotted = La radiuso de la rando estas tro granda por la stilo ‘dotted’ (la limo estas 100000px). Ĝi videblos kiel solida rando.
