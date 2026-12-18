@@ -62,7 +62,15 @@ layout-compositor-animation-warning-has-current-color = Umi ñemokyre’ỹ ‘t
 
 css-declaration-dropped = Haiñemi oñemboykéva
 css-declaration-skipped = Oñemboykéva ambue haiñemi meve
+css-declaration-expected = Oñeha’ãrõ je’epy, ha ojejuhu ‘{ $snippet }’.
 css-unknown-property = Mba’etee ojeikuaa’ỹva ‘{ $snippet }’.
+css-value-parsing-error = Jejavy eikũmbysehápe tepy ‘{ $snippet }’-pe g̃uarã.
+css-important-declaration-error = Pe mba’etee ndaikatúi ere !important-ha ko jehechahápe.
+css-unknown-at-rule = Ndojehechakuaái mbojojaha térã jejavy oñemoñe’ẽ jave mbojojaha ‘{ $snippet }’.
+css-namespace-unexpected-token = Token oñeha’ãrõ’ỹva @namespace: ‘{ $snippet }’ kuápe.
+css-keyframes-bad-name = Jekuaaukarã oñeha’ãrõva @keyframes mbojojaha rerarã
+css-import-rule-disallowed = Mbojojaha @import ndoikói gueteri kuatia mbohekoha japopyrépe.
+css-unknown-font-face-descriptor = Ñehesa’ỹijoha ojekuaa’ỹva ‘{ $snippet }’ mbojojaha @font-face-pe.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -77,14 +85,39 @@ css-property-syntax-unexpected-eof = Pe ñe’ẽjuajukatu moha’ãngaha ‘{ $
 css-property-syntax-unknown-data-type-name = Pe ñe’ẽjuajukatu moha’ãngaha @property ‘{ $snippet }’ oreko téra mba’ekuaarã ojekuaa’ỹva.
 # Do not translate “inherits”, it’s a technical term.
 css-property-inherits-missing = Ndaipóri herencia moha’ãngaha @property.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Herencia ‘{ $snippet }’ myesakãha @property ndojokupytýi ñe’ẽjoajukatuete ndive.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Mbojojaha aty ojehejareíva peteĩ jeporavo vai rupi.
+css-selector-expected = Oñeha’ãrõkuri peteĩ poravoha.
+css-selector-dangling-combinator = Oku’éva mbojoyvy.
+css-class-selector-not-identifier = Oñeha’ãrõ jeikuaaukaha mba’e ojeporavo hag̃ua, hákatu ojejuhu ‘{ $snippet }’.
+css-type-selector-not-type = Oñeha’ãrõ tembiporu térã ‘*’ réra, ha ojejuhu ‘{ $snippet }’.
+css-unknown-namespace-prefix = Pa’ũ mboyvegua térã ojeikuaa’ỹva ‘{ $snippet }’.
+css-attribute-name-expected = Oñeha’ãrõ kuaaukaha mba’eporurã rerarã, ha ojejuhu ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Oñeha’ãrõ kuaaukaha mba’eporu rerarã térã pa’ũ, ha ojejuhu ‘{ $snippet }’.
+css-attribute-selector-no-bar = Oñeha’ãrõ ‘|’, ha ojejuhu ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Hechaha oñeha’ãrõ’ỹva tekome’ẽ poravohápe: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Oñeha’ãrõ jekuaaukaha térã itasã repyrã tekome’ẽ poravohápe, ha ojejuhu ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Oñeha’ãrõ jekuaaukaha mbo’ehakoty térã mba’eporurãnguépe g̃uarã, ha ojejuhu ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Oñeha’ãrõ poravoha ipaháva térã mbo’ehakotyrãngue poruhára ñemongu’e mba’eporurãngue rire, ha ojejuhu ‘{ $snippet }’.
+css-pseudo-selector-unknown = Tembiporumo’ã ojekuaa’ỹva ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Oñeha’ãrõ jekuaaukaha mbo’ehakotyrãngue ra’ãháramo, ha ojejuhu ‘{ $snippet }’.
+css-never-matching-host-selector = ¿Pe poravoha :host ‘{ $snippet }’ oguereko hembiapoite ha araka’eve ndojuehemo’ãi. ¿Ikatúkuri eiporu :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Poruha ha’ãrõ’ỹva hupytyha rysýipe.
+css-media-query-unexpected-token = Ta’ãnga’i ha’ãrõ’ỹva ‘{ $snippet }’ hupytyha rysýipe.
+css-media-query-expected-feature-name = Oñeha’ãrõkuri peteĩ hupytyha réra, ha ojejuhu ‘{ $snippet }’.
+css-media-query-min-max-without-value = Umi hupytyha rehegua min- térã max- ndivegua oguerekova’erã tepy.
+css-media-query-invalid-feature-value = Ndojejuhúi peteĩ tepy oikóva hupytyha reheguápe g̃uarã.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Radio tembe’ygua tuicha mbohekoha ‘ojoapykuerigua’ỹva’ (ipaháva ha’e 100000px). Oñerrenderisáva hatãvaramo.
+css-border-radius-too-large-dotted = Radio tembe’ygua tuicha mbohekoha ‘oñembokytáva’ (ipaháva ha’e 100000px). Oñerrenderisáva hatãvaramo.
