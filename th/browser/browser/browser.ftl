@@ -1235,6 +1235,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = แสดงที่คั่นหน้าของคุณ ({ $shortcut })
+dynamic-shortcut-tooltip-reload = โหลดหน้าปัจจุบันใหม่ ({ $shortcut })
+dynamic-shortcut-tooltip-stop = หยุดการโหลดหน้านี้ ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = แสดงความคืบหน้าของการดาวน์โหลดที่ดำเนินอยู่ ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = แสดงผลหน้าต่างเต็มหน้าจอ ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = เปิดหน้าต่างใหม่ ({ $shortcut })
@@ -1243,6 +1245,8 @@ dynamic-shortcut-tooltip-new-tab = เปิดแท็บใหม่ ({ $shor
 dynamic-shortcut-tooltip-new-tab-container =
     เปิดแท็บใหม่ ({ $shortcut })
     กดค้างไว้เพื่อเปิดแท็บแยกข้อมูลใหม่
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = กลับค่าเดิมของระดับการซูม ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = กลับค่าเดิมของระดับการซูม ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = ซูมเข้า ({ $shortcut })
