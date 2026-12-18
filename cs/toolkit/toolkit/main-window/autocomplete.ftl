@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Použít bezpečně vygenerované heslo
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } si toto heslo pro tento server uloží.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Z tohoto serveru
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Upravit přihlašovací údaje
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Správa hesel
 
