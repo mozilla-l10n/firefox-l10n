@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = L'atribût "coords" de etichete <area shape="rect"> nol è tal formât "left,right,top,bottom".
+layout-image-map-circle-wrong-number-of-coords = L'atribût "coords" de etichete <area shape="circle"> nol è tal formât "center-x,center-y,radius".
+layout-image-map-circle-negative-radius = L'atribût "coords" de etichete <area shape="circle"> al à un rai negatîf.
+layout-image-map-poly-wrong-number-of-coords = L'atribût "coords" de etichete <area shape="poly"> nol è tal formât "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Tal atribût "coords" de etichete <area shape="poly"> e mancje la ultime coordenade "y" (il formât just al è "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Al somee che chest sît al dopri un efiet di posizionament “scroll-linked” che nol è dite che al funzioni ben in cumbinazion cu la panoramiche (panning) asincrone. Consulte { $url } par vê plui detais e partecipâ ae discussion su struments e carateristichis.
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -29,6 +37,22 @@ layout-forced-layout-start = La disposizion e je stade sfuarçade prime che la p
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Impussibil eseguî la animazion sul program di composizion parcè che la aree dal ricuadri ({ NUMBER($frameArea, useGrouping: "false") }) e je masse largje in relazion al ricuadri di visualizazion (plui grant di { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Impussibil eseguî la animazion sul program di composizion parcè che la dimension dal ricuadri ({ NUMBER($frameWidth, useGrouping: "false") },{ NUMBER($frameHeight, useGrouping: "false") }) e je masse grande in relazion al ricuadri di visualizazion (plui grant di ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) o plui grant dal valôr massim ametût ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Impussibil eseguî la animazion di “transform” sui contignûts che a includin elements non-scaling-stroke sul program di composizion (compositor)
+layout-compositor-animation-warning-transform-svg = Impussibil eseguî sul program di composizion lis animazions di ‘transform’ sui elements cun trasformazions SVG
+layout-compositor-animation-warning-transform-frame-inactive = Impussibil eseguî lis animazions sul program di composizion parcè che il ricuardi nol jere segnât tant che atîf pe animazion ‘transform’
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Impussibil eseguî sul program di composizion la animazion “transform” parcè che lis regulis !important a passin parsore des proprietâts relativis a “transform”
+layout-compositor-animation-warning-opacity-frame-inactive = Impussibil eseguî la animazion sul program di composizion parcè che il ricuadri nol jere segnât tant che atîf pe animazion ‘opacity’
+layout-compositor-animation-warning-has-rendering-observer = Impussibil eseguî la animazion sul program di composizion parcè che l'element al à osservadôrs di rapresentazion (-moz-element o SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Impussibil eseguî sul program di composizion lis animazions di ‘background-color’ cul keyframe ‘current-color’.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
