@@ -1350,11 +1350,15 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = 刷新当前页面 ({ $shortcut })
+dynamic-shortcut-tooltip-stop = 停止加载此页面 ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = 显示下载进度 ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = 全屏显示此窗口 ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = 打开新窗口 ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = 打开新标签页 ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = 重置缩放级别 ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = 重置缩放级别 ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = 放大 ({ $shortcut })
