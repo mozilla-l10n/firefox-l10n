@@ -1496,6 +1496,9 @@ payments-group =
 
 ## Privacy Section - History
 
+history-remember-option-never2 =
+    .description = Յուրաքանչյուր պատուհան գործում է որպես անձնական պատուհան։ Երբ այն միացված է, ընդլայնումները պետք է թույլատրվեն։
+    .label = Երբեք չհիշել այցելությունները
 history-remember-option-custom2 =
     .label = Հարմարեցնել պատմությունը
 history-remember-description4 =
