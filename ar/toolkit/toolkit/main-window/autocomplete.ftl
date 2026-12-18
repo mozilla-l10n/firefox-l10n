@@ -27,8 +27,16 @@ autocomplete-insecure-login-warning = هذا الاتصال ليس آمنا. ب�
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = استعمل كلمة سر مولّدة توليدًا آمنًا
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = سيحفظ { -brand-shorter-name } كلمة السر هذه لهذا الموقع.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = من هذا الموقع
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = حرّر الولوج
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = أدِر كلمات السر
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
