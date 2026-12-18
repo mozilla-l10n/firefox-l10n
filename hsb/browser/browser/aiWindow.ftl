@@ -790,6 +790,11 @@ smartwindow-tasks-history-no-match = Žadyn wotpowědnik
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Njeda so kontrolować
 
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-canceled = Sće tutu kontrolu zastajił, prjedy hač je so skónčiła, tohodla njeje so ničo přirunało.
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
