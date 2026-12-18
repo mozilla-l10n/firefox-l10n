@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Adeuvia cartella predefinia
     .accesskey = z
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Çerni cartella do profî
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Sciacca Fæto pe creâ sto neuvo profilo.
+       *[other] Sciacca Finisci pe creâ sto neuvo profilo.
+    }
+create-profile-name-empty = Un nomme do profî veuo o no l'é permisso.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = O caratere "{ $character }" o no l'é permisso into nomme do profî. Pe piaxei çerni un atro nomme.
+create-profile-name-exists = Gh'é za un profî co-o mæximo nomme. Pe piaxei inserisci 'n'atro nomme.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Creaçion do profî falia
+create-profile-creation-failed-message = No pòsso creâ o profî. Fòscia inta cartella çernua no se ghe peu scrive.
