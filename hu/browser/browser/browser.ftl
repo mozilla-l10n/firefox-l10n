@@ -1383,10 +1383,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Könyvjelzők megjelenítése ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Aktuális oldal újratöltése ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Az oldal betöltésének megszakítása ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = A folyamatban lévő letöltések állapotának megjelenítése ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Ablak megjelenítése teljes képernyős módban ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Új ablak megnyitása ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Új lap megnyitása ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Nagyítási szint visszaállítása ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Kicsinyítés ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
