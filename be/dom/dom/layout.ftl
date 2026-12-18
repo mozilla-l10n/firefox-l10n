@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = Анімацыі ‘back
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Абвяшчэнне адкінута.
+css-declaration-skipped = Прапушчана да наступнага абвяшчэння.
+css-declaration-expected = Чакалася абвяшчэнне, але знойдзены '{ $snippet }'.
+css-unknown-property = Невядомая ўласцівасць '{ $snippet }'.
+css-value-parsing-error = Памылка разбору значэння '{ $snippet }'.
+css-important-declaration-error = Уласцівасць не можа быць аб'яўлена як !important у гэтым кантэксце.
+css-unknown-at-rule = Непазнанае at-rule або памылка разбору at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Нечаканая лексема ўсярэдзіне @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Чакаўся вызначальнік для назвы правіла @keyframes.
+css-import-rule-disallowed = Правілы @import яшчэ не дзейнічаюць у створаных табліцах стыляў.
+css-unknown-font-face-descriptor = Невядомы апісальнік '{ $snippet }' у правіле @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Дэскрыптар сінтаксісу @property адсутнічае.
+css-property-syntax-empty = Дэскрыптар сінтаксісу @property пусты.
+css-property-syntax-expected-pipe = Дэскрыптар сінтаксісу @property «{ $snippet }» змяшчае кампаненты без вертыкальнай рысы паміж імі.
+css-property-syntax-invalid-name-start = Дэскрыптар сінтаксісу @property «{ $snippet }» змяшчае назву кампанента, якая пачынаецца з недапушчальнага сімвала.
+css-property-syntax-invalid-name = Дэскрыптар сінтаксісу @property «{ $snippet }» змяшчае назву кампанента з недапушчальным сімвалам.
+css-property-syntax-unclosed-data-type-name = Дэскрыптар сінтаксісу @property «{ $snippet }» змяшчае назву незакрытага тыпу дадзеных.
+css-property-syntax-unexpected-eof = Дэскрыптар сінтаксісу @property «{ $snippet }» няпоўны.
+css-property-syntax-unknown-data-type-name = Дэскрыптар сінтаксісу @property «{ $snippet }» змяшчае назву нявызначанага тыпу дадзеных.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Спадкаемец дэскрыптар @property адсутнічае.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Спадкаемец дэскрыптар @property ‘{ $snippet }’ не адпавядае вызначанаму сінтаксісу.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Збор правілаў праігнараваны з-за дрэннага вылучальніка
+css-selector-expected = Чакаўся вылучальнік.
+css-selector-dangling-combinator = Павіслы змешвальнік.
+css-class-selector-not-identifier = Чакаўся вызначальнік для вылучальніка класа, але знойдзены '{ $snippet }'.
+css-type-selector-not-type = Чакалася назва адзінкі або '*', але знойдзены '{ $snippet }'.
+css-unknown-namespace-prefix = Невядомая прыстаўка назвапрасторы '{ $snippet }'.
+css-attribute-name-expected = Чакаўся вызначальнік для назвы атрыбута, але знойдзены '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Чакалася назва атрыбута або назвапрастора, але знойдзены '{ $snippet }'.
+css-attribute-selector-no-bar = Чакаўся '|', але знойдзены '{ $snippet }'.
+css-attribute-selector-unexpected-token = Нечаканая лексема ў вылучальніку атрыбута: '{ $snippet }'.
+css-attribute-selector-bad-value = Чакаўся вызначальнік або радок для значэння ў вылучальніку атрыбута, але знойдзены '{ $snippet }'.
+css-pseudo-selector-bad-name = Чакаўся вызначальнік псеўда-класа або псеўда-адзінкі, але знойдзены '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Чакаўся канец вылучальніка або псеўда-клас дзеяння карыстальніка пасля псеўда-адзінкі, але зноўдзена '{ $snippet }'.
+css-pseudo-selector-unknown = Невядомы псеўда-клас або псеўда-адзінка '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Чакаўся вызначальнік параметра псеўда-класа, але знойдзены '{ $snippet }'.
+css-never-matching-host-selector = Селектар :host у «{ $snippet }» не пазбаўлены функцый і ніколі не будзе адпавядаць. Магчыма, вы намерваліся выкарыстаць :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Нечаканы аператар у спісе медыя.
+css-media-query-unexpected-token = Нечаканы токен ‘{ $snippet }’ у спісе медыя.
+css-media-query-expected-feature-name = Чакалася назва асаблівасці медыя, але знойдзены '{ $snippet }'.
+css-media-query-min-max-without-value = Медыя-асаблівасці з min- або max- мусяць мець значэнне.
+css-media-query-invalid-feature-value = Знойдзена няспраўнае значэнне асаблівасці медыя.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Радыус скруглення занадта вялікі для стылю ‘dashed’ (мяжа - 100000 пікселяў). Візуалізую як суцэльны.
+css-border-radius-too-large-dotted = Радыус скруглення занадта вялікі для стылю ‘dotted’ (мяжа - 100000 пікселяў). Візуалізую як суцэльны.
