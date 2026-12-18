@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Връзката е незащитена. 
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Използвайте сигурно генерирана парола
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ще запази паролата за тази страница.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = От страницата
 # Footer of the popup, opens the saved passwords.
