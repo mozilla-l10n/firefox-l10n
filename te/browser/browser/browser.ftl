@@ -792,6 +792,7 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-downloads = అవుతున్న దింపుకోళ్ళ ప్రగతిని చూపించు ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = విండోని నిండుతెరలో చూపించు ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = ఒక కొత్త విండోని తెరువు ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = ఒక కొత్త ట్యాబుని తెరువు ({ $shortcut })
