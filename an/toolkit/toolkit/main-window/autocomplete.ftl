@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Ista connexión no ye segura. Los datos d'
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Usar una clau chenerada segura
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } alzará la clau d'este puesto web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = D'este puesto web
 
