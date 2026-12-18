@@ -27,6 +27,8 @@ autocomplete-use-generated-password = ਸੁਰੱਖਿਅਤ ਰੂਪ ‘ਚ 
 autocomplete-generated-password-will-be-saved = ਇਸ ਵੈੱਬਸਾਈਟ ਲਈ { -brand-shorter-name } ਇਹ ਪਾਸਵਰਡ ਨੂੰ ਸੰਭਾਲੇਗਾ।
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = ਇਸ ਵੈੱਬਸਾਈਟ ਤੋਂ
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = ਲਾਗਇਨ ਨੂੰ ਸੋਧੋ
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = ਪਾਸਵਰਡਾਂ ਦਾ ਇੰਤਜ਼ਾਮ
 
