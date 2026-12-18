@@ -29,8 +29,12 @@ autocomplete-insecure-login-warning = Tiu ĉi konekto ne estas sekura. La akredi
 
 # Fills a newly generated password into the password field.
 autocomplete-use-generated-password = Uzi sekuran, aŭtomate kreitan, pasvorton
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } konservos tiun ĉi pasvorton por tiu ĉi retejo.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = El tiu ĉi retejo
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Administri pasvortojn
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
