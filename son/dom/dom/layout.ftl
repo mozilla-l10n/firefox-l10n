@@ -38,6 +38,15 @@ layout-compositor-animation-warning-has-rendering-observer = Hunandiyan ši hin 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Bangandiyan dunbu.
+css-declaration-skipped = Sar ka too hiino bangandiyanoo do.
+css-declaration-expected = Bangandiyan naatante amma '{ $snippet }' duwandi.
+css-unknown-property = Mayray šibayante '{ $snippet }'.
+css-value-parsing-error = Firka hinna fesu-feršiyanoo ra '{ $snippet }' še.
+css-unknown-at-rule = Mana-bayrante at-rule wala firka fesu-feršiyan at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Tammaasa manti naatante @namespace: '{ $snippet }' gundoo ra.
+css-keyframes-bad-name = Šilbayhaya naatante @keyframes ašariya maaɲoo še.
+css-unknown-font-face-descriptor = Šigira-dumi šilbaykaw šibayante '{ $snippet }' goo @font-face rule ra.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -46,10 +55,30 @@ layout-compositor-animation-warning-has-rendering-observer = Hunandiyan ši hin 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Fondokayandi murante suubakaw laala sabbu ra.
+css-selector-expected = Suubakaw naatante.
+css-selector-dangling-combinator = Margakaw deejante.
+css-class-selector-not-identifier = Tammaasakaw naatante kuray suubakaw še amma duwante ti '{ $snippet }'.
+css-type-selector-not-type = Ize naatante maa wala '*' amma duwante ti '{ $snippet }'.
+css-unknown-namespace-prefix = Maafarru šibayante jinkanji '{ $snippet }'.
+css-attribute-name-expected = Tammaasakaw naatante alhaali maa še amma duwante ti '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Alhaali maa wala maanungu naatante amma duwante ti '{ $snippet }'.
+css-attribute-selector-no-bar = Naatante '|' amma duwante ti '{ $snippet }'.
+css-attribute-selector-unexpected-token = Tammaasa manti naatante alhaali suubakaw ra: '{ $snippet }'.
+css-attribute-selector-bad-value = Tammaasakaw naatante wala tenjiri hinna še alhaali suubakaw ra amma duwante ti '{ $snippet }'.
+css-pseudo-selector-bad-name = Tammaasakaw naatante kuray-laala wala ize-laala še amma duwante ti '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Suubakaw naatantaa ben wala goykaw teera ženti-kuray, zenti-hayiize banda ga amma '{ $snippet }' ka duwandi.
+css-pseudo-selector-unknown = Kuray-laala wala ize-laala šibayante '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Tammaasakaw naatante kuray-laala adadu hansari še amma '{ $snippet }' duwandi.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Naatante alhabar goyjinay alhaali maa amma '{ $snippet }' duwandi.
+css-media-query-min-max-without-value = Alhabar goyjinay alhaaley nda kul-kaccu wala kul-beeri ga hima ka bara nda hinna.
+css-media-query-invalid-feature-value = Duwante hinna laala alhabar goyjinay alhaali še.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Hirri humekarfu ga hansa ka hay ‘dashed’ fasaloo se (fellaa ti 100000px). Willandi sanda haya šenda.
+css-border-radius-too-large-dotted = Hirri humekarfu ga hansa ka hay ‘dotted’ fasaloo se (fellaa ti 100000px). Willandi sanda haya šenda.
