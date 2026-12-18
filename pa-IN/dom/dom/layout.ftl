@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ਟੈਗ ਦ�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ਪ੍ਰੀਭਾਸ਼ਾ ਗੁੰਮ
+css-declaration-skipped = ਅਗਲੀ ਪ੍ਰੀਭਾਸ਼ਾ ਨੂੰ ਛੱਡਿਆ
+css-declaration-expected = ਡਿਕਲੇਰੇਸ਼ਨ ਦੀ ਮੰਗ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ ਹੈ।
+css-unknown-property = ਅਣਜਾਣ ਗੁਣ '{ $snippet }'
+css-value-parsing-error = '{ $snippet }' ਲਈ ਮੁੱਲ ਪਾਰਸ ਕਰਨ ਦੌਰਾਨ ਗਲਤੀ ਹੈ।
+css-unknown-at-rule = ਰੂਲ ਉੱਤੇ '{ $snippet }' ਬੇਪਛਾਣ ਅੰਤ ਜਾਂ ਪਾਰਸ ਗਲਤੀ
+css-namespace-unexpected-token = @namespace ਵਿੱਚ ਗ਼ੈਰ-ਲੋੜੀਦਾ ਟੋਕਨ: '{ $snippet }'.
+css-keyframes-bad-name = @keyframes ਨਿਯਮ ਦੇ ਨਾਂ ਲਈ ਮੰਗ ਕੀਤਾ ਪਛਾਣਕਰਤਾ।
+css-unknown-font-face-descriptor = @font-face rule ਵਿੱਚ ਅਣਜਾਣ ਵੇਰਵੇ ਦੇਣ ਵਾਲਾ '{ $snippet }'
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,32 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ਟੈਗ ਦ�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ਗਲਤ ਚੋਣਕਾਰ ਕਰਕੇ ਰੂਲ-ਸੈੱਟ ਅਣਡਿੱਠਾ ਕੀਤਾ ਗਿਆ।
+css-selector-expected = ਚੋਣਕਾਰ ਦੀ ਲੋੜ ਸੀ।
+css-selector-dangling-combinator = ਪਿਛਲੱਗ ਕੰਬੀ ਸੰਜੋਗਕ।
+css-class-selector-not-identifier = ਕਲਾਸ ਚੋਣਕਰਤਾਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-type-selector-not-type = ਐਲੀਮੈਂਟ ਨਾਂ ਜਾਂ '*' ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-unknown-namespace-prefix = ਅਣਜਾਣ ਨੇਮਸਪੇਸ ਪ੍ਰੀ-ਫਿਕਸ '{ $snippet }'।
+css-attribute-name-expected = ਗੁਣ ਨਾਂ ਲਈ ਪਛਾਣਕਰਤਾ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-attribute-name-or-namespace-expected = ਗੁਣ ਨਾਂ ਜਾਂ ਨੇਮਸਪੇਸ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-attribute-selector-no-bar = '|' ਦੀ ਲੋੜ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-attribute-selector-unexpected-token = ਗੁਣ ਚੋਣਕਾਰ ਵਿੱਚ ਅਣਜਾਣ ਟੋਕਨ: '{ $snippet }'
+css-attribute-selector-bad-value = ਗੁਣ ਚੋਣਕਾਰ ਵਿੱਚ ਪਛਾਣਕਰਤਾ ਜਾਂ ਸਤਰ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-pseudo-selector-bad-name = ਸੂਡੋ-ਕਲਾਸ ਜਾਂ ਸੂਡੋ-ਐਲੀਮੈਂਟ ਲਈ ਪਛਾਣਕਰਤਾ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-pseudo-selector-end-or-user-action = ਸੂਡੋ-ਐਲੀਮੈਂਟ ਦੇ ਬਾਅਦ ਚੋਣਕਾਰ ਦੇ ਅੰਤ ਜਾਂ ਯੂਜ਼ਰ ਕਾਰਵਾਈ ਸੂਡੋ-ਕਲਾਸ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-pseudo-selector-unknown = ਅਣਜਾਣ ਸੂਡੋ-ਕਲਾਸ ਜਾਂ ਸੂਡੋ-ਐਲੀਮੈਂਟ '{ $snippet }'
+css-pseudo-class-argument-not-identifier = ਸੂਡੋ-ਕਲਾਸ ਪੈਰਾਮੀਟਰ ਲਈ ਪਛਾਣਕਰਤਾ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = ਮੀਡੀਆ ਸੂਚੀ ਵਿੱਚ ਬੇਲੋੜਾ ਓਪਰੇਟਰ ਹੈ।
+css-media-query-unexpected-token = ਮੀਡੀਆ ਸੂਚੀ ਵਿੱਚ ਬੇਲੋੜਾ ਟੋਕਨ ‘{ $snippet }’ ਹੈ।
+css-media-query-expected-feature-name = ਮੀਡਿਆ ਫੀਚਰ ਨਾਂ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ '{ $snippet }' ਮਿਲਿਆ।
+css-media-query-min-max-without-value = ਘੱਟੋ-ਘੱਟ- ਜਾਂ ਵੱਧੋ-ਵੱਧ- ਨਾਲ ਮੀਡਿਆ ਫੀਚਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।
+css-media-query-invalid-feature-value = ਮੀਡਿਆ ਫੀਚਰ ਲਈ ਗਲਤ ਮੁੱਲ ਮਿਲਿਆ।
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ‘dashed’ ਸਟਾਈਲ ਲਈ ਹਾਸ਼ੀਏ ਦਾ ਰੇਡੀਅਸ ਬਹੁਤ ਵੱਡਾ (ਹੱਦ 100000px) ਹੈ। ਰੈਂਡਰਿੰਗ ਇਕਸਾਰ ਹੈ।
+css-border-radius-too-large-dotted = ‘dotted’ ਸਟਾਈਲ ਲਈ ਹਾਸ਼ੀਏ ਦਾ ਰੇਡੀਅਸ ਬਹੁਤ ਵੱਡਾ (ਹੱਦ 100000px) ਹੈ। ਰੈਂਡਰਿੰਗ ਇਕਸਾਰ ਹੈ।
