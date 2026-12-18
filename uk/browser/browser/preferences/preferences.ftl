@@ -1606,7 +1606,7 @@ addressbar-restore-dismissed-suggestions-button-2 =
 ## Privacy Section - Content Blocking
 
 content-blocking-enhanced-tracking-protection = Розширений захист від стеження
-content-blocking-section-top-level-description = Елементи стеження переслідують вас в інтернеті з метою збору інформації про ваші звички та інтереси. { -brand-short-name } блокує багато такого стеження, а також інші зловмисні скрипти.
+content-blocking-section-top-level-description = Елементи стеження переслідують вас в інтернеті, щоб збирати інформацію про ваші звички та інтереси. { -brand-short-name } блокує багато такого стеження, а також інші зловмисні скрипти.
 content-blocking-learn-more = Докладніше
 content-blocking-fpi-incompatibility-warning = Ви використовуєте First Party Isolation (FPI), що замінює деякі налаштування файлів cookie { -brand-short-name }.
 # There is no need to translate "Resist Fingerprinting (RFP)". This is a
@@ -2097,7 +2097,7 @@ preferences-ai-controls-state-description-available = <strong>Доступно:<
 preferences-ai-controls-state-description-enabled = <strong>Увімкнено:</strong> ви вибрали користуватися цією функцією.
 preferences-ai-controls-state-description-blocked = <strong>Заблоковано:</strong> ви не бачитимете цієї функції та не зможете нею користуватися. У випадку з ШІ на пристрої усі завантажені моделі будуть видалені.
 preferences-ai-controls-block-confirmation-heading = Блокувати вдосконалення ШІ?
-preferences-ai-controls-block-confirmation-description = Ви не бачитимете нових і наявних вдосконалень ШІ у { -brand-short-name }, а також сповіщень про них. У подальшому ви зможете розблокувати будь-яку функцію, якою захочете користуватися.
+preferences-ai-controls-block-confirmation-description = Ви не бачитимете нових і наявних вдосконалень ШІ у { -brand-short-name }, а також сповіщень про них. Надалі ви зможете розблокувати будь-яку функцію, якою захочете користуватися.
 preferences-ai-controls-block-confirmation-features-start = Що буде заблоковано:
 preferences-ai-controls-block-confirmation-translations = Переклади
 preferences-ai-controls-block-confirmation-pdfjs = Альтернативний текст зображень у засобі перегляду файлів PDF { -brand-short-name }
