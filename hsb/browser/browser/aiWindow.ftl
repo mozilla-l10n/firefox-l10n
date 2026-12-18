@@ -874,6 +874,9 @@ smartwindow-tasks-history-error-auth = { -smart-window-brand-name } sej wužaduj
 smartwindow-tasks-history-error-content-extraction = Tuta strona njeda so čitać – je so snano přesunyła abo zhašała. Kontrolujće adresu, kotraž je so składowała za tutón nadawk.
 smartwindow-tasks-history-error-canceled = Sće tutu kontrolu zastajił, prjedy hač je so skónčiła, tohodla njeje so ničo přirunało.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } je so začinił, mjeztym zo tuta kontrola běži, tohodla njeje so ničo přirunało. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } njemóžeše słužbu docpěć, kotraž strony čita. Njeje so ničo přirunało. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } njemóžeše instrukcije za tutu kontrolu začitać, tohodla njeje so ničo přirunało. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-unknown = Pola nas je něšto so nimokulił a tuta kontrola njeje so wuwjedła. Ničo njeje so přirunało.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
