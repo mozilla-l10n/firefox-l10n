@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = Animace ’background-co
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarace vynechána.
+css-declaration-skipped = Přeskočeno na další deklaraci.
+css-declaration-expected = Očekávána deklarace, ale nalezeno „{ $snippet }“.
+css-unknown-property = Neznámá vlastnost „{ $snippet }“.
+css-value-parsing-error = Chyba při parsování hodnoty „{ $snippet }“.
+css-important-declaration-error = Vlastnost nemůže být v tomto kontextu deklarována jako !important.
+css-unknown-at-rule = Neznámé @-pravidlo nebo chyba při parsování @-pravidla „{ $snippet }“.
+css-namespace-unexpected-token = Neočekávaný token uvnitř @namespace: „{ $snippet }“.
+css-keyframes-bad-name = Očekáván identifikátor názvu pravidla @keyframes.
+css-import-rule-disallowed = Pravidla @import zatím nejsou v konstruovaných kaskádových stylech validní.
+css-unknown-font-face-descriptor = Neznámý popisovač „{ $snippet }“ v pravidle @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property syntax deskriptor chybí.
+css-property-syntax-empty = @property syntax deskriptor je prázdný.
+css-property-syntax-expected-pipe = @property syntax deskriptor ‘{ $snippet }’ obsahuje komponenty bez propojení mezi nimi.
+css-property-syntax-invalid-name-start = @property syntax deskriptor ‘{ $snippet }’ obsahuje název komponenty, která začíná neplatným znakem.
+css-property-syntax-invalid-name = @property syntax deskriptor ‘{ $snippet }’ obsahuje název komponenty s neplatným znakem.
+css-property-syntax-unclosed-data-type-name = @property syntax deskriptor ‘{ $snippet }’ obsahuje neuzavřený název datového typu.
+css-property-syntax-unexpected-eof = @property syntax deskriptor ‘{ $snippet }’ je neúplný.
+css-property-syntax-unknown-data-type-name = @property syntax deskriptor ‘{ $snippet }’ obsahuje neznámý název datového typu.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property inherits syntax deskriptor chybí.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property inherits deskriptor ‘{ $snippet }’ neodpovídá zadané syntaxi.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Sada pravidel ignorována kvůli špatnému selektoru.
+css-selector-expected = Očekáván selektor.
+css-selector-dangling-combinator = Špatně umístěný spojovník.
+css-class-selector-not-identifier = Očekáván identifikátor selektoru třídy, ale nalezeno „{ $snippet }“.
+css-type-selector-not-type = Očekáván název prvku nebo „*“, ale nalezeno „{ $snippet }“.
+css-unknown-namespace-prefix = Neznámý prefix jmenného prostoru „{ $snippet }“.
+css-attribute-name-expected = Očekáván identifikátor názvu atributu, ale nalezeno „{ $snippet }“.
+css-attribute-name-or-namespace-expected = Očekáván název atributu nebo jmenného prostoru, ale nalezeno „{ $snippet }“.
+css-attribute-selector-no-bar = Očekáván znak „|“, ale nalezeno „{ $snippet }“.
+css-attribute-selector-unexpected-token = Neočekávaný token v selektoru atributu: „{ $snippet }“.
+css-attribute-selector-bad-value = Očekáván identifikátor nebo řetězec u hodnoty v atributu selektor, ale nalezeno „{ $snippet }“.
+css-pseudo-selector-bad-name = Očekáván identifikátor u pseudotřídy či pseudoprvku, ale nalezeno „{ $snippet }“.
+css-pseudo-selector-end-or-user-action = Očekáván konec selektoru nebo uživatelské akce pseudotřídy po pseudoprvku, ale nalezeno „{ $snippet }“.
+css-pseudo-selector-unknown = Neznámá pseudotřída či pseudoprvek „{ $snippet }“.
+css-pseudo-class-argument-not-identifier = Očekáván identifikátor u parametru pseudotřídy, ale nalezeno „{ $snippet }“.
+css-never-matching-host-selector = Selektor :host uvedený v ‘{ $snippet }’ není selektorem bez funkce a tedy nikdy nebude aplikovaný. Nechtěli jste na místo něho použít :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Neočekávaný operátor v seznamu médií.
+css-media-query-unexpected-token = Neočekávaný token „{ $snippet }“ v seznamu médií.
+css-media-query-expected-feature-name = Očekáván název vlastnosti v media query, ale nalezeno „{ $snippet }“.
+css-media-query-min-max-without-value = Vlastnosti media query min- nebo max- musí obsahovat hodnotu.
+css-media-query-invalid-feature-value = Nalezena neplatná hodnota vlastnosti v media query.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Hodnota poloměru ohraničení je příliš vysoká pro styl ‘dashed’ (limit je 100000 px). Vykresleno jako nepřerušované.
+css-border-radius-too-large-dotted = Hodnota poloměru ohraničení je příliš vysoká pro styl ‘dotted’ (limit je 100000 px). Vykresleno jako nepřerušované.
