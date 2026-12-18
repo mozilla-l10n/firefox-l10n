@@ -39,11 +39,13 @@ layout-compositor-animation-warning-has-rendering-observer = কম্পোজ�
 
 css-declaration-dropped = ডেক্লারেশন গ্রহণ করা হয়নি।
 css-declaration-skipped = পরবর্তী ডেক্লারেশনে এগিয়ে যাওয়া হয়েছে।
+css-declaration-expected = প্রত্যাশিত বিবৃতির পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
 css-unknown-property = অজানা বৈশিষ্ট্য '{ $snippet }'।
 css-value-parsing-error = '{ $snippet }' এর জন্য পার্সিং মানে ত্রুটি দেখা দিয়েছে।
 css-unknown-at-rule = অজ্ঞাত at-rule অথবা at-rule '{ $snippet }' পার্স করতে ত্রুটি।
 css-namespace-unexpected-token = @namespace এর মধ্যে অপ্রত্যাশিত টোকেন: '{ $snippet }'।
 css-keyframes-bad-name = @keyframes নিয়মের নামে প্রত্যাশিত শনাক্তকারী।
+css-unknown-font-face-descriptor = @font-face নিয়মে অপরিচিত বর্ণনাকারী '{ $snippet }'।
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -71,6 +73,7 @@ css-pseudo-class-argument-not-identifier = pseudo-class প্যারামি
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = প্রত্যাশিত মিডিয়া ফিচার নাম কিন্তু এর পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
 css-media-query-min-max-without-value = min- অথবা max- যুক্ত ফিচারের মান থাকা আবশ্যক।
 css-media-query-invalid-feature-value = মিডিয়া বৈশিষ্ট্যের জন্য অকার্যকর মান পাওয়া গিয়েছে।
 
