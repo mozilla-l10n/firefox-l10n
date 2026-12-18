@@ -1393,7 +1393,11 @@ dynamic-shortcut-tooltip-new-window = Új ablak megnyitása ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab = Új lap megnyitása ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Nagyítási szint visszaállítása ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Nagyítási szint visszaállítása ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Nagyítás ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Kicsinyítés ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Olvasó nézet átkapcsolása ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
