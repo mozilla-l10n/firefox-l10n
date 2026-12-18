@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Pri vykresľovaní prvku <html> sa hodnoty vlastností CSS  “writing-mode”, “direction” a “text-orientation” na prvku <html> preberajú z vypočítaných hodnôt prvku <body>, nie z vlastných hodnôt prvku <html>. Zvážte nastavenie týchto vlastností pre CSS pseudotriedu :root. Ďalšie informácie nájdete v časti “The Principal Writing Mode“ na stránke { $url }.
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Ukotvenie rolovania bolo v kontajneri rolovania deaktivované kvôli príliš veľkému počtu po sebe nasledujúcich úprav ({ $adjustments }) a príliš malej celkovej vzdialenosti ({ $average } px v priemere, { $total } px celkovo).
+layout-forced-layout-start = Rozloženie bolo vynútené pred úplným načítaním stránky. Ak šablóny so štýlmi ešte nie sú načítané, môže to spôsobiť záblesk obsahu bez aplikovaného štýlu.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
