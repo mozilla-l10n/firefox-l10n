@@ -486,10 +486,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = သင်၏ သိမ်းဆည်းမှတ်သားများကို ပြပါ ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = ဆွဲချနေမှုများ တိုးတက်တဲ့ အနေအထားကို ပြသပါ ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = { $shortcut } မြင်ကွင်းအားအပြည့်ချဲ့ကြည့်မည်
 dynamic-shortcut-tooltip-new-window = ({ $shortcut })ဝင်းဒိုးသစ် တစ်ခုဖွင့်ပါ
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = တပ်ဗ်အသစ် တစ်ခုဖွင့်  ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ချုံ့/ချဲ့အဆင့်ကို မူလအတိုင်းထားရန် ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = ချဲ့ကြည့်ရန် ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ချုံ့ကြည့်ရန် ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = စာဖတ်အမြင် ဖွင့်/ပိတ် ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
