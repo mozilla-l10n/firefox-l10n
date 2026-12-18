@@ -1367,6 +1367,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = 顯示您的書籤 ({ $shortcut })
+dynamic-shortcut-tooltip-reload = 重新載入目前頁面（{ $shortcut }）
+dynamic-shortcut-tooltip-stop = 停止載入此頁面（{ $shortcut }）
 dynamic-shortcut-tooltip-downloads = 顯示目前下載進度 ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = 以全螢幕模式顯示視窗 ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = 開啟新視窗 ({ $shortcut })
@@ -1375,6 +1377,8 @@ dynamic-shortcut-tooltip-new-tab = 開啟新分頁 ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     開啟新分頁（{ $shortcut }）
     長按即可開啟新容器分頁
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = 重設頁面縮放大小（{ $shortcut }）
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = 重設頁面縮放大小（{ $shortcut }）
 dynamic-shortcut-tooltip-zoom-in = 放大（{ $shortcut }）
