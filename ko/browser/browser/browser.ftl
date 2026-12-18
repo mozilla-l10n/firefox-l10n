@@ -1362,6 +1362,7 @@ dynamic-shortcut-tooltip-new-tab-container =
     새 컨테이너 탭을 열려면 길게 누르세요
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = 확대/축소 초기화 ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = 축소 ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
