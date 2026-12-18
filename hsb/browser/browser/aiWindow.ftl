@@ -862,6 +862,9 @@ smartwindow-tasks-history-error-timeout = Strona je předołho trjebała, zo by 
 smartwindow-tasks-history-error-budget = { -smart-window-brand-name } jo swój tydźenski limit za kontrole docpěło. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } jo nětko swój naprašowanski limit docpěło. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
 smartwindow-tasks-history-error-too-large = Bě přewjele wobsaha strony za přirunanje w jednej kontroli. Tutón nadawk budźe to za přichodny planowany cas znowa spytać.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } je wućežene. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } na chwilu z přewjele naprašowanjemi wobchadźa. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } je na chwilu zwiskej naprašowanjow zadźěwało. Tutón nadawk budźe to za přichodny planowany čas znowa spytac.
 smartwindow-tasks-history-error-canceled = Sće tutu kontrolu zastajił, prjedy hač je so skónčiła, tohodla njeje so ničo přirunało.
 
 ## Smartbar command palette
