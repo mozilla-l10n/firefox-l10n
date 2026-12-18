@@ -525,8 +525,20 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Talìa i to nzingalibbra ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Scàrrica a pàggina currenti arrè ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stagghia scarricamentu di sta pàggina ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Mustra u prugressu dî scarricamenti ’n cursu ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Grapi na finestra nova ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Grapi na scheda nova ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Grapi na scheda nova ({ $shortcut })
+    Teni ammaccatu pi gràpiri na scheda di cuntinituri nova
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Risetta u liveḍḍu dâ grannizza ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Cchiù granni ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Cchiù nicu ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Cancia mudalità liggiuta ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
