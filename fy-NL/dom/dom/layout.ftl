@@ -9,14 +9,38 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = It ‘coords’-attribút fan de <area shape="rect">-tag is net yn ‘lofterkant, boppekant, rjochterkant, ûnderkant’-yndieling.
+layout-image-map-circle-wrong-number-of-coords = It ‘coords’-attribút fan de <area shape="circle">-tag is net yn ‘sintrearre-x, sintrearre-y, straal’-yndieling.
+layout-image-map-circle-negative-radius = It ‘coords’-attribuut fan de <area shape="circle">-tag hat in negative straal.
+layout-image-map-poly-wrong-number-of-coords = It ‘coords’-attribuut fan de <area shape="poly">-tag is net yn it ‘x1, y1, x2, y2 …’-yndieling.
+layout-image-map-poly-odd-number-of-coords = It ‘coords’-attribuut fan de <area shape="poly">-tag mist de lêste ‘y’-koördinaat (de krekte yndieling is ‘x1, y1, x2, y2 …’).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Dizze website liket in ‘scroll-linked’ posysjonearringseffekt te brûken. Mooglik wurket dit net goed mei asyngroane panning; sjoch { $url } foar fierdere details en it bydragen oan de diskusje oer relatearre helpmiddelen en funksjes!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = By it renderjen fan it elemint <html> wurde de brûkte wearden fan CSS-eigenskippen ‘writing mode’, ‘direction’ en ‘text-orientiation’ op it elemint <html> oernommen út de berekkene wearden fan it elemint <body>, en net út de eigen wearden fan it elemint <html>. Oerweagje dizze eigenskippen yn te stellen op de :root CSS pseudoklasse. Sjoch ‘The Principal Writing Mode’ op { $url } foar mear ynformaasje.
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Skowferankering is útskeakele yn in skowkontener fanwegen te folle opienfolgjende oanpassingen ({ $adjustments }) mei te min totale ôfstân ({ $average } px gemiddeld, { $total } px totaal).
+layout-forced-layout-start = Lay-out waard forsearre eardat de side folslein laden wie. As stylesheets noch net laden binne, kin dit in flits fan net opmakke ynhâld feroarsaakje.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Animaasje kin net op de compositor útfierd wurde, omdat it gebied fan it frame ({ NUMBER($frameArea, useGrouping: "false") }) te grut is yn fergeliking mei de viewport (grutter as { NUMBER($limitArea, useGrouping: "false") })
 # Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
