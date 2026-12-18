@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = 변�
 layout-compositor-animation-warning-opacity-frame-inactive = ‘opacity’ 애니메이션에 대해서 프레임이 활성화 표시가 되어 있지 않기 때문에 애니메이션을 컴포지터에서 실행할 수 없음
 layout-compositor-animation-warning-has-rendering-observer = 요소가 관찰자(-moz-elemen나 SVG clipping/masking)를 랜더링했기 때문에 애니메이션을 컴포지터에서 실행할 수 없음
 layout-compositor-animation-warning-has-current-color = ‘current-color’ 키프레임으로 컴포지터에서 ‘background-color’ 애니메이션을 실행할 수 없습니다.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 잠재적인 앵커 및 그 상위 애니메이션의 애니메이션은 컴포지터에서 실행할 수 없음
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
