@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = & ڈیفالٹ فولڈر كریو استیمال
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ڈاونلوڈ فولڈر ژعریو
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] یہ نئو پروفائل بناونئ خٲطرئ دبئویومكلیو۔
+       *[other] یہ نئو پروفائل بناونئ خٲطرئ دبٲویومكلیو۔
+    }
+create-profile-name-empty = خٲلی پروفائل ناوس چھُ نئ اجازتھ۔
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = کریکٹرس چُھ نْہ اجازت پروفایل ناون منز۔ مہربأنی کْرتھ ژأریو اکھ الگ ناو۔"{ $character }"
+create-profile-name-exists = یم۪ی ناوُك  پروفائل چھُ گڈئی موجود ۔مہربئنی كریتھ ژعریو بدل ناو۔
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = پروفائل  بناوُن ناکامیاب
+create-profile-creation-failed-message = پروفائل ہیك نئ بنئویتھ۔ ممکنہ  چھُ ژعرمُت فولڈر چھُنئ ل۪یكھنس قئبل۔
