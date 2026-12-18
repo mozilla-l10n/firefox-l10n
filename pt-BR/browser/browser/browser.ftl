@@ -1385,6 +1385,7 @@ toolbar-button-zoom-in-without-shortcut =
 dynamic-shortcut-tooltip-downloads = Exibir o progresso dos downloads em andamento ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Janela em tela inteira ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Abrir uma nova janela ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Reduzir ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
