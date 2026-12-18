@@ -684,6 +684,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Kythe yer buikmerks ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Reload current page ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stap loadin this page ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Kythe the progress o ongaun doonloads ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Kythe the windae in hale screen ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Open a new windae ({ $shortcut })
@@ -692,10 +694,13 @@ dynamic-shortcut-tooltip-new-tab = Open a new tab ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Open a new tab ({ $shortcut })
     Press and haud fur tae open a new conteener tab
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Reset zoom level ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Reset zoom level ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zoom in ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Zoom oot ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Toggle reader view ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
