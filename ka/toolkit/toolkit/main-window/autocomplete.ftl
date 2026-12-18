@@ -33,6 +33,8 @@ autocomplete-use-generated-password = საიმედოდ შედგე�
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } დაიმახსოვრებს ამ პაროლს მოცემული საიტისთვის.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = ამ საიტიდან
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = შესვლის მონაცემის ჩასწორება
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = პაროლების მართვა
 
