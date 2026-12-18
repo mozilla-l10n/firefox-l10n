@@ -595,3 +595,52 @@ smartwindow-tasks-page-group-paused = ਵਿਰਾਮ ਹੈ
 #   $count (number) - The number of tasks in the group
 #   $limit (number) - The maximum number of tasks the group can hold
 smartwindow-tasks-page-group-count-of-limit = { $limit } ਵਿੱਚੋਂ { $count }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] { $count } ਹੋਰ ਵੇਖਾਓ
+       *[other] { $count } ਹੋਰ ਵੇਖਾਓ
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = ਘੱਟ ਵੇਖਾਓ
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = ਇਸ ਟਾਸਕ ਲਈ ਨਾਂ ਦਿਓ।
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = ਟਾਸਕ ਦਾ ਵੇਰਵੇ ਵੇਖਾਓ
+smartwindow-tasks-form-add-page =
+    .aria-label = ਸਫ਼ੇ ਨੂੰ ਜੋੜੋ
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = ਨਤੀਜਾ
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = ਰੋਜ਼ਾਨਾ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-sunday = ਹਫ਼ਤੇਵਾਰ ਐਤਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-monday = ਹਫ਼ਤੇਵਾਰ ਸੋਮਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-tuesday = ਹਫ਼ਤੇਵਾਰ ਮੰਗਲਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-wednesday = ਹਫ਼ਤੇਵਾਰ ਬੁੱਧਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-thursday = ਹਫ਼ਤੇਵਾਰ ਵੀਰਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-friday = ਹਫ਼ਤੇਵਾਰ ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+smartwindow-tasks-details-schedule-weekly-saturday = ਹਫ਼ਤੇਵਾਰ ਸ਼ਨਿੱਚਰਵਾਰ ਨੂੰ { DATETIME($time, timeStyle: "short") } ਵਜੇ ਜਾਂਚ ਕਰੋ
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = ਸਰਗਰਮ
+smartwindow-tasks-status-paused = ਵਿਰਾਮ ਹੈ
