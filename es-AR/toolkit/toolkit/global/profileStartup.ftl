@@ -26,6 +26,7 @@ profile-locked-unlocker-message =
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = Perfil faltante
 profile-missing-message = Su perfil { -brand-product-name } no puede cargarse. Puede estar faltando o ser inaccesible.
 
 ## Prompts displayed at startup when the encryption state of the profile

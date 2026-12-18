@@ -65,6 +65,8 @@ profile-selection-delete-message =
     ¿Desea borrar los archivos del perfil?
 profile-selection-delete-files-button = Borrar archivos
 profile-selection-dont-delete-files-button = No borrar archivos
+profile-selection-deletion-failed-title = Falló el borrado
+profile-selection-deletion-failed-message = El perfil no pudo ser borrado porque podría estar en uso.
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
