@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Tuqqna-agi mačč d taɣelsant. Inekcam ye
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Seqdec awal uffir yettwasirewen s wudem aγelsan
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ad isekles awal uffir i usmel-agi.
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Sefrek awalen uffiren
 
