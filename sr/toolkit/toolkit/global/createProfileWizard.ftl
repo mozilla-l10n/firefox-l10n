@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Користи подразумевану фасциклу
     .accesskey = К
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Избор фасцикле профила
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Кликните на „Готово” да бисте направили профил.
+       *[other] Кликните на „Заврши” да бисте направили профил.
+    }
+create-profile-name-empty = Назив профила не може бити празан.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Знак „{ $character }“ не може бити део имена профила. Изаберите другачије име.
+create-profile-name-exists = Профил под овим називом већ постоји. Изаберите другачије име.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Неуспешно стварање профила
+create-profile-creation-failed-message = Није могуће направити профил. Вероватно је одабрана фасцикла само за читање.
