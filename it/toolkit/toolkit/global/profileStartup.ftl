@@ -33,6 +33,10 @@ profile-missing-message = Impossibile caricare il profilo { -brand-product-name 
 ## databases (database-at-rest encryption) doesn’t match the configuration
 ## of the application.
 
+profile-encrypted-but-pref-off-title = Profilo crittato
+profile-encrypted-but-pref-off-message = Il profilo di { -brand-product-name } contiene database crittati, ma questa versione di { -brand-product-name } è configurata per aprirli senza crittografia. Per evitare di danneggiare il profilo, { -brand-product-name } non verrà avviato. Attiva la crittografia dei database nelle impostazioni o nei criteri aziendali e riprova.
+profile-not-encrypted-but-pref-on-title = Migrazione del profilo necessaria
+profile-not-encrypted-but-pref-on-message = Il profilo di { -brand-product-name } contiene database non crittati, ma questa versione di { -brand-product-name } è impostata per utilizzare la crittografia. { -brand-product-name } non può migrare automaticamente i dati già presenti. Disattiva l’obbligo di crittografia oppure utilizza un nuovo profilo per proseguire.
 
 ##
 
