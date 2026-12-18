@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Erabili modu seguruan sortutako pasahitz b
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name }(e)k webgune honetarako pasahitz hau gordeko du.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Webgune honetatik
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Editatu saio-hasiera
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Kudeatu pasahitzak
 
