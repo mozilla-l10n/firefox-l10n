@@ -29,8 +29,12 @@ autocomplete-insecure-login-warning = חיבור זה אינו מאובטח. פ�
 
 # Fills a newly generated password into the password field.
 autocomplete-use-generated-password = שימוש בססמה אקראית מאובטחת
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = ‏{ -brand-shorter-name } ישמור ססמה זו עבור אתר זה.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = מאתר זה
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = ניהול ססמאות
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
