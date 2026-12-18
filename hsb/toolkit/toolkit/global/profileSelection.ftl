@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = u
 profile-has-selectable-profiles-title = Profil, kotryž je z druhimi profilemi zwjazany, njeda so zhašeć
 profile-has-selectable-profiles-message = Zo byšće tutón profil zhašał, wočińće jón a wubjerće „Profile rjadować“ z wotrězka profilow menija { -brand-short-name }. Po tym zo sće přidatne profile zhašał, kotrež sće tu załožił, móžeće so k about:profiles wróćić a tutón profil zhašeć.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } znowa startować
+profile-selection-flush-failed-exit-button = Skónčić
