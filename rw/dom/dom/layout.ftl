@@ -29,6 +29,12 @@ layout-image-map-poly-odd-number-of-coords = Ibiranga "coords" by'itagi ya <area
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Ikivugwa kyatawe.
+css-declaration-skipped = Simbuka ku kivugwa gikurikiye.
+css-declaration-expected = Hateganywaga ikivugwa ariko haboneka '{ $snippet }'.
+css-unknown-property = Indangakintu itazwi '{ $snippet }'.
+css-unknown-at-rule = ku-itegeko itamenyekanye cyangwa ikosa yo kugenzura ku-itegeko '{ $snippet }'.
+css-namespace-unexpected-token = Akamenyetso katunguranye muri @namespace: '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,6 +43,20 @@ layout-image-map-poly-odd-number-of-coords = Ibiranga "coords" by'itagi ya <area
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Itsinda y'amategeko yirengagijwe kubera itoranya mbi.
+css-selector-expected = Utoranya irateganyijwe.
+css-selector-dangling-combinator = Ikijyaniranya kibambye.
+css-class-selector-not-identifier = Hateganywaga ikiranga ky'ubwoko bw'itoranya ariko haboneka '{ $snippet }'.
+css-type-selector-not-type = Hateganywaga izina ry'ikigize cyangwa '*' ariko haboneka '{ $snippet }'.
+css-unknown-namespace-prefix = Imbanziriza mwanyamazina itazwi '{ $snippet }'.
+css-attribute-name-expected = Hateganywaga ikiranga ky'izina y'ikiranga ariko haboneka '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Hateganywaga izina ry'ikiranga cyangwa umwamyamazina ariko haboneka '{ $snippet }'.
+css-attribute-selector-no-bar = Hateganywaga '|' ariko haboneka '{ $snippet }'.
+css-attribute-selector-unexpected-token = Akamenyetso katunguranye mw'itoranya y'ikiranga: '{ $snippet }'.
+css-attribute-selector-bad-value = Hateganywaga ikiranga cyangwa ikurikiranyanyuguti y'umubare mw'itoranya y'ikiranga ariko haboneka '{ $snippet }'.
+css-pseudo-selector-bad-name = Hateganywaga ikiranga ky'ikitwa ko ari ubwoko cyangwa ikyitwa ko ari ikigize ariko haboneka '{ $snippet }'.
+css-pseudo-selector-unknown = Ikyitwa ko ari ubwoko cyangwa ikyitwa ko ari ikigize '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Hateganywaga ikiranga ky'ikitwa ko ari ubwoko cyangwa ikyitwa ko ari ikigize ariko haboneka '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
