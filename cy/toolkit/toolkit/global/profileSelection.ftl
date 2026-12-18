@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = p
 profile-has-selectable-profiles-title = Methu â dileu proffil sy'n gysylltiedig â phroffiliau eraill
 profile-has-selectable-profiles-message = I ddileu'r proffil hwn, agorwch ef a dewis "Rheoli proffiliau" o adran proffiliau dewislen { -brand-short-name }. Ar ôl dileu unrhyw broffiliau ychwanegol rydych wedi'u creu yma, gallwch ddychwelyd i about:profiles a dileu'r proffil hwn.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Ailgychwyn { -brand-short-name }
+profile-selection-flush-failed-exit-button = Gadael
