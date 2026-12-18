@@ -5,7 +5,25 @@
 
 ### Import Logins Autocomplete
 
+
+## Variables:
+##   $host (String) - Host name of the current site.
+
+
+##
+
 autocomplete-import-learn-more = قلوه دووسته بۊین
+
+## Login autocomplete
+
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = ز ای وبگه
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = دؽوۉداری رزما
+
+## Secondary actions shown on form autocomplete dropdown rows.
+## Gated by the browser.autocomplete.removeRecords.enabled pref.
+
 
 ## Confirmation shown before a record is removed from the autocomplete dropdown.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.

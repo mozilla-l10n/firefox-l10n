@@ -35,3 +35,9 @@ primary-password-prompt-message = رزم ٱسلی خوتووݩ ن بزنین.
 password-manager-no-username-placeholder = بؽ نوم منتوری
 password-manager-confirm-password-change = تاییڌ آلشت رزم
 password-manager-select-username = پسند کۊنین کو و من ٱووڌن ورۊ رسۊوی بۊ:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })
