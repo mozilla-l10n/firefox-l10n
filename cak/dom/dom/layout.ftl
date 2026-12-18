@@ -56,6 +56,16 @@ layout-compositor-animation-warning-has-current-color = Ri taq silob'äl ‘rub'
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Xq'at ri q'alajirisanem.
+css-declaration-skipped = Repun kan k'a pa ri jun chik q'alajirisanem.
+css-declaration-expected = Oyob'en jun q'ajarisanem, xa xe chi xilitäj '{ $snippet }'.
+css-unknown-property = Man etaman ta ruwäch ri ichinil '{ $snippet }'.
+css-value-parsing-error = Sachoj toq xnik'öx ri rejqalem '{ $snippet }'.
+css-unknown-at-rule = Man netamäx ta ruwäch ri b'eyal at o nisach toq nusik'ij ri b'eyal at '{ $snippet }'.
+css-namespace-unexpected-token = Man oyob'en ta ri token chupma ri @namespace: '{ $snippet }'.
+css-keyframes-bad-name = K'utüy oyob'en richin ri rub'i' @keyframes b'eyal.
+css-import-rule-disallowed = @import b'eyal k'a man e okel ta pa ruxaq b'anikil yenuk'.
+css-unknown-font-face-descriptor = Man etaman ta ruwäch ri tzijöy '{ $snippet }' pa @font-face rub'eyal.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -64,10 +74,33 @@ layout-compositor-animation-warning-has-current-color = Ri taq silob'äl ‘rub'
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Xerepüx kan ri molaj taq b'eyal ruma jun itzel cha'onel.
+css-selector-expected = Oyob'en jun cha'onel.
+css-selector-dangling-combinator = Pajon tununel.
+css-class-selector-not-identifier = Oyob'en jun tz'etöy richin ri cha'öy ruwäch, xa xe chi xilitäj '{ $snippet }'.
+css-type-selector-not-type = Oyob'en rub'i' jun tikomal o '*', xa xe chi xilitäj '{ $snippet }'.
+css-unknown-namespace-prefix = Man etaman ta ruwäch ri '{ $snippet }' ruwäch rutzij ruk'ojlib'al b'i'aj.
+css-attribute-name-expected = Oyob'en jun tz'etöy kichin ri kib'i' taq b'anikil, xa xe chi xilitäj '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Oyob'en jun rub'i' b'anikil o rukojlib'al b'i'aj, xa xe chi xilitäj '{ $snippet }'.
+css-attribute-selector-no-bar = Oyob'en '|', xa xe chi xilitäj '{ $snippet }'.
+css-attribute-selector-unexpected-token = Man oyob'en ta ri token pa rucha'onel b'anikil: '{ $snippet }'.
+css-attribute-selector-bad-value = Oyob'en jun tz'etöy o cholajil richin retal pa rucha'öy b'anikil, xa xe chi xilitäj '{ $snippet }'.
+css-pseudo-selector-bad-name = Oyob'en jun tz'etöy richin ri pseudo-clase o pseudo-elemento, xa xe chi xilitäj '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Oyob'en ri ruk'isib'äl jun cha'onel o jun pseudo-ruwäch rusamaj winäq chi rij jun pseudo-ch'akulal, xa xe chi xilitäj ri pseudo-ruwäch '{ $snippet }'.
+css-pseudo-selector-unknown = Man etaman ta kiwäch pseudo-ruwäch or pseudo-ch'akulal '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Oyob'en jun tz'etöy achi'el ko'öl etal richin ri pseudo-ruwäch, xa xe chi xilitäj '{ $snippet }'.
+css-never-matching-host-selector = Ri :host cha'onel pa ‘{ $snippet }’ e k'o taq rusamajib'al chuqa' rik'in jub'a' majub'ey xtuk'äm ri'. ¿Rik'in jub'a' anojin nawokisaj ri  :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Man oyob'en ta ri k'alab'anel pa kicholb'al tob'äl.
+css-media-query-unexpected-token = Man oyob'en ta ri token ‘ { $snippet }’ pa kicholb'al tob'äl.
+css-media-query-expected-feature-name = Oyob'en rub'i' jun richinil tob'äl, xa xe chi xilitäj '{ $snippet }'.
+css-media-query-min-max-without-value = Ri taq ichinil min- o max- richin rupam k'ïy k'oxom k'o chi ya'on jun rejqalem.
+css-media-query-invalid-feature-value = Xilitäj jun man okel ta chi rajilab'al jun kichinil taq tob'äl.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Ri ruchi' yalan nïm richin ri ‘dashed’ b'anikil (ri ruchi' ja ri 100000px). Tz'aqon rutzub'al.
+css-border-radius-too-large-dotted = Ri ruchi' yalan nïm richin ri ‘dotted’ b'anikil (ri ruchi' ja ri 100000px). Tz'aqon rutzub'al.
