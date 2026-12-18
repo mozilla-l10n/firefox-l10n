@@ -61,18 +61,49 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animationen ei
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaration ignoriert.
+css-declaration-skipped = Übersprungen bis zur nächsten Deklaration
+css-unknown-property = Unbekannte Eigenschaft '{ $snippet }'.
+css-value-parsing-error = Fehler beim Verarbeiten des Wertes für '{ $snippet }'.
+css-unknown-at-rule = Unerkannte at-Regel oder Fehler beim Verarbeiten der at-Regel '{ $snippet }'.
+css-namespace-unexpected-token = Unerwartetes Token in @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Identifikator für Name einer @keyframes-Regel erwartet.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property-Syntax-Deskriptor fehlt.
+css-property-syntax-empty = @property-Syntax-Deskriptor ist leer.
+css-property-syntax-expected-pipe = @property-Syntax-Deskriptor '{ $snippet }' enthält Komponenten ohne ein Pipe ('|') zwischen ihnen.
+css-property-syntax-invalid-name-start = @property-Syntax-Deskriptor '{ $snippet }' enthält einen Komponentennamen, der mit einem ungültigen Zeichen beginnt.
+css-property-syntax-invalid-name = @property-Syntax-Deskriptor '{ $snippet }' enthält einen Komponentennamen mit einem ungültigen Zeichen.
+css-property-syntax-unclosed-data-type-name = @property-Syntax-Deskriptor '{ $snippet }' enthält einen nicht geschlossenen Datentypnamen.
+css-property-syntax-unexpected-eof = @property-Syntax-Deskriptor '{ $snippet }' ist unvollständig.
+css-property-syntax-unknown-data-type-name = @property-Syntax-Deskriptor '{ $snippet }' enthält einen unbekannten Datentypnamen.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property-inherits-Deskriptor fehlt.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property-inherits-Deskriptor '{ $snippet }' passt nicht zur angegebenen Syntax.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Regelsatz wegen ungültigem Selektor ignoriert.
+css-selector-expected = Selektor erwartet.
+css-selector-dangling-combinator = Falsch verwendeter Kombinator.
+css-class-selector-not-identifier = Identifikator für Klassenselektor erwartet, aber '{ $snippet }' gefunden.
+css-type-selector-not-type = Elementname oder '*' erwartet, aber '{ $snippet }' gefunden.
+css-unknown-namespace-prefix = Unbekanntes Namespace-Präfix '{ $snippet }'.
+css-attribute-name-expected = Identifikator für Attributname erwartet, aber '{ $snippet }' gefunden.
+css-attribute-name-or-namespace-expected = Attributname oder Namespace erwartet, aber '{ $snippet }' gefunden.
+css-attribute-selector-no-bar = '|' erwartet, aber '{ $snippet }' gefunden.
+css-attribute-selector-unexpected-token = Unerwartetes Token im Attribut-Selektor: '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Unerwarteter Operator in Medienliste
+css-media-query-unexpected-token = Unerwartetes Token '{ $snippet }' in Medienliste
 
 ## CSS rendering warnings, reported in the web console.
 
