@@ -1391,6 +1391,11 @@ dynamic-shortcut-tooltip-new-tab = Abrir una nueva pestaña ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Abra una nueva pestaña ({ $shortcut })
     Mantenga presionado para abrir una nueva pestaña de contenedor
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reiniciar nivel de zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Acercar ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Alejar ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Intercambiar vista de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
