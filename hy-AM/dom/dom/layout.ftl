@@ -56,6 +56,16 @@ layout-compositor-animation-warning-has-current-color = «background-color»-ի 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Հռչակագիրն անտեսվեց:
+css-declaration-skipped = Անցա հաջորդ հռչակագրին
+css-declaration-expected = Սպասում էի հռչակագիր բայց գտա «{ $snippet }»:
+css-unknown-property = Անհայտ Հատկանիշ «{ $snippet }»:
+css-value-parsing-error = '{ $snippet }' -ի արժեքի ֆարսինգի սխալ:
+css-unknown-at-rule = Անծանոթ @ կանոն, կամ «{ $snippet }» @ կանոնի վերլուծության սխալմունք:
+css-namespace-unexpected-token = Անսպասելի նշադրում @namespace կանոնում՝. «{ $snippet }»
+css-keyframes-bad-name = @keyframes կանոնի անվանման համար սպասվում էր նույնացուցիչ:
+css-import-rule-disallowed = @import-ի կանոնները դեռևս վավեր չեն կառուցված ոճերի թերթերում:
+css-unknown-font-face-descriptor = Անհայտ բնութագրիչ` '{ $snippet }' @font-face կանոնում:
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -64,10 +74,32 @@ layout-compositor-animation-warning-has-current-color = «background-color»-ի 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Կանոնակուտն առհամարվեց վատ ընտրիչի պատճառով:
+css-selector-expected = Սպասում էի ընտրիչ:
+css-selector-dangling-combinator = Կախված համատեղիչ:
+css-class-selector-not-identifier = Սպասում էի որոշիչ դասի ընտրիչի համար բայց գտա «{ $snippet }»:
+css-type-selector-not-type = Սպասում էի հոդի անուն կամ '*', բայց գտա «{ $snippet }»:
+css-unknown-namespace-prefix = Անհայտ անվանատիրույթի նախածանց «{ $snippet }»:
+css-attribute-name-expected = Սպասում էի որոշիչ հատկանիշի անվան համար, բայց գտա «{ $snippet }»:
+css-attribute-name-or-namespace-expected = Սպասում էի հատկանիշի անուն կամ անվանատիրույթ, բայց գտա «{ $snippet }»
+css-attribute-selector-no-bar = Սպասում էի '|', բայց գտա «{ $snippet }»:
+css-attribute-selector-unexpected-token = Անսպասելի նշադրում հատկանիշի ընտրիչի մեջ. «{ $snippet }»:
+css-attribute-selector-bad-value = Սպասում էի որոշիչ կամ տառաշար որպես հատկանիշի ընտրիչի արժեք, բայց գտա «{ $snippet }»:
+css-pseudo-selector-bad-name = Սպասում էի որոշիչ կեղծ-դասի կամ կեղծ-հոդի համար, բայց գտա «{ $snippet }»
+css-pseudo-selector-end-or-user-action = Օգտատիրոջ գործողության ընտրիչի կամ կեղծ-դասի ավարտը սպասվում էր կեղծ տարրից հետո, բայց գտնվեց ‘{ $snippet }’։
+css-pseudo-selector-unknown = Անհայտ կողճ կարգ կամ կեղծ տարր՝ '{ $snippet }':
+css-pseudo-class-argument-not-identifier = Սպասվում էր փսեվդո-կլասի պարամետրական իդենտիֆիկատոր, բայց հայտնաբերվեց '{ $snippet }':
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Մեդիայի ցանկում անսպասելի օպերատոր։
+css-media-query-unexpected-token = Անսպասելի կոդնշան ‘{ $snippet }’ մեդիայի ցանկում։
+css-media-query-expected-feature-name = Ակնկալվում է մեդիա առանձնահատուկ անուն,բայց հայտնաբերվում է '{ $snippet }'.
+css-media-query-min-max-without-value = Մեդիա կարգավորումները պետք է ունենան Մին. կամ Մաքս. արժեքներ:
+css-media-query-invalid-feature-value = Հայտնաբերվեց մեդիա առանձնահատկության համար անվավեր արժեք.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Եզրագծի շարավիղը չափազանց մեծ է ՝ ‘dashed’ ոճով (սահմանը 100000px է)։ Ներկայացվում է կարծր կերպով։
+css-border-radius-too-large-dotted = Սահմանի շառավղը չափազանց մեծ է ‘dotted’ ոճով (սահմանը 100000px է): Ներկայացնում է որպես կարծր։
