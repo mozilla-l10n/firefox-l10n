@@ -201,6 +201,21 @@ toolbar-button-save-page-without-shortcut =
     .label = Rûpelê tomar bike
     .tooltiptext = Vê rûpelê qeyd bike
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Bijareyên te nîşan dide ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Rewşa jêbarkirinên niha dewam dikin nîşan bide ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Pencereyê tam ekran nîşan bide ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Pencereyeke nû veke ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
