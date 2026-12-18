@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = "coords" 속성 (<area shape="rect">)이 "left,top,right,bottom" 형식 내에 있지 않습니다.
+layout-image-map-circle-wrong-number-of-coords = "coords" 속성 (<area shape="circle">)이 "center-x,center-y,radius" 형식 내에 있지 않습니다.
+layout-image-map-circle-negative-radius = "coords" 속성 (<area shape="circle">)이 음수값을 가지고 있습니다.
+layout-image-map-poly-wrong-number-of-coords = “coords” 속성 (<area shape="poly">)에 “x1,y1,x2,y2 …” 형식이 생략되어 있습니다.
+layout-image-map-poly-odd-number-of-coords = “coords” 속성 (<area shape="poly">)에 “y” 값이 생략되어 있습니다. (정확한 예:  “x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = 이 사이트는 스크롤과 연동된 위치 효과를 사용하는 것으로 보입니다. 이 기능은 비동기 패닝과 잘 작동하지 않을 수 있습니다; 보다 상세한 정보는 { $url } 을 참고하시고 관련된 도구와 기능에 관한 토론에 참여해 보세요!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
