@@ -25,6 +25,11 @@ autocomplete-import-learn-more = Lär dig mer
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Denna anslutning är inte säker. Inloggningar som anges här kan äventyras.
 
+## Login autocomplete
+
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Hantera lösenord
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
