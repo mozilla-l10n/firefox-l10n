@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Қауіпсіз генерациялан�
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } бұл парольді бұл веб-сайты үшін сақтайды
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Бұл веб-сайттан
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Логинді түзету
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Парольдерді басқару
 
