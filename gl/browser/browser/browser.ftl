@@ -1029,6 +1029,9 @@ dynamic-shortcut-tooltip-stop = Deter a carga desta páxina ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Amosar a xanela en pantalla completa ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Restabelecer a ampliación ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Restabelecer a ampliación ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Ampliar ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Reducir ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Conmutar a vista de lectura ({ $shortcut })
 
