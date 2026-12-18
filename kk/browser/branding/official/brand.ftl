@@ -25,4 +25,4 @@
 # remain unchanged across different versions (Nightly, Beta, etc.).
 -brand-product-name = Firefox
 -vendor-short-name = Mozilla
-trademarkInfo = Firefox және Firefox логотипі Mozilla Foundation ұйымының сауда белгілері болып табылады.
+trademarkInfo = Firefox және Firefox логотиптері — Mozilla Foundation ұйымының тауар белгілері.

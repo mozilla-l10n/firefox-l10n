@@ -495,6 +495,8 @@ smartwindow-tasks-button =
 smartwindow-tasks-panel-title = Görevler
 # Label above tasks that newly met their condition since the panel was last opened
 smartwindow-tasks-panel-new-matches = Yeni eşleşmeler
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = En son
 smartwindow-tasks-panel-empty-title = Kontrole daha az zaman ayırın
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
@@ -503,6 +505,10 @@ smartwindow-tasks-panel-result-no-match = Eşleşme bulunamadı
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Kontrol edilemedi
 smartwindow-tasks-panel-create = Görev oluştur
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Görev oluştur
+    .title = Maksimum etkin görev sınırına ulaştınız. Yeni görev eklemek için mevcut görevlerden birini duraklatın veya silin.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Yeni görev oluştur
 smartwindow-tasks-panel-manage = Görevleri yönet
@@ -513,6 +519,13 @@ smartwindow-tasks-panel-manage = Görevleri yönet
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Eşleşme bulundu
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name(form: "uppercase-singular") } izlediğiniz sayfada bir eşleşme buldu.
+       *[other] { -smart-window-brand-name(form: "uppercase-singular") } izlediğiniz sayfalarda bir eşleşme buldu.
+    }
 smartwindow-tasks-notification-snooze = Ertele
 smartwindow-tasks-notification-dismiss = Kapat
 # Desktop notification shown right after the user creates a monitor that
