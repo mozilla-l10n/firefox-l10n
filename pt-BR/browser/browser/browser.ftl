@@ -1382,9 +1382,13 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Recarregar página atual ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Interromper o carregamento desta página ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Exibir o progresso dos downloads em andamento ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Janela em tela inteira ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Abrir uma nova janela ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Redefinir o nível de zoom ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Reduzir ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
