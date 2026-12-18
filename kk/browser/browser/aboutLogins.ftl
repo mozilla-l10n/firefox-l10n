@@ -9,7 +9,7 @@ about-logins-login-filter2 =
     .placeholder = Парольдерді іздеу
 create-login-button =
     .title = Парольді қосу
-fxaccounts-sign-in-text = Парольдерді басқа құрылғыларда да пайдаланыңыз
+fxaccounts-sign-in-text = Парольдеріңізді басқа құрылғыларда да пайдаланыңыз
 fxaccounts-sign-in-sync-button = Синхрондау үшін кіру
 fxaccounts-avatar-button =
     .title = Тіркелгіні басқару
@@ -78,7 +78,7 @@ about-logins-list-section-week = Соңғы 7 күн
 ## Introduction screen
 
 about-logins-login-intro-heading-message = Парольдеріңізді қауіпсіз жерде сақтаңыз
-login-intro-description2 = { -brand-product-name } браузерінде сақтаған барлық пароль шифрленеді. Веб-сайт деректерінің сыртқа шығуын қадағалап отырамыз. Егер бұл сізге қатысты болса, хабарлаймыз. <a data-l10n-name="breach-alert-link">Көбірек білу</a>
+login-intro-description2 = { -brand-product-name } браузерінде сақтаған барлық парольдер шифрленеді. Веб-сайт деректерінің сыртқа шығуын қадағалап отырамыз. Егер бұл сізге қатысты болса, хабарлаймыз. <a data-l10n-name="breach-alert-link">Көбірек білу</a>
 login-intro-instructions-fxa2 = Кіру деректері сақталған құрылғыда тіркелгі жасаңыз немесе тіркелгіңізге кіріңіз.
 login-intro-instructions-fxa-settings = Баптаулар > Синхрондау > Синхрондауды іске қосу… тармағына өтіңіз. «Парольдер» құсбелгісін қойыңыз.
 login-intro-instructions-fxa-passwords-help = Қосымша көмек алу үшін <a data-l10n-name="passwords-help-link">парольдер бойынша қолдау</a> бетін ашыңыз.
@@ -164,7 +164,7 @@ about-logins-export-password-os-auth-dialog-message2-macosx = сақталған
 
 ## Primary Password notification
 
-about-logins-primary-password-notification-message = Сақталған кіру деректері мен парольдерді көру үшін басты парольді енгізіңіз
+about-logins-primary-password-notification-message = Сақталған кіру деректері мен парольдерді көру үшін басты пароліңізді енгізіңіз
 master-password-reload-button =
     .label = Кіру
     .accesskey = к
@@ -181,7 +181,7 @@ about-logins-confirm-delete-dialog-title2 = Парольді өшіру кере
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Бұл әрекетті болдырмау мүмкін емес.
 # Message for modal to confirm the deletion of one saved password when per-device sync is enabled
-about-logins-confirm-delete-dialog-message2 = Парольдер синхрондалатын әр құрылғыда бұл пароль { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+about-logins-confirm-delete-dialog-message2 = Парольдеріңіз синхрондалатын әр құрылғыда бұл пароль { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
 about-logins-confirm-remove-dialog-confirm-button = Өшіру
 # Confirm button for the modal to delete one saved password when per-device sync is enabled
 about-logins-confirm-delete-dialog-confirm-button = Өшіру
@@ -227,8 +227,8 @@ about-logins-confirm-remove-all-dialog-message2 =
 # Title for modal to confirm the removal of all saved passwords when user IS SYNCED
 about-logins-confirm-remove-all-sync-dialog-title2 =
     { $count ->
-        [one] { $count } парольді барлық құрылғыдан өшіру керек пе?
-       *[other] Барлық { $count } парольді барлық құрылғыдан өшіру керек пе?
+        [one] { $count } парольді барлық құрылғылардан өшіру керек пе?
+       *[other] Барлық { $count } парольді барлық құрылғылардан өшіру керек пе?
     }
 # Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
 about-logins-confirm-delete-all-sync-dialog-title =
@@ -239,21 +239,21 @@ about-logins-confirm-delete-all-sync-dialog-title =
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
-        [1] { -brand-short-name } браузерінде сақталған пароль синхрондалған барлық құрылғыдан өшіріледі. Осында көрсетілген деректердің сыртқа шығуы туралы ескертулер де өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
-       *[other] { -brand-short-name } браузерінде сақталған барлық пароль синхрондалған барлық құрылғыдан өшіріледі. Осында көрсетілген деректердің сыртқа шығуы туралы ескертулер де өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+        [1] { -brand-short-name } браузерінде сақталған пароль синхрондалған барлық құрылғыларыңыздан өшіріледі. Осында көрсетілген деректердің сыртқа шығуы туралы ескертулер де өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] { -brand-short-name } браузерінде сақталған барлық парольдер синхрондалған барлық құрылғыларыңыздан өшіріледі. Осында көрсетілген деректердің сыртқа шығуы туралы ескертулер де өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
     }
 # Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
 about-logins-confirm-delete-all-sync-dialog-message =
     { $count ->
-        [1] Парольдер синхрондалатын әр құрылғыда бұл пароль { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
-       *[other] Парольдер синхрондалатын әр құрылғыда бұл парольдер { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+        [1] Парольдеріңіз синхрондалатын әр құрылғыда бұл пароль { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] Парольдеріңіз синхрондалатын әр құрылғыда бұл парольдер { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
     }
 
 ##
 
 about-logins-confirm-export-dialog-title2 = Парольдерді экспорттау туралы ескертпе
 about-logins-confirm-export-dialog-message2 =
-    Экспорттағанда парольдер файлға оқуға болатын мәтін түрінде сақталады.
+    Экспорттағанда парольдеріңіз файлға оқуға болатын мәтін түрінде сақталады.
     Осы құрылғыны пайдаланатын басқа адамдар парольдеріңізді көрмеуі үшін, файлды пайдаланып болған соң өшірген жөн.
 about-logins-confirm-export-dialog-confirm-button2 = Экспорттауды жалғастыру
 about-logins-alert-import-message = Импорттау туралы толық есепті ашу
@@ -273,7 +273,7 @@ about-logins-breach-alert-link = { $hostname } адресіне өту
 ## Vulnerable Password notification
 
 about-logins-vulnerable-alert-title = Осал пароль
-about-logins-vulnerable-alert-text2 = Бұл пароль деректері сыртқа шыққан болуы мүмкін басқа тіркелгіде қолданылған. Бір кіру деректерін бірнеше жерде пайдалану барлық тіркелгіңізге қауіп төндіреді. Бұл парольді өзгертіңіз.
+about-logins-vulnerable-alert-text2 = Бұл пароль деректері сыртқа шыққан болуы мүмкін басқа тіркелгіде қолданылған. Бір кіру деректерін бірнеше жерде пайдалану барлық тіркелгілеріңізге қауіп төндіреді. Бұл парольді өзгертіңіз.
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-vulnerable-alert-link = { $hostname } адресіне өту
@@ -287,7 +287,7 @@ about-logins-vulnerable-alert-learn-more-link = Көбірек білу
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = { $loginTitle } сайты үшін осы пайдаланушы атымен сақталған жазба бар. <a data-l10n-name="duplicate-link">Сол жазбаға өту керек пе?</a>
 # This is a generic error message.
-about-logins-error-message-default = Бұл парольді сақтау кезінде қате шықты.
+about-logins-error-message-default = Бұл парольді сақтау кезінде қате орын алды.
 
 ## Login Export Dialog
 

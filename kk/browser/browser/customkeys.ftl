@@ -5,62 +5,62 @@
 
 ## Added shortcuts:
 
-customkeys-title = Пернетақта жарлықтары
+customkeys-title = Перне тіркесімдері
 customkeys-search = Іздеу:
 customkeys-change = Өзгерту
-customkeys-reset = Тастау
-customkeys-clear = Тазарту
+customkeys-reset = Бастапқы күйге келтіру
+customkeys-clear = Тіркесімді өшіру
 customkeys-new-key = Жаңа пернені басыңыз:
-customkeys-reset-all = Барлық жарлықтарды бастапқы мәнге тастау
+customkeys-reset-all = Барлық перне тіркесімдерін бастапқы күйге келтіру
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
-customkeys-conflict-confirm = Бұл кілт { $conflict } үшін тағайындалған болып тұр. Оны алмастырғыңыз келе ме?
-customkeys-reset-all-confirm = Барлық пернетақта жарлықтарын әдепкі мәндеріне қайтаруға сенімдісіз бе?
-customkeys-file-duplicate-tab = Бетті қосарлау
-customkeys-file-copy-tab-url = Бет URL-ін көшіру
-customkeys-file-focus-search = Іздеу жолағына фокустау
+customkeys-conflict-confirm = Бұл перне «{ $conflict }» әрекетіне бұрыннан тағайындалған. Оны ауыстырғыңыз келе ме?
+customkeys-reset-all-confirm = Барлық перне тіркесімдерін бастапқы күйге келтіру керек пе?
+customkeys-file-duplicate-tab = Беттің көшірмесін жасау
+customkeys-file-copy-tab-url = Беттің URL адресін көшіру
+customkeys-file-focus-search = Енгізу фокусын іздеу жолағына ауыстыру
 customkeys-history-reopen-tab = Соңғы жабылған бетті қайта ашу
 customkeys-history-reopen-window = Соңғы жабылған терезені қайта ашу
-customkeys-history-reopen-tab-current-window = Ағымдағы терезенің соңғы жабылған бетін қайта ашу
-customkeys-sidebar-toggle = Бүйір панелін көрсету/жасыру
-customkeys-view-bookmarks-toolbar = Бетбелгілер панелін көрсету/жасыру
+customkeys-history-reopen-tab-current-window = Осы терезеде соңғы жабылған бетті қайта ашу
+customkeys-sidebar-toggle = Бүйірлік панельді көрсету немесе жасыру
+customkeys-view-bookmarks-toolbar = Бетбелгілер панелін көрсету немесе жасыру
 customkeys-view-picture-in-picture = Суреттегі сурет
 customkeys-view-add-split-view = Бөлінген көріністі қосу
 # Separate is a verb
 customkeys-view-separate-split-view = Бөлінген көріністі ажырату
-customkeys-dev-tools = Веб-әзірлеуші құралдары
-customkeys-dev-inspector = DOM және стильдер бақылаушысы
+customkeys-dev-tools = Веб-әзірлеуші саймандары
+customkeys-dev-inspector = DOM мен стильдер инспекторы
 customkeys-dev-webconsole = Веб консолі
 customkeys-dev-debugger = JavaScript жөндеушісі
-customkeys-dev-network = Желі бақылаушысы
-customkeys-dev-style = Стильдер түзеткіші
+customkeys-dev-network = Желі мониторы
+customkeys-dev-style = Стильдер өңдегіші
 customkeys-dev-performance = Өнімділік
-customkeys-dev-storage = Жинақтауыш инспекторы
+customkeys-dev-storage = Сақтау қоймасының инспекторы
 customkeys-dev-dom = DOM
-customkeys-dev-accessibility = Қол жетімділік
-customkeys-dev-profiler-toggle = Өнімділік профильдеушісін іске қосу/тоқтату
-customkeys-dev-profiler-capture = Өнімділік профилін жазу
+customkeys-dev-accessibility = Қолжетімділік
+customkeys-dev-profiler-toggle = Өнімділік профильдеушісін іске қосу немесе тоқтату
+customkeys-dev-profiler-capture = Өнімділік профилін түсіру
 customkeys-category-navigation = Навигация
 customkeys-nav-back = Артқа
 customkeys-nav-forward = Алға
-customkeys-nav-home = Үйге
+customkeys-nav-home = Басты бетке өту
 customkeys-nav-reload = Қайта жүктеу
-customkeys-nav-reload-skip-cache = Қайта жүктеу (кэшті қайта анықтау)
+customkeys-nav-reload-skip-cache = Кэшті пайдаланбай қайта жүктеу
 customkeys-nav-stop = Тоқтату
-customkeys-nav-select-tab-1 = 1-ші бетке өту
-customkeys-nav-select-tab-2 = 2-ші бетке өту
-customkeys-nav-select-tab-3 = 3-ші бетке өту
-customkeys-nav-select-tab-4 = 4-ші бетке өту
-customkeys-nav-select-tab-5 = 5-ші бетке өту
-customkeys-nav-select-tab-6 = 6-шы бетке өту
-customkeys-nav-select-tab-7 = 7-ші бетке өту
-customkeys-nav-select-tab-8 = 8-ші бетке өту
+customkeys-nav-select-tab-1 = 1-бетке өту
+customkeys-nav-select-tab-2 = 2-бетке өту
+customkeys-nav-select-tab-3 = 3-бетке өту
+customkeys-nav-select-tab-4 = 4-бетке өту
+customkeys-nav-select-tab-5 = 5-бетке өту
+customkeys-nav-select-tab-6 = 6-бетке өту
+customkeys-nav-select-tab-7 = 7-бетке өту
+customkeys-nav-select-tab-8 = 8-бетке өту
 customkeys-nav-select-last-tab = Соңғы бетке өту
-customkeys-nav-toggle-mute = Дыбысты сөндіру/іске қосу
+customkeys-nav-toggle-mute = Дыбысты сөндіру немесе қосу
 customkeys-edit-find-previous = Алдыңғы сәйкестікті табу
-customkeys-edit-find-selection = Іздеу үшін таңдалғанды пайдалану
-customkeys-tools-screenshot = Скриншотты түсіру
-customkeys-tools-lock-windows = Жеке терезелерді құлыптау
+customkeys-edit-find-selection = Таңдалған мәтінді іздеу
+customkeys-tools-screenshot = Скриншот түсіру
+customkeys-tools-lock-windows = Жекелік шолу терезелерін құлыптау
 customkeys-category-split-view =
     .heading = Бөлінген көрініс
 customkeys-split-view-add-split-view = Бөлінген көріністі қосу
@@ -71,20 +71,20 @@ customkeys-split-view-reverse-tabs-split-view = Бөлінген көрініс 
 customkeys-split-view-close-tabs-split-view = Бөлінген көрініс беттерін жабу
 customkeys-category-navigation-2 =
     .heading = Навигация
-customkeys-caution-message = Бұл функция эксперименталды болып табылады және күткендегідей жұмыс істемеуі мүмкін.
+customkeys-caution-message = Бұл эксперименттік мүмкіндік және күткендей жұмыс істемеуі мүмкін.
 # Displayed in the new key field when the key that was pressed isn't valid.
 customkeys-key-invalid = Жарамсыз
 customkeys-shortcut-unassigned =
-    .placeholder = Жарлықты қосу
+    .placeholder = Перне тіркесімін қосу
 # Variables:
 # $keyLabel (string) - The name of the shortcut, e.g. “New Tab”.
-customkeys-shortcut-input = Келесі үшін жарлық: { $keyLabel }
+customkeys-shortcut-input = «{ $keyLabel }» әрекетінің перне тіркесімі
 customkeys-key-edit =
     .aria-label = Түзету
     .tooltiptext = Түзету
 customkeys-key-clear =
-    .aria-label = Тазарту
-    .tooltiptext = Тазарту
+    .aria-label = Тіркесімді өшіру
+    .tooltiptext = Тіркесімді өшіру
 customkeys-key-reset =
     .aria-label = Қалпына келтіру
     .tooltiptext = Қалпына келтіру
@@ -102,37 +102,37 @@ customkeys-key-unchangeable = (өзгерту мүмкін емес)
 # names these settings in your language. "set" here means "assigned".
 customkeys-key-system-assigned =
     { PLATFORM() ->
-        [macos] (macOS жүйесінің пернетақта баптауларында орнатылады)
-       *[other] (жүйеңіздің пернетақта баптауларында орнатылады)
+        [macos] (macOS жүйесінің пернетақта баптауларында тағайындалған)
+       *[other] (жүйенің пернетақта баптауларында тағайындалған)
     }
 
 ## Confirmation dialogs
 
-customkeys-conflict-confirm-title = Басқа жарлықты өшіру керек пе?
+customkeys-conflict-confirm-title = Басқа перне тіркесімін алып тастау керек пе?
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
-customkeys-conflict-confirm-body = Бұл кілтті «{ $conflict }» пайдаланып тұр.
+customkeys-conflict-confirm-body = Бұл перне «{ $conflict }» әрекетіне бұрыннан тағайындалған.
 customkeys-conflict-confirm-button-confirm = Сонда да қолдану
 customkeys-conflict-confirm-button-cancel = Бас тарту
-customkeys-conflict-unusable-title = Кілтті пайдалану мүмкін емес
+customkeys-conflict-unusable-title = Бұл пернені қолдану мүмкін емес
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
-customkeys-conflict-unusable-body = Бұл кілтті «{ $conflict }» пайдаланып келеді және оны пайдалану мүмкін емес.
-customkeys-reset-all-confirm-title = Бастапқы мәндерін қайтару керек пе?
-customkeys-reset-all-confirm-body = Сіз жасаған кез келген пернетақта жарлықтары өшірілетін болады.
-customkeys-reset-all-confirm-button-confirm = Бастапқы мәндерін қайтару
+customkeys-conflict-unusable-body = Бұл перне «{ $conflict }» әрекетіне бұрыннан тағайындалған, сондықтан оны қолдану мүмкін емес.
+customkeys-reset-all-confirm-title = Бастапқы тіркесімдерді қалпына келтіру керек пе?
+customkeys-reset-all-confirm-body = Өзіңіз тағайындаған барлық перне тіркесімдері өшіріледі.
+customkeys-reset-all-confirm-button-confirm = Бастапқы тіркесімдерді қалпына келтіру
 customkeys-reset-all-confirm-button-cancel = Бас тарту
 
 ## Sidebar
 
 customkeys-sidebar =
-    .aria-label = Бүйір панелі
+    .aria-label = Бүйірлік панель
 customkeys-title-heading =
-    .heading = Пернетақта жарлықтары
+    .heading = Перне тіркесімдері
 # Search is a verb, as in "search through shortcuts".
 customkeys-search-input =
-    .aria-label = Жарлықтардан іздеу
-    .placeholder = Жарлықтардан іздеу
-customkeys-description = { -brand-short-name } ішінде қалай жылжып, әрекеттесетініңізді басқарыңыз.
+    .aria-label = Перне тіркесімдерін іздеу
+    .placeholder = Перне тіркесімдерін іздеу
+customkeys-description = { -brand-short-name } браузерін пернетақтамен басқару жолын баптаңыз.
 customkeys-support-link-text = Көбірек білу
-customkeys-reset-all-button = Бастапқы мәндерін қайтару
+customkeys-reset-all-button = Бастапқы тіркесімдерді қалпына келтіру

@@ -5,7 +5,7 @@
 window-minimize-command =
     .label = Қайыру
 window-zoom-command =
-    .label = Масштаб
+    .label = Терезені жаю
 window-new-shortcut =
     .key = N
 window-minimize-shortcut =

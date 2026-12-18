@@ -7,9 +7,9 @@ contextual-manager-filter-input =
     .key = F
     .placeholder = Парольдерді іздеу
 contextual-manager-menu-more-options-button =
-    .title = Көбірек опциялар
+    .title = Қосымша әрекеттер
 contextual-manager-more-options-popup =
-    .aria-label = Көбірек опциялар
+    .aria-label = Қосымша әрекеттер
 
 ## Passwords
 
@@ -19,28 +19,28 @@ contextual-manager-passwords-command-import = Файлдан импорттау�
 contextual-manager-passwords-command-export = Парольдерді экспорттау
 contextual-manager-passwords-command-remove-all = Барлық парольдерді өшіру
 contextual-manager-passwords-command-delete-all = Барлық парольдерді өшіру
-contextual-manager-passwords-command-options = Опциялар
+contextual-manager-passwords-command-options = Баптаулар
 contextual-manager-passwords-command-help = Көмек
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
 # This message can be seen when attempting to export a password in about:logins on Windows.
-contextual-manager-passwords-export-os-auth-dialog-message-win = Парольдеріңізді экспорттау үшін, Windows ішіне кірудің есептік жазба мәліметтерін енгізіңіз. Бұл тіркелгілеріңіздің қауіпсіздігін қорғауға көмектеседі.
+contextual-manager-passwords-export-os-auth-dialog-message-win = Парольдеріңізді экспорттау үшін Windows жүйесіне кіру деректерін енгізіңіз. Бұл тіркелгілеріңізді қорғауға көмектеседі.
 # This message can be seen when attempting to export a password in about:logins
 # The macOS strings are preceded by the operating system with "Firefox is trying to "
 # and includes subtitle of "Enter password for the user "xxx" to allow this." These
 # notes are only valid for English. only provide the reason that account verification is needed. Do not put a complete sentence here.
 contextual-manager-passwords-export-os-auth-dialog-message-macosx = сақталған парольдерді экспорттау
 # This message can be seen when attempting to reveal a password in contextual password manager on Windows
-contextual-manager-passwords-reveal-password-os-auth-dialog-message-win = Пароліңізді қарау үшін, Windows ішіне кірудің есептік жазба мәліметтерін енгізіңіз. Бұл тіркелгілеріңіздің қауіпсіздігін қорғауға көмектеседі.
+contextual-manager-passwords-reveal-password-os-auth-dialog-message-win = Пароліңізді көру үшін Windows жүйесіне кіру деректерін енгізіңіз. Бұл тіркелгілеріңізді қорғауға көмектеседі.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
 # Only provide the reason that account verification is needed. Do not put a complete sentence here.
-contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx = сақталған парольді қарау
+contextual-manager-passwords-reveal-password-os-auth-dialog-message-macosx = сақталған парольді көрсету
 # This message can be seen when attempting to edit a login in contextual password manager on Windows.
-contextual-manager-passwords-edit-password-os-auth-dialog-message-win = Пароліңізді түзету  үшін, Windows ішіне кірудің есептік жазба мәліметтерін енгізіңіз. Бұл тіркелгілеріңіздің қауіпсіздігін қорғауға көмектеседі.
+contextual-manager-passwords-edit-password-os-auth-dialog-message-win = Пароліңізді түзету үшін Windows жүйесіне кіру деректерін енгізіңіз. Бұл тіркелгілеріңізді қорғауға көмектеседі.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 contextual-manager-passwords-edit-password-os-auth-dialog-message-macosx = сақталған парольді түзету
 # This message can be seen when attempting to copy a password in contextual password manager on Windows.
-contextual-manager-passwords-copy-password-os-auth-dialog-message-win = Пароліңізді көшіріп алу үшін, Windows ішіне кірудің есептік жазба мәліметтерін енгізіңіз. Бұл тіркелгілеріңіздің қауіпсіздігін қорғауға көмектеседі.
+contextual-manager-passwords-copy-password-os-auth-dialog-message-win = Пароліңізді көшіру үшін Windows жүйесіне кіру деректерін енгізіңіз. Бұл тіркелгілеріңізді қорғауға көмектеседі.
 # The MacOS string is preceded by the operating system with "Firefox is trying to ".
 # Only provide the reason that account verification is needed. Do not put a complete sentence here.
 contextual-manager-passwords-copy-password-os-auth-dialog-message-macosx = сақталған парольді көшіру
@@ -67,13 +67,13 @@ contextual-manager-passwords-import-success-heading =
 #   $modified (number) - Number of modified passwords
 #   $no_change (number) - Number of duplicate passwords
 #   $error (number) - Number of invalid passwords
-contextual-manager-passwords-import-success-message-2 = Жаңа: { $added }, Жаңартылған: { $modified }, Қайталанған: { $no_change }, Қате: { $error }
+contextual-manager-passwords-import-success-message-2 = Жаңа парольдер: { $added }, жаңартылған жазбалар: { $modified }, қайталанған жазбалар: { $no_change }, қателер: { $error }
 contextual-manager-passwords-import-detailed-report = Толық есепті қарау
 contextual-manager-passwords-import-success-button = Дайын
 contextual-manager-passwords-import-error-heading-and-message =
-    .heading = Парольдерді импорттау мүмкін емес
-    .message = Файлыңызда веб-сайт, пайдаланушы аты мен пароль үшін бағандардың бар болғанына көз жеткізіңіз.
-contextual-manager-passwords-import-error-button-try-again = Қайтадан көру
+    .heading = Парольдерді импорттау сәтсіз аяқталды
+    .message = Файлда веб-сайт, пайдаланушы аты және пароль үшін бөлек бағандар барын тексеріңіз.
+contextual-manager-passwords-import-error-button-try-again = Қайталап көру
 contextual-manager-passwords-import-error-button-cancel = Бас тарту
 contextual-manager-passwords-import-learn-more = Парольдерді импорттау туралы білу
 contextual-manager-passwords-export-success-heading =
@@ -82,10 +82,10 @@ contextual-manager-passwords-export-success-button = Дайын
 # Export passwords to file dialog
 contextual-manager-export-passwords-dialog-title = Парольдерді файлға экспорттау керек пе?
 # This string recommends to the user that they delete the exported password file that is saved on their local machine.
-contextual-manager-export-passwords-dialog-message = Экспорттаудан кейін осы құрылғыны пайдаланатын басқа адамдар парольдеріңізді көре алмау үшін оны өшіруді ұсынамыз.
+contextual-manager-export-passwords-dialog-message = Осы құрылғыны пайдаланатын басқа адамдар парольдеріңізді көрмеуі үшін, экспортталған файлды өшірген жөн.
 contextual-manager-export-passwords-dialog-confirm-button = Экспорттауды жалғастыру
 # Title of the file picker dialog
-contextual-manager-passwords-export-file-picker-title = { -brand-short-name } ішінен парольдерді экспорттау
+contextual-manager-passwords-export-file-picker-title = { -brand-short-name } браузерінен парольдерді экспорттау
 # The default file name shown in the file picker when exporting saved logins.
 # The resultant filename will end in .csv (added in code).
 contextual-manager-passwords-export-file-picker-default-filename = парольдер
@@ -102,7 +102,7 @@ contextual-manager-passwords-export-file-picker-csv-filter-title =
 contextual-manager-passwords-remove-all-title =
     { $total ->
         [1] Парольді өшіру керек пе?
-       *[other] Remove all { $total } passwords?
+       *[other] Барлық { $total } парольді өшіру керек пе?
     }
 # Confirm the deletion of all saved passwords when per-device sync is enabled
 #   $total (number) - Total number of passwords
@@ -116,7 +116,6 @@ contextual-manager-passwords-delete-all-title =
 contextual-manager-passwords-remove-all-confirm =
     { $total ->
         [1] Иә, парольді өшіру
-        [one] Иә, парольді өшіру
        *[other] Иә, парольдерді өшіру
     }
 # Button label to confirm removal of saved passwords
@@ -137,24 +136,24 @@ contextual-manager-passwords-delete-all-confirm-button =
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-message =
     { $total ->
-        [1] Бұл { -brand-short-name } ішінде сақталған пароліңізді және кез келген бұзу ескертулерін өшіреді. Бұл әрекетті болдырмау мүмкін емес.
-       *[other] This will remove the passwords saved to { -brand-short-name } and any breach alerts. You cannot undo this action.
+        [1] { -brand-short-name } браузерінде сақталған пароліңіз бен деректердің сыртқа шығуы туралы ескертулер өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] { -brand-short-name } браузерінде сақталған парольдер мен деректердің сыртқа шығуы туралы ескертулер өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
     }
 # Message for modal to confirm the removal of all saved passwords when user HAS SYNC
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-message-sync =
     { $total ->
-        [1] Бұл барлық синхрондалған құрылғыларыңызда { -brand-short-name } ішіне сақталған парольді өшіреді және кез келген бұзушылық туралы ескертулерді өшіреді. Бұл әрекетті болдырмау мүмкін емес.
-       *[other] Бұл барлық синхрондалған құрылғыларыңызда { -brand-short-name } ішіне сақталған барлық парольдерді өшіреді және кез келген бұзушылық туралы ескертулерді өшіреді. Бұл әрекетті болдырмау мүмкін емес.
+        [1] { -brand-short-name } браузерінде сақталған пароль синхрондалған барлық құрылғыларыңыздан өшіріледі. Деректердің сыртқа шығуы туралы ескертулер де өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] { -brand-short-name } браузерінде сақталған барлық парольдер синхрондалған барлық құрылғыларыңыздан өшіріледі. Деректердің сыртқа шығуы туралы ескертулер де өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
     }
 # Message for modal to confirm the deletion of all saved passwords when user HAS SYNC with per-device sync
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-delete-all-message-sync =
     { $total ->
-        [1] Бұл оны парольдеріңізді синхрондайтын әрбір құрылғыдағы { -brand-short-name } ішінен өшіреді. Бұл әрекетті болдырмау мүмкін емес.
-       *[other] Бұл оларды парольдеріңізді синхрондайтын әрбір құрылғыдағы { -brand-short-name } ішінен өшіреді. Бұл әрекетті болдырмау мүмкін емес.
+        [1] Парольдеріңіз синхрондалатын әр құрылғыда бұл пароль { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
+       *[other] Парольдеріңіз синхрондалатын әр құрылғыда бұл парольдер { -brand-short-name } браузерінен өшіріледі. Бұл әрекетті болдырмау мүмкін емес.
     }
-contextual-manager-passwords-origin-label = Вебсайт
+contextual-manager-passwords-origin-label = Веб-сайт
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
 contextual-manager-passwords-username-label = Пайдаланушы аты
     .data-after = Көшірілді
@@ -166,13 +165,13 @@ contextual-manager-passwords-radiogroup-label =
 # Variables
 #   $url (string) - The url associated with the new login
 contextual-manager-passwords-add-password-success-heading =
-    .heading = { $url } үшін пароль қосылды
+    .heading = { $url } адресіне пароль қосылды
 contextual-manager-passwords-add-password-success-button = Қарау
 # Variables
 #   $url (string) - The url associated with the existing login
 contextual-manager-passwords-password-already-exists-error-heading =
-    .heading = { $url } үшін пароль және пайдаланушы аты бар болып тұр
-contextual-manager-passwords-password-already-exists-error-button = Парольге өту
+    .heading = { $url } адресі үшін осы пайдаланушы аты мен пароль бұрыннан сақталған
+contextual-manager-passwords-password-already-exists-error-button = Сақталған парольге өту
 contextual-manager-passwords-update-password-success-heading =
     .heading = Пароль сақталды
 contextual-manager-passwords-update-password-success-button = Дайын
@@ -184,8 +183,7 @@ contextual-manager-passwords-delete-password-success-heading =
     .heading =
         { $total ->
             [1] Пароль өшірілді
-            [one] Пароль өшірілді
-           *[other] Пароль өшірілді
+           *[other] Парольдер өшірілді
         }
 contextual-manager-passwords-delete-password-success-button = Дайын
 #
@@ -200,7 +198,7 @@ contextual-manager-passwords-remove-login-card-title = Парольді өшір
 # This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
 contextual-manager-passwords-delete-login-card-title = Парольді өшіру керек пе?
 # This message warns the user that deleting a login is permanent.
-contextual-manager-passwords-remove-login-card-message = Мұны қайтаруға болмайды.
+contextual-manager-passwords-remove-login-card-message = Бұл әрекетті болдырмау мүмкін емес.
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = Артқа
 # This message confirms that the user wants to remove an existing login.
@@ -216,17 +214,17 @@ contextual-manager-passwords-alert-back-button =
 contextual-manager-passwords-alert-list =
     .aria-label = Ескертулер тізімі
 contextual-manager-passwords-breached-origin-heading-and-message =
-    .heading = Парольді өзгерту ұсынылады
-    .message = Осы веб-сайт парольдері ұрланған немесе жария болып кеткені хабарланды. Тіркелгіңізді қорғау үшін пароліңізді өзгертіңіз.
-contextual-manager-passwords-breached-origin-link-message = { -brand-product-name } бұзушылықтар туралы қалай біледі?
+    .heading = Парольді өзгерткен жөн
+    .message = Бұл веб-сайттағы парольдердің ұрланғаны немесе сыртқа шыққаны туралы хабар түсті. Тіркелгіңізді қорғау үшін пароліңізді өзгертіңіз.
+contextual-manager-passwords-breached-origin-link-message = { -brand-product-name } браузері деректердің сыртқа шыққанын қайдан біледі?
 contextual-manager-passwords-change-password-button = Парольді өзгерту
 contextual-manager-passwords-vulnerable-password-heading-and-message =
-    .heading = Парольді өзгерту ұсынылады
-    .message = Бұл парольді оңай табуға болады. Тіркелгіңізді қорғау үшін пароліңізді өзгертіңіз.
-contextual-manager-passwords-vulnerable-password-link-message = { -brand-product-name } әлсіз парольдер туралы қайдан біледі?
+    .heading = Парольді өзгерткен жөн
+    .message = Бұл парольді оңай болжап табуға болады. Тіркелгіңізді қорғау үшін пароліңізді өзгертіңіз.
+contextual-manager-passwords-vulnerable-password-link-message = { -brand-product-name } браузері әлсіз парольдерді қалай анықтайды?
 contextual-manager-passwords-no-username-heading-and-message =
     .heading = Пайдаланушы атын қосу
-    .message = Жылдамырақ кіру үшін оны қосыңыз.
+    .message = Тіркелгіге тезірек кіру үшін пайдаланушы атыңызды қосыңыз.
 contextual-manager-passwords-add-username-button = Пайдаланушы атын қосу
 contextual-manager-passwords-title = Парольдер
 
@@ -244,15 +242,15 @@ contextual-manager-passwords-delete-label =
 contextual-manager-passwords-origin-field =
     .label = Веб-сайт адресі
     .placeholder = https://www.example.com
-contextual-manager-passwords-origin-field-description = Осы сайтқа кіретін нақты адресті енгізіңіз.
+contextual-manager-passwords-origin-field-description = Сайтқа кіретін беттің дәл адресін енгізіңіз.
 contextual-manager-passwords-username-field =
     .label = Пайдаланушы аты
-contextual-manager-passwords-username-field-description = Жүйеге кіру үшін пайдаланатын пайдаланушы атын, эл. пошта адресі немесе тіркелгі нөмірін енгізіңіз.
+contextual-manager-passwords-username-field-description = Жүйеге кіру үшін қолданатын пайдаланушы атыңызды, эл. пошта адресіңізді немесе тіркелгі нөміріңізді енгізіңіз.
 contextual-manager-passwords-password-field =
     .label = Пароль
 contextual-manager-passwords-password-field-description = Осы тіркелгіге кіру үшін парольді енгізіңіз.
-contextual-manager-passwords-origin-tooltip = Осы сайтқа кіретін нақты адресті енгізіңіз.
-contextual-manager-passwords-username-tooltip = Жүйеге кіру үшін пайдаланатын пайдаланушы атын, эл. пошта адресі немесе тіркелгі нөмірін енгізіңіз.
+contextual-manager-passwords-origin-tooltip = Сайтқа кіретін беттің дәл адресін енгізіңіз.
+contextual-manager-passwords-username-tooltip = Жүйеге кіру үшін қолданатын пайдаланушы атыңызды, эл. пошта адресіңізді немесе тіркелгі нөміріңізді енгізіңіз.
 contextual-manager-passwords-password-tooltip-2 = Осы тіркелгіге кіру үшін парольді енгізіңіз.
 
 ## Password Card
@@ -260,9 +258,9 @@ contextual-manager-passwords-password-tooltip-2 = Осы тіркелгіге к
 contextual-manager-passwords-list-label =
     .aria-label = Парольдер
 contextual-manager-website-icon =
-    .alt = Веб-сайт таңбашасы
+    .alt = Веб-сайт белгішесі
 contextual-manager-copy-icon =
-    .alt = Көшіріп алу
+    .alt = Көшіру
 contextual-manager-check-icon-username =
     .alt = Көшірілді
 contextual-manager-check-icon-password =
@@ -272,28 +270,28 @@ contextual-manager-alert-icon =
 # Variables
 #   $url (string) - The url associated with the login
 contextual-manager-origin-login-line =
-    .aria-label = { $url } шолу
-    .title = { $url } шолу
+    .aria-label = { $url } адресіне өту
+    .title = { $url } адресіне өту
 # "(Warning)" indicates that a login's origin field has an alert icon.
 # Variables
 #   $url (string) - The url associated with the login
 contextual-manager-origin-login-line-with-alert =
-    .aria-label = { $url } шолу (Ескерту)
-    .title = { $url } шолу (Ескерту)
+    .aria-label = { $url } адресіне өту (ескерту)
+    .title = { $url } адресіне өту (ескерту)
 # Variables
 #   $username (string) - The username associated with the login
 contextual-manager-username-login-line =
-    .aria-label = { $username } пайдаланушы атын көшіру
-    .title = { $username } пайдаланушы атын көшіру
+    .aria-label = «{ $username }» пайдаланушы атын көшіру
+    .title = «{ $username }» пайдаланушы атын көшіру
 # "(Warning)" indicates that a login's username field has an alert icon.
 # Variables
 #   $username (string) - The username associated with the login
 contextual-manager-username-login-line-with-alert =
-    .aria-label = { $username } пайдаланушы атын көшіру (Ескерту)
-    .title = { $username } пайдаланушы атын көшіру (Ескерту)
+    .aria-label = «{ $username }» пайдаланушы атын көшіру (ескерту)
+    .title = «{ $username }» пайдаланушы атын көшіру (ескерту)
 contextual-manager-password-login-line =
-    .aria-label = Парольді көшіріп алу
-    .title = Парольді көшіріп алу
+    .aria-label = Парольді көшіру
+    .title = Парольді көшіру
 # "(Warning)" indicates that a login's password field has an alert icon.
 contextual-manager-password-login-line-with-alert =
     .aria-label = Парольді көшіру (ескерту)
@@ -325,16 +323,16 @@ contextual-manager-hide-password-button =
 # The message displayed when the search text does not match any of the user's saved logins.
 contextual-manager-passwords-no-passwords-found-header =
     .heading = Парольдер табылмады
-contextual-manager-passwords-no-passwords-found-message-2 = Басқа терминді қолданып қайта іздеңіз.
+contextual-manager-passwords-no-passwords-found-message-2 = Басқа сөзбен іздеп көріңіз.
 
 ## When the user has no saved passwords, we display the following messages to inform the user they can save
 ## their passwords safely and securely in Firefox:
 
 # This string informs that we (Firefox) store all passwords securely and will notify them of any breaches and alerts their
 # passwords may be involved in.
-contextual-manager-passwords-no-passwords-message = Барлық парольдер шифрленген және біз сізге әсер ете алатын бұзушылықтар мен ескертулерді қадағалаймыз.
+contextual-manager-passwords-no-passwords-message = Барлық парольдер шифрленеді. Деректердің сыртқа шығуын қадағалап, ол сізге қатысты болса, хабарлаймыз.
 # This string encourages the user to save their passwords to Firefox again.
-contextual-manager-passwords-no-passwords-get-started-message = Бастау үшін оларды осында қосыңыз.
+contextual-manager-passwords-no-passwords-get-started-message = Бастау үшін парольдеріңізді осы жерге қосыңыз.
 # This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
 contextual-manager-passwords-add-manually = Қолмен қосу
 # This string encourages the user to save their passwords in Firefox (the "safe spot").
@@ -344,15 +342,14 @@ contextual-manager-passwords-no-passwords-header-2 = Парольдеріңіз�
 ## or not the user wants to discard their current edits to the login.
 
 contextual-manager-passwords-discard-changes-heading-and-message =
-    .heading = Сақтамай жабу керек пе?
-    .message = Сіздің өзгерістеріңіз сақталмайтын болады.
+    .heading = Өзгерістерді сақтамай жабу керек пе?
+    .message = Өзгерістеріңіз сақталмайды.
 contextual-manager-passwords-discard-changes-close-button = Жабу
 contextual-manager-passwords-discard-changes-go-back-button = Артқа
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-passwords-checkbox =
     { $total ->
         [1] Иә, парольді өшіру
-        [one] Иә, парольді өшіру
        *[other] Иә, парольдерді өшіру
     }
 # Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
@@ -363,7 +360,7 @@ contextual-manager-passwords-delete-all-passwords-checkbox =
        *[other] Иә, парольдерді өшіру
     }
 # This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
-contextual-manager-primary-password-reauth-header = Сақталған парольдерді көру үшін басты парольді енгізіңіз.
+contextual-manager-primary-password-reauth-header = Сақталған парольдеріңізді көру үшін басты пароліңізді енгізіңіз.
 # This string informs the user their primary password is used to authenticate and access their passwords
-contextual-manager-primary-password-reauth-button = Басты парольді енгізіңіз
+contextual-manager-primary-password-reauth-button = Басты парольді енгізу
 contextual-manager-primary-password-learn-more-link = Көбірек білу

@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-about-policies-title = Кәсіпорындық саясаттар
+about-policies-title = Кәсіпорын саясаттары
 aboutpolicies-page-heading =
     .heading = Саясаттар туралы
 # 'Active' is used to describe the policies that are currently active
@@ -24,4 +24,4 @@ policy-value = Саясат мәні
 policy-errors = Саясат қателері
 # Shown under the name of a policy in the Active list when at least one of the
 # operations of that policy failed to apply. The Errors tab has the details.
-policy-not-fully-applied = Толығымен іске асырылмаған
+policy-not-fully-applied = Толық көлемде қолданылмады

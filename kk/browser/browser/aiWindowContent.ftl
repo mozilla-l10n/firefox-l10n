@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-smartwindow-messages-document-title = { -smart-window-brand-name } чат хабарламалары
+smartwindow-messages-document-title = { -smart-window-brand-name } терезесіндегі чат хабарламалары
 
 ## Context chips in the chat content
 
@@ -16,67 +16,67 @@ smart-window-context-chips-tag-count =
 
 ## Error messages in the chat content
 
-smartwindow-assistant-error-generic-header = Бірнәрсе қате кетті. Қайталап көріңіз.
+smartwindow-assistant-error-generic-header = Қате орын алды. Қайталап көріңіз.
 smartwindow-assistant-error-budget-header = Бүгінгі чат шегіне жеттіңіз.
-smartwindow-assistant-error-account-header = { -smart-window-brand-name } пайдалану үшін жүйеге кіруіңіз керек.
-smartwindow-assistant-error-capacity-header = Қазіргі уақытта { -smart-window-brand-name } мүмкіндіктері толық пайдаланылуда. Біраздан кейін қайталап көріңіз.
-smartwindow-assistant-error-budget-body = Бұл терезеде шолуды жалғастыра аласыз. Күнделікті шек бастапқы күйге келтірілген соң чат қайта қолжетімді болады.
-smartwindow-assistant-error-many-requests-header = Бірнеше минут күтіп, қайталап көріңіз. Қысқа уақыт ішінде тым көп хабарлама жіберілді.
-smartwindow-assistant-error-max-length-header = Жаңа чат бастау уақыты келді. Бұл чат ұзындық шегіне жетті.
+smartwindow-assistant-error-account-header = { -smart-window-brand-name } терезесін пайдалану үшін тіркелгіңізге кіріңіз.
+smartwindow-assistant-error-capacity-header = { -smart-window-brand-name } қазір тым көп сұрауды өңдеп жатыр. Біраздан кейін қайталап көріңіз.
+smartwindow-assistant-error-budget-body = Бұл терезеде вебті шолуды жалғастыра аласыз. Күндік шек жаңарғанда, чат қайта қолжетімді болады.
+smartwindow-assistant-error-many-requests-header = Сәл күтіп, қайталап көріңіз. Қысқа уақытта тым көп хабарлама жіберілді.
+smartwindow-assistant-error-max-length-header = Бұл чат рұқсат етілген ең үлкен көлемге жетті. Жаңа чат бастаңыз.
 smartwindow-assistant-error-request-blocked-header = { -smart-window-brand-name } серверге қосыла алмады. Басқа желіні қолданып көріңіз немесе VPN-ді сөндіріңіз.
 # Variables:
 #   $status (Number) - HTTP status code returned by the inference back-end
 smartwindow-assistant-error-http-header = Сервер қатесі (HTTP { $status }). Қайталап көріңіз.
-smartwindow-retry-btn = Қайтадан көру
+smartwindow-retry-btn = Қайталап көру
 smartwindow-clear-btn = Жаңа чат
 smartwindow-signin-btn = Кіру
 
 ## Assistant Message footer
 
-aiwindow-memories-used = Пайдаланылған жады
-aiwindow-memories-callout-description = Жады бұл жауапты жекешелендіруге көмектесті.
+aiwindow-memories-used = Жадыдан пайдаланылған мәліметтер
+aiwindow-memories-callout-description = Жадыдағы мәліметтер осы жауапты жекелендіруге көмектесті.
 aiwindow-memories-learn-more = Көбірек білу
 aiwindow-manage-memories =
     .label = Жады баптаулары
 aiwindow-retry-without-memories =
-    .label = Жадысыз қайталап көру
+    .label = Жадыдағы мәліметтерсіз қайталап көру
 aiwindow-retry =
-    .aria-label = Қайталау
-    .tooltiptext = Қайталау
+    .aria-label = Қайталап көру
+    .tooltiptext = Қайталап көру
 aiwindow-copy-message =
     .aria-label = Хабарламаны көшіру
     .tooltiptext = Көшіру
 aiwindow-copy-table =
     .aria-label = Кестені көшіру
     .tooltiptext = Кестені көшіру
-aiwindow-table-scroll-indicator = Көбірек көру үшін айналдырыңыз
+aiwindow-table-scroll-indicator = Кестенің қалған бөлігін көру үшін айналдырыңыз
 aiwindow-thumbs-up =
-    .aria-label = Оң пікірді бөлісу
-    .tooltiptext = Оң пікірді бөлісу
+    .aria-label = Оң пікір жіберу
+    .tooltiptext = Оң пікір жіберу
 aiwindow-thumbs-down =
-    .aria-label = Теріс пікірді бөлісу
-    .tooltiptext = Теріс пікірді бөлісу
+    .aria-label = Теріс пікір жіберу
+    .tooltiptext = Теріс пікір жіберу
 aiwindow-applied-memories-popover =
     .aria-label = Жады панелі
 aiwindow-applied-memories-list =
-    .aria-label = Жады
+    .aria-label = Жадыдағы мәліметтер
 # Variables:
 #   $summary (String) - The memory text that will be deleted
 aiwindow-delete-memory-button =
-    .aria-label = { $summary } өшіру
+    .aria-label = «{ $summary }» мәліметін өшіру
 
 ## Jump to Bottom Button
 
 aiwindow-jump-to-bottom =
-    .aria-label = Чаттың төменгі жағына өту
-    .tooltiptext = Төменге өту
+    .aria-label = Чаттың соңына өту
+    .tooltiptext = Соңына өту
 
 ## Natural Language Action
 
 smartwindow-nl-retry-tool-button =
-    .label = Қайталау
-smartwindow-nl-retry-message = Егер әлі де беттерді жапқыңыз келсе, <strong>Қайталау</strong> батырмасын басып, ашылған картада таңдау жасаңыз.
-smartwindow-nl-retry-group-tabs-message = Егер әлі де беттерді топтастырғыңыз келсе, <strong>Қайталау</strong> батырмасын басып, ашылған картада қайсыларын топтастыруды таңдаңыз.
+    .label = Қайталап көру
+smartwindow-nl-retry-message = Беттерді әлі де жапқыңыз келсе, <strong>Қайталап көру</strong> батырмасын басып, ашылған панельден жабылатын беттерді таңдаңыз.
+smartwindow-nl-retry-group-tabs-message = Беттерді әлі де топтағыңыз келсе, <strong>Қайталап көру</strong> батырмасын басып, ашылған панельден топталатын беттерді таңдаңыз.
 smartwindow-nl-thinking = Сәйкес келетін беттер ізделуде…
 smartwindow-loading-assistant-response =
     .aria-label = Көмекші жауабы жүктелуде
@@ -105,10 +105,10 @@ smart-window-restored-row-label =
     }
 smart-window-restore-success-summary =
     { $count ->
-        [one] Бет жабылды, содан кейін қалпына келтірілді.
-       *[other] Беттер жабылды, содан кейін қалпына келтірілді.
+        [one] Бет жабылып, қайта қалпына келтірілді.
+       *[other] Беттер жабылып, қайта қалпына келтірілді.
     }
-smart-window-cancelled-label = Сұрау тоқтатылды.
+smart-window-cancelled-label = Сұраудан бас тартылды.
 # Button label - "Group" is a verb (action to group tabs)
 smart-window-confirm-group-tab = Топтау
 # Button label - "Group" is a verb (action to group tabs)
@@ -141,8 +141,8 @@ smart-window-default-tab-group-label = Беттер тобы
 #   $label (string) - The label of the tab group
 smart-window-grouped-tabs-summary =
     { $count ->
-        [one] «{ $label }» тобы жасалды және оған { $count } бет қосылды.
-       *[other] «{ $label }» тобы жасалды және оған { $count } бет қосылды.
+        [one] «{ $label }» тобы құрылып, оған { $count } бет қосылды.
+       *[other] «{ $label }» тобы құрылып, оған { $count } бет қосылды.
     }
 smart-window-grouped-tabs-row-label = Топтастырылған беттер
 # Action result labels for opened (and grouped) tabs
@@ -165,23 +165,22 @@ smart-window-opened-tabs-summary-single =
 #   $label (string) - The label of the tab group
 smart-window-opened-tabs-summary-group =
     { $count ->
-        [one] «{ $label }» тобы жасалды және  { $count } бет ашылды.
-       *[other] «{ $label }» тобы жасалды және  { $count } бет ашылды.
+       *[other] «{ $label }» тобы құрылып, { $count } бет ашылды.
     }
 smart-window-opened-tabs-row-label = Ашылған беттер
 # Action result labels for switching to a single already-open tab
-smart-window-switched-tab-label = Беттер ауыстырылды
+smart-window-switched-tab-label = Басқа бетке ауысты
 # Variables
 #   $title (String) - Title of the tab switched to
-smart-window-switched-tab-summary = «{ $title }» бетіне ауысты.
+smart-window-switched-tab-summary = «{ $title }» бетіне өтілді.
 # Action result labels for ungrouped tabs
 smart-window-grouped-and-ungrouped-label = Беттер топтан шығарылды
 # Variables
 #   $count (number) - Number of tabs ungrouped
 smart-window-ungroup-success-summary =
     { $count ->
-        [one] { $count } бет топтастырылды, содан кейін топтан шығарылды.
-       *[other] { $count } бет топтастырылды, содан кейін топтан шығарылды.
+        [one] { $count } бет топталып, кейін топтан шығарылды.
+       *[other] { $count } бет топталып, кейін топтан шығарылды.
     }
 smart-window-ungrouped-row-label =
     { $count ->
@@ -191,33 +190,33 @@ smart-window-ungrouped-row-label =
 
 ## Action log
 
-action-log-searching-tabs = Беттерден іздеу
+action-log-searching-tabs = Беттерден ізделуде
 action-log-searched-open-tabs = Ашық беттерден ізделді
-action-log-searching-history = Тарихтан іздеу
+action-log-searching-history = Тарихтан ізделуде
 action-log-searched-history = Тарихтан ізделді
-action-log-reading-page = Парақты оқу
+action-log-reading-page = Бет оқылуда
 # Read is past tense, to indicate that the action has been completed.
-action-log-read-page = Парақ мазмұнын оқу
-action-log-searching-web = Интернетте іздеу
-action-log-searched-web = Интернетте ізделді
+action-log-read-page = Бет мазмұны оқылды
+action-log-searching-web = Вебтен ізделуде
+action-log-searched-web = Вебтен ізделді
 # Exa is the name of a third-party web search API and a brand name that
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
-action-log-searching-web-with-exa = Интернетті <a data-l10n-name="exa-link">Exa</a> көмегімен іздеу
+action-log-searching-web-with-exa = <a data-l10n-name="exa-link">Exa</a> арқылы вебтен ізделуде
 # Exa is the name of a third-party web search API and a brand name that
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
-action-log-searched-web-with-exa = Интернет <a data-l10n-name="exa-link">Exa</a> көмегімен ізделді
+action-log-searched-web-with-exa = <a data-l10n-name="exa-link">Exa</a> арқылы вебтен ізделді
 # Shown instead of action-log-searched-web-with-exa when Exa both searched the
 # web and wrote the reply shown to the user, rather than the assistant answering
 # from the search results. Exa is the name of a third-party web search API and a
 # brand name that should not be translated. The <a> wraps "Exa" as a link to a
 # support article explaining the third-party web search integration.
-action-log-searched-and-answered-with-exa = <a data-l10n-name="exa-link">Exa</a> көмегімен ізделіп, жауап берілді
-action-log-checking-memories = Жадыны тексеру
-action-log-checked-memories = Жады тексерілді
-action-log-searching-settings = Баптауларда іздеу
-action-log-searched-settings = Баптауларда ізделді
+action-log-searched-and-answered-with-exa = <a data-l10n-name="exa-link">Exa</a> арқылы ізделіп, жауап берілді
+action-log-checking-memories = Жадыдағы мәліметтер тексерілуде
+action-log-checked-memories = Жадыдағы мәліметтер тексерілді
+action-log-searching-settings = Баптаулардан ізделуде
+action-log-searched-settings = Баптаулардан ізделді
 # Variables
 #   $count (Number) - how many tool steps completed in the turn
 action-log-completed-steps =
@@ -228,18 +227,18 @@ action-log-completed-steps =
 # A step in the assistant action log, which lists the model used for the response.
 # Variables
 #   $model (String) - name of the model that answered
-action-log-picked-model = Тапсырма үшін таңдалған модель: { $model }
+action-log-picked-model = Тапсырмаға таңдалған модель: { $model }
 
 ## Assistant Loader
 
 # Shown while the assistant analyzes search results that it loaded into the
 # current tab on the user’s behalf. Communicates both that the tab’s content
 # changed and that the assistant is reviewing the results before responding.
-smartwindow-search-loader-text = Осы беттегі іздеу нәтижелері жүктелген. Анализ жасалуда…
+smartwindow-search-loader-text = Іздеу нәтижелері осы бетке жүктелді. Нәтижелер талдануда…
 
 ## Citations
 
 # Label for the button that reveals overflowing citation sources.
 # Variables:
 #   $count (Number) - Number of the additional hidden sources
-smartwindow-assistant-citations-more-label = тағы +{ $count }
+smartwindow-assistant-citations-more-label = Тағы { $count } дереккөз

@@ -6,19 +6,19 @@
 ## Theme names and descriptions used in the Themes panel in about:addons
 
 # "Auto" is short for automatic. It can be localized without limitations.
-extension-default-theme-name-auto = Жүйелік тема — автоматты түрде
-extension-default-theme-description = Батырмалар, мәзірлер және терезелер үшін операциялық жүйе баптауларын қолдану.
-extension-firefox-compact-light-name = Ашық түсті
-extension-firefox-compact-light-description = Ақшыл түсті тема.
-extension-firefox-compact-dark-name = Күңгірт
-extension-firefox-compact-dark-description = Қараңғы түсті тема.
+extension-default-theme-name-auto = Жүйелік тема — автоматты
+extension-default-theme-description = Батырмалар, мәзірлер мен терезелердің көрінісі операциялық жүйе баптауларына сай өзгереді.
+extension-firefox-compact-light-name = Ашық
+extension-firefox-compact-light-description = Ашық түстер қолданылған тема.
+extension-firefox-compact-dark-name = Қою
+extension-firefox-compact-dark-description = Қою түстер қолданылған тема.
 extension-firefox-alpenglow-name = Firefox Alpenglow
-extension-firefox-alpenglow-description = Батырмалар, мәзірлер және терезелер үшін түрлі түсті сыртқы түрін қолдану.
+extension-firefox-alpenglow-description = Батырмаларға, мәзірлерге және терезелерге түрлі түсті көрініс береді.
 
 ## Theme names shown in the Firefox Themes picker in about:addons and theme add-on card,
 ## and new default-theme description for the theme add-on card.
 
-extension-default-theme-description2 = Классикалық { -brand-product-name } көрінісі үшін теңдестірілген, таныс сұр-күлгін түс.
+extension-default-theme-description2 = { -brand-product-name } браузерінің классикалық көрінісіне сай, көзге үйреншікті жұмсақ сұр-күлгін түс.
 
 ## Theme labels
 ## These are short, evocative names for color themes in Firefox. Each name
@@ -31,13 +31,13 @@ extension-default-theme-description2 = Классикалық { -brand-product-n
 # color word; translate the sense of "standard."
 extension-default-theme-name2 = Бастапқы
 # Name for a warm yellow-gold theme. Refers to the color of sunlight.
-extension-nova-sun-name = Күннің көзі
+extension-nova-sun-name = Күн шуағы
 # Name for a warm orange theme. Refers to a small burst of fire.
 extension-nova-spark-name = Ұшқын
 # Name for a red-orange theme. Refers to the color of fire.
 extension-nova-flame-name = Жалын
 # Name for a bright pink theme. Refers to a burst of light or fire.
-extension-nova-flare-name = От
+extension-nova-flare-name = Жарқыл
 # Name for a soft purple theme. Refers to the lavender flower.
 extension-nova-lavender-name = Лаванда
 # Name for a medium purple theme. Refers to the sky just after sunset.
@@ -47,7 +47,7 @@ extension-nova-lagoon-name = Лагуна
 # Name for a green theme. Refers to pine trees.
 extension-nova-pine-name = Қарағай
 # Name for a soft teal theme. Refers to ocean tides.
-extension-nova-tide-name = Толқын
+extension-nova-tide-name = Теңіз тасуы
 # Name for a medium-dark gray theme. Refers to the gray residue left by fire.
 extension-nova-ash-name = Күл
 # Name for a warm gray-beige theme. Refers to the hazy color of smoke.

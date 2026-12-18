@@ -6,7 +6,7 @@
 ## Confirmation hints
 
 confirmation-hint-password-removed = Пароль өшірілді!
-confirmation-hint-page-bookmarked = Бетбелгілерге сақталды
+confirmation-hint-page-bookmarked = Бетбелгілерге қосылды
 confirmation-hint-password-created = Пароль сақталды
 confirmation-hint-password-updated = Пароль жаңартылды
 confirmation-hint-address-created = Адрес сақталды
@@ -18,14 +18,14 @@ confirmation-hint-credit-card-updated = Карта жаңартылды
 confirmation-hint-passport-created = Паспорт сақталды
 confirmation-hint-passport-updated = Паспорт жаңартылды
 confirmation-hint-pin-tab = Бекітілді!
-confirmation-hint-pin-tab-description = Бетті бекітуден босату үшін оны оң жақпен шертіңіз.
+confirmation-hint-pin-tab-description = Бетті бекітуден босату үшін оны тышқанның оң жақ батырмасымен шертіңіз.
 confirmation-hint-send-to-device = Жіберілді!
 confirmation-hint-firefox-relay-mask-created = Жаңа маска жасалды!
-confirmation-hint-firefox-relay-mask-reused = Бар болып тұрған маска қайта қолданылды!
+confirmation-hint-firefox-relay-mask-reused = Бұрын жасалған маска қайта қолданылды!
 confirmation-hint-screenshot-copied = Скриншот көшірілді!
 confirmation-hint-tab-group-saved = Беттер тобы сақталды
 # Shown after the tab groups button is removed from the toolbar. Points to the app menu where tab groups can still be found.
-confirmation-hint-tab-group-button-removed = Бұл мәзірден беттер топтарын табу
+confirmation-hint-tab-group-button-removed = Беттер топтарын осы мәзірден таба аласыз
 # Variables:
 #   $tabCount (Number): The number of duplicate tabs closed, at least 1.
 confirmation-hint-duplicate-tabs-closed =

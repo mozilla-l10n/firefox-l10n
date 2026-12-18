@@ -7,7 +7,7 @@
 account-finish-account-setup = Тіркелгіні баптауды аяқтау
 # Used as the FxA toolbar menu item title when the user
 # needs to reconnect their account.
-account-disconnected2 = Тіркелгі байланыспаған
+account-disconnected2 = Тіркелгі ажыратылды
 # Menu item that sends a tab to all synced devices.
 account-send-to-all-devices = Барлық құрылғыларға жіберу
 # Menu item that links to the Firefox Accounts settings for connected devices.
@@ -16,8 +16,8 @@ account-manage-devices = Құрылғыларды басқару…
 ## Variables:
 ##   $email (String): = Email address of user's Firefox Account.
 
-account-reconnect = { $email } қайта байланыстыру
-account-verify = { $email } растау
+account-reconnect = { $email } тіркелгісін қайта байланыстыру
+account-verify = { $email } адресін растау
 
 ## Displayed in the Send Tab/Page/Link to Device context menu when right clicking a tab, a page or a link.
 
@@ -28,7 +28,7 @@ account-manage-devices-titlecase = Құрылғыларды басқару…
 ## and the Sync account is unverified. Redirects to the Sync preferences page.
 
 account-send-tab-to-device-verify-status = Тіркелгі расталмаған
-account-send-tab-to-device-verify2 = Тіркелгіңізді растаңыз
+account-send-tab-to-device-verify2 = Тіркелгіңізді растау
 
 ## These strings are used in a notification shown when a new device joins the Firefox account.
 
@@ -37,13 +37,13 @@ account-send-tab-to-device-verify2 = Тіркелгіңізді растаңыз
 account-connection-title-2 = Тіркелгі
 # Variables:
 #   $deviceName (String): the name of the new device
-account-connection-connected-with = Бұл компьютер енді { $deviceName } құрылғысымен байланысқан.
+account-connection-connected-with = Бұл компьютер { $deviceName } құрылғысымен байланыстырылды.
 # Used when the name of the new device is not known.
-account-connection-connected-with-noname = Бұл компьютер енді жаңа құрылғымен байланысқан.
+account-connection-connected-with-noname = Бұл компьютер жаңа құрылғымен байланыстырылды.
 # Used in a notification shown after a Firefox account is connected to the current device.
-account-connection-connected = Сіз сәтті кірдіңіз
+account-connection-connected = Тіркелгіге сәтті кірдіңіз
 # Used in a notification shown after the Firefox account was disconnected remotely.
-account-connection-disconnected = Бұл компьютер ажыратылған.
+account-connection-disconnected = Бұл компьютер тіркелгіден ажыратылды.
 
 ## These strings are used in a notification shown when we're opening
 ## a single tab another device sent us to display.
@@ -52,7 +52,7 @@ account-connection-disconnected = Бұл компьютер ажыратылға
 account-single-tab-arriving-title = Бет алынды
 # Variables:
 #   $deviceName (String): the device name.
-account-single-tab-arriving-from-device-title = { $deviceName } құрылғысынан беттер
+account-single-tab-arriving-from-device-title = { $deviceName } құрылғысынан келген бет
 # Used when a tab from a remote device arrives but the URL must be truncated.
 # Should display the URL with an indication that it's been truncated.
 # Variables:
@@ -69,13 +69,13 @@ account-multiple-tabs-arriving-title = Беттер алынды
 #   $deviceName (String): the device name.
 account-multiple-tabs-arriving-from-single-device =
     { $tabCount ->
-        [one] { $tabCount } бет алынды, жіберуші { $deviceName }.
-       *[other] { $tabCount } бет алынды, жіберуші { $deviceName }.
+        [one] { $deviceName } құрылғысынан { $tabCount } бет келді
+       *[other] { $deviceName } құрылғысынан { $tabCount } бет келді
     }
 account-multiple-tabs-arriving-from-multiple-devices =
     { $tabCount ->
-        [one] { $tabCount } бет байланысқан құрылғыларыңыздан алынды.
-       *[other] { $tabCount } бет байланысқан құрылғыларыңыздан алынды.
+        [one] Байланыстырылған құрылғыларыңыздан { $tabCount } бет келді
+       *[other] Байланыстырылған құрылғыларыңыздан { $tabCount } бет келді
     }
 # This version is used when we don't know any device names.
 account-multiple-tabs-arriving-from-unknown-device =
@@ -92,6 +92,6 @@ account-multiple-tabs-arriving-from-unknown-device =
 account-view-recently-closed-tabs = Жақында жабылған беттерді қарау
 account-tabs-closed-remotely =
     { $closedCount ->
-        [one] { $closedCount } { -brand-short-name } бет жабылды
-       *[other] { $closedCount } { -brand-short-name } бет жабылды
+        [one] { -brand-short-name } браузерінде { $closedCount } бет жабылды
+       *[other] { -brand-short-name } браузерінде { $closedCount } бет жабылды
     }

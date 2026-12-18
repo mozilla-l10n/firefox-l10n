@@ -6,7 +6,7 @@
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } жекелік шолу режимі
 # This MUST match the translation of "brief-app-desc" in installer/custom.ftl
-browser-shortcut-description = Интернетті жылдам және жеке шолу
+browser-shortcut-description = Жекелікті сақтап, Интернетті жылдам шолу
 # This is the initial default title for the browser window.
 # It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
@@ -21,19 +21,19 @@ browser-main-private-window-title =
 # title (so including the brand name) as a suffix
 browser-main-private-suffix-for-content = Жекелік шолу
 popups-infobar-dont-show-message2 =
-    .label = Бұл хабарламаны қалқымалы терезелер немесе үшінші тарапқа қайта бағыттаулар бұғатталған кезде көрсетпеу
+    .label = Қалқымалы терезелер немесе үшінші тараптың қайта бағыттаулары бұғатталғанда, бұл хабарламаны көрсетпеу
     .accesskey = п
 edit-popup-settings2 =
-    .label = Қалқымалы терезе мен үшінші тарапқа қайта бағыттау баптауларын басқару
+    .label = Қалқымалы терезелер мен үшінші тараптың қайта бағыттауларын баптау…
     .accesskey = б
 # Variables
 #   $count (number) - The number of blocked trackers on this page. Please leave the mention of blocked trackers out when there are none.
 urlbar-identity-button2 =
     .aria-label =
         { $count ->
-            [0] Сайт ақпаратын қарау
-            [1] Сайт ақпаратын қарау (1 трекер блокталды)
-           *[other] Сайт ақпаратын қарау ({ $count } трекер блокталды)
+            [0] Сайт туралы ақпаратты қарау
+            [1] Сайт туралы ақпаратты қарау (1 трекер бұғатталды)
+           *[other] Сайт туралы ақпаратты қарау ({ $count } трекер бұғатталды)
         }
 # Caption shown in the native macOS share picker for the items being shared.
 # Variables:
@@ -48,14 +48,14 @@ menu-share-links =
 # is shared. "AirDrop" and "Messages" are names of macOS apps, so they should
 # match the macOS translation of those names where possible.
 menu-share-mac-picker-single =
-    .label = AirDrop, хабарламалар және т.б.…
+    .label = AirDrop, Хабарламалар және басқа қолданбалар…
     .accesskey = м
 # macOS-only item that opens the system share picker, used when more than one
 # link is shared. AirDrop is not mentioned here because it can only share a
 # single URL. "Messages" and "Mail" are names of macOS apps, so they should
 # match the macOS translation of those names where possible.
 menu-share-mac-picker-multiple =
-    .label = Хабарламалар, пошта және т.б.…
+    .label = Хабарламалар, Пошта және басқа қолданбалар…
     .accesskey = м
 # Share entry in the addressbar context menu. Opens the macOS share picker
 # directly, hence the ellipsis.
@@ -63,61 +63,61 @@ urlbar-share-url =
     .label = Бөлісу…
     .accesskey = Б
 urlbar-identity-button =
-    .aria-label = Сайт ақпаратын қарау
+    .aria-label = Сайт туралы ақпаратты қарау
 
 ## Tooltips for images appearing in the address bar
 
 urlbar-services-notification-anchor =
-    .tooltiptext = Орнату хабарламалар панелін ашу
+    .tooltiptext = Орнату туралы хабарлама панелін ашу
 urlbar-web-notification-anchor =
-    .tooltiptext = Сайттан хабарламаларды ала аласыз ба, соны өзгертіңіз
+    .tooltiptext = Сайттан хабарлама алуға берілген рұқсатты басқару
 urlbar-midi-notification-anchor =
     .tooltiptext = MIDI панелін ашу
 urlbar-serial-notification-anchor =
-    .tooltiptext = Тізбекті панельді ашу
+    .tooltiptext = Тізбекті порттар панелін ашу
 urlbar-eme-notification-anchor =
-    .tooltiptext = DRM БҚ қолдануын басқару
+    .tooltiptext = DRM бағдарламалық қамтамасын пайдалануды басқару
 urlbar-web-authn-anchor =
-    .tooltiptext = Веб аутентификация панелін ашу
+    .tooltiptext = Веб-аутентификация панелін ашу
 urlbar-canvas-notification-anchor =
-    .tooltiptext = Canvas ақпаратына қатынауды басқару
+    .tooltiptext = Canvas деректерін оқуға берілетін рұқсатты басқару
 urlbar-web-rtc-share-microphone-notification-anchor =
-    .tooltiptext = Микрофоныңызбен бұл сайтпен бөлісуді басқару
+    .tooltiptext = Осы сайтқа микрофонды пайдалануға берілген рұқсатты басқару
 urlbar-default-notification-anchor =
     .tooltiptext = Хабарлама панелін ашу
 urlbar-geolocation-notification-anchor =
-    .tooltiptext = Орналасуды сұрау панелін ашу
+    .tooltiptext = Орналасқан жеріңізді анықтау сұрауының панелін ашу
 urlbar-localhost-notification-anchor =
-    .tooltiptext = Осы сайт үшін жергілікті құрылғыға қол жеткізуді басқарыңыз
+    .tooltiptext = Осы сайтқа жергілікті құрылғыға кіруге берілген рұқсатты басқару
 urlbar-local-network-notification-anchor =
-    .tooltiptext = Жергілікті желіге қол жеткізуді бұл сайтпен бөлісуді басқару
+    .tooltiptext = Осы сайтқа жергілікті желіге кіруге берілген рұқсатты басқару
 urlbar-xr-notification-anchor =
-    .tooltiptext = Виртуалды шынайылық рұқсаттар панелін ашу
+    .tooltiptext = Виртуалды шынайылық рұқсаттары панелін ашу
 urlbar-storage-access-anchor =
-    .tooltiptext = Веб-шолу кезіндегі рұқсаттардың панелін ашу
+    .tooltiptext = Шолу әрекеттеріне қол жеткізу рұқсаттары панелін ашу
 urlbar-web-rtc-share-screen-notification-anchor =
-    .tooltiptext = Терезелеріңізбен немесе экранмен бұл сайтпен бөлісуді басқару
+    .tooltiptext = Сайтқа терезелерді немесе экранды көрсету рұқсатын басқару
 urlbar-indexed-db-notification-anchor =
-    .tooltiptext = Желіден тыс қойма хабарламалары панелін ашу
+    .tooltiptext = Офлайн сақтау қоймасы туралы хабарлама панелін ашу
 urlbar-password-notification-anchor =
-    .tooltiptext = Парольді сақтау хабарламасы панелін ашу
+    .tooltiptext = Парольді сақтау туралы хабарлама панелін ашу
 urlbar-web-rtc-share-devices-notification-anchor =
-    .tooltiptext = Камераңыз және/немесе микрофонмен бұл сайтпен бөлісуді басқару
+    .tooltiptext = Осы сайтқа камераны, микрофонды немесе екеуін де пайдалануға берілген рұқсатты басқару
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
 urlbar-web-rtc-share-speaker-notification-anchor =
-    .tooltiptext = Бұл сайттың басқа динамиктерге қатынауды басқару
+    .tooltiptext = Сайтқа басқа дыбыс шығару құрылғыларын пайдалануға берілген рұқсатты басқару
 urlbar-autoplay-notification-anchor =
     .tooltiptext = Автоойнату панелін ашу
 urlbar-persistent-storage-notification-anchor =
     .tooltiptext = Деректерді тұрақты қоймада сақтау
 urlbar-addons-notification-anchor =
-    .tooltiptext = Кеңейтулерді орнату хабарламалар панелін ашу
+    .tooltiptext = Қосымша орнату туралы хабарлама панелін ашу
 urlbar-search-tips-confirm = Жақсы, түсіндім
 urlbar-search-tips-confirm-short = Түсіндім
 urlbar-result-menu-button =
     .title = Мәзірді ашу
-urlbar-result-menu-button-feedback = Кері байланыс
+urlbar-result-menu-button-feedback = Пікір
     .title = Мәзірді ашу
 urlbar-result-menu-learn-more2 = Көбірек білу
     .accesskey = л
@@ -125,19 +125,19 @@ urlbar-result-menu-remove-from-history2 = Тарихтан өшіру
     .accesskey = р
 urlbar-result-menu-tip-get-help2 = Көмек алу
     .accesskey = м
-urlbar-result-menu-dismiss-suggestion2 = Бұл ұсынысты елемеу
-    .accesskey = м
-urlbar-result-menu-remove-top-site = Бұл топ-сайтты өшіру
+urlbar-result-menu-dismiss-suggestion2 = Бұл ұсынысты жабу
+    .accesskey = ж
+urlbar-result-menu-remove-top-site = Бұл сайттың жарлығын алып тастау
     .accesskey = т
-urlbar-result-menu-manage-firefox-suggest2 = { -firefox-suggest-brand-name } басқару
+urlbar-result-menu-manage-firefox-suggest2 = { -firefox-suggest-brand-name } ұсыныстарын басқару
     .accesskey = б
 # Some urlbar suggestions show the user's approximate location as automatically
 # detected by Firefox (e.g., weather suggestions), and this menu item lets the
 # user tell Firefox that the location is not accurate. Typically the location
 # will be a city name, or a city name combined with the name of its parent
 # administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location3 = Дәлсіз орналасу туралы хабарлау
-    .accesskey = Д
+urlbar-result-menu-report-inaccurate-location3 = Орналасқан жер қате көрсетілгенін хабарлау
+    .accesskey = х
 urlbar-result-menu-show-less-frequently3 = Сиректеу көрсету
     .accesskey = С
 urlbar-result-menu-dont-show-weather-suggestions3 = Ауа райы ұсыныстарын көрсетпеу
@@ -145,8 +145,8 @@ urlbar-result-menu-dont-show-weather-suggestions3 = Ауа райы ұсыныс
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
-    .label = Бұл ұсынысты елемеу
-    .accesskey = е
+    .label = Бұл ұсынысты жабу
+    .accesskey = ж
 # Shown in the urlbar input field context menu to remove an adaptive autofill
 # URL from history.
 urlbar-input-remove-from-history =
@@ -162,10 +162,10 @@ urlbar-result-menu-tip-get-help =
     .label = Көмек алу
     .accesskey = м
 urlbar-result-menu-dismiss-suggestion =
-    .label = Бұл ұсынысты елемеу
-    .accesskey = м
+    .label = Бұл ұсынысты жабу
+    .accesskey = ж
 urlbar-result-menu-manage-firefox-suggest =
-    .label = { -firefox-suggest-brand-name } басқару
+    .label = { -firefox-suggest-brand-name } ұсыныстарын басқару
     .accesskey = б
 # Some urlbar suggestions show the user's approximate location as automatically
 # detected by Firefox (e.g., weather suggestions), and this menu item lets the
@@ -173,7 +173,7 @@ urlbar-result-menu-manage-firefox-suggest =
 # will be a city name, or a city name combined with the name of its parent
 # administrative division (e.g., a province, prefecture, or state).
 urlbar-result-menu-report-inaccurate-location =
-    .label = Дәлсіз орналасу туралы хабарлау
+    .label = Орналасқан жер қате көрсетілгенін хабарлау
 urlbar-result-menu-show-less-frequently =
     .label = Сиректеу көрсету
 urlbar-result-menu-dont-show-weather-suggestions =
@@ -183,18 +183,18 @@ urlbar-splitbutton-dropmarker =
     .title = Мәзірді ашу
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
-urlbar-feedback-acknowledgment = Пікіріңізге рахмет
+urlbar-feedback-acknowledgment = Пікіріңізге рақмет
 # A message shown in the urlbar when the user dismisses weather suggestions.
 # Weather suggestions won't be shown at all anymore.
-urlbar-dismissal-acknowledgment-weather = Пікіріңізге рахмет. Енді ауа райы ұсыныстарын көрмейсіз.
+urlbar-dismissal-acknowledgment-weather = Пікіріңізге рақмет. Енді ауа райы ұсыныстары көрсетілмейді.
 
 ## Prompts users to use the Urlbar when they open a new tab or visit the
 ## homepage of their default search engine.
 ## Variables:
 ##  $engineName (String): The name of the user's default search engine. e.g. "Google" or "DuckDuckGo".
 
-urlbar-search-tips-onboard = Азырақ теріп, көбірек табыңыз: { $engineName } қызметінен тура адрестік жолақтан іздеңіз.
-urlbar-search-tips-redirect-2 = { $engineName } және шолу тарихы ұсыныстарын көру үшін, іздеуді адрестік жолағында бастаңыз.
+urlbar-search-tips-onboard = Аз теріп, көп нәрсе табыңыз. { $engineName } арқылы адрес жолағынан бірден іздеңіз.
+urlbar-search-tips-redirect-2 = { $engineName } жүйесінің және шолу тарихының негізінде ұсыныстар алу үшін іздеуді адрес жолағынан бастаңыз.
 # Prompts users to use the Urlbar when they are typing in the domain of a
 # search engine, e.g. google.com or amazon.com.
 urlbar-tabtosearch-onboard = Қажетті нәрсені тезірек табу үшін бұл жарлықты таңдаңыз.
@@ -209,35 +209,35 @@ urlbar-search-mode-actions = Әрекеттер
 ##
 
 urlbar-geolocation-blocked =
-    .tooltiptext = Сіз орналасу ақпаратымен бөлісуді бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың орналасқан жеріңізді анықтауын бұғаттадыңыз.
 urlbar-localhost-blocked =
-    .tooltiptext = Сіз осы веб-сайт үшін жергілікті құрылғы қосылымдарын бұғаттадыңыз.
+    .tooltiptext = Бұл сайттың жергілікті құрылғыға қосылуын бұғаттадыңыз.
 urlbar-local-network-blocked =
-    .tooltiptext = Сіз осы веб-сайт үшін жергілікті желі қосылымдарын бұғаттадыңыз.
+    .tooltiptext = Бұл сайттың жергілікті желіге қосылуын бұғаттадыңыз.
 urlbar-xr-blocked =
-    .tooltiptext = Сіз виртуалды шынайылық құрылғысын қолдануды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың виртуалды шынайылық құрылғысын пайдалануын бұғаттадыңыз.
 urlbar-web-notifications-blocked =
-    .tooltiptext = Сіз хабарламаларды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың хабарлама жіберуін бұғаттадыңыз.
 urlbar-camera-blocked =
-    .tooltiptext = Камераңызды қолдануды бұл веб-сайтқа бұғаттадыңыз.
+    .tooltiptext = Бұл сайттың камераны пайдалануын бұғаттадыңыз.
 urlbar-microphone-blocked =
-    .tooltiptext = Сіз микрофоныңызды қолдануды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың микрофонды пайдалануын бұғаттадыңыз.
 urlbar-screen-blocked =
-    .tooltiptext = Сіз экраныңызбен бөлісуді бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың экранды көрсетуін бұғаттадыңыз.
 urlbar-persistent-storage-blocked =
-    .tooltiptext = Сіз тұрақты деректер қоймасын қолдануды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың тұрақты сақтау қоймасын пайдалануын бұғаттадыңыз.
 urlbar-popup-blocked2 =
-    .tooltiptext = Сіз осы веб-сайт үшін қалқымалы терезелер мен үшінші тарапқа қайта бағыттауларды бұғаттадыңыз.
+    .tooltiptext = Бұл сайтта қалқымалы терезелер мен үшінші тараптың қайта бағыттауларын бұғаттадыңыз.
 urlbar-autoplay-media-blocked =
-    .tooltiptext = Бұл веб-сайт үшін дыбысы бар медианы автоойнатуды бұғаттағансыз.
+    .tooltiptext = Бұл сайтта дыбысы бар медианы автоматты түрде ойнатуды бұғаттадыңыз.
 urlbar-canvas-blocked =
-    .tooltiptext = Сіз canvas деректерін тарқатуды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың Canvas деректерін оқуын бұғаттадыңыз.
 urlbar-midi-blocked =
-    .tooltiptext = Сіз MIDI қолдануды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың MIDI құрылғыларын пайдалануын бұғаттадыңыз.
 urlbar-serial-blocked =
-    .tooltiptext = Сіз тізбекті портты қолдануды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың тізбекті портқа қол жеткізуін бұғаттадыңыз.
 urlbar-install-blocked =
-    .tooltiptext = Сіз қосымшаларды орнатуды бұл вебсайтқа блоктадыңыз.
+    .tooltiptext = Бұл сайттың қосымша орнатуын бұғаттадыңыз.
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
@@ -260,16 +260,16 @@ urlbar-split-view-button =
 ## URLbar context menu
 
 urlbar-menuitem-paste-and-go =
-    .label = Кірістіру және өту
+    .label = Кірістіріп, өту
     .accesskey = К
 urlbar-menuitem-paste-and-search =
-    .label = Кірістіру және іздеу
+    .label = Кірістіріп, іздеу
     .accesskey = с
 
 ## Searchbar context menu
 
 clear-search-history =
-    .label = Іздеулер тарихын тазарту
+    .label = Іздеу тарихын тазалау
     .accesskey = т
 
 ## Page Action Context Menu
@@ -278,13 +278,13 @@ page-action-manage-extension2 =
     .label = Кеңейтуді басқару…
     .accesskey = е
 page-action-remove-extension2 =
-    .label = Кеңейтуді өшіру
-    .accesskey = ш
+    .label = Кеңейтуді алып тастау
+    .accesskey = а
 
 ## Auto-hide Context Menu
 
 full-screen-autohide =
-    .label = Құралдар панельдерін жасыру
+    .label = Саймандар панельдерін жасыру
     .accesskey = С
 full-screen-exit =
     .label = Толық экран режимінен шығу
@@ -294,7 +294,7 @@ full-screen-exit =
 
 # This string prompts the user to use the list of search shortcuts in
 # the Urlbar and searchbar.
-search-one-offs-with-title = Осы рет, келесімен іздеу:
+search-one-offs-with-title = Бұл жолы мына жүйе арқылы іздеңіз:
 search-one-offs-change-settings-compact-button =
     .tooltiptext = Іздеу баптауларын өзгерту
 search-one-offs-context-open-new-tab =
@@ -304,7 +304,7 @@ search-one-offs-context-set-as-default =
     .label = Негізгі іздеу жүйесі ретінде орнату
     .accesskey = г
 search-one-offs-context-set-as-default-private =
-    .label = Жекелік терезелері үшін негізгі іздеу жүйесі ретінде орнату
+    .label = Жекелік шолу терезелеріне негізгі іздеу жүйесі ретінде орнату
     .accesskey = р
 # Search engine one-off buttons with an @alias shortcut/keyword.
 # Variables:
@@ -317,14 +317,14 @@ search-one-offs-engine-with-alias =
 # Variables:
 #  $engineName (String): The name of the engine.
 search-one-offs-add-engine =
-    .aria-label = "{ $engineName }" іздеу жүйесін қосу
-    .label = "{ $engineName }" қосу
-    .tooltiptext = "{ $engineName }" іздеу жүйесін қосу
+    .aria-label = «{ $engineName }» іздеу жүйесін қосу
+    .label = «{ $engineName }» жүйесін қосу
+    .tooltiptext = «{ $engineName }» іздеу жүйесін қосу
 # When more than 5 engines are offered by a web page, they are grouped in a
 # submenu using this as its label.
 search-one-offs-add-engine-menu2 =
     .label = Іздеу жүйесін қосу
-    .accesskey = І
+    .accesskey = з
 # When more than 5 engines are offered by a web page, they are grouped in a
 # submenu using this as its label.
 search-one-offs-add-engine-menu =
@@ -357,13 +357,13 @@ quickactions-addons = Қосымшаларды қарау
 # same word).
 quickactions-cmd-addons3 = extensions, themes, addons, add-ons, кеңейтулер, темалар, қосымшалар
 # Opens preferences page at AI controls
-quickactions-manageai = ЖИ басқару элементтерін басқару
-quickactions-cmd-manageai = жи сөндіру, жи өшіру, жи басқару
+quickactions-manageai = ЖИ баптауларын басқару
+quickactions-cmd-manageai = жи сөндіру, жи өшіру, жи басқару, жи баптаулары, жиді сөндіру, жиді басқару
 # Opens the bookmarks library window
 quickactions-bookmarks2 = Бетбелгілерді басқару
 quickactions-cmd-bookmarks = бетбелгілер
 # Opens a SUMO article explaining how to clear history
-quickactions-clearrecenthistory = Жуырдағы тарихты өшіру
+quickactions-clearrecenthistory = Соңғы тарихты тазалау
 quickactions-cmd-clearrecenthistory2 = cookie файлдары, cookie файлдарын тазалау, кэш, кэшті тазалау, шолу деректері, шолу деректерін тазалау, тарих, соңғы тарихты тазалау
 # Opens about:downloads page
 quickactions-downloads2 = Жүктемелерді қарау
@@ -372,19 +372,19 @@ quickactions-cmd-downloads = жүктемелер
 quickactions-extensions = Кеңейтулерді басқару
 quickactions-cmd-extensions2 = extensions, addons, add-ons, кеңейтулер, қосымшалар
 # Opens Firefox View
-quickactions-firefoxview = { -firefoxview-brand-name } ашу
+quickactions-firefoxview = { -firefoxview-brand-name } бетін ашу
 # English is using "view" and "open view", since the feature name is
 # "Firefox View". If you have translated the name in your language, you
 # should use a word related to the existing translation.
-quickactions-cmd-firefoxview = { -firefoxview-brand-name } ашу, { -firefoxview-brand-name }, көріністі ашу, көрініс
+quickactions-cmd-firefoxview = { -firefoxview-brand-name } бетін ашу, { -firefoxview-brand-name }, көріністі ашу, көрініс
 # Opens SUMO home page
-quickactions-help = { -brand-product-name } көмегі
+quickactions-help = { -brand-product-name } бойынша көмек
 quickactions-cmd-help = көмек, қолдау
 # Opens the devtools web inspector
-quickactions-inspector2 = Әзірлеуші құралдарын ашу
-quickactions-cmd-inspector2 = inspector, devtools, dev tools, бақылаушы, әзірлеуші құралдары
+quickactions-inspector2 = Әзірлеуші саймандарын ашу
+quickactions-cmd-inspector2 = inspector, devtools, dev tools, инспектор, бақылаушы, әзірлеуші саймандары
 # Opens the devtools eyedropper to pick a color from the page
-quickactions-colorpicker = Түс таңдаңыз
+quickactions-colorpicker = Түс таңдау
 quickactions-cmd-colorpicker = түс таңдағыш, пипетка, түсті таңдау
 # Opens Firefox Library
 quickactions-cmd-library = кітапхана
@@ -393,16 +393,16 @@ quickactions-library = Кітапхананы ашу
 quickactions-logins2 = Парольдерді басқару
 quickactions-cmd-logins = логиндер, парольдер
 # Mutes all tabs playing audio
-quickactions-mute = Аудионы ойнатып жатқан беттердің дыбысын сөндіру
+quickactions-mute = Дыбыс ойнатып тұрған беттердің дыбысын сөндіру
 # List of words that would trigger the "mute tabs" action from the address bar.
 # Replace with idiomatic expressions in your language to silence something or
 # someone.
 quickactions-cmd-mute = дыбысын сөндіру, тыныштандыру, шшшш
 # Opens the print dialog
-quickactions-print2 = Бетті баспаға шығару
-quickactions-cmd-print = баспаға шығару
+quickactions-print2 = Бетті басып шығару
+quickactions-cmd-print = басып шығару, баспаға шығару
 # Opens the print dialog at the save to PDF option
-quickactions-savepdf = Парақты PDF ретінде сақтау
+quickactions-savepdf = Бетті PDF файлы ретінде сақтау
 quickactions-cmd-savepdf2 = pdf, save page, бетті сақтау
 # Opens about:pdf, the PDF editor landing page
 quickactions-editpdf = PDF өңдегішін ашу
@@ -411,13 +411,13 @@ quickactions-cmd-editpdf = pdf
 quickactions-private2 = Жекелік шолу терезесін ашу
 quickactions-cmd-private = жекелік шолу
 # Opens a SUMO article explaining how to refresh
-quickactions-refresh = { -brand-short-name } жаңғырту
-quickactions-cmd-refresh = жаңарту
+quickactions-refresh = { -brand-short-name } браузерін жаңғырту
+quickactions-cmd-refresh = жаңғырту, жаңарту
 # Restarts the browser
-quickactions-restart = { -brand-short-name } қайта қосу
-quickactions-cmd-restart = қайта қосу
+quickactions-restart = { -brand-short-name } браузерін қайта іске қосу
+quickactions-cmd-restart = қайта іске қосу, қайта қосу
 # Opens the screenshot tool
-quickactions-screenshot3 = Скриншотты түсіру
+quickactions-screenshot3 = Скриншот түсіру
 quickactions-cmd-screenshot2 = screenshot, take a screenshot, скриншот, скриншот түсіру
 # Opens about:translations
 quickactions-translate = Аудару
@@ -433,21 +433,21 @@ quickactions-themes = Темаларды басқару
 # same word).
 quickactions-cmd-themes2 = themes, add-ons, addons, темалар, қосымшалар
 # Opens a SUMO article explaining how to update the browser
-quickactions-update = { -brand-short-name } жаңарту
+quickactions-update = { -brand-short-name } браузерін жаңарту
 quickactions-cmd-update = жаңарту
 # Opens the view-source UI with current pages source
-quickactions-viewsource2 = Парақтың бастапқы кодын қарау
+quickactions-viewsource2 = Беттің бастапқы кодын қарау
 quickactions-cmd-viewsource2 = view source, source, page source, бастапқы код, беттің бастапқы коды
 # Opens about:preferences:experimental (Firefox Labs)
-quickactions-labs = { -firefoxlabs-brand-name } ашу
+quickactions-labs = { -firefoxlabs-brand-name } бөлімін ашу
 quickactions-cmd-labs = зертхана, эксперименттер
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
-    .title = Жылдам әрекеттер туралы көбірек біліңіз
+    .title = Жылдам әрекеттер туралы көбірек білу
 # Will be shown to users the first configurable number of times
 # they experience actions giving them instructions on how to
 # select the action shown by pressing the tab key.
-press-tab-label = Таңдау үшін бетті басыңыз:
+press-tab-label = Таңдау үшін Tab пернесін басыңыз:
 
 ## Bookmark Panel
 
@@ -461,16 +461,16 @@ bookmark-panel-cancel =
 bookmark-panel-remove =
     .label =
         { $count ->
-            [one] Бетбелгіні өшіру
-           *[other] Бетбелгілерді ({ $count }) өшіру
+            [1] Бетбелгіні өшіру
+           *[other] { $count } бетбелгіні өшіру
         }
     .accesskey = ш
 bookmark-panel-show-editor-checkbox =
-    .label = Сақтау кезінде түзеткішті көрсету
-    .accesskey = с
+    .label = Бетбелгіні сақтағанда түзету панелін көрсету
+    .accesskey = п
 bookmark-panel-save-button2 =
     .label = Сақтау
-    .accesskey = С
+    .accesskey = т
 bookmark-panel-save-button =
     .label = Сақтау
 # Width of the bookmark panel.
@@ -483,75 +483,75 @@ bookmark-panel =
 
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
-identity-site-information = { $host } үшін сайт ақпараты
+identity-site-information = { $host } сайты туралы ақпарат
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 identity-header-security-with-host =
-    .title = { $host } үшін байланыс қауіпсіздігі
-identity-connection-not-secure = Байланыс қауіпсіз емес
-identity-connection-secure = Байланыс қауіпсіз
-identity-connection-failure = Байланысу сәтсіз аяқталды
-identity-connection-internal = Бұл - қауіпсіз { -brand-short-name } беті.
-identity-connection-file = Бұл парақ сіздің компьютеріңізде сақталған.
-identity-connection-associated = Бұл парақ басқа парақтан жүктелген.
-identity-extension-page = Бұл парақ кеңейтуден жүктелген.
-identity-active-blocked = { -brand-short-name } бұл парақтың кейбір қауіпсіз емес бөліктерін блоктаған.
-identity-custom-root = Байланысты растайтын сертификат шығарушысы Mozilla-ға бейтаныс.
-identity-passive-loaded = Бұл парақтың кейбір бөліктері қауіпсіз емес (суреттер сияқты).
-identity-active-loaded = Бұл парақта қорғанысты сөндіргенсіз.
-identity-weak-encryption = Бұл парақ әлсіз шифрлеуді қолданады.
-identity-https-only-connection-upgraded = (HTTPS дейін жаңартылды)
-identity-https-only-label2 = Бұл сайтты қауіпсіз байланысқа автоматты түрде жаңарту
+    .title = { $host } сайтына қосылу қауіпсіздігі
+identity-connection-not-secure = Қосылым қауіпсіз емес
+identity-connection-secure = Қосылым қауіпсіз
+identity-connection-failure = Қосылу сәтсіз аяқталды
+identity-connection-internal = Бұл — { -brand-short-name } браузерінің қауіпсіз беті.
+identity-connection-file = Бұл бет компьютеріңізде сақталған.
+identity-connection-associated = Бұл бет басқа беттен жүктелген.
+identity-extension-page = Бұл бет кеңейтуден жүктелген.
+identity-active-blocked = { -brand-short-name } браузері беттің қауіпсіз емес бөліктерін бұғаттады.
+identity-custom-root = Қосылымды Mozilla танымайтын сертификат беруші растады.
+identity-passive-loaded = Бұл беттің кейбір бөліктері, мысалы, суреттері қауіпсіз емес.
+identity-active-loaded = Бұл беттегі қорғанысты сөндірдіңіз.
+identity-weak-encryption = Бұл бетте әлсіз шифрлеу қолданылады.
+identity-https-only-connection-upgraded = (HTTPS хаттамасына ауыстырылды)
+identity-https-only-label2 = Бұл сайтқа қосылғанда автоматты түрде қауіпсіз қосылымға ауысу
 identity-https-only-dropdown-on =
     .label = Іске қосулы
 identity-https-only-dropdown-off =
     .label = Сөндірулі
 identity-https-only-dropdown-off-temporarily =
     .label = Уақытша сөндірулі
-identity-https-only-info-turn-on3 = { -brand-short-name } мүмкін болған кезде байланысты қауіпсіз нұсқасына жаңартуы үшін, бұл сайт үшін HTTPS дейін жаңартуды іске қосыңыз.
-identity-https-only-info-turn-off3 = Егер парақ бұзылған сияқты көрінсе, сіз оны қауіпсіз емес HTTP арқылы қайта жүктеу үшін осы сайт үшін HTTPS дейін жаңартуды сөндіре аласыз.
-identity-https-only-info-no-upgrade = Байланысты HTTP-дан жаңарту мүмкін емес.
+identity-https-only-info-turn-on3 = Бұл сайт үшін HTTPS хаттамасына ауысуды іске қоссаңыз, { -brand-short-name } браузері мүмкіндігінше қауіпсіз қосылымды пайдаланады.
+identity-https-only-info-turn-off3 = Бет дұрыс жұмыс істемесе, оны қауіпсіз емес HTTP арқылы қайта жүктеу үшін осы сайтқа HTTPS хаттамасына ауысуды сөндіре аласыз.
+identity-https-only-info-no-upgrade = Қосылымды HTTP хаттамасынан HTTPS хаттамасына ауыстыру мүмкін емес.
 identity-permissions-storage-access-header = Сайтаралық cookie файлдары
-identity-permissions-storage-access-hint = Бұл тараптар сіз осы сайтта болған кезде сайтаралық cookie файлдарын және сайт деректерін қолдана алады.
+identity-permissions-storage-access-hint = Осы сайтты пайдаланып отырғанда, бұл тараптар сайтаралық cookie файлдары мен сайт деректерін пайдалана алады.
 identity-permissions-storage-access-learn-more = Көбірек білу
-identity-permissions-reload-hint = Өзгерістер іске асуы үшін бұл парақты қайта жүктеуіңіз керек болуы мүмкін.
+identity-permissions-reload-hint = Өзгерістер қолданылуы үшін бетті қайта жүктеу қажет болуы мүмкін.
 identity-clear-site-data =
-    .label = Cookies файлдары және сайт деректерін тазарту…
-identity-connection-not-secure-security-view = Бұл сайтқа қауіпсіз түрде байланысқан емессіз.
-identity-connection-verified = Бұл сайтқа қауіпсіз түрде байланысқансыз.
-identity-ev-owner-label2 = Сертификат кімге шығарылған:
-identity-verifier-label2 = Растаған:
-identity-ev-owner-label = Сертификат кімге шығарылған:
+    .label = Cookie файлдары мен сайт деректерін тазалау…
+identity-connection-not-secure-security-view = Бұл сайтқа қауіпсіз қосылым орнатылмаған.
+identity-connection-verified = Бұл сайтқа қауіпсіз қосылым орнатылған.
+identity-ev-owner-label2 = Сертификат иесі
+identity-verifier-label2 = Растаған ұйым
+identity-ev-owner-label = Сертификат иесі:
 identity-verifier-label = Растаған:
 # "qualified" here refers to the qualified website authentication certificate presented by the site.
-identity-etsi = 2024/1183 Регламентінде (ЕО) көрсетілгендей квалификацияланған
-identity-description-custom-root2 = Mozilla бұл сертификатты шығарушысын танымайды. Ол сіздің операциялық жүйеңіз немесе әкімшіңізбен қосылған болуы мүмкін.
-identity-cert-exception-overridden = Осы сайт үшін сіз қауіпсіздік ережелерінен бөлек рұқсат бердіңіз.
+identity-etsi = ЕО-ның 2024/1183 регламентінде көзделген білікті сертификат.
+identity-description-custom-root2 = Mozilla бұл сертификатты берген ұйымды танымайды. Сертификат берушіні операциялық жүйе немесе әкімші қосқан болуы мүмкін.
+identity-cert-exception-overridden = Бұл сайтқа қауіпсіздік ережесінен тыс рұқсат қостыңыз.
 identity-remove-cert-exception =
-    .label = Ережеден тыс жағдайды өшіру
-    .accesskey = ш
-identity-description-insecure = Бұл веб сайтқа байланысыңыз шынымен жеке емес. Басқа адамдар сіздің жіберетін ақпаратыңызды көре алады (парольдер, хабарламалар, кредит карталар, т.б.).
-identity-description-weak-cipher-intro = Бұл веб сайтқа байланысыңыз әлсіз шифрлеуді қолданады және шын жеке емес.
-identity-description-weak-cipher-risk = Басқа адамдар сіздің ақпаратыңызды көре алады немесе веб сайттың мінез-құлығын өзгерте алады.
-identity-description-active-blocked2 = { -brand-short-name } бұл парақтың кейбір қауіпсіз емес бөліктерін блоктаған.
-identity-description-passive-loaded = Бұл веб сайтқа байланысыңыз шынымен жеке емес және басқа адамдар сіз осы сайтпен бөліскен ақпаратты көре алады.
-identity-description-passive-loaded-insecure2 = Бұл веб сайттың кейбір құрамасы қауіпсіз емес (суреттер сияқты).
-identity-description-passive-loaded-mixed2 = { -brand-short-name } кейбір құраманы блоктаса да, бұл парақтың кейбір құрамасы қауіпсіз емес (суреттер сияқты).
-identity-description-active-loaded = Бұл веб сайттың кейбір құрамасы қауіпсіз емес (скрипттер сияқты) және сіздің оған байланысыңыз шынымен жеке емес.
-identity-description-active-loaded-insecure = Бұл сайтпен сіз бөліскен ақпаратты басқа адамдар көре алады (парольдер, хабарламалар, кредит карталар, т.б.).
-identity-description-tls-key-logging-heading = Сіздің байланысыңыз жеке емес болуы мүмкін
-identity-description-tls-key-logging-message = Қолданба немесе қызмет осы сайттан шифрленген трафикті көруі мүмкін.
+    .label = Ережеден тыс рұқсатты алып тастау
+    .accesskey = т
+identity-description-insecure = Бұл сайтқа қосылымның құпиялығы қорғалмаған. Сайтқа жіберген ақпаратты, мысалы, парольдерді, хабарламаларды немесе кредит картасы деректерін басқа адамдар көруі мүмкін.
+identity-description-weak-cipher-intro = Бұл сайтқа қосылымда әлсіз шифрлеу қолданылады, сондықтан қосылымның құпиялығы қорғалмаған.
+identity-description-weak-cipher-risk = Басқа адамдар ақпаратыңызды көруі немесе веб-сайттың жұмысын өзгертуі мүмкін.
+identity-description-active-blocked2 = { -brand-short-name } браузері беттің қауіпсіз емес бөліктерін бұғаттады.
+identity-description-passive-loaded = Қосылымның құпиялығы қорғалмаған, сондықтан сайтқа жіберген ақпаратты басқа адамдар көруі мүмкін.
+identity-description-passive-loaded-insecure2 = Бұл веб-сайтта қауіпсіз емес мазмұн бар, мысалы, кейбір суреттер.
+identity-description-passive-loaded-mixed2 = { -brand-short-name } браузері кейбір мазмұнды бұғаттады, бірақ бетте әлі де қауіпсіз емес мазмұн бар, мысалы, кейбір суреттер.
+identity-description-active-loaded = Бұл веб-сайтта қауіпсіз емес мазмұн бар, мысалы, скрипттер. Сайтқа қосылымның құпиялығы қорғалмаған.
+identity-description-active-loaded-insecure = Сайтқа жіберген ақпаратты, мысалы, парольдерді, хабарламаларды немесе кредит картасы деректерін басқа адамдар көруі мүмкін.
+identity-description-tls-key-logging-heading = Қосылымыңыздың құпиялығы қорғалмаған болуы мүмкін
+identity-description-tls-key-logging-message = Қолданба немесе қызмет осы сайттан келетін шифрленген трафикті көруі мүмкін.
 identity-more-info-link-text =
-    .label = Көбірек білу
+    .label = Қосымша ақпарат
 
 ## Window controls
 
 browser-window-minimize-button =
-    .tooltiptext = Бүктеу
+    .tooltiptext = Терезені қайыру
 browser-window-maximize-button =
-    .tooltiptext = Максималды қылу
+    .tooltiptext = Терезені жаю
 browser-window-restore-down-button =
-    .tooltiptext = Терезеге қайыру
+    .tooltiptext = Терезені бастапқы өлшеміне қайтару
 browser-window-close-button =
     .tooltiptext = Жабу
 # Clicking this button closes the window and returns to the tab where it was opened from
@@ -562,8 +562,8 @@ browser-window-return-to-opener =
 
 browser-import-button2 =
     .label = Бетбелгілерді импорттау…
-    .tooltiptext = Басқа браузерден бетбелгілерді { -brand-short-name } ішіне иморттау.
-bookmarks-toolbar-empty-message = Жылдам қатынау үшін, бетбелгілеріңізді бетбелгілер панеліне орналастырыңыз. <a data-l10n-name="manage-bookmarks">Бетбелгілерді басқару…</a>
+    .tooltiptext = Бетбелгілерді басқа браузерден { -brand-short-name } браузеріне импорттау.
+bookmarks-toolbar-empty-message = Бетбелгілерді тез ашу үшін оларды осы панельге орналастырыңыз. <a data-l10n-name="manage-bookmarks">Бетбелгілерді басқару…</a>
 
 ## WebRTC Pop-up notifications
 
@@ -582,16 +582,16 @@ popup-select-speaker-icon =
 popup-select-window-or-screen =
     .label = Терезе немесе экран:
     .accesskey = т
-popup-all-windows-shared = Экраныңыздаға барлық көрінетін терезелермен бөлісетін боласыз.
+popup-all-windows-shared = Экраныңызда көрініп тұрған барлық терезе басқаларға көрсетіледі.
 
 ## WebRTC window or screen share tab switch warning
 
-sharing-warning-window = Сіз { -brand-short-name } өнімімен бөлісудесіз. Басқа адамдар сіз жаңа бетке ауысқан кезде оны көре алады.
-sharing-warning-screen = Сіз бүкіл экранмен бөлісудесіз. Басқа адамдар сіз жаңа бетке ауысқан кезде оны көре алады.
+sharing-warning-window = { -brand-short-name } браузерінің терезесін көрсетіп тұрсыз. Басқа бетке ауысқаныңызды басқалар көре алады.
+sharing-warning-screen = Бүкіл экраныңызды көрсетіп тұрсыз. Басқа бетке ауысқаныңызды басқалар көре алады.
 sharing-warning-proceed-to-tab =
     .label = Бетке өту
 sharing-warning-disable-for-session =
-    .label = Бұл сессияда бөлісу қорғанысын сөндіру
+    .label = Осы сеанста экранды көрсету қорғанысын сөндіру
 
 ## WebSerial "select a port" popup
 
@@ -606,7 +606,7 @@ urlbar-search-mode-indicator-close =
 # This placeholder is used when not in search mode and the user's default search
 # engine is unknown.
 urlbar-placeholder =
-    .placeholder = Іздеу немесе адрес
+    .placeholder = Іздеу немесе адрес енгізу
 # This placeholder is used when not in search mode and searching in the urlbar
 # is disabled via the keyword.enabled pref.
 urlbar-placeholder-keyword-disabled =
@@ -617,43 +617,43 @@ urlbar-placeholder-keyword-disabled =
 #  $name (String): the name of a search engine that searches the entire Web
 #  (e.g. Google).
 urlbar-placeholder-search-mode-web-2 =
-    .aria-label = { $name } көмегімен іздеу
-    .placeholder = Интернеттен іздеу
+    .aria-label = { $name } арқылы іздеу
+    .placeholder = Вебтен іздеу
 # This placeholder is used in search mode with search engines that search a
 # specific site (e.g., Amazon).
 # Variables
 #  $name (String): the name of a search engine that searches a specific site
 #  (e.g. Amazon).
 urlbar-placeholder-search-mode-other-engine =
-    .aria-label = { $name } іздеу
-    .placeholder = Іздеу жолын енгізіңіз
+    .aria-label = { $name } сайтынан іздеу
+    .placeholder = Іздеу сұрауын енгізіңіз
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
     .aria-label = Бетбелгілерден іздеу
-    .placeholder = Іздеу жолын енгізіңіз
+    .placeholder = Іздеу сұрауын енгізіңіз
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
     .aria-label = Тарихтан іздеу
-    .placeholder = Іздеу жолын енгізіңіз
+    .placeholder = Іздеу сұрауын енгізіңіз
 # This placeholder is used when searching open tabs.
 urlbar-placeholder-search-mode-other-tabs =
     .aria-label = Беттерден іздеу
-    .placeholder = Іздеу жолын енгізіңіз
+    .placeholder = Іздеу сұрауын енгізіңіз
 # This placeholder is used when searching quick actions.
 urlbar-placeholder-search-mode-other-actions =
-    .aria-label = Іздеу әрекеттері
-    .placeholder = Іздеу жолын енгізіңіз
+    .aria-label = Әрекеттерден іздеу
+    .placeholder = Іздеу сұрауын енгізіңіз
 # Variables
 #  $name (String): the name of the user's default search engine
 urlbar-placeholder-with-name =
-    .placeholder = { $name } көмегімен іздеу немесе адрес
+    .placeholder = { $name } арқылы іздеу немесе адрес енгізу
 # Variables
 #  $component (String): the name of the component which forces remote control.
 #    Example: "DevTools", "Marionette", "RemoteAgent".
 urlbar-remote-control-notification-anchor2 =
     .tooltiptext = Браузер қашықтан басқарылуда (себебі: { $component })
 urlbar-permissions-granted =
-    .tooltiptext = Бұл веб-сайтқа қосымша рұқсаттарды бердіңіз.
+    .tooltiptext = Бұл веб-сайтқа қосымша рұқсат бердіңіз.
 urlbar-switch-to-tab =
     .value = Бетке ауысу:
 # Used to indicate that a selected autocomplete entry is provided by an extension.
@@ -664,7 +664,7 @@ urlbar-go-button2 =
 urlbar-page-action-button =
     .tooltiptext = Бет әрекеттері
 urlbar-revert-button =
-    .tooltiptext = Орналасулар жолағында адресті көрсету
+    .tooltiptext = Адресті адрес жолағында көрсету
 # Title of address bar results for bookmark keyword searches.
 # Variables:
 #  $domain (String): The domain name of the bookmark.
@@ -680,47 +680,47 @@ urlbar-result-bookmark-keyword-search = { $domain }: { $searchTerms }
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
 #  $engine (String): the name of a search engine
-urlbar-result-action-search-in-private-w-engine = { $engine } көмегімен жекелік шолу терезесінде іздеу
+urlbar-result-action-search-in-private-w-engine = Жекелік шолу терезесінде { $engine } арқылы іздеу
 # Used when the private browsing engine is the same as the default engine.
 urlbar-result-action-search-in-private = Жекелік шолу терезесінде іздеу
 # The "with" format was chosen because the search engine name can end with
 # "Search", and we would like to avoid strings like "Search MSN Search".
 # Variables
 #  $engine (String): the name of a search engine
-urlbar-result-action-search-w-engine = { $engine } көмегімен іздеу
+urlbar-result-action-search-w-engine = { $engine } арқылы іздеу
 urlbar-result-action-sponsored = Демеуленген
 urlbar-result-action-switch-tab = Бетке ауысу
-urlbar-result-action-move-tab-to-split-view = Бетті бөлінген көрініске жіберу
-urlbar-result-action-visit = Шолу
+urlbar-result-action-move-tab-to-split-view = Бетті бөлінген көрініске жылжыту
+urlbar-result-action-visit = Өту
 # "Switch to tab with container" is used when the target tab is located in a
 # different container.
 # Variables
 # $container (String): the name of the target container
-urlbar-result-action-switch-tab-with-container = Бетке ауысу: · <span>{ $container }</span>
+urlbar-result-action-switch-tab-with-container = Бетке ауысу · <span>{ $container }</span>
 # Used when the target tab is in a tab group that doesn't have a label.
 urlbar-result-action-tab-group-unnamed = Атаусыз топ
 # Allows the user to visit a URL that was previously copied to the clipboard.
-urlbar-result-action-visit-from-clipboard = Алмасу буферінен сілтемені шолу
+urlbar-result-action-visit-from-clipboard = Алмасу буферіндегі адреске өту
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
 #  $engine (String): the name of a search engine that searches the entire Web
 #  (e.g. Google).
-urlbar-result-action-before-tabtosearch-web = { $engine } көмегімен іздеу үшін Tab басыңыз
+urlbar-result-action-before-tabtosearch-web = { $engine } арқылы іздеу үшін Tab пернесін басыңыз
 # Directs a user to press the Tab key to perform a search with the specified
 # engine.
 # Variables
 #  $engine (String): the name of a search engine that searches a specific site
 #  (e.g. Amazon).
-urlbar-result-action-before-tabtosearch-other = { $engine } ішінен іздеу үшін Tab басыңыз
+urlbar-result-action-before-tabtosearch-other = { $engine } сайтынан іздеу үшін Tab пернесін басыңыз
 # Variables
 #  $engine (String): the name of a search engine that searches the entire Web
 #  (e.g. Google).
-urlbar-result-action-tabtosearch-web = { $engine } көмегімен тікелей адрестік жолағынан іздеу
+urlbar-result-action-tabtosearch-web = { $engine } арқылы тікелей адрес жолағынан іздеу
 # Variables
 #  $engine (String): the name of a search engine that searches a specific site
 #  (e.g. Amazon).
-urlbar-result-action-tabtosearch-other-engine = { $engine } ішінен тікелей адрестік жолағынан іздеу
+urlbar-result-action-tabtosearch-other-engine = { $engine } сайтынан тікелей адрес жолағы арқылы іздеу
 # Action text for copying to clipboard.
 urlbar-result-action-copy-to-clipboard = Көшіру
 # The string returned for an undefined calculator result such as when dividing by 0
@@ -745,7 +745,7 @@ urlbar-result-suggestion-recommended = Ұсынылатын
 #       the user's location in relation to the city, this may be the name or
 #       abbreviation of one of the city's administrative divisions like a
 #       province or state, or it may be the name of the city's country.
-urlbar-result-weather-title = { $city }, { $region } аймағында <strong>{ $temperature }°{ $unit }</strong>
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> · { $city }, { $region }
 # The title of a weather suggestion in the urlbar including a region and
 # country. The temperature and unit substring should be inside a <strong> tag.
 # If the temperature and unit are not adjacent in the localization, it's OK to
@@ -757,7 +757,7 @@ urlbar-result-weather-title = { $city }, { $region } аймағында <strong>
 #   $region (String) - The name or abbreviation of one of the city's
 #       administrative divisions like a province or state.
 #   $country (String) - The name of the city's country.
-urlbar-result-weather-title-with-country = { $city }, { $region }, { $country } жерінде <strong>{ $temperature }°{ $unit }</strong>
+urlbar-result-weather-title-with-country = <strong>{ $temperature }°{ $unit }</strong> · { $city }, { $region }, { $country }
 # The title of a weather suggestion in the urlbar only including the city. The
 # temperature and unit substring should be inside a <strong> tag. If the
 # temperature and unit are not adjacent in the localization, it's OK to include
@@ -766,20 +766,20 @@ urlbar-result-weather-title-with-country = { $city }, { $region }, { $country } 
 #   $temperature (number) - The temperature value
 #   $unit (String) - The unit for the temperature, either "C" or "F"
 #   $city (String) - The name of the city the weather data is for
-urlbar-result-weather-title-city-only = { $city } жерінде <strong>{ $temperature }°{ $unit }</strong>
+urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</strong> · { $city }
 # Shows the name of the provider of weather data in a weather suggestion in the
 # urlbar.
 # Variables:
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
-urlbar-result-weather-provider-sponsored = { $provider } · Демеушілік
+urlbar-result-weather-provider-sponsored = { $provider } · Демеуленген
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Сұрау
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
 #   $date (string) - A localized relative date string
-urlbar-result-explanation-last-visited-relative = Сіз соңғы рет { $date } кірдіңіз
+urlbar-result-explanation-last-visited-relative = Соңғы рет { $date } кірдіңіз
 # This explanation is used when the last-visited date is a small number of days
 # in the past.
 # Variables:
@@ -811,12 +811,12 @@ urlbar-result-explanation-last-visited-months =
 # The date will be formatted as an absolute date like: "11 May", "11 May 2026"
 # Variables:
 #   $date (string) - A localized absolute date string
-urlbar-result-explanation-last-visited-absolute = Сіз соңғы рет { $date } кірдіңіз
+urlbar-result-explanation-last-visited-absolute = Соңғы рет { $date } күні кірдіңіз
 # This explanation is used when the result is bookmarked. The date will be
 # formatted as an absolute date like: "11 May", "11 May 2026"
 # Variables:
 #   $date (string) - A localized absolute date string
-urlbar-result-explanation-bookmarked = Бетбелгілерге { $date } қосылды
+urlbar-result-explanation-bookmarked = Бетбелгілерге { $date } күні қосылды
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -839,31 +839,31 @@ urlbar-result-explanation-last-visited-absolute-2 = Соңғы рет кірге
 ## Market refers to stocks, indexes, and funds.
 
 # This string is shown as title when Market suggestion are disabled.
-urlbar-result-market-opt-in-title = Қор нарығы деректерін іздеу жолағыңыздан тікелей алыңыз
+urlbar-result-market-opt-in-title = Қор нарығының деректерін тікелей іздеу жолағынан көріңіз
 # This string is shown as description when Market suggestion are disabled.
-urlbar-result-market-opt-in-description = Іздеу сұраулары деректерін { -vendor-short-name } компаниясымен бөліскен кезде, серіктестерімізден нарық жаңартуларын және басқа ақпаратты көрсетіңіз. <a data-l10n-name="learn-more-link">Көбірек білу</a>
+urlbar-result-market-opt-in-description = Іздеу сұрауларының деректерін { -vendor-short-name } ұйымымен бөліссеңіз, серіктестеріміздің нарық туралы соңғы деректері мен басқа ақпарат көрсетіледі. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 # This string is shown as button to activate online when realtime suggestion are disabled.
 urlbar-result-realtime-opt-in-allow = Ұсыныстарды көрсету
 # This string is shown in split button to dismiss activation the Realtime suggestion.
 urlbar-result-realtime-opt-in-not-now = Қазір емес
-urlbar-result-realtime-opt-in-dismiss = Елемеу
+urlbar-result-realtime-opt-in-dismiss = Жабу
 urlbar-result-realtime-opt-in-dismiss-all2 = Бұл ұсыныстарды көрсетпеу
 # This string is shown in the result menu.
-urlbar-result-menu-dont-show-market3 = Нарық ұсыныстарын көрсетпеу
-    .accesskey = Н
+urlbar-result-menu-dont-show-market3 = Қор нарығы туралы ұсыныстарды көрсетпеу
+    .accesskey = н
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Бұл ұсыныстарды көрсетпеу
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market =
-    .label = Нарық ұсыныстарын көрсетпеу
+    .label = Қор нарығы туралы ұсыныстарды көрсетпеу
 # A message that replaces a result when the user dismisses Market suggestions.
-urlbar-result-dismissal-acknowledgment-market = Пікіріңізге рахмет. Енді сіз нарық ұсыныстарын көрмейсіз.
+urlbar-result-dismissal-acknowledgment-market = Пікіріңізге рақмет. Енді қор нарығы туралы ұсыныстар көрсетілмейді.
 # This a11y label is read by screen readers when an item in the row is selected.
 urlbar-result-aria-group-market =
-    .aria-label = Қор нарығы бойынша ұсыныстар
+    .aria-label = Қор нарығы туралы ұсыныстар
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
-urlbar-result-dismissal-acknowledgment-all = Пікіріңізге рахмет. Енді бұл ұсыныстарды көрмейсіз.
+urlbar-result-dismissal-acknowledgment-all = Пікіріңізге рақмет. Бұл ұсыныстар енді көрсетілмейді.
 
 ## These strings are used for suggestions of important dates in the urlbar.
 
@@ -913,16 +913,16 @@ urlbar-result-dates-ends-today = { $name } · Бүгін аяқталады
 ## and the status like delayed, etc.
 
 # This string is shown in the result menu.
-urlbar-result-menu-dont-show-flight-status = Ұшу қалып-күйі ұсыныстарын көрсетпеу
-    .accesskey = н
+urlbar-result-menu-dont-show-flight-status = Рейс күйі туралы ұсыныстарды көрсетпеу
+    .accesskey = р
 urlbar-result-flight-status-status-ontime = Уақытында
-urlbar-result-flight-status-status-inflight = Ұшу үстінде
-urlbar-result-flight-status-status-arrived = Келді
-urlbar-result-flight-status-status-cancelled = Бас тартылған
+urlbar-result-flight-status-status-inflight = Әуеде
+urlbar-result-flight-status-status-arrived = Қонды
+urlbar-result-flight-status-status-cancelled = Рейс тоқтатылды
 # Example: Delayed until 5:50pm
 # Variables:
 #   $departureEstimatedTime (string) - The estimated departure time.
-urlbar-result-flight-status-status-delayed = { $departureEstimatedTime } дейін шегерілді
+urlbar-result-flight-status-status-delayed = Рейс кешігуде · Болжалды ұшу уақыты: { $departureEstimatedTime }
 # Example: 30 min left
 # Variables:
 #   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
@@ -940,7 +940,7 @@ urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $a
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-flight-status =
-    .aria-label = Ұшу қалып-күйі ұсыныстары
+    .aria-label = Рейс күйі туралы ұсыныстар
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -959,36 +959,36 @@ urlbar-result-sports-team-names = { $homeTeam } — { $awayTeam }
 #   $date (string) - Localized date string, e.g., "Today", "Oct 31"
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date }, { $time }
-urlbar-result-sports-status-live = Тікелей эфир
-urlbar-result-sports-status-final = Финал
-urlbar-result-menu-dont-show-sports = Спорттық ұсыныстарды көрсетпеу
+urlbar-result-sports-status-live = Ойын өтіп жатыр
+urlbar-result-sports-status-final = Ойын аяқталды
+urlbar-result-menu-dont-show-sports = Спорт туралы ұсыныстарды көрсетпеу
     .accesskey = п
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
-    .aria-label = Спорттық ұсыныстар
+    .aria-label = Спорт туралы ұсыныстар
 
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
 #  $engine (String): the name of a search engine that searches a specific site
-urlbar-result-search-with = { $engine } көмегімен іздеу
+urlbar-result-search-with = { $engine } арқылы іздеу
 # Label for the urlbar result row, prompting the user to use a local keyword to enter search mode.
 #  $keywords (String): the restrict keyword to enter search mode.
 #  $localSearchMode (String): the local search mode (history, tabs, bookmarks,
 #  or actions) to search with.
-urlbar-result-search-with-local-search-mode = { $keywords } - { $localSearchMode } ішінен іздеу
+urlbar-result-search-with-local-search-mode = { $keywords } — { $localSearchMode } ішінен іздеу
 # Label for the urlbar result row, prompting the user to use engine keywords to enter search mode.
 #  $keywords (String): the default keyword and user's set keyword if available
 #  $engine (String): the name of a search engine
-urlbar-result-search-with-engine-keywords = { $keywords } - { $engine } арқылы іздеу
+urlbar-result-search-with-engine-keywords = { $keywords } — { $engine } арқылы іздеу
 # Searchmode Switcher button
 # Variables:
 #   $engine (String): the current default search engine.
 urlbar-searchmode-button3 =
-    .title = { $engine }, іздеу жүйесін таңдау
+    .title = { $engine } — іздеу жүйесін таңдау
 urlbar-searchmode-button-no-engine2 =
-    .title = Жарлық таңдалмады, жарлықты таңдаңыз
+    .title = Іздеу жарлығы таңдалмаған. Жарлықты таңдау
 # Refers to the ability to search using keywords in the address bar
 urlbar-searchmode-no-keyword2 =
     .title = Кілт сөз бойынша іздеу сөндірілген
@@ -1013,14 +1013,14 @@ urlbar-searchmode-default2 =
 # Shown when adding new search engines from the search mode switcher.
 # Variables:
 #  $engineName (String): The name of the search engine.
-urlbar-searchmode-popup-add-engine = "{ $engineName }" қосу
-    .title = "{ $engineName }" іздеу жүйесін қосу
+urlbar-searchmode-popup-add-engine = «{ $engineName }» жүйесін қосу
+    .title = «{ $engineName }» іздеу жүйесін қосу
 # Label shown on the top of Searchmode Switcher popup. After this label, the
 # available search engines will be listed.
-urlbar-searchmode-popup-one-off-header = Осы рет, келесімен іздеу:
+urlbar-searchmode-popup-one-off-header = Бұл жолы мына жүйе арқылы іздеңіз:
 # Label shown on the top of Searchmode Switcher popup when the search engine won't automatically
 # reset after submitting.
-urlbar-searchmode-popup-header = Көмегімен іздеу:
+urlbar-searchmode-popup-header = Іздеу жүйесін таңдаңыз:
 urlbar-searchmode-popup-search-settings2 = Іздеу баптаулары
 urlbar-searchmode-popup-settings2 = Баптаулар
 urlbar-searchmode-popup-search-settings = Іздеу баптаулары
@@ -1038,10 +1038,10 @@ urlbar-result-action-search-tabs = Беттерден іздеу
 urlbar-result-action-search-actions = Әрекеттерден іздеу
 # Label for a quickaction result used to switch to an open tab group.
 #  $group (String): the name of the tab group to switch to
-urlbar-result-action-switch-to-tabgroup = { $group } тобына ауысу
+urlbar-result-action-switch-to-tabgroup = «{ $group }» тобына ауысу
 # Label for a quickaction result used to re-opan a saved tab group.
 #  $group (String): the name of the tab group to re-open
-urlbar-result-action-open-saved-tabgroup = { $group } тобын ашу
+urlbar-result-action-open-saved-tabgroup = «{ $group }» тобын ашу
 
 ## Used in the menu of a urlbar result.
 
@@ -1055,7 +1055,7 @@ urlbar-view-context-menu-open-in-window =
     .label = Жаңа терезеде ашу
     .accesskey = Ж
 urlbar-view-context-menu-open-in-private-window =
-    .label = Жаңа жекелік терезесінде ашу
+    .label = Жаңа жекелік шолу терезесінде ашу
     .accesskey = е
 urlbar-view-context-menu-open-in-tab2 = Жаңа бетте ашу
     .accesskey = а
@@ -1063,22 +1063,22 @@ urlbar-view-context-menu-open-in-container-tab2 = Жаңа контейнерл�
     .accesskey = й
 urlbar-view-context-menu-open-in-window2 = Жаңа терезеде ашу
     .accesskey = Ж
-urlbar-view-context-menu-open-in-private-window2 = Жаңа жекелік терезесінде ашу
+urlbar-view-context-menu-open-in-private-window2 = Жаңа жекелік шолу терезесінде ашу
     .accesskey = е
 urlbar-view-context-menu-search-in-tab = Жаңа бетте іздеу
     .accesskey = Ж
-urlbar-view-context-menu-search-in-container-tab = Жаңа контейнер бетінде іздеу
+urlbar-view-context-menu-search-in-container-tab = Жаңа контейнерлік бетте іздеу
     .accesskey = й
 urlbar-view-context-menu-search-in-window = Жаңа терезеде іздеу
     .accesskey = а
-urlbar-view-context-menu-search-in-private-window = Жаңа жеке терезеде іздеу
+urlbar-view-context-menu-search-in-private-window = Жаңа жекелік шолу терезесінде іздеу
     .accesskey = к
 # A checkable menu item that controls whether pressing the Tab key while
 # navigating the address bar results stops on each result's menu button. When
 # checked, the Tab key moves straight from one result to the next, skipping the
 # menu button that opens this menu.
-urlbar-view-context-menu-skip-menu-with-tab = Tab пернесін пайдаланған кезде бұл мәзірді өткізіп жіберу
-    .accesskey = к
+urlbar-view-context-menu-skip-menu-with-tab = Tab пернесімен өткенде бұл мәзірге тоқтамау
+    .accesskey = м
 
 ## Labels shown above groups of urlbar results
 
@@ -1099,7 +1099,7 @@ urlbar-group-quickactions =
 # Variables
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
-    .label = Жуырдағы іздеулер
+    .label = Соңғы іздеулер
 # A label shown above the Shortcuts aka Top Sites group in the urlbar results
 # if there's another result before that group. This should be consistent with
 # addressbar-locbar-shortcuts-option.
@@ -1109,7 +1109,7 @@ urlbar-group-shortcuts =
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
 urlbar-group-trending =
-    .label = { $engine } ішінде танымал
+    .label = { $engine } жүйесіндегі танымал іздеулер
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Танымал іздеулерді көрсетпеу
     .accesskey = Т
@@ -1119,7 +1119,7 @@ urlbar-result-menu-trending-dont-show =
     .accesskey = п
 # A message that replaces a result when the user dismisses all suggestions of a
 # particular type.
-urlbar-trending-dismissal-acknowledgment = Пікіріңізге рахмет. Сіз енді танымал іздеулерді көрмейсіз.
+urlbar-trending-dismissal-acknowledgment = Пікіріңізге рақмет. Енді танымал іздеулер көрсетілмейді.
 
 ## Reader View toolbar buttons
 
@@ -1146,8 +1146,8 @@ picture-in-picture-urlbar-button-open-without-shortcut =
 picture-in-picture-urlbar-button-close-without-shortcut =
     .tooltiptext = Суреттегі суретті жабу
 picture-in-picture-panel-header = Суреттегі сурет
-picture-in-picture-panel-headline = Бұл веб-сайт "Суреттегі сурет" функциясын қолдануға ұсынбайды
-picture-in-picture-panel-body = "Суреттегі сурет" режимі іске қосулы кезінде суреттер әзірлеуші ойлағандай көрсетілмеуі мүмкін.
+picture-in-picture-panel-headline = Бұл веб-сайт «Суреттегі сурет» режимін пайдалануды ұсынбайды
+picture-in-picture-panel-body = «Суреттегі сурет» режимі қосылғанда, видео әзірлеуші көздегендей көрсетілмеуі мүмкін.
 picture-in-picture-enable-toggle =
     .label = Сонда да іске қосу
 
@@ -1160,23 +1160,23 @@ fullscreen-warning-domain = <span data-l10n-name="domain">{ $domain }</span> е�
 fullscreen-warning-no-domain = Бұл құжат енді толық экран режимінде
 fullscreen-exit-button = Толық экраннан шығу (Esc)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
-fullscreen-exit-mac-button = Толық экраннан шығу (Esc)
-fullscreen-keyboardlock-exit-button = Толық экраннан шығу (Esc пернесін басып, ұстап тұрыңыз)
+fullscreen-exit-mac-button = Толық экраннан шығу (esc)
+fullscreen-keyboardlock-exit-button = Толық экраннан шығу (Esc пернесін басып тұрыңыз)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
-fullscreen-keyboardlock-exit-mac-button = Толық экраннан шығу (Esc пернесін басып, ұстап тұрыңыз)
+fullscreen-keyboardlock-exit-mac-button = Толық экраннан шығу (esc пернесін басып тұрыңыз)
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
 # Variables
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
-pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> курсорыңызды басқаруда. Басқаруды қайта алу үшін Esc басыңыз.
-pointerlock-warning-no-domain = Бұл құжат курсорыңызды басқаруда. Басқаруды қайта алу үшін Esc басыңыз.
+pointerlock-warning-domain = <span data-l10n-name="domain">{ $domain }</span> меңзерді басқарып тұр. Басқаруды қайтару үшін Esc пернесін басыңыз.
+pointerlock-warning-no-domain = Бұл құжат меңзерді басқарып тұр. Басқаруды қайтару үшін Esc пернесін басыңыз.
 
 ## Bookmarks panels, menus and toolbar
 
 bookmarks-manage-bookmarks =
     .label = Бетбелгілерді басқару
-bookmarks-recent-bookmarks-panel-subheader = Жуырдағы бетбелгілер
+bookmarks-recent-bookmarks-panel-subheader = Соңғы бетбелгілер
 bookmarks-toolbar-chevron =
-    .tooltiptext = Көбірек бетбелгілерді көрсету
+    .tooltiptext = Қосымша бетбелгілерді көрсету
 bookmarks-sidebar-content =
     .aria-label = Бетбелгілер
 bookmarks-menu-button =
@@ -1184,7 +1184,7 @@ bookmarks-menu-button =
 bookmarks-other-bookmarks-menu =
     .label = Басқа бетбелгілер
 bookmarks-mobile-bookmarks-menu =
-    .label = Мобильді бетбелгілер
+    .label = Мобильді құрылғылардағы бетбелгілер
 
 ## Variables:
 ##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
@@ -1193,28 +1193,28 @@ bookmarks-mobile-bookmarks-menu =
 bookmarks-tools-sidebar-visibility =
     .label =
         { $isVisible ->
-            [true] Бетбелгілер бүйір панелін жасыру
-           *[other] Бүйір панелін қарау
+            [true] Бетбелгілердің бүйірлік панелін жасыру
+           *[other] Бетбелгілердің бүйірлік панелін көрсету
         }
 bookmarks-tools-toolbar-visibility-menuitem =
     .label =
         { $isVisible ->
-            [true] Бетбелгілер құралдар панелін жасыру
-           *[other] Бетбелгілер панелін қарау
+            [true] Бетбелгілер панелін жасыру
+           *[other] Бетбелгілер панелін көрсету
         }
 bookmarks-tools-toolbar-visibility-panel =
     .label =
         { $isVisible ->
-            [true] Бетбелгілер құралдар панелін жасыру
-           *[other] Бетбелгілер құралдар панелін көрсету
+            [true] Бетбелгілер панелін жасыру
+           *[other] Бетбелгілер панелін көрсету
         }
 
 ##
 
 bookmarks-search =
-    .label = Бетбелгілер ішінен іздеу
+    .label = Бетбелгілерден іздеу
 bookmarks-tools =
-    .label = Бетбелгілер құралдары
+    .label = Бетбелгілермен жұмыс істеу саймандары
 bookmarks-subview-edit-bookmark =
     .label = Бетбелгіні түзету…
 # The aria-label is a spoken label that should not include the word "toolbar" or
@@ -1242,8 +1242,8 @@ library-bookmarks-menu =
 ## Repair text encoding toolbar button
 
 repair-text-encoding-button =
-    .label = Мәтін кодтауын жөндеу
-    .tooltiptext = Мәтіннің дұрыс кодтауын парақ мазмұнынан анықтап көру
+    .label = Мәтін кодталуын түзету
+    .tooltiptext = Бет мазмұнына қарап, дұрыс кодталуын анықтау
 
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
@@ -1258,83 +1258,83 @@ toolbar-settings-button =
            *[other] Баптауларды ашу
         }
 toolbar-overflow-customize-button =
-    .label = Құралдар панелін баптау…
+    .label = Саймандар панелін баптау…
     .accesskey = б
 toolbar-button-email-link =
     .label = Сілтемені эл. поштамен жіберу
-    .tooltiptext = Бұл парақ сілтемесін эл. поштамен жіберу
+    .tooltiptext = Бұл беттің сілтемесін эл. поштамен жіберу
 toolbar-button-logins =
     .label = Парольдер
     .tooltiptext = Сақталған парольдеріңізді қарау және басқару
 qrcode-panel-error =
     .message = QR кодын жасау сәтсіз аяқталды. Қайталап көріңіз.
 qrcode-copy-button =
-    .label = Көшіріп алу
+    .label = Көшіру
 qrcode-copy-success =
     .message = QR коды алмасу буферіне көшірілді.
 qrcode-copy-error =
-    .message = QR кодын көшіріп алу сәтсіз аяқталды.
+    .message = QR кодын көшіру сәтсіз аяқталды.
 qrcode-save-button =
     .label = Сақтау
 qrcode-window-title = QR коды
 qrcode-dialog-title = QR коды
-qrcode-dialog-title-download-mobile = Мобильді { -brand-product-name } жүктеп алу
+qrcode-dialog-title-download-mobile = Мобильді құрылғыға { -brand-product-name } браузерін жүктеп алу
 qrcode-image =
     .aria-label = QR коды
 qrcode-close-button =
     .aria-label = Жабу
 toolbar-button-save-page =
-    .label = Парақты сақтау
-    .tooltiptext = Бұл парақты сақтау ({ $shortcut })
+    .label = Бетті сақтау
+    .tooltiptext = Бұл бетті сақтау ({ $shortcut })
 toolbar-button-open-file =
     .label = Файлды ашу
     .tooltiptext = Файлды ашу ({ $shortcut })
 toolbar-button-synced-tabs =
     .label = Синхрондалған беттер
-    .tooltiptext = Басқа құрылғылардан беттерді көрсету
+    .tooltiptext = Басқа құрылғылардағы беттерді көрсету
 toolbar-button-send-tab =
     .label = Бетті жіберу
     .tooltiptext = Ағымдағы бетті басқа құрылғыға жіберу
 toolbar-button-new-private-window =
-    .label = Жаңа жекелік терезе
-    .tooltiptext = Жаңа жекелік шолу терезені ашу ({ $shortcut })
+    .label = Жаңа жекелік шолу терезесі
+    .tooltiptext = Жаңа жекелік шолу терезесін ашу ({ $shortcut })
 toolbar-button-share-tab =
     .label = Бөлісу
     .tooltiptext = Бұл бетті бөлісу
 toolbar-button-tab-groups =
     .label = Беттер топтары
-    .tooltiptext = Беттер топтарыңызды көрсету
+    .tooltiptext = Беттер топтарын көрсету
 toolbar-button-history =
     .label = Тарих
-    .tooltiptext = Сіздің тарихыңызды көрсету ({ $shortcut })
+    .tooltiptext = Шолу тарихын көрсету ({ $shortcut })
 toolbar-button-find =
-    .label = Табу
-    .tooltiptext = Бұл парақтан табу ({ $shortcut })
+    .label = Іздеу
+    .tooltiptext = Бұл беттен іздеу ({ $shortcut })
 toolbar-button-developer =
     .label = Әзірлеуші
-    .tooltiptext = Веб-әзірлеуші құралдары ({ $shortcut })
+    .tooltiptext = Веб-әзірлеуші саймандарын ашу ({ $shortcut })
 toolbar-button-forget =
     .label = Ұмыту
-    .tooltiptext = Кейбір шолу тарихын ұмыту
+    .tooltiptext = Шолу тарихының бір бөлігін өшіру
 toolbar-zoom-controls =
     .label = Масштабты басқару
     .title = Масштабты басқару
 toolbar-button-zoom-out =
-    .label = Үлкейту
-    .tooltiptext = Кішірейту ({ $shortcut })
-toolbar-button-zoom-reset-tooltip = Масштабты тастау ({ $shortcut })
-toolbar-button-zoom-in =
     .label = Кішірейту
+    .tooltiptext = Кішірейту ({ $shortcut })
+toolbar-button-zoom-reset-tooltip = Масштабты бастапқы күйге келтіру ({ $shortcut })
+toolbar-button-zoom-in =
+    .label = Үлкейту
     .tooltiptext = Үлкейту ({ $shortcut })
 toolbar-edit-controls =
-    .label = Басқару батырмаларын өңдеу
-    .title = Басқару батырмаларын өңдеу
+    .label = Түзету құралдары
+    .title = Түзету құралдары
 toolbar-button-cut =
     .label = Қиып алу
     .tooltiptext = Қиып алу ({ $shortcut })
 toolbar-button-copy =
-    .label = Көшіріп алу
-    .tooltiptext = Көшіріп алу ({ $shortcut })
+    .label = Көшіру
+    .tooltiptext = Көшіру ({ $shortcut })
 toolbar-button-paste =
     .label = Кірістіру
     .tooltiptext = Кірістіру ({ $shortcut })
@@ -1343,30 +1343,30 @@ toolbar-button-paste =
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
 toolbar-button-save-page-without-shortcut =
-    .label = Парақты сақтау
-    .tooltiptext = Бұл парақты сақтау
+    .label = Бетті сақтау
+    .tooltiptext = Бұл бетті сақтау
 toolbar-button-open-file-without-shortcut =
     .label = Файлды ашу
     .tooltiptext = Файлды ашу
 toolbar-button-new-private-window-without-shortcut =
-    .label = Жаңа жекелік терезе
-    .tooltiptext = Жаңа жекелік шолу терезені ашу
+    .label = Жаңа жекелік шолу терезесі
+    .tooltiptext = Жаңа жекелік шолу терезесін ашу
 toolbar-button-history-without-shortcut =
     .label = Тарих
-    .tooltiptext = Сіздің тарихыңызды көрсету
+    .tooltiptext = Шолу тарихын көрсету
 toolbar-button-find-without-shortcut =
-    .label = Табу
-    .tooltiptext = Бұл парақтан табу
+    .label = Іздеу
+    .tooltiptext = Бұл беттен іздеу
 toolbar-button-developer-without-shortcut =
     .label = Әзірлеуші
-    .tooltiptext = Веб-әзірлеуші құралдары
+    .tooltiptext = Веб-әзірлеуші саймандарын ашу
 toolbar-button-zoom-out-without-shortcut =
-    .label = Үлкейту
-    .tooltiptext = Үлкейту
-toolbar-button-zoom-reset-without-shortcut-tooltip = Масштабты тастау
-toolbar-button-zoom-in-without-shortcut =
     .label = Кішірейту
     .tooltiptext = Кішірейту
+toolbar-button-zoom-reset-without-shortcut-tooltip = Масштабты бастапқы күйге келтіру
+toolbar-button-zoom-in-without-shortcut =
+    .label = Үлкейту
+    .tooltiptext = Үлкейту
 
 ## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
 ## of their command. They are replaced by the name of the button or menu item
@@ -1408,51 +1408,51 @@ qrcode-save-filename-with-domain-base = qrcode-{ $domain }
 
 ## EME notification panel
 
-eme-notifications-drm-content-playing = Бұл сайттын кейбір аудио не видеосы DRM БҚ қолдануда, онымен { -brand-short-name } не жасай алатынын шектеуі мүмкін.
+eme-notifications-drm-content-playing = Бұл сайттағы кейбір аудио немесе видео DRM бағдарламалық қамтамасын пайдаланады. Соның салдарынан { -brand-short-name } браузеріндегі кейбір әрекет шектелуі мүмкін.
 eme-notifications-drm-content-playing-manage = Баптауларды басқару
 eme-notifications-drm-content-playing-manage-accesskey = б
-eme-notifications-drm-content-playing-dismiss = Елемеу
-eme-notifications-drm-content-playing-dismiss-accesskey = д
+eme-notifications-drm-content-playing-dismiss = Жабу
+eme-notifications-drm-content-playing-dismiss-accesskey = ж
 
 ## Notification bars for media playback issues
 
-eme-notifications-drm-content-disabled-message = Бұл беттегі кейбір аудио немесе видеоны ойнату үшін сізге DRM іске қосу керек.
+eme-notifications-drm-content-disabled-message = Бұл беттегі кейбір аудио немесе видеоны ойнату үшін DRM-ді іске қосу керек.
 eme-notifications-drm-content-disabled-button =
-    .label = DRM іске қосу
-    .accesskey = е
-eme-notifications-drm-content-cdm-installing-message = { -brand-short-name } бұл беттегі аудио не видеоны ойнатуға керек құрауыштарды орнатуда. Кейінірек қайталап көріңіз.
-decoder-doctor-no-codecs-linux-message = Видеоны ойнату үшін, сізге керек болған видео кодектерін орнату керек болуы мүмкін.
-decoder-doctor-no-hw-acceleration-message = Видео сапасын арттыру үшін, сізге Microsoft Media Feature Pack орнату керек болуы мүмкін.
-decoder-doctor-no-pulse-audio-message = Аудионы ойнату үшін, сізге керек болған PulseAudio БҚ орнату керек болуы мүмкін.
-decoder-doctor-unsupported-libavcodec-message = libavcodec ақаулығы бар немесе оған қолдауы жоқ болуы мүмкін, видеоны ойнату үшін оны жаңарту керек.
-decoder-doctor-decode-error-message = Медиа көзін декодтау кезінде қате орын алды.
-decoder-doctor-decode-warning-message = Медиа көзін декодтау кезінде жөнделетін қате орын алды.
+    .label = DRM-ді іске қосу
+    .accesskey = с
+eme-notifications-drm-content-cdm-installing-message = { -brand-short-name } браузері бұл беттегі аудио мен видеоны ойнатуға қажет құрамдастарды орнатып жатыр. Кейінірек қайталап көріңіз.
+decoder-doctor-no-codecs-linux-message = Видео ойнату үшін қажетті видеокодектерді орнату керек болуы мүмкін.
+decoder-doctor-no-hw-acceleration-message = Видео сапасын жақсарту үшін Microsoft Media Feature Pack бумасын орнату керек болуы мүмкін.
+decoder-doctor-no-pulse-audio-message = Аудио ойнату үшін PulseAudio бағдарламалық қамтамасын орнату керек болуы мүмкін.
+decoder-doctor-unsupported-libavcodec-message = libavcodec осал болуы мүмкін немесе оған қолдау көрсетілмейді. Видео ойнату үшін оны жаңартқан жөн.
+decoder-doctor-decode-error-message = Медиа ресурсын декодтау кезінде қате орын алды.
+decoder-doctor-decode-warning-message = Медиа ресурсын декодтау кезінде қалпына келтіруге болатын қате орын алды.
 decoder-doctor-learn-how-link = Көбірек білу
 decoder-doctor-report-issue-button =
-    .label = Сайт мәселесі жөнінде хабарлау
+    .label = Сайттағы мәселе туралы хабарлау
     .accesskey = т
 # Variables:
 #   $pluginName (String) - The name of the media plugin that crashed (for example, “Widevine Content Decryption Module”).
-plugin-crashed-notification-message = { $pluginName } плагині құлап түсті.
+plugin-crashed-notification-message = «{ $pluginName }» плагинінің жұмысы күтпеген жерден тоқтады.
 plugin-crashed-notification-reload-button =
-    .label = Парақты қайта жүктеу
-    .accesskey = П
+    .label = Бетті қайта жүктеу
+    .accesskey = ж
 plugin-crashed-notification-submit-button =
-    .label = Құлау хабарламасын жіберу
+    .label = Ақау туралы есеп жіберу
     .accesskey = е
 
 ## Notification bar shown after the user chooses to visit a site flagged by Safe Browsing
 
-safebrowsing-deceptive-site-message = Фишингті сайт!
-safebrowsing-reported-attack-site-message = Бұл сайт компьютерлерге шабуыл жасауға қолданылатыны туралы ақпарат бар!
-safebrowsing-reported-unwanted-site-message = Осы сайт ұнамсыз бағдарламалық қамтаманы таратуға қатысатыны туралы ақпарат бар!
-safebrowsing-reported-harmful-site-message = Хабарланған зиянкес сайт!
+safebrowsing-deceptive-site-message = Алдамшы сайт!
+safebrowsing-reported-attack-site-message = Бұл сайттың шабуыл жасауға пайдаланылатыны туралы хабар түсті!
+safebrowsing-reported-unwanted-site-message = Бұл сайттың қажетсіз бағдарламалық қамтама тарататыны туралы хабар түсті!
+safebrowsing-reported-harmful-site-message = Бұл сайттың зиянды екені туралы хабар түсті!
 safebrowsing-get-me-out-of-here-button =
-    .label = Осыдан кеткім келеді!
+    .label = Бұл беттен кету!
     .accesskey = к
 safebrowsing-not-a-deceptive-site-button =
-    .label = Бұл фишингті сайт емес…
-    .accesskey = ф
+    .label = Бұл сайт алдамшы емес…
+    .accesskey = д
 safebrowsing-not-an-attack-site-button =
     .label = Бұл шабуыл жасайтын сайт емес…
     .accesskey = ш
@@ -1460,11 +1460,11 @@ safebrowsing-not-an-attack-site-button =
 ## Notification bar shown when a captive portal is blocking network access
 ## and requires the user to log in before browsing.
 
-captive-portal-info-message = Интернетке қатынау үшін бұл желіге кіруіңіз керек.
+captive-portal-info-message = Интернетке қол жеткізу үшін осы желіге кіруіңіз керек.
 # Shown in all tabs except the login page tab. Clicking it shows the portal
 # login page tab.
 captive-portal-show-login-page-button =
-    .label = Желіге кіру парағын ашу
+    .label = Желіге кіру бетін ашу
 
 ## Notification bar shown when the user tries to visit a local host, but a
 ## search page was already loaded for the given word by the time the DNS
@@ -1472,9 +1472,9 @@ captive-portal-show-login-page-button =
 ## Variables:
 ##   $hostName (String) - The recognized host (for example, “http://example/”).
 
-keyword-uri-fixup-message = { $hostName } адресіне өтуді қаладыңыз ба?
+keyword-uri-fixup-message = { $hostName } адресіне өткіңіз келді ме?
 keyword-uri-fixup-go-to-button =
-    .label = Иә, { $hostName } адресіне өтуді қалаймын
+    .label = Иә, { $hostName } адресіне өту
     .accesskey = И
 
 ## Password save/update panel
@@ -1488,9 +1488,9 @@ panel-save-update-password-2 =
 
 # "More" item in macOS share menu
 menu-share-more =
-    .label = Көбірек…
+    .label = Қосымша…
 menu-share-windows =
-    .label = Көбірек опциялар
+    .label = Қосымша параметрлер
 # Variables:
 #   $count (Number) - The number of links that will be copied.
 menu-share-copy-links =
@@ -1501,8 +1501,8 @@ menu-share-copy-links =
         }
     .accesskey = л
 menu-share-windows2 =
-    .label = Көбірек опциялар
-    .accesskey = К
+    .label = Қосымша параметрлер
+    .accesskey = п
 ui-tour-info-panel-close =
     .tooltiptext = Жабу
 
@@ -1510,23 +1510,23 @@ ui-tour-info-panel-close =
 ##  $uriHost (String): URI host for which the popup was allowed or blocked.
 
 popups-infobar-allow2 =
-    .label = { $uriHost } үшін қалқымалы терезелер мен үшінші тарапқа қайта бағыттауларға рұқсат беру
+    .label = { $uriHost } сайты үшін қалқымалы терезелер мен үшінші тараптың қайта бағыттауларына рұқсат беру
     .accesskey = ы
 
 ##
 
 picture-in-picture-hide-toggle =
-    .label = Суреттегі сурет қосқышын жасыру
+    .label = «Суреттегі сурет» қосқышын жасыру
     .accesskey = ы
 
 ## Since the default position for PiP controls does not change for RTL layout,
 ## right-to-left languages should use "Left" and "Right" as in the English strings,
 
 picture-in-picture-move-toggle-right =
-    .label = Суреттегі-сурет ауыстырғышын оң жаққа жылжыту
+    .label = «Суреттегі сурет» қосқышын оң жаққа жылжыту
     .accesskey = о
 picture-in-picture-move-toggle-left =
-    .label = Суреттегі-сурет ауыстырғышын сол жаққа жылжыту
+    .label = «Суреттегі сурет» қосқышын сол жаққа жылжыту
     .accesskey = с
 
 ##
@@ -1539,23 +1539,23 @@ navbar-accessible =
 navbar-downloads =
     .label = Жүктемелер
 navbar-overflow-2 =
-    .tooltiptext = Көбірек құралдар
+    .tooltiptext = Қосымша саймандар
 # Variables:
 #   $shortcut (String): keyboard shortcut to print the page
 navbar-print =
-    .label = Баспаға шығару
-    .tooltiptext = Ағымдағы бетті баспаға шығару… ({ $shortcut })
+    .label = Басып шығару
+    .tooltiptext = Бұл бетті басып шығару… ({ $shortcut })
 # Used instead of navbar-print while the keyboard shortcut for printing is
 # removed, for example in about:keyboard.
 navbar-print-without-shortcut =
-    .label = Баспаға шығару
-    .tooltiptext = Ағымдағы бетті баспаға шығару…
+    .label = Басып шығару
+    .tooltiptext = Бұл бетті басып шығару…
 navbar-home =
-    .label = Үйге
-    .tooltiptext = { -brand-short-name } үй беті
+    .label = Басты бет
+    .tooltiptext = { -brand-short-name } браузерінің басты беті
 navbar-library =
-    .label = Жинақталған
-    .tooltiptext = Тарихты, сақталған бетбелгілерді қарау және т.б.
+    .label = Кітапхана
+    .tooltiptext = Шолу тарихын, сақталған бетбелгілерді және басқа деректерді қарау
 navbar-search =
     .title = Іздеу
 # Name for the tabs toolbar as spoken by screen readers. The word
@@ -1569,22 +1569,22 @@ tabs-toolbar-list-all-tabs-2 =
     .label = Беттерді іздеу және басқару
     .tooltiptext = Беттерді іздеу және басқару
 tabs-toolbar-list-all-tabs =
-    .label = Барлық беттерді тізіп шығу
-    .tooltiptext = Барлық беттерді тізіп шығу
+    .label = Барлық беттерді көрсету
+    .tooltiptext = Барлық беттерді көрсету
 
 ## Drop indicator text for pinned tabs when no tabs are pinned.
 
-pinned-tabs-drop-indicator = Бекіту үшін бетті осы жерге тастаңыз
+pinned-tabs-drop-indicator = Бетті бекіту үшін осы жерге сүйреп әкеліңіз
 
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
-restore-session-startup-suggestion-message = <strong>Алдыңғы беттерді ашу керек пе?</strong> Сіз алдыңғы сессияны { -brand-short-name } қолданба мәзірі ішіндегі <img data-l10n-name="icon"/> Тарих бөлімінен қалпына келтіре аласыз.
-restore-session-startup-suggestion-button = Қалай жасау керектігін көрсету
+restore-session-startup-suggestion-message = <strong>Алдыңғы беттерді ашу керек пе?</strong> Алдыңғы сеансты { -brand-short-name } браузерінің мәзіріндегі <img data-l10n-name="icon"/> «Тарих» бөлімінен қалпына келтіре аласыз.
+restore-session-startup-suggestion-button = Қалай қалпына келтіруге болатынын көрсету
 
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
-filepicker-blocked-infobar = Сіздің ұйымыңыз бұл компьютердегі жергілікті файлдарға қатынауды бұғаттаған.
+filepicker-blocked-infobar = Ұйымыңыз осы компьютердегі жергілікті файлдарға қол жеткізуді бұғаттаған
 
 ## Address bar result shown when someone who used the Extensions and Themes
 ## keyboard shortcut presses that shortcut after it moved to Search Tabs.
@@ -1592,17 +1592,17 @@ filepicker-blocked-infobar = Сіздің ұйымыңыз бұл компьют
 ##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
 ##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
 
-urlbar-addons-shortcut-moved-title = { $searchTabsShortcut } енді беттерден іздейді
-urlbar-addons-shortcut-moved-description = Кеңейтулер мен темаларды ашу үшін { $addonsShortcut } қолданыңыз.
+urlbar-addons-shortcut-moved-title = { $searchTabsShortcut } жарлығы енді беттерден іздейді
+urlbar-addons-shortcut-moved-description = Кеңейтулер мен темаларды ашу үшін { $addonsShortcut } жарлығын пайдаланыңыз.
 urlbar-addons-shortcut-moved-change-shortcuts = Жарлықтарды басқару
 urlbar-addons-shortcut-moved-dismiss = Түсіндім
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
-data-reporting-notification-message = { -brand-short-name } автоматты түрде { -vendor-short-name } адресіне өнімді жақсартуға көмектесетін ақпаратты жібереді.
+data-reporting-notification-message = { -brand-short-name } браузері жұмысын жақсарту үшін кейбір деректерді { -vendor-short-name } ұйымына автоматты түрде жібереді.
 data-reporting-notification-button =
-    .label = Мен нені бөлісе алатынымды көрсету
-    .accesskey = М
+    .label = Жіберілетін деректерді таңдау
+    .accesskey = т
 # Label for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-label = Жекелік шолу
 # Tooltip for the indicator shown in the private browsing window titlebar.
@@ -1610,25 +1610,25 @@ private-browsing-indicator-tooltip =
     .tooltiptext = Жекелік шолу
 # Tooltip for the private browsing indicator button that opens the info panel.
 private-browsing-indicator-button =
-    .tooltiptext = Жекелік шолу ақпараты
+    .tooltiptext = Жекелік шолу туралы ақпарат
 # Title shown in the private browsing info panel.
-private-browsing-info-panel-title = Сіз жекелік шолу режиміндегі терезедесіз
+private-browsing-info-panel-title = Жекелік шолу терезесі ашық
 # Body copy shown in the private browsing info panel. The learn-more link text
 # is embedded in the sentence.
-private-browsing-info-panel-description = Бұл құрылғыдағы шолуыңызды басқалардан жасыруға көмектеседі, бірақ сізді онлайн режимінде көрінбейтін етпейді. <a data-l10n-name="learn-more">Менің әрекеттерімді кім көре алады?</a>
+private-browsing-info-panel-description = Жекелік шолу осы құрылғыны пайдаланатын басқа адамдардан шолу әрекеттеріңізді жасыруға көмектеседі. Интернеттегі әрекеттеріңізді басқалар әлі де көруі мүмкін. <a data-l10n-name="learn-more">Шолу әрекеттерімді кім көруі мүмкін?</a>
 # Tooltip for the indicator shown in the window titlebar when content analysis is active.
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
-    .tooltiptext = Деректер жоғалуын болдырмаудың (DLP) { $agentName } ұсынған шешімі. Қосымша ақпарат алу үшін шертіңіз.
+    .tooltiptext = Деректердің жоғалуын болдырмау (DLP) қызметі: { $agentName }. Қосымша ақпарат алу үшін шертіңіз.
 content-analysis-panel-title2 = Деректердің жоғалуын болдырмау
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text-styled2 = Сіздің ұйымыңыз сезімтал деректердің қалай бөлісілуі мүмкін екенін басқару үшін <b>{ $agentName }</b> қызметін пайдаланады. <a data-l10n-name="info">Көбірек білу</a>
+content-analysis-panel-text-styled2 = Ұйымыңыз құпия деректерді бөлісу тәртібін басқару үшін <b>{ $agentName }</b> қызметін пайдаланады. <a data-l10n-name="info">Көбірек білу</a>
 content-analysis-panel-title = Деректерді қорғау
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text-styled = Ұйымыңыз деректер жоғалуын қорғау үшін <b>{ $agentName }</b> пайдаланады. <a data-l10n-name="info">Көбірек білу</a>
+content-analysis-panel-text-styled = Ұйымыңыз деректердің жоғалуын болдырмау үшін <b>{ $agentName }</b> қызметін пайдаланады. <a data-l10n-name="info">Көбірек білу</a>
 
 ## Unified extensions (toolbar) button
 
@@ -1643,7 +1643,7 @@ unified-extensions-button-permissions-needed =
     .label = Кеңейтулер
     .tooltiptext =
         Кеңейтулер
-        Керек рұқсаттар
+        Рұқсаттар қажет
 
 ## Unified extensions button when some extensions are quarantined.
 ## Note that the new line is intentionally part of the tooltip.
@@ -1652,7 +1652,7 @@ unified-extensions-button-quarantined =
     .label = Кеңейтулер
     .tooltiptext =
         Кеңейтулер
-        Кейбір кеңейтулер рұқсат етілмеген
+        Кейбір кеңейтуге рұқсат жоқ
 
 ## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
 ## Note that the new line is intentionally part of the tooltip.
@@ -1661,33 +1661,33 @@ unified-extensions-button-blocklisted =
     .label = Кеңейтулер
     .tooltiptext =
         Кеңейтулер
-        Кейбір кеңейтулер сөндірілген
+        Кейбір кеңейту сөндірілген
 
 ## Private browsing reset button
 
-reset-pbm-panel-heading2 = Деректерді өшіріп, жаңа жеке сеансты бастау керек пе?
-reset-pbm-panel-description3 = Бұл сіздің тарихыңыз бен cookie файлдарыңызды өшіреді және сізді сайттардан шығарады. Жеке терезелеріңіз жабылып, жаңасы ашылады.
-reset-pbm-panel-description2 = Бұл жекелік терезені жаппай-ақ тарихты, cookie файлдарын және сайттың барлық басқа деректерін өшіреді.
+reset-pbm-panel-heading2 = Деректерді өшіріп, жаңа жекелік шолу сеансын бастау керек пе?
+reset-pbm-panel-description3 = Шолу тарихыңыз бен cookie файлдарыңыз өшіріледі. Сайттардағы тіркелгілерден шығасыз. Ашық жекелік шолу терезелеріңіз жабылып, жаңа терезе ашылады.
+reset-pbm-panel-description2 = Жекелік шолу терезесі ашық қалады. Шолу тарихы, cookie файлдары және сайттардың қалған деректері өшіріледі.
 reset-pbm-panel-always-ask-checkbox =
-    .label = Мені әрқашан сұрау
-    .accesskey = а
+    .label = Әрқашан сұрау
+    .accesskey = с
 reset-pbm-panel-cancel-button =
-    .label = Болдырмау
-    .accesskey = Б
+    .label = Бас тарту
+    .accesskey = б
 reset-pbm-panel-confirm-button2 =
-    .label = Жекелік сессияны тазарту
-    .accesskey = з
-reset-pbm-panel-complete = Жекелік шолу деректері өшірілді
+    .label = Жекелік шолу сеансының деректерін өшіру
+    .accesskey = ш
+reset-pbm-panel-complete = Жекелік шолу сеансының деректері өшірілді
 reset-pbm-toolbar-button2 =
-    .label = Жекелік сессияны тазарту
-    .tooltiptext = Жекелік сессияны тазарту
+    .label = Жекелік шолу сеансының деректерін өшіру
+    .tooltiptext = Жекелік шолу сеансының деректерін өшіру
 
 ## Fire button. Clears the whole browsing session, then closes every window and
 ## opens a new one.
 
 fire-button-panel-heading = Барлық шолу деректерін өшіру керек пе?
-fire-button-panel-description = Бұл тарихты, cookie файлдарын және сайт деректерін өшіреді. Сіз сайттардан шығасыз. Бұл терезе жабылады және { -brand-short-name } жаңа терезе ашады.
-fire-button-panel-choose-description = Барлық деректерді бірдей өшіргіңіз келмесе, оның орнына нақты деректерді таңдаңыз.
+fire-button-panel-description = Шолу тарихы, cookie файлдары мен сайт деректері өшіріледі. Сайттардағы тіркелгілерден шығасыз. Бұл терезе жабылып, { -brand-short-name } браузері жаңа терезе ашады.
+fire-button-panel-choose-description = Тек белгілі бір деректерді өшіргіңіз келсе, оларды жеке таңдаңыз.
 # Opens the "Delete browsing data" dialog, where the user picks
 # which kinds of data to delete. The trailing ellipsis marks that a dialog
 # follows rather than the action happening immediately.
@@ -1700,40 +1700,40 @@ fire-button-panel-confirm-button =
     .accesskey = ш
 fire-button-panel-complete = Шолу деректері өшірілді
 fire-button-toolbar-button2 =
-    .label = Кейбір немесе барлық деректерді өшіру
-    .tooltiptext = Браузер деректеріңіздің бір бөлігін немесе барлығын өшіру
+    .label = Деректердің бір бөлігін немесе барлығын өшіру
+    .tooltiptext = Шолу деректеріңіздің бір бөлігін немесе барлығын өшіру
 
 ## Autorefresh blocker
 
-refresh-blocked-refresh-label = { -brand-short-name } осы парақтың өзіндік жаңартуын тоқтатты.
-refresh-blocked-redirect-label = { -brand-short-name } басқа параққа автоматты бағдарлауын тоқтатты.
+refresh-blocked-refresh-label = { -brand-short-name } браузері бұл беттің автоматты түрде қайта жүктелуіне жол бермеді.
+refresh-blocked-redirect-label = { -brand-short-name } браузері бұл беттің басқа бетке автоматты түрде қайта бағытталуына жол бермеді.
 refresh-blocked-allow =
-    .label = Рұқсат ету
+    .label = Рұқсат беру
     .accesskey = а
 
 ## Firefox Relay integration
 
-firefox-relay-offer-why-to-use-relay = Біздің қауіпсіз, қолдануға оңай маскалар сіздің тұлғаңызды қорғайды және электрондық пошта адресіңізді жасыру арқылы спамның алдын алады.
+firefox-relay-offer-why-to-use-relay = Маскаларды пайдалану оңай. Олар эл. пошта адресіңізді жасырып, жеке деректеріңізді қорғайды және спамның алдын алады.
 # Variables:
 #  $useremail (String): user email that will receive messages
-firefox-relay-offer-what-relay-provides = Электрондық пошта маскаларына жіберілген барлық хаттар <strong>{ $useremail }</strong> адресіне жіберіледі (егер сіз оларды блоктауды шешпесеңіз).
-firefox-relay-offer-legal-notice = "Электронды пошта маскасын қолдану" шерту арқылы, сіз <label data-l10n-name="tos-url">Қызмет көрсету шарттары</label> мен <label data-l10n-name="privacy-url">Жекелік ескертуімен</label> келісесіз.
-firefox-relay-offer-legal-notice-1 = Тіркелу және эл. пошта маскасын жасау арқылы, сіз <label data-l10n-name="tos-url">Қызмет көрсету шарттары</label> мен <label data-l10n-name="privacy-url">Жекелік ескертуімен</label> келісесіз.
+firefox-relay-offer-what-relay-provides = Маскаларыңызға келген барлық хаттар <strong>{ $useremail }</strong> адресіне бағытталады. Қаласаңыз, оларды бұғаттай аласыз.
+firefox-relay-offer-legal-notice = «Эл. пошта маскасын қолдану» батырмасын басқанда, <label data-l10n-name="tos-url">Қызмет көрсету шарттары</label> мен <label data-l10n-name="privacy-url">Жекелік туралы ескертудің</label> талаптарына келісесіз.
+firefox-relay-offer-legal-notice-1 = Тіркеліп, эл. пошта маскасын жасағанда, <label data-l10n-name="tos-url">Қызмет көрсету шарттары</label> мен <label data-l10n-name="privacy-url">Жекелік туралы ескертудің</label> талаптарына келісесіз.
 
 ## Add-on Pop-up Notifications
 
 popup-notification-addon-install-unsigned =
-    .value = (Тексерілмеген)
-popup-notification-xpinstall-prompt-learn-more = Қосымшаларды қауіпсіз орнату туралы көбірек біліңіз
-popup-notification-xpinstall-prompt-block-url = Ақпаратын қарау
+    .value = (Расталмаған)
+popup-notification-xpinstall-prompt-learn-more = Қосымшаларды қауіпсіз орнату туралы көбірек білу
+popup-notification-xpinstall-prompt-block-url = Толығырақ қарау
 # Note: Access key is set to p to match "private" in the corresponding localized label.
 popup-notification-addon-privatebrowsing-checkbox2 =
-    .label = Кеңейтуге жекелік шолу терезелерінде орындалуға рұқсат ету
+    .label = Кеңейтуге жекелік шолу терезелерінде жұмыс істеуге рұқсат беру
     .accesskey = ж
 # This string is similar to `webext-perms-description-data-long-technicalAndInteraction`
 # but it is used in the install prompt, and it needs an access key.
 popup-notification-addon-technical-and-interaction-checkbox =
-    .label = Кеңейту әзірлеушісімен техникалық және өзара әрекеттесу деректерін бөлісу
+    .label = Техникалық деректер мен пайдалану деректерін кеңейту әзірлеушісімен бөлісу
     .accesskey = с
 
 ## Pop-up warning
@@ -1742,26 +1742,29 @@ popup-notification-addon-technical-and-interaction-checkbox =
 #   $popupCount (Number): the number of pop-ups blocked.
 popup-warning-message =
     { $popupCount ->
-        [one] { -brand-short-name } бұл веб сайттан атып шығатын терезені болдырмады.
-       *[other] { -brand-short-name } бұл веб сайттан атып шығатын { $popupCount } терезені болдырмады.
+        [1] { -brand-short-name } браузері бұл сайтқа қалқымалы терезе ашуға жол бермеді.
+       *[other] { -brand-short-name } браузері бұл сайтқа { $popupCount } қалқымалы терезе ашуға жол бермеді.
     }
 # Variables:
 #   $popupCount (Number): the number of pop-ups blocked.
 redirect-warning-with-popup-message =
     { $popupCount ->
-        [0] { -brand-short-name } бұл сайттың басқа бетке бағытталуына жол бермеді.
-        [1] { -brand-short-name } бұл сайттың қалқымалы терезені ашуына және бағытталуына жол бермеді.
-       *[other] { -brand-short-name } prevented this site from opening { $popupCount } pop-up windows and redirecting.
+        [0] { -brand-short-name } браузері бұл сайтқа басқа бетке қайта бағыттауға жол бермеді.
+        [1] { -brand-short-name } браузері бұл сайтқа қалқымалы терезе ашуға және басқа бетке қайта бағыттауға жол бермеді.
+       *[other] { -brand-short-name } браузері бұл сайтқа { $popupCount } қалқымалы терезе ашуға және басқа бетке қайта бағыттауға жол бермеді.
     }
 # The singular form is left out for English, since the number of blocked pop-ups is always greater than 1.
 # Variables:
 #   $popupCount (Number): the number of pop-ups blocked.
-popup-warning-exceeded-message = { -brand-short-name } бұл сайтқа { $popupCount } көп атып шығатын терезені ашуға жол бермеген.
+popup-warning-exceeded-message =
+    { $popupCount ->
+       *[other] { -brand-short-name } браузері бұл сайтқа { $popupCount } санынан артық қалқымалы терезе ашуға жол бермеді.
+    }
 # Variables:
 #   $popupCount (Number): the number of pop-ups blocked.
 popup-warning-exceeded-with-redirect-message =
     { $popupCount ->
-       *[other] { -brand-short-name } бұл сайттың  { $popupCount } санынан көп қалқымалы терезені ашуына және бағытталуына жол бермеді.
+       *[other] { -brand-short-name } браузері бұл сайтқа { $popupCount } санынан артық қалқымалы терезе ашуға және басқа бетке қайта бағыттауға жол бермеді.
     }
 popup-warning-button =
     .label =
@@ -1777,43 +1780,43 @@ popup-warning-button =
 # Variables:
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =
-    .label = "{ $popupURI }" көрсету
+    .label = «{ $popupURI }» адресін көрсету
 # Variables:
 #   $redirectURI (String): the URI for the redirect
 popup-trigger-redirect-menuitem =
-    .label = “{ $redirectURI }” көрсету
+    .label = «{ $redirectURI }» адресін көрсету
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
-file-picker-failed-open = Windows файл сұхбатын ашу мүмкін емес. Бірде-бір файл немесе буманы таңдау мүмкін емес.
+file-picker-failed-open = Windows жүйесінде файл таңдау сұхбат терезесін ашу мүмкін болмады. Файл да, бума да таңдалмады.
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
-file-picker-failed-save-somewhere = Windows файл сұхбатын ашу мүмкін емес. Файл { $path } жеріне сақталатын болады.
-file-picker-failed-save-nowhere = Windows файл сұхбатын ашу мүмкін емес. Үнсіз келісім бумасын табу мүмкін емес, файл сақталмайтын болады.
-file-picker-crashed-open = Windows файл сұхбаты құлап түсті. Бірде-бір файл немесе буманы таңдау мүмкін емес.
+file-picker-failed-save-somewhere = Windows жүйесінде файл таңдау сұхбат терезесін ашу мүмкін болмады. Файл «{ $path }» жолы бойынша сақталады.
+file-picker-failed-save-nowhere = Windows жүйесінде файл таңдау сұхбат терезесін ашу мүмкін болмады. Әдепкі бума табылмағандықтан, файл сақталмайды.
+file-picker-crashed-open = Windows жүйесіндегі файл таңдау сұхбат терезесінің жұмысы күтпеген жерден тоқтады. Файл да, бума да таңдалмады.
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
-file-picker-crashed-save-somewhere = Windows файл сұхбаты құлап түсті. Файл { $path } жеріне сақталатын болады.
-file-picker-crashed-save-nowhere = Windows файл сұхбаты құлап түсті. Үнсіз келісім бумасын табу мүмкін емес, файл сақталмайтын болады.
+file-picker-crashed-save-somewhere = Windows жүйесіндегі файл таңдау сұхбат терезесінің жұмысы күтпеген жерден тоқтады. Файл «{ $path }» жолы бойынша сақталады.
+file-picker-crashed-save-nowhere = Windows жүйесіндегі файл таңдау сұхбат терезесінің жұмысы күтпеген жерден тоқтады. Әдепкі бума табылмағандықтан, файл сақталмайды.
 file-picker-crashed-show-in-folder =
     .label = Бумада көрсету
     .accessKey = Б
 
 ## Unsigned add-ons notification
 
-unsigned-addons-disabled-message = Бір немесе бірнеше орнатылған қосымшаны растау мүмкін емес, сондықтан олар сөндіріледі.
+unsigned-addons-disabled-message = Орнатылған қосымшалардың кемінде бірін растау мүмкін болмады. Расталмаған қосымшалар сөндірілді.
 unsigned-addons-disabled-learn-more =
     .label = Көбірек білу
     .accesskey = К
 
 ## Process hang notification ("ProcessHangMonitor.sys.mjs")
 
-process-hang-selected-tab-message = Бұл парақ { -brand-short-name } жұмысын тежеп тұр. Браузеріңізді жылдамдату үшін, бұл парақты тоқтатыңыз.
-process-hang-nonspecific-tab-message = Веб-парағы { -brand-short-name } жұмысын тежеп тұр. Браузеріңізді жылдамдату үшін, ол парақты тоқтатыңыз.
+process-hang-selected-tab-message = Бұл бет { -brand-short-name } браузерінің жұмысын баяулатып тұр. Браузер жұмысын жылдамдату үшін беттің жұмысын тоқтатыңыз.
+process-hang-nonspecific-tab-message = Бір веб-бет { -brand-short-name } браузерінің жұмысын баяулатып тұр. Браузер жұмысын жылдамдату үшін беттің жұмысын тоқтатыңыз.
 # Variables:
 #   $title (String): the title of the tab.
-process-hang-specific-tab-message = "{ $title }" "{ -brand-short-name }" жұмысын тежеп тұр. Браузеріңізді жылдамдату үшін, ол парақты тоқтатыңыз.
+process-hang-specific-tab-message = «{ $title }» беті { -brand-short-name } браузерінің жұмысын баяулатып тұр. Браузер жұмысын жылдамдату үшін беттің жұмысын тоқтатыңыз.
 # Variables:
 #   $addonName (String): the name of the extension.
-process-hang-addon-message = "{ $addonName }" "{ -brand-short-name }" жұмысын тежеп тұр. Браузеріңізді жылдамдату үшін, ол кеңейтуді тоқтатыңыз.
+process-hang-addon-message = «{ $addonName }» кеңейтуі { -brand-short-name } браузерінің жұмысын баяулатып тұр. Браузер жұмысын жылдамдату үшін кеңейтудің жұмысын тоқтатыңыз.
 process-hang-addon-learn-more =
     .value = Көбірек білу
 process-hang-stop-button =
@@ -1822,10 +1825,10 @@ process-hang-stop-button =
 
 ## Onboarding Finish Setup checklist
 
-onboarding-checklist-button-label = Орнатуды аяқтау
+onboarding-checklist-button-label = Баптауды аяқтау
 onboarding-aw-finish-setup-button =
-    .label = Орнатуды аяқтау
-    .tooltiptext = { -brand-short-name } орнатуын аяқтау
+    .label = Баптауды аяқтау
+    .tooltiptext = { -brand-short-name } браузерін баптауды аяқтау
 
 ## The urlbar trust icon & panel
 
@@ -1835,59 +1838,59 @@ trustpanel-etp-label-redesign = Бақылаудан кеңейтілген қо
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
-    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін іске қосылған
+    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } сайтында қосулы
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-off =
-    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін сөндірілген
-trustpanel-etp-description-enabled = Бұл сайтта бірдеңе бұзылған болып көрінсе, қорғанысты сөндіріп көріңіз.
-trustpanel-etp-description-disabled = { -brand-product-name } компаниялар сізді азырақ бақылауы керек деп есептейді. Қорғанысты іске қосқанда, біз мүмкіндігінше көп трекерлерді бұғаттаймыз.
-trustpanel-trackercount-label = Адрес жолағында бұғатталған трекерлерді көрсету
+    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } сайтында сөндірулі
+trustpanel-etp-description-enabled = Бұл сайт дұрыс жұмыс істемесе, қорғанысты сөндіріп көріңіз.
+trustpanel-etp-description-disabled = { -brand-product-name } браузері компаниялардың сізді бақылауын азайтуға көмектеседі. Қорғанысты іске қоссаңыз, браузер мүмкіндігінше көп трекерді бұғаттайды.
+trustpanel-trackercount-label = Бұғатталған трекерлер санын адрес жолағында көрсету
 trustpanel-trackercount-toggle =
-    .aria-label = Адрес жолағында бұғатталған трекерлерді көрсету
-trustpanel-connection-label-secure = Байланыс қауіпсіз
-trustpanel-connection-label-insecure = Байланыс қауіпсіз емес
-trustpanel-header-enabled = { -brand-product-name } сақшылықта
-trustpanel-description-enabled2 = Сіз қорғалғансыз. Бірдеңені байқасақ, сізге хабарлаймыз.
+    .aria-label = Бұғатталған трекерлер санын адрес жолағында көрсету
+trustpanel-connection-label-secure = Қосылым қауіпсіз
+trustpanel-connection-label-insecure = Қосылым қауіпсіз емес
+trustpanel-header-enabled = { -brand-product-name } браузері сізді қорғап тұр
+trustpanel-description-enabled2 = Қорғаныс қосулы. Күмәнді әрекет байқалса, хабарлаймыз.
 trustpanel-header-enabled-insecure = Бұл сайтта абай болыңыз
-trustpanel-description-enabled-insecure = { -brand-product-name } күдікті нәрсе байқады.
-trustpanel-header-disabled = Сіз қорғаныстарды сөндірдіңіз
-trustpanel-description-disabled = { -brand-product-name } жұмыстан тыс. Біз қорғаныстарды қайта іске қосуды ұсынамыз.
-trustpanel-clear-cookies-button = Cookies файлдары және сайт деректерін тазарту
+trustpanel-description-enabled-insecure = { -brand-product-name } браузері күмәнді әрекет байқады.
+trustpanel-header-disabled = Қорғанысты сөндірдіңіз
+trustpanel-description-disabled = { -brand-product-name } браузерінің қорғанысы сөндірулі. Оны қайта іске қосқан жөн.
+trustpanel-clear-cookies-button = Cookie файлдары мен сайт деректерін тазалау
 trustpanel-delete-site-data-button = Сайт деректерін өшіру
-trustpanel-fix-site-issue-button = Сайт мәселесін түзету
+trustpanel-fix-site-issue-button = Сайттағы мәселені шешу
 trustpanel-privacy-link = Жекелік баптаулары
 trustpanel-manage-settings-button = Баптауларды басқару
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
-    .title = { $host } үшін cookie файлдары мен сайт деректерін өшіру
-trustpanel-clear-cookies-description = Cookie файлдары мен сайт деректерін өшіру сізді веб-сайттардан шығаруы және сауда қоржындарын тазалауы мүмкін.
-trustpanel-clear-cookies-subview-button-clear = Тазарту
+    .title = { $host } сайтының cookie файлдары мен сайт деректерін тазалау
+trustpanel-clear-cookies-description = Cookie файлдары мен сайт деректерін тазаласаңыз, сайттардағы тіркелгілерден шығып қалуыңыз және сауда себеттері босап қалуы мүмкін.
+trustpanel-clear-cookies-subview-button-clear = Тазалау
 trustpanel-clear-cookies-subview-button-cancel = Бас тарту
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header-redesign =
-    .title = { $host } үшін сайт деректерін өшіру
-trustpanel-clear-cookies-description-redesign = Сіз сайттардан шығарыласыз. Бұл себеттерді тазартуы мүмкін.
+    .title = { $host } сайтының деректерін өшіру
+trustpanel-clear-cookies-description-redesign = Сайттардағы тіркелгілерден шығасыз. Сауда себеттері босап қалуы мүмкін.
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
-    .title = { $host } үшін байланыс қорғаныстары
+    .title = { $host } сайтына қосылымды қорғау
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-connection-info-header =
-    .title = { $host } үшін қосылым туралы ақпарат
+    .title = { $host } сайтына қосылым туралы ақпарат
 trustpanel-connection-secure = Бұл сайттың қосылымы қауіпсіз.
 trustpanel-connection-not-secure = Бұл сайттың қосылымы қауіпсіз емес.
-trustpanel-connection-not-secure-description = Парольдер немесе несие карталары сияқты ақпараттың ұрлануынан қорғау үшін оларды енгізбеңіз.
+trustpanel-connection-not-secure-description = Парольдер, кредит карталарының деректері сияқты ақпаратты ұрланудан қорғау үшін оларды енгізбеген жөн.
 trustpanel-siteinformation-morelink = Сайт туралы қосымша ақпарат
 trustpanel-blocker-see-all = Барлығын қарау
-trustpanel-blocker-see-trackers-button = Трекерлерді көру
+trustpanel-blocker-see-trackers-button = Трекерлерді қарау
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
-    .title = { $host } үшін бақылаудан қорғаныстар
+    .title = { $host } сайтындағы бақылаудан қорғаныс
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1897,8 +1900,8 @@ urlbar-trust-icon-notsecure-label = Қауіпсіз емес
 #  $count (number): the number of trackers blocked.
 urlbar-trust-icon-trackers-blocked-longform-label =
     { $count ->
-        [one] { $count } трекер блокталды
-       *[other] { $count } трекер блокталды
+        [one] { $count } трекер бұғатталды
+       *[other] { $count } трекер бұғатталды
     }
 # Variables:
 #   $count (Number) - Number of trackers blocked on the current site.
@@ -1908,17 +1911,17 @@ urlbar-trust-icon-trackers-blocked-tooltip =
        *[other] Бұл сайтта { $count } трекер бұғатталды
     }
 urlbar-trust-icon-no-trackers-found-tooltip = Бұл сайтта трекерлер табылмады
-urlbar-trust-icon-tracking-protection-off-tooltip = Бұл сайт үшін бақылаудан қорғау сөндірулі
+urlbar-trust-icon-tracking-protection-off-tooltip = Бұл сайтта бақылаудан қорғаныс сөндірулі
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
 
-trustpanel-blocker-description = { -brand-product-name } компаниялар сізді азырақ аңдуы керек деп есептейді. Сондықтан біз олардың барынша көбін бұғаттаймыз.
-trustpanel-blocked-header = { -brand-product-name } сіз үшін келесі нәрселерді бұғаттады:
-trustpanel-tracking-header = { -brand-product-name } сайттардың жұмысы бұзылмауы үшін мыналарға рұқсат берді:
+trustpanel-blocker-description = { -brand-product-name } браузері компаниялардың сізді бақылауын азайту үшін мүмкіндігінше көп трекерді бұғаттайды.
+trustpanel-blocked-header = { -brand-product-name } браузері мыналарды бұғаттады:
+trustpanel-tracking-header = Сайттар дұрыс жұмыс істеуі үшін { -brand-product-name } браузері мыналарға рұқсат берді:
 trustpanel-tracking-description = Трекерлерсіз кейбір батырмалар, формалар және кіру өрістері жұмыс істемеуі мүмкін.
-trustpanel-insecure-section-header = Сіздің байланысыңыз қауіпсіз емес
-trustpanel-insecure-description = Бұл сайтқа жіберіп жатқан деректер шифрленбеген. Оны көруге, ұрлауға немесе өзгертуге болады.
+trustpanel-insecure-section-header = Қосылымыңыз қауіпсіз емес
+trustpanel-insecure-description = Бұл сайтқа жіберіп жатқан деректер шифрленбеген. Басқа адамдар оларды көруі, ұрлауы немесе өзгертуі мүмкін.
 # Title of the subview opened by trustpanel-fix-site-issue-button.
 trustpanel-site-issue-header =
     .title = Сайт жұмыс істемей тұр ма? Мына қадамдарды орындап көріңіз.
@@ -1926,15 +1929,15 @@ trustpanel-site-issue-header =
 # introduces a bulleted list of features (trustpanel-site-issue-step-*) that
 # can break sites: turning them off one at a time helps the user find out
 # whether one of them causes the problem.
-trustpanel-site-issue-steps-intro = Мәселе шешілетінін көру үшін мыналарды сөндіріңіз:
-trustpanel-report-broken-site-button = Сынған сайт туралы хабарлау
-trustpanel-report-broken-site-description = Сіздің есебіңіз бізге { -brand-short-name } өнімін барлығы үшін жақсартуға көмектеседі.
+trustpanel-site-issue-steps-intro = Мәселе шешіле ме, соны білу үшін мына мүмкіндіктерді бір-бірлеп сөндіріп көріңіз:
+trustpanel-report-broken-site-button = Дұрыс жұмыс істемейтін сайт туралы хабарлау
+trustpanel-report-broken-site-description = Хабарламаңыз { -brand-short-name } браузерін баршаға жақсартуға көмектеседі.
 trustpanel-list-label-tracking-cookies =
     { $count ->
-        [one] { $count } сайтаралық бақылайтын cookie файлы
-       *[other] { $count } сайтаралық бақылайтын cookie файлы
+        [one] { $count } сайтаралық бақылау cookie файлы
+       *[other] { $count } сайтаралық бақылау cookie файлы
     }
-trustpanel-list-label-tracking-content = Бақылайтын мазмұн
+trustpanel-list-label-tracking-content = Бақылауға арналған мазмұн
 trustpanel-list-label-fingerprinter =
     { $count ->
         [one] { $count } цифрлық саусақ іздерін жинаушы
@@ -1942,8 +1945,8 @@ trustpanel-list-label-fingerprinter =
     }
 trustpanel-list-label-social-tracking =
     { $count ->
-        [one] { $count } әлеуметтік желі медиа трекері
-       *[other] { $count } әлеуметтік желі медиа трекері
+        [one] { $count } әлеуметтік желі трекері
+       *[other] { $count } әлеуметтік желі трекері
     }
 trustpanel-list-label-cryptominer =
     { $count ->
@@ -1952,98 +1955,98 @@ trustpanel-list-label-cryptominer =
     }
 trustpanel-social-tracking-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } әлеуметтік медиа трекерін бұғаттады
-       *[other] { -brand-product-name } { $count } әлеуметтік медиа трекерін бұғаттады
+        [one] { -brand-product-name } браузері { $count } әлеуметтік желі трекерін бұғаттады
+       *[other] { -brand-product-name } браузері { $count } әлеуметтік желі трекерін бұғаттады
     }
 trustpanel-social-tracking-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } әлеуметтік медиа трекерін рұқсат етті
-       *[other] { -brand-product-name } { $count } әлеуметтік медиа трекерін рұқсат етті
+        [one] { -brand-product-name } браузері { $count } әлеуметтік желі трекеріне рұқсат берді
+       *[other] { -brand-product-name } браузері { $count } әлеуметтік желі трекеріне рұқсат берді
     }
 trustpanel-tracking-cookies-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын бұғаттады
-       *[other] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын бұғаттады
+        [one] { -brand-product-name } браузері { $count } сайтаралық бақылау cookie файлын бұғаттады
+       *[other] { -brand-product-name } браузері { $count } сайтаралық бақылау cookie файлын бұғаттады
     }
 trustpanel-tracking-cookies-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын рұқсат етті
-       *[other] { -brand-product-name } { $count } сайтаралық бақылау cookie файлын рұқсат етті
+        [one] { -brand-product-name } браузері { $count } сайтаралық бақылау cookie файлына рұқсат берді
+       *[other] { -brand-product-name } браузері { $count } сайтаралық бақылау cookie файлына рұқсат берді
     }
 trustpanel-tracking-content-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } трекерді бұғаттады
-       *[other] { -brand-product-name } { $count } трекерді бұғаттады
+        [one] { -brand-product-name } браузері { $count } трекерді бұғаттады
+       *[other] { -brand-product-name } браузері { $count } трекерді бұғаттады
     }
 trustpanel-tracking-content-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } трекерді рұқсат етті
-       *[other] { -brand-product-name } { $count } трекерді рұқсат етті
+        [one] { -brand-product-name } браузері { $count } трекерге рұқсат берді
+       *[other] { -brand-product-name } браузері { $count } трекерге рұқсат берді
     }
-trustpanel-tracking-content-tab-list-header = Бұл сайттар сізді қадағалауға тырысуда:
+trustpanel-tracking-content-tab-list-header = Мына сайттар сізді бақылауға тырысып жатыр:
 trustpanel-fingerprinter-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } цифрлық ізді жинаушыны бұғаттады
-       *[other] { -brand-product-name } { $count } цифрлық ізді жинаушыны бұғаттады
+        [one] { -brand-product-name } браузері { $count } цифрлық саусақ ізін жинаушыны бұғаттады
+       *[other] { -brand-product-name } браузері { $count } цифрлық саусақ ізін жинаушыны бұғаттады
     }
 trustpanel-fingerprinter-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } цифрлық ізді жинаушыны рұқсат етті
-       *[other] { -brand-product-name } { $count } цифрлық ізді жинаушыны рұқсат етті
+        [one] { -brand-product-name } браузері { $count } цифрлық саусақ ізін жинаушыға рұқсат берді
+       *[other] { -brand-product-name } браузері { $count } цифрлық саусақ ізін жинаушыға рұқсат берді
     }
-trustpanel-fingerprinter-list-header = Мына сайттар сіздің цифрлық ізіңізді жинауға тырысуда:
+trustpanel-fingerprinter-list-header = Мына сайттар цифрлық саусақ ізіңізді жинауға тырысып жатыр:
 trustpanel-cryptominer-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } криптомайнерді бұғаттады
-       *[other] { -brand-product-name } { $count } криптомайнерді бұғаттады
+        [one] { -brand-product-name } браузері { $count } криптомайнерді бұғаттады
+       *[other] { -brand-product-name } браузері { $count } криптомайнерді бұғаттады
     }
 trustpanel-cryptominer-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } { $count } криптомайнерді рұқсат етті
-       *[other] { -brand-product-name } { $count } криптомайнерді рұқсат етті
+        [one] { -brand-product-name } браузері { $count } криптомайнерге рұқсат берді
+       *[other] { -brand-product-name } браузері { $count } криптомайнерге рұқсат берді
     }
-trustpanel-cryptominer-tab-list-header = Бұл сайттар криптомайнингпен айналасуға тырысуда:
+trustpanel-cryptominer-tab-list-header = Мына сайттар криптовалюта өндіруге тырысып жатыр:
 # "account on this site" refers to the (breached) site the user is currently visiting, not a Mozilla Monitor account.
 trustpanel-breachalerts-anonymous-breached-header = Бұл сайтта тіркелгіңіз бар ма?
-trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name } бұл сайтта соңғы 12 айда деректердің бұзылуы орын алғанын анықтады. Ол сізге әсер еткен-етпегенін біліп алыңыз.
-trustpanel-breachalerts-anonymous-breached-button-dismiss = Елемеу
+trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name } браузері соңғы 12 айда бұл сайттың деректері сыртқа шыққанын анықтады. Өз деректеріңіздің сыртқа шыққан-шықпағанын тексеріңіз.
+trustpanel-breachalerts-anonymous-breached-button-dismiss = Жабу
 trustpanel-breachalerts-anonymous-breached-button-check-monitor = Тегін сканерлеуді бастау
 trustpanel-blocker-section-header2 =
     { $count ->
-        [one] Бұл сайтта <span data-l10n-name="count">{ $count }</span> трекер бұғатталған
-       *[other] Бұл сайтта <span data-l10n-name="count">{ $count }</span> трекер бұғатталған
+        [one] Бұл сайтта <span data-l10n-name="count">{ $count }</span> трекер бұғатталды
+       *[other] Бұл сайтта <span data-l10n-name="count">{ $count }</span> трекер бұғатталды
     }
 
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
-urlbar-trust-icon-tracker-count-callout-title = Сізге қолайлы жекелік
-urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } компаниялардың сізді бақылауын қиындатады. Бұғатталған трекерлерді көру үшін қалқанды ашыңыз.
+urlbar-trust-icon-tracker-count-callout-title = Жекелігіңізді қорғау
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } браузері компаниялардың сізді бақылауын қиындатады. Қандай трекерлер бұғатталғанын көру үшін қалқан белгішесін басыңыз.
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
 trustpanel-site-issue-step-extensions = Кеңейтулер
-trustpanel-site-issue-step-vpn = Кіріктірілген VPN
+trustpanel-site-issue-step-vpn = Кірістірілген VPN
 trustpanel-site-issue-step-etp = Бақылаудан кеңейтілген қорғаныс
 
 ##  $count (String): the number of trackers blocked.
 
 trustpanel-blocker-section-header2-redesign =
     { $count ->
-        [one] { -brand-short-name } бұл сайтта <span data-l10n-name="count">{ $count }</span> трекерді бұғаттады
-       *[other] { -brand-short-name } бұл сайтта <span data-l10n-name="count">{ $count }</span> трекерді бұғаттады
+        [one] { -brand-short-name } браузері бұл сайтта <span data-l10n-name="count">{ $count }</span> трекерді бұғаттады
+       *[other] { -brand-short-name } браузері бұл сайтта <span data-l10n-name="count">{ $count }</span> трекерді бұғаттады
     }
-trustpanel-blocker-description-redesign = Бұл трекерлердің шолуыңыз туралы ақпарат жинауына бұғаттау қойылды.
+trustpanel-blocker-description-redesign = Бұл трекерлер шолу әрекеттеріңіз туралы ақпарат жинай алмауы үшін бұғатталды.
 trustpanel-no-trackers-header-redesign = Бұл сайтта трекерлер табылмады
-trustpanel-no-trackers-description-redesign = { -brand-short-name } белгілі трекерлерді тексерді және ешқайсысын таппады.
-trustpanel-etp-off-description-redesign = Қорғанысты іске қосыңыз, сонда { -brand-short-name } белгілі трекерлердің шолуыңыз туралы ақпарат жинауын бұғаттайды.
+trustpanel-no-trackers-description-redesign = { -brand-short-name } браузері белгілі трекерлерді іздеп, ешқайсысын таппады.
+trustpanel-etp-off-description-redesign = Қорғанысты іске қоссаңыз, { -brand-short-name } браузері белгілі трекерлерге шолу әрекеттеріңіз туралы ақпарат жинауға жол бермейді.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
 # "temporarily lower your tracking protection" refers to temporarily decreasing the amount of tracking protection.
-reduced-protection-infobar-message = <strong>Сайт бұзылған сияқты көріне ме?</strong> Бақылаудан қорғауды уақытша төмендету үшін бетті қайта жүктеңіз.
+reduced-protection-infobar-message = <strong>Сайт дұрыс жұмыс істемей тұр ма?</strong> Бақылаудан қорғанысты уақытша әлсірету үшін бетті қайта жүктеңіз.
 reduced-protection-infobar-reload-button = Қайта жүктеу
     .accesskey = й
-reduced-protection-infobar-never-show-button = Келесіде көрсетпеу
-    .accesskey = д
+reduced-protection-infobar-never-show-button = Қайта көрсетпеу
+    .accesskey = к

@@ -6,63 +6,63 @@ appmenu-update-available2 =
     .buttonlabel = Жүктеп алу
     .buttonaccesskey = ж
     .label = Жаңарту қолжетімді
-    .secondarybuttonlabel = Елемеу
-    .secondarybuttonaccesskey = м
-appmenu-update-available-message2 = { -brand-shorter-name } соңғы нұсқасын жүктеп алыңыз.
+    .secondarybuttonlabel = Жабу
+    .secondarybuttonaccesskey = б
+appmenu-update-available-message2 = { -brand-shorter-name } браузерінің соңғы нұсқасын жүктеп алыңыз.
 appmenu-update-manual2 =
     .buttonlabel = Жүктеп алу
     .buttonaccesskey = ж
     .label = Жаңарту қолжетімді
-    .secondarybuttonlabel = Елемеу
-    .secondarybuttonaccesskey = м
-appmenu-update-manual-message2 = { -brand-shorter-name } автоматты түрде жаңартыла алмады. Жаңа нұсқаны жүктеп алыңыз — сақталған ақпарат пен баптаулар жоғалмайды.
+    .secondarybuttonlabel = Жабу
+    .secondarybuttonaccesskey = б
+appmenu-update-manual-message2 = { -brand-shorter-name } браузері автоматты түрде жаңара алмады. Жаңа нұсқаны жүктеп алыңыз. Сақталған деректер мен баптаулар жоғалмайды.
 appmenu-update-unsupported2 =
     .buttonlabel = Көбірек білу
     .buttonaccesskey = л
     .label = Жаңарту мүмкін емес
-    .secondarybuttonlabel = Елемеу
-    .secondarybuttonaccesskey = м
-appmenu-update-unsupported-message2 = Сіздің операциялық жүйеңіз { -brand-shorter-name } соңғы нұсқасымен үйлесімді емес.
+    .secondarybuttonlabel = Жабу
+    .secondarybuttonaccesskey = ж
+appmenu-update-unsupported-message2 = Операциялық жүйеңіз { -brand-shorter-name } браузерінің соңғы нұсқасымен үйлеспейді.
 appmenu-update-restart2 =
-    .buttonlabel = Жаңарту және қайта қосу
-    .buttonaccesskey = у
+    .buttonlabel = Жаңартып, қайта іске қосу
+    .buttonaccesskey = т
     .label = Жаңарту қолжетімді
-    .secondarybuttonlabel = Елемеу
-    .secondarybuttonaccesskey = д
-appmenu-update-restart-message2 = { -brand-shorter-name } соңғы нұсқасын алыңыз. Ашық беттер мен терезелер қалпына келтіріледі.
+    .secondarybuttonlabel = Жабу
+    .secondarybuttonaccesskey = ж
+appmenu-update-restart-message2 = { -brand-shorter-name } браузерінің соңғы нұсқасын орнатыңыз. Ашық беттер мен терезелер қалпына келтіріледі.
 appmenu-theme-installed =
     .secondarybuttonlabel = Болдырмау
     .secondarybuttonaccesskey = ы
 appmenu-update-other-instance =
-    .buttonlabel = Сонда да { -brand-shorter-name } жаңарту
+    .buttonlabel = { -brand-shorter-name } браузерін сонда да жаңарту
     .buttonaccesskey = у
-    .label = { -brand-shorter-name } соңғы нұсқаға дейін автоматты түрде жаңартыла алмайды.
+    .label = { -brand-shorter-name } браузерін соңғы нұсқаға автоматты түрде жаңарту мүмкін емес.
     .secondarybuttonlabel = Қазір емес
     .secondarybuttonaccesskey = м
-appmenu-update-other-instance-message = Жаңа { -brand-shorter-name } жаңартуы бар, бірақ оны орнату мүмкін емес, себебі { -brand-shorter-name } басқа көшірмесі жұмыс істеп тұр. Жаңартуды жалғастыру үшін оны жабыңыз немесе сонда да жаңартуды таңдаңыз (басқа көшірме оны қайта іске қосқанға дейін дұрыс жұмыс істемеуі мүмкін).
+appmenu-update-other-instance-message = { -brand-shorter-name } браузерінің жаңартуы қолжетімді, бірақ { -brand-shorter-name } браузерінің басқа данасы жұмыс істеп тұрғандықтан, жаңартуды орнату мүмкін емес. Жалғастыру үшін сол дананы жабыңыз немесе браузерді сонда да жаңартыңыз. Басқа дананы қайта іске қосқанша, ол дұрыс жұмыс істемеуі мүмкін.
 appmenu-addon-post-install-message3 = Қосымшалар мен темаларды қолданба мәзірі арқылы басқарыңыз.
 # This string is used in the confirmation popup displayed after an extension
 # has been installed, when the data collection feature is enabled.
-appmenu-addon-post-install-message-with-data-collection = Рұқсаттар мен деректерге қатысты параметрлерді кез келген уақытта <a data-l10n-name="settings-link">кеңейту параметрлерінен</a> өзгертуге болады.
+appmenu-addon-post-install-message-with-data-collection = Рұқсаттар мен деректерге қатысты таңдауларды кез келген уақытта <a data-l10n-name="settings-link">кеңейту баптаулары</a> бөлімінде өзгерте аласыз.
 appmenu-addon-post-install-pin-toolbarbutton-checkbox =
-    .label = Кеңейтуді құралдар тақтасына бекіту
+    .label = Кеңейтуді саймандар панеліне бекіту
     .accesskey = б
 appmenu-new-tab-controlled-changes =
     .buttonlabel = Өзгерістерді сақтау
     .buttonaccesskey = т
-    .label = Сіздің жаңа бетіңіз өзгертілген.
+    .label = Жаңа бет өзгертілді.
     .secondarybuttonlabel = Жаңа беттерді басқару
     .secondarybuttonaccesskey = б
 appmenu-homepage-controlled-changes =
     .buttonlabel = Өзгерістерді сақтау
     .buttonaccesskey = т
-    .label = Сіздің үй бетіңіз өзгертілген.
-    .secondarybuttonlabel = Үй парағын басқару
+    .label = Басты бет өзгертілді.
+    .secondarybuttonlabel = Басты бетті басқару
     .secondarybuttonaccesskey = б
 appmenu-tab-hide-controlled =
-    .buttonlabel = Беттерді жасырын етіп ұстау
-    .buttonaccesskey = с
-    .label = Жасырын беттеріңізге қатынау
+    .buttonlabel = Беттерді жасырын күйде қалдыру
+    .buttonaccesskey = ж
+    .label = Жасырын беттерді ашу
     .secondarybuttonlabel = Кеңейтуді сөндіру
     .secondarybuttonaccesskey = д
 
@@ -71,7 +71,7 @@ appmenu-tab-hide-controlled =
 ## Variables:
 ##   $addonName (String): name of the extension.
 
-appmenu-new-tab-controlled-message = <img data-l10n-name="addon-icon"/> { $addonName } кеңейтуі жаңа бетті ашқан кезде көретін бетті өзгерткен.
-appmenu-homepage-controlled-message = <img data-l10n-name="addon-icon"/> { $addonName } кеңейтуі жаңа бетті және терезелерді ашқан кезде көретініңізді өзгерткен.
+appmenu-new-tab-controlled-message = <img data-l10n-name="addon-icon"/> «{ $addonName }» кеңейтуі жаңа бет ашылғанда көрсетілетін мазмұнды өзгертті.
+appmenu-homepage-controlled-message = <img data-l10n-name="addon-icon"/> «{ $addonName }» кеңейтуі басты бет пен жаңа терезелер ашылғанда көрсетілетін мазмұнды өзгертті.
 # The <img data-l10n-name="all-tabs-icon"/> element is the icon of the all tabs button.
-appmenu-tab-hide-controlled-message = <img data-l10n-name="addon-icon"/> { $addonName } кеңейтуі кейбір беттерді жасырып тұр. Беттердің барлығына <img data-l10n-name="all-tabs-icon"/> арқылы қатынай аласыз.
+appmenu-tab-hide-controlled-message = <img data-l10n-name="addon-icon"/> «{ $addonName }» кеңейтуі кейбір беттерді жасырып тұр. Барлық беттерді <img data-l10n-name="all-tabs-icon"/> батырмасы арқылы аша аласыз.

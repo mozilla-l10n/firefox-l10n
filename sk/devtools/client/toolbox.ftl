@@ -49,7 +49,7 @@ toolbox-always-on-top-disabled2 = Povoliť Vždy navrchu
 
 # Variables:
 #   $url (String): The local mode URL
-toolbox-local-mode-notice = Tento dokument je možné načítať aj z “{ $url }” pomocou “Lokálneho režimu” vo Vývojárskych nástrojoch, ktorý je možné povoliť v paneli nastavení.
+toolbox-local-mode-notice = Tento dokument je možné načítať aj z “{ $url }” pomocou režimu “Lokálny režim” vo Vývojárskych nástrojoch, ktorý je možné povoliť v paneli nastavení.
 toolbox-local-mode-notice-add-to-settings-button = Pridať do nastavení
 toolbox-local-mode-notice-try-it-button = Vyskúšajte to
 toolbox-local-mode-notice-navigate-to-existing-mapping = Prejsť na existujúce mapovanie

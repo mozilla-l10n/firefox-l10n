@@ -109,7 +109,7 @@ memory-diffing-baseline = Základné
 # Name of the second snapshot selected when comparing two snapshots.
 memory-diffing-comparison = Porovnanie
 memory-diffing-prompt-select-baseline = Vyberte základný záznam
-memory-diffing-prompt-select-comparison = Vyberte záznam na porovnanie zo základným
+memory-diffing-prompt-select-comparison = Vyberte záznam na porovnanie so základným
 memory-diffing-state-error = Chyba
 memory-diffing-state-error-full = Pri porovnávaní záznamov nastala chyba.
 memory-diffing-state-taking-diff = Výpočet rozdielu…
@@ -147,7 +147,7 @@ memory-heap-no-allocation-stacks = V zásobníku neboli nájdené žiadne aloká
 ## Column headers of the Aggregate, Dominators and individual objects views
 
 memory-heap-field-bytes = Bajtov
-    .title = Počet bajtov spotrebovaných touto skupinou, s výnimkou podskupiny
+    .title = Počet bajtov spotrebovaných touto skupinou, s výnimkou podskupín
 memory-heap-field-count = Počet
     .title = Počet dosiahnuteľných objektov v tejto skupine, s výnimkou podskupín
 memory-heap-field-total-bytes = Celkový počet bajtov

@@ -11,20 +11,20 @@
 # Nonsense line from the movie "The Day The Earth Stood Still". No translation needed.
 page-title = Gort! Klaatu barada nikto!
 # Movie: Logan's Run... Box (cyborg): "Welcome Humans! I am ready for you."
-error-title-text = Сәлем сізге, Адамзат!
+error-title-text = Қош келдіңіздер, адамдар!
 # Movie: The Day The Earth Stood Still. Spoken by Klaatu.
-error-short-desc-text = Біз ізгі ниетпен сізге келдік!
+error-short-desc-text = Біз сіздерге бейбіт әрі ізгі ниетпен келдік!
 # Various books by Isaac Asimov. http://en.wikipedia.org/wiki/Three_Laws_of_Robotics
-error-long-desc1 = Роботтар адамдарға өздерінің әрекетімен не әрекетсіздігімен зиян келтірмеуі керек.
+error-long-desc1 = Робот адамға зиян келтірмеуі және әрекетсіз қалып, адамға зиян келуіне жол бермеуі керек.
 # Movie: Blade Runner. Batty: "I've seen things you people wouldn’t believe..."
-error-long-desc2 = Адамдар ешқашан сенбейтін, роботтар көп нәрсені көрді.
+error-long-desc2 = Роботтар адамдардың сенгісі келмейтін нәрселерді көрген.
 # Book: Hitchhiker’s Guide To The Galaxy. What the Sirius Cybernetics Corporation calls robots.
-error-long-desc3 = Роботтар - сіздің пластмассадан жасалған достарыңыз, олармен бірге болу - қызық.
+error-long-desc3 = Роботтар — бірге уақыт өткізу қызық пластик достарыңыз.
 # TV: Futurama. Bender's first line is "Bite my shiny metal ass."
-error-long-desc4 = Роботтарда металдан жасалған жарқыраған көтендері бар, оларды тістеуге болмайды.
+error-long-desc4 = Роботтардың жарқыраған металл бөксесін тістеуге болмайды.
 # TV: Battlestar Galactica (2004 series). From the opening text.
-error-trailer-desc-text = Олар бір нәрсе ойлап қойды.
+error-trailer-desc-text = Олардың жоспары да бар.
 # Book: Hitchhiker's Guide To The Galaxy. Arthur presses a button and it warns him.
 # Note: .label2 replaces this label after pressing the button the first time.
-error-try-again = Қайтадан көру
-    .label2 = Бұл батырманы қайтып баспаңыз.
+error-try-again = Қайталап көру
+    .label2 = Бұл батырманы қайта баспауыңызды сұраймыз.

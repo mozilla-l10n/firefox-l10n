@@ -85,7 +85,7 @@ neterror-sslkeylogging-warning =
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Prosím, skontrolujte, či je URL adresa správna a skúste to znova.
-neterror-short-desc-redirect-loop = Limit počtu presmerovaní pre túto adresu URL vypršal. Požadovanú stránku nie je možné načítať. Toto môžu spôsobovať blokované cookies.
+neterror-short-desc-redirect-loop = Limit počtu presmerovaní pre túto adresu URL bol prekročený. Požadovanú stránku nie je možné načítať. Toto môžu spôsobovať blokované cookies.
 neterror-short-desc-client-socket-misconfiguration = Klient je nesprávne nakonfigurovaný a nevie, ako komunikovať so serverom.
 neterror-short-desc-net-reset = Tento dokument neobsahuje žiadne údaje.
 neterror-short-desc-not-cached = Tento dokument už viac nie je dostupný.
@@ -93,7 +93,7 @@ neterror-short-desc-net-offline = Tento dokument sa nedá zobraziť v offline re
 neterror-short-desc-is-printing = Súbor sa počas tlače alebo zobrazenia Ukážky pred tlačou nedá zmeniť.
 neterror-short-desc-proxy-resolve-failure = Nepodarilo sa nájsť nastavený server proxy. Skontrolujte nastavenia a skúste to znova.
 neterror-short-desc-proxy-connect-failure = Pri pokuse o spojenie so serverom proxy došlo k odmietnutiu pripojenia. Skontrolujte nastavenie servera proxy a skúste to znova.
-neterror-short-desc-unsafe-content-type = Stránka nemôže byť zobrazená, pretože sa nachádza v archívnom súbore, ktorého otvorenie nemusí byť bezpečné. Obráťte sa na vlastníkov stránky a informujte ich o tomto probléme.
+neterror-short-desc-unsafe-content-type = Stránka nemôže byť zobrazená, pretože sa nachádza v type súboru, ktorého otvorenie nemusí byť bezpečné. Obráťte sa na vlastníkov stránky a informujte ich o tomto probléme.
 neterror-short-desc-addon-blocked = Stránka je zablokovaná z dôvodu vašej bezpečnosti.
 neterror-short-desc-csp-blocked = Táto stránka obsahuje zásady ochrany obsahu, ktoré nepovoľujú tento spôsob jej načítania.
 neterror-short-desc-xfo-blocked = Pravidlo X-Frame-Options tejto stránky nepovoľuje tento spôsob načítania.

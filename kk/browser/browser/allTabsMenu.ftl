@@ -10,16 +10,16 @@ all-tabs-menu-new-user-context =
 all-tabs-menu-hidden-tabs =
     .label = Жасырын беттер
 all-tabs-menu-close-duplicate-tabs =
-    .label = Қайталама беттерді жабу
+    .label = Қайталанатын беттерді жабу
 all-tabs-menu-view-all-tabs =
     .label = Барлық беттерді қарау
 all-tabs-menu-close-all-duplicate-tabs =
     .label = Барлық қайталанатын беттерді жабу
 all-tabs-menu-synced-tabs =
-    .label = Басқа құрылғылардан беттер
+    .label = Басқа құрылғылардағы беттер
 # "Recent" refers to tab groups being sorted in recently used order. We show up
 # to five of these in this section.
-all-tabs-menu-recent-tab-groups-header = Жуырдағы беттер топтары
+all-tabs-menu-recent-tab-groups-header = Соңғы пайдаланылған беттер топтары
 all-tabs-menu-current-window-header = Ағымдағы терезе
 # This opens the sub view listing _all_ open and saved tab groups.
 all-tabs-menu-tab-groups-show-all =

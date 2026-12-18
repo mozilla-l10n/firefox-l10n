@@ -51,7 +51,7 @@ screenshots-component-reselect-button = Začať odznova
 # open in a smaller window to appear cropped and always on top.
 toolbar-button-mini-window =
     .label = Miniatúrne okno
-    .tooltiptext = Použiť Miniatúrne okno
+    .tooltiptext = Použiť miniatúrne okno
 # Opens up the Mini Window section selector tool.
 main-context-menu-use-mini-window =
     .label = Presunúť sekciu do miniatúrneho okna

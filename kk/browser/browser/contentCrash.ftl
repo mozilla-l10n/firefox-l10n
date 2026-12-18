@@ -5,15 +5,15 @@
 
 ## Subframe crash notification
 
-crashed-subframe-message = <strong>Бұл парақтың бір бөлігі құлады.</strong> Бұл мәселе туралы { -brand-product-name } хабардар ету және оны тезірек шешу үшін есептеме жіберіңіз.
+crashed-subframe-message = <strong>Беттің бір бөлігі жұмысын күтпеген жерден тоқтатты.</strong> { -brand-product-name } браузерінің әзірлеушілері мәселе туралы біліп, оны тезірек түзете алуы үшін есеп жіберіңіз.
 # The string for crashed-subframe-title.title should match crashed-subframe-message,
 # but without any markup.
 crashed-subframe-title =
-    .title = Бұл парақтың бір бөлігі құлады. Бұл мәселе туралы { -brand-product-name } хабардар ету және оны тезірек шешу үшін есептеме жіберіңіз.
+    .title = Беттің бір бөлігі жұмысын күтпеген жерден тоқтатты. { -brand-product-name } браузерінің әзірлеушілері мәселе туралы біліп, оны тезірек түзете алуы үшін есеп жіберіңіз.
 crashed-subframe-learnmore-link =
     .value = Көбірек білу
 crashed-subframe-submit =
-    .label = Есептемені жіберу
+    .label = Есепті жіберу
     .accesskey = с
 
 ## Pending crash reports
@@ -28,16 +28,16 @@ pending-crash-reports-always-send =
 #   $reportCount (Number): the number of pending crash reports
 requested-crash-reports-message-new =
     { $reportCount ->
-        [one] Сізде тексеріліп жатқан құлауларға қатысты жіберілмеген қате туралы есептеме бар, оны жіберу бізге { -brand-product-name } өнімін жақсартуға көмектеседі. Бұл хабарландыруды жабу бұл есептемені елемейді.
-       *[other] Сізде тексеріліп жатқан құлауларға қатысты жіберілмеген қате туралы { $reportCount } есептеме бар, оларды жіберу бізге { -brand-product-name } өнімін жақсартуға көмектеседі. Бұл хабарландыруды жабу бұл есептемелерді елемейді.
+        [one] Тексеріліп жатқан ақауға қатысты жіберілмеген есеп бар. Оны жіберсеңіз, { -brand-product-name } браузерін жақсартуға көмектесесіз. Хабарламаны жапсаңыз, есеп жіберілмейді.
+       *[other] Тексеріліп жатқан ақауларға қатысты жіберілмеген { $reportCount } есеп бар. Оларды жіберсеңіз, { -brand-product-name } браузерін жақсартуға көмектесесіз. Хабарламаны жапсаңыз, есептер жіберілмейді.
     }
 requested-crash-reports-dont-show-again =
-    .label = Келесіде көрсетпеу
+    .label = Қайта көрсетпеу
     .accesskey = п
 # Variables:
 #   $reportCount (Number): the number of pending crash reports
 pending-crash-reports-message-new =
     { $reportCount ->
-        [one] Сізде құлау жөнінде жіберілмеген есептеме бар
-       *[other] Сізде құлау жөнінде жіберілмеген { $reportCount } есептеме бар
+        [one] Жақында болған ақау туралы есеп жіберілмеген
+       *[other] Жақында болған ақаулар туралы { $reportCount } есеп жіберілмеген
     }
