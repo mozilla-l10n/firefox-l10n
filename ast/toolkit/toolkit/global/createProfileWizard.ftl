@@ -30,3 +30,16 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Usar la carpeta predeterminada
     .accesskey = U
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Primi «Fecho» pa crear esti perfil.
+       *[other] Primi «Finar» pa crear esti perfil.
+    }
+create-profile-name-exists = Yá esiste un perfil con esti nome. Escueyi otru nome, por favor.
+
+## Prompt displayed when the profile couldn’t be created.
+
