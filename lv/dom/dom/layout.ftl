@@ -9,11 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
-layout-image-map-rect-bounds-error = Atribūts "coords" no <area shape="rect"> taga nav formātā "left,top,right,bottom".
-layout-image-map-circle-wrong-number-of-coords = Atribūts "coords" no <area shape="circle"> taga nav formātā "center-x,center-y,radius".
-layout-image-map-circle-negative-radius = Atribūts "coords" no <area shape="circle"> taga ir ar negatīvu rādiusu.
-layout-image-map-poly-wrong-number-of-coords = Atribūts "coords" no <area shape="poly"> taga nav formātā "x1,y1,x2,y2 …".
-layout-image-map-poly-odd-number-of-coords = Atribūtam "coords" no <area shape="poly"> taga nav pēdējās y koordinātas (pareizais formāts ir "x1,y1,x2,y2 …").
+layout-image-map-rect-bounds-error = <area shape="rect"> taga īpašība “coords” nav pierakstā “left,top,right,bottom”.
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> taga īpašība “coords” nav pierakstā “center-x,center-y,radius”.
+layout-image-map-circle-negative-radius = <area shape="circle"> taga īpašība “coords” ir ar negatīvu rādiusu.
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> taga īpašība “coords” nav pierakstā “x1,y1,x2,y2 …”.
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> taga īpašībai “coords” nav pēdējās y koordinātas (pareizs pieraksts ir “x1,y1,x2,y2 …”).
 
 ##
 

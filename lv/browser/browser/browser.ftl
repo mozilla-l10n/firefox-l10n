@@ -1382,11 +1382,11 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
-dynamic-shortcut-tooltip-bookmarks-menu = Parādīt visas grāmatzīmes ({ $shortcut })
+dynamic-shortcut-tooltip-bookmarks-menu = Parādīt Tavas grāmatzīmes ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Pārlādēt pašreizējo lapu ({ $shortcut })
-dynamic-shortcut-tooltip-stop = Apturēt šīs lapas ({ $shortcut }) ielādi
-dynamic-shortcut-tooltip-downloads = Parādīt lejupielāžu progresu ({ $shortcut })
-dynamic-shortcut-tooltip-fullscreen = Parādīt logu pa visu ekrānu ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Apstādināt šīs lapas ({ $shortcut }) ielādēšanu
+dynamic-shortcut-tooltip-downloads = Attēlot notiekošo lejupielāžu virzību ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Attēlot logu pilnekrānā ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Atvērt jaunu logu ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Atvērt jaunu cilni ({ $shortcut })
@@ -1404,7 +1404,7 @@ dynamic-shortcut-tooltip-reader-mode = Pārslēgt lasītāja skatu ({ $shortcut 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
-dynamic-shortcut-tooltip-new-tab-always-container = Atlasiet konteineru, lai atvērtu jaunu cilni
+dynamic-shortcut-tooltip-new-tab-always-container = Atlasi konteineru, lai atvērtu jaunu cilni
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
