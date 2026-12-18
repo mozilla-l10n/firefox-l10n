@@ -1392,11 +1392,15 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Načítať najnovšiu verziu stránky ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Zastaviť načítavanie tejto stránky ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Zobrazí stav sťahovania súborov ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Zobraziť okno na celú obrazovku ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Otvorí nové okno ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Otvorí novú kartu ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Vynulovať úroveň priblíženia ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Obnoviť úroveň priblíženia ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Priblížiť stránku ({ $shortcut })
