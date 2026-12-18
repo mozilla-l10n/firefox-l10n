@@ -582,3 +582,59 @@ smartwindow-tasks-notification-expired-no-match-body =
         [few] Tento úkol byl automaticky pozastaven po { $days } dnech bez shody. Kdykoli v něm můžete pokračovat.
        *[other] Tento úkol byl automaticky pozastaven po { $days } dnech bez shody. Kdykoli v něm můžete pokračovat.
     }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Tento úkol byl automaticky pozastaven po { $days } dni. Kdykoli v něm můžete pokračovat.
+        [few] Tento úkol byl automaticky pozastaven po { $days } dnech. Kdykoli v něm můžete pokračovat.
+       *[other] Tento úkol byl automaticky pozastaven po { $days } dnech. Kdykoli v něm můžete pokračovat.
+    }
+smartwindow-tasks-notification-resume = Pokračovat
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Úlohu se nepodařilo spustit. Zkontrolujte ji.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Název úkolu
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Zadejte název úkolu.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Uveďte, co chcete sledovat.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Zadejte platnou URL.
+smartwindow-tasks-form-error-duplicate-url = Tato URL adresa již byla přidána.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Přidejte alespoň jednu stránku ke sledování.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Můžete sledovat až { $maxUrls } stránku. Smazáním jedné můžete přidat další.
+        [few] Můžete sledovat až { $maxUrls } stránky. Smazáním jedné můžete přidat další.
+       *[other] Můžete sledovat až { $maxUrls } stránek. Smazáním jedné můžete přidat další.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Dosáhli jste maximálního počtu aktivních úkolů. Pozastavte nebo smažte jeden, abyste přidali nebo obnovili další.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Návrh se nepodařilo napsat. Zkuste to znovu.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Zobrazit podrobnosti úkolu
+smartwindow-tasks-form-add-page =
+    .aria-label = Přidat stránku
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Výsledek

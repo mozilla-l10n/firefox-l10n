@@ -4,21 +4,21 @@
 
 appmenu-update-available2 =
     .buttonlabel = Download
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .label = Update available
     .secondarybuttonlabel = Dismiss
     .secondarybuttonaccesskey = m
 appmenu-update-available-message2 = Download the latest version of { -brand-shorter-name }.
 appmenu-update-manual2 =
     .buttonlabel = Download
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .label = Update available
     .secondarybuttonlabel = Dismiss
     .secondarybuttonaccesskey = m
 appmenu-update-manual-message2 = { -brand-shorter-name } couldn’t update automatically. Download the new version — you won’t lose saved information or customizations.
 appmenu-update-unsupported2 =
     .buttonlabel = Learn more
-    .buttonaccesskey = L
+    .buttonaccesskey = r
     .label = Unable to update
     .secondarybuttonlabel = Dismiss
     .secondarybuttonaccesskey = m
