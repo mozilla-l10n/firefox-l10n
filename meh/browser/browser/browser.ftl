@@ -644,6 +644,15 @@ toolbar-button-zoom-out-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Xituvi kuaiyo a ta´a ini noo´o ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Nachu'un tuku página ya'a ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Siankuiñi a nachu'un tuku página ya´a ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Xituvi naja kumani da a xinuun ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Síne iin ventana jíía ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Síne iin sukua jíía ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Nate nivel zoom ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Sá'á ka´nu ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
