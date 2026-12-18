@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = U
 profile-has-selectable-profiles-title = No es pot suprimir un perfil que està vinculat a altres perfils
 profile-has-selectable-profiles-message = Per suprimir aquest perfil, obriu-lo i seleccioneu ”Gestiona perfils” a la secció de perfils del menú del { -brand-short-name }. Després de suprimir qualsevol perfil addicional que hàgiu creat aquí, podeu tornar a about:profiles i suprimir aquest perfil.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Reinicia el { -brand-short-name }
+profile-selection-flush-failed-exit-button = Surt
