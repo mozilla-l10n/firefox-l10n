@@ -23,6 +23,12 @@ layout-image-map-poly-odd-number-of-coords = „Coords” atribut <area shape="p
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
 layout-principal-writing-mode-propagation-warning = Prilikom prikazivanja <html> elementa, korištene vrijednosti CSS svojstava „writing-mode”, „direction” i „text-orientation” (modus pisanja, smjer i orijentacija teksta) na <html> elementu uzimaju se iz izračunatih vrijednosti <body> elementa, a ne iz vlastitih vrijednosti <html> elementa. Razmisli o postavljanju ovih svojstava na CSS pseudo-klasu :root. Za više informacija pogledaj „The Principal Writing Mode” na { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Sidrenje pomicanja je deaktivirano u spremniku za pomicanje zbog previše uzastopnih prilagodbi ({ $adjustments }) s premalom ukupnom udaljenosti ({ $average } px prosjek, { $total } px ukupno).
+layout-forced-layout-start = Prijelom stranice je bio izvršen prije nego što je stranica u potpunosti učitana. Ako stilski predlošci još nisu učitani, to može prouzročiti prikaz sadržaja bez stilova.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
