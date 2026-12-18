@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Naudoti numatytąjį
     .accesskey = N
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profilio aplanko parinkimas
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Profilis bus sukurtas spustelėjus mygtuką „Baigti“.
+       *[other] Profilis bus sukurtas spustelėjus mygtuką „Baigti“.
+    }
+create-profile-name-empty = Profilio vardas turi turėti bent vieną ženklą.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Profilio varde negali būti rašmens „{ $character }“. Parašom nurodyti kitą vardą.
+create-profile-name-exists = Toks profilis jau yra. Pasirinkite kitą vardą.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Nepavyko sukurti profilio
+create-profile-creation-failed-message = Toks profilis negali būti sukurtas. Gali būti, kad į nurodytą aplanką negalima rašyti duomenis.
