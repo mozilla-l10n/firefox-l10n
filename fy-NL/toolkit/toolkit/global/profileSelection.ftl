@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = r
 profile-has-selectable-profiles-title = Kin gjin profyl dat oan oare profilen keppele is fuortsmite
 profile-has-selectable-profiles-message = Om dit profyl fuort te smiten, iepenje it en selektearje jo ‘Profilen beheare’ yn de seksje Profilen fan it { -brand-short-name }-menu. Nei it fuortsmiten fan alle ekstra profilen dy’t jo hjir makke hawwe, kinne jo weromgean nei about:profiles en dit profyl fuortsmite.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } opnij starte
+profile-selection-flush-failed-exit-button = Ofslute
