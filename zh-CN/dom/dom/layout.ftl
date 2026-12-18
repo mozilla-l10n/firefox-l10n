@@ -62,19 +62,62 @@ layout-compositor-animation-warning-has-current-color = “background-color”�
 
 css-declaration-dropped = 声明被丢弃。
 css-declaration-skipped = 跳过至下一个声明。
+css-declaration-expected = 预期为声明，但却得到 '{ $snippet }'。
 css-unknown-property = 未知属性 '{ $snippet }'。
+css-value-parsing-error = 解析 '{ $snippet }' 的值时出错。
+css-important-declaration-error = 属性不能在此上下文中声明为 !important。
+css-unknown-at-rule = 不可识别的 at-rule 或解析 at-rule 时出错 '{ $snippet }'。
+css-namespace-unexpected-token = @namespace 中预期外的标识：'{ $snippet }'。
+css-keyframes-bad-name = @keyframes 规则的名称需要标识符。
+css-import-rule-disallowed = @import 规则在构造的样式表中尚未生效。
+css-unknown-font-face-descriptor = @font-face 规则中未知的描述符 '{ $snippet }'。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = 缺少 @property 语法描述符。
+css-property-syntax-empty = @property 语法描述符“%S”为空。
+css-property-syntax-expected-pipe = @property 语法描述符“{ $snippet }”包含相互间无 pipe 的组件。
+css-property-syntax-invalid-name-start = @property 语法描述符“{ $snippet }”包含无效字符开头的组件。
+css-property-syntax-invalid-name = @property 语法描述符“{ $snippet }”包含无效字符命名的组件。
+css-property-syntax-unclosed-data-type-name = @property 语法描述符“{ $snippet }”包含未结束的数据类型名称。
+css-property-syntax-unexpected-eof = @property 语法描述符“{ $snippet }”不完整。
+css-property-syntax-unknown-data-type-name = @property 语法描述符“{ $snippet }”包含未知的数据类型名称。
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = 缺少 @property 的 inherits 描述符。
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property 的 inherits 描述符“{ $snippet }”不符合指定的语法。
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = 选择器错误导致忽略规则集。
+css-selector-expected = 预期为选择器。
+css-selector-dangling-combinator = 二义性组合。
+css-class-selector-not-identifier = 预期为类选择器标识符，但却得到 '{ $snippet }'。
+css-type-selector-not-type = 预期为元素名或者 '*'，但却得到 '{ $snippet }'。
+css-unknown-namespace-prefix = 未知名字空间前缀 '{ $snippet }'。
+css-attribute-name-expected = 预期为属性名称的标识符，但却得到 '{ $snippet }'。
+css-attribute-name-or-namespace-expected = 预期为属性名或者名字空间，但却得到 '{ $snippet }'。
+css-attribute-selector-no-bar = 预期为 '|' 但却得到 '{ $snippet }'。
+css-attribute-selector-unexpected-token = 属性选择器中预期外的标识：'{ $snippet }'。
+css-attribute-selector-bad-value = 预期为属性选择器中值的标识符或者字符串，但却得到 '{ $snippet }'。
+css-pseudo-selector-bad-name = 预期为伪类或者伪元素的标识符，但却得到 '{ $snippet }'。
+css-pseudo-selector-end-or-user-action = 在伪元素后找到多余符号，但该元素预期为选择器的结束部分： '{ $snippet }'.
+css-pseudo-selector-unknown = 未知伪类或者伪元素 '{ $snippet }'。
+css-pseudo-class-argument-not-identifier = 期待标识符为伪类参数，但却是 '{ $snippet }'。
+css-never-matching-host-selector = :host 选择器不可与其他选择器连用，否则将无法匹配任何元素，“{ $snippet }”中使用的 :host 选择器即是如此。或许您要用的是 :host()？
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = 媒体列表含有预期外的操作符。
+css-media-query-unexpected-token = 媒体列表含有预期外的标记 ‘{ $snippet }’。
+css-media-query-expected-feature-name = 预期为媒体特性名称，但却得到 '{ $snippet }'。
+css-media-query-min-max-without-value = min- 或 max- 媒体特性必须有值。
+css-media-query-invalid-feature-value = 发现无效的媒体特性值。
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ‘dashed’ 样式的边框半径太大（限制为 100000px）。渲染为 solid。
+css-border-radius-too-large-dotted = ‘dotted’ 样式的边框半径太大（限制为 100000px）。渲染为 solid。
