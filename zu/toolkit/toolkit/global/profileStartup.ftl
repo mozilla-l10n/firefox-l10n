@@ -19,6 +19,8 @@ profile-locked-unlocker-message =
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = Iphrofayela ayikho
+profile-missing-message = Iphrofayela yakho ye-{ -brand-product-name } ayikwazi ukulayishiwa. Kungayenzeka ukuthi ayikho noma ayifinyeleleki.
 
 ## Prompts displayed at startup when the encryption state of the profile
 ## databases (database-at-rest encryption) doesn’t match the configuration
