@@ -1351,6 +1351,7 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-downloads = 진행 중인 다운로드 상태 표시 ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = 창을 전체 화면에 표시 ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = 새 창 열기 ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = 새 탭 열기 ({ $shortcut })
