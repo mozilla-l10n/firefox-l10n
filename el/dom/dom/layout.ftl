@@ -9,9 +9,20 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Η ιδιότητα «coords» της ετικέτας <area shape="rect"> δεν είναι στη μορφή «left,top,right,bottom».
+layout-image-map-circle-wrong-number-of-coords = Η ιδιότητα «coords» της ετικέτας <area shape="circle"> δεν είναι στη μορφή «center-x,center-y,radius».
+layout-image-map-circle-negative-radius = Η ιδιότητα «coords» της ετικέτας <area shape="circle"> έχει αρνητική ακτίνα.
+layout-image-map-poly-wrong-number-of-coords = Η ιδιότητα «coords» της ετικέτας <area shape="poly"> δεν είναι στη μορφή «x1,y1,x2,y2 …».
+layout-image-map-poly-odd-number-of-coords = Η ιδιότητα «coords» της ετικέτας <area shape="poly"> δεν έχει την τελευταία συντεταγμένη «y» (η σωστή μορφή είναι «x1,y1,x2,y2 …»).
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Κατά την απεικόνιση του στοιχείου <html>, οι χρησιμοποιούμενες τιμές των ιδιοτήτων CSS «writing-mode», «direction» και «text-orientation» στο στοιχείο <html> λαμβάνονται από τις υπολογισμένες τιμές του στοιχείου <body>, όχι από τις ίδιες τις τιμές του στοιχείου <html>. Σκεφτείτε το ενδεχόμενο να ορίσετε αυτές τις ιδιότητες στην ψευδοκλάση :root CSS. Για περισσότερες πληροφορίες, δείτε το «The Principal Writing Mode» στο { $url }
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
