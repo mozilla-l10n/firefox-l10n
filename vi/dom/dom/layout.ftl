@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Thuộc tính “coords” của tag <area shape="rect"> không ở định dạng “left,top,right,bottom”.
+layout-image-map-circle-wrong-number-of-coords = Thuộc tính “coords” của tag <area shape="circle"> không ở định dạng “center-x,center-y,radius”.
+layout-image-map-circle-negative-radius = Thuộc tính “coords” của tag <area shape="circle"> không thể là bán kính âm.
+layout-image-map-poly-wrong-number-of-coords = Thuộc tính “coords” của tag <area shape="poly"> không ở định dạng “x1,y1,x2,y2 …”.
+layout-image-map-poly-odd-number-of-coords = Thuộc tính “coords” của tag <area shape="poly"> không có tọa độ “y” cuối (dạng đúng là “x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Trang web này dường như sử dụng hiệu ứng định vị scroll-linked. Điều này có thể không hoạt động tốt với tính năng quét không đồng bộ; xem { $url } để biết thêm chi tiết và tham gia thảo luận về các công cụ và tính năng liên quan!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -38,6 +46,14 @@ layout-compositor-animation-warning-content-too-large-area = Không thể chạy
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Không thể chạy hoạt ảnh trên bộ tổng hợp vì kích thước khung ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) quá lớn so với chế độ xem (lớn hơn ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) hoặc lớn hơn mức tối đa giá trị cho phép ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Không thể chạy animation của ‘transform’ trên compositor đối với nội dung chứa các phần tử non-scaling-stroke
+layout-compositor-animation-warning-transform-svg = Hoạt ảnh của ‘transform’ trên các phần tử với biến đổi SVG không thể chạy trên bộ tổng hợp
+layout-compositor-animation-warning-transform-frame-inactive = Không thể chạy hoạt ảnh trên bộ tổng hợp vì khung không được đánh dấu hoạt động cho hoạt ảnh ‘transform’
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Không thể chạy hoạt ảnh chuyển đổi trên bộ tổng hợp vì các thuộc tính liên quan đến chuyển đổi bị ghi đè bởi quy tắc !important
+layout-compositor-animation-warning-opacity-frame-inactive = Không thể chạy hoạt ảnh trên bộ tổng hợp vì khung không được đánh dấu hoạt động cho hoạt ảnh ‘opacity’
+layout-compositor-animation-warning-has-rendering-observer = Không thể chạy hoạt ảnh trên bộ tổng hợp vì phần tử này có kết xuất trình quan sát (-moz-element hoặc SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Không thể chạy hình động của ‘background-color’ trên bộ tổng hợp với keyframe ‘current-color’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Không thể chạy animations của potential anchor và các ancestors của nó trên compositor
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
