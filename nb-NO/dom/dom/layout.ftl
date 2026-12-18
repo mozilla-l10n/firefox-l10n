@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = The "coords" attribute of the <area shape="rect"> tag is not in the "left,top,right,bottom" format.
+layout-image-map-circle-wrong-number-of-coords = The "coords" attribute of the <area shape="circle"> tag is not in the "center-x,center-y,radius" format.
+layout-image-map-circle-negative-radius = The "coords" attribute of the <area shape="circle"> tag has a negative radius.
+layout-image-map-poly-wrong-number-of-coords = The "coords" attribute of the <area shape="poly"> tag is not in the "x1,y1,x2,y2 …" format.
+layout-image-map-poly-odd-number-of-coords = The "coords" attribute of the <area shape="poly"> tag is missing the last "y" coordinate (the correct format is "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Dette nettstedet ser ut til å bruke en rullekoblet posisjoneringseffekt. Dette fungerer kanskje ikke bra med asynkron panorering; se { $url } for ytterligere detaljer og for å bli med i diskusjonen om relaterte verktøy og funksjoner!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -38,6 +46,13 @@ layout-compositor-animation-warning-content-too-large-area = Animasjon kan ikke 
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Animasjonen kan ikke kjøres på kompositøren fordi rammestørrelsen ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) er for stor i forhold til visingsområdet (større enn ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) eller større enn den høyeste tillate verdien ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Animations of ‘transform’ on content containing non-scaling-stroke elements cannot be run on the compositor
+layout-compositor-animation-warning-transform-svg = Async 'transform' animations of aFrames with SVG transforms is not supported
+layout-compositor-animation-warning-transform-frame-inactive = Async animation disabled because frame was not marked active for 'transform' animation
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Transform-animasjon kan ikke kjøres på kompositøren fordi transformasjonsrelaterte egenskaper overstyres av !important-regler
+layout-compositor-animation-warning-opacity-frame-inactive = Async animation disabled because frame was not marked active for 'opacity' animation
+layout-compositor-animation-warning-has-rendering-observer = Animering kan ikke kjøres på compositor fordi elementet har renderingsobservatører (-moz-element eller SVG klippning/maskering)
+layout-compositor-animation-warning-has-current-color = Animasjoner av «background-color» kan ikke kjøres på kompositøren med «current-color»-keyframe.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
