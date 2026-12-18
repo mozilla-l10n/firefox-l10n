@@ -31,6 +31,8 @@ autocomplete-insecure-login-warning = Tuqqna-agi mačč d taɣelsant. Inekcam ye
 autocomplete-use-generated-password = Seqdec awal uffir yettwasirewen s wudem aγelsan
 # Shown below the generated password.
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ad isekles awal uffir i usmel-agi.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Seg usmel-agi
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Sefrek awalen uffiren
 
