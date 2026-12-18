@@ -33,6 +33,7 @@ layout-compositor-animation-warning-transform-svg = Les animaciones de «transfo
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-attribute-selector-no-bar = Esperábase «|» mas atopóse «{ $snippet }».
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
