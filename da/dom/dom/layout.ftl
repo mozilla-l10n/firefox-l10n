@@ -12,11 +12,27 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Når <html>-elementet renderes bliver de anvendte værdier for CSS-egenskaberne "writing-mode", "direction" og "text-decoration" taget fra <body>-elementets beregnede værdier, ikke fra <html>-elementets egne værdier. Overvej at sætte disse egenskaber på CSS-pseudoklassen :root. Læs mere i artiklen "The Principal Writing Mode" på { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Scroll-anchoring blev deaktiveret i en scroll-container på grund af for mange sammenhængende tilpasninger ({ $adjustments }) med for lille sammenlagt afstand ({ $average } px i gennemsnit, { $total } px totalt).
+layout-forced-layout-start = Layoutet blev gennemtvunget, før siden var helt indlæst. Hvis stylesheetsene ikke er indlæst endnu kan det medføre, at indholdet i et kort øjeblik vises uden styles.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Animationen kan ikke afvikles på compositoren, da frame-arealet ({ NUMBER($frameArea, useGrouping: "false") }) er for stort i forhold til viewport (større end { NUMBER($limitArea, useGrouping: "false") })
 # Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
