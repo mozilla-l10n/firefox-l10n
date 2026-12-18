@@ -856,6 +856,10 @@ dynamic-shortcut-tooltip-new-tab-container =
     නව පටිති අඩංගුවක් විවෘත කිරීමට ඔබාගෙන සිටින්න
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = විශාලනය යළි සකසන්න ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = විශාලනය යළි සකසන්න ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = විශාලනය ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = කුඩාලනය ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = කියවන දැක්ම ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
