@@ -827,6 +827,8 @@ smartwindow-tasks-history-error-too-large = Túl sok oldaltartalom volt ahhoz, h
 smartwindow-tasks-history-error-capacity = Az { -smart-window-brand-name(case: "lower") } elérte a keretet. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-upstream-rate-limit = Az { -smart-window-brand-name(case: "lower") } ideiglenesen túl sok kérést kezel. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-connection-blocked = Az { -smart-window-brand-name(case: "lower") } ideiglenesen blokkolta a kapcsolatából származó kéréseket. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-request-blocked = Az { -smart-window-brand-name(case: "lower") } biztonsági okokból blokkolta ezt a kérést. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-request = Az { -smart-window-brand-name(case: "lower") } nem tudta feldolgozni ezt a kérést. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

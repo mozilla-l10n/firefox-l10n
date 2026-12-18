@@ -504,3 +504,8 @@ smartwindow-tasks-panel-title = Tarefas
 smartwindow-tasks-panel-new-matches = Novas correspondências
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recentes
+smartwindow-tasks-panel-create = Criar tarefa
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Criar tarefa
+    .title = Você atingiu o limite de tarefas ativas. Interrompa ou exclua uma para adicionar outra.
