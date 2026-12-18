@@ -1376,6 +1376,8 @@ toolbar-button-zoom-in-without-shortcut =
 dynamic-shortcut-tooltip-bookmarks-menu = Vis dine bogmærker ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Genindlæs nuværende side ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Stop indlæsningen af denne side ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Vis fremgang for den aktuelle filhentning ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Vis vinduet i fuld skærm ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Åbn et nyt vindue ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Åbn et nyt faneblad ({ $shortcut })
