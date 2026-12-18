@@ -1111,6 +1111,10 @@ dynamic-shortcut-tooltip-new-tab-container =
     Senned daɣen eǧǧ aḍad-ik akken ad teldiḍ iccer amagbar amaynut
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Wennez aswir n usemɣeṛ/asemẓi ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Wennez aswir n usemɣeṛ/asemẓi ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Semẓi ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Rmed/Sens askar n tɣuri ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
