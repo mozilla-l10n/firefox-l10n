@@ -454,6 +454,11 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = अपन पुस्तचिह्न देखाउ ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = निरंतर डाउनलोडक प्रगति देखाउ ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = पूर्ण स्क्रीन मे विंडो देखाउ ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = नव विंडो खोलू ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = एकटा नव टैब मे खोलू ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
