@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Gunakan Folder Baku
     .accesskey = u
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Pilih Folder Profil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klik Selesai untuk membuat profil baru ini.
+       *[other] Klik Selesai untuk membuat profil baru ini.
+    }
+create-profile-name-empty = Nama profil kosong tidak dibolehkan.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Karakter "{ $character }" dalam nama profil tidak dibolehkan. Silakan pilih nama lainnya.
+create-profile-name-exists = Profil dengan nama tersebut sudah ada. Silakan pilih nama lain.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Pembuatan Profil gagal
+create-profile-creation-failed-message = Profil tidak dapat dibuat. Folder yang dipilih mungkin tidak dapat ditulisi.
