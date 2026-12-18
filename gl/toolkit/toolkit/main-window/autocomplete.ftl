@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Esta conexión non é segura. As identific
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Usar un contrasinal xerado de forma segura
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } gardará este contrasinal para este sitio web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Deste sitio web
 
