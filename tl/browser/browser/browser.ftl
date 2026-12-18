@@ -745,6 +745,7 @@ dynamic-shortcut-tooltip-bookmarks-menu = Ipakita ang iyong mga bookmark ({ $sho
 dynamic-shortcut-tooltip-reload = i-Reload ang pahinang ito ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Ihinto ang paglo-load ng pahinang ito ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Ipakita ang pagsulong sa mga kasalukuyang download ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Ipakita ang window sa buong screen ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Magbukas ng bagong window ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Magbukas ng bagong tab ({ $shortcut })
