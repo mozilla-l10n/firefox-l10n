@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = استفاده از پوشهٔ پیش‌فرض
     .accesskey = پ
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = پوشهٔ مجموعه تنظیمات را انتخاب کن
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] برای ایجاد این مجموعه تنظیمات جدید دکمهٔ انجام شد را فشار دهید.
+       *[other] برای ایجاد این مجموعه تنظیمات جدید دکمهٔ پایان را فشار دهید.
+    }
+create-profile-name-empty = نام خالی برای مجموعه تنظیمات مجاز نیست.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = حرف «{ $character }» نمی‌تواند در نام مجموعه تنظیمات استفاده شود. لطفاً نام دیگری انتخاب کنید.
+create-profile-name-exists = یک مجموعه تنظیمات با همین نام وجود دارد. لطفاً نام دیگری انتخاب کنید.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = ایجاد مجموعه تنظیمات شکست خورد
+create-profile-creation-failed-message = ایجاد مجموعه تنظیمات با مشکل مواجه شد. احتمالاً پوشهٔ انتخاب شده قابل نوشتن نیست.
