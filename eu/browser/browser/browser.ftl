@@ -1398,6 +1398,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Berrezarri zoomaren maila ({ $short
 dynamic-shortcut-tooltip-zoom-reset = Berrezarri zoomaren maila ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Gerturatu zooma ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Urrundu zooma ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Txandakatu irakurtzeko ikuspegia ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
