@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Această conexiune nu este sigură. Datele
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Folosește o parolă generată securizat
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } va salva această parolă pentru acest site web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Din acest site web
 
