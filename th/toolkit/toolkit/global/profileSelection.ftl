@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = ช
 profile-has-selectable-profiles-title = ไม่สามารถลบโปรไฟล์ที่เชื่อมโยงกับโปรไฟล์อื่นได้
 profile-has-selectable-profiles-message = หากต้องการลบโปรไฟล์นี้ ให้เปิดโปรไฟล์นี้แล้วเลือก “จัดการโปรไฟล์” จากส่วนโปรไฟล์ในเมนู { -brand-short-name } หลังจากลบโปรไฟล์เพิ่มเติมที่คุณสร้างไว้ที่นี่แล้ว คุณสามารถกลับไปที่ about:profiles แล้วลบโปรไฟล์นี้ได้
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = ไม่ได้บันทึกการเปลี่ยนแปลง
+profile-selection-flush-failed-message = ข้อผิดพลาดที่ไม่คาดคิดได้ขัดขวางการบันทึกการเปลี่ยนแปลงของคุณ
