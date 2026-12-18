@@ -9,6 +9,20 @@
 # Used as the title of the prompt, and as the label of the button closing
 # the running copy of the application.
 profile-locked-title = Chiudi { -brand-product-name }
+# Displayed when the running copy of the application can’t be closed
+# automatically.
+profile-locked-message =
+    { PLATFORM() ->
+        [macos] Una copia di { -brand-product-name } è già aperta. Si può aprire solamente una copia di { -brand-product-name } alla volta.
+       *[other] { -brand-product-name } è già avviato ma non risponde. Per aprire { -brand-product-name } si deve prima chiudere il processo esistente di { -brand-product-name }, riavviare il dispositivo oppure utilizzare un altro profilo.
+    }
+# Displayed when the running copy of the application can be closed
+# automatically.
+profile-locked-unlocker-message =
+    { PLATFORM() ->
+        [macos] Una copia di { -brand-product-name } è già aperta. La copia in esecuzione di { -brand-product-name } verrà chiusa per poter aprire questa.
+       *[other] { -brand-product-name } è già avviato ma non risponde. Il processo esistente di { -brand-product-name } deve essere chiuso per aprire una nuova finestra.
+    }
 
 ## Prompt displayed at startup when the profile can’t be found.
 
