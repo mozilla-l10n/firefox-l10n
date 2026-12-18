@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Kasuta vaikimisi kausta
     .accesskey = K
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profiili kausta valimine
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Uue kasutajaprofiili loomiseks klõpsa Valmis.
+       *[other] Uue kasutajaprofiili loomiseks klõpsa Lõpeta.
+    }
+create-profile-name-empty = Tühi profiilinimi ei ole lubatud.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Märki "{ $character }" ei ole profiili nimes lubatud kasutada. Palun vali muu nimi.
+create-profile-name-exists = Sellenimeline profiil on juba olemas. Määra mõni muu nimi.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profiili loomine nurjus
+create-profile-creation-failed-message = Profiili polnud võimalik luua. Võimalik, et valitud kausta ei lubata kirjutada.
