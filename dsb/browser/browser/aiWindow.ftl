@@ -790,6 +790,11 @@ smartwindow-tasks-history-no-match = Žeden wótpowědnik
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Njedajo se kontrolěrowaś
 
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-canceled = Sćo zastajił toś tu kontrolu, nježli až jo se skóńcyła, togodla njejo se nic pśirownało.
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
@@ -802,6 +807,7 @@ smartbar-command-tasks-header = Nadawki
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
 smartbar-command-watch-keywords = wobglědowaś
+smartbar-command-watch-description = Dajśo se informěrowaś, gaž se boki změnjaju
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Wěcej nadawkowych typow skóro pśiźo
