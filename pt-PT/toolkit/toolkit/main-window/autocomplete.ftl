@@ -29,6 +29,8 @@ autocomplete-insecure-login-warning = Esta ligação não é segura. Credenciais
 
 # Fills a newly generated password into the password field.
 autocomplete-use-generated-password = Utilizar uma palavra-passe gerada com segurança
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Deste site
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
