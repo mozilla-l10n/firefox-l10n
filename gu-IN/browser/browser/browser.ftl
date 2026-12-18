@@ -469,10 +469,20 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = તમારાં બુમાર્કને બતાવો ({ $shortcut })
 dynamic-shortcut-tooltip-reload = હાલનાં પૃષ્ઠનો ({ $shortcut }) ફરીથી લોડ કરો
 dynamic-shortcut-tooltip-stop = આ પૃષ્ઠ લોડ કરવાનું રોકો ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = ચાલતા ડાઉનલોડ ({ $shortcut }) ની પ્રગતિને દર્શાવો
+dynamic-shortcut-tooltip-new-window = નવી વિન્ડોને ખોલો ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = નવી ટૅબને ખોલો ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = નાનુ મોટુ કરવાનાં સ્તર ({ $shortcut }) ને પુન:સુયોજિત કરો
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = નાનુ મોટુ કરવાનાં સ્તર ({ $shortcut }) ને પુન:સુયોજિત કરો
+dynamic-shortcut-tooltip-zoom-in = મોટુ કરો ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = નાનુ કરો ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = રીડર દૃશ્ય ટૉગલ કરો({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
