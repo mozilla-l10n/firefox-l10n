@@ -1358,6 +1358,9 @@ dynamic-shortcut-tooltip-fullscreen = 全屏显示此窗口 ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = 打开新窗口 ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = 打开新标签页 ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    打开新标签页 ({ $shortcut })
+    长按可新建身份标签页
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = 重置缩放级别 ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
@@ -1369,6 +1372,7 @@ dynamic-shortcut-tooltip-reader-mode = 切换阅读器视图 ({ $shortcut })
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = 选择新建标签页时所用身份
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
