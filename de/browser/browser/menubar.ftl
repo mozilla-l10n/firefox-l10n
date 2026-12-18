@@ -148,6 +148,8 @@ menu-edit-find-submenu =
     .label = Suchen
 menu-edit-find-next =
     .label = Weitersuchen
+menu-edit-find-previous =
+    .label = Vorheriges suchen
 menu-edit-use-selection-for-find =
     .label = Auswahl als Suchbegriff verwenden
 
