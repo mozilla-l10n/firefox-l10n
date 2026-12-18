@@ -525,4 +525,99 @@ smartwindow-tasks-button =
 # Title of the panel opened by the toolbar button above
 smartwindow-tasks-panel-title = Tasgau
 # Label above tasks that newly met their condition since the panel was last opened
-smartwindow-tasks-panel-new-matches = Cydweddiadau newydd
+smartwindow-tasks-panel-new-matches = Cyfatebiadau newydd
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Diweddar
+smartwindow-tasks-panel-empty-title = Treuliwch lai o amser yn gwirio
+smartwindow-tasks-panel-empty-description = Disgrifiwch newid i wylio amdano ar dudalennau o'ch dewis. Bydd { -smart-window-brand-name } yn eich hysbysu pan fydd yn dod o hyd iddo.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Gwyliwch y dudalen hon
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Cyfatebiad
+smartwindow-tasks-panel-result-no-match = Dim cyfatebiad
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Methu gwirio
+smartwindow-tasks-panel-create = Creu Tasg
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Creu Tasg
+    .title = Rydych chi wedi cyrraedd terfyn y tasgau gweithredol. Oedwch neu dilëwch un i ychwanegu un arall.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Creu tasg
+smartwindow-tasks-panel-manage = Rheoli Tasgau
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Cyfatebiaeth wedi'i ganfod
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalen rydych chi'n ei gwylio.
+        [zero] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalennau rydych chi'n eu gwylio.
+        [one] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalennau rydych chi'n eu gwylio.
+        [two] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalennau rydych chi'n eu gwylio.
+        [few] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalennau rydych chi'n eu gwylio.
+        [many] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalennau rydych chi'n eu gwylio.
+       *[other] Mae { -smart-window-brand-name } wedi dod o hyd i gyfatebiaeth ar dudalennau rydych chi'n eu gwylio.
+    }
+smartwindow-tasks-notification-snooze = Cysgu
+smartwindow-tasks-notification-dismiss = Cau
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Nawr yn gwylio { $site }. Byddwch yn derbyn hysbysiad fel hwn pan fydd cyfatebiaeth.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Nawr yn gwylio { $site } a { $extraCount } dudalen arall. Byddwch yn cael hysbysiad fel hwn pan fydd cyfatebiaeth.
+        [zero] Nawr yn gwylio { $site } a { $extraCount } tudalennau eraill. Byddwch yn cael hysbysiad fel hwn pan fydd cyfatebiaeth.
+        [two] Nawr yn gwylio { $site } a { $extraCount } tudalen arall. Byddwch yn cael hysbysiad fel hwn pan fydd cyfatebiaeth.
+        [few] Nawr yn gwylio { $site } a { $extraCount } tudalen arall. Byddwch yn cael hysbysiad fel hwn pan fydd cyfatebiaeth.
+        [many] Nawr yn gwylio { $site } a { $extraCount } tudalen arall. Byddwch yn cael hysbysiad fel hwn pan fydd cyfatebiaeth.
+       *[other] Nawr yn gwylio { $site } a { $extraCount } tudalen arall. Byddwch yn cael hysbysiad fel hwn pan fydd cyfatebiaeth.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Cafodd y dasg hon ei oedi'n awtomatig ar ôl { $days } diwrnod heb gyfatebiaeth. Gallwch ei ailddechrau unrhyw bryd.
+        [zero] Cafodd y dasg hon ei oedi'n awtomatig ar ôl { $days } diwrnodau heb gyfatebiaeth. Gallwch ei ailddechrau unrhyw bryd.
+        [two] Cafodd y dasg hon ei oedi'n awtomatig ar ôl { $days } ddiwrnod heb gyfatebiaeth. Gallwch ei ailddechrau unrhyw bryd.
+        [few] Cafodd y dasg hon ei oedi'n awtomatig ar ôl { $days } diwrnod heb gyfatebiaeth. Gallwch ei ailddechrau unrhyw bryd.
+        [many] Cafodd y dasg hon ei oedi'n awtomatig ar ôl { $days } niwrnod heb gyfatebiaeth. Gallwch ei ailddechrau unrhyw bryd.
+       *[other] Cafodd y dasg hon ei oedi'n awtomatig ar ôl { $days } diwrnod heb gyfatebiaeth. Gallwch ei ailddechrau unrhyw bryd.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Cafodd y dasg hon ei hoedi'n awtomatig ar ôl { $days } diwrnod. Gallwch ei hailddechrau unrhyw bryd.
+        [zero] Cafodd y dasg hon ei hoedi'n awtomatig ar ôl { $days } diwrnod. Gallwch ei hailddechrau unrhyw bryd.
+        [two] Cafodd y dasg hon ei hoedi'n awtomatig ar ôl { $days } ddiwrnod. Gallwch ei hailddechrau unrhyw bryd.
+        [few] Cafodd y dasg hon ei hoedi'n awtomatig ar ôl { $days } diwrnod. Gallwch ei hailddechrau unrhyw bryd.
+        [many] Cafodd y dasg hon ei hoedi'n awtomatig ar ôl { $days } niwrnod. Gallwch ei hailddechrau unrhyw bryd.
+       *[other] Cafodd y dasg hon ei hoedi'n awtomatig ar ôl { $days } diwrnod. Gallwch ei hailddechrau unrhyw bryd.
+    }
+smartwindow-tasks-notification-resume = Ailgychwyn
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Doedd dim modd i'r dasg hon redeg. Gwiriwch, os gwelwch yn dda.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Enw tasg

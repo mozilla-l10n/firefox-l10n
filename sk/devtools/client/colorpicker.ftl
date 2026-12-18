@@ -18,7 +18,7 @@ colorpicker-tooltip-color-name-title = Najbližšia k: { $colorName }
 # A title text for the hue slider in the color picker tooltip.
 colorpicker-tooltip-hue-slider-title = Odtieň
 # A title text for the alpha slider in the color picker tooltip.
-colorpicker-tooltip-alpha-slider-title = Priehľadnosť
+colorpicker-tooltip-alpha-slider-title = Nepriehľadnosť
 
 ## Color contrast section of the color picker tooltip, displaying the contrast
 ## ratio of the text color against its background.

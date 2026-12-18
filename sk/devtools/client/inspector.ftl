@@ -17,7 +17,7 @@ colorpicker-tooltip-color-name-title = Najbližšia k: { $colorName }
 # A title text for the hue slider in the color picker tooltip.
 colorpicker-tooltip-hue-slider-title = Odtieň
 # A title text for the alpha slider in the color picker tooltip.
-colorpicker-tooltip-alpha-slider-title = Priehľadnosť
+colorpicker-tooltip-alpha-slider-title = Nepriehľadnosť
 # A text for the toggle for the element-specific pseudo-classes panel.
 inspector-element-specific-pseudo-classes-heading = Pseudotriedy špecifické pre prvok
 # A title text for the button in the Inspector toolbar that opens the menu
@@ -60,7 +60,7 @@ inspector-emulation-panel-reduced-motion-reduce = Redukovať
     .aria-label = Povoliť emuláciu redukovaného pohybu
 # A label text for the no preference for reduced motion emulation radio button option.
 inspector-emulation-panel-reduced-motion-no-preference = Žiadna preferencia
-    .aria-label = Nepovoliť žiadnu preferenciu pre emuláciu redukovaného pohybu
+    .aria-label = Povoliť emuláciu možnosti „žiadna preferencia“ pre redukovaný pohyb
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Žiadna emulácia
     .aria-label = Zakázať emuláciu redukovaného pohybu

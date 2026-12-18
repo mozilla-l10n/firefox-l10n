@@ -8,7 +8,7 @@
 # Key shortcut used to focus the filter box on top of the data view
 storage-filter-key = CmdOrCtrl+F
 # Hint shown when the selected storage host does not contain any data
-storage-table-empty-text = Pre aktuálnu stránku nie sú dostupné žiadne údaje
+storage-table-empty-text = Pre vybraný server nie sú dostupné žiadne údaje
 # Hint shown when the cookies storage type is selected. Clicking the link will open
 # https://source.firefox.dev/docs/devtools-user/storage_inspector/cookies/
 storage-table-type-cookies-hint = Súbory cookie môžete zobraziť a upraviť zvolením servera. <a data-l10n-name="learn-more-link">Ďalšie informácie</a>

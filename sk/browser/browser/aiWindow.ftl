@@ -586,6 +586,9 @@ smartwindow-tasks-pause-button = Pozastaviť
 smartwindow-tasks-resume-button = Pokračovať
 smartwindow-tasks-check-now-button =
     .label = Skontrolovať teraz
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Vytváram…
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Znova
@@ -601,3 +604,19 @@ smartwindow-tasks-form-required-note = * Povinné pole
 
 smartwindow-tasks-page-title = Úlohy
 smartwindow-tasks-page-create-button = Vytvoriť úlohu
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } z { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Úlohy
