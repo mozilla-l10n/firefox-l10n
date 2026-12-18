@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = 呈现 <html> 元素时，<html> 元素的 CSS 属性“writing-mode”，“direction”和“text-orientation”所用的值取自 <body> 元素的计算值，而不是 <html> 元素本身的值。请考虑在 :root CSS 伪类上设置这些属性。更多信息请参阅“主要书写模式（The Principal Writing Mode）”：{ $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = 由于过多连续的调整（{ $adjustments }）而总距离太小（平均 { $average } px，总计 { $total } px），已禁用滚动容器中的滚动锚定。
+layout-forced-layout-start = 已在页面完全加载前强制排版。若样式表尚未加载，则可能会导致无样式内容闪烁。
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
