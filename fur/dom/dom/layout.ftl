@@ -60,6 +60,9 @@ layout-compositor-animation-warning-has-current-color = Impussibil eseguî sul p
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declarazion lassade di bande.
+css-declaration-skipped = Saltât ae declarazion sucessive.
+css-unknown-property = Proprietât no cognossude '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
