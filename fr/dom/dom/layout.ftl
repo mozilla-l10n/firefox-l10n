@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = L’attribut « coords » de la balise <area shape="rect"> n’est pas au format « gauche,haut,droite,bas ».
+layout-image-map-circle-wrong-number-of-coords = L’attribut « coords » de la balise <area shape="circle"> n’est pas au format « centre-x,centre-y,rayon ».
+layout-image-map-circle-negative-radius = L’attribut « coords » de la balise <area shape="circle"> a un rayon négatif.
+layout-image-map-poly-wrong-number-of-coords = L’attribut « coords » de la balise <area shape="poly"> n’est pas au format « x1,y1,x2,y2 … ».
+layout-image-map-poly-odd-number-of-coords = L’attribut « coords » de la balise <area shape="poly"> ne contient pas la dernière coordonnée « y » (le format correct est « x1,y1,x2,y2 … »).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Ce site semble utiliser un effet de positionnement lié au défilement. Cet effet pourrait ne pas fonctionner correctement avec le défilement asynchrone. Consultez { $url } pour obtenir davantage de détails ou discuter des outils et des fonctionnalités liés.
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
