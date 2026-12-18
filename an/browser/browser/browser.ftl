@@ -579,6 +579,11 @@ dynamic-shortcut-tooltip-new-tab-container =
     Preta y mantiene pa ubrir una nueva pestanya contenedera
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Reiniciar lo nivel de zoom ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reiniciar lo nivel de zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Agrandir ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Achiquir ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Cambiar la vista de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
