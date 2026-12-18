@@ -1388,6 +1388,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = הצגת הסימניות שלך ({ $shortcut })
 dynamic-shortcut-tooltip-reload = טעינה מחדש של דף נוכחי ({ $shortcut })
 dynamic-shortcut-tooltip-stop = הפסקת טעינת דף נוכחי ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = הצגת ההתקדמות של ההורדות הפעילות ({ $shortcut })
@@ -1400,6 +1401,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = איפוס הגדרות מרחק מ
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = איפוס הגדרות מרחק מתצוגה ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = התקרבות ‎({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = התרחקות ‎({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = הפעלה/כיבוי של תצוגת קריאה ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
