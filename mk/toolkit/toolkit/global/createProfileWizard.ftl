@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Користи ја основната папка
     .accesskey = о
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Изберете папка за профилот
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Кликнете на „Крај“ за да го креирате овој нов профил.
+       *[other] Кликнете на „Крај“ за да го креирате овој нов профил.
+    }
+create-profile-name-empty = Не е дозволено празно име на профил.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Знакот „{ $character }“ не е дозволен во имиња на профили. Изберете друго име.
+create-profile-name-exists = Веќе постои профил со ова име. Изберете друго име.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Креирањето на профилот не успеа
+create-profile-creation-failed-message = Профилот не може да се создаде. Најверојатно не може да се запишува во избраната папка.

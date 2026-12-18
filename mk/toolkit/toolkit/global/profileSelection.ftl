@@ -30,3 +30,47 @@ profile-manager-use-selected =
     .accesskey = с
 profile-has-selectable-profiles-title = Не може да се избрише профил што е поврзан со други профили
 profile-has-selectable-profiles-message = За да го избришете овој профил, отворете го и изберете „Управувај со профили“ од делот за профили во менито { -brand-short-name }. Откако ќе ги избришете сите дополнителни профили што сте ги креирале овде, можете да се вратите на about:profiles и да го избришете овој профил.
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Профил: '{ $name }' - Патека: '{ $path }'
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Избор на профил
+profile-selection-no-profile-selected-message = Изберете профил за да го стартувате { -brand-short-name }, или креирајте нов профил.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Преименување на профил
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Преименувај го профилот „{ $name }“ во:
+profile-selection-invalid-name-title = Погрешно име на профил
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Името на профилот „{ $name }“ не е дозволено.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Бришење на профил
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Бришењето на профил ќе го отстрани профилот од списокот со достапни профили и е неповратна акција.
+    Можете да изберете и да ги избришите датотеките со податоци за профилот, вклучувајќи ги вашите поставки, сертификати и други податоци поврзани со корисникот. Оваа опција ќе ја избрише папката „{ $path }“ и е неповратна акција.
+    Дали сакате да ги избришете датотеките со податоци за профилот?
+profile-selection-delete-files-button = Избриши ги датотеките
+profile-selection-dont-delete-files-button = Не ги бриши датотеките
+profile-selection-deletion-failed-title = Бришењето не успеа
+profile-selection-deletion-failed-message = Профилот не може да се избрише, бидејќи можеби е во употреба.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = Промените не се зачувани
+profile-selection-flush-failed-message = Неочекувана грешка спречи снимање на Вашите промени.
+profile-selection-flush-failed-restart-button = Рестарирај го { -brand-short-name }
+profile-selection-flush-failed-exit-button = Излези
