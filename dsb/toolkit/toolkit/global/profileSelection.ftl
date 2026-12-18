@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = u
 profile-has-selectable-profiles-title = Profil, kótaryž jo z drugimi profilami zwězany, njedajo se lašowaś
 profile-has-selectable-profiles-message = Aby toś ten profil lašował, wócyńśo jen a wubjeŕśo „Profile zastojaś“ z wótrězka profilow menija { -brand-short-name }. Za tym až sćo pśidatne profile wulašował, kótarež sćo how załožył, móžośo se k about:profiles wrośiś a toś ten profil wulašowaś.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } znowego startowaś
+profile-selection-flush-failed-exit-button = Skóńcyś
