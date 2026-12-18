@@ -1383,6 +1383,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Visa dina bokmärken ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Ladda om aktuell sida ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Sluta ladda denna sida ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Visa förloppet för pågående filhämtningar ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Visa fönstret i helskärm ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Öppna ett nytt fönster ({ $shortcut })
@@ -1391,6 +1393,8 @@ dynamic-shortcut-tooltip-new-tab = Öppna en ny flik ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Öppna en ny flik ({ $shortcut })
     Tryck och håll kvar för att öppna en ny innehållsflik
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Återställ zoomnivå ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Återställ zoomnivå ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zooma in ({ $shortcut })
