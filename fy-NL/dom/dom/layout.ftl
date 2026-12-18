@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Animaasje kin net op de compositor útfierd wurde, omdat it frame net as aktyf markearre waard foar ‘opacity’-animaasje
 layout-compositor-animation-warning-has-rendering-observer = Animaasje kin net op de compositor útfierd wurde, omdat it elemint rendering observers hat (-moz-element of SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Animaasjes fan it type ‘background-color’ kinne net op de compositor útfierd wurde mei it keyframe ‘current-color’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animaasjes fan in mooglik anker en de boppelizzende eleminten derfan kinne net troch de compositor útfierd wurde
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
