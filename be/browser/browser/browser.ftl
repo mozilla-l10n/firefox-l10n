@@ -1393,7 +1393,11 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Абнавіць дзейную старонку ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Спыніць загрузку старонкі ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Паказаць акно на увесь экран ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Аднавіць маштаб ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
