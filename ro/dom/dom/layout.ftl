@@ -61,18 +61,64 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animațiile un
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declarație abandonată.
+css-declaration-skipped = Salt la declarația următoare.
+css-declaration-expected = Se aștepta declarație, dar s-a găsit „{ $snippet }”.
+css-unknown-property = Proprietate necunoscută „{ $snippet }”.
+css-value-parsing-error = Eroare la analizarea valorii pentru „{ $snippet }”.
+css-important-declaration-error = Proprietatea nu poate fi declarată ca !importantă în acest context.
+css-unknown-at-rule = at-rule necunoscut sau eroare la analiza at-rule „{ $snippet }”.
+css-namespace-unexpected-token = Cod neașteptat în @namespace: „{ $snippet }”.
+css-keyframes-bad-name = Identificator așteptat pentru numele regulii @keyframes.
+css-import-rule-disallowed = Regulile @import nu sunt încă valabile în foile de stil construite.
+css-unknown-font-face-descriptor = Descriere necunoscută „{ $snippet }” în regula @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Descriptorul sintaxei @property lipsește.
+css-property-syntax-empty = Descriptorul sintaxei @property este gol.
+css-property-syntax-expected-pipe = Descriptorul sintaxei @property „{ $snippet }” are componente fără un caracter pipe „|” între ele.
+css-property-syntax-invalid-name-start = Descriptorul sintaxei @property „{ $snippet }” are un nume de componentă care începe cu un caracter nevalid.
+css-property-syntax-invalid-name = Descriptorul sintaxei @property „{ $snippet }” are un nume de componentă care începe cu un caracter nevalid.
+css-property-syntax-unclosed-data-type-name = Descriptorul sintaxei @property „{ $snippet }” are o denumire de tip de date neînchisă.
+css-property-syntax-unexpected-eof = Descriptorul sintaxei @property „{ $snippet }” este incomplet.
+css-property-syntax-unknown-data-type-name = Descriptorul sintaxei @property „{ $snippet }” are o denumire de tip de date necunoscută.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Descriptorul @property inherits lipsește.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Descriptorul @property inherits „{ $snippet }” nu se potrivește cu sintaxa specificată.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Set de reguli ignorat datorită unui selector nepotrivit.
+css-selector-expected = Se aștepta un selector.
+css-selector-dangling-combinator = Combinator în plus.
+css-class-selector-not-identifier = Se aștepta un identificator pentru selectorul de clasă, dar s-a găsit „{ $snippet }”.
+css-type-selector-not-type = Se aștepta nume de element sau „*”, dar s-a găsit „{ $snippet }”.
+css-unknown-namespace-prefix = Prefix de spațiu de nume necunoscut „{ $snippet }”.
+css-attribute-name-expected = Se aștepta un identificator pentru numele atributului, dar s-a găsit „{ $snippet }”.
+css-attribute-name-or-namespace-expected = Se aștepta un nume de atribut sau un spațiu de nume, dar s-a găsit „{ $snippet }”.
+css-attribute-selector-no-bar = Se aștepta „|” dar s-a găsit „{ $snippet }”.
+css-attribute-selector-unexpected-token = Cod neașteptat în selectorul de atribut: „{ $snippet }”.
+css-attribute-selector-bad-value = Se aștepta un identificator sau un text pentru valoare în selectorul de atribut, dar s-a găsit „{ $snippet }”.
+css-pseudo-selector-bad-name = Se aștepta un identificator pentru pseudo-clasă sau pseudo-element, dar s-a găsit „{ $snippet }”.
+css-pseudo-selector-end-or-user-action = Se aștepta sfârșitul unui selector sau pseudo-clasă după pseudo-element dar s-a găsit „{ $snippet }”.
+css-pseudo-selector-unknown = Pseudo-clasă sau pseudo element necunoscut „{ $snippet }”.
+css-pseudo-class-argument-not-identifier = Se aștepta un identificator pentru parametrul pseudo-clasei, dar s-a găsit „{ $snippet }”.
+css-never-matching-host-selector = Selectorul :host din „{ $snippet }” nu este fără caracteristici și nu se va potrivi niciodată. Poate că ai vrut să folosești: host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operator neașteptat în lista de medii.
+css-media-query-unexpected-token = Cod neașteptat „{ $snippet }” în lista media.
+css-media-query-expected-feature-name = Se aștepta un nume de caracteristică media, dar s-a găsit „{ $snippet }”.
+css-media-query-min-max-without-value = Caracteristicile media cu min- și max- trebuie să aibă o valoare.
+css-media-query-invalid-feature-value = S-a găsit o valoare nevalidă pentru funcționalitatea multimedia.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius este prea mare pentru stilul „dashed” (limita este 100000px). Se redă ca solid.
+css-border-radius-too-large-dotted = Border radius este prea mare pentru stilul „dotted” (limita este 100000px). Se redă ca solid.
