@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Sambungan ini tidak aman. Info masuk yang 
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Gunakan Sandi yang Dihasilkan dengan Aman
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } akan menyimpan sandi ini untuk situs web ini.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Dari situs ini
 # Footer of the popup, opens the saved passwords.
