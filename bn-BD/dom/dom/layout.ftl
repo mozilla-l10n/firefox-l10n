@@ -37,6 +37,13 @@ layout-compositor-animation-warning-has-rendering-observer = কম্পোজ�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ডেক্লারেশন গ্রহণ করা হয়নি।
+css-declaration-skipped = পরবর্তী ডেক্লারেশনে এগিয়ে যাওয়া হয়েছে।
+css-unknown-property = অজানা বৈশিষ্ট্য '{ $snippet }'।
+css-value-parsing-error = '{ $snippet }' এর জন্য পার্সিং মানে ত্রুটি দেখা দিয়েছে।
+css-unknown-at-rule = অজ্ঞাত at-rule অথবা at-rule '{ $snippet }' পার্স করতে ত্রুটি।
+css-namespace-unexpected-token = @namespace এর মধ্যে অপ্রত্যাশিত টোকেন: '{ $snippet }'।
+css-keyframes-bad-name = @keyframes নিয়মের নামে প্রত্যাশিত শনাক্তকারী।
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -45,6 +52,21 @@ layout-compositor-animation-warning-has-rendering-observer = কম্পোজ�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = সঠিক নির্বাচক উপস্থিত না থাকায় Ruleset অগ্রাহ্য করা হয়েছে।
+css-selector-expected = নির্বাচক প্রত্যাশিত।
+css-selector-dangling-combinator = বর্ধিত সংযোজনকারী।
+css-class-selector-not-identifier = ক্লাস নির্বাচকের প্রত্যাশিত আইডিন্টিফায়ারের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-type-selector-not-type = এলিমেন্টের নাম অথবা '*' এর পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-unknown-namespace-prefix = অজানা namespace প্রিফিক্স '{ $snippet }'।
+css-attribute-name-expected = বৈশিষ্ট্যের নামের প্রত্যাশিত আইডেন্টিফায়ারের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-attribute-name-or-namespace-expected = প্রত্যাশিত বৈশিষ্ট্যের নাম অথবা namespace এর পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-attribute-selector-no-bar = প্রত্যাশিত '|' এর পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-attribute-selector-unexpected-token = বৈশিষ্ট্য নির্বাচকের মধ্যে অপ্রত্যাশিত টোকেন: '{ $snippet }'।
+css-attribute-selector-bad-value = বৈশিষ্ট্য নির্বাচকের প্রত্যাশিত মান হিসাবে আইডেন্টিফায়ার অথবা স্ট্রিং এর পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-pseudo-selector-bad-name = pseudo-class অথবা pseudo-element এর প্রত্যাশিত আইডেন্টিফায়ারের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-pseudo-selector-end-or-user-action = pseudo-element এর শেষে pseudo-class নামে নির্বাচকের শেষ বা ব্যবহারকারীর পদক্ষেপ প্রত্যাশিত কিন্তু '{ $snippet }' পাওয়া গেছে।
+css-pseudo-selector-unknown = অজানা pseudo-class অথবা pseudo-element '{ $snippet }'।
+css-pseudo-class-argument-not-identifier = pseudo-class প্যারামিটারের জন্য আইডেন্টিফায়ার প্রত্যাশিত হলেও '{ $snippet }' পাওয়া গিয়েছে।
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
