@@ -29,6 +29,8 @@ autocomplete-insecure-login-warning = Sambungan ini tidak aman. Info masuk yang 
 
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Dari situs ini
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Kelola Kata Sandi
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
