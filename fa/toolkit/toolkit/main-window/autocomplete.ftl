@@ -21,6 +21,8 @@ autocomplete-insecure-login-warning = این اتصال امن نیست. اطل�
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = از یک گذرواژهٔ ایمن استفاده کنید
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = از این وب‌سایت
 # Footer of the popup, opens the saved passwords.
