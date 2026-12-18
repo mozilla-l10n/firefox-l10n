@@ -1347,6 +1347,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Restablecer el nivel de zoom ({ $sh
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Restablecer el nivel de zoom ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Ampliar ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Reducir ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Cambiar vista de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
