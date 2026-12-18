@@ -843,6 +843,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = වත්මන් පිටුව යළි පූරණය ({ $shortcut })
+dynamic-shortcut-tooltip-stop = මෙම පිටුව පූරණය නවත්වන්න ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = පවතින බාගැනීම්වල ප්‍රගතිය පෙන්වන්න ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = නව කවුළුවක් අරින්න ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
@@ -850,6 +852,9 @@ dynamic-shortcut-tooltip-new-tab = නව පටිත්තක් අරින�
 dynamic-shortcut-tooltip-new-tab-container =
     නව පටිත්තක් අරින්න ({ $shortcut })
     නව පටිති අඩංගුවක් විවෘත කිරීමට ඔබාගෙන සිටින්න
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = විශාලනය යළි සකසන්න ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = කියවන දැක්ම ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
