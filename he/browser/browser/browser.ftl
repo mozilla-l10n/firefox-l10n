@@ -1389,6 +1389,7 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-downloads = הצגת ההתקדמות של ההורדות הפעילות ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = הצגת החלון במסך מלא ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = פתיחת חלון חדש ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = פתיחת לשונית חדשה ({ $shortcut })
