@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Atribut "coords" pada tag <area shape="rect"> tidak dalam format "kiri,atas,kanan,bawah".
+layout-image-map-circle-wrong-number-of-coords = Atribut "coords" pada tag <area shape="circle"> tidak dalam format "pusat-x,pusat-y,jari-jari".
+layout-image-map-circle-negative-radius = Atribut "coords" pada tag <area shape="circle"> mengandung nilai jari-jari yang negatif.
+layout-image-map-poly-wrong-number-of-coords = Atribut "coords" pada tag <area shape="poly"> tidak dalam format "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Atribut "coords" pada tag <area shape="poly"> kehilangan nilai koordinat "y" terakhir (format yang benar adalah "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Tampaknya situs ini menggunakan efek posisi yang terkait penggulungan. Ini mungkin tidak bekerja dengan baik dengan panning asinkron; lihat { $url } untuk rincian lebih lanjut dan mari berdiskusi tentang alat dan fitur terkait!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
