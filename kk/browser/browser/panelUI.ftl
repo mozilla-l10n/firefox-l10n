@@ -7,19 +7,19 @@
 
 # The overflow menu is the menu that appears if you click the chevron (>> button) in the location bar.
 customize-menu-unpin-from-overflowmenu =
-    .label = Қайта аймалау мәзіріне бекітуді алып тастау
+    .label = Қосымша саймандар мәзірінен алып тастау
     .accesskey = а
 customize-menu-add-to-toolbar =
-    .label = Құралдар панеліне қосу
+    .label = Саймандар панеліне қосу
     .accesskey = о
 customize-menu-add-to-overflowmenu =
-    .label = Қайта аймалау мәзіріне қосу
+    .label = Қосымша саймандар мәзіріне қосу
     .accesskey = м
 
 ## Forget Button
 
 # The forget button can be added to the toolbar or overflow menu via the customization menu.
-panic-button-thankyou-msg1 = Жуырдағы тарих өшірілді.
-panic-button-thankyou-msg2 = Қауіпсіз шолу!
+panic-button-thankyou-msg1 = Соңғы шолу тарихы өшірілді.
+panic-button-thankyou-msg2 = Қауіпсіз шолыңыз!
 panic-button-thankyou-button =
-    .label = Рахмет!
+    .label = Рақмет!

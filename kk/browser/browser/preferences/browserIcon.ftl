@@ -10,7 +10,7 @@
 # subpage. The browser icon is the icon shown on the desktop, taskbar, and
 # Start Menu.
 appearance-browser-icon-entry-group =
-    .description = Тапсырмалар панелі, жұмыс үстелі және іске қосылу мәзірі үшін пайдаланушылық таңбашаны таңдаңыз.
+    .description = Тапсырмалар панеліне, жұмыс үстеліне және «Бастау» мәзіріне өзіңізге ұнайтын таңбашаны таңдаңыз.
     .label = Браузер таңбашасы
 appearance-browser-icon-button =
     .label = Браузер таңбашасын өзгерту
@@ -20,7 +20,7 @@ appearance-browser-icon-button =
 ## people choose which icon appears on the taskbar, desktop, and Start Menu.
 
 appearance-browser-icon-subpage-title =
-    .heading = Көбірек таңбашалар
+    .heading = Басқа таңбашалар
 
 ## Icons are organized into two groups: "Standard" and "Bonus". The icons in
 ## the "Bonus" group only become available when the user has set the browser
@@ -31,19 +31,19 @@ appearance-browser-icon-basic-group =
 # “Bonus” rather than “Special” as these are additional icons unlocked by an
 # action.
 appearance-browser-icon-bonus-group2 =
-    .label = Бонус
+    .label = Қосымша
 
 ##
 
 # “Bonus” means “additional” in this context
 appearance-browser-icon-requirement =
-    .message = { -brand-short-name } жекелендіру үшін бонустық түлкі таңбашаларын толтырып, құлпын ашыңыз.
+    .message = { -brand-short-name } браузерінің көрінісін бейімдеу үшін төмендегі қадамдарды орындап, қосымша түлкі таңбашаларын ашыңыз.
 # Shown in place of appearance-browser-icon-requirement once the bonus icons are
 # unlocked (the browser is both the default and pinned to the taskbar).
 appearance-browser-icon-unlocked =
-    .message = Сіз барлық бонустық таңбашалардың құлпын аштыңыз!
+    .message = Қосымша таңбашалардың бәрі ашылды!
 appearance-browser-icon-set-default-button =
-    .label = Әдепкі күйге орнату
+    .label = Негізгі браузер ету
 appearance-browser-icon-pin-button =
     .label = Тапсырмалар панеліне бекіту
 
@@ -58,7 +58,7 @@ appearance-browser-icon-retro2017 =
 appearance-browser-icon-pride =
     .label = Мақтаныш
 appearance-browser-icon-minimal =
-    .label = Минималды
+    .label = Ықшам
 # Kit is the name of the new Firefox mascot, it shouldn't be translated.
 appearance-browser-icon-kit =
     .label = Kit

@@ -20,7 +20,7 @@ autofill-manage-edit-button = Түзету…
 ## see also https://developers.google.com/maps/documentation/javascript/geocoding
 
 address-capture-save-doorhanger-header = Адресті сақтау керек пе?
-address-capture-save-doorhanger-description = Формаларды жылдам толтыру үшін, ақпаратты { -brand-short-name } ішіне сақтау.
+address-capture-save-doorhanger-description = Формаларды жылдам толтыру үшін деректерді { -brand-short-name } браузерінде сақтаңыз.
 address-capture-update-doorhanger-header = Адресті жаңарту керек пе?
 address-capture-edit-doorhanger-header = Адресті түзету
 address-capture-save-button =
@@ -31,7 +31,7 @@ address-capture-not-now-button =
     .accessKey = м
 address-capture-never-save-addresses-button =
     .label = Адрестерді ешқашан сақтамау
-    .accessKey = м
+    .accessKey = а
 address-capture-cancel-button =
     .label = Бас тарту
     .accessKey = т
@@ -50,23 +50,23 @@ address-capture-edit-address-link = Адресті түзету
 autofill-add-address-title = Адресті қосу
 # The dialog title for editing addresses in browser preferences.
 autofill-edit-address-title = Адресті түзету
-autofill-address-name = Аты
+autofill-address-name = Аты-жөні
 autofill-address-organization = Ұйым
 autofill-address-street-address = Көше адресі
-autofill-address-street = Адрес
+autofill-address-street = Көше адресі
 # Used in Iran (IR), Mexico (MX) as sublocality (civil entity below a locality, e.g. within a city).
-autofill-address-neighborhood = Маңай
+autofill-address-neighborhood = Шағынаудан
 # Used in Malaysia (MY) as sublocality (civil entity below a locality, e.g. within a city).
-autofill-address-village-township = Ауыл
+autofill-address-village-township = Ауыл немесе кент
 autofill-address-island = Арал
 # Used in Ireland (IE) as sublocality (civil entity below a locality, e.g. within a city).
-autofill-address-townland = Қала
+autofill-address-townland = Жергілікті аумақ
 autofill-address-city = Қала
 # Used in Hong Kong (HK), Sudan (SD), Syria (SY), Türkiye (TR) as as secondary address information (2 levels below the country level).
 # Used in Korea as sublocality (civil entity below a locality, e.g. within a city).
 autofill-address-district = Аудан
 # Used in United Kingdom (GB), Norway (NO), Sweden (SE) as as secondary address information (2 levels below the country level).
-autofill-address-post-town = Пошта қаласы
+autofill-address-post-town = Пошталық елді мекен
 # Used in Australia (AU) as as secondary address information (below the country level).
 # Used for international addresses as sublocality (civil entity below a locality, e.g. within a city).
 autofill-address-suburb = Қала маңы
@@ -88,7 +88,7 @@ autofill-address-emirate = Әмірлік
 # Used in Russia (RU), Ukraine (UA) as primary address information (1 level below the country level).
 autofill-address-oblast = Облыс
 # Postal code field used in India (IN).
-autofill-address-pin = Pin
+autofill-address-pin = Пошта индексі (PIN)
 autofill-address-postal-code = Пошта индексі
 # Postal code field.
 autofill-address-zip = Пошта индексі
@@ -99,13 +99,13 @@ autofill-address-eircode = Eircode
 
 autofill-address-country = Ел немесе аймақ
 autofill-address-country-only = Ел
-autofill-address-tel = Телефон
-autofill-address-email = Эл. пошта
+autofill-address-tel = Телефон нөмірі
+autofill-address-email = Электрондық пошта
 autofill-cancel-button = Бас тарту
 autofill-save-button = Сақтау
-autofill-country-warning-message-2 = Формаларды автотолтыру ағымдағы уақытта тек кейбір елдер үшін қолжетімді
-autofill-country-warning-message = Формаларды автотолтыру ағымдағы уақытта тек кейбір елдер үшін қолжетімді.
-autofill-message-tooltip = Автоматты толтыру туралы хабарламаны қарау
+autofill-country-warning-message-2 = Формаларды автотолтыру қазір кейбір елдерде ғана қолжетімді
+autofill-country-warning-message = Формаларды автотолтыру қазір кейбір елдерде ғана қолжетімді.
+autofill-message-tooltip = Автотолтыру туралы хабарды қарау
 # The dialog title for creating credit cards in browser preferences.
 autofill-add-card-title = Картаны қосу
 # The dialog title for editing credit cards in browser preferences.
@@ -115,44 +115,44 @@ autofill-card-number-2 =
 autofill-card-number = Карта нөмірі
 autofill-card-invalid-number = Жарамды карта нөмірін енгізіңіз
 autofill-card-name-on-card-2 =
-    .label = Картадағы аты
+    .label = Картадағы аты-жөні
 autofill-card-expires-month-2 =
-    .label = Мерзімі бітетін ай
+    .label = Мерзімі аяқталатын ай
 autofill-card-expires-year-2 =
-    .label = Мерзімі бітетін жыл
+    .label = Мерзімі аяқталатын жыл
 autofill-card-billing-address-2 =
-    .label = Шотты шығару адресі
+    .label = Төлем адресі
 # Variables:
 #   $securityCode (String): The name of the card's security code, which depends
 #     on the card network (for example "CVV", or "Security code" when the
 #     network isn't known yet)
 autofill-card-security-code-optional-2 =
     .label = { $securityCode } (міндетті емес)
-autofill-card-name-on-card = Картадағы аты
-autofill-card-expires-month = Мерз. аяқт. айы
-autofill-card-expires-year = Мерз. аяқт. жылы
-autofill-card-billing-address = Шотты шығару адресі
-autofill-card-network = Карточка түрі
+autofill-card-name-on-card = Картадағы аты-жөні
+autofill-card-expires-month = Мерзімі аяқталатын ай
+autofill-card-expires-year = Мерзімі аяқталатын жыл
+autofill-card-billing-address = Төлем адресі
+autofill-card-network = Карта түрі
 # This string is never actually displayed, but is used to make it easier to
 # find the payment methods section of about:settings via the search input. It's
 # simply a comma separated list of additional search keywords for the payment
 # methods section. Localizers should choose terms that make sense for payment
 # methods in their region.
-autofill-card-search-term-credit-cards = несие карталары, несие, карталар, дебеттік карталар, дебеттік, әмиян, төлем
+autofill-card-search-term-credit-cards = банк картасы, төлем картасы, несие картасы, несие, карта, дебеттік карта, дебет, әмиян, төлем
 
 ## The passport autofill management dialog in browser preferences
 
 # The dialog title for creating a passport in browser preferences.
 autofill-add-passport-title = Паспорт қосу
 # The dialog title for editing a passport in browser preferences.
-autofill-edit-passport-title = Паспортты өзгерту
+autofill-edit-passport-title = Паспортты түзету
 
 ## Passport field labels shared by the passport capture doorhanger and the
 ## passport management dialog. The labels are exposed as a .label attribute so
 ## they can be assigned directly to moz-input-text and moz-select fields.
 
 autofill-passport-name =
-    .label = Аты
+    .label = Аты-жөні
 autofill-passport-country =
     .label = Ел
 autofill-passport-number =
@@ -160,7 +160,7 @@ autofill-passport-number =
 # Heading shown above the passport issue date fields.
 autofill-passport-issue-date = Берілу күні
 # Heading shown above the passport expiration date fields.
-autofill-passport-expiry-date = Мерзімнің біту күні
+autofill-passport-expiry-date = Жарамдылық мерзімі аяқталатын күн
 # Month dropdown label for passport dates.
 autofill-passport-date-month =
     .label = АА
@@ -175,7 +175,7 @@ autofill-passport-date-year =
 
 # Header of the doorhanger shown when Firefox offers to save a passport.
 passport-capture-save-doorhanger-header = Паспортты сақтау керек пе?
-passport-capture-save-doorhanger-description = Формаларды жылдам толтыру үшін, ақпаратты { -brand-short-name } ішіне сақтау.
+passport-capture-save-doorhanger-description = Формаларды жылдам толтыру үшін деректерді { -brand-short-name } браузерінде сақтаңыз.
 # Accessible label for a passport date part input in the capture doorhanger.
 # The date parts (month/day/year) show their format hint (MM/DD/YYYY) as
 # placeholder text rather than a visible label, so the accessible name combines

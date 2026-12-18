@@ -6,19 +6,19 @@
 ## Settings
 
 site-data-settings-window =
-    .title = Cookies файлдары және сайт деректерін басқару
-site-data-settings-description = Келесі веб-сайттар компьютеріңізде cookies файлдарын және сайт деректерін сақтайды. { -brand-short-name } тұрақты сақтауышты веб-сайттардан деректерді сіз оларды қолмен өшіргенше дейін сақтайды, ал, тұрақты емес сақтауышты веб-сайттардан деректерді орын керек болған кезде өшіреді.
+    .title = Cookie файлдары мен сайт деректерін басқару
+site-data-settings-description = Төмендегі веб-сайттар компьютеріңізде cookie файлдары мен сайт деректерін сақтайды. { -brand-short-name } браузері тұрақты қойманы қолданатын сайттардың деректерін өзіңіз өшіргенше сақтайды. Тұрақты қойманы қолданбайтын сайттардың деректері қосымша орын қажет болғанда өшіріледі.
 site-data-search-textbox =
-    .placeholder = Сайттардан іздеу
+    .placeholder = Сайттарды іздеу
     .accesskey = с
 site-data-column-host =
     .label = Сайт
 site-data-column-cookies =
-    .label = Cookies файлдары
+    .label = Cookie файлдары
 site-data-column-storage =
-    .label = Сақтауыш
+    .label = Дерек көлемі
 site-data-column-last-used =
-    .label = Соңғы қолданылған
+    .label = Соңғы қолданылған уақыты
 # This label is used in the "Host" column for local files, which have no host.
 site-data-local-file-host = (жергілікті файл)
 site-data-remove-selected =
@@ -33,12 +33,12 @@ site-data-settings-dialog =
 site-storage-usage =
     .value = { $value } { $unit }
 site-storage-persistent =
-    .value = { site-storage-usage.value } (Тұрақты)
+    .value = { site-storage-usage.value } (тұрақты)
 site-data-remove-all =
     .label = Барлығын өшіру
     .accesskey = а
 site-data-remove-shown =
-    .label = Көрсетілгеннің барлығын өшіру
+    .label = Көрсетілген сайттардың бәрінің деректерін өшіру
     .accesskey = р
 
 ## Removing
@@ -46,15 +46,15 @@ site-data-remove-shown =
 site-data-removing-dialog =
     .buttonlabelaccept = Өшіру
     .title = { site-data-removing-header }
-site-data-removing-header = Cookies файлдары және сайт деректерін өшіру
-site-data-removing-desc = Cookies файлдарын және сайт деректерін өшіру нәтижесінде сіз сайттардан шығуыңыз мүмкін. Өзгерістерді іске асыруды қалайсыз ба?
+site-data-removing-header = Cookie файлдары мен сайт деректерін өшіру
+site-data-removing-desc = Cookie файлдары мен сайт деректерін өшірсеңіз, веб-сайттардағы тіркелгілерден шығып қалуыңыз мүмкін. Өзгерістерді қолдану керек пе?
 # Variables:
 #   $baseDomain (String) - The single domain for which data is being removed
-site-data-removing-single-desc = Cookie файлдары мен сайт деректерін өшіру сіздің веб-сайттардан шығаруы мүмкін. <strong>{ $baseDomain }</strong> үшін cookie файлдары мен сайт деректерін шынымен өшіргіңіз келе ме?
-site-data-removing-table = Келесі веб-сайттар үшін cookies файлдары және сайттар деректері өшірілетін болады
+site-data-removing-single-desc = Cookie файлдары мен сайт деректерін өшірсеңіз, веб-сайттардағы тіркелгілерден шығып қалуыңыз мүмкін. <strong>{ $baseDomain }</strong> сайтының cookie файлдары мен деректерін өшіру керек пе?
+site-data-removing-table = Төмендегі веб-сайттардың cookie файлдары мен деректері өшіріледі
 
 ## Clear all site data prompt
 
-site-data-clear-all-prompt-title = Барлық cookies файлдарын және сайт деректерін өшіру
-site-data-clear-all-prompt-text = "Қазір тазарту" таңдау арқылы { -brand-short-name } сақтаған барлық cookies және сайт деректері өшіріледі. Бұның нәтижесінде веб сайттардан шығып, желіден тыс веб құрамасы өшірілуі мүмкін.
+site-data-clear-all-prompt-title = Барлық cookie файлдары мен сайт деректерін өшіру
+site-data-clear-all-prompt-text = «Қазір тазарту» батырмасын бассаңыз, { -brand-short-name } браузері сақтаған барлық cookie файлдары мен сайт деректері тазартылады. Веб-сайттардағы тіркелгілерден шығып қалуыңыз және желіден тыс қолжетімді веб-мазмұн өшірілуі мүмкін.
 site-data-clear-all-prompt-button = Қазір тазарту

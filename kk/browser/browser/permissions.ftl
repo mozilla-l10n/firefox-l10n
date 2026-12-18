@@ -7,19 +7,19 @@
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to the location.
 
-perm-geolocation-share-with-site = { $host } үшін орналасуыңызға қатынау рұқсат ету керек пе?
-perm-geolocation-share-with-file = Бұл жергілікті файл үшін орналасуыңызға қатынауға рұқсат ету керек пе?
+perm-geolocation-share-with-site = { $host } сайтына орналасқан жеріңізді анықтауға рұқсат беру керек пе?
+perm-geolocation-share-with-file = Бұл жергілікті файлға орналасқан жеріңізді анықтауға рұқсат беру керек пе?
 # Shown when a website embedded in another one asks for the location.
 # Variables:
 #   $host (String) - the origin of the website the user is visiting.
 #   $thirdParty (String) - the origin of the embedded website that would receive access.
-perm-geolocation-share-with-site-unsafe-delegation = { $host } { $thirdParty } үшін орналасуыңызға қатынау рұқсатын беруді рұқсат ету керек пе?
+perm-geolocation-share-with-site-unsafe-delegation = { $host } сайты орналасқан жеріңізді анықтау рұқсатын { $thirdParty } сайтына бергісі келеді. Бұған рұқсат беру керек пе?
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
-perm-geolocation-system-will-request-permission = Жүйе сізден { -brand-short-name } үшін осы рұқсатты беруіңізді сұрайды.
+perm-geolocation-system-will-request-permission = Жүйе осы рұқсатты { -brand-short-name } браузеріне беруді сұрайды.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
-perm-geolocation-needs-system-setting = Бұл жүйенің орналасу баптауларын ашады. { -brand-short-name } үшін орналасуды анықтау рұқсатын беріңіз.
+perm-geolocation-needs-system-setting = Жүйенің орналасқан жерді анықтау баптаулары ашылады. { -brand-short-name } браузеріне орналасқан жеріңізді анықтауға рұқсат беріңіз.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Осы таңдауымды есте сақтау
 perm-geolocation-allow =
@@ -33,10 +33,10 @@ perm-geolocation-block =
 ## Variables:
 ##   $host (String) - the origin of the website requesting access to virtual reality devices.
 
-perm-xr-share-with-site = { $host } үшін виртуалды шынайылық құрылғыларына қатынау рұқсат ету керек пе? Бұл жеке мәліметтердің ашылуына әкеп соғуы мүмкін.
-perm-xr-share-with-file = Бұл жергілікті файл үшін виртуалды шынайылық құрылғыларына қатынау рұқсат ету керек пе? Бұл жеке мәліметтердің ашылуына әкеп соғуы мүмкін.
+perm-xr-share-with-site = { $host } сайтына виртуалды шындық құрылғыларына қол жеткізуге рұқсат беру керек пе? Бұл құпия ақпараттың ашылуына әкелуі мүмкін.
+perm-xr-share-with-file = Бұл жергілікті файлға виртуалды шындық құрылғыларына қол жеткізуге рұқсат беру керек пе? Бұл құпия ақпараттың ашылуына әкелуі мүмкін.
 # Label of the checkbox used to make the user’s choice permanent.
-perm-xr-remember = Бұл таңдауымды есте сақтау
+perm-xr-remember = Осы таңдауымды есте сақтау
 perm-xr-allow =
     .label = Рұқсат ету
     .accesskey = а
@@ -52,11 +52,11 @@ perm-persistent-storage-allow =
     .label = Рұқсат ету
     .accesskey = а
 perm-persistent-storage-block =
-    .label = Блоктау
+    .label = Бұғаттау
     .accesskey = Б
 speech-recognition-model-download-header = Сөйлеуді тануды баптау керек пе?
 # $sizeMB (Number) - the model download size in MB.
-speech-recognition-model-download-message = { -brand-short-name } сөйлеуді тануды жергілікті түрде іске қосады, сондықтан аудио сіздің құрылғыңыздан ешқашан кетпейді. Мұны орнату үшін, жалғастырған кезде ~{ $sizeMB } МБ жүктеу басталады.
+speech-recognition-model-download-message = { -brand-short-name } браузері сөйлеуді құрылғының өзінде таниды, сондықтан аудио құрылғыдан сыртқа жіберілмейді. Жалғастырсаңыз, осы мүмкіндікті баптау үшін шамамен { $sizeMB } МБ дерек жүктеле бастайды.
 speech-recognition-model-download-allow =
     .label = Жалғастыру
     .accesskey = Ж
@@ -67,11 +67,11 @@ speech-recognition-model-download-progress-message = Сөйлеуді тану �
 # Accessible name of the progress bar shown while the model downloads. The
 # percentage and time remaining are rendered next to it, as text.
 speech-recognition-model-download-progressbar =
-    .aria-label = Сөйлеуді тану моделін жүктеу барысы
+    .aria-label = Сөйлеуді тану моделін жүктеп алу барысы
 speech-recognition-model-download-cancel =
     .label = Бас тарту
     .accesskey = Б
-speech-recognition-model-download-complete-message = Сөйлеуді тану моделі жүктеп алынды.
+speech-recognition-model-download-complete-message = Сөйлеуді тану моделі жүктеліп алынды.
 speech-recognition-model-download-failed-message = Сөйлеуді тану моделін жүктеп алу сәтсіз аяқталды.
 speech-recognition-model-download-ok =
     .label = ОК
@@ -81,13 +81,13 @@ speech-recognition-model-download-ok =
 ## Variables:
 ##   $host (String) - the origin of the website asking to store data that is not cleared automatically when storage space runs low.
 
-perm-persistent-storage-allow-with-site = { $host } үшін деректерді тұрақты қоймада сақтауды рұқсат ету керек пе?
+perm-persistent-storage-allow-with-site = { $host } сайтына деректерді тұрақты қоймада сақтауға рұқсат беру керек пе?
 
 ## Web notifications permission prompt
 ## Variables:
 ##   $host (String) - the origin of the website asking to send notifications.
 
-perm-web-notifications-receive-from-site = { $host } үшін хабарламаларды жіберуді рұқсат ету керек пе?
+perm-web-notifications-receive-from-site = { $host } сайтына хабарландыру жіберуге рұқсат беру керек пе?
 perm-web-notifications-allow =
     .label = Рұқсат ету
     .accesskey = А
@@ -107,8 +107,8 @@ perm-web-notifications-block =
 ## Warnings shown in the web console when a website requests a permission
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
-perm-fullscreen-prompt-canceled = Қатынауға рұқсат ету сұранымдары болдырылмады: рұқсат сұранымдары DOM толық экран режиміне өтуге дейін жасалмауы тиіс.
-perm-fullscreen-exited = DOM толық экран режимінен шығу: рұқсат сұранымдары DOM толық экран режимі кезінде жасалмауы тиіс.
+perm-fullscreen-prompt-canceled = Күтіліп тұрған рұқсат сұрауларының күші жойылды: DOM толық экран режиміне өтпей тұрып рұқсат сұрауға болмайды.
+perm-fullscreen-exited = DOM толық экран режимінен шықты: осы режимде рұқсат сұрауға болмайды.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and
@@ -124,7 +124,7 @@ perm-localhost-allow =
     .label = Рұқсат ету
     .accesskey = А
 perm-localhost-block =
-    .label = Блоктау
+    .label = Бұғаттау
     .accesskey = Б
 perm-local-network-allow-with-site = { $host } жергілікті желіге қосылған құрылғылардағы қолданбалар мен қызметтерге қол жеткізгісі келеді.
 # Label of the checkbox used to make the user’s choice permanent.
@@ -133,7 +133,7 @@ perm-local-network-allow =
     .label = Рұқсат ету
     .accesskey = а
 perm-local-network-block =
-    .label = Блоктау
+    .label = Бұғаттау
     .accesskey = Б
 
 ## MIDI permission prompt
@@ -142,12 +142,12 @@ perm-local-network-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to MIDI devices.
 
-perm-midi-share-with-site = { $host } үшін MIDI құрылғыларыңызға қатынауға рұқсат ету керек пе?
-perm-midi-share-with-file = Бұл жергілікті файл үшін MIDI құрылғыларыңызға қатынауға рұқсат ету керек пе?
-perm-midi-share-sysex-with-site = { $host } үшін MIDI құрылғыларыңызға қатынау және SysEx хабарламаларын жіберу/қабылдауды рұқсат ету керек пе?
-perm-midi-share-sysex-with-file = Бұл жергілікті файл үшін MIDI құрылғыларыңызға қатынау және SysEx хабарламаларын жіберу/қабылдауды рұқсат ету керек пе?
+perm-midi-share-with-site = { $host } сайтына MIDI құрылғыларыңызға қол жеткізуге рұқсат беру керек пе?
+perm-midi-share-with-file = Бұл жергілікті файлға MIDI құрылғыларыңызға қол жеткізуге рұқсат беру керек пе?
+perm-midi-share-sysex-with-site = { $host } сайтына MIDI құрылғыларыңызға қол жеткізуге және SysEx хабарларын жіберіп, қабылдауға рұқсат беру керек пе?
+perm-midi-share-sysex-with-file = Бұл жергілікті файлға MIDI құрылғыларыңызға қол жеткізуге және SysEx хабарларын жіберіп, қабылдауға рұқсат беру керек пе?
 # Label of the checkbox used to make the user’s choice permanent.
-perm-midi-remember = Бұл таңдауымды есте сақтау
+perm-midi-remember = Осы таңдауымды есте сақтау
 perm-midi-allow =
     .label = Рұқсат ету
     .accesskey = а
@@ -159,13 +159,13 @@ perm-midi-block =
 ## Variables:
 ##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
 
-perm-serial-share-with-site = { $host } үшін тізбекті порттарыңызға қол жеткізуді рұқсат ету керек пе?
-perm-serial-share-with-file = Бұл жергілікті файл үшін тізбекті порттарыңызға қол жеткізуді рұқсат ету керек пе?
+perm-serial-share-with-site = { $host } сайтына тізбекті порттарыңызға қол жеткізуге рұқсат беру керек пе?
+perm-serial-share-with-file = Бұл жергілікті файлға тізбекті порттарыңызға қол жеткізуге рұқсат беру керек пе?
 perm-serial-allow =
     .label = Рұқсат ету
     .accesskey = А
 perm-serial-block =
-    .label = Блоктау
+    .label = Бұғаттау
     .accesskey = Б
 
 ## Storage access permission prompt
@@ -175,8 +175,8 @@ perm-serial-block =
 ##   $host (String) - the name of the site (www.site1.example) trying to track the user’s activity.
 ##   $embeddingHost (String) - the name of the site (www.site2.example) that the user is visiting. This is the same domain name displayed in the address bar.
 
-perm-storage-access-message = { $host } үшін { $embeddingHost } жеріндегі өз cookie файлдарын қолдануға рұқсат беру керек пе?
-perm-storage-access-hint = { $host } бұл деректерге қатынау мақсаты түсініксіз болса, қатынау құқығын бұғаттауыңызға болады.
+perm-storage-access-message = { $host } сайтына { $embeddingHost } сайтында өз cookie файлдарын қолдануға рұқсат беру керек пе?
+perm-storage-access-hint = { $host } сайтына бұл деректердің не үшін керек екені түсініксіз болса, қол жеткізуді бұғаттаған жөн.
 perm-storage-access-allow =
     .label = Рұқсат ету
     .accesskey = а
@@ -190,8 +190,8 @@ perm-storage-access-block =
 ## Variables:
 ##   $host (String) - the host name of the website requesting access.
 
-perm-canvas-site-prompt = { $host } үшін сіздің HTML5 canvas-суретін қолдануды рұқсат ету керек пе?
-perm-canvas-site-prompt-warning = Бұл сіздің компьютеріңізді бірегей анықтау үшін пайдаланылуы мүмкін.
+perm-canvas-site-prompt = { $host } сайтына HTML5 canvas кескінінің деректерін қолдануға рұқсат беру керек пе?
+perm-canvas-site-prompt-warning = Бұл деректер компьютеріңізді басқа құрылғылардан ажырату үшін қолданылуы мүмкін.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-canvas-remember = Осы таңдауымды есте сақтау
 perm-canvas-allow =

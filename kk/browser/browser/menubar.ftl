@@ -11,15 +11,15 @@ menu-application-preferences =
 menu-application-settings =
     .label = Баптаулар…
 menu-application-set-as-default =
-    .label = { -brand-shorter-name } негізгі браузер ету
+    .label = { -brand-shorter-name } браузерін негізгі ету
 # This menu item opens the referral page, where the user can invite others to
 # use the browser. "Share" here means recommending or referring the browser
 menu-application-referrals2 =
-    .label = { -brand-product-name } бөлісу
+    .label = { -brand-product-name } браузерін ұсыну
 menu-application-services =
     .label = Қызметтер
 menu-application-hide-this =
-    .label = { -brand-shorter-name } жасыру
+    .label = { -brand-shorter-name } браузерін жасыру
 menu-application-hide-other =
     .label = Басқаларын жасыру
 menu-application-show-all =
@@ -43,7 +43,7 @@ menu-quit =
         }
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
-    .label = { -brand-shorter-name } жұмысын аяқтау
+    .label = { -brand-shorter-name } браузерінен шығу
 menu-about =
     .label = { -brand-shorter-name } туралы
     .accesskey = а
@@ -63,8 +63,8 @@ menu-file-new-window =
     .label = Жаңа терезе
     .accesskey = т
 menu-file-new-private-window =
-    .label = Жаңа жекелік терезе
-    .accesskey = к
+    .label = Жаңа жекелік шолу терезесі
+    .accesskey = л
 # "Open Location" is only displayed on macOS, and only on windows
 # that aren't main browser windows, or when there are no windows
 # but Firefox is still running.
@@ -91,10 +91,10 @@ menu-file-close-window =
     .label = Терезені жабу
     .accesskey = б
 menu-file-save-page =
-    .label = Парақты қалайша сақтау…
+    .label = Бетті басқаша сақтау…
     .accesskey = а
 menu-file-email-link =
-    .label = Сілтемені эл. поштамен жіберу…
+    .label = Сілтемені электрондық поштамен жіберу…
     .accesskey = С
 menu-file-share-url =
     .label = Бөлісу
@@ -103,11 +103,11 @@ menu-file-share-qrcode3 =
     .label = QR кодын жасау
     .accesskey = к
 menu-file-share-qrcode =
-    .label = QR кодын генерациялау…
+    .label = QR кодын жасау…
     .accesskey = к
 menu-file-share-qrcode2 =
-    .label = QR кодын генерациялау
-    .accesskey = Q
+    .label = QR кодын жасау
+    .accesskey = к
 menu-file-print-setup =
     .label = Парақ баптаулары…
     .accesskey = П
@@ -127,34 +127,34 @@ menu-edit =
     .label = Түзету
     .accesskey = Т
 menu-edit-find-in-page =
-    .label = Беттен табу…
-    .accesskey = т
+    .label = Беттен іздеу…
+    .accesskey = б
 menu-edit-find-again =
     .label = Іздеуді қайталау
     .accesskey = з
 menu-edit-find-selection =
-    .label = Іздеу үшін таңдалғанды пайдалану
-    .accesskey = з
+    .label = Таңдалған мәтінді іздеу
+    .accesskey = м
 menu-edit-bidi-switch-text-direction =
-    .label = Парақтағы мәтін бағытын ауыстыру
+    .label = Мәтін бағытын ауыстыру
     .accesskey = у
 
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
 menu-edit-use-selection-for-find =
-    .label = Іздеу үшін таңдалғанды пайдалану
+    .label = Таңдалған мәтінді іздеу
 
 ## View Menu
 
 menu-view =
-    .label = Түрі
+    .label = Көрініс
     .accesskey = р
 menu-view-toolbars-menu =
-    .label = Құралдар панельдері
+    .label = Саймандар панельдері
     .accesskey = л
 menu-view-customize-toolbar2 =
-    .label = Құралдар панелін баптау…
+    .label = Саймандар панелін баптау…
     .accesskey = п
 menu-view-sidebar =
     .label = Бүйір панелі
@@ -175,22 +175,22 @@ menu-view-full-zoom-reduce =
     .label = Кішірейту
     .accesskey = ш
 menu-view-full-zoom-actual-size =
-    .label = Нақты өлшемі
+    .label = Нақты өлшем
     .accesskey = а
 menu-view-full-zoom-toggle =
     .label = Тек мәтінді масштабтау
     .accesskey = д
 menu-view-page-style-menu =
-    .label = Парақ стилі
+    .label = Бет стилі
     .accesskey = с
 menu-view-page-style-no-style =
     .label = Стильсіз
-    .accesskey = ь
+    .accesskey = з
 menu-view-page-basic-style =
-    .label = Парақтың негізгі стилі
+    .label = Беттің негізгі стилі
     .accesskey = н
 menu-view-repair-text-encoding =
-    .label = Мәтін кодтауын жөндеу
+    .label = Мәтіннің кодталуын түзету
     .accesskey = к
 
 ## These should match what Safari and other Apple applications
@@ -223,7 +223,7 @@ menu-view-show-all-tabs =
     .label = Барлық беттерді көрсету
     .accesskey = а
 menu-view-bidi-switch-page-direction =
-    .label = Парақтағы мәтін бағытын ауыстыру
+    .label = Бет бағытын ауыстыру
     .accesskey = а
 
 ## History Menu
@@ -236,7 +236,7 @@ menu-history-show-all-history =
 menu-history-clear-recent-history =
     .label = Жуырдағы тарихты өшіру…
 menu-history-remote-tabs-promo =
-    .label = Басқа құрылғылардан беттер
+    .label = Басқа құрылғылардағы беттер
 menu-history-synced-tabs =
     .label = Синхрондалған беттер
 menu-history-restore-last-session =
@@ -269,7 +269,7 @@ menu-edit-bookmark =
     .label = Бұл бетбелгіні түзету…
 # "Search" is a verb, as in "Search in bookmarks"
 menu-bookmarks-search =
-    .label = Бетбелгілер ішінен іздеу
+    .label = Бетбелгілерден іздеу
 menu-bookmarks-all-tabs =
     .label = Барлық беттерді бетбелгілерге қосу…
 menu-bookmarks-toolbar =
@@ -281,7 +281,7 @@ menu-bookmarks-mobile =
 # The native macOS menu may limit the number of entries. When that happens,
 # this item opens the bookmarks or history sidebar to show more results.
 menu-places-show-more-in-sidebar =
-    .label = Бүйірлік панельде көбірек көрсету
+    .label = Бүйір панелінде көбірек көрсету
 
 ## Profiles Menu
 
@@ -300,8 +300,8 @@ menu-profiles-menu =
 ## Tools Menu
 
 menu-tools =
-    .label = Құралдар
-    .accesskey = л
+    .label = Саймандар
+    .accesskey = С
 menu-tools-downloads =
     .label = Жүктемелер
     .accesskey = Ж
@@ -318,10 +318,10 @@ menu-tools-sync-now =
     .label = Қазір синхрондау
     .accesskey = с
 menu-tools-fxa-re-auth =
-    .label = { -brand-product-name } ішіне қайта байланысу…
+    .label = { -brand-product-name } браузеріне қайта қосылу…
     .accesskey = й
 menu-tools-browser-tools =
-    .label = Браузер құралдары
+    .label = Браузер саймандары
     .accesskey = Б
 menu-tools-task-manager =
     .label = Тапсырмалар басқарушысы
@@ -333,8 +333,8 @@ menu-tools-page-info =
     .label = Бет ақпараты
     .accesskey = а
 menu-tools-edit-pdf =
-    .label = PDF өңдеу…
-    .accesskey = д
+    .label = PDF файлын түзету…
+    .accesskey = ф
 menu-settings =
     .label = Баптаулар
     .accesskey =
@@ -351,7 +351,7 @@ menu-tools-layout-debugger =
 menu-window-menu =
     .label = Терезе
 menu-window-bring-all-to-front =
-    .label = Барлығын алдына қою
+    .label = Барлық терезелерді алдыға шығару
 
 ## Help Menu
 
@@ -362,10 +362,10 @@ menu-get-help =
     .label = Көмек алу
     .accesskey = м
 menu-help-more-troubleshooting-info =
-    .label = Мәселелерді шешудің көбірек ақпараты
-    .accesskey = с
+    .label = Мәселелерді шешу туралы қосымша ақпарат
+    .accesskey = т
 menu-help-share-ideas =
-    .label = Идеялар мен кері байланыспен бөлісіңіз…
+    .label = Идеялар мен пікірлерді бөлісу…
     .accesskey = с
 menu-help-enter-troubleshoot-mode2 =
     .label = Мәселелерді шешу режимі…
@@ -379,14 +379,14 @@ menu-help-switch-device =
 # Label of the Help menu item. Either this or
 # menu-help-notdeceptive is shown.
 menu-help-report-deceptive-site =
-    .label = Фишингті сайт туралы хабарлау…
+    .label = Фишинг сайты туралы хабарлау…
     .accesskey = Ф
 menu-help-not-deceptive =
-    .label = Бұл фишингті сайт емес…
+    .label = Бұл фишинг сайты емес…
     .accesskey = ш
 menu-report-broken-site =
-    .label = Сынған сайт туралы хабарлау
+    .label = Жұмыс істемейтін сайт туралы хабарлау
 # This menu item opens the referral page, where the user can invite others to
 # use the browser. "Share" here means recommending or referring the browser
 menu-referrals2 =
-    .label = { -brand-product-name } бөлісу
+    .label = { -brand-product-name } браузерін ұсыну

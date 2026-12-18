@@ -7,12 +7,12 @@ page-info-window =
 copy =
     .key = C
 menu-copy =
-    .label = Көшіріп алу
+    .label = Көшіру
     .accesskey = К
 select-all =
     .key = A
 menu-select-all =
-    .label = Барлығын ерекшелеу
+    .label = Барлығын таңдау
     .accesskey = Б
 close-dialog =
     .key = w
@@ -26,26 +26,26 @@ general-url =
 general-type =
     .value = Түрі:
 general-mode =
-    .value = Визуализация түрі:
+    .value = Бетті көрсету режимі:
 general-size =
     .value = Өлшемі:
 general-referrer =
-    .value = Сілтейтін URL:
+    .value = Сілтеме жасалған бет адресі:
 general-modified =
-    .value = Соңғы өзгерту:
+    .value = Соңғы өзгертілген күні:
 general-encoding =
-    .value = Мәтін кодталуы:
+    .value = Мәтіннің кодталуы:
 general-meta-name =
-    .label = Аты
+    .label = Атауы
 general-meta-content =
-    .label = Құрамасы
+    .label = Мазмұны
 media-tab =
     .label = Мультимедиа
     .accesskey = М
 media-location =
     .value = Орналасуы:
 media-text =
-    .value = Байланысқан мәтін:
+    .value = Байланысты мәтін:
 media-alt-header =
     .label = Балама мәтін
 media-address =
@@ -57,54 +57,54 @@ media-size =
 media-count =
     .label = Саны
 media-dimension =
-    .value = Өлшемдер:
+    .value = Өлшемдері:
 media-long-desc =
     .value = Толық сипаттамасы:
 media-select-all =
     .label = Барлығын таңдау
     .accesskey = ы
 media-save-as =
-    .label = Қалайша сақтау…
+    .label = Басқаша сақтау…
     .accesskey = с
 media-save-image-as =
-    .label = Қалайша сақтау…
+    .label = Басқаша сақтау…
     .accesskey = а
 perm-tab =
     .label = Рұқсаттар
     .accesskey = Р
 permissions-for =
-    .value = Келесі үшін рұқсаттар:
+    .value = Сайт рұқсаттары:
 security-tab =
     .label = Қауіпсіздік
     .accesskey = а
 security-view =
     .label = Сертификатты қарау
-    .accesskey = ф
+    .accesskey = с
 security-view-unknown = Белгісіз
     .value = Белгісіз
 security-view-identity =
-    .value = Веб-сайттың шындылығы
+    .value = Веб-сайттың сәйкестендіру деректері
 security-view-identity-owner =
     .value = Иесі:
 security-view-identity-domain =
     .value = Веб-сайт:
 security-view-identity-verifier =
-    .value = Растаған:
+    .value = Растаған ұйым:
 security-view-identity-validity =
-    .value = Мерзімі аяқталады:
+    .value = Жарамдылық мерзімі аяқталатын күн:
 security-view-privacy =
     .value = Жекелік және тарих
 security-view-qwac =
-    .label = Квалификацияланған сертификатты қарау
+    .label = Біліктілік талаптарына сай сертификатты қарау
     .accesskey = К
-security-view-privacy-history-value = Бұл сайтта бүгінге дейін болдым ба?
-security-view-privacy-sitedata-value = Бұл сайт компьютерімде ақпаратты сақтап отыр ма?
+security-view-privacy-history-value = Бұл сайтқа бүгінге дейін кірдім бе?
+security-view-privacy-sitedata-value = Бұл сайт компьютерімде ақпарат сақтап отыр ма?
 security-view-privacy-clearsitedata =
-    .label = Cookies файлдары және сайт деректерін тазарту
+    .label = Cookie файлдары мен сайт деректерін тазарту
     .accesskey = з
-security-view-privacy-passwords-value = Осы веб-сайт үшін парольдерімді сақтадым ба?
+security-view-privacy-passwords-value = Бұл сайтқа арналған пароль сақтадым ба?
 security-view-privacy-viewpasswords =
-    .label = Сақталып тұрған парольдерді қарау
+    .label = Сақталған парольдерді қарау
     .accesskey = т
 security-view-technical =
     .value = Техникалық ақпарат
@@ -112,14 +112,14 @@ help-button =
     .label = Көмек
 # Variables:
 #   $website (string) - The hostname of the website
-security-technical-no-encryption-website = Веб-сайт { $website }  сіз ашып отырған парақ үшін шифрлеуді қолдамайды.
-security-technical-no-encryption-transit = Интернет арқылы берілетін ақпарат шифрленбесе, берілу кезінде оны басқа адамдар көре алады.
-security-technical-no-encryption-page = Ашылып тұрған парақ Интернет арқылы берілу алдында шифрленген жоқ.
-security-technical-encrypted-page = Ашылып тұрған парақ Интернет арқылы берілу алдында шифрленді.
-security-technical-encrypted-description = Интернеттен берілу алдында парақты шифрлеу оны бөтен адамдар оқи алатын мүмкіндігін қиындатады.
-security-technical-mixed-content-description = Ашылып тұрған парақтың бір бөлігі Интернет арқылы берілу алдында шифленбеді.
-security-technical-weak-cipher = Бұл веб сайтқа байланысыңыз әлсіз шифрлеуді қолданады және шын жеке емес. Басқа адамдар сіздің ақпаратыңызды көре алады немесе веб сайттың мінез-құлығын өзгерте алады.
-security-technical-ct-compliant = Бұл вебсайты Сертификаттар Мөлдірлілігі саясатына сай келеді.
+security-technical-no-encryption-website = { $website } веб-сайты ашып отырған бетіңізді шифрлеуді қолдамайды.
+security-technical-no-encryption-transit = Ақпарат Интернет арқылы шифрленбей жіберілсе, оны жолда басқа адамдар көре алады.
+security-technical-no-encryption-page = Ашып отырған бетіңіз Интернет арқылы жіберілер алдында шифрленбеді.
+security-technical-encrypted-page = Ашып отырған бетіңіз Интернет арқылы жіберілер алдында шифрленді.
+security-technical-encrypted-description = Шифрлеу компьютерлер арасында беріліп жатқан ақпаратты бөгде адамдардың оқуын қиындатады. Сондықтан бұл бет желі арқылы жіберіліп жатқанда оны басқа біреу оқыған болуы екіталай.
+security-technical-mixed-content-description = Ашып отырған бетіңіздің кей бөліктері Интернет арқылы жіберілер алдында шифрленбеді.
+security-technical-weak-cipher = Бұл веб-сайтпен байланыс әлсіз шифрленген, сондықтан деректеріңіздің құпиялығы сақталмайды. Басқа адамдар ақпаратыңызды көре алады немесе веб-сайттың жұмысын өзгерте алады.
+security-technical-ct-compliant = Бұл веб-сайт сертификаттардың ашықтығы саясатына сай.
 
 ## These strings are used to tell the user if the website is storing cookies
 ## and data on the users computer in the security tab of pageInfo
@@ -127,9 +127,9 @@ security-technical-ct-compliant = Бұл вебсайты Сертификатт
 ##   $value (number) - Amount of data being stored
 ##   $unit (string) - The unit of data being stored (Usually KB)
 
-security-site-data-cookies = Иә, cookies файлдары және { $value } { $unit } сайт деректері
+security-site-data-cookies = Иә, cookie файлдары және { $value } { $unit } сайт деректері
 security-site-data-only = Иә, { $value } { $unit } сайт деректері
-security-site-data-cookies-only = Иә, cookies файлдары
+security-site-data-cookies-only = Иә, cookie файлдары
 security-site-data-no = Жоқ
 
 ## These strings are used in the Technical Details section of the security tab
@@ -137,7 +137,7 @@ security-site-data-no = Жоқ
 security-technical-no-encryption =
     .value = Байланыс шифрленбеген
 security-technical-mixed-content =
-    .value = Байланыс жартылай шифрленген
+    .value = Байланыс ішінара шифрленген
 
 ## Variables:
 ##   $algorithm (string) - The encryption algorithm (e.g. "TLS_AES_128_GCM_SHA256")
@@ -145,9 +145,9 @@ security-technical-mixed-content =
 ##   $protocol (string) - The protocol version (e.g. "TLS 1.3")
 
 security-technical-encrypted =
-    .value = Байланыс шифрленген ({ $algorithm }, { $keySize }-биттік кілттер, { $protocol })
+    .value = Байланыс шифрленген ({ $algorithm }, { $keySize } биттік кілттер, { $protocol })
 security-technical-broken-encryption =
-    .value = Сынған шифрлеу ({ $algorithm }, { $keySize }-биттік кілттер, { $protocol })
+    .value = Сенімсіз шифрлеу ({ $algorithm }, { $keySize } биттік кілттер, { $protocol })
 
 ##
 
@@ -158,30 +158,30 @@ not-set-alternative-text = Көрсетілмеген
 not-set-date = Көрсетілмеген
 media-img = Сурет
 media-bg-img = Фон суреті
-media-border-img = Шек
-media-list-img = Нүкте
+media-border-img = Жиек
+media-list-img = Тізім маркері
 media-cursor = Курсор
 media-object = Объект
-media-embed = Құрамындағы объект
-media-link = Белгі
+media-embed = Кірістірілген объект
+media-link = Белгіше
 media-input = Енгізу
 media-video = Видео
 media-audio = Аудио
 saved-passwords-yes = Иә
 saved-passwords-no = Жоқ
 no-page-title =
-    .value = Атаусыз парақ:
+    .value = Атаусыз бет:
 general-quirks-mode =
-    .value = Үйлесу режимі
+    .value = Үйлесімділік режимі
 general-strict-mode =
     .value = Стандарттарға сәйкес режим
 page-info-security-no-owner =
-    .value = Осы сайт иелік туралы ақпарат жоқ
+    .value = Бұл веб-сайт иесі туралы ақпарат бермейді.
 media-select-folder = Суреттерді сақтау үшін буманы таңдаңыз
 media-unknown-not-cached =
     .value = Белгісіз (кэштелмеген)
 permissions-use-default =
-    .label = Негізгісін қолдану
+    .label = Бастапқы баптауды қолдану
 # This string is used to display the number of meta tags
 # in the General Tab
 # Variables:
@@ -189,7 +189,7 @@ permissions-use-default =
 general-meta-tags =
     .value =
         { $tags ->
-           *[other] Мета ({ $tags } тег)
+           *[other] Метадеректер ({ $tags } тег)
         }
 # This string is used to display the number of times
 # the user has visited the website prior
@@ -198,7 +198,7 @@ general-meta-tags =
 security-visits-number =
     { $visits ->
         [0] Жоқ
-       *[other] Yes, { $visits } рет
+       *[other] Иә, { $visits } рет
     }
 # This string is used to display the size of a media file
 # Variables:
@@ -217,7 +217,7 @@ properties-general-size =
 media-animated-image-type =
     .value =
         { $frames ->
-           *[other] { $type } Сурет (анимацияланған, { $frames } кадр)
+           *[other] { $type } суреті (анимацияланған, { $frames } кадр)
         }
 # This string is used to display the type of
 # an image
@@ -233,18 +233,18 @@ media-image-type =
 #   $scaledx (number) - The scaled horizontal size of an image
 #   $scaledy (number) - The scaled vertical size of an image
 media-dimensions-scaled =
-    .value = { $dimx }px × { $dimy }px ({ $scaledx }px × { $scaledy }px масштабында)
+    .value = { $dimx } пикс. × { $dimy } пикс. ({ $scaledx } пикс. × { $scaledy } пикс. өлшеміне өзгертілген)
 # This string is used to display the size of an image in pixels
 # Variables:
 #   $dimx (number) - The horizontal size of an image
 #   $dimy (number) - The vertical size of an image
 media-dimensions =
-    .value = { $dimx }px × { $dimy }px
+    .value = { $dimx } пикс. × { $dimy } пикс.
 # This string is used to display the size of a media
 # file in kilobytes
 # Variables:
 #   $size (number) - The size of the media file in kilobytes
-media-file-size = { $size } Кб
+media-file-size = { $size } КБ
 
 ## Variables:
 ##   $website (string) — The url of the website pageInfo is getting info for
@@ -252,6 +252,6 @@ media-file-size = { $size } Кб
 # This string is used to display the URL of the website on top of the
 # pageInfo dialog box
 page-info-page =
-    .title = { $website } парағы туралы ақпарат
+    .title = Бет туралы ақпарат — { $website }
 page-info-frame =
-    .title = { $website } фреймі туралы ақпарат
+    .title = Фрейм туралы ақпарат — { $website }

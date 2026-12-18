@@ -14,9 +14,9 @@ jump-list-task-new-window =
     .description = Браузердің жаңа терезесін ашу.
     .label = Жаңа терезені ашу
 jump-list-task-new-private-window =
-    .description = Жаңа жекелік режиміндегі терезені ашу.
-    .label = Жаңа жекелік терезе
+    .description = Жекелік шолу режимінде жаңа терезе ашу.
+    .label = Жаңа жекелік шолу терезесі
 
 ## Header of the Jump List section with the most visited websites.
 
-jump-list-frequent = Жиі
+jump-list-frequent = Жиі ашылатындар

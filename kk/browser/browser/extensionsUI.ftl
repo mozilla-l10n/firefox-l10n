@@ -6,7 +6,7 @@
 #   $addonName (String): localized named of the extension that is asking to change the default search engine.
 #   $currentEngine (String): name of the current search engine.
 #   $newEngine (String): name of the new search engine.
-webext-default-search-description = { $addonName } сіздің негізгі іздеу жүйесін { $currentEngine } мәнінен { $newEngine } мәніне орнатқысы келеді. Бұл дұрыс па?
+webext-default-search-description = «{ $addonName }» кеңейтуі негізгі іздеу жүйесін «{ $currentEngine }» жүйесінен «{ $newEngine }» жүйесіне ауыстырғысы келеді. Ауыстыруға рұқсат беру керек пе?
 webext-default-search-yes =
     .label = Иә
     .accesskey = И
@@ -15,18 +15,18 @@ webext-default-search-no =
     .accesskey = Ж
 # Variables:
 #   $addonName (String): localized named of the extension that was just installed.
-addon-post-install-message = { $addonName } қосылды.
+addon-post-install-message = «{ $addonName }» қосымшасы қосылды.
 
 ## A modal confirmation dialog to allow an extension on quarantined domains.
 
 # Variables:
 #   $addonName (String): localized name of the extension.
-webext-quarantine-confirmation-title = { $addonName } кеңейтуін шектелген сайттарда орындау керек пе?
-webext-quarantine-confirmation-line-1 = Сіздің деректеріңізді қорғау үшін, бұл сайтта бұл кеңейтуге рұқсат етілмейді.
-webext-quarantine-confirmation-line-2 = { -vendor-short-name } арқылы шектелген сайттардағы деректеріңізді оқуға және өзгертуге бұл кеңейтуге сенімді болсаңыз, рұқсат беріңіз.
+webext-quarantine-confirmation-title = «{ $addonName }» кеңейтуіне шектелген сайттарда жұмыс істеуге рұқсат беру керек пе?
+webext-quarantine-confirmation-line-1 = Деректеріңізді қорғау үшін бұл сайтта осы кеңейтудің жұмыс істеуіне рұқсат берілмеген.
+webext-quarantine-confirmation-line-2 = { -vendor-short-name } ұйымы шектеу қойған сайттарда деректерді оқып, өзгертуіне сенсеңіз, осы кеңейтуге рұқсат беріңіз.
 webext-quarantine-confirmation-allow =
-    .label = Рұқсат ету
+    .label = Рұқсат беру
     .accesskey = а
 webext-quarantine-confirmation-deny =
-    .label = Рұқсат етпеу
-    .accesskey = п
+    .label = Рұқсат бермеу
+    .accesskey = м

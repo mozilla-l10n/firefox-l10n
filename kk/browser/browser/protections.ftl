@@ -6,7 +6,7 @@
 #   $count (Number) - Number of tracking events blocked.
 graph-week-summary =
     { $count ->
-       *[other] { -brand-short-name } соңғы аптада { $count } трекерді бұғаттады
+       *[other] { -brand-short-name } браузері соңғы аптада { $count } трекерді бұғаттады
     }
 # Variables:
 #   $count (Number) - Number of tracking events blocked.
@@ -14,49 +14,49 @@ graph-week-summary =
 # earliest date recorded in the database.
 graph-total-tracker-summary =
     { $count ->
-       *[other] { DATETIME($earliestDate, day: "numeric", month: "long", year: "numeric") } кейін <b>{ $count }</b> трекер бұғатталды
+       *[other] { DATETIME($earliestDate, day: "numeric", month: "long", year: "numeric") } бастап <b>{ $count }</b> трекер бұғатталды
     }
 # Text displayed instead of the graph when in Private Mode
-graph-private-window = { -brand-short-name } жекелік терезелерінде трекерлерді бұғаттауды жалғастырады, бірақ, не бұғатталғанын жазып отырмайды.
+graph-private-window = { -brand-short-name } браузері жекелік шолу терезелерінде де трекерлерді бұғаттайды. Бұғатталған трекерлер туралы жазба сақталмайды.
 # Weekly summary of the graph when the graph is empty in Private Mode
-graph-week-summary-private-window = Бұл аптада { -brand-short-name } бұғаттаған трекерлер
+graph-week-summary-private-window = Бұл аптада { -brand-short-name } браузері бұғаттаған трекерлер
 protection-report-webpage-title = Қорғаныс панелі
 protection-report-page-content-title = Қорғаныс панелі
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
-protection-report-page-summary = { -brand-short-name } сіз шолу кезінде сіздің жекелігіңізді білдіртпей қорғай алады. Бұл қорғаныс туралы, оның ішінде сіздің онлайн қауіпсіздігіңізді бақылауға арналған құралдардың жеке жиынтығы.
+protection-report-page-summary = { -brand-short-name } браузері шолу кезінде жекелігіңізді фондық режимде қорғай алады. Мұнда сізге арналған қорғаныс шолуы мен желідегі қауіпсіздігіңізді басқару саймандары берілген.
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
-protection-report-page-summary-default = { -brand-short-name } сіз шолу кезінде сіздің жекелігіңізді білдіртпей қорғайды. Бұл қорғаныс туралы, оның ішінде сіздің онлайн қауіпсіздігіңізді бақылауға арналған құралдардың жеке жиынтығы.
+protection-report-page-summary-default = { -brand-short-name } браузері шолу кезінде жекелігіңізді фондық режимде қорғайды. Мұнда сізге арналған қорғаныс шолуы мен желідегі қауіпсіздігіңізді басқару саймандары берілген.
 protection-report-settings-link = Жекелік және қауіпсіздік баптауларын басқару
-etp-card-title-always = Бақылаудан кеңейтілген қорғаныс: Әрқашан іске қосылған
-etp-card-title-custom-not-blocking = Бақылаудан кеңейтілген қорғаныс: СӨНДІРІЛГЕН
-etp-card-content-description = { -brand-short-name } компанияларды интернетте сізді жасырын түрде бақылауын автоматты түрде тоқтатады.
-protection-report-etp-card-content-custom-not-blocking = Барлық қорғаныс қазіргі уақытта сөндірілген. { -brand-short-name } қорғаныс баптауларын өзгерту арқылы қай трекерлерді бұғаттау керектігін таңдаңыз.
+etp-card-title-always = Бақылаудан кеңейтілген қорғаныс: Әрқашан қосулы
+etp-card-title-custom-not-blocking = Бақылаудан кеңейтілген қорғаныс: СӨНДІРУЛІ
+etp-card-content-description = { -brand-short-name } браузері компаниялардың вебтегі әрекеттеріңізді жасырын қадағалауына автоматты түрде кедергі жасайды.
+protection-report-etp-card-content-custom-not-blocking = Қазір барлық қорғаныс құралдары сөндірулі. Қай трекерлерді бұғаттау керегін { -brand-short-name } браузерінің қорғаныс баптауларынан таңдаңыз.
 protection-report-manage-protections = Баптауларды басқару
 # This string is used to label the X axis of a graph. Other days of the week are generated via Intl.DateTimeFormat,
 # capitalization for this string should match the output for your locale.
 graph-today = Бүгін
 # This string is used to describe the graph for screenreader users.
 graph-legend-description = Осы аптада бұғатталған трекерлердің әр түрінің жалпы санын көрсететін график.
-social-tab-title = Әлеуметтік желілер трекерлері
-social-tab-contant = Әлеуметтік желілер басқа веб-сайттарға сіз желіде не жасайтынын, қарайтынын және көретінін бақылау үшін трекерлерді орнатады. Бұл әлеуметтік желі компанияларына сіз әлеуметтік желі профилінде қалдырған ақпараттан бөлек сіз туралы көбірек білуге мүмкін етеді. <a data-l10n-name="learn-more-link">Көбірек білу</a>
-cookie-tab-title = Сайтаралық бақылайтын cookie файлдары
-cookie-tab-content = Бұл cookie файлдары Интернетте не істегеніңіз туралы мәліметтер жинау үшін сайттан сайтқа соңыңыздан еріп жүреді. Оларды жарнама берушілер мен аналитикалық компаниялар сияқты үшінші тараптар орнатады. Сайтаралық бақылайтын cookie файлдарын бұғаттау сіздің айналаңыздағы жарнама санын азайтады. <a data-l10n-name="learn-more-link">Көбірек білу</a>
-tracker-tab-title = Бақылайтын құрама
-tracker-tab-description = Веб-сайттар бақылау кодымен сыртқы жарнама, видео және басқа құраманы жүктей алады. Бақылайтын құраманы бұғаттау сайттардың жылдамдау жүктелуіне көмектеседі, бірақ, кейбір батырмалар, формалар және кіру өрістері жасамауы мүмкін. <a data-l10n-name="learn-more-link">Көбірек білу</a>
-fingerprinter-tab-title = Цифрлық баспаны жинаушылар
-fingerprinter-tab-content = Цифрлық баспаны жинаушылар сіздің профиліңізді жасау үшін браузер мен компьютерден параметрлерді жинайды. Бұл цифрлық саусақ ізін қолдана отырып, олар сізді әртүрлі веб-сайттар бойынша қадағалай алады. <a data-l10n-name="learn-more-link">Көбірек білу</a>
+social-tab-title = Әлеуметтік желі трекерлері
+social-tab-contant = Әлеуметтік желілер Интернетте не істейтініңізді, нені қарайтыныңызды және нені көретініңізді қадағалау үшін басқа веб-сайттарға трекерлер орналастырады. Осылайша олар профиліңізде бөліскен ақпараттан бөлек, сіз туралы қосымша деректер жинай алады. <a data-l10n-name="learn-more-link">Көбірек білу</a>
+cookie-tab-title = Сайтаралық бақылауға арналған cookie файлдары
+cookie-tab-content = Бұл cookie файлдары Интернеттегі әрекеттеріңіз туралы деректер жинау үшін сізді бір сайттан екіншісіне өткенде қадағалайды. Оларды жарнама берушілер мен талдау компаниялары сияқты үшінші тараптар орнатады. Мұндай cookie файлдарын бұғаттау әр сайтқа өткенде алдыңыздан қайта шығатын жарнамаларды азайтады. <a data-l10n-name="learn-more-link">Көбірек білу</a>
+tracker-tab-title = Бақылау мазмұны
+tracker-tab-description = Веб-сайттар сыртқы көздерден бақылау коды бар жарнама, видео және басқа мазмұнды жүктей алады. Мұндай мазмұнды бұғаттау сайттарды жылдам жүктеуге көмектеседі, бірақ кей батырма, форма мен кіру өрісі жұмыс істемеуі мүмкін. <a data-l10n-name="learn-more-link">Көбірек білу</a>
+fingerprinter-tab-title = Цифрлық саусақ ізін жинаушылар
+fingerprinter-tab-content = Цифрлық саусақ ізін жинаушылар профиліңізді жасау үшін браузеріңіз бен компьютеріңіздің баптаулары туралы ақпарат жинайды. Сол цифрлық із арқылы олар сізді әртүрлі веб-сайтта қадағалай алады. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 cryptominer-tab-title = Криптомайнерлер
-cryptominer-tab-content = Криптомайнерлер жүйеңіздің есептеу қуатын цифрлық валютаны алу үшін қолданады. Криптомайнерлік скрипттер батареяны отырғызып, компьютерді тежейді және қуат шығындарын көбейтеді. <a data-l10n-name="learn-more-link">Көбірек білу</a>
+cryptominer-tab-content = Криптомайнерлер жүйеңіздің есептеу қуатын цифрлық валюта өндіруге жұмсайды. Криптомайнинг скрипттері батарея қуатын азайтып, компьютерді баяулатады және электр шығынын көбейтуі мүмкін. <a data-l10n-name="learn-more-link">Көбірек білу</a>
 protections-close-button2 =
     .aria-label = Жабу
     .title = Жабу
-mobile-app-title = Көбірек құрылғылар арасында жарнама трекерлерін бұғаттаңыз
-mobile-app-card-content = Құрамында жарнамалық трекерлерден қорғанысы бар мобильді браузерді қолданыңыз.
+mobile-app-title = Басқа құрылғыларыңызда да жарнама трекерлерін бұғаттаңыз
+mobile-app-card-content = Жарнама трекерлерінен кіріктірілген қорғанысы бар мобильді браузерді қолданыңыз.
 mobile-app-links = <a data-l10n-name="android-mobile-inline-link">Android</a> және <a data-l10n-name="ios-mobile-inline-link">iOS</a> үшін { -brand-product-name } браузері.
 lockwise-title = Парольдерді енді ешқашан ұмытпаңыз
 passwords-title-logged-in = Парольдеріңізді басқару
-passwords-header-content = { -brand-product-name } парольдеріңізді браузерде қауіпсіз түрде сақтайды.
-lockwise-header-content-logged-in = Парольдеріңізді барлық құрылғыларыңызда қауіпсіз түрде сақтау және синхрондау.
+passwords-header-content = { -brand-product-name } браузері парольдеріңізді қауіпсіз сақтайды.
+lockwise-header-content-logged-in = Парольдеріңізді барлық құрылғыларыңызда қауіпсіз сақтап, синхрондаңыз.
 protection-report-passwords-save-passwords-button = Парольдерді сақтау
     .title = Парольдерді сақтау
 protection-report-passwords-manage-passwords-button = Парольдерді басқару
@@ -65,7 +65,7 @@ protection-report-passwords-manage-passwords-button = Парольдерді б�
 # $count (Number) - Number of passwords exposed in data breaches.
 lockwise-scanned-text-breached-logins =
     { $count ->
-       *[other] { $count } пароль деректердің бұзылуында болуы мүмкін.
+       *[other] { $count } пароль тарап кеткен деректердің арасында болуы мүмкін.
     }
 # While English doesn't use the number in the plural form, you can add $count to your language
 # if needed for grammatical reasons.
@@ -73,83 +73,83 @@ lockwise-scanned-text-breached-logins =
 # $count (Number) - Number of passwords stored in Lockwise.
 lockwise-scanned-text-no-breached-logins =
     { $count ->
-       *[other] Сіздің парольдеріңіз сенімді сақталуда.
+       *[other] Парольдеріңіз қауіпсіз сақталып тұр.
     }
-lockwise-how-it-works-link = Ол қалай жұмыс істейді
-monitor-title = Деректердің ұрлануын бақылау
+lockwise-how-it-works-link = Бұл қалай жұмыс істейді
+monitor-title = Деректердің тарап кетуін бақылау
 monitor-link = Бұл қалай жұмыс істейді
-monitor-header-content-no-account = Белгілі бір деректердің бұзылуына қатысқаныңызды және жаңа бұзушылықтар туралы ескертулер алу үшін { -monitor-brand-name } тексеріңіз.
-monitor-header-content-signed-in = { -monitor-brand-name } сіздің ақпаратыңыз белгілі деректерді бұзуда табылса, сізге ескертеді.
-monitor-sign-up-link = Бұзушылық туралы ескертулерге жазылу
-    .title = Бұзушылық туралы ескертулерге { -monitor-brand-name } арқылы жазылу
-auto-scan = Бүгін автоматты түрде сканерленді
+monitor-header-content-no-account = Деректеріңіз белгілі бір оқиғада тарап кеткен-кетпегенін тексеріп, жаңа оқиғалар туралы ескерту алу үшін { -monitor-brand-name } қызметін пайдаланыңыз.
+monitor-header-content-signed-in = { -monitor-brand-name } қызметі ақпаратыңыз тарап кеткен деректердің арасынан табылса, ескертеді.
+monitor-sign-up-link = Деректердің тарап кетуі туралы ескертулерге жазылу
+    .title = Деректердің тарап кетуі туралы ескертулерге { -monitor-brand-name } арқылы жазылу
+auto-scan = Бүгін автоматты түрде тексерілді
 monitor-emails-tooltip =
-    .title = { -monitor-brand-short-name } адресінен бақыланатын эл. пошта адрестерін қарау
+    .title = { -monitor-brand-short-name } қызметінде бақыланатын электрондық пошта адрестерін қарау
 monitor-breaches-tooltip =
-    .title = { -monitor-brand-short-name } адресінен белгілі деректер бұзушылықтарын қарау
+    .title = { -monitor-brand-short-name } қызметінде деректердің тарап кеткен белгілі оқиғаларын қарау
 monitor-passwords-tooltip =
-    .title = { -monitor-brand-short-name } адресінен ашылған парольдерді қарау
+    .title = { -monitor-brand-short-name } қызметінде тарап кеткен парольдерді қарау
 # This string is displayed after a large numeral that indicates the total number
 # of email addresses being monitored. Don’t add $count to
 # your localization, because it would result in the number showing twice.
 info-monitored-emails =
     { $count ->
-       *[other] Бақыланатын эл. пошта адрестері
+       *[other] Бақыланатын электрондық пошта адресі
     }
 # This string is displayed after a large numeral that indicates the total number
 # of known data breaches. Don’t add $count to
 # your localization, because it would result in the number showing twice.
 info-known-breaches-found =
     { $count ->
-       *[other] Ішінен сіздің ақпаратыңыз табылған белгілі деректерді бұзушылықтары
+       *[other] Ақпаратыңыз тарап кеткен белгілі оқиға
     }
 # This string is displayed after a large numeral that indicates the total number
 # of known data breaches that are marked as resolved by the user. Don’t add $count
 # to your localization, because it would result in the number showing twice.
 info-known-breaches-resolved =
     { $count ->
-       *[other] Шешілген деп белгіленген белгілі деректер бұзушылықтары
+       *[other] Шешілді деп белгіленген деректердің тарап кету оқиғасы
     }
 # This string is displayed after a large numeral that indicates the total number
 # of exposed passwords. Don’t add $count to
 # your localization, because it would result in the number showing twice.
 info-exposed-passwords-found =
     { $count ->
-       *[other] Барлық бұзушылықтардан ашылған парольдер
+       *[other] Барлық оқиғада тарап кеткен пароль
     }
 # This string is displayed after a large numeral that indicates the total number
 # of exposed passwords that are marked as resolved by the user. Don’t add $count
 # to your localization, because it would result in the number showing twice.
 info-exposed-passwords-resolved =
     { $count ->
-       *[other] Шешілмеген бұзушылықтарда ашылған парольдер
+       *[other] Шешілмеген оқиғаларда тарап кеткен пароль
     }
 monitor-no-breaches-title = Жақсы жаңалық!
-monitor-no-breaches-description = Сізде белгілі бұзушылықтар жоқ. Егер бұл өзгерсе, біз сізге хабарлаймыз.
-monitor-view-report-link = Есептемені қарау
-    .title = { -monitor-brand-short-name } ішінде бұзушылықтарды шешу
-monitor-breaches-unresolved-title = Деерктер бұзушылықтарын шешу
-monitor-breaches-unresolved-description = Бұзушылық туралы егжей-тегжейлі мәліметтерді қарап шыққаннан кейін және ақпаратты қорғау үшін шаралар қабылдағаннан кейін сіз бұзушылықтарды шешілген ретінде белгілей аласыз.
-monitor-manage-breaches-link = Бұзушылықтарды басқару
-    .title = Бұзушылықтарды { -monitor-brand-short-name } арқылы басқару
-monitor-breaches-resolved-title = Тамаша! Сіз барлық белгілі бұзушылықтарды шешіп алдыңыз.
-monitor-breaches-resolved-description = Егер сіздің электронды поштаңыз қандай да бір жаңа бұзушылықтарда пайда болса, біз сізге хабарлаймыз.
+monitor-no-breaches-description = Деректеріңіздің тарап кеткені туралы белгілі оқиға жоқ. Жағдай өзгерсе, хабарлаймыз.
+monitor-view-report-link = Есепті қарау
+    .title = { -monitor-brand-short-name } қызметінде деректердің тарап кету мәселелерін шешу
+monitor-breaches-unresolved-title = Деректердің тарап кету мәселелерін шешу
+monitor-breaches-unresolved-description = Оқиғаның мәліметтерін қарап, ақпаратыңызды қорғау шараларын қабылдаған соң, оны шешілді деп белгілей аласыз.
+monitor-manage-breaches-link = Деректердің тарап кету оқиғаларын басқару
+    .title = Деректердің тарап кету оқиғаларын { -monitor-brand-short-name } арқылы басқару
+monitor-breaches-resolved-title = Тамаша! Белгілі оқиғалардың бәрін шешілді деп белгіледіңіз.
+monitor-breaches-resolved-description = Электрондық пошта адресіңіз жаңадан тарап кеткен деректердің арасынан табылса, хабарлаймыз.
 # Variables:
 # $numBreachesResolved (Number) - Number of breaches marked as resolved by the user on Monitor.
 # $numBreaches (Number) - Number of breaches in which a user's data was involved, detected by Monitor.
 monitor-partial-breaches-title =
     { $numBreaches ->
-       *[other] { $numBreaches } ішінен { $numBreachesResolved } деректер бұзушылығы шешілді
+       *[other] { $numBreaches } оқиғаның ішінен { $numBreachesResolved } оқиға шешілді деп белгіленді
     }
 # Variables:
 # $percentageResolved (Number) - Percentage of breaches marked as resolved by a user on Monitor.
-monitor-partial-breaches-percentage = { $percentageResolved }% дайын
+monitor-partial-breaches-percentage = { $percentageResolved }% орындалды
 monitor-partial-breaches-motivation-title-start = Керемет бастама!
 monitor-partial-breaches-motivation-title-middle = Жалғастырыңыз!
 monitor-partial-breaches-motivation-title-end = Бітуге сәл қалды! Жалғастырыңыз.
-monitor-partial-breaches-motivation-description = Деректер бұзушылықтардың қалғанын { -monitor-brand-short-name } арқылы шешіңіз.
-monitor-resolve-breaches-link = Деректер бұзушылықтарын шешу
-    .title = Деректер бұзушылықтарын { -monitor-brand-short-name } арқылы шешу
+monitor-partial-breaches-motivation-description = Деректердің тарап кетуіне қатысты қалған мәселелерді { -monitor-brand-short-name } арқылы шешіңіз.
+monitor-resolve-breaches-link = Деректердің тарап кету мәселелерін шешу
+    .title = Деректердің тарап кету мәселелерін { -monitor-brand-short-name } арқылы шешу
 
 ## The title attribute is used to display the type of protection.
 ## The aria-label is spoken by screen readers to make the visual graph accessible to blind users.
@@ -159,43 +159,43 @@ monitor-resolve-breaches-link = Деректер бұзушылықтарын ш
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Әлеуметтік желілер трекерлері
     .aria-label =
         { $count ->
-           *[other] { $count } әлеуметтік желілер трекері ({ $percentage }%)
+           *[other] { $count } әлеуметтік желі трекері ({ $percentage }%)
         }
+    .title = Әлеуметтік желі трекерлері
 bar-tooltip-cookie =
-    .title = Сайтаралық бақылайтын cookie файлдары
     .aria-label =
         { $count ->
-           *[other] { $count } сайтаралық бақылайтын cookie файл ({ $percentage }%)
+           *[other] { $count } сайтаралық бақылауға арналған cookie файлы ({ $percentage }%)
         }
+    .title = Сайтаралық бақылауға арналған cookie файлдары
 bar-tooltip-tracker =
-    .title = Бақылайтын құрама
     .aria-label =
         { $count ->
-           *[other] { $count } бақылайтын құрама ({ $percentage }%)
+           *[other] { $count } бақылау мазмұнының элементі ({ $percentage }%)
         }
+    .title = Бақылау мазмұны
 bar-tooltip-fingerprinter =
-    .title = Баспаны жинаушылар
     .aria-label =
         { $count ->
-           *[other] { $count } баспаны жинаушы ({ $percentage }%)
+           *[other] { $count } цифрлық саусақ ізін жинаушы ({ $percentage }%)
         }
+    .title = Цифрлық саусақ ізін жинаушылар
 bar-tooltip-cryptominer =
-    .title = Криптомайнерлер
     .aria-label =
         { $count ->
            *[other] { $count } криптомайнер ({ $percentage }%)
         }
+    .title = Криптомайнерлер
 # Privacy Metrics Card
 privacy-metrics-title = Жекелікті қорғау
 # Variables:
 #   $count (Number) - Total number of trackers blocked this week
 privacy-metrics-blocked-this-week =
     { $count ->
-        [one] Осы аптада { $count } блокталды
-       *[other] Осы аптада { $count } блокталды
+        [one] Осы аптада { $count } бұғатталды
+       *[other] Осы аптада { $count } бұғатталды
     }
 # Variables:
 #   $count (Number) - Number of trackers blocked
@@ -208,15 +208,15 @@ privacy-metrics-trackers =
 #   $count (Number) - Number of fingerprinters blocked
 privacy-metrics-fingerprinters =
     { $count ->
-        [one] { $count } цифрлық саусақ іздерін жинаушы
-       *[other] { $count } цифрлық саусақ іздерін жинаушы
+        [one] { $count } цифрлық саусақ ізін жинаушы
+       *[other] { $count } цифрлық саусақ ізін жинаушы
     }
 # Variables:
 #   $count (Number) - Number of tracking cookies blocked
 privacy-metrics-cookies =
     { $count ->
-        [one] { $count } бақылау cookie файлы
-       *[other] { $count } бақылау cookie файлы
+        [one] { $count } бақылауға арналған cookie файлы
+       *[other] { $count } бақылауға арналған cookie файлы
     }
 # Variables:
 #   $count (Number) - Number of social trackers blocked
@@ -225,23 +225,23 @@ privacy-metrics-social =
         [one] { $count } әлеуметтік желі трекері
        *[other] { $count } әлеуметтік желі трекері
     }
-privacy-metrics-empty = Бұл аптада ешқандай трекерлер бұғатталған жоқ. { -brand-short-name } сізді шолу кезінде келесі қауіптерден қорғайды.
+privacy-metrics-empty = Осы аптада трекер бұғатталмады. { -brand-short-name } браузері шолу кезінде сізді мына қауіптерден қорғайды.
 privacy-metrics-loading = Қорғаныс статистикасы жүктелуде…
-privacy-metrics-error = Қорғаныс статистикасын жүктеу мүмкін емес.
-privacy-metrics-private-window = { -brand-short-name } жекелік терезелерінде трекерлерді бұғаттауды жалғастырады, бірақ, не бұғатталғанын жазып отырмайды.
+privacy-metrics-error = Қорғаныс статистикасын жүктеу мүмкін болмады.
+privacy-metrics-private-window = { -brand-short-name } браузері жекелік шолу терезелерінде де трекерлерді бұғаттайды. Бұғатталған трекерлер туралы жазба сақталмайды.
 
 ## VPN promo card and banner
 
-protections-vpn-title = Жекелікті қорғауды браузер сыртына да алыңыз.
-protections-vpn-header-content = Құрылғыңызды толығымен { -mozilla-vpn-brand-name } арқылы қорғаңыз. Бір рет басу барлық трафикті шифрлейді және орналасқан жеріңізді жасырады.
-protections-get-vpn-link = { -mozilla-vpn-brand-name } алу
-protections-vpn-title-subscribed = VPN: Жазылған
+protections-vpn-title = Жекелігіңізді браузерден тыс жерде де қорғаңыз
+protections-vpn-header-content = Құрылғыңызды толығымен { -mozilla-vpn-brand-name } арқылы қорғаңыз. Бір рет бассаңыз, барлық трафик шифрленіп, орналасқан жеріңіз жасырылады.
+protections-get-vpn-link = { -mozilla-vpn-brand-name } қызметін алу
+protections-vpn-title-subscribed = VPN: жазылым белсенді
 # Variables
 #   $count (number): Number of devices
 protections-vpn-header-content-subscribed =
     { $count ->
-       *[other] { -mozilla-vpn-brand-name } пайдалану барлық трафигіңізді шифрлейді және орналасқан жеріңізді жасырады — { $count } құрылғыға дейін. Жазылымыңыздан барынша пайда алыңыз — оны <a data-l10n-name="playstore-link">Google Play Store</a> немесе <a data-l10n-name="appstore-link">Apple App Store</a> дүкендерінен қосыңыз.
+       *[other] { -mozilla-vpn-brand-name } қызметі барлық трафигіңізді шифрлеп, орналасқан жеріңізді жасырады. Оны { $count } құрылғыға дейін қолдана аласыз. Жазылымды толық пайдалану үшін қолданбаны <a data-l10n-name="playstore-link">Google Play Store</a> немесе <a data-l10n-name="appstore-link">Apple App Store</a> дүкенінен жүктеп алыңыз.
     }
-protections-vpn-banner-header = Браузерден тыс жерлерге таралатын қорғаныс
-protections-vpn-banner-content = { -mozilla-vpn-brand-name } қызметін қауіпсіз қолданып көріңіз және TechRadar компаниясының «жылдамдығы, қарапайымдылығы және ай сайынғы төмен бағасы оны қарап шығуға тұрарлық» деген сөзінің себебін түсініңіз.
-protections-vpn-banner-link = { -mozilla-vpn-brand-name } алу
+protections-vpn-banner-header = Браузерден тыс жерде де қорғаныс
+protections-vpn-banner-content = { -mozilla-vpn-brand-name } қызметін тәуекелсіз байқап көріңіз. TechRadar оны «жылдамдығы, қолдану оңайлығы және айлық бағасының төмендігі үшін қарап көруге тұрарлық» деп бағалайды.
+protections-vpn-banner-link = { -mozilla-vpn-brand-name } қызметін алу

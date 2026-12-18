@@ -38,24 +38,24 @@ home-homepage-custom-homepage-button =
 
 # Subheader on the Custom Homepage subpage. Followed by a form to enter URLs and a list of URLs already saved, if any.
 home-custom-homepage-card-header =
-    .label = Веб-сайт адрес(тер)і
+    .label = Веб-сайт адрестері
 home-custom-homepage-address =
-    .placeholder = Адресті енгізу
+    .placeholder = Адресті енгізіңіз
 home-custom-homepage-address-button =
     .label = Адресті қосу
 # Shown when no custom websites/URLs to use as a homepage have been added yet
 home-custom-homepage-no-results =
-    .label = Әлі ешқандай веб-сайт қосылмаған.
+    .label = Веб-сайттар әлі қосылмады.
 home-custom-homepage-delete-address-button =
     .aria-label = Адресті өшіру
     .title = Адресті өшіру
 # Further options to use when setting the home page. Two action buttons are placed in line with this prompt
 # to replace the current home page with a currently open page or bookmark.
 home-custom-homepage-replace-with-prompt =
-    .label = Немен алмастыру
+    .label = Алмастыру нұсқалары
 # Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
 home-custom-homepage-current-pages-button =
-    .label = Ағымдағы ашық беттер
+    .label = Қазір ашық беттер
 # Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
 home-custom-homepage-bookmarks-button =
     .label = Бетбелгілер…
@@ -67,7 +67,7 @@ home-prefs-content-header =
 home-prefs-search-header2 =
     .label = Іздеу
 home-prefs-stories-header2 =
-    .description = { -brand-product-name } отбасының таңдауы бойынша ұсынылған ерекше мазмұн
+    .description = { -brand-product-name } ұжымы іріктеген таңдаулы материалдар
     .label = Хикаялар
 home-prefs-widgets-header =
     .label = Виджеттер
@@ -84,9 +84,9 @@ home-prefs-sports-widget-header =
 home-prefs-clocks-header =
     .label = Сағат
 home-prefs-mission-message2 =
-    .message = Біздің демеушілеріміз жақсырақ интернет құру миссиямызға қолдау көрсетеді.
+    .message = Демеушілеріміз вебті жақсартуға көмектеседі.
 home-prefs-manage-topics-link2 =
-    .label = Темаларды басқару
+    .label = Тақырыптарды басқару
 home-prefs-manage-widgets-link =
     .label = Виджеттерді басқару
 home-prefs-choose-wallpaper-link2 =
@@ -97,7 +97,7 @@ home-prefs-firefox-logo-header =
 # The user must select Firefox Home as their homepage for either new tabs or new windows to enable
 # the features in settings.
 home-prefs-firefox-home-disabled-notice =
-    .message = Бұл мүмкіндіктерді пайдалану үшін жаңа беттерді немесе жаңа терезелерді { -firefox-home-brand-name } күйіне орнатыңыз.
+    .message = Бұл мүмкіндіктерді пайдалану үшін жаңа беттерге немесе жаңа терезелерге { -firefox-home-brand-name } нұсқасын таңдаңыз.
 # Variables:
 #   $num (number) - Number of rows displayed
 home-prefs-sections-rows-option-srd =
@@ -112,10 +112,10 @@ home-prefs-sections-rows-option-srd =
 home-prefs-homepage-extension-option =
     .label = Кеңейту ({ $extension })
 home-restore-defaults-srd =
-    .label = Бастапқы мәндерін қайтару
+    .label = Бастапқы мәндерді қалпына келтіру
     .accesskey = ы
 home-mode-choice-default-fx-srd =
-    .label = { -firefox-home-brand-name } (Үнсіз келісім бойынша)
+    .label = { -firefox-home-brand-name } (үнсіз келісім бойынша)
 home-mode-choice-custom-srd =
     .label = Таңдауыңызша URL адрестері…
 home-mode-choice-blank-srd =
@@ -125,9 +125,9 @@ home-prefs-shortcuts-header-srd =
 home-prefs-shortcuts-select =
     .aria-label = Жарлықтар
 home-prefs-shortcuts-by-option-sponsored-srd =
-    .label = Демеушілік жарлықтары
+    .label = Демеушілердің жарлықтары
 home-prefs-recommended-by-option-sponsored-stories-srd =
-    .label = Демеушілер мақалалары
+    .label = Демеушілердің мақалалары
 home-prefs-highlights-option-visited-pages-srd =
     .label = Қаралған беттер
 home-prefs-highlights-options-bookmarks-srd =
@@ -135,14 +135,14 @@ home-prefs-highlights-options-bookmarks-srd =
 home-prefs-highlights-option-most-recent-download-srd =
     .label = Ең соңғы жүктеме
 home-prefs-recent-activity-header-srd =
-    .label = Соңғы белсенділігі
+    .label = Соңғы әрекеттер
 home-prefs-recent-activity-select =
-    .aria-label = Соңғы белсенділігі
+    .aria-label = Соңғы әрекеттер
 home-prefs-weather-header-srd =
     .label = Ауа райы
 home-prefs-support-firefox-header-srd =
-    .label = { -brand-product-name } қолдау
-home-prefs-mission-message-learn-more-link-srd = Қалай екенін білу
+    .label = { -brand-product-name } браузерін қолдау
+home-prefs-mission-message-learn-more-link-srd = Қалай қолдау көрсетілетінін білу
 
 ## Strings for the Privacy widget
 
@@ -169,8 +169,8 @@ newtab-privacy-widget-label =
 #   $count (number) - Number of trackers blocked today
 newtab-privacy-trackers-blocked-today =
     { $count ->
-        [one] Бүгін блокталған трекер
-       *[other] Бүгін блокталған трекерлер
+        [one] Бүгін бұғатталған трекер
+       *[other] Бүгін бұғатталған трекер
     }
 # Second line of the readout, under the large number and "Trackers blocked
 # today". Counts the sites those trackers were blocked on. The English is
@@ -187,20 +187,20 @@ newtab-privacy-across-sites =
 ## Privacy widget — empty state
 
 # Shown when no trackers have been blocked yet today.
-newtab-privacy-empty-state = { -brand-short-name } трекерлерді автоматты түрде бұғаттайды, бұл сіздің әрекеттеріңіздің көп бөлігін жеке етіп сақтайды.
+newtab-privacy-empty-state = { -brand-short-name } браузері трекерлерді автоматты түрде бұғаттап, желідегі әрекеттеріңіздің жекелігін жақсырақ қорғайды.
 # "A running tally" is an informal way to say a total that keeps updating as it goes.
 # Here we are referring to the number of trackers blocked, which increases as the user browses.
 # An alternative can be "See a running total here"
-newtab-privacy-empty-state-tally = Жалпы қорытындыны мына жерден қараңыз.
+newtab-privacy-empty-state-tally = Бұғатталған трекерлердің жаңарып отыратын санын осы жерден көре аласыз.
 # Shorter empty-state copy for the small card, shown as two separate lines.
-newtab-privacy-empty-state-small-title = Азырақ трекер, жылдамырақ шолу.
-newtab-privacy-empty-state-small-message = Блоктауды бастау үшін шолыңыз.
+newtab-privacy-empty-state-small-title = Трекер аз, шолу жылдам.
+newtab-privacy-empty-state-small-message = Шолуды бастағанда трекерлер бұғатталады.
 
 ## Privacy widget — Enhanced Tracking Protection off state
 
 # Shown when the user has turned off the Enhanced Tracking Protection setting.
-newtab-privacy-etp-off-faster-browsing = Жылдамырақ шолу. Азырақ трекерлер.
-newtab-privacy-etp-off-turn-on-tracking = Блоктауды бастау үшін баптауларда бақылау қорғанысын іске қосыңыз.
+newtab-privacy-etp-off-faster-browsing = Шолу жылдам. Трекер аз.
+newtab-privacy-etp-off-turn-on-tracking = Трекерлерді бұғаттау үшін баптаулардан бақылаудан қорғауды қосыңыз.
 
 ## Privacy widget — informational messages
 ##
@@ -208,57 +208,57 @@ newtab-privacy-etp-off-turn-on-tracking = Блоктауды бастау үші
 ## "-cta" button label sharing the same id stem (the CTA button isn't rendered
 ## yet; the labels are authored so the pairing is ready).
 
-newtab-privacy-message-info-1 = { -brand-short-name } сіз шолу жасаған кезде трекерлерді автоматты түрде бұғаттайды.
-newtab-privacy-message-info-1-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-2 = Трекерлерді бұғаттау компаниялардың сізді онлайн бақылауына жол бермейді.
-newtab-privacy-message-info-2-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-3 = Көптеген сайттарда трекерлер бар, сондықтан сіз бұрын-соңды кірмеген компаниялар сізді онлайн режимінде қадағалай алады.
-newtab-privacy-message-info-3-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-4 = { -brand-short-name } таңдау үнсіз келісім бойынша қорғанысты таңдауды білдіреді.
-newtab-privacy-message-info-4-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-5 = Трекерлерді бұғаттау сізді сайттар бойынша бақылай алатын компаниялардың азырақ болғанын білдіреді.
-newtab-privacy-message-info-5-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-6 = Деректеріңізді { -brand-short-name } ішінде сақтаңыз. Біз оны ешқашан сатпаймыз, бірақ басқа браузерлер сатуы мүмкін.
+newtab-privacy-message-info-1 = { -brand-short-name } браузері шолу кезінде трекерлерді автоматты түрде бұғаттайды.
+newtab-privacy-message-info-1-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-2 = Трекерлерді бұғаттау компаниялардың желідегі әрекеттеріңізді қадағалауына кедергі жасайды.
+newtab-privacy-message-info-2-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-3 = Көптеген сайтта трекер бар. Сондықтан сайттарына мүлде кірмеген компаниялар да желідегі әрекеттеріңізді қадағалауы мүмкін.
+newtab-privacy-message-info-3-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-4 = { -brand-short-name } браузерінде қорғаныс бастапқыдан қосулы.
+newtab-privacy-message-info-4-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-5 = Трекерлерді бұғаттау әртүрлі сайтта сізді қадағалай алатын компаниялар санын азайтады.
+newtab-privacy-message-info-5-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-6 = Деректеріңізді { -brand-short-name } браузерінде сақтаңыз. Біз деректеріңізді ешқашан сатпаймыз. Басқа браузерлер оларды сатуы мүмкін.
 newtab-privacy-message-info-6-cta = Көбірек білу
-newtab-privacy-message-info-7 = { -brand-short-name } қандай трекерлерді бұғаттағанын қарау
-newtab-privacy-message-info-7-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-8 = { -brand-short-name } арқылы шолу { -vendor-short-name } компаниясының жақсырақ Интернет миссиясын қолдайды.
+newtab-privacy-message-info-7 = { -brand-short-name } браузері қандай трекерлерді бұғаттағанын қараңыз.
+newtab-privacy-message-info-7-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-8 = { -brand-short-name } браузерін пайдалану арқылы { -vendor-short-name } ұйымының вебті жақсарту мақсатын қолдайсыз.
 newtab-privacy-message-info-8-cta = Көбірек білу
-newtab-privacy-message-info-9 = Кірістірілген жекелік үшін { -brand-short-name } браузерін негізгі браузер етіп жасаңыз.
-newtab-privacy-message-info-9-cta = Негізгі браузер қылу
-newtab-privacy-message-info-10 = Күшті, бірегей логиндерді барлық жерде пайдалану үшін парольдерді { -brand-short-name } ішінде сақтаңыз.
+newtab-privacy-message-info-9 = Кіріктірілген жекелік қорғанысын пайдалану үшін { -brand-short-name } браузерін негізгі етіңіз.
+newtab-privacy-message-info-9-cta = Негізгі браузер ету
+newtab-privacy-message-info-10 = Әр тіркелгіге берік әрі бірегей пароль қолданып, оларды { -brand-short-name } браузерінде сақтаңыз.
 newtab-privacy-message-info-10-cta = Парольдерге өту
-newtab-privacy-message-info-11 = { -brand-short-name } шолуыңызды жеке етуге қалай көмектесетінін біліңіз.
+newtab-privacy-message-info-11 = { -brand-short-name } браузері шолу кезінде жекелігіңізді қалай қорғайтынын біліңіз.
 newtab-privacy-message-info-11-cta = Көбірек білу
-newtab-privacy-message-info-12 = Трекерлерді бұғаттау шектеулі деректер жоспарларында өткізу қабілеттілігін үнемдеуге көмектеседі.
-newtab-privacy-message-info-12-cta = Қорғаныстарды қарау
-newtab-privacy-message-info-13 = { -brand-short-name } трекерлерді бұғаттайды, бұл ағынды медиа үшін өткізу қабілеттілігін босатады.
-newtab-privacy-message-info-13-cta = Қорғаныстарды қарау
+newtab-privacy-message-info-12 = Трекерлерді бұғаттау трафигі шектеулі тарифте дерек көлемін үнемдеуге көмектеседі.
+newtab-privacy-message-info-12-cta = Қорғаныс шараларын қарау
+newtab-privacy-message-info-13 = { -brand-short-name } браузері трекерлерді бұғаттап, желі жүктемесін азайтады. Соның арқасында видео мен дыбыс кідіріссіз ойнатылады.
+newtab-privacy-message-info-13-cta = Қорғаныс шараларын қарау
 
 ## Privacy widget — promotional messages
 ##
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each
 ## has a body plus a matched "-cta" button label.
 
-newtab-privacy-message-promo-monitor-1 = Жеке ақпаратыңыз деректер ұрлануында көріне ме, соны біліңіз.
+newtab-privacy-message-promo-monitor-1 = Жеке деректеріңіз тарап кеткен деректердің арасында бар-жоғын тексеріңіз.
 newtab-privacy-message-promo-monitor-1-cta = Көбірек білу
-newtab-privacy-message-promo-monitor-2 = 20 электрондық поштаға дейін деректердің бұзылуын тегін бақылау арқылы ақпаратыңызды қорғаңыз.
+newtab-privacy-message-promo-monitor-2 = Деректеріңізді қорғау үшін 20-ға дейінгі электрондық пошта адресін деректердің таралып кетуіне тегін тексеріп отырыңыз.
 newtab-privacy-message-promo-monitor-2-cta = Көбірек білу
-newtab-privacy-message-promo-signin-1 = { -vendor-short-name } тіркелгіңізбен құрылғылар арасында бетбелгілерді, парольдер және беттерді шифрленген күйде сақтаңыз.
+newtab-privacy-message-promo-signin-1 = { -vendor-short-name } тіркелгісі арқылы бетбелгілеріңізді, парольдеріңізді және беттеріңізді құрылғылар арасында шифрленген күйде сақтаңыз.
 newtab-privacy-message-promo-signin-1-cta = Кіру
-newtab-privacy-message-promo-vpn-1 = Қоғамдық Wi-Fi арқылы сауда жасайсыз ба? Қосымша қорғаныс үшін кіріктірілген VPN іске қосыңыз.
-newtab-privacy-message-promo-vpn-1-cta = VPN ашу
-newtab-privacy-message-promo-vpn-2 = Әуежайдағы Wi-Fi желісін пайдаланасыз ба? Кірістірілген VPN қосу арқылы шолуыңызды қорғаңыз.
-newtab-privacy-message-promo-vpn-2-cta = VPN ашу
-newtab-privacy-message-promo-vpn-3 = Орналасқан жеріңізді құпия ұстау үшін кіріктірілген VPN функциясын іске қосыңыз.
-newtab-privacy-message-promo-vpn-3-cta = VPN ашу
-newtab-privacy-message-promo-private-window-1 = Ортақ компьютерді пайдаланған кезде құпиялырақ шолу үшін жекеілк шолу терезесін қолданып көріңіз.
+newtab-privacy-message-promo-vpn-1 = Жалпыға ортақ Wi-Fi желісінде сауда жасап жатырсыз ба? Қосымша қорғаныс үшін кіріктірілген VPN-ді қосыңыз.
+newtab-privacy-message-promo-vpn-1-cta = VPN-ді ашу
+newtab-privacy-message-promo-vpn-2 = Әуежайдағы Wi-Fi желісін пайдаланасыз ба? Шолу кезінде қорғану үшін кіріктірілген VPN-ді қосыңыз.
+newtab-privacy-message-promo-vpn-2-cta = VPN-ді ашу
+newtab-privacy-message-promo-vpn-3 = Орналасқан жеріңізді құпия ұстау үшін кіріктірілген VPN-ді қосыңыз.
+newtab-privacy-message-promo-vpn-3-cta = VPN-ді ашу
+newtab-privacy-message-promo-private-window-1 = Ортақ компьютерде шолу кезінде жекелігіңізді жақсырақ қорғау үшін жекелік шолу терезесін пайдаланып көріңіз.
 newtab-privacy-message-promo-private-window-1-cta = Жекелік шолу терезесін ашу
-newtab-privacy-message-promo-relay-1 = Нақты электрондық поштаңызды сенімді адамдарыңыз үшін сақтаңыз; тіркелу үшін эл.  пошта маскасын пайдаланыңыз.
+newtab-privacy-message-promo-relay-1 = Нақты электрондық пошта адресіңізді сенетін адамдарыңызға ғана беріңіз. Тіркелу үшін электрондық пошта маскасын пайдаланыңыз.
 newtab-privacy-message-promo-relay-1-cta = Маскаларды алу
-newtab-privacy-message-promo-relay-2 = Кіріс жәшігіңізді спамнан тегін электрондық пошта маскасымен қорғаңыз.
+newtab-privacy-message-promo-relay-2 = Кіріс жәшігіңізді тегін электрондық пошта маскасымен спамнан қорғаңыз.
 newtab-privacy-message-promo-relay-2-cta = Маскаларды алу
-newtab-privacy-message-promo-relay-3 = Нақты электрондық поштаңызды құпия сақтауға көмектесетін 50 тегін электрондық пошта маскасын алыңыз.
+newtab-privacy-message-promo-relay-3 = Нақты электрондық пошта адресіңізді құпия ұстауға арналған 50 тегін электрондық пошта маскасын алыңыз.
 newtab-privacy-message-promo-relay-3-cta = Маскаларды алу
 
 ## Privacy widget — celebration messages
@@ -270,58 +270,58 @@ newtab-privacy-message-promo-relay-3-cta = Маскаларды алу
 #   $count (number) - Trackers blocked this week
 newtab-privacy-message-milestone-week =
     { $count ->
-        [one] Осы аптада { $count } трекер бұғатталған. { -brand-short-name } сіздің жолыңыздан нені алып тастап жатқанын қараңыз.
-       *[other] Осы аптада { $count } трекер бұғатталған. { -brand-short-name } сіздің жолыңыздан нені алып тастап жатқанын қараңыз.
+        [one] Осы аптада { $count } трекер бұғатталды. { -brand-short-name } браузері нені бұғаттағанын қараңыз.
+       *[other] Осы аптада { $count } трекер бұғатталды. { -brand-short-name } браузері нені бұғаттағанын қараңыз.
     }
-newtab-privacy-message-milestone-week-cta = Қорғаныстарды қарау
+newtab-privacy-message-milestone-week-cta = Қорғаныс шараларын қарау
 # Variables:
 #   $count (number) - Trackers blocked this month
 newtab-privacy-message-milestone-month =
     { $count ->
-        [one] Осы айда { $count } трекер бұғатталған. Жекелікке қарай бір кішкентай қадам. Жан тыныштығы үшін бір үлкен қадам.
-       *[other] Осы айда { $count } трекер бұғатталған. Жекелікке қарай бір кішкентай қадам. Жан тыныштығы үшін бір үлкен қадам.
+        [one] Осы айда { $count } трекер бұғатталды. Жекелікті қорғаудағы шағын қадамның өзі алаңсыз шолуға көмектеседі.
+       *[other] Осы айда { $count } трекер бұғатталды. Жекелікті қорғаудағы шағын қадамның өзі алаңсыз шолуға көмектеседі.
     }
-newtab-privacy-message-milestone-month-cta = Қорғаныстарды қарау
+newtab-privacy-message-milestone-month-cta = Қорғаныс шараларын қарау
 # Variables:
 #   $count (number) - Trackers blocked this year
 newtab-privacy-message-milestone-year =
     { $count ->
-        [one] Биыл { $count } трекер бұғатталған. Бұл - жекелігіңізді қорғаудың күшті жылы.
-       *[other] Биыл { $count } трекер бұғатталған. Бұл - жекелігіңізді қорғаудың күшті жылы.
+        [one] Биыл { $count } трекер бұғатталды. Жекелігіңіз жыл бойы қорғалды.
+       *[other] Биыл { $count } трекер бұғатталды. Жекелігіңіз жыл бойы қорғалды.
     }
-newtab-privacy-message-milestone-year-cta = Қорғаныстарды қарау
+newtab-privacy-message-milestone-year-cta = Қорғаныс шараларын қарау
 # Variables:
 #   $count (number) - Trackers blocked all-time
 newtab-privacy-message-milestone-total =
     { $count ->
-        [one] { $count } трекер бұғатталған. Бұл сіздің шарттарыңыз бойынша жекелікке қарай үлкен прогресс.
-       *[other] { $count } трекер бұғатталған. Бұл сіздің шарттарыңыз бойынша жекелікке қарай үлкен прогресс.
+        [one] { $count } трекер бұғатталды. Бұл жекелігіңізді өзіңіз қалағандай қорғауға жасалған үлкен қадам.
+       *[other] { $count } трекер бұғатталды. Бұл жекелігіңізді өзіңіз қалағандай қорғауға жасалған үлкен қадам.
     }
-newtab-privacy-message-milestone-total-cta = Қорғаныстарды қарау
+newtab-privacy-message-milestone-total-cta = Қорғаныс шараларын қарау
 # Shown when today's blocked-tracker count reaches the display cap. The widget
 # shows the count, such as "100+", on its own next to this message.
-newtab-privacy-message-daily-cap2 = Трекерлердің аз болуы жекеліктің көбірек болуын білдіреді.
+newtab-privacy-message-daily-cap2 = Трекер азайса, жекелігіңіз жақсырақ қорғалады.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
-newtab-privacy-message-daily-cap = (Бүгін 100-ден астам трекер бұғатталған.) Трекерлердің аз болуы жекеліктің артуын білдіреді.
-newtab-privacy-message-daily-cap-cta = Қорғаныстарды қарау
+newtab-privacy-message-daily-cap = (Бүгін 100-ден астам трекер бұғатталды.) Трекер азайса, жекелігіңіз жақсырақ қорғалады.
+newtab-privacy-message-daily-cap-cta = Қорғаныс шараларын қарау
 # Variables:
 #   $count (number) - Consecutive days the user has had trackers blocked
 newtab-privacy-message-streak =
     { $count ->
-        [one] Сіз қатарынан { $count } күн бойы қорғалдыңыз.
-       *[other] Сіз қатарынан { $count } күн бойы қорғалдыңыз.
+        [one] Қатарынан { $count } күн бойы трекерлерден қорғалдыңыз.
+       *[other] Қатарынан { $count } күн бойы трекерлерден қорғалдыңыз.
     }
-newtab-privacy-message-streak-cta = Қорғаныстарды қарау
+newtab-privacy-message-streak-cta = Қорғаныс шараларын қарау
 # Shown the first time the tracker count goes above zero.
-newtab-privacy-message-first-protection = Шолуды жалғастырыңыз, { -brand-short-name } бұғаттауды жалғастырады.
-newtab-privacy-message-first-protection-cta = Қорғаныстарды қарау
+newtab-privacy-message-first-protection = Шолуды жалғастыра беріңіз. { -brand-short-name } браузері трекерлерді бұғаттай береді.
+newtab-privacy-message-first-protection-cta = Қорғаныс шараларын қарау
 
 ## Strings for the Finance widget
 
 # Context menu item linking to more information about the Finance widget.
 newtab-stocks-menu-learn-more = Көбірек білу
 # Shown in the Finance widget when its data could not be loaded.
-newtab-stocks-error-not-available = Қор биржасы деректері қолжетімді емес.
+newtab-stocks-error-not-available = Акциялар туралы деректер қолжетімсіз.
 # Tooltip and screen reader label for the icon-only button that opens the
 # widget's menu.
 newtab-stocks-widget-open-menu-button2 =
@@ -331,9 +331,9 @@ newtab-stocks-widget-open-menu-button2 =
 # hovered or focused, then the .label as well; "Search" is a verb. .title and
 # .aria-label name it for tooltips and screen readers.
 newtab-stocks-search-button =
-    .aria-label = Аты немесе белгісі бойынша іздеу
+    .aria-label = Атауы немесе тикері бойынша іздеу
     .label = Іздеу
-    .title = Аты немесе белгісі бойынша іздеу
+    .title = Атауы немесе тикері бойынша іздеу
 # Shown on the Watchlist while the user has no stocks in it, above a button that
 # opens the stock search.
 newtab-stocks-watchlist-empty = Сіз үшін маңызды акцияларды бақылай бастаңыз
@@ -341,9 +341,9 @@ newtab-stocks-watchlist-empty = Сіз үшін маңызды акциялар�
 # with a magnifying-glass icon and the .label, where "Search" is a verb; .title
 # and .aria-label name it the same way as the toolbar search button.
 newtab-stocks-watchlist-empty-search =
-    .aria-label = Аты немесе белгісі бойынша іздеу
+    .aria-label = Атауы немесе тикері бойынша іздеу
     .label = Іздеу
-    .title = Аты немесе белгісі бойынша іздеу
+    .title = Атауы немесе тикері бойынша іздеу
 # "Markets" is the default list of market ETFs. The value is shown in the menu,
 # and .label is shown on the button that opens it.
 newtab-stocks-list-markets = Нарықтар
@@ -353,7 +353,7 @@ newtab-stocks-list-markets = Нарықтар
 newtab-stocks-list-watchlist = Бақылау тізімі
     .label = Бақылау тізімі
 # Context menu item that opens the stock search (by company name or ticker symbol).
-newtab-stocks-menu-search-stocks = Аты немесе белгісі бойынша іздеу
+newtab-stocks-menu-search-stocks = Атауы немесе тикері бойынша іздеу
 # Accessible name for the Finance widget. It is usually not shown, since the
 # list dropdown or the chosen ticker symbol takes the title's place.
 newtab-stocks-widget-title2 = Қаржы
@@ -365,9 +365,9 @@ newtab-stocks-widget-title2 = Қаржы
 ##   $price (String) - the last price, e.g. "$559.44".
 
 # Stock increased (went up) during the day
-newtab-stocks-ticker-status-up = { $name }, өсуі { $change }, { $price }
+newtab-stocks-ticker-status-up = { $name }, { $change } өсті, { $price }
 # Stock decreased (went down) during the day
-newtab-stocks-ticker-status-down = { $name }, кемуі { $change }, { $price }
+newtab-stocks-ticker-status-down = { $name }, { $change } төмендеді, { $price }
 # Stock didn't change during the day
 newtab-stocks-ticker-status-flat = { $name }, өзгеріссіз, { $change }, { $price }
 
@@ -378,20 +378,20 @@ newtab-stocks-ticker-status-flat = { $name }, өзгеріссіз, { $change },
 # Variables:
 #   $name (String) - the fund/ETF name, e.g. "SPDR S&P 500 ETF Trust".
 newtab-stocks-add-to-watchlist =
-    .aria-label = { $name } бақылау тізіміне қосу
-    .title = { $name } бақылау тізіміне қосу
+    .aria-label = { $name } құралын бақылау тізіміне қосу
+    .title = { $name } құралын бақылау тізіміне қосу
 # Tooltip and screen-reader label for the button that removes a stock from the watchlist.
 # The button shows only an icon and never renders visible text.
 # Variables:
 #   $name (String) - the fund/ETF name.
 newtab-stocks-remove-from-watchlist =
-    .aria-label = { $name } бақылау тізімінен өшіру
-    .title = { $name } бақылау тізімінен өшіру
+    .aria-label = { $name } құралын бақылау тізімінен алып тастау
+    .title = { $name } құралын бақылау тізімінен алып тастау
 # Visually hidden text on a Markets row whose stock is already in the watchlist, so
 # screen readers announce that it is saved. Removal happens on the Watchlist tab.
 # Variables:
 #   $name (String) - the fund/ETF name.
-newtab-stocks-in-watchlist = { $name } сіздің бақылау тізіміңізде
+newtab-stocks-in-watchlist = { $name } бақылау тізіміңізде
 # Announced to screen readers after a stock is added to the watchlist.
 # Variables:
 #   $name (String) - the fund/ETF name.
@@ -399,21 +399,21 @@ newtab-stocks-added-to-watchlist = { $name } бақылау тізіміне қ�
 # Announced to screen readers after a stock is removed from the watchlist.
 # Variables:
 #   $name (String) - the fund/ETF name.
-newtab-stocks-removed-from-watchlist = { $name } бақылау тізімінен өшірілді
+newtab-stocks-removed-from-watchlist = { $name } бақылау тізімінен алынды
 
 ## Finance widget ticker search
 
 # Placeholder and screen-reader label for the ticker search input.
 newtab-stocks-search-input =
-    .aria-label = Аты немесе белгісі бойынша іздеу
-    .placeholder = Аты немесе белгісі бойынша іздеу
+    .aria-label = Атауы немесе тикері бойынша іздеу
+    .placeholder = Атауы немесе тикері бойынша іздеу
 # "Search results" is the accessible label for the list of tickers matching the
 # search. It means "results of the search", not "search within the results".
 newtab-stocks-search-results =
     .aria-label = Іздеу нәтижелері
 # Shown in the search panel, where the results will appear, until the user
 # has searched.
-newtab-stocks-search-hint = Бақылау тізіміңізге қосу үшін тикерлерді немесе компанияларды іздеңіз
+newtab-stocks-search-hint = Бақылау тізіміңізге қосу үшін тикерді немесе компания атауын іздеңіз
 # "Back" is an icon-only button in the search panel header that returns to the
 # widget — the attributes are consumed as tooltip/screen-reader label only. The
 # button never renders visible text.
@@ -423,18 +423,18 @@ newtab-stocks-search-back-button =
 # Shown when a ticker search returns no matching symbols.
 # Variables:
 #   $query (String) - the text the user searched for.
-newtab-stocks-search-no-results = "{ $query }" бойынша нәтиже жоқ
+newtab-stocks-search-no-results = «{ $query }» бойынша нәтиже жоқ
 # Shown while a ticker search is running; also announced to screen readers.
 newtab-stocks-search-loading = Жүктелуде…
 # Shown when a ticker search fails to reach the service.
-newtab-stocks-search-error = Қазір іздеу мүмкін емес. Кейінірек қайталап көріңіз.
+newtab-stocks-search-error = Іздеу сәтсіз аяқталды. Кейінірек қайталап көріңіз.
 # Shown below successful search results when the watchlist is already full.
 # Variables:
 #   $limit (Number) - the maximum number of stocks the watchlist can hold.
 newtab-stocks-watchlist-full =
     { $limit ->
-        [one] Сіз { $limit } акцияға дейін қоса аласыз. Басқасын қосу үшін біреуін алып тастаңыз.
-       *[other] Сіз { $limit } акцияға дейін қоса аласыз. Басқасын қосу үшін біреуін алып тастаңыз.
+        [one] Тізімге { $limit } акцияға дейін қосуға болады. Басқасын қосу үшін біреуін алып тастаңыз.
+       *[other] Тізімге { $limit } акцияға дейін қосуға болады. Басқасын қосу үшін біреуін алып тастаңыз.
     }
 
 ## Strings for the Picture of the Day widget
@@ -443,11 +443,11 @@ newtab-stocks-watchlist-full =
 # "Wikimedia Commons" is a brand name and should not be translated.
 newtab-picture-header = Күн суреті · Wikimedia Commons
 # Shorter title shown at the top of the widget, without the source name.
-newtab-picture-header-main = Осы күннің суреті
+newtab-picture-header-main = Күн суреті
 # Title shown at the top of the widget, with the date of the picture shown.
 # $date (Date) - the day Wikimedia Commons featured the picture as its picture
 # of the day, shown in numbers (for example 10/8/2026).
-newtab-picture-header-date = Осы күннің суреті: { DATETIME($date, day: "numeric", month: "numeric", year: "numeric") }
+newtab-picture-header-date = Күн суреті: { DATETIME($date, day: "numeric", month: "numeric", year: "numeric") }
 # Attribution line shown under the title once a picture loads: an author
 # credit, a link to the picture's source page, and a link to its license.
 # "©" is the copyright symbol.
@@ -464,13 +464,13 @@ newtab-picture-attribution-license =
 # Tooltip and screen reader label for the icon-only button that opens the
 # widget's menu.
 newtab-picture-widget-open-menu-button =
-    .aria-label = Осы күннің мәзірі суретін ашу
-    .title = Осы күннің мәзірі суретін ашу
+    .aria-label = Күн суреті мәзірін ашу
+    .title = Күн суреті мәзірін ашу
 # Button that sets the picture shown in the widget, which may be today’s or the
 # previous day’s, as the New Tab background wallpaper. The button collapses to an
 # icon when not hovered/focused, so .title is its tooltip.
 newtab-picture-set-wallpaper2 =
-    .aria-label = Бұл суретті тұсқағазыңыз ретінде орнату
+    .aria-label = Бұл суретті тұсқағаз ретінде орнату
     .label = Тұсқағаз ретінде орнату
     .title = Тұсқағаз ретінде орнату
 # Context menu item that opens the New Tab customization panel.
@@ -496,9 +496,9 @@ newtab-picture-image-alt = Wikimedia Commons: күн суреті
 # Context menu item linking to more information about the widget.
 newtab-recent-searches-menu-learn-more = Көбірек білу
 # Tab listing the searches the user has made recently.
-newtab-recent-searches-tab-recent = Жуырдағы іздеулер
+newtab-recent-searches-tab-recent = Соңғы іздеулер
 # Tab listing what is trending with the user's search engine.
-newtab-recent-searches-tab-trending = Трендте
+newtab-recent-searches-tab-trending = Танымал іздеулер
 # Informs the user which engine the trending results come from.
 # Variables:
 #   $engine (string) - Name of the default search engine, e.g. "Google".
@@ -509,7 +509,7 @@ newtab-recent-searches-just-now = Жаңа ғана
 # Variables:
 #   $search (string) - The search the row shows, e.g. "puffin colonies".
 newtab-recent-searches-row-remove =
-    .aria-label = Жуырдағы іздеулерден «{ $search }» өшіру
+    .aria-label = «{ $search }» сұрауын соңғы іздеулерден алып тастау
 # Widget heading; also the widget's accessible name.
 newtab-search-widget-title = Іздеу
 # Tooltip and screen reader label for the icon-only button that opens the
@@ -521,9 +521,9 @@ newtab-search-widget-open-menu-button =
 ## Recent searches widget — empty states
 
 # Shown in place of the list when the user has made no searches recently.
-newtab-recent-searches-empty-recent = Соңғы іздеулер осында көрсетіледі, сондықтан оларды кез келген уақытта қайта ала аласыз.
+newtab-recent-searches-empty-recent = Соңғы іздеулеріңіз осында көрсетіледі. Оларды кез келген уақытта қайталай аласыз.
 # Shown in place of the list when there are no trending search results.
-newtab-recent-searches-empty-trending = Трендтегі іздеулер қазір қолжетімді емес.
+newtab-recent-searches-empty-trending = Танымал іздеулер қазір қолжетімсіз.
 
 ## Strings for the Horoscopes widget
 
@@ -601,9 +601,9 @@ newtab-widget-wrexhamafc-menu-wallpapers = Тұсқағаздар
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 
-newtab-spaces-tab-stories = Әңгімелер
+newtab-spaces-tab-stories = Хикаялар
 newtab-spaces-tab-widgets = Виджеттер
-newtab-spaces-tab-activity = Белсенділік
+newtab-spaces-tab-activity = Әрекеттер
 
 ## Search box component.
 
@@ -613,22 +613,22 @@ newtab-search-box-search-button =
     .title = Іздеу
 # Variables:
 #   $engine (string) - The name of the user's default search engine
-newtab-search-box-handoff-text = { $engine } көмегімен іздеу немесе адрес
-newtab-search-box-handoff-text-no-engine = Іздеу немесе адрес
+newtab-search-box-handoff-text = { $engine } арқылы іздеу немесе адрес енгізу
+newtab-search-box-handoff-text-no-engine = Іздеу немесе адрес енгізу
 # Variables:
 #   $engine (string) - The name of the user's default search engine
 newtab-search-box-handoff-input =
-    .aria-label = { $engine } көмегімен іздеу немесе адрес
-    .placeholder = { $engine } көмегімен іздеу немесе адрес
-    .title = { $engine } көмегімен іздеу немесе адрес
+    .aria-label = { $engine } арқылы іздеу немесе адрес енгізу
+    .placeholder = { $engine } арқылы іздеу немесе адрес енгізу
+    .title = { $engine } арқылы іздеу немесе адрес енгізу
 newtab-search-box-handoff-input-no-engine =
-    .aria-label = Іздеу немесе адрес
-    .placeholder = Іздеу немесе адрес
-    .title = Іздеу немесе адрес
-newtab-search-box-text = Интернетте іздеу
+    .aria-label = Іздеу немесе адрес енгізу
+    .placeholder = Іздеу немесе адрес енгізу
+    .title = Іздеу немесе адрес енгізу
+newtab-search-box-text = Вебте іздеу
 newtab-search-box-input =
-    .aria-label = Интернетте іздеу
-    .placeholder = Интернетте іздеу
+    .aria-label = Вебте іздеу
+    .placeholder = Вебте іздеу
 
 ## Clear text button for the URL and image URL input fields in the Top Sites form.
 
@@ -639,18 +639,18 @@ newtab-topsites-add-shortcut-label = Жарлықты қосу
 newtab-topsites-add-shortcut-title =
     .aria-label = Жарлықты қосу
     .title = Жарлықты қосу
-newtab-shortcuts-pinned-area = Бекітілген аймақ
+newtab-shortcuts-pinned-area = Бекітілген жарлықтар аймағы
 newtab-topsites-title-label = Атауы
 newtab-topsites-title-input =
     .placeholder = Атауын енгізіңіз
 newtab-topsites-url-label = URL
 newtab-topsites-url-input =
-    .placeholder = Сілтемені теріңіз немесе кірістіріңіз
-newtab-topsites-url-validation = Жарамды сілтеме керек
-newtab-topsites-image-url-label = Өз суреттің URL адресі
-newtab-topsites-use-custom-image-link = Таңдауыңызша суретті қолдану
-newtab-topsites-use-image-link = Таңдауыңызша суретті қолдану…
-newtab-topsites-image-validation = Суретті жүктеу қатемен аяқталды. Басқа URL адресін қолданып көріңіз.
+    .placeholder = URL адресін теріңіз немесе кірістіріңіз
+newtab-topsites-url-validation = Жарамды URL адресі қажет
+newtab-topsites-image-url-label = Таңдалған суреттің URL адресі
+newtab-topsites-use-custom-image-link = Басқа суретті қолдану
+newtab-topsites-use-image-link = Басқа суретті қолдану…
+newtab-topsites-image-validation = Сурет жүктелмеді. Басқа URL адресін қолданып көріңіз.
 newtab-topsites-clear-input =
     .aria-label = Мәтінді тазарту
 
@@ -659,14 +659,14 @@ newtab-topsites-clear-input =
 newtab-topsites-cancel-button = Бас тарту
 newtab-topsites-delete-history-button = Тарихтан өшіру
 newtab-topsites-save-button = Сақтау
-newtab-topsites-preview-button = Алдын-ала қарау
+newtab-topsites-preview-button = Алдын ала қарау
 newtab-topsites-add-button = Қосу
 
 ## Top Sites - Delete history confirmation dialog.
 
-newtab-confirm-delete-history-p1 = Бұл парақтың барлық кездесулерін шолу тарихыңыздан өшіруді қалайсыз ба?
+newtab-confirm-delete-history-p1 = Бұл беттің барлық жазбасын шолу тарихыңыздан өшіру керек пе?
 # "This action" refers to deleting a page from history.
-newtab-confirm-delete-history-p2 = Бұл әрекетті болдырмау мүмкін болмайды.
+newtab-confirm-delete-history-p2 = Бұл әрекетті кері қайтару мүмкін емес.
 
 ## Top Sites - Sponsored label
 
@@ -691,11 +691,11 @@ newtab-topsites-hover-card-mark-all-read =
     .aria-label = Барлығын оқылған деп белгілеу
     .title = Барлығын оқылған деп белгілеу
 newtab-topsites-hover-card-settings =
-    .aria-label = Хабарламалар баптаулары
-    .title = Хабарламалар баптаулары
+    .aria-label = Хабарландыру баптаулары
+    .title = Хабарландыру баптаулары
 newtab-topsites-hover-card-dismiss =
-    .aria-label = Елемеу
-    .title = Елемеу
+    .aria-label = Жабу
+    .title = Жабу
 
 ## Context Menu - Action Tooltips.
 
@@ -715,17 +715,17 @@ newtab-menu-content-tooltip =
 newtab-menu-edit-topsites = Түзету
 newtab-menu-add-topsite = Жаңа жарлықты қосу
 newtab-menu-open-new-window = Жаңа терезеде ашу
-newtab-menu-open-new-private-window = Жаңа жекелік терезесінде ашу
+newtab-menu-open-new-private-window = Жаңа жекелік шолу терезесінде ашу
 newtab-menu-dismiss = Елемеу
 newtab-menu-pin = Бекіту
 newtab-menu-unpin = Бекітуді алып тастау
 newtab-menu-delete-history = Тарихтан өшіру
-newtab-menu-show-privacy-info = Біздің демеушілеріміз және сіздің жекелігіңіз
+newtab-menu-show-privacy-info = Демеушілеріміз және жекелігіңіз
 # Report is a verb (i.e. report issue with the content).
 newtab-menu-report = Хабарлау
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
-newtab-menu-section-block = Блоктау
+newtab-menu-section-block = Бұғаттау
 # "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
 # e.g. Following the travel section of stories.
 newtab-menu-section-unfollow-topic = Жазылудан бас тарту
@@ -734,9 +734,9 @@ newtab-menu-section-learn-more = Көбірек білу
 
 ## Context menu options for sponsored stories and new ad formats on New Tab.
 
-newtab-menu-manage-sponsored-content = Демеуші мазмұнын басқару
-newtab-menu-our-sponsors-and-your-privacy = Біздің демеушілеріміз және сіздің жекелігіңіз
-newtab-menu-report-this-ad = Бұл жарнаманы хабарлау
+newtab-menu-manage-sponsored-content = Демеушілер мазмұнын басқару
+newtab-menu-our-sponsors-and-your-privacy = Демеушілеріміз және жекелігіңіз
+newtab-menu-report-this-ad = Бұл жарнама туралы хабарлау
 
 ##
 
@@ -748,8 +748,8 @@ newtab-menu-bookmark = Бетбелгілерге қосу
 ## Context Menu - Downloaded Menu. "Download" in these cases is not a verb,
 ## it is a noun. As in, "Copy the link that belongs to this downloaded item".
 
-newtab-menu-copy-download-link = Жүктеу сілтемесін көшіріп алу
-newtab-menu-go-to-download-page = Жүктеп алу парағына өту
+newtab-menu-copy-download-link = Жүктеп алу сілтемесін көшіру
+newtab-menu-go-to-download-page = Жүктеп алу бетіне өту
 newtab-menu-remove-download = Тарихтан өшіру
 
 ## Context Menu - Download Menu: These are platform specific strings found in the context menu of an item that has
@@ -758,8 +758,8 @@ newtab-menu-remove-download = Тарихтан өшіру
 
 newtab-menu-show-file =
     { PLATFORM() ->
-        [macos] Finder ішінен көрсету
-       *[other] Орналасқан бумасын ашу
+        [macos] Finder қолданбасында көрсету
+       *[other] Файл орналасқан буманы ашу
     }
 newtab-menu-open-file = Файлды ашу
 
@@ -770,8 +770,8 @@ newtab-menu-open-file = Файлды ашу
 newtab-label-visited = Қаралған
 newtab-label-bookmarked = Бетбелгілерде
 newtab-label-removed-bookmark = Бетбелгі өшірілді
-newtab-label-recommended = Әйгілі
-newtab-label-saved = { -pocket-brand-name }-ке сақталған
+newtab-label-recommended = Танымал
+newtab-label-saved = { -pocket-brand-name } қызметінде сақталған
 newtab-label-download = Жүктеп алынған
 # This string is used in the story cards to indicate sponsored content
 # Variables:
@@ -780,7 +780,7 @@ newtab-label-sponsored = { $sponsorOrSource } · Демеушілік
 # This string is used at the bottom of story cards to indicate sponsored content
 # Variables:
 #   $sponsor (string) - The name of a sponsor
-newtab-label-sponsored-by = { $sponsor } демеушісінен
+newtab-label-sponsored-by = Демеушісі — { $sponsor }
 # This string is used under the image of story cards to indicate source and time to read
 # Variables:
 #   $source (string) - The name of a company or their domain
@@ -797,28 +797,28 @@ newtab-section-menu-privacy-notice = Жекелік ескертуі
 ## Section Headers.
 
 newtab-section-header-topsites = Үздік сайттар
-newtab-section-header-recent-activity = Соңғы белсенділігі
-newtab-section-header-stories = Ойландыратын оқиғалар
+newtab-section-header-recent-activity = Соңғы әрекеттер
+newtab-section-header-stories = Ойландыратын хикаялар
 # "picks" refers to recommended articles
-newtab-section-header-todays-picks = Бүгінгі таңдаулар сіз үшін
+newtab-section-header-todays-picks = Сізге арналған бүгінгі мақалалар
 
 ## Empty Section States: These show when there are no more items in a section. Ex. When there are no more Pocket story recommendations, in the space where there would have been stories, this is shown instead.
 
-newtab-empty-section-highlights = Шолуды бастаңыз, сіз жақында шолған немесе бетбелгілерге қосқан тамаша мақалалар, видеолар немесе басқа парақтардың кейбіреулері осында көрсетіледі.
+newtab-empty-section-highlights = Шолуды бастаңыз. Жақында ашқан немесе бетбелгілерге қосқан мақалалар, видеолар және басқа беттер осы жерде көрсетіледі.
 # Ex. When there are no more story recommendations, in the space where there would have been stories, this is shown instead.
-newtab-empty-section-topstories-generic = Дайын. Көбірек оқиғаларды алу үшін кейінірек тексеріңіз. Күте алмайсыз ба? Интернеттен көбірек тамаша оқиғаларды алу үшін әйгілі теманы таңдаңыз.
+newtab-empty-section-topstories-generic = Барлығын оқып шықтыңыз. Жаңа мақалалар кейінірек шығады. Күте алмайсыз ба? Вебтен басқа мақалалар табу үшін танымал тақырыпты таңдаңыз.
 
 ## Empty Section (Content Discovery Experience). These show when there are no more stories or when some stories fail to load.
 
 newtab-discovery-empty-section-topstories-header = Барлығын оқып шықтыңыз!
-newtab-discovery-empty-section-topstories-content = Көбірек оқиғаларды көру үшін кейінірек кіріңіз.
+newtab-discovery-empty-section-topstories-content = Жаңа мақалаларды оқу үшін кейінірек кіріңіз.
 newtab-discovery-empty-section-topstories-try-again-button = Қайталап көру
 newtab-discovery-empty-section-topstories-loading = Жүктелуде…
 # Headline and body shown when stories fail to load, for example when offline or the server can’t be reached.
-newtab-discovery-empty-section-topstories-unavailable-header = Әңгімелер қазір қолжетімді емес.
+newtab-discovery-empty-section-topstories-unavailable-header = Хикаялар қазір қолжетімсіз
 newtab-discovery-empty-section-topstories-unavailable-body = Байланысты тексеріңіз немесе кейінірек қайталап көріңіз.
 # Displays when a layout in a section took too long to fetch articles.
-newtab-discovery-empty-section-topstories-timed-out = Қап! Бұл санатты жүктеуді аяқтауға сәл қалды, бірақ бітпеді.
+newtab-discovery-empty-section-topstories-timed-out = Қап! Бұл бөлім толық жүктелмеді.
 
 ## Strings for the story cards carousel
 
@@ -844,22 +844,22 @@ newtab-carousel-play =
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
 
-newtab-error-fallback-info = Қап, бұл құраманы жүктеу кезінде бірнәрсе қате кетті.
-newtab-error-fallback-refresh-link = Қайталап көру үшін, бетті жаңартыңыз.
+newtab-error-fallback-info = Қап! Бұл мазмұнды жүктеу кезінде қате орын алды.
+newtab-error-fallback-refresh-link = Қайталап көру үшін бетті жаңартыңыз.
 
 ## New Tab Appearance (browser theme picker)
 
 #  (developer note): @nova-cleanup(remove-string): Remove old string once Nova lands. The newtab-custom-shortcuts-nova string will take over
 newtab-custom-shortcuts-toggle =
-    .description = Сіз сақтайтын немесе шолатын сайттар
+    .description = Сақтаған немесе кірген сайттар
     .label = Жарлықтар
 newtab-custom-shortcuts-nova =
     .label = Жарлықтар
 newtab-custom-web-notifications-toggle =
-    .description = Сайттарыңыздан келген хабарландыруларды олардың таңбашаларында көрсету
+    .description = Сайттардан келген хабарландыруларды сол сайттардың жарлықтарында көрсету
     .label = Веб хабарландырулары
 newtab-custom-row-description =
-    .description = Жолдар саны
+    .description = Жол саны
 # Variables
 #   $num (number) - Number of rows to display
 #  (developer note): @nova-cleanup(remove-string): Remove string once Nova lands. We won't be using "row"/"rows" anymore for the dropdown
@@ -870,17 +870,17 @@ newtab-custom-row-selector2 =
         }
 #  (developer note): @nova-cleanup(remove-string): Remove string once Nova lands. We won't be having a description under "Recommended stories" anymore
 newtab-custom-stories-toggle =
-    .description = { -brand-product-name } жетекшілік ететін тамаша құрама
-    .label = Ұсынылатын оқиғалар
+    .description = { -brand-product-name } ұжымы іріктеген таңдаулы материалдар
+    .label = Ұсынылатын хикаялар
 newtab-recommended-stories-toggle =
-    .label = Ұсынылатын оқиғалар
+    .label = Ұсынылатын хикаялар
 newtab-custom-stories-personalized-toggle =
-    .label = Әңгімелер
+    .label = Хикаялар
 newtab-custom-stories-personalized-checkbox =
-    .label = Әрекетіңізге негізделген жекелендірілген хикаялар
-newtab-custom-stories-personalized-checkbox-label = Әрекетіңізге негізделген жекелендірілген хикаялар
+    .label = Әрекеттеріңізге сай іріктелген хикаялар
+newtab-custom-stories-personalized-checkbox-label = Әрекеттеріңізге сай іріктелген хикаялар
 newtab-custom-weather-toggle =
-    .description = Бүгінге қысқа болжам
+    .description = Бүгінгі ауа райының қысқаша болжамы
     .label = Ауа райы
 newtab-custom-widget-weather-toggle =
     .label = Ауа райы
@@ -901,7 +901,7 @@ newtab-custom-widget-crossword-toggle =
 newtab-custom-widget-stocks-toggle2 =
     .label = Қаржы
 newtab-custom-widget-picture-toggle =
-    .label = Осы күннің суреті
+    .label = Күн суреті
 newtab-custom-widget-search-toggle =
     .label = Іздеу
 newtab-custom-widget-horoscopes-toggle =
@@ -925,14 +925,14 @@ newtab-widget-manage-widget-button =
 newtab-custom-close-menu-button =
     .aria-label = Мәзірді жабу
     .title = Жабу
-newtab-custom-settings = Көбірек баптауларды басқару
+newtab-custom-settings = Басқа баптауларды басқару
 
 ## Customization Menu
 
 # An arrow button that goes back from a sub-panel in the customize panel, such as a wallpaper category, to the main Customize panel.
 newtab-customize-panel-back-button =
-    .aria-label = Баптауларға оралу
-    .title = Баптауларға оралу
+    .aria-label = «Баптау» панеліне оралу
+    .title = «Баптау» панеліне оралу
 
 ## New Tab Appearance (browser theme picker)
 
@@ -940,11 +940,11 @@ newtab-customize-panel-back-button =
 newtab-custom-appearance-section-title = Сыртқы түрі
 # Button that opens the full browser theme selection view.
 newtab-appearance-more-themes-button =
-    .label = Көбірек темаларды қарау
+    .label = Басқа темаларды қарау
 # Title of the full theme selection sub-panel, also used as its back button label.
 newtab-appearance-manage-title = { -brand-product-name } темалары
 # Header for the list of the user's already-installed themes in the full theme panel.
-newtab-appearance-your-themes-header = Сіздің темаларыңыз
+newtab-appearance-your-themes-header = Орнатылған темаларыңыз
 # Button that enables an already-installed theme.
 newtab-appearance-enable-theme-button =
     .label = Іске қосу
@@ -955,52 +955,52 @@ newtab-appearance-disable-theme-button =
 newtab-appearance-install-theme-button =
     .label = Теманы орнату
 # Button/link on the full theme panel that opens the complete list of available themes.
-newtab-appearance-explore-more-themes-button = Көбірек темаларды шолу
+newtab-appearance-explore-more-themes-button = Басқа темаларды шолу
 
 ## New Tab Wallpapers
 
 #  (developer note): @nova-cleanup(remove-string): Remove old "Wallpapers" heading string once Nova lands. The newtab-wallpaper-toggle-title string will take over
-newtab-wallpaper-title = Түсқағаздар
+newtab-wallpaper-title = Тұсқағаздар
 #  (developer note): @nova-cleanup(remove-string): Remove string once Nova lands. Nova has no reset button; the wallpapers toggle handles reset
-newtab-wallpaper-reset = Бастапқы түріне тастау
+newtab-wallpaper-reset = Бастапқы тұсқағазды қалпына келтіру
 #  (developer note): @nova-cleanup(remove-string): Remove old "Upload an image" string once Nova lands. The new "Add an image"  string will take over
 newtab-wallpaper-upload-image = Суретті жүктеп жіберу
 newtab-wallpaper-add-an-image = Суретті қосу
 newtab-wallpaper-custom-color = Түсті таңдау
 newtab-wallpaper-toggle-title =
-    .label = Түсқағаздар
+    .label = Тұсқағаздар
 # Label for the grid of wallpaper categories in the customize panel
 newtab-wallpaper-category-list =
     .aria-label = Тұсқағаз санаттары
 # Variables
 #   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
-newtab-wallpaper-error-max-file-size = Сурет файл өлшемі шегінен { $file_size } МБ асып кетті. Шағындау файлды жүктеп салып көріңіз.
-newtab-wallpaper-error-upload-file-type = Файлыңызды жүктеп жіберу мүмкін болмады. Сурет файлымен әрекетті қайталаңыз.
+newtab-wallpaper-error-max-file-size = Сурет файлының өлшемі { $file_size } МБ шегінен асты. Өлшемі кішірек файлды жүктеп көріңіз.
+newtab-wallpaper-error-upload-file-type = Файл жүктелмеді. Сурет файлын жүктеп көріңіз.
 newtab-wallpaper-light-red-panda = Қызыл панда
 newtab-wallpaper-light-mountain = Ақ тау
-newtab-wallpaper-light-sky = Күлгін және қызғылт бұлттары бар аспан
+newtab-wallpaper-light-sky = Күлгін және қызғылт бұлт басқан аспан
 newtab-wallpaper-light-color = Көк, қызғылт және сары пішіндер
-newtab-wallpaper-light-landscape = Көк тұман тау пейзажы
-newtab-wallpaper-light-beach = Пальма ағашы бар жағажай
+newtab-wallpaper-light-landscape = Көк тұман басқан таулар
+newtab-wallpaper-light-beach = Пальма өскен жағажай
 newtab-wallpaper-dark-aurora = Солтүстік шұғыласы
 newtab-wallpaper-dark-color = Қызыл және көк пішіндер
-newtab-wallpaper-dark-panda = Орманда жасырылған қызыл панда
-newtab-wallpaper-dark-sky = Түнгі аспаны бар қала пейзажы
+newtab-wallpaper-dark-panda = Орманға жасырынған қызыл панда
+newtab-wallpaper-dark-sky = Түнгі аспан астындағы қала
 newtab-wallpaper-dark-mountain = Таулы пейзаж
-newtab-wallpaper-dark-city = Күлгін қала пейзажы
-newtab-wallpaper-dark-fox-anniversary = Орман жанындағы тротуардағы түлкі
-newtab-wallpaper-light-fox-anniversary = Тұманды тау пейзажы бар шөпті алқаптағы түлкі
+newtab-wallpaper-dark-city = Күлгін реңкті қала көрінісі
+newtab-wallpaper-dark-fox-anniversary = Орман шетіндегі жаяу жүргінші жолында тұрған түлкі
+newtab-wallpaper-light-fox-anniversary = Тұман басқан таулардың алдындағы шөпті алқапта тұрған түлкі
 
 ## "Your images" is the folder of wallpapers someone has saved. A saved wallpaper
 ## can be a file they uploaded, a Picture of the Day they chose to keep, or a
 ## Firefox wallpaper kept for them when it was retired.
 
-newtab-wallpaper-your-images = Сіздің суреттеріңіз
+newtab-wallpaper-your-images = Суреттеріңіз
 # Accessible name for the tile that opens the "Your images" folder in the
 # wallpaper picker. The tile shows one of the saved images and has no text of
 # its own, so this is all a screen reader has to go on.
 newtab-wallpaper-your-images-folder =
-    .aria-label = Сіздің суреттеріңіз, сақтаған тұсқағаздарыңыз
+    .aria-label = Суреттеріңіз, яғни сақтаған тұсқағаздарыңыз
 # Read by screen readers for a saved image that has a name of its own: a kept
 # Picture of the Day, or a Firefox wallpaper kept when it was retired. An image
 # someone added themselves is numbered instead, see the string below.
@@ -1018,25 +1018,25 @@ newtab-wallpaper-your-images-item-numbered = Сурет { $number }
 # Variables:
 #   $name (string) - The picture's own title, or the Firefox wallpaper's name
 newtab-wallpaper-remove-image =
-    .aria-label = { $name } өшіру
+    .aria-label = «{ $name }» суретін өшіру
     .title = Суретті өшіру
 # The remove button for an image someone added themselves. .title is the
 # tooltip and .aria-label is what a screen reader reads.
 # Variables:
 #   $number (number) - Which saved image this is, counting from one
 newtab-wallpaper-remove-image-numbered =
-    .aria-label = { $number } суретін өшіру
-    .title = { $number } суретін өшіру
+    .aria-label = №{ $number } суретті өшіру
+    .title = №{ $number } суретті өшіру
 newtab-wallpaper-remove-image-title = Суретті өшіру керек пе?
 # "This action" refers to removing a saved wallpaper image.
-newtab-wallpaper-remove-image-body = Бұл әрекетті болдырмау мүмкін емес болады.
+newtab-wallpaper-remove-image-body = Бұл әрекетті кері қайтару мүмкін емес.
 newtab-wallpaper-remove-image-confirm = Өшіру
 newtab-wallpaper-remove-image-cancel = Бас тарту
 
 ## Solid Colors
 
 #  (developer note): @nova-cleanup(remove-string): Remove old "Solid colors" string once Nova lands. The simplified "Colors" string will take over
-newtab-wallpaper-category-title-colors = Тұтас түстер
+newtab-wallpaper-category-title-colors = Біркелкі түстер
 newtab-wallpaper-colors = Түстер
 newtab-wallpaper-blue = Көк
 newtab-wallpaper-light-blue = Ашық көк
@@ -1056,64 +1056,64 @@ newtab-wallpaper-brown = Қоңыр
 
 ## Abstract
 
-newtab-wallpaper-category-title-abstract = Абстрактты
+newtab-wallpaper-category-title-abstract = Абстракция
 newtab-wallpaper-abstract-green = Жасыл пішіндер
 newtab-wallpaper-abstract-blue = Көк пішіндер
 newtab-wallpaper-abstract-purple = Күлгін пішіндер
 newtab-wallpaper-abstract-orange = Қызғылт сары пішіндер
-newtab-wallpaper-gradient-orange = Градиент қызғылт сары және қызғылт
+newtab-wallpaper-gradient-orange = Қызғылт сарыдан қызғылт түске өтетін градиент
 newtab-wallpaper-abstract-blue-purple = Көк және күлгін пішіндер
-newtab-wallpaper-abstract-white-curves = Көлеңкелі қисықтары бар ақ
-newtab-wallpaper-abstract-purple-green = Күлгін және жасыл жарық градиенті
+newtab-wallpaper-abstract-white-curves = Ақ фонда көлеңке түскен иілген сызықтар
+newtab-wallpaper-abstract-purple-green = Ашық күлгін және жасыл түстер градиенті
 newtab-wallpaper-abstract-blue-purple-waves = Көк және күлгін толқынды пішіндер
 newtab-wallpaper-abstract-black-waves = Қара толқынды пішіндер
 
 ## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = Фотосуреттер
-newtab-wallpaper-beach-at-sunrise = Күн шыққанда жағажай
-newtab-wallpaper-beach-at-sunset = Күн батқанда жағажай
+newtab-wallpaper-beach-at-sunrise = Күн шығып келе жатқандағы жағажай
+newtab-wallpaper-beach-at-sunset = Күн батып бара жатқандағы жағажай
 newtab-wallpaper-storm-sky = Дауылды аспан
-newtab-wallpaper-sky-with-pink-clouds = Қызғылт бұлттары бар аспан
-newtab-wallpaper-red-panda-yawns-in-a-tree = Қызыл панда ағашта есінейді
+newtab-wallpaper-sky-with-pink-clouds = Қызғылт бұлт басқан аспан
+newtab-wallpaper-red-panda-yawns-in-a-tree = Ағаш басында есінеп тұрған қызыл панда
 newtab-wallpaper-white-mountains = Ақ таулар
-newtab-wallpaper-hot-air-balloons = Күндізгі ауа шарларының әртүрлі түсі
+newtab-wallpaper-hot-air-balloons = Күндізгі аспандағы түрлі түсті әуе шарлары
 newtab-wallpaper-starry-canyon = Көк жұлдызды түн
-newtab-wallpaper-suspension-bridge = Сұр түсті толық аспалы көпірдің күндізгі фотосуреті
+newtab-wallpaper-suspension-bridge = Сұр аспалы көпірдің күндіз түсірілген фотосуреті
 newtab-wallpaper-sand-dunes = Ақ құмды төбелер
-newtab-wallpaper-palm-trees = Алтын сағатта кокос пальмаларының сұлбасы
-newtab-wallpaper-blue-flowers = Гүлдеп тұрған көк жапырақты гүлдердің жақын пландағы фотосуреті
+newtab-wallpaper-palm-trees = Күн көкжиекке жақындаған шақтағы кокос пальмаларының сұлбасы
+newtab-wallpaper-blue-flowers = Ашылған көк күлтелі гүлдердің жақыннан түсірілген фотосуреті
 # Variables
 #   $author_string (String) - The name of the creator of the photo.
 #   $webpage_string (String) - The name of the webpage where the photo is located.
-newtab-wallpaper-attribution = <a data-l10n-name="webpage-link">{ $webpage_string }</a> ішіндегі <a data-l10n-name="name-link">{ $author_string }</a>  ұсынған фото
-newtab-wallpaper-feature-highlight-header = Түстер шашырауын қолданып көріңіз
-newtab-wallpaper-feature-highlight-content = Жаңа бетке тұсқағаздар арқылы жаңа көрініс беріңіз.
+newtab-wallpaper-attribution = <a data-l10n-name="webpage-link">{ $webpage_string }</a> сайтындағы <a data-l10n-name="name-link">{ $author_string }</a> түсірген фотосурет
+newtab-wallpaper-feature-highlight-header = Жаңа бетке түс қосыңыз
+newtab-wallpaper-feature-highlight-content = Тұсқағаздармен жаңа беттің көрінісін жаңартыңыз.
 newtab-wallpaper-feature-highlight-button = Түсіндім
 # Tooltip for dismiss button
 feature-highlight-dismiss-button =
     .aria-label = Қалқымалы терезені жабу
-    .title = Елемеу
+    .title = Жабу
 feature-highlight-wallpaper =
     .aria-label = { -newtab-wallpaper-feature-highlight-content }
     .title = { -newtab-wallpaper-feature-highlight-header }
 
 ## Firefox wallpaper descriptions used for screen readers
 
-newtab-wallpaper-firefox-orange = Қызғылт сары фондағы оң жақ шетіндегі түлкі
+newtab-wallpaper-firefox-orange = Қызғылт сары фонның оң жақ шетіндегі түлкі
 newtab-wallpaper-firefox-colorful-sky = Күлгін түнгі аспандағы қызғылт сары толқындар
 newtab-wallpaper-firefox-desert-dark = Қара күлгін шөлде отырған түлкі
-newtab-wallpaper-firefox-desert-light = Жарық шөл даламен жүгіріп бара жатқан түлкі
-newtab-wallpaper-firefox-hills-dark = Қараңғы төбелердің үстінен жүгіріп бара жатқан түлкі
-newtab-wallpaper-firefox-hills-light = Жарық төбелердің үстінен жүгіріп бара жатқан түлкі
+newtab-wallpaper-firefox-desert-light = Жарық түскен шөл даламен жүгіріп бара жатқан түлкі
+newtab-wallpaper-firefox-hills-dark = Қараңғы төбелермен жүгіріп бара жатқан түлкі
+newtab-wallpaper-firefox-hills-light = Жарық түскен төбелермен жүгіріп бара жатқан түлкі
 newtab-wallpaper-firefox-tail-dark = Қараңғы фонда түлкінің құйрығы
 newtab-wallpaper-firefox-tail-light = Ашық фонда түлкінің құйрығы
-newtab-wallpaper-firefox-side-kit-dark = Сол жақта, қараңғы фонда түлкі
-newtab-wallpaper-firefox-side-kit-light = Сол жақта, ашық фонда түлкі
+newtab-wallpaper-firefox-side-kit-dark = Қараңғы фонның сол жағындағы түлкі
+newtab-wallpaper-firefox-side-kit-light = Ашық фонның сол жағындағы түлкі
 newtab-wallpaper-firefox-sitting-hill-dark = Қара күлгін төбелерде отырған түлкі
-newtab-wallpaper-firefox-sitting-hill-light = Жарық төбелерде отырған түлкі
-newtab-wallpaper-firefox-peak-dark = Сол жақ шетінде, қараңғы фонда түлкінің беті
-newtab-wallpaper-firefox-peak-light = Сол жақ шетінде, ашық фонда түлкінің беті
+newtab-wallpaper-firefox-sitting-hill-light = Жарық түскен төбеде отырған түлкі
+newtab-wallpaper-firefox-peak-dark = Қараңғы фонның сол жақ шетіндегі түлкінің тұмсығы
+newtab-wallpaper-firefox-peak-light = Ашық фонның сол жақ шетіндегі түлкінің тұмсығы
 newtab-wallpaper-firefox-sky-dark = Түнгі аспан астындағы қою күлгін төбелер
 newtab-wallpaper-firefox-sky-light = Тынық аспан астындағы жарық төбелер
 # “Wrexham AFC” is the name of a football club. Use the name the club is known
@@ -1127,12 +1127,12 @@ newtab-wallpaper-firefox-wrexham = Қызыл фондағы Wrexham AFC эмб�
 ## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
 
-newtab-wallpaper-firefox-seasonal-summer-light = Күндізгі уақытта күннен қорғайтын көзілдірік тағып, бассейнде үрмелі шеңбердің үстінде қалқып жүрген Kit
-newtab-wallpaper-firefox-seasonal-summer-dark = Түн ішінде күннен қорғайтын көзілдірік тағып, бассейнде үрмелі шеңбердің үстінде қалқып жүрген Kit
-newtab-wallpaper-firefox-seasonal-new-year-light = Жарық аспанда қала көкжиегінің үстінде отшашулар атылып жатқанда, мерекелік ысқырықты үрлеп тұрған Kit
-newtab-wallpaper-firefox-seasonal-new-year-dark = Түнгі аспанда қала көкжиегінің үстінде отшашулар жарқырап жатқанда, мерекелік ысқырықты үрлеп тұрған Kit
-newtab-wallpaper-firefox-seasonal-winter-light = Күндізгі уақытта қардың ішінде түлкі пішінді аққалаға қарап тұрған, тоқыма бас киім киген Кит
-newtab-wallpaper-firefox-seasonal-winter-dark = Түн ішінде қардың ішінде түлкі пішінді аққалаға қарап тұрған, тоқыма бас киім киген Кит
+newtab-wallpaper-firefox-seasonal-summer-light = Күндіз күннен қорғайтын көзілдірік тағып, бассейнде үрмелі шеңбердің үстінде қалқып жүрген Kit
+newtab-wallpaper-firefox-seasonal-summer-dark = Түнде күннен қорғайтын көзілдірік тағып, бассейнде үрмелі шеңбердің үстінде қалқып жүрген Kit
+newtab-wallpaper-firefox-seasonal-new-year-light = Қала үстіндегі жарық аспанда отшашу атылып жатыр, ал Kit мерекелік ысқырығын үрлеп тұр
+newtab-wallpaper-firefox-seasonal-new-year-dark = Қала үстіндегі түнгі аспанды отшашу жарықтандырып тұр, ал Kit мерекелік ысқырығын үрлеп тұр
+newtab-wallpaper-firefox-seasonal-winter-light = Күндіз тоқыма бас киім киген Kit қар үстіндегі түлкі пішінді аққалаға қарап тұр
+newtab-wallpaper-firefox-seasonal-winter-dark = Түнде тоқыма бас киім киген Kit қар үстіндегі түлкі пішінді аққалаға қарап тұр
 
 ## Firefox
 
@@ -1145,11 +1145,11 @@ newtab-wallpaper-category-title-firefox = { -brand-product-name }
 # Not to be confused with religious definition of the word.
 newtab-wallpaper-category-title-celestial = Аспан
 newtab-wallpaper-celestial-lunar-eclipse = Айдың тұтылуы
-newtab-wallpaper-celestial-earth-night = Төменгі Жер орбитасынан түнгі сурет
+newtab-wallpaper-celestial-earth-night = Жердің төмен орбитасынан түнде түсірілген сурет
 newtab-wallpaper-celestial-starry-sky = Жұлдызды аспан
 newtab-wallpaper-celestial-eclipse-time-lapse = Ай тұтылуының таймлапсы
 newtab-wallpaper-celestial-black-hole = Қара құрдымы бар галактика суреті
-newtab-wallpaper-celestial-river = Өзеннің жерсеріктік суреті
+newtab-wallpaper-celestial-river = Жерсеріктен түсірілген өзен суреті
 
 ## New Tab Weather
 
@@ -1161,10 +1161,10 @@ newtab-weather-sponsored = { $provider } ∙ Демеушілік
 newtab-weather-widget-open-menu-button =
     .aria-label = Ауа райы мәзірін ашу
     .title = Ауа райы мәзірін ашу
-newtab-weather-menu-change-location = Орналасуды ауыстыру
+newtab-weather-menu-change-location = Елді мекенді өзгерту
 newtab-weather-change-location-search-input-placeholder =
-    .aria-label = Орналасуды іздеу
-    .placeholder = Орналасуды іздеу
+    .aria-label = Елді мекенді іздеу
+    .placeholder = Елді мекенді іздеу
 # "Back" is an icon-only button next to the location search field that returns to the widget.
 newtab-weather-search-back-button =
     .aria-label = Артқа
@@ -1172,35 +1172,35 @@ newtab-weather-search-back-button =
 # Screen reader label for the dropdown below the location search field that
 # lists matching locations as the user types.
 newtab-weather-location-search-results =
-    .aria-label = Орналасу бойынша ұсыныстар
+    .aria-label = Ұсынылған елді мекендер
 # "Current" refers to the user's physical/geographic location detected via geolocation.
 newtab-weather-change-location-search-use-current =
-    .label = Ағымдағы орналасуды пайдалану
+    .label = Қазіргі орналасқан жерді пайдалану
 newtab-weather-menu-weather-display = Ауа райын көрсету
 newtab-weather-todays-forecast = Бүгінгі ауа райы болжамы
-newtab-weather-see-full-forecast = Толық ауа райы болжамын қарау
+newtab-weather-see-full-forecast = Ауа райының толық болжамын қарау
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
 # - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
 newtab-weather-menu-weather-display-option-simple = Қарапайым
-newtab-weather-menu-change-weather-display-simple = Қарапайым көрінісіне ауысу
-newtab-weather-menu-weather-display-option-detailed = Толық ақпаратты
-newtab-weather-menu-change-weather-display-detailed = Толық ақпаратты көрінісіне ауысу
+newtab-weather-menu-change-weather-display-simple = Қарапайым көрініске ауысу
+newtab-weather-menu-weather-display-option-detailed = Толық
+newtab-weather-menu-change-weather-display-detailed = Толық көрініске ауысу
 newtab-weather-menu-temperature-units = Температураның өлшем бірліктері
 newtab-weather-menu-temperature-option-fahrenheit = Фаренгейт
 newtab-weather-menu-temperature-option-celsius = Цельсий
 newtab-weather-menu-change-temperature-units-fahrenheit = Фаренгейтке ауысу
 newtab-weather-menu-change-temperature-units-celsius = Цельсийге ауысу
 newtab-weather-menu-learn-more = Көбірек білу
-newtab-weather-menu-detect-my-location = Менің орналасуымды анықтау
+newtab-weather-menu-detect-my-location = Орналасқан жерімді анықтау
 # This message is shown if user is working offline
-newtab-weather-error-not-available = Ауа-райы деректері қазір қолжетімді емес.
+newtab-weather-error-not-available = Ауа райы деректері қазір қолжетімсіз.
 newtab-weather-opt-in-see-weather = Орналасқан жеріңіздің ауа райын көргіңіз келе ме?
 newtab-weather-opt-in-not-now =
     .label = Қазір емес
 newtab-weather-opt-in-yes =
     .label = Иә
-newtab-weather-opt-in-headline = Жергілікті ауа райы болжамын алыңыз
+newtab-weather-opt-in-headline = Өз өңіріңіздегі ауа райы болжамын көріңіз
 newtab-weather-opt-in-use-location =
     .label = Орналасқан жерді пайдалану
 newtab-weather-opt-in-choose-location = Орналасқан жерді таңдау
@@ -1208,30 +1208,30 @@ newtab-weather-opt-in-choose-location = Орналасқан жерді таңд
 newtab-weather-static-city = Нью-Йорк
 # "Highest" here refers to the highest temperature of the day
 newtab-weather-high =
-    .aria-label = Жоғары
+    .aria-label = Ең жоғары температура
 # "Lowest" here refers to the lowest temperature of the day
 newtab-weather-low =
-    .aria-label = Төмен
+    .aria-label = Ең төмен температура
 # Variables:
 #   $provider (string) - Service provider for weather data
 newtab-weather-see-forecast-description =
     .aria-description = { $provider } ∙ Демеушілік
-    .title = { $provider } ішінде болжамды қарау
+    .title = { $provider } қызметінен болжамды қарау
 
 ## Topic Labels
 
 newtab-topic-label-business = Бизнес
 newtab-topic-label-career = Мансап
-newtab-topic-label-education = Білім алу
+newtab-topic-label-education = Білім
 newtab-topic-label-arts = Ойын-сауық
-newtab-topic-label-food = Тамақ
+newtab-topic-label-food = Тағам
 newtab-topic-label-health = Денсаулық
-newtab-topic-label-hobbies = Ойын
+newtab-topic-label-hobbies = Видеоойындар
 # ”Money” = “Personal Finance”, refers to articles and stories that help readers better manage
 # and understand their personal finances – from saving money to buying a home. See the
 # “Curated by our editors“ section at the top of https://getpocket.com/explore/personal-finance for more context
-newtab-topic-label-finance = Ақша
-newtab-topic-label-society-parenting = Тәрбие беру
+newtab-topic-label-finance = Жеке қаржы
+newtab-topic-label-society-parenting = Бала тәрбиесі
 newtab-topic-label-government = Саясат
 newtab-topic-label-education-science = Ғылым
 # ”Life Hacks” = “Self Improvement”, refers to articles and stories aimed at helping readers improve various
@@ -1239,7 +1239,7 @@ newtab-topic-label-education-science = Ғылым
 # at the top of https://getpocket.com/explore/self-improvement for more context.
 newtab-topic-label-society = Лайфхактар
 newtab-topic-label-sports = Спорт
-newtab-topic-label-tech = Техника
+newtab-topic-label-tech = Технологиялар
 newtab-topic-label-travel = Саяхат
 newtab-topic-label-home = Үй және бақша
 
@@ -1247,16 +1247,16 @@ newtab-topic-label-home = Үй және бақша
 
 # “fine-tune” refers to the process of making small adjustments to something to get
 # the best or desired experience or performance.
-newtab-topic-selection-title = Таспаңызды дәл баптау үшін тақырыптарды таңдаңыз
+newtab-topic-selection-title = Мақала таспасын өзіңізге бейімдеу үшін тақырыптарды таңдаңыз
 # “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
 # In other words, “Our expert curators prioritize stories to fit your selected interests”
-newtab-topic-selection-subtitle = Екі немесе одан да көп тақырыпты таңдаңыз. Біздің сарапшы кураторлар сіздің қызығушылықтарыңызға бейімделген мақалаларға басымдық береді. Кез келген уақытта жаңартуға болады.
+newtab-topic-selection-subtitle = Кемінде екі тақырыпты таңдаңыз. Редакторларымыз қызығушылықтарыңызға сай мақалаларды алдымен ұсынады. Таңдауыңызды кез келген уақытта өзгерте аласыз.
 newtab-topic-selection-save-button = Сақтау
 newtab-topic-selection-cancel-button = Бас тарту
 newtab-topic-selection-button-maybe-later = Мүмкін, кейінірек
-newtab-topic-selection-privacy-link = Деректерді қалай қорғайтынымызды және басқаратынымызды біліңіз
-newtab-topic-selection-button-update-interests = Қызығушылықтарыңызды жаңартыңыз
-newtab-topic-selection-button-pick-interests = Қызығушылықтарыңызды таңдаңыз
+newtab-topic-selection-privacy-link = Деректерді қалай қорғайтынымыз және басқаратынымыз туралы
+newtab-topic-selection-button-update-interests = Таңдалған тақырыптарды өзгерту
+newtab-topic-selection-button-pick-interests = Қызықтыратын тақырыптарды таңдау
 
 ## Content Feed Sections
 ## "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
@@ -1267,15 +1267,15 @@ newtab-section-follow-button = Жазылу
 #   $topic (string) - Topic that the user can follow
 newtab-section-follow-button-label =
     .aria-label = { $topic } тақырыбына жазылу
-newtab-section-following-button = Жазылғандар
+newtab-section-following-button = Жазылдыңыз
 newtab-section-unfollow-button = Жазылудан бас тарту
 # Variables:
 #   $topic (string) - Topic that the user is following and can unfollow
 newtab-section-unfollow-button-label =
-    .aria-label = Жазылу: { $topic } тақырыбана жазылудан бас тарту
+    .aria-label = Жазылғансыз: { $topic } тақырыбына жазылудан бас тарту
 # A modal may appear next to the Follow button, directing users to try out the feature
-newtab-section-follow-highlight-title = Таспаңызды дәл баптаңыз
-newtab-section-follow-highlight-subtitle = Өзіңізге ұнайтын нәрселерді көбірек көру үшін қызығушылықтарыңызға жазылыңыз.
+newtab-section-follow-highlight-title = Мақала таспасын өзіңізге бейімдеңіз
+newtab-section-follow-highlight-subtitle = Ұнайтын мақалаларды көбірек көру үшін қызықтыратын тақырыптарға жазылыңыз.
 
 ## Topic navigation
 ## A row of buttons above the stories, each scrolling the page to that topic's section.
@@ -1283,7 +1283,7 @@ newtab-section-follow-highlight-subtitle = Өзіңізге ұнайтын нә�
 newtab-topic-navigation-label =
     .aria-label = Тақырыптар
 # Opens a menu listing the topics that did not fit in the row.
-newtab-topic-navigation-more-button = Көбірек
+newtab-topic-navigation-more-button = Басқа тақырыптар
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -1303,61 +1303,61 @@ newtab-section-unfollow-topic =
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic =
-    .aria-label = { $topic } тақырыбын блоктау
+    .aria-label = { $topic } тақырыбын бұғаттау
 # Variables:
 #   $topic (string) - Name of topic that user is unblocking
 newtab-section-unblock-topic =
-    .aria-label = { $topic } тақырыбының блоктауын шешу
+    .aria-label = { $topic } тақырыбын бұғаттаудан шығару
 
 ## Confirmation modal for blocking a section
 
-newtab-section-confirm-block-topic-p1 = Бұл тақырыпты шынымен блоктағыңыз келе ме?
-newtab-section-confirm-block-topic-p2 = Блокталған тақырыптар сіздің таспаңызда енді көрсетілмейді.
+newtab-section-confirm-block-topic-p1 = Бұл тақырыпты бұғаттау керек пе?
+newtab-section-confirm-block-topic-p2 = Бұғатталған тақырыптар таспаңызда енді көрсетілмейді.
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
-newtab-section-block-topic-button = { $topic } блоктау
+newtab-section-block-topic-button = { $topic } тақырыбын бұғаттау
 newtab-section-block-cancel-button = Бас тарту
 
 ## Strings for custom wallpaper highlight
 
 newtab-section-mangage-topics-title = Тақырыптар
 newtab-section-manage-topics-button-v2 =
-    .label = Темаларды басқару
+    .label = Тақырыптарды басқару
 newtab-section-mangage-topics-followed-topics = Жазылған
-newtab-section-mangage-topics-followed-topics-empty-state = Сіз әлі ешқандай тақырыпқа жазылмадыңыз.
+newtab-section-mangage-topics-followed-topics-empty-state = Әлі ешбір тақырыпқа жазылмадыңыз.
 newtab-section-mangage-topics-blocked-topics = Бұғатталған
-newtab-section-mangage-topics-blocked-topics-empty-state = Сіз әлі ешбір тақырыпты бұғаттаған жоқсыз.
-newtab-custom-wallpaper-title = Жеке тұсқағаздар осында
+newtab-section-mangage-topics-blocked-topics-empty-state = Әлі ешбір тақырыпты бұғаттамадыңыз.
+newtab-custom-wallpaper-title = Енді өз тұсқағазыңызды қоса аласыз
 # 'Make firefox yours" means to customize or personalize
-newtab-custom-wallpaper-subtitle = { -brand-product-name } өз қалауыңызша баптау үшін жеке тұсқағазыңызды жүктеңіз немесе арнайы түс таңдаңыз.
+newtab-custom-wallpaper-subtitle = { -brand-product-name } браузерін өз қалауыңызша баптау үшін өз суретіңізді жүктеңіз немесе ұнайтын түсті таңдаңыз.
 newtab-custom-wallpaper-cta = Қолданып көру
 
 ## Strings for new user activation custom wallpaper highlight
 
-newtab-new-user-custom-wallpaper-title = { -brand-product-name } өз қалауыңызша баптау үшін тұсқағаз таңдаңыз
-newtab-new-user-custom-wallpaper-subtitle = Арнайы тұсқағаздар мен түстердің көмегімен әрбір жаңа бетті өз үйіңіздей жайлы етіңіз.
+newtab-new-user-custom-wallpaper-title = { -brand-product-name } браузерін өзіңізге бейімдеу үшін тұсқағаз таңдаңыз
+newtab-new-user-custom-wallpaper-subtitle = Өзіңіз таңдаған тұсқағаздар мен түстерді әр жаңа бетте қолданыңыз.
 newtab-new-user-custom-wallpaper-cta = Қазір қолданып көру
 
 ## Strings for Nova wallpaper feature highlight
 
-newtab-wallpaper-feature-highlight-title = Жаңа тұсқағаздар жақында шықты
-newtab-wallpaper-feature-highlight-subtitle = Өзіңізге ұнайтынын таңдаңыз және әрбір жаңа бетті үйдегідей сезініңіз.
+newtab-wallpaper-feature-highlight-title = Жаңа тұсқағаздар қосылды
+newtab-wallpaper-feature-highlight-subtitle = Ұнайтын тұсқағазды таңдап, әр жаңа бетті өз талғамыңызға сай безендіріңіз.
 newtab-wallpaper-feature-highlight-cta = Тұсқағазды таңдау
 
 ## Strings for download mobile highlight
 
-newtab-download-mobile-highlight-title = Мобильді { -brand-product-name } жүктеп алу
+newtab-download-mobile-highlight-title = Мобильді құрылғыларға арналған { -brand-product-name } браузерін жүктеп алу
 # "Scan the code" refers to scanning the QR code that appears above the body text that leads to Firefox for mobile download.
-newtab-download-mobile-highlight-body-variant-a = Интернетте қауіпсіз шолу үшін кодты сканерлеңіз.
-newtab-download-mobile-highlight-body-variant-b = Беттерді, парольдерді және басқа да деректерді синхрондап, жұмысты үзілген жерінен жалғастырыңыз.
-newtab-download-mobile-highlight-body-variant-c = { -brand-product-name } браузерін өзіңізбен бірге алып жүре алатыныңызды білдіңіз бе? Дәл сол браузер. Қалтаңызда.
+newtab-download-mobile-highlight-body-variant-a = Жолда да қауіпсіз шолу үшін QR кодын сканерлеңіз.
+newtab-download-mobile-highlight-body-variant-b = Беттерді, парольдерді және басқа да деректерді синхрондап, тоқтаған жеріңізден жалғастырыңыз.
+newtab-download-mobile-highlight-body-variant-c = { -brand-product-name } браузерін жолда да пайдалана алатыныңызды білдіңіз бе? Дәл сол браузер телефоныңызда да бар.
 newtab-download-mobile-highlight-image =
-    .aria-label = Мобильді { -brand-product-name } жүктеп алу үшін QR коды
+    .aria-label = Мобильді құрылғыларға арналған { -brand-product-name } браузерін жүктеп алу QR коды
 
 ## Strings for shortcuts highlight
 
-newtab-shortcuts-highlight-title = Таңдаулыларыңыз әрқашан қол астында
-newtab-shortcuts-highlight-subtitle = Таңдаулы сайттарыңызға бір рет басу арқылы кіру үшін жарлық қосыңыз.
+newtab-shortcuts-highlight-title = Таңдаулы сайттарыңыз әрқашан қол астында
+newtab-shortcuts-highlight-subtitle = Таңдаулы сайттарыңызды бір шертіп ашу үшін жарлық қосыңыз.
 
 ## Strings for reporting issues with ads and content
 ## Preceded by "Why are you reporting this?"
@@ -1365,55 +1365,55 @@ newtab-shortcuts-highlight-subtitle = Таңдаулы сайттарыңызғ�
 newtab-report-content-why-reporting-this =
     .label = Бұл туралы неге хабарлап отырсыз?
 newtab-report-ads-reason-not-interested =
-    .label = Маған бұл қызықты емес
+    .label = Бұл мені қызықтырмайды
 newtab-report-ads-reason-inappropriate =
     .label = Бұл орынсыз
 newtab-report-ads-reason-seen-it-too-many-times =
-    .label = Мен оны тым көп рет көрдім
+    .label = Мұны тым жиі көрдім
 newtab-report-ads-reason-scam =
-    .label = Скам немесе алаяқтық
+    .label = Алаяқтық
 newtab-report-ads-reason-misleading =
-    .label = Жаңылдыратын не жалған ақпарат
+    .label = Жаңылыстыратын немесе жалған ақпарат
 newtab-report-ads-reason-offensive =
-    .label = Қорлайтын немесе орынсыз
+    .label = Қорлайтын немесе орынсыз мазмұн
 newtab-report-content-wrong-category =
     .label = Қате санат
 newtab-report-content-outdated =
     .label = Ескірген
 newtab-report-content-inappropriate-offensive =
-    .label = Орынсыз немесе қорлайтын
+    .label = Орынсыз немесе қорлайтын мазмұн
 newtab-report-content-spam-misleading =
-    .label = Спам немесе жаңылыстыру
+    .label = Спам немесе жаңылыстыратын мазмұн
 newtab-report-content-requires-payment-subscription =
     .label = Төлем немесе жазылым қажет
 newtab-report-content-requires-payment-subscription-learn-more = Көбірек білу
 # Accessible name for the dialog used to report a story or sponsored content.
 # "Report" is a verb here, as in "Report this content".
 newtab-report-dialog-label =
-    .aria-label = Шағым беру
+    .aria-label = Мазмұн туралы хабарлау
 newtab-report-cancel = Бас тарту
 newtab-report-submit = Жіберу
 newtab-toast-thanks-for-reporting =
     .message = Бұл туралы хабарлағаныңыз үшін рахмет.
 newtab-toast-widgets-hidden =
-    .message = Виджеттерді кез келген уақытта қайта қосу үшін қарындаш таңбашасын таңдаңыз.
+    .message = Виджеттерді кез келген уақытта қайта қосу үшін қарындаш белгішесін басыңыз.
 # Variables:
 #   $topic (string) - Topic that the user has followed
 newtab-section-toast-follow =
-    .message = Сіз енді { $topic } соңынан ерудесіз.
+    .message = { $topic } тақырыбына жазылдыңыз.
 # Variables:
 #   $topic (string) - Topic that the user has unfollowed
 newtab-section-toast-unfollow =
-    .message = Сіз енді { $topic } соңынан еруде емессіз.
+    .message = { $topic } тақырыбына жазылудан бас тарттыңыз.
 # Variables:
 #   $topic (string) - Topic that the user has blocked
 newtab-section-toast-block =
-    .message = Енді { $topic } туралы әңгімелерді көрмейсіз.
+    .message = Енді { $topic } тақырыбындағы мақалалар көрсетілмейді.
 
 ## Strings for task / to-do list productivity widget
 
 # "Add one" means adding a new task to the list (e.g., "Walk the dog")
-newtab-widget-lists-empty-cta = Мүмкіндіктер шексіз. Біреуін қосыңыз.
+newtab-widget-lists-empty-cta = Мүмкіндік көп. Алғашқы тапсырманы қосыңыз.
 # A simple label next to the default list name letting users know this is a new / beta feature
 newtab-widget-lists-label-new =
     .label = Жаңа
@@ -1422,29 +1422,29 @@ newtab-widget-lists-label-beta =
 # When tasks have been previous marked as complete, they will appear in their own separate list beneath incomplete items
 # Variables:
 #   $number (number) - Amount of list items marked complete
-newtab-widget-lists-completed-list = Аяқталған ({ $number })
-newtab-widget-lists-celebration-headline = Тамаша жұмыс
-newtab-widget-lists-celebration-subhead = Барлығы таза
-newtab-widget-task-list-menu-copy = Көшіріп алу
+newtab-widget-lists-completed-list = Аяқталған тапсырмалар ({ $number })
+newtab-widget-lists-celebration-headline = Жарайсыз!
+newtab-widget-lists-celebration-subhead = Барлық тапсырмалар аяқталды
+newtab-widget-task-list-menu-copy = Көшіру
 newtab-widget-lists-menu-edit = Тізім атауын түзету
 newtab-widget-lists-menu-edit2 =
     .aria-label = Тізім атауын түзету
-newtab-widget-lists-menu-create = Жаңа тізімді жасау
+newtab-widget-lists-menu-create = Жаңа тізім жасау
 newtab-widget-lists-menu-delete = Бұл тізімді өшіру
 newtab-widget-lists-menu-copy = Тізімді алмасу буферіне көшіру
 newtab-widget-lists-menu-learn-more = Көбірек білу
-newtab-widget-lists-button-add-item = Элементті қосу
+newtab-widget-lists-button-add-item = Тапсырма қосу
 newtab-widget-lists-input-add-an-item2 =
-    .aria-label = Элементті қосу
-    .placeholder = Элементті қосу
-newtab-widget-lists-input-error = Элемент қосу үшін мәтінді қосыңыз.
+    .aria-label = Тапсырма қосу
+    .placeholder = Тапсырма қосу
+newtab-widget-lists-input-error = Тапсырма қосу үшін мәтін енгізіңіз.
 newtab-widget-lists-input-menu-open-link = Сілтемені ашу
 newtab-widget-lists-input-menu-move-up = Жоғары жылжыту
 newtab-widget-lists-input-menu-move-down = Төмен жылжыту
 newtab-widget-lists-input-menu-delete = Өшіру
 newtab-widget-lists-input-menu-edit = Түзету
 newtab-widget-lists-input-menu-edit2 =
-    .aria-label = Элементті түзету
+    .aria-label = Тапсырманы түзету
 newtab-widget-lists-edit-clear =
     .aria-label = Бас тарту
     .title = Бас тарту
@@ -1456,7 +1456,7 @@ newtab-widget-lists-open-menu-button =
     .title = Тізімдер мәзірін ашу
 # the + symbol emphasises the functionality of adding a new list
 newtab-widget-lists-dropdown-create =
-    .label = + Жаңа тізімді жасау
+    .label = + Жаңа тізім жасау
 newtab-widget-lists-name-label-default =
     .label = Тапсырмалар тізімі
 newtab-widget-lists-name-label-checklist =
@@ -1464,7 +1464,7 @@ newtab-widget-lists-name-label-checklist =
 newtab-widget-lists-name-placeholder-default =
     .placeholder = Тапсырмалар тізімі
 newtab-widget-lists-name-placeholder-checklist2 =
-    .aria-label = Тізім атын түзету
+    .aria-label = Тізім атауын түзету
     .placeholder = Тексеру тізімі
 # The placeholder value of the name field for a newly created list
 newtab-widget-lists-name-placeholder-new2 =
@@ -1478,17 +1478,17 @@ newtab-widget-menu-change-size = Өлшемін өзгерту
 newtab-widget-menu-move = Жылжыту
 # Submenu item under "Move"; moves the widget one position to the left.
 # RTL locales should translate this as "Right".
-newtab-widget-menu-move-left = Сол жақ
+newtab-widget-menu-move-left = Солға
 # Submenu item under "Move"; moves the widget one position to the right.
 # RTL locales should translate this as "Left".
-newtab-widget-menu-move-right = Оң жақ
+newtab-widget-menu-move-right = Оңға
 # Submenu item under "Move"; pins the widget to Home, the New Tab space the
 # page opens on.
-newtab-widget-menu-move-to-home = Үй беті
+newtab-widget-menu-move-to-home = Басты бет
 # Submenu item under "Move"; moves the widget from Home back to the Widgets
 # space, the New Tab space that holds every widget not pinned to Home.
 newtab-widget-menu-move-to-widgets = Виджеттер
-newtab-widget-size-small = Кішкентай
+newtab-widget-size-small = Кіші
 newtab-widget-size-medium = Орташа
 newtab-widget-size-large = Үлкен
 # Tooltip for hide all widgets button
@@ -1496,10 +1496,10 @@ newtab-widget-section-hide-all-button =
     .aria-label = Барлық виджеттерді жасыру
     .title = Виджеттерді жасыру
 newtab-widget-section-maximize =
-    .aria-label = Барлық виджеттерді толық өлшеміне жаю
-    .title = Виджеттерді жаю
+    .aria-label = Барлық виджеттерді толық өлшемге дейін кеңейту
+    .title = Виджеттерді кеңейту
 newtab-widget-section-minimize =
-    .aria-label = Барлық виджеттерді ықшам өлшеміне дейін жинау
+    .aria-label = Барлық виджеттерді ықшам өлшемге дейін кішірейту
     .title = Виджеттерді ықшамдау
 # Shown on the widgets section header button while the section is
 # auto-minimized to its title row, to open the section back up.
@@ -1515,39 +1515,39 @@ newtab-widget-add-widgets-button =
 newtab-widget-section-menu-manage = Виджеттерді басқару
 newtab-widget-section-menu-hide-all = Виджеттерді жасыру
 newtab-widget-section-menu-learn-more = Көбірек білу
-newtab-widget-section-feedback = Өз ойыңызбен бөлісіңіз
+newtab-widget-section-feedback = Пікіріңізді бөлісу
 # Button shown when additional widgets are hidden beyond the
 # first row, allowing users to show them.
 newtab-widget-section-show-more =
-    .label = Көбірек виджеттерді көрсету
+    .label = Қалған виджеттерді көрсету
 # Button shown when the widgets row is expanded to multiple rows,
 # allowing users to collapse it back to one row.
 newtab-widget-section-show-less =
-    .label = Азырақ виджеттерді көрсету
+    .label = Виджеттерді бір жолға жинау
 # Shown in place of a widget's content when the widget could not be loaded.
 # The widget's name is shown and read out separately, just before this message,
 # so this message names no widget.
-newtab-widget-error-not-available = Виджет қолжетімді емес. Кейінірек қайта тексеріңіз.
+newtab-widget-error-not-available = Виджет қолжетімсіз. Кейінірек қайта кіріңіз.
 newtab-widget-lists-name-default = Тексеру тізімі
 
 ## Strings introduced by the Nova redesign of the Timer widget
 
 newtab-widget-timer-notification-title = Таймер
-newtab-widget-timer-notification-focus = Фокустау уақыты аяқталды. Жақсы жұмыс. Үзіліс керек пе?
-newtab-widget-timer-notification-break = Сіздің үзілісіңіз аяқталды. Фокустауға дайынсыз ба?
-newtab-widget-timer-notification-warning = Хабарламалар сөндірулі
+newtab-widget-timer-notification-focus = Зейін қою уақыты аяқталды. Жарайсыз! Үзіліс керек пе?
+newtab-widget-timer-notification-break = Үзіліс аяқталды. Жұмысқа қайта зейін қоюға дайынсыз ба?
+newtab-widget-timer-notification-warning = Хабарландырулар сөндірулі
 newtab-widget-timer-mode-focus =
-    .label = Фокустау
+    .label = Зейін қою
 newtab-widget-timer-mode-break =
     .label = Үзіліс
 newtab-widget-timer-label-play =
-    .label = Ойнату
+    .label = Бастау
 newtab-widget-timer-label-pause =
-    .label = Аялдату
+    .label = Кідірту
 newtab-widget-timer-reset =
-    .title = Тастау
-newtab-widget-timer-menu-notifications = Хабарламаларды сөндіру
-newtab-widget-timer-menu-notifications-on = Хабарламаларды іске қосу
+    .title = Бастапқы күйіне қайтару
+newtab-widget-timer-menu-notifications = Хабарландыруларды сөндіру
+newtab-widget-timer-menu-notifications-on = Хабарландыруларды қосу
 newtab-widget-timer-menu-learn-more = Көбірек білу
 # Tooltip and screen reader label for the icon-only button that opens the
 # widget's menu.
@@ -1560,24 +1560,24 @@ newtab-daily-briefing-card-menu-dismiss = Елемеу
 # Variables:
 #   $minutes (number) - Time since the feed has been refreshed
 newtab-daily-briefing-card-timestamp = { $minutes } минут бұрын жаңартылды
-newtab-widget-message-title = Тізімдер мен кірістірілген таймер арқылы назарыңызды сақтаңыз
+newtab-widget-message-title = Тізімдер мен кіріктірілген таймер арқылы жұмысыңызға зейін қойыңыз
 # to-dos stands for "things to do".
-newtab-widget-message-copy = Жылдам еске салғыштардан күнделікті істер тізіміне дейін, зейін қою сессияларынан бой жазу үзілістеріне дейін — жұмыстан ауытқымай, уақытыңызды тиімді пайдаланыңыз.
+newtab-widget-message-copy = Еске салғыштар мен күнделікті істер тізімін қолданыңыз, зейін қоюға және бой жазуға уақыт бөліңіз. Осылайша жұмысыңызды уақытында бітіре аласыз.
 # One spot refers to a dedicated section on new tab to manage and use widgets
-newtab-widget-message-focus-forecasts-title = Назар аудару, болжамдар және т.б. үшін бір орын
-newtab-widget-message-focus-forecasts-body = Күніңізді { -brand-product-name } виджеттерімен ағынды өткізіңіз. Болжамды тексеріңіз, тапсырманы орындаңыз немесе бүкіл әлем бойынша уақытты бақылаңыз.
+newtab-widget-message-focus-forecasts-title = Зейін қою таймері, ауа райы болжамы және басқа виджеттер бір жерде
+newtab-widget-message-focus-forecasts-body = Күнделікті істеріңізге { -brand-product-name } виджеттерін қолданыңыз. Ауа райы болжамын қараңыз, тапсырмаларды қадағалаңыз немесе әлемнің әр жеріндегі уақытты біліңіз.
 # "Make Firefox yours" refers to about:newtab. The call to action here ("Try it now")
 # is to customize the new tab page with a background image or color from
 # the built-in wallpaper collection or uploading your own image.
-newtab-promo-card-title-addons = { -brand-product-name } өзіңізге лайықтаңыз
-newtab-promo-card-body-addons = Біздің коллекциямыздан тұсқағаз таңдаңыз немесе өзіңіздікін жасаңыз.
+newtab-promo-card-title-addons = { -brand-product-name } браузерінің жаңа бетін өзіңізге бейімдеңіз
+newtab-promo-card-body-addons = Жинақтан тұсқағаз таңдаңыз немесе өз тұсқағазыңызды жасаңыз.
 newtab-promo-card-cta-addons = Қазір қолданып көру
-newtab-promo-card-title = { -brand-product-name } қолдау
-newtab-promo-card-body = Біздің демеушілеріміз жақсырақ интернет құру миссиямызға қолдау көрсетеді
+newtab-promo-card-title = { -brand-product-name } браузерін қолдау
+newtab-promo-card-body = Демеушілеріміз вебті жақсартуға көмектеседі
 newtab-promo-card-cta = Көбірек білу
 newtab-promo-card-dismiss-button =
-    .aria-label = Елемеу
-    .title = Елемеу
+    .aria-label = Жабу
+    .title = Жабу
 
 ## Crossword widget
 
@@ -1594,10 +1594,10 @@ newtab-crossword-widget-open-menu-button =
 newtab-widget-timer-start-aria =
     .aria-label =
         { $minutes ->
-           *[other] { $minutes }-минуттық таймерді іске қосу
+           *[other] Таймерді { $minutes } минутқа қосу
         }
 newtab-widget-timer-pause-aria =
-    .aria-label = Таймерді аялдату
+    .aria-label = Таймерді кідірту
 # Variables:
 #   $minutes (number) - The currently selected timer duration in minutes
 newtab-widget-timer-spinbutton-name =
@@ -1613,33 +1613,33 @@ newtab-widget-timer-increase-min =
 newtab-widget-timer-mode-group =
     .aria-label = Таймер режимі
 # Small label shown beneath the live time while the focus timer is running or paused.
-newtab-widget-timer-running-focus = Фокус
+newtab-widget-timer-running-focus = Зейін қою
 # Small label shown beneath the live time while the break timer is running or paused.
 newtab-widget-timer-running-break = Үзіліс
 # Context-menu item to hide the Timer widget. Replaces the shared "Hide widget"
 # copy with a widget-specific string per the Nova design.
 newtab-widget-timer-menu-hide = Таймерді жасыру
 # Heading shown inside the Timer widget after a focus session ends.
-newtab-widget-timer-celebration-heading-focus = Жақсы жұмыс
+newtab-widget-timer-celebration-heading-focus = Жарайсыз!
 # Heading shown inside the Timer widget after a break session ends.
 newtab-widget-timer-celebration-heading-break = Үзілісіңіз аяқталды
 # Message shown inside the Timer widget after a focus session ends.
 newtab-widget-timer-celebration-message-focus = Үзіліс керек пе?
 # Message shown inside the Timer widget after a break session ends.
-newtab-widget-timer-celebration-message-break = Назар аударуға дайынсыз ба?
+newtab-widget-timer-celebration-message-break = Жұмысқа қайта зейін қоюға дайынсыз ба?
 
 ##
 
 newtab-sports-widget-menu-follow-teams = Командаларға жазылу
 newtab-sports-widget-menu-view-schedule = Кестені қарау
-newtab-sports-widget-menu-view-upcoming = Алдағы уақыттағыларды қарау
+newtab-sports-widget-menu-view-upcoming = Алдағы матчтарды қарау
 newtab-sports-widget-menu-view-results = Нәтижелерді қарау
 # Milestone dates (e.g. group stage, semifinals, etc.). Refers to calendar dates.
-newtab-sports-widget-menu-key-dates = Негізгі күндер
+newtab-sports-widget-menu-key-dates = Маңызды күндер
 newtab-sports-widget-menu-learn-more = Көбірек білу
 # “Keep tabs on” is an informal expression meaning to stay updated on, stay informed on, or regularly follow something (in this case, World Cup matches and updates).
-newtab-sports-widget-keep-tabs = Әлем чемпионатын бақылауда ұстаңыз
-newtab-sports-widget-get-updates = Тікелей матч жаңалықтарын және басқа да ақпараттарды алыңыз.
+newtab-sports-widget-keep-tabs = Әлем чемпионатының жаңалықтарын қадағалаңыз
+newtab-sports-widget-get-updates = Матч барысын тікелей қадағалап, басқа жаңалықтардан хабардар болыңыз.
 newtab-sports-widget-follow-teams =
     .label = Командаларға жазылу
 newtab-sports-widget-view-matches =
@@ -1648,7 +1648,7 @@ newtab-sports-widget-view-matches =
 #   $number (number) - Maximum number of teams a user can choose to follow in the team selection state
 newtab-sports-widget-follow-teams-title =
     { $number ->
-       *[other] { $number } командаға дейін соңынан еріңіз
+       *[other] { $number } командаға дейін жазыла аласыз
     }
 newtab-sports-widget-choose-wallpaper =
     .label = Тұсқағазды таңдау
@@ -1686,27 +1686,27 @@ newtab-sports-widget-watch-dialog-close =
 # Tag: user can watch without paying (sign-in may still be required).
 newtab-sports-widget-watch-stream-free = Тегін
 # Tag: user can start watching via a trial; continued access may require payment after it ends.
-newtab-sports-widget-watch-stream-free-trial = Тегін сынақ нұсқасы
+newtab-sports-widget-watch-stream-free-trial = Тегін сынақ мерзімі
 # Tag: provider offers both a no-cost or trial path and a paid path.
 newtab-sports-widget-watch-stream-free-paid = Тегін және ақылы
 # Tag: user must pay to watch (subscription, TV provider, premium plan, or add-on).
 newtab-sports-widget-watch-stream-paid = Ақылы
 # Note: provider only streams some matches, not the full tournament.
-newtab-sports-widget-watch-stream-select-games-only = Тек таңдаулы ойындар
+newtab-sports-widget-watch-stream-select-games-only = Тек кейбір матчтар
 # Heading for the list of streaming services available in the user’s country/region.
-newtab-sports-widget-watch-available-region = Сіздің аймағыңызда қолжетімді
+newtab-sports-widget-watch-available-region = Өңіріңізде қолжетімді
 # Heading for the list of streaming services available outside the user’s country/region.
-newtab-sports-widget-watch-available-other-regions = Басқа аймақтар
+newtab-sports-widget-watch-available-other-regions = Басқа өңірлер
 # Button that opens the provider’s stream page in a new tab.
 newtab-sports-widget-watch-play =
-    .aria-label = Ағынды ашу
-    .title = Ағынды ашу
+    .aria-label = Трансляцияны ашу
+    .title = Трансляцияны ашу
 newtab-sports-widget-group-stage = Топтық кезең
-newtab-sports-widget-group-a = А тобы
+newtab-sports-widget-group-a = A тобы
 newtab-sports-widget-group-b = B тобы
 newtab-sports-widget-group-c = C тобы
 newtab-sports-widget-group-d = D тобы
-newtab-sports-widget-group-e = Е тобы
+newtab-sports-widget-group-e = E тобы
 newtab-sports-widget-group-f = F тобы
 newtab-sports-widget-group-g = G тобы
 newtab-sports-widget-group-h = H тобы
@@ -1720,16 +1720,16 @@ newtab-sports-widget-quarter-finals = Ширек финал
 # The "LIVE" string is meant to be uppercase in English, but other languages and locales may vary in how they handle this.
 newtab-sports-widget-live = ТІКЕЛЕЙ ЭФИР
 newtab-custom-widget-live-refresh =
-    .aria-label = Ұпайларды жаңарту
-    .title = Ұпайларды жаңарту
+    .aria-label = Матч есептерін жаңарту
+    .title = Матч есептерін жаңарту
 # Milestone dates (e.g. group stage, semifinals, etc.). Refers to calendar dates.
-newtab-sports-widget-key-dates = Негізгі күндер
-newtab-sports-widget-upcoming = Алдағы уақытта
+newtab-sports-widget-key-dates = Маңызды күндер
+newtab-sports-widget-upcoming = Алдағы матчтар
 # Used for a match currently ongoing
 newtab-sports-widget-now = Қазір
 newtab-sports-widget-results = Нәтижелер
 newtab-sports-widget-semi-finals = Жартылай финал
-newtab-sports-widget-bronze-finals = Үшінші орын үшін ойын
+newtab-sports-widget-bronze-finals = Үшінші орын үшін матч
 # Final is the final match for 1st place.
 newtab-sports-widget-final = Финал
 # Variables:
@@ -1739,30 +1739,30 @@ newtab-sports-widget-key-date-range = { DATETIME($start, day: "numeric", month: 
 # Variables:
 #   $date (Date) - Date of a single tournament event
 newtab-sports-widget-key-date = { DATETIME($date, day: "numeric", month: "short") }
-newtab-sports-widget-delayed = Кешіктірілді
+newtab-sports-widget-delayed = Кешігіп жатыр
 newtab-sports-widget-postponed = Кейінге қалдырылды
-newtab-sports-widget-suspended = Тоқтатылған
-newtab-sports-widget-cancelled = Бас тартылған
+newtab-sports-widget-suspended = Уақытша тоқтатылды
+newtab-sports-widget-cancelled = Өткізілмейді
 newtab-sports-widget-information = Матч туралы ақпарат
-newtab-sports-widget-no-live-data = Тікелей матч деректері қазір жаңартылып жатқан жоқ
+newtab-sports-widget-no-live-data = Матч барысы туралы деректер қазір жаңармай тұр
 newtab-sports-widget-view-results-link = Нәтижелерді қарау
 newtab-sports-widget-third-place = Үшінші орын
 # Runner-up is the team in 2nd place.
-newtab-sports-widget-runner-up = Екінші орын алған
+newtab-sports-widget-runner-up = Екінші орын иегері
 newtab-sports-widget-champions = Чемпиондар
-newtab-sports-widget-world-cup-champions = 2026 ӘЧ чемпиондары
+newtab-sports-widget-world-cup-champions = 2026 жылғы әлем чемпиондары
 # Variables:
 #   $date (Date) - The match start time
 newtab-sports-widget-match-time = { DATETIME($date, hour: "2-digit", minute: "2-digit") }
-newtab-sports-widget-match-full-time = Толық уақыт
+newtab-sports-widget-match-full-time = Матч аяқталды
 newtab-sports-widget-match-halftime = Үзіліс
 newtab-sports-widget-match-extra-time = Қосымша уақыт
 newtab-sports-widget-match-penalties = Пенальти
 # Separator shown between two teams in a placeholder match row when no upcoming
 # match details are available yet.
-newtab-sports-widget-match-vs = -
+newtab-sports-widget-match-vs = –
 # Note shown in the Upcoming tab when no match details are available yet.
-newtab-sports-widget-no-upcoming-matches = Алдағы матчтардың ақпаратын білу үшін бізбен бірге болыңыз
+newtab-sports-widget-no-upcoming-matches = Алдағы матчтар туралы мәлімет кейін жарияланады
 
 ## Sports widget live-games pagination. Shown when 2+ matches are live at the same time
 
@@ -1778,8 +1778,8 @@ newtab-sports-widget-pagination-next =
 # $index (number) - 1-based position of this dot in the list.
 # $total (number) - Total number of live matches.
 newtab-sports-widget-pagination-dot =
-    .aria-label = Матч эфирі { $index }/{ $total }
-    .title = Матч эфирі { $index }/{ $total }
+    .aria-label = Өтіп жатқан матч { $index }/{ $total }
+    .title = Өтіп жатқан матч { $index }/{ $total }
 
 ## Accessible labels for match rows in the sports widget. These are read by
 ## screen readers to announce the match details and status.
@@ -1807,7 +1807,7 @@ newtab-sports-widget-match-aria-label-results-penalties =
 #   $homeScore (number) - The home team's current score
 #   $awayScore (number) - The away team's current score
 newtab-sports-widget-match-aria-label-now =
-    .aria-label = Тікелей эфирде: { $homeTeam }, { $homeScore } — { $awayTeam }, { $awayScore }
+    .aria-label = Матч өтіп жатыр: { $homeTeam }, { $homeScore } — { $awayTeam }, { $awayScore }
 # An upcoming scheduled match row. Announces kickoff time and date.
 # Variables:
 #   $date (Date) - The scheduled kickoff date/time
@@ -1815,7 +1815,7 @@ newtab-sports-widget-match-aria-label-upcoming =
     .aria-label = { $homeTeam } — { $awayTeam }, { DATETIME($date, hour: "numeric", minute: "numeric") }, { DATETIME($date, day: "numeric", month: "long") }
 # An upcoming match row whose status is "delayed".
 newtab-sports-widget-match-aria-label-upcoming-delayed =
-    .aria-label = { $homeTeam } — { $awayTeam }, кешіктірілді
+    .aria-label = { $homeTeam } — { $awayTeam }, басталуы кешігіп жатыр
 # An upcoming match row whose status is "postponed".
 newtab-sports-widget-match-aria-label-upcoming-postponed =
     .aria-label = { $homeTeam } — { $awayTeam }, кейінге қалдырылды
@@ -1824,7 +1824,7 @@ newtab-sports-widget-match-aria-label-upcoming-suspended =
     .aria-label = { $homeTeam } — { $awayTeam }, уақытша тоқтатылды
 # An upcoming match row whose status is "cancelled".
 newtab-sports-widget-match-aria-label-upcoming-cancelled =
-    .aria-label = { $homeTeam } — { $awayTeam }, бас тартылды
+    .aria-label = { $homeTeam } — { $awayTeam }, өткізілмейді
 
 ## Sports widget — team names (FIFA country codes)
 ## Only includes names not adequately covered by standard country-code
@@ -1835,24 +1835,24 @@ newtab-sports-widget-team-name-label-bih =
 newtab-sports-widget-team-name-label-civ =
     .label = Кот-д'Ивуар
 newtab-sports-widget-team-name-label-cod =
-    .label = Конго ДР
+    .label = Конго Демократиялық Республикасы
 newtab-sports-widget-team-name-label-eng =
     .label = Англия
 newtab-sports-widget-team-name-label-sco =
     .label = Шотландия
 # Placeholder used in a match row's aria-label for an undecided team (shown visually as "--").
-newtab-sports-widget-team-tbd = Анықталуы керек
+newtab-sports-widget-team-tbd = Команда әлі анықталмады
 
 ## World Cup wallpaper OMC messages
 ## Shown as on-screen messages promoting the World Cup wallpapers.
 
 newtab-sports-widget-message-wallpapers-title = Әлем чемпионатын жаңа тұсқағаздармен бастаңыз
-newtab-sports-widget-message-wallpapers-body = Турнирге дайындық үшін браузеріңізге ойын күніне күш-қуат әкеліңіз.
+newtab-sports-widget-message-wallpapers-body = Турнир кезінде браузеріңізді матч күнінің көңіл күйіне сай безендіріңіз.
 newtab-sports-widget-message-wallpapers-cta = Тұсқағазды таңдау
 newtab-sports-widget-message-add-widgets-cta =
     .label = Виджеттерді қосу
-newtab-sports-widget-message-day-in-play-title = Күніңізді { -brand-product-name } виджеттерімен қызықты өткізіңіз
-newtab-sports-widget-message-day-in-play-body = Әлем чемпионатын қадағалаңыз, тапсырманы орындаңыз, әлем бойынша уақытты бақылаңыз және т.б.
+newtab-sports-widget-message-day-in-play-title = Күнделікті істеріңізге { -brand-product-name } виджеттерін қолданыңыз
+newtab-sports-widget-message-day-in-play-body = Әлем чемпионатын қадағалаңыз, тапсырмаларыңызды реттеңіз және әлемнің әр жеріндегі уақытты біліңіз.
 newtab-sports-widget-message-explore-widgets-cta =
     .label = Виджеттерді шолу
 
@@ -1862,31 +1862,31 @@ newtab-sports-widget-message-explore-widgets-cta =
 ## labels, but not all.
 
 newtab-activation-window-message-dismiss-button =
-    .aria-label = Елемеу
-    .title = Елемеу
+    .aria-label = Жабу
+    .title = Жабу
 # "This space" refers to about:newtab. The call to action here ("make it your own")
 # is to customize newtab with a background image or colour, or by tweaking the
 # existing widgetry that appears on it.
-newtab-activation-window-message-customization-focus-header = Бұл кеңістікті өзіңіздікі етіңіз
-newtab-activation-window-message-customization-focus-message = Жаңа тұсқағаз таңдаңыз, таңдамалы сайттарыңызға сілтемелер қосыңыз және сізді қызықтыратын оқиғалардан хабардар болып отырыңыз.
+newtab-activation-window-message-customization-focus-header = Жаңа бетті өзіңізге бейімдеңіз
+newtab-activation-window-message-customization-focus-message = Жаңа тұсқағаз таңдаңыз, таңдаулы сайттарыңызға жарлық қосыңыз және қызықтыратын тақырыптар бойынша жаңа мақалаларды оқыңыз.
 newtab-activation-window-message-customization-focus-primary-button =
     .label = Баптауды бастау
 # "This space" refers to about:newtab. The sentiment of "plays by your rules" is
 # meant to evoke the idea that newtab is malleable and customizable. The call to
 # action is to customize newtab with a background image or colour, or by tweaking
 # the existing widgetry that appears on it.
-newtab-activation-window-message-values-focus-header = Бұл кеңістік сіздің ережелеріңіз бойынша ойнайды
-newtab-activation-window-message-values-focus-message = { -brand-product-name } көмегімен интернеттегі жұмысыңызды өзіңізге ыңғайлы стильде бастаңыз. { -brand-product-name } интерфейсін өзіңізге бейімдеп, оны бірегей етіңіз.
+newtab-activation-window-message-values-focus-header = Жаңа бетті өз қалауыңызша баптаңыз
+newtab-activation-window-message-values-focus-message = { -brand-product-name } браузерінде Интернетті өзіңізге ыңғайлы түрде шолып, күніңізді өзіңіз қалаған беттен бастаңыз. { -brand-product-name } браузерін өз талғамыңызға сай баптаңыз.
 
 ## Strings for the New Tab customization callout shown at the Nova launch.
 
 # "Put your finishing touch on" means to add the last, personal detail that
 # makes something yours. The call to action is to open the New Tab
 # customization panel and pick a theme or wallpaper.
-newtab-nova-customization-callout-header = { -brand-product-name } өнімін өз талғамыңызға сай толық безендіріңіз
-newtab-nova-customization-callout-message = Жаңа { -brand-product-name } өнімін өзіңізге ыңғайлы ету үшін ашық немесе қою темалар мен тұсқағаздарды шолыңыз.
+newtab-nova-customization-callout-header = { -brand-product-name } браузерінің көрінісін өз талғамыңызға сай толықтырыңыз
+newtab-nova-customization-callout-message = Жаңа { -brand-product-name } браузерінің көрінісін өзіңізге бейімдеу үшін ашық және күңгірт темалар мен тұсқағаздарды қарап шығыңыз.
 newtab-nova-customization-callout-primary-button =
-    .label = Сыртқы түрін таңдаңыз
+    .label = Сыртқы түрін таңдау
 
 ## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
 ## action opens the New Tab customization panel, where wallpapers and colors
@@ -1901,7 +1901,7 @@ newtab-seasonal-wallpaper-callout-winter-header = Суық маусымға ар
 # natural equivalent or remove. "New Year’s" means the celebration at the end
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
-newtab-seasonal-wallpaper-callout-winter-message = Қарлы қысқы күндерге немесе жарқыраған Жаңа жыл мерекелеріне арналған көңіл күйіңізді таңдаңыз.
+newtab-seasonal-wallpaper-callout-winter-message = Қарлы қыс күндеріне немесе жарқыраған Жаңа жыл мерекесіне сай тұсқағаз таңдаңыз.
 # "A splash of summer" means a bright, cheerful bit of summer. The water image
 # isn’t important; the meaning is.
 newtab-seasonal-wallpaper-callout-summer-header = Жаңа тұсқағаздар жаздың шуағын сыйлайды
@@ -1910,7 +1910,7 @@ newtab-seasonal-wallpaper-callout-summer-header = Жаңа тұсқағазда�
 # days, and "ringing in the new year" means celebrating at the end of the
 # calendar year. Translate the meaning, not the words, and keep summer and the
 # new year equally important.
-newtab-seasonal-wallpaper-callout-summer-message = Күн шуағына бөленуге немесе Жаңа жылды қарсы алуға арналған көңіл күйіңізді таңдаңыз.
+newtab-seasonal-wallpaper-callout-summer-message = Шуақты жаз күндеріне немесе Жаңа жыл мерекесіне сай тұсқағаз таңдаңыз.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Тұсқағаздарды шолу
 
@@ -1920,9 +1920,9 @@ newtab-seasonal-wallpaper-callout-explore-button =
 newtab-clock-widget-menu-hide = Сағатты жасыру
 newtab-clock-widget-menu-learn-more = Көбірек білу
 newtab-clock-widget-menu-edit = Сағаттарды түзету
-newtab-clock-widget-menu-switch-to-12h = 12-сағаттық пішімге ауысу
-newtab-clock-widget-menu-switch-to-24h = 24-сағаттық пішімге ауысу
-newtab-clock-widget-label-your-clocks = Сіздің сағаттарыңыз
+newtab-clock-widget-menu-switch-to-12h = 12 сағаттық пішімге ауысу
+newtab-clock-widget-menu-switch-to-24h = 24 сағаттық пішімге ауысу
+newtab-clock-widget-label-your-clocks = Сағаттарыңыз
 # "Back" is an icon-only button next to the city search field form that returns to the list of clocks.
 newtab-clock-widget-search-back-button =
     .aria-label = Артқа
@@ -1937,24 +1937,24 @@ newtab-clock-widget-search-location-input2 =
 # Variables:
 #   $count (number) - How many more characters the nickname can have.
 newtab-clock-widget-input-nickname2 =
-    .aria-label = Балама аты (міндетті емес)
+    .aria-label = Өз атауыңыз (міндетті емес)
     .description =
         { $count ->
            *[other] { $count } таңба қалды
         }
-    .label = Балама аты (міндетті емес)
-    .placeholder = Балама ат қосу
+    .label = Өз атауыңыз (міндетті емес)
+    .placeholder = Атау енгізіңіз
 newtab-clock-widget-search-location-input =
     .aria-label = Қаланы іздеу
-    .label = Орналасу
+    .label = Қала
     .placeholder = Қаланы іздеу
 # "Nickname (optional)" refers to a custom, user-defined label for a saved location
 # (e.g., "Home", "Office", or "School") to make it easier to recognize.
 # Not to be translated as a legal name, username, or alias used for identity verification.
 newtab-clock-widget-input-nickname =
-    .aria-label = Балама аты (міндетті емес)
-    .label = Балама аты (міндетті емес)
-    .placeholder = Балама атты қосу
+    .aria-label = Өз атауыңыз (міндетті емес)
+    .label = Өз атауыңыз (міндетті емес)
+    .placeholder = Атау енгізіңіз
 # "Add new clock" is an icon-only button in the widget toolbar — the
 # attributes are consumed as tooltip/screen-reader label only. The button
 # never renders visible text.
@@ -1971,8 +1971,8 @@ newtab-clock-widget-button-edit-clock =
     .title = Сағатты түзету
 newtab-clock-widget-button-save = Сақтау
 newtab-clock-widget-button-remove-clock =
-    .aria-label = Сағатты өшіру
-    .title = Сағатты өшіру
+    .aria-label = Сағатты тізімнен алып тастау
+    .title = Сағатты тізімнен алып тастау
 # Accessible name for a clock row in the "Your clocks" management panel
 # when the row has no user-provided nickname. Read aloud by screen
 # readers when focus lands on the row.
@@ -1997,20 +1997,20 @@ newtab-clock-widget-search-results =
     .aria-label = Іздеу нәтижелері
 # Fallback row in the search results that lets the user add a city that is
 # not in the list. $city (String) is the text the user has typed.
-newtab-clock-widget-add-custom = «{ $city }»  пайдаланушылық сағат ретінде қосу
+newtab-clock-widget-add-custom = «{ $city }» атауымен жеке сағат қосу
 # Text field for the display name of a user-added custom clock.
 newtab-clock-widget-custom-city-input =
     .aria-label = Қала атауы
     .label = Қала атауы
-    .placeholder = Бұл сағатқа ат қою
+    .placeholder = Сағат атауын енгізіңіз
 # Searchable time-zone field shown when adding a custom clock. The user
 # types a city they know and picks it to set the clock's time zone.
 newtab-clock-widget-custom-timezone-input =
     .aria-label = Уақыт белдеуі
     .label = Уақыт белдеуі
-    .placeholder = Қала, уақыт белдеуі немесе UTC ығысуы бойынша іздеу
+    .placeholder = Қала, уақыт белдеуі немесе UTC уақытынан айырмасы бойынша іздеу
 newtab-clock-widget-custom-zone-results =
-    .aria-label = Уақыт белдеуі нәтижелері
+    .aria-label = Уақыт белдеулерін іздеу нәтижелері
 # Shown in the time-zone picker when the search matches no time zones.
 newtab-clock-widget-custom-zone-no-results = Сәйкес келетін уақыт белдеулері жоқ
 # Returns from the custom clock form back to the city search.
@@ -2023,7 +2023,7 @@ newtab-clock-widget-open-menu-button =
 # Shown in place of the search results when the user's query does not match any
 # supported city — e.g. typing a misspelled name or a place not in the IANA
 # time zone list.
-newtab-clock-widget-search-no-results = Сәйкестіктер жоқ
+newtab-clock-widget-search-no-results = Қала табылмады
 # "Open menu for clock" is an icon-only button in the widget toolbar — the
 # attributes are consumed as tooltip/screen-reader label only. The button
 # never renders visible text.
@@ -2031,13 +2031,13 @@ newtab-clock-widget-menu-button =
     .aria-label = Сағат мәзірін ашу
     .title = Сағат мәзірін ашу
 # $nickname (String) - The user-defined nickname for a saved clock location (e.g., "Home", "Office").
-newtab-clock-widget-label-nickname-with-value = Балама аты: { $nickname }
+newtab-clock-widget-label-nickname-with-value = Атауы: { $nickname }
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = Нью-Йорк
-newtab-clock-city-us-los-angeles = Лос Анжелес
+newtab-clock-city-us-los-angeles = Лос-Анджелес
 newtab-clock-city-us-chicago = Чикаго
-newtab-clock-city-us-san-francisco = Сан Франсиско
+newtab-clock-city-us-san-francisco = Сан-Франциско
 newtab-clock-city-us-san-diego = Сан-Диего
 newtab-clock-city-us-dallas = Даллас
 newtab-clock-city-us-houston = Хьюстон
@@ -2047,7 +2047,7 @@ newtab-clock-city-us-washington-dc = Вашингтон
 newtab-clock-city-us-boston = Бостон
 newtab-clock-city-us-miami = Майами
 newtab-clock-city-us-seattle = Сиэтл
-newtab-clock-city-us-denver = Дэнвер
+newtab-clock-city-us-denver = Денвер
 newtab-clock-city-us-honolulu = Гонолулу
 newtab-clock-city-us-anchorage = Анкоридж
 newtab-clock-city-de-berlin = Берлин
@@ -2059,7 +2059,7 @@ newtab-clock-city-fr-lyon = Лион
 newtab-clock-city-fr-marseille = Марсель
 newtab-clock-city-fr-toulouse = Тулуза
 newtab-clock-city-in-kolkata = Калькутта
-newtab-clock-city-in-mumbai = Мумбаи
+newtab-clock-city-in-mumbai = Мумбай
 newtab-clock-city-in-delhi = Дели
 newtab-clock-city-in-bangalore = Бангалор
 newtab-clock-city-cn-shanghai = Шаңхай
@@ -2104,7 +2104,7 @@ newtab-clock-city-fi-helsinki = Хельсинки
 newtab-clock-city-co-bogota = Богота
 newtab-clock-city-ph-manila = Манила
 newtab-clock-city-tr-istanbul = Ыстанбұл
-newtab-clock-city-my-kuala-lumpur = Куала Лумпур
+newtab-clock-city-my-kuala-lumpur = Куала-Лумпур
 newtab-clock-city-eg-cairo = Каир
 newtab-clock-city-se-stockholm = Стокгольм
 newtab-clock-city-ro-bucharest = Бухарест

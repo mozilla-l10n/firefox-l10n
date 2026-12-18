@@ -108,3 +108,38 @@
                *[nom] Inteligentné okno
             }
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $case ->
+        [gen]
+            { $capitalization ->
+                [sentence] účtu Mozilla
+               *[title] Účtu Mozilla
+            }
+        [dat]
+            { $capitalization ->
+                [sentence] účtu Mozilla
+               *[title] Účtu Mozilla
+            }
+        [acc]
+            { $capitalization ->
+                [sentence] účet Mozilla
+               *[title] Účet Mozilla
+            }
+        [loc]
+            { $capitalization ->
+                [sentence] účte Mozilla
+               *[title] Účte Mozilla
+            }
+        [ins]
+            { $capitalization ->
+                [sentence] účtom Mozilla
+               *[title] Účtom Mozilla
+            }
+       *[nom]
+            { $capitalization ->
+                [sentence] účet Mozilla
+               *[title] Účet Mozilla
+            }
+    }

@@ -17,9 +17,9 @@ protections-popup-footer-protection-label-standard = Қалыпты
 
 # The text a screen reader speaks when focused on the info button.
 protections-panel-etp-more-info =
-    .aria-label = Бақылаудан кеңейтілген қорғаныс туралы көбірек ақпарат
-protections-panel-etp-on-header = Бақылаудан кеңейтілген қорғаныс бұл сайт үшін іске қосылған
-protections-panel-etp-off-header = Бақылаудан кеңейтілген қорғаныс бұл сайт үшін іске қосылмаған
+    .aria-label = Бақылаудан кеңейтілген қорғаныс туралы толығырақ ақпарат
+protections-panel-etp-on-header = Бақылаудан кеңейтілген қорғаныс бұл сайтта қосулы
+protections-panel-etp-off-header = Бақылаудан кеңейтілген қорғаныс бұл сайтта сөндірулі
 
 ## Text for the toggles shown when ETP is enabled/disabled for a given site.
 ## .description is transferred into a separate paragraph by the moz-toggle
@@ -27,12 +27,12 @@ protections-panel-etp-off-header = Бақылаудан кеңейтілген �
 ##   $host (String): the hostname of the site that is being displayed.
 
 protections-panel-etp-toggle-on =
-    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін іске қосылған
-    .description = Бұл сайт үшін іске қосылған
+    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } сайтында қосулы
+    .description = Бұл сайтта қосулы
     .label = Бақылаудан кеңейтілген қорғаныс
 protections-panel-etp-toggle-off =
-    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } үшін сөндірілген
-    .description = Бұл сайт үшін сөндірілген
+    .aria-label = Бақылаудан кеңейтілген қорғаныс: { $host } сайтында сөндірулі
+    .description = Бұл сайтта сөндірулі
     .label = Бақылаудан кеңейтілген қорғаныс
 
 ## The "Allowed" header also includes a "Why?" link that, when hovered, shows
@@ -40,17 +40,17 @@ protections-panel-etp-toggle-off =
 
 protections-panel-not-blocking-why-label = Неге?
 protections-panel-not-blocking-why-etp-on-tooltip-label =
-    .label = Бұларды бұғаттау кейбір веб-сайттардың элементтерін бұзуы мүмкін. Трекерлерсіз кейбір батырмалар, формалар және кіру өрістері жұмыс істемеуі мүмкін.
+    .label = Бұларды бұғаттасаңыз, кей веб-сайттың бөліктері дұрыс істемеуі мүмкін. Трекерлерсіз кей батырма, форма мен кіру өрісі жұмыс істемеуі мүмкін.
 protections-panel-not-blocking-why-etp-off-tooltip-label =
-    .label = Бұл сайттағы барлық трекерлер жүктелген, себебі қорғаныс сөндірілген.
+    .label = Қорғаныс сөндірулі болғандықтан, бұл сайттағы барлық трекерлер жүктелді.
 
 ##
 
-protections-panel-no-trackers-found = Бұл бетте { -brand-short-name } үшін белгілі трекерлер табылмады.
-protections-panel-content-blocking-tracking-protection = Бақылайтын құрама
-protections-panel-content-blocking-socialblock = Әлеуметтік желілер трекерлері
+protections-panel-no-trackers-found = Бұл бетте { -brand-short-name } браузеріне белгілі трекерлер анықталмады.
+protections-panel-content-blocking-tracking-protection = Бақылау мазмұны
+protections-panel-content-blocking-socialblock = Әлеуметтік желі трекерлері
 protections-panel-content-blocking-cryptominers-label = Криптомайнерлер
-protections-panel-content-blocking-fingerprinters-label = Баспаны жинаушылар
+protections-panel-content-blocking-fingerprinters-label = Цифрлық саусақ ізін жинаушылар
 
 ## In the protections panel, Content Blocking category items are in three sections:
 ##   "Blocked" for categories being blocked in the current page,
@@ -58,56 +58,56 @@ protections-panel-content-blocking-fingerprinters-label = Баспаны жин�
 ##   "None Detected" for categories not detected in the current page.
 ##   These strings are used in the header labels of each of these sections.
 
-protections-panel-blocking-label = Блокталған
+protections-panel-blocking-label = Бұғатталған
 protections-panel-not-blocking-label = Рұқсат етілген
-protections-panel-not-found-label = Ешнәрсе табылмады
+protections-panel-not-found-label = Ештеңе анықталмады
 
 ## Smartblock strings
 
-protections-panel-smartblock-desc-label = { -brand-short-name } сіз осы сайтта болған кезде рұқсат етпесеңіз, сізді бақылайтын мазмұнды блоктайды.
+protections-panel-smartblock-desc-label = { -brand-short-name } браузері осы сайтта бақылау мазмұнын бұғаттайды. Қаласаңыз, оған рұқсат бере аласыз.
 # Variables
 #  $trackername (String): the name of the tracker that is currently being blocked.
 protections-panel-smartblock-blocking-toggle =
-    .label = { $trackername } рұқсат ету
+    .label = { $trackername } трекеріне рұқсат беру
 #  $trackername (String): the name of the tracker that is currently being blocked.
-smartblock-placeholder-title = { $trackername } трекер мен мазмұн блокталды
-smartblock-placeholder-desc = Сіздің { -brand-short-name } баптауларыңыз бұл мазмұнның сізді сайттар арасында бақылауына немесе жарнама үшін пайдаланылуына бұғаттау қойды.
+smartblock-placeholder-title = { $trackername } трекерлері мен мазмұны бұғатталды
+smartblock-placeholder-desc = { -brand-short-name } баптаулары сізді әртүрлі сайтта қадағалауға немесе жарнамаға қолдануға болатын бұл мазмұнды бұғаттады.
 #  $websitehost (String): host of website with blocked content.
-smartblock-placeholder-button-text = { $websitehost } адресінде рұқсат ету
+smartblock-placeholder-button-text = { $websitehost } сайтында рұқсат беру
 # Caption shown above the original text and links extracted from a blocked
 # third-party embed (e.g. a Twitter/X or Instagram post) that SmartBlock has
 # replaced with a placeholder. The caption sits above a bordered content box
 # containing the extracted text.
-smartblock-placeholder-content-header = Блокталған ендірілген мазмұн
+smartblock-placeholder-content-header = Бұғатталған кірістірме мазмұны
 
 ##
 
 protections-panel-settings-label = Қорғаныс баптаулары
 protections-panel-protectionsdashboard-label = Қорғаныс панелі
-protections-panel-cross-site-tracking-cookies = Бұл cookie файлдары Интернетте не істегеніңіз туралы мәліметтер жинау үшін сайттан сайтқа соңыңыздан еріп жүреді. Оларды жарнама берушілер мен аналитикалық компаниялар сияқты үшінші тараптар орнатады.
-protections-panel-cryptominers = Криптомайнерлер жүйеңіздің есептеу қуатын цифрлық валютаны алу үшін қолданады. Криптомайнерлік скрипттер батареяны отырғызып, компьютерді тежейді және қуат шығындарын көбейтеді.
-protections-panel-fingerprinters = Цифрлық баспаны жинаушылар сіздің профиліңізді жасау үшін браузер мен компьютерден параметрлерді жинайды. Бұл цифрлық саусақ ізін қолдана отырып, олар сізді әртүрлі веб-сайттар бойынша қадағалай алады.
-protections-panel-tracking-content = Веб-сайттар бақылау кодымен сыртқы жарнама, видео және басқа құраманы жүктей алады. Бақылайтын құраманы бұғаттау сайттардың жылдамдау жүктелуіне көмектеседі, бірақ, кейбір батырмалар, формалар және кіру өрістері жасамауы мүмкін.
-protections-panel-social-media-trackers = Әлеуметтік желілер басқа веб-сайттарға сіз желіде не жасайтынын, қарайтынын және көретінін бақылау үшін трекерлерді орнатады. Бұл әлеуметтік желі компанияларына сіз әлеуметтік желі профилінде қалдырған ақпараттан бөлек сіз туралы көбірек білуге мүмкін етеді.
-protections-panel-description-shim-allowed = Төменде белгіленген кейбір трекерлер бұл бетте жартылай бұғатталмаған, себебі сіз олармен әрекеттестіңіз.
+protections-panel-cross-site-tracking-cookies = Бұл cookie файлдары Интернеттегі әрекеттеріңіз туралы деректер жинау үшін сізді бір сайттан екіншісіне өткенде қадағалайды. Оларды жарнама берушілер мен талдау компаниялары сияқты үшінші тараптар орнатады.
+protections-panel-cryptominers = Криптомайнерлер жүйеңіздің есептеу қуатын цифрлық валюта өндіруге жұмсайды. Криптомайнинг скрипттері батарея қуатын азайтып, компьютерді баяулатады және электр шығынын көбейтуі мүмкін.
+protections-panel-fingerprinters = Цифрлық саусақ ізін жинаушылар профиліңізді жасау үшін браузеріңіз бен компьютеріңіздің баптаулары туралы ақпарат жинайды. Сол цифрлық із арқылы олар сізді әртүрлі веб-сайтта қадағалай алады.
+protections-panel-tracking-content = Веб-сайттар сыртқы көздерден бақылау коды бар жарнама, видео және басқа мазмұнды жүктей алады. Мұндай мазмұнды бұғаттау сайттарды жылдам жүктеуге көмектеседі, бірақ кей батырма, форма мен кіру өрісі жұмыс істемеуі мүмкін.
+protections-panel-social-media-trackers = Әлеуметтік желілер Интернетте не істейтініңізді, нені қарайтыныңызды және нені көретініңізді қадағалау үшін басқа веб-сайттарға трекерлер орналастырады. Осылайша олар профиліңізде бөліскен ақпараттан бөлек, сіз туралы қосымша деректер жинай алады.
+protections-panel-description-shim-allowed = Төменде белгіленген трекерлердің кейбіріне осы бетте ішінара рұқсат берілді, себебі олармен байланысты мазмұнды қолдандыңыз.
 protections-panel-description-shim-allowed-learn-more = Көбірек білу
 protections-panel-shim-allowed-indicator =
-    .tooltiptext = Трекер жартылай бұғатталмаған
+    .tooltiptext = Трекерге ішінара рұқсат берілген
 protections-panel-content-blocking-manage-settings =
     .label = Қорғаныс баптауларын басқару
     .accesskey = с
-protections-panel-cookie-banner-blocker-header = Cookie баннерлерін бұғаттаушы
-protections-panel-cookie-banner-handling-enabled = Бұл сайт үшін іске қосылған
-protections-panel-cookie-banner-handling-disabled = Бұл сайт үшін сөндірілген
-protections-panel-cookie-banner-handling-undetected = Сайтқа ағымдағы уақытта қолдау жоқ
+protections-panel-cookie-banner-blocker-header = Cookie баннерлерін бұғаттау
+protections-panel-cookie-banner-handling-enabled = Бұл сайтта қосулы
+protections-panel-cookie-banner-handling-disabled = Бұл сайтта сөндірулі
+protections-panel-cookie-banner-handling-undetected = Бұл сайтта әзірге қолдау көрсетілмейді
 protections-panel-cookie-banner-blocker-view-title =
-    .title = Cookie баннерлерін бұғаттаушы
+    .title = Cookie баннерлерін бұғаттау
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
-protections-panel-cookie-banner-blocker-view-turn-off-for-site = { $host } үшін cookie баннерлерін бұғаттаушын сөндіру керек пе?
-protections-panel-cookie-banner-blocker-view-turn-on-for-site = Бұл сайт үшін cookie баннерлерін бұғаттаушын іске қосу керек пе?
-protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } осы сайттың cookie файлдарын тазартып, бетті жаңартады. Барлық cookie файлдарын тазарту салдарынан сіз сайттан шығуыңыз мүмкін немесе дүкен себеттері тазартылуы мүмкін.
-protections-panel-cookie-banner-blocker-view-turn-on-description = Іске қосыңыз, және де { -brand-short-name } осы сайттағы cookie баннерлерінен автоматты түрде бас тартуға тырысады.
+protections-panel-cookie-banner-blocker-view-turn-off-for-site = { $host } сайтында cookie баннерлерін бұғаттауды сөндіру керек пе?
+protections-panel-cookie-banner-blocker-view-turn-on-for-site = Бұл сайтта cookie баннерлерін бұғаттауды қосу керек пе?
+protections-panel-cookie-banner-view-cookie-clear-warning = { -brand-short-name } браузері осы сайттың cookie файлдарын тазартып, бетті қайта жүктейді. Cookie файлдары тазартылғанда тіркелгіден шығып қалуыңыз немесе сауда себетіңіз босап қалуы мүмкін.
+protections-panel-cookie-banner-blocker-view-turn-on-description = Мүмкіндікті қоссаңыз, { -brand-short-name } браузері осы сайттағы cookie баннерлерінен автоматты түрде бас тартуға тырысады.
 protections-panel-cookie-banner-view-cancel-label =
     .label = Бас тарту
 protections-panel-cookie-banner-view-turn-off-label =
@@ -115,11 +115,11 @@ protections-panel-cookie-banner-view-turn-off-label =
 protections-panel-cookie-banner-view-turn-on-label =
     .label = Іске қосу
 protections-panel-report-broken-site =
-    .label = Сынған сайт туралы хабарлау
-    .title = Сынған сайт туралы хабарлау
+    .label = Жұмыс істемейтін сайт туралы хабарлау
+    .title = Жұмыс істемейтін сайт туралы хабарлау
 
 ## Protections panel info message
 
-cfr-protections-panel-header = Бақылаусыз шолу
-cfr-protections-panel-body = Деректеріңізді тек өзіңіз үшін қалдырыңыз. { -brand-short-name } желіде сіздің соңыңыздан еретін ең кең тараған трекерлердің көбінен қорғайды.
+cfr-protections-panel-header = Трекерлерден қорғанып шолыңыз
+cfr-protections-panel-body = Деректеріңізді құпия ұстаңыз. { -brand-short-name } браузері желідегі әрекеттеріңізді қадағалайтын кең тараған трекерлердің көбінен қорғайды.
 cfr-protections-panel-link-text = Көбірек білу

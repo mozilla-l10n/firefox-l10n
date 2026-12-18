@@ -12,10 +12,10 @@
 ##  $host (String): the hostname of the site that is being displayed.
 ##  $provider (String): the hostname of another website you are using to log in to the site being displayed
 
-identity-credential-header-providers = Кіру провайдері арқылы кіру
+identity-credential-header-providers = Кіру провайдерін таңдау
 identity-credential-header-accounts = { $provider } арқылы кіру
 identity-credential-urlbar-anchor =
-    .tooltiptext = Кіру панелін ашу
+    .tooltiptext = Тіркелгіге кіру панелін ашу
 identity-credential-cancel-button =
     .label = Бас тарту
     .accesskey = с
@@ -25,5 +25,5 @@ identity-credential-accept-button =
 identity-credential-sign-in-button =
     .label = Кіру
     .accesskey = К
-identity-credential-policy-title = Кіру провайдері ретінде { $provider } пайдалану
-identity-credential-policy-description = { $host } жүйесіне { $provider } тіркелгісімен кіру олардың <label data-l10n-name="privacy-url">Жекелік саясаты</label> мен <label data-l10n-name="tos-url">Қолдану шарттарымен</label> реттеледі.
+identity-credential-policy-title = { $provider } қызметін кіру провайдері ретінде пайдалану
+identity-credential-policy-description = { $host } сайтына { $provider } тіркелгісімен кіргенде, провайдердің <label data-l10n-name="privacy-url">Жекелік саясаты</label> мен <label data-l10n-name="tos-url">Қызмет көрсету шарттары</label> қолданылады.

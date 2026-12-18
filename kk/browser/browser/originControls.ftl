@@ -11,15 +11,15 @@
 origin-controls-no-access =
     .label = Кеңейту деректерді оқи және өзгерте алмайды
 origin-controls-quarantined-status =
-    .label = Бұл кеңейту шектелген сайттарда рұқсат етілмеген
+    .label = Шектеу қойылған сайттарда кеңейтуге рұқсат берілмеген
 origin-controls-quarantined-allow =
-    .label = Шектелген сайттарда рұқсат ету
+    .label = Шектеу қойылған сайттарда рұқсат ету
 origin-controls-options =
     .label = Кеңейту деректерді оқи және өзгерте алады:
 origin-controls-option-all-domains =
     .label = Барлық сайттарда
 origin-controls-option-when-clicked =
-    .label = Тек шерткенде ғана
+    .label = Кеңейтуді шерткенде ғана
 # This string denotes an option that grants the extension access to
 # the current site whenever they visit it.
 # Variables:
@@ -31,18 +31,18 @@ origin-controls-option-always-on =
 ## messages. They currently appear in the unified extensions panel.
 
 origin-controls-state-no-access = Бұл сайттағы деректерді оқи және өзгерте алмайды
-origin-controls-state-quarantined = { -vendor-short-name } бұл сайтта рұқсат етпеген
+origin-controls-state-quarantined = { -vendor-short-name } ұйымы бұл сайтта рұқсат бермеген
 # The extension is blocked on this site by an enterprise policy.
-origin-controls-state-blocked-by-policy = Бұл сайтта сіздің ұйымыңыз рұқсат етпеген
+origin-controls-state-blocked-by-policy = Ұйымыңыз бұл сайтта рұқсат бермеген
 # The extension is blocked on this site because it is on a list of sites
 # that only extensions approved by Mozilla may access.
-origin-controls-state-blocked-by-mozilla = { -vendor-short-name } бұл сайтта рұқсат етпеген
-origin-controls-state-always-on = Бұл сайттағы деректерді оқи және өзгерте алады
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } ұйымы бұл сайтта рұқсат бермеген
+origin-controls-state-always-on = Бұл сайттағы деректерді әрқашан оқи және өзгерте алады
 origin-controls-state-when-clicked = Деректерді оқу және өзгерту үшін рұқсат керек
-origin-controls-state-hover-run-visit-only = Тек осы реттік шолу үшін орындау
+origin-controls-state-hover-run-visit-only = Сайтқа осы жолы кіргенде ғана іске қосу
 origin-controls-state-runnable-hover-open = Кеңейтуді ашу
-origin-controls-state-runnable-hover-run = Кеңейтуді орындау
-origin-controls-state-temporary-access = Бұл шолу үшін деректерді оқи және өзгерте алады
+origin-controls-state-runnable-hover-run = Кеңейтуді іске қосу
+origin-controls-state-temporary-access = Сайтқа осы жолы кіргенде деректерді оқи және өзгерте алады
 
 ## Extension's toolbar button.
 ## Variables:
@@ -57,11 +57,11 @@ origin-controls-toolbar-button-permission-needed =
     .label = { $extensionTitle }
     .tooltiptext =
         { $extensionTitle }
-        Керек рұқсаттар
+        Рұқсат қажет
 # Extension's toolbar button when quarantined.
 # Note that the new line is intentionally part of the tooltip.
 origin-controls-toolbar-button-quarantined =
     .label = { $extensionTitle }
     .tooltiptext =
         { $extensionTitle }
-        { -vendor-short-name } бұл сайтта рұқсат етпеген
+        { -vendor-short-name } ұйымы бұл сайтта рұқсат бермеген

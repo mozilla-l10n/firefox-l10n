@@ -624,9 +624,17 @@ smartwindow-tasks-form-error-duplicate-url = Táto adresa URL už bola pridaná.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú chcete sledovať.
 
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Chcete odstrániť túto úlohu?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } už nebude tieto stránky sledovať. Ak chcete sledovanie prerušiť len dočasne, radšej ho pozastavte.
+smartwindow-tasks-delete-dialog-confirm-button = Odstrániť
+
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
+smartwindow-tasks-history-error-network = { -smart-window-brand-name(case: "dat") } sa nepodarilo pripojiť k tejto stránke, preto sa nič neporovnalo. Úloha sa o to pokúsi znova v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-timeout = Stránka neodpovedala včas. Úloha sa o to pokúsi znova v najbližšom naplánovanom čase.
 smartwindow-tasks-history-error-unknown = Na našej strane sa vyskytla chyba, preto sa táto kontrola nespustila. Nič sa neporovnalo.
 
 ## Smartbar command palette

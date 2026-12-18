@@ -5,8 +5,8 @@
 containers-window-close =
     .key = w
 containers-name-label2 =
-    .label = Аты
-    .placeholder = Атын қосыңыз
+    .label = Атауы
+    .placeholder = Атауын енгізіңіз
 containers-icon-label2 =
     .label = Таңбаша
 containers-color-label2 =
@@ -31,7 +31,7 @@ containers-window-update-settings3 =
 containers-site-window =
     .title = Веб-сайтты қосу
 containers-site-label =
-    .label = Вебсайт
+    .label = Веб-сайт
     .placeholder = example.com
 containers-site-container-label =
     .label = Контейнер
@@ -40,13 +40,13 @@ containers-site-dialog =
     .buttonaccesskeyaccept = с
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that is not an http or https origin (for example, it has a path).
-containers-site-invalid-error2 = example.com немесе blog.example.com сияқты жарамды домен немесе ішкі доменді енгізіңіз
+containers-site-invalid-error2 = Жарамды доменді немесе ішкі доменді енгізіңіз, мысалы, example.com немесе blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Жарамды, қауіпсіз веб-сайтты енгізіңіз
 # Shown below the website field when the typed website is already bound to a
 # container.
-containers-site-duplicate-error = Бұл веб-сайт сіздің тізіміңізде бар
+containers-site-duplicate-error = Бұл веб-сайт тізіміңізде бұрыннан бар
 
 ## Container creation panel, anchored to the URL bar.
 

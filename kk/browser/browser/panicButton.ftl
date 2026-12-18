@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 panic-button-open-new-window = Жаңа бос терезені ашу
-panic-button-undo-warning = Бұл әрекетті болдырмау мүмкін емес болады.
+panic-button-undo-warning = Бұл әрекетті кері қайтару мүмкін емес.
 panic-button-forget-button =
     .label = Ұмыту!
 
@@ -11,7 +11,7 @@ panic-button-forget-button =
 ## panic-main-timeframe-desc. For example: "Forget the last: Five minutes".
 ## Please ensure that this remains the case in the translation.
 
-panic-main-timeframe-desc = Соңғы уақытты ұмыту:
+panic-main-timeframe-desc = Өшірілетін деректердің уақыт аралығы:
 panic-button-5min =
     .label = Бес минут
 panic-button-2hr =
@@ -25,7 +25,7 @@ panic-button-day =
 ## Note also that some strings include <strong> tags for emphasis on the
 ## words "Cookies", "History", "Tabs" and "Windows". The translation should do the same.
 
-panic-button-action-desc = Жалғастыру нәтижесінде:
-panic-button-delete-cookies = Соңғы <strong>Cookies файлдарын</strong> өшіру
-panic-button-delete-history = Соңғы <strong>тарихты</strong> өшіру
-panic-button-delete-tabs-and-windows = Барлық <strong>беттер</strong> және <strong>терезелерді</strong> жабу
+panic-button-action-desc = Жалғастырсаңыз, мына әрекеттер орындалады:
+panic-button-delete-cookies = Соңғы <strong>Cookie файлдарын</strong> өшіру
+panic-button-delete-history = Соңғы <strong>шолу тарихын</strong> өшіру
+panic-button-delete-tabs-and-windows = Барлық <strong>беттерді</strong> және <strong>терезелерді</strong> жабу

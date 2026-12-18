@@ -9,8 +9,8 @@ mini-window-close-button =
 # contents of a mini window into the window from where the mini window was
 # originally opened.
 mini-window-restore-button =
-    .label = Бетті кері қою
-    .tooltiptext = Бетті кері қою
+    .label = Бетті бастапқы терезесіне қайтару
+    .tooltiptext = Бетті бастапқы терезесіне қайтару
 # Button appearing in a Mini Window that was opened from a link on a webpage.
 # Clicking the button will move the Mini Window tab to the window it was opened from.
 mini-window-link-restore-button =
@@ -25,8 +25,8 @@ mini-window-audio-mute =
     .label = Бет дыбысын басу
     .tooltiptext = Бет дыбысын басу
 mini-window-audio-unmute =
-    .label = Бет дыбысын іске қосу
-    .tooltiptext = Бет дыбысын іске қосу
+    .label = Бет дыбысын қосу
+    .tooltiptext = Бет дыбысын қосу
 
 ## These strings label the buttons on the Screenshots selection overlay while
 ## it is being used to pick the region for a Mini Window.
@@ -54,7 +54,7 @@ toolbar-button-mini-window =
     .tooltiptext = Мини терезені пайдалану
 # Opens up the Mini Window section selector tool.
 main-context-menu-use-mini-window =
-    .label = Бөлімді мини терезеге жылжыту
+    .label = Беттің бір бөлігін мини терезеге жылжыту
     .accesskey = ы
 # Moves full tabs to Mini Windows, one window per tab.
 # Variables
@@ -81,8 +81,8 @@ move-to-mini-window-alt =
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
 
-mini-window-overlay-header = Көрінетіндей етіп сақтау үшін беттің бір бөлігін таңдаңыз
-mini-window-overlay-instructions = Мини терезеге жылжыту үшін аймақты таңдау үшін сүйреңіз немесе шертіңіз. Ол шолу кезінде үстінде қалады.
+mini-window-overlay-header = Беттің көрініп тұратын бөлігін таңдаңыз
+mini-window-overlay-instructions = Мини терезеге жылжытылатын аймақты сүйреп немесе шертіп таңдаңыз. Мини терезе шолу кезінде басқа терезелердің үстінде тұрады.
 
 ## These strings label the panel that asks what the user wants to move into a
 ## Mini Window, shown alongside the Screenshots selection overlay.
