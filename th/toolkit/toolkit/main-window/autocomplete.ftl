@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = การเชื่อมต่อนี
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = ใช้รหัสผ่านที่สร้างขึ้นอย่างปลอดภัย
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } จะบันทึกรหัสผ่านสำหรับเว็บไซต์นี้
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = จากเว็บไซต์นี้
 
