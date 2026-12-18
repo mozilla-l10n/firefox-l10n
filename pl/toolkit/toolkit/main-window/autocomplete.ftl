@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Użyj bezpiecznie wygenerowanego hasła
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } zachowa to hasło do tej witryny.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Z tej witryny
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Edytuj dane logowania
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Zarządzaj hasłami
 
