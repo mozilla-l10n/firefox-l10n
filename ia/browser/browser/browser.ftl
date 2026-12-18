@@ -1392,6 +1392,9 @@ dynamic-shortcut-tooltip-new-tab = Aperir un nove scheda ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Aperir un nove scheda ({ $shortcut })
     Mantene premite pro aperir un nove scheda contentor
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reinitialisar le nivello de zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Approximar ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Distantiar ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Commutar le vista de lectura ({ $shortcut })
 
