@@ -268,7 +268,7 @@ custom-avatar-drag-handle =
     .aria-label = Mainīt apgriešanas apgabala izmēru
 profiles-appmenu-callout-tour-title = Tavs jaunais profils ir gatavs lietošanai
 # "Spin up another" means creating another profile, “Hop between your digital lives" is referring to switching between different profiles such as work, personal, etc.
-profiles-appmenu-callout-tour-subtitle = Izvēlnē ☰ pieskarieties sava profila vārdam, lai atvērtu citu, rediģētu šo vai pārslēgtos starp digitālajām dzīvēm.
+profiles-appmenu-callout-tour-subtitle = Izvēlnē ☰ jāpiesit sava profila vārdam, lai atvērtu citu, labotu šo vai pārslēgtos starp savām ciparu dzīvēm.
 profiles-appmenu-callout-tour-primary-button = Parādi man, kā
 barbell-avatar = Stienis
 bike-avatar = Velosipēds

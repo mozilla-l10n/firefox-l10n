@@ -707,6 +707,15 @@ smartwindow-tasks-form-error-condition-required = Skriv inn hva du vil følge me
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Skriv inn en gyldig nettadresse.
 smartwindow-tasks-form-error-duplicate-url = Denne nettadressen er allerede lagt til.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Legg til minst én side å følge med på.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Du kan følge med på opptil { $maxUrls } side. Slett den for å legge til en annen.
+       *[other] Du kan følge med på opptil { $maxUrls } sider. Slett en av dem for å legge til en annen.
+    }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.
 smartwindow-tasks-error-active-limit = Du har nådd grensen for antall aktive oppgaver. Sett en oppgave på pause eller slett den for å legge til eller gjenoppta en annen.
@@ -723,6 +732,8 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultat
+smartwindow-tasks-details-history-description = Resultatene viser hva { -smart-window-brand-name } fant ved hver kontroll. Åpne siden for å bekrefte.
+smartwindow-tasks-details-pages = Sider å følge med på
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Varsle meg når
 
@@ -730,6 +741,7 @@ smartwindow-tasks-details-condition = Varsle meg når
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
+smartwindow-tasks-details-schedule-daily = Sjekk daglig kl. { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-sunday = Sjekk ukentlig på søndag kl. { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Sjekk ukentlig på mandag kl. { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-tuesday = Sjekk ukentlig på tirsdag kl. { DATETIME($time, timeStyle: "short") }
@@ -743,8 +755,67 @@ smartwindow-tasks-details-schedule-weekly-saturday = Sjekk ukentlig på lørdag 
 smartwindow-tasks-status-active = Aktiv
 smartwindow-tasks-status-paused = Satt på pause
 
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Du har { $count } aktiv overvåkingsoppgave, som er den gjeldende grensen. For å opprette en ny oppgave, gå til <a data-l10n-name="tasks">about:smartwindowtasks</a> og slett en oppgave du ikke lenger trenger.
+       *[other] Du har { $count } aktive overvåkingsoppgaver, som er den gjeldende grensen. For å opprette en ny oppgave, gå til <a data-l10n-name="tasks">about:smartwindowtasks</a> og slett en oppgave du ikke lenger trenger.
+    }
+smartwindow-tasks-chat-setup = La oss opprette en oppgave for å følge med på denne siden. Jo mer detaljert du beskriver hva du ser etter, desto bedre.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Jeg kan ikke følge med på denne siden — jeg kan bare følge med på vanlige nettsider, ikke de interne sidene i { -brand-short-name }.<br/>
+    Åpne siden du vil ha kontrollert, og skriv { $command } der.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Sideovervåkning
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Jeg sjekker { $monitorName } hver dag kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jeg varsler deg når jeg finner innhold som samsvarer med oppgaven din. Du kan når som helst se eller redigere oppgaven på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Jeg sjekker { $monitorName } hver { DATETIME($time, weekday: "long") } kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jeg varsler deg når jeg finner innhold som samsvarer med oppgaven din. Du kan når som helst se eller redigere oppgaven på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Jeg har sluttet å følge med på { $monitorName } og fjernet denne oppgaven.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Avbrutt. Er det noe annet jeg kan hjelpe deg med?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Sjekket, ingen treff for oppgaven din. Sjekk på nytt senere.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Slette denne oppgaven?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } vil ikke lenger følge med på disse sidene. Hvis du vil slutte å følge med midlertidig, kan du heller sette oppgaven på pause.
+smartwindow-tasks-delete-dialog-confirm-button = Slett
+
 ## Used in the header to show the last check result
 
+smartwindow-tasks-last-result-match = Treff
+    .title = Treff
+smartwindow-tasks-last-result-no-match = Ingen treff
+    .title = Ingen treff
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-last-result-could-not-check = Kunne ikke sjekke
     .title = Kunne ikke sjekke

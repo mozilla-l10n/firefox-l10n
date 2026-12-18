@@ -564,7 +564,7 @@ pdfjs-editor-undo-bar-close-button-label = Aizvērt
 
 ## Add a signature dialog
 
-pdfjs-editor-add-signature-dialog-label = Šis modālais logs ļauj lietotājam izveidot parakstu, ko pievienot PDF dokumentam. Lietotājs var rediģēt nosaukumu (kas kalpo arī kā alternatīvais teksts) un pēc izvēles saglabāt parakstu atkārtotai lietošanai.
+pdfjs-editor-add-signature-dialog-label = Šis modālais logs ļauj lietotājam izveidot parakstu, ko pievienot PDF dokumentam. Lietotājs var labot nosaukumu (kas kalpo arī kā paskaidrojošais teksts) un pēc izvēles saglabāt parakstu atkārtotai izmantošanai.
 pdfjs-editor-add-signature-dialog-title = Pievienot parakstu
 
 ## Tab names

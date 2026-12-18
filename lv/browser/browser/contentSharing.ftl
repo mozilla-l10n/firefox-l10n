@@ -30,8 +30,8 @@ content-sharing-modal-sign-in-2 =
     .label = Pieteikties, lai kopīgotu
 content-sharing-modal-title-2 = Kopīgot šīs lapas ar jebkuru
 content-sharing-modal-title-signed-in = Jūsu saites ir gatavas kopīgošanai
-content-sharing-modal-description-2 = Pierakstieties, lai izveidotu ērti kopīgojamu saišu lapu. To nevar rediģēt vai dzēst, un tā ir derīga 7 dienas.
-content-sharing-modal-description-signed-in = Esam izveidojuši lapu ar jūsu saitēm, ko ir viegli kopīgot. To nevar rediģēt vai dzēst, un tā ir derīga 7 dienas.
+content-sharing-modal-description-2 = Piesakies, lai izveidotu ērti kopīgojamu saišu lapu! To nevar labot vai izdzēst, un tā ir derīga 7 dienas.
+content-sharing-modal-description-signed-in = Esam izveidojuši lapu ar Tavām saitēm, ko ir viegli kopīgot. To nevar labot vai dzēst, un tā ir derīga 7 dienas.
 content-sharing-modal-policy = Kopīgojot, jūs piekrītat mūsu <a data-l10n-name="aup-link">Pieņemamas lietošanas politikai</a>
 # This is a warning to the user when they try to share more than the maximum
 # number of links and that the first N links will be shared.

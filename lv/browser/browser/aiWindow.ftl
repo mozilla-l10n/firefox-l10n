@@ -782,8 +782,8 @@ smartwindow-tasks-chat-setup = Izveidosim uzdevumu, lai vērotu šo lapu! Jo izv
 #     leading "/". It's the first keyword from smartbar-command-watch-keywords,
 #     e.g. "/watch".
 smartwindow-tasks-chat-page-not-watchable =
-    Es nevaru skatīties šo lapu — skatīšanās darbojas parastās tīmekļa lapās, nevis { -brand-short-name } ekrānos.<br/>
-    Atveriet lapu, kuru vēlaties pārbaudīt, un ierakstiet tur { $command }.
+    Es nevaru vērot šo lapu — vērošana darbojas parastās tīmekļa lapās, ne { -brand-short-name } paša ekrānos.<br/>
+    Atver lapu, kuru vēlaties pārbaudīt, un ieraksti tur { $command }!
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Lapas vērošana
@@ -793,28 +793,28 @@ smartwindow-tasks-chat-default-name = Lapas vērošana
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
-smartwindow-tasks-chat-watching-daily = Es pārbaudīšu { $monitorName } katru dienu plkst. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Es jūs informēšu, kad atradīšu saturu, kas atbilst jūsu uzdevumam. Skatiet vai rediģējiet šo uzdevumu jebkurā laikā vietnē <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+smartwindow-tasks-chat-watching-daily = Es pārbaudīšu { $monitorName } ik dienu plkst. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Es ziņošu, kad atradīšu saturu, kas atbilst Tavam uzdevumam. Apskati vai labo šo uzdevumu jebkurā laikā <a data-l10n-name="tasks">about:smartwindowtasks</a>!
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
 # the page address; keep it and the element (with its name) unchanged.
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time, on the scheduled day of the week
-smartwindow-tasks-chat-watching-weekly = Es pārbaudīšu { $monitorName } katru nedēļu { DATETIME($time, weekday: "long") } plkst. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Es jūs informēšu, kad atradīšu jūsu uzdevumam atbilstošu saturu. Skatiet vai rediģējiet šo uzdevumu jebkurā laikā vietnē <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+smartwindow-tasks-chat-watching-weekly = Es pārbaudīšu { $monitorName } ik nedēļu { DATETIME($time, weekday: "long") } plkst. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Es ziņošu, kad atradīšu saturu, kas atbilst Tavam uzdevumam. Apskati vai labo šo uzdevumu jebkurā laikā <a data-l10n-name="tasks">about:smartwindowtasks</a>!
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
-smartwindow-tasks-chat-deleted = Esmu pārtraucis skatīties { $monitorName } un noņēmis šo uzdevumu.
+smartwindow-tasks-chat-deleted = Esmu pārtraucu vērot { $monitorName } un noņēmu šo uzdevumu.
 # Shown in place of the card when the user cancels creating a task from the chat.
-smartwindow-tasks-chat-canceled = Atcelts. Vai ir vēl kaut kas, ar ko varu jums palīdzēt?
+smartwindow-tasks-chat-canceled = Atcelts. Vai ir vēl kaut kas, ar ko varu palīdzēt?
 # Change-history row on a monitor card in chat when the check did not meet the task.
-smartwindow-tasks-chat-history-no-match = Pārbaudīts, neatbilda jūsu uzdevumam. Pārbaudiet vēlreiz vēlāk.
+smartwindow-tasks-chat-history-no-match = Pārbaudīts, neatbilda Tavam uzdevumam. ieskaties atkal vēlāk!
 
 ## Alert deletion confirmation
 
-smartwindow-tasks-delete-dialog-title = Vai dzēst šo uzdevumu?
-smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } vairs neskatīsies šīs lapas. Lai īslaicīgi pārtrauktu skatīšanos, tā vietā pauzējiet.
-smartwindow-tasks-delete-dialog-confirm-button = Dzēst
+smartwindow-tasks-delete-dialog-title = Izdzēst šo uzdevumu?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } vairs nevēros šīs lapas. Lai īslaicīgi pārtrauktu vērošanu, tā vietā jāizmanto apstādināšana.
+smartwindow-tasks-delete-dialog-confirm-button = Izdzēst
 
 ## Used in the header to show the last check result
 

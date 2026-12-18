@@ -74,8 +74,20 @@ certificate-viewer-business-category = Virksomhetskategori
 certificate-viewer-street-address = Gateadresse
 certificate-viewer-postal-code = Postnummer
 certificate-viewer-user-id = Bruker-ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domenekomponent
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Tittel
+# The initials of a person's name.
+certificate-viewer-initials = Initialer
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Beskrivelse
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Katalognavn
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Registrert ID
 certificate-viewer-subject-name = Utstedt til navn
 certificate-viewer-issuer-name = Utstederens navn
 certificate-viewer-validity = Gyldighet

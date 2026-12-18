@@ -55,7 +55,7 @@ options-inspector-simplified-highlighters-tooltip =
 # when editing a property name or value in the Inspector rules view
 options-inspector-rules-focus-next-on-enter-label = Fokusēt uz nākamo ievades elementu ar <kbd>Enter</kbd>
 options-inspector-rules-focus-next-on-enter-tooltip =
-    .title = Ja šī opcija ir ieslēgta, nospiežot taustiņu Enter, rediģējot atlasītāju, rekvizīta nosaukumu vai vērtību, fokuss tiks pārvietots uz nākamo ievades elementu.
+    .title = Kad iespējota, taustiņa “Enter” nospiešana, kad labo atlasītāju, īpašības nosaukumu vai vērtību, fokuss tiks pārvietots uz nākamo ievades lauku.
 
 ## "Default Color Unit" options for the Inspector
 
