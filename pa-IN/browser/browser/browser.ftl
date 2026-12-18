@@ -1384,6 +1384,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = ਆਪਣੇ ਬੁੱਕਮਾਰਕਾਂ ਨੂੰ ਵੇਖੋ ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = ਜਾਰੀ ਡਾਊਨਲੋਡ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਵੇਖੋ ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = ਵਿੰਡੋ ਪੂਰੀ ਸਕਰੀਨ 'ਤੇ ਵੇਖਾਓ ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = ਨਵੀਂ ਵਿੰਡੋ ਨੂੰ ਖੋਲ੍ਹੋ ({ $shortcut })
