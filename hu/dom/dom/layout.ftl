@@ -63,6 +63,7 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = A lehetséges 
 
 css-declaration-dropped = A deklaráció el lett dobva.
 css-declaration-skipped = Ugrás a következő deklarációra.
+css-declaration-expected = A várt deklaráció helyett „{ $snippet }” található.
 css-unknown-property = Ismeretlen tulajdonság: „{ $snippet }”.
 css-value-parsing-error = Hiba a(z) „{ $snippet }” értékének értelmezése közben.
 css-important-declaration-error = A tulajdonság ebben a környezetben nem lehet !important.
@@ -70,6 +71,7 @@ css-unknown-at-rule = Felismerhetetlen at-rule vagy hiba az at-rule értelmezés
 css-namespace-unexpected-token = Váratlan token a @namespace-en belül: „{ $snippet }”.
 css-keyframes-bad-name = A várt azonosító a @keyframes szabály neve.
 css-import-rule-disallowed = Az @import szabályok nem érvényesek a létrehozott stíluslapokban.
+css-unknown-font-face-descriptor = Ismeretlen leíró („{ $snippet }”) a @font-face szabályban.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -90,6 +92,21 @@ css-property-inherits-invalid = A @property „{ $snippet }” inherits leírój
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = A szabálykészlet egy hibás választó miatt figyelmen kívül hagyva.
+css-selector-expected = Választó volt várva.
+css-selector-dangling-combinator = Fityegő kombinátor.
+css-class-selector-not-identifier = A várt osztályválasztó-azonosító helyett „{ $snippet }” található.
+css-type-selector-not-type = A várt elemnév vagy „*” helyett „{ $snippet }”” található.
+css-unknown-namespace-prefix = Ismeretlen névtérelőtag: „{ $snippet }”.
+css-attribute-name-expected = A várt attribútumnév-azonosító helyett „{ $snippet }” található.
+css-attribute-name-or-namespace-expected = A várt attribútumnév vagy névtér helyett „{ $snippet }” található.
+css-attribute-selector-no-bar = A várt „|” helyett „{ $snippet }” található.
+css-attribute-selector-unexpected-token = Váratlan token az attribútumválasztóban: „{ $snippet }”.
+css-attribute-selector-bad-value = Az attribútumválasztóban várt azonosító vagy karakterlánc helyett „{ $snippet }” található.
+css-pseudo-selector-bad-name = A várt pszeudoosztály- vagy pszeudoelem-azonosító helyett „{ $snippet }” található.
+css-pseudo-selector-end-or-user-action = A választó vagy felhasználói művelet pszeudoosztály pszeudoelem után várt vége helyett „{ $snippet }” található.
+css-pseudo-selector-unknown = Ismeretlen pszeudoosztály vagy pszeudoelem „{ $snippet }”.
+css-pseudo-class-argument-not-identifier = A pszeudoosztály paramétereként várt azonosító helyett „{ $snippet }” található.
 css-never-matching-host-selector = A(z) „{ $snippet }” :host választó nem jellegtelen, és sosem fog egyezni. Talán ezt akarta használni: :host()?
 
 ## CSS parser errors in media queries.
@@ -97,6 +114,11 @@ css-never-matching-host-selector = A(z) „{ $snippet }” :host választó nem 
 
 css-media-query-unexpected-operator = Váratlan operátor a médialistában.
 css-media-query-unexpected-token = Váratlan „{ $snippet }” token a médialistában.
+css-media-query-expected-feature-name = A várt médiafunkciónév helyett „{ $snippet }” található.
+css-media-query-min-max-without-value = A min- vagy max- előtaggal rendelkező médiafunkcióknak kötelező értéket adni.
+css-media-query-invalid-feature-value = A médiafunkció értéke érvénytelen.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = A szegélysugár túl nagy a „dashed” stílushoz (a korlát 100000px). Megjelenítés tömörként.
+css-border-radius-too-large-dotted = A szegélysugár túl nagy a „dotted” stílushoz (a korlát 100000px). Megjelenítés tömörként.
