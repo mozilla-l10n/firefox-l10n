@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Animasi tidak boleh
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarasi dijatuhkan.
+css-declaration-skipped = Dilangkau kepada deklarasi berikutnya.
+css-declaration-expected = Menjangka deklarasi tetapi menemui '{ $snippet }'.
+css-unknown-property = Ciri tidak diketahui '{ $snippet }'.
+css-value-parsing-error = Ralat penghuraian nilai untuk '{ $snippet }'.
+css-unknown-at-rule = at-ruletidak dikenali atau ralat menghurai at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Token tidak dijangka di antara @namespace: '{ $snippet }' .
+css-keyframes-bad-name = Menjangka pengenal untuk nama daripada peraturan @keyframes.
+css-unknown-font-face-descriptor = Pemerihal ‘{ $snippet }’ tidak diketahui dalam peraturan @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = Animasi tidak boleh
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Set aturan diabaikan kerana pemilih rosak.
+css-selector-expected = Pemilih dijangka.
+css-selector-dangling-combinator = Penggabung Berjuntai.
+css-class-selector-not-identifier = Menjangka pengenal untuk pemilih kelas tetapi menemui '{ $snippet }'.
+css-type-selector-not-type = Menjangka nama elemen atau '*' tetapi menemui '{ $snippet }'.
+css-unknown-namespace-prefix = Awalan ruang-nama tidak diketahui '{ $snippet }'.
+css-attribute-name-expected = Menjangka pengenal untuk nama atribut tetapi menemui '{ $snippet }'.
+css-attribute-name-or-namespace-expected = MEnjangka nama atribut atau ruang nama tetapi menemui '{ $snippet }'.
+css-attribute-selector-no-bar = Menjangka '|' tetapi menemui '{ $snippet }'.
+css-attribute-selector-unexpected-token = Token tidak dijangka dalam pemilih atribut: '{ $snippet }'.
+css-attribute-selector-bad-value = Menjangka pengenal atau rentetan untuk nilai dalam pemilih atribut tetapi menemui '{ $snippet }'.
+css-pseudo-selector-bad-name = Menjangka pengenal untuk pseudo-class atau pseudo-element tetapi menemui '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Menjangkakan berakhirnya pemilih atau tindakan pengguna pseudo-class selepas pseudo-element tetapi menemui '{ $snippet }'.
+css-pseudo-selector-unknown = Pseudo-class atau pseudo-element tidak diketahui '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Dijangkai pengecam untuk parameter kelas-pseudo tetapi mendapati '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Pengendali tidak dijangka dalam senarai media.
+css-media-query-unexpected-token = Token ‘{ $snippet }’ tidak dijangka dalam senarai media.
+css-media-query-expected-feature-name = Dijangka nama ciri media tetapi mendapati '{ $snippet }'.
+css-media-query-min-max-without-value = Fungsi media yang min- atau max- mesti mempunyai satu nilai.
+css-media-query-invalid-feature-value = Jumpa nilai yang tidak sah untuk ciri media.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Radius sempadan terlalu besar untuk gaya ‘sempang’ (had ialah 100000 px). Hurai sebagai Padat.
+css-border-radius-too-large-dotted = Radius sempadan terlalu besar untuk gaya ‘titik’ (had ialah 100000 px). Hurai sebagai padat.
