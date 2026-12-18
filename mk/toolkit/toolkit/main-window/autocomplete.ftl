@@ -27,8 +27,14 @@ autocomplete-insecure-login-warning = Врската не е безбедна. �
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Користи безбедно генерирана лозинка
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ќе ја зачува оваа лозинка за оваа мрежно место.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Од ова мрежно место
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Уреди пријавување
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Управувај со лозинки
 
