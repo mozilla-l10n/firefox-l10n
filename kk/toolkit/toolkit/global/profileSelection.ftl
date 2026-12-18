@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = о
 profile-has-selectable-profiles-title = Басқа профильдермен байланыстырылған профильді өшіру мүмкін емес
 profile-has-selectable-profiles-message = Бұл профильді өшіру үшін оны ашып, { -brand-short-name } мәзірінің профильдер бөлімінен «Профильдерді басқару» тармағын таңдаңыз. Осы жерде өзіңіз жасаған барлық қосымша профильдерді өшіргеннен кейін, about:profiles бетіне қайта оралып, осы профильді өшіре аласыз.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } қайта қосу
+profile-selection-flush-failed-exit-button = Шығу
