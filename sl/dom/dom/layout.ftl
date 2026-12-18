@@ -12,6 +12,12 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Pri izrisovanju elementa <html> so uporabljene vrednosti lastnosti CSS »writing-mode«, »direction« in »text-orientation« vzete iz izračunanih vrednosti elementa <body>, ne iz lastnih vrednosti elementa <html>. Razmislite o nastavitvi teh lastnosti za psevdorazred CSS :root. Za več informacij glejte »The Principal Writing Mode« na { $url }
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
