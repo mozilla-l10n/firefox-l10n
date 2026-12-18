@@ -1383,6 +1383,11 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-fullscreen = Vis vindauget i fullskjerm ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Tilbakestill zoom-nivå ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom inn ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom ut ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Slå av/på lesevising ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
