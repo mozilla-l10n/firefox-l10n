@@ -1267,15 +1267,29 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Ammustra is sinnalibros tuos ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Torra a carrigare custa pàgina ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Firma sa càrriga de custa pàgina ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Ammustra su progressu de is iscarrigamentos in cursu ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Ammustra sa ventana in mannària prena ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Aberi una ventana noa ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Aberi un'ischeda noa ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Aberi un'ischeda noa ({ $shortcut })
+    Incarca e mantene pro abèrrere un'ischeda de cuntenidore noa
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Torra a s'ingrandimentu predefinidu ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Torra a s'ingrandimentu predefinidu ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Ismànnia ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Impitica ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Ativa/disativa modalidade de letura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Sèbera unu cuntenidore pro abèrrere un'ischeda noa
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
