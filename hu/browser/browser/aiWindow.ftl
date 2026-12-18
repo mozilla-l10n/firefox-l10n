@@ -671,6 +671,7 @@ smartwindow-tasks-page-description = Az { -smart-window-brand-name(case: "lower"
 smartwindow-tasks-page-unavailable-title = Az { -smart-window-brand-name(case: "lower") } feladatai nem érhetők el a régiójában
 smartwindow-tasks-page-unavailable-message = Tudjon meg többet az <a data-l10n-name="smart-window-link">{ -smart-window-brand-name(case: "lower") }ról</a>.
 smartwindow-tasks-page-blocked-title = Az { -smart-window-brand-name(case: "lower") } feladatai le vannak tiltva az MI-vezérlőkben
+smartwindow-tasks-page-empty-description = Hozzon létre egy feladatot a kiválasztott oldalak árainak vagy tartalmának követéséhez. Értesítést kap, ha az { -smart-window-brand-name(case: "lower") }nak találata van.
 smartwindow-tasks-page-empty-title = Figyeljen arra, ami számít
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktív
@@ -788,6 +789,17 @@ smartwindow-tasks-chat-default-name = Oldalfigyelés
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = A(z) { $monitorName } ellenőrzését naponta { DATETIME($time, hour: "numeric", minute: "2-digit") }-kor fogom végezni. Értesíteni fogom, ha a feladatának megfelelő tartalmat találok. Bármikor megtekintheti vagy szerkesztheti a feladatot az <a data-l10n-name="tasks">about:smartwindowtasks</a> oldalon.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Hetente, { DATETIME($time, weekday: "long") } { DATETIME($time, hour: "numeric", minute: "2-digit") }-kor ellenőrzöm ezt: { $monitorName }. Értesítem, ha a feladatnak megfelelő tartalmat találok. A feladatot bármikor megtekintheti vagy szerkesztheti az <a data-l10n-name="tasks">about:smartwindowtasks</a> oldalon.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Leállítottam a(z) { $monitorName } figyelését, és eltávolítottam ezt a feladatot.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Megszakítva. Segíthetek még valamiben?
 # Change-history row on a monitor card in chat when the check did not meet the task.
@@ -833,6 +845,12 @@ smartwindow-tasks-history-error-service-budget = Az { -smart-window-brand-name(c
 # The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
 smartwindow-tasks-history-error-auth = A { -smart-window-brand-name } használatához be kell jelentkeznie a { -mozilla-account-brand-name }jába, ezért az összehasonlítás nem történt meg. Bejelentkezés után a következő ellenőrzésnek már sikerülnie kell.
+smartwindow-tasks-history-error-content-extraction = Az oldal nem olvasható — lehet, hogy áthelyezték vagy törölték. Ellenőrizze a feladathoz mentett címet.
+smartwindow-tasks-history-error-canceled = Az ellenőrzés befejezése előtt leállította, így semmi sem lett összehasonlítva.
+smartwindow-tasks-history-error-interrupted = Az ellenőrzés futása során a { -brand-short-name } bezárult, így semmi sem lett összehasonlítva. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-model = Az{ -smart-window-brand-name(case: "lower") } nem érte el az oldalakat beolvasó szolgáltatást, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.
+smartwindow-tasks-history-error-prompt-load = Az { -smart-window-brand-name(case: "lower") } nem tudta betölteni az ellenőrzéshez szükséges utasításokat, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.
+smartwindow-tasks-history-error-unknown = Valami hiba történt a mi oldalunkon, ezért ez az ellenőrzés nem futott le. Semmi sem lett összehasonlítva.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

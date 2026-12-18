@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = A lehetséges 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Hiba a CSS feldolgozása során.
 css-declaration-dropped = A deklaráció el lett dobva.
 css-declaration-skipped = Ugrás a következő deklarációra.
 css-declaration-expected = A várt deklaráció helyett „{ $snippet }” található.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Váratlan token a @namespace-en belül: „{ $s
 css-keyframes-bad-name = A várt azonosító a @keyframes szabály neve.
 css-import-rule-disallowed = Az @import szabályok nem érvényesek a létrehozott stíluslapokban.
 css-unknown-font-face-descriptor = Ismeretlen leíró („{ $snippet }”) a @font-face szabályban.
+css-unknown-view-transition-descriptor = Ismeretlen „{ $snippet }” leíró a @view-transition szabályban.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
