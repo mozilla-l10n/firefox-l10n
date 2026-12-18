@@ -476,6 +476,11 @@ dynamic-shortcut-tooltip-new-window = Open a new window ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab = Open a new tab ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Reset zoom level ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reset zoom level ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom in ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom out ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Īzlēgt/izslēgt lasietōja skotu ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
