@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = с
 profile-has-selectable-profiles-title = Не могу да обришем профил који је повезан са другим профилима
 profile-has-selectable-profiles-message = Да бисте обрисали овај профил, отворите га и изаберите „Управљај профилима“ из одељка са профилима у менију { -brand-short-name }. Након што обришете све додатне профиле које сте овде направили, можете се вратити на about:profiles и обрисати овај профил.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Поново покрени { -brand-short-name }
+profile-selection-flush-failed-exit-button = Изађи
