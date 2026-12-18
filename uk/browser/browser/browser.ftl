@@ -2036,9 +2036,9 @@ trustpanel-site-issue-step-etp = Розширений захист від сте
 
 trustpanel-blocker-section-header2-redesign =
     { $count ->
-        [one] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name=«count»>{ $count }</span> вистежувач
-        [few] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name=«count»>{ $count }</span> вистежувачі
-       *[many] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name=«count»>{ $count }</span> вистежувачів
+        [one] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name="count">{ $count }</span> вистежувач
+        [few] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name="count">{ $count }</span> вистежувачі
+       *[many] { -brand-short-name } заблокував на цьому сайті <span data-l10n-name="count">{ $count }</span> вистежувачів
     }
 trustpanel-blocker-description-redesign = Цим вистежувачам заблоковано збір інформації про ваш перегляд вебсторінок.
 trustpanel-no-trackers-header-redesign = На цьому сайті не виявлено стеження
