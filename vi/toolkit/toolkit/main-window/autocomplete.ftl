@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Sử dụng mật khẩu được tạo an
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } sẽ lưu mật khẩu này cho trang web này.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Từ trang web này
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Chỉnh sửa thông tin đăng nhập
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Quản lý mật khẩu
 
