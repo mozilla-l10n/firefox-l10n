@@ -28,3 +28,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Garasun perfil naguit dan nī si nachin’ na’ānj aga’ nan ngà gayi’ìt
     .accesskey = s
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Nayi'i { -brand-short-name }
+profile-selection-flush-failed-exit-button = Ña gahuit
