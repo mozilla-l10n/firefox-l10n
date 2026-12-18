@@ -871,6 +871,7 @@ smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } jo
 # The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
 smartwindow-tasks-history-error-auth = { -smart-window-brand-name } se pomina, až se pla { -mozilla-account-brand-name } pśizjawjaśo, togodla njejo se nic pśirownało. Gaž se pśizjawjaśo, dejała pśiduca kontrola funkcioněrowaś.
+smartwindow-tasks-history-error-content-extraction = Toś ten bok njedajo se cytaś – jo se snaź pśesunuł abo wulašował. Kontrolěrujśo adresu, kótaraž jo se składła za toś ten nadawk.
 smartwindow-tasks-history-error-canceled = Sćo zastajił toś tu kontrolu, nježli až jo se skóńcyła, togodla njejo se nic pśirownało.
 
 ## Smartbar command palette

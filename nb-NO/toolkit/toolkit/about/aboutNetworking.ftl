@@ -173,7 +173,7 @@ about-networking-ssl-tokens-summary-capacity-term = Hurtiglager
 # $capacity (Number) - Total cache capacity, in kilobytes
 about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
 # $percent (Number) - Percentage of the cache capacity currently in use
-about-networking-ssl-tokens-summary-capacity-percent = { $prosent } % brukt
+about-networking-ssl-tokens-summary-capacity-percent = { $percent } % brukt
 
 ## Legend and tooltips of the cache capacity bar. Each certificate is stored
 ## once, however many tokens use it, so the tokens' cache space excludes their
