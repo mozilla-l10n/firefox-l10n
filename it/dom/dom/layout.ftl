@@ -65,7 +65,9 @@ css-declaration-dropped = Dichiarazione tralasciata.
 css-declaration-skipped = Saltato alla dichiarazione successiva.
 css-declaration-expected = Prevista una dichiarazione, invece è stato rilevato “{ $snippet }”.
 css-unknown-property = Proprietà sconosciuta “{ $snippet }”.
+css-value-parsing-error = Errore durante l’interpretazione di “{ $snippet }”.
 css-important-declaration-error = Impossibile dichiarare la proprietà come !important in questo contesto.
+css-unknown-at-rule = at-rule non riconosciuto o errore nell’interpretazione di at-rule “{ $snippet }”.
 css-namespace-unexpected-token = Token non previsto nel @namespace: “{ $snippet }”.
 css-keyframes-bad-name = Previsto identificatore per il nome della regola @keyframe.
 css-import-rule-disallowed = Le regole @import non sono ancora valide in fogli di stile costruiti.
@@ -74,6 +76,7 @@ css-unknown-font-face-descriptor = Descrittore sconosciuto “{ $snippet }” ne
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Manca il descrittore di sintassi @property.
 css-property-syntax-empty = Il descrittore di sintassi @property è vuoto.
 css-property-syntax-expected-pipe = Il descrittore di sintassi “{ $snippet }” contiene componenti non separati dal carattere pipe (|).
 css-property-syntax-invalid-name-start = Il descrittore di sintassi “{ $snippet }” contiene un componente il cui nome inizia con un carattere non valido.
@@ -81,6 +84,10 @@ css-property-syntax-invalid-name = Il descrittore di sintassi “{ $snippet }”
 css-property-syntax-unclosed-data-type-name = Il descrittore di sintassi “{ $snippet }” include un nome di tipo di dati senza chiusura.
 css-property-syntax-unexpected-eof = Il descrittore di sintassi “{ $snippet }” è incompleto.
 css-property-syntax-unknown-data-type-name = Il descrittore di sintassi “{ $snippet }” include un nome di tipo di dati sconosciuto.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Manca il descrittore @property inherits.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Il descrittore @property inherits “{ $snippet }” non corrisponde alla sintassi specificata.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
