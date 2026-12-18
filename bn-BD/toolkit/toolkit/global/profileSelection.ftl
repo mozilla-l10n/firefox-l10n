@@ -63,6 +63,7 @@ profile-selection-delete-message =
 profile-selection-delete-files-button = ফাইল মুছে ফেলা হবে
 profile-selection-dont-delete-files-button = ফাইল মুছে ফেলা হবে না
 profile-selection-deletion-failed-title = মুছে দিতে ব্যর্থ
+profile-selection-deletion-failed-message = প্রোফাইল কোথাও ব্যবহৃত হওয়ায় মুছে ফেলা যাবে না।
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
