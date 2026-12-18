@@ -1397,6 +1397,11 @@ dynamic-shortcut-tooltip-fullscreen = Zobraziť okno na celú obrazovku ({ $shor
 dynamic-shortcut-tooltip-new-window = Otvorí nové okno ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Otvorí novú kartu ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Obnoviť úroveň priblíženia ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Priblížiť stránku ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Oddialiť stránku ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Prepne zobrazenie Čítačka ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
