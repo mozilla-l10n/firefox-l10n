@@ -27,3 +27,7 @@ profile-locked-unlocker-message =
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = Idatha edala ye-{ -brand-product-name }
