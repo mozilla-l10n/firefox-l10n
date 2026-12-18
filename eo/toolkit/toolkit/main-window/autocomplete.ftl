@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Uzi sekuran, aŭtomate kreitan, pasvorton
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } konservos tiun ĉi pasvorton por tiu ĉi retejo.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = El tiu ĉi retejo
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Modifi akreditilon
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Administri pasvortojn
 
