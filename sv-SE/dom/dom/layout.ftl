@@ -63,19 +63,62 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animeringar av
 
 css-declaration-dropped = Ignorerad deklaration.
 css-declaration-skipped = Hoppar till nästa deklaration.
+css-declaration-expected = Väntade sig en deklaration, men fann ‘{ $snippet }’.
 css-unknown-property = Okänd egenskap ‘{ $snippet }’.
+css-value-parsing-error = Fel vid tolkningen av värdet för ‘{ $snippet }’.
+css-important-declaration-error = Egenskap kan inte deklareras som !important i detta sammanhang.
+css-unknown-at-rule = Ej erkänd at-regel eller fel vid tolkningen av at-regeln ‘{ $snippet }’.
+css-namespace-unexpected-token = Oväntad informationsbärare i @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = Väntade sig en identifierare för namn på @keyframes-regel.
+css-import-rule-disallowed = @importreglerna är ännu inte giltiga i konstruerade formatmallar.
+css-unknown-font-face-descriptor = Okänd deskriptor ‘{ $snippet }’ i @font-face-regel.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property syntaxdeskriptor saknas.
+css-property-syntax-empty = @property syntaxdescriptor är tom.
+css-property-syntax-expected-pipe = @property syntaxdeskriptor '{ $snippet }' innehåller komponenter utan en pipe mellan dem.
+css-property-syntax-invalid-name-start = @property syntaxdeskriptor '{ $snippet }' innehåller ett komponentnamn som börjar med ett ogiltigt tecken.
+css-property-syntax-invalid-name = @property syntaxdeskriptor '{ $snippet }' innehåller ett komponentnamn med ett ogiltigt tecken.
+css-property-syntax-unclosed-data-type-name = @property syntaxdeskriptor '{ $snippet }' innehåller ett ostängt datatypnamn.
+css-property-syntax-unexpected-eof = @property syntaxdeskriptor '{ $snippet }' är ofullständig.
+css-property-syntax-unknown-data-type-name = @property syntaxdeskriptor '{ $snippet }' innehåller ett okänt datatypnamn.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property inherits-deskriptor saknas.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property inherits-deskriptorn ‘{ $snippet }’ matchar inte angiven syntax.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Regeluppsättning ignorerades pga. ogiltig selektor.
+css-selector-expected = Väntade sig en selektor.
+css-selector-dangling-combinator = Kvardröjande kombinator.
+css-class-selector-not-identifier = Väntade sig en identifierare för klasselektorn, men fann ‘{ $snippet }’.
+css-type-selector-not-type = Väntade sig ett elementnamn eller ‘*’, men fann ‘{ $snippet }’.
+css-unknown-namespace-prefix = Okänt namnrymdsprefix ‘{ $snippet }’.
+css-attribute-name-expected = Väntade sig en identifierare för attributnamnet, men fann ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Väntade sig ett attributnamn eller namnrymd, men fann ‘{ $snippet }’.
+css-attribute-selector-no-bar = Väntade sig ‘|’, men fann ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Oväntad informationsbärare i attributselektorn: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Väntade sig en identifierare eller sträng för värdet i attributselektorn, men fann ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Väntade sig en identifierare för pseudoklass eller pseudoelement, men fann ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Väntade sig ett slut på selektor eller en användarstyrd pseudoklass efter pseudoelement, men fann ‘{ $snippet }’.
+css-pseudo-selector-unknown = Okänd pseudoklass eller pseudoelement ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Väntade sig en identifierare för pseudoklass-parameter, men fann ‘{ $snippet }’.
+css-never-matching-host-selector = :host-selektorn i ‘{ $snippet }’ är inte funktionell och kommer aldrig att matcha. Du kanske tänkte använda :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Oväntad operatör i medialistan.
+css-media-query-unexpected-token = Oväntat tecken ‘{ $snippet }’ i medialistan.
+css-media-query-expected-feature-name = Väntade sig namn på mediafunktion, men fann ‘{ $snippet }’.
+css-media-query-min-max-without-value = Mediafunktioner med min- eller max- måste ha ett värde.
+css-media-query-invalid-feature-value = Hittade ogiltigt värde för mediafunktion.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Gränsradie är för stor för ‘streckad’ stil (gränsen är 100000 px). Renderar som fylld.
+css-border-radius-too-large-dotted = Gränsradie är för stor för ‘prickad’ stil (gränsen är 100000 px). Renderar som fylld.
