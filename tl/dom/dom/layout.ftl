@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Kapag nire-render ang <html> element, ang mga ginamit na value ng mga CSS property na “writing-mode”, “direction”, at “text-orientation” sa <html> element ay kinukuha mula sa mga computed value ng <body> element, at hindi sa mismong value ng <html> element. Ikonsidera na itakda ang mga property na ito sa :root CSS pseudo-class. Para sa karagdagang impormasyon tingnan ang “The Principal Writing Mode” sa { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Ang scroll anchoring ay dinisable sa scroll container dahil marami masyadong magkakasunod na adjustment ({ $adjustments }) na may masyadong maliit na pangkalahatang distansya ({ $average } px humigit-kumulang, { $total } px lahat-lahat).
+layout-forced-layout-start = Napwersa ang layout bago pa kumpletong ma-load ang pahina. Kung hindi pa na-load ang mga stylesheet, maaari itong magdulot ng biglaang paglabas ng mga unstyled content.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
