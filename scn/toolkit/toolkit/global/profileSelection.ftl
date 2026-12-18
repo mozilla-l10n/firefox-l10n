@@ -27,3 +27,41 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Usa u prufilu scartatu senza addumannàrimi all’abbìu
     .accesskey = U
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profilu ‘{ $name }’ — Carpetta ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Scarta prufilu
+profile-selection-no-profile-selected-message = Pi favuri scarta un prufilu p’abbiari { -brand-short-name }, o crìa un prufilu novu.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Cancia nomu ô prufilu
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Cancia nomu ô profilu “{ $name }” cu:
+profile-selection-invalid-name-title = U nomu dû prufilu nun è vàlitu
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = U nomu “{ $name }” nun è pirmisu pû prufilu.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Scancella u prufilu
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Cancillannu u profilu u levi dâ lista di chiḍḍi dispunìbbili e nun si po sfari.
+    Po’ macari scartari di scancillari i dati dû prufilu, macari i to mpustazzioni, i cirtificati e autri dati di l’utenti. Sta scartata scancella a carpetta “{ $path }” e nun si po sfari.
+    Vo’ scancillari macari i dati dû prufilu?
+profile-selection-delete-files-button = Scancella i prichi
+profile-selection-dont-delete-files-button = Nun scancillari i prichi
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
