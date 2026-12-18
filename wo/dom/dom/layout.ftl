@@ -28,6 +28,8 @@ layout-image-map-poly-odd-number-of-coords = The "coords" attribute of the <area
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-expected = Wax ji ñuy xaar, wante « { $snippet } » lañu gis.
+css-value-parsing-error = Njumte ci cambar dayo pur '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -36,6 +38,11 @@ layout-image-map-poly-odd-number-of-coords = The "coords" attribute of the <area
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-class-selector-not-identifier = Expected identifier for class selector but found '{ $snippet }'.
+css-attribute-name-expected = Xammeekaayu melokaanu tur lañu doon xaar wante '{ $snippet }' lañu gis.
+css-attribute-selector-no-bar = « | » lañu xaar, wante « { $snippet } » lañu gis.
+css-pseudo-selector-bad-name = Xammeekaay maas walla mbir yu ñi fóoxal lañu doon xaar wante '{ $snippet }' lañu gis.
+css-pseudo-class-argument-not-identifier = Expected identifier for class selector but found '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
