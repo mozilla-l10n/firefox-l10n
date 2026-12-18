@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Pendent l’interpretacion dels elements <html> las valors utilizadas de las proprietats CSS « writing-mode », « direction » e « text-orientation » sus l’element <html> venon de las valors calculadas de l’element <body> e non pas de las pròprias valors de l’element <html>. Pensatz de definir aquelas proprietats sus la pseudo-classa CSS :root. Per mai d‘’informacions vejatz « Lo mòde d’escritura principala » dins { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = L’ancoratge de defilament es estat desactivat dins un contenedor de defilament a causa d’un nombre tròp grand d’ajustaments consecutius ({ $adjustments }) amb una distància total tròp pichona ({ $average } px en mejana, { $total } px en total)
+layout-forced-layout-start = La disposicion de la pagina es estada forçada abans son cargament complèt. Se los fuèlhs d’estil son pas encara cargats pòt aver un beluguejament del contengut pas estilizat.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
