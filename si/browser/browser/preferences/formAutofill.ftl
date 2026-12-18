@@ -103,6 +103,8 @@ autofill-country-warning-message = ආකෘති ස්වයං පිරව�
 autofill-message-tooltip = ස්වයං පිරවීම පිළිබඳ පණිවිඩය බලන්න
 # The dialog title for creating credit cards in browser preferences.
 autofill-add-card-title = පත එක් කරන්න
+# The dialog title for editing credit cards in browser preferences.
+autofill-edit-card-title2 = පත සංස්කරණය
 autofill-card-number-2 =
     .label = ණයපත් අංකය
 autofill-card-number = ණයපත් අංකය
@@ -117,11 +119,30 @@ autofill-card-expires-year = කල් ඉකු. වසර
 autofill-card-billing-address = ලදුපත් ලිපිනය
 autofill-card-network = පතෙහි වර්ගය
 
+## Passport field labels shared by the passport capture doorhanger and the
+## passport management dialog. The labels are exposed as a .label attribute so
+## they can be assigned directly to moz-input-text and moz-select fields.
+
+autofill-passport-name =
+    .label = නම
+autofill-passport-number =
+    .label = අංකය
+
 ## The passport capture doorhanger
 
 # Header of the doorhanger shown when Firefox offers to save a passport.
 passport-capture-save-doorhanger-header = ගමන් බලපත්‍රය සුරකින්නද?
 passport-capture-save-doorhanger-description = { -brand-short-name } වෙත තොරතුරු සුරකින්න එවිට ඉක්මනින් ආකෘතිපත්‍ර පිරවීමට හැකිය.
+# Accessible label for a passport date part input in the capture doorhanger.
+# The date parts (month/day/year) show their format hint (MM/DD/YYYY) as
+# placeholder text rather than a visible label, so the accessible name combines
+# the date group heading with the part hint. $heading is the group heading
+# (e.g. "Issue date") and $part is the part hint (e.g. "MM"); translators can
+# reorder them to match their locale.
+passport-capture-date-part-aria-label = { $heading } { $part }
 passport-capture-save-button =
     .label = සුරකින්න
     .accessKey = S
+passport-capture-not-now-button =
+    .label = දැන් නොවේ
+    .accessKey = w
