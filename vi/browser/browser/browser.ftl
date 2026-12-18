@@ -1354,6 +1354,10 @@ dynamic-shortcut-tooltip-reload = Tải lại trang này ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Dừng tải trang này ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Đặt lại mức độ thu phóng ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Đặt lại mức độ thu phóng ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Phóng to ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Thu nhỏ ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Chuyển đến chế độ đọc sách ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
