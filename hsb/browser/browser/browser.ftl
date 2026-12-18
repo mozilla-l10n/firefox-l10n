@@ -1401,6 +1401,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Waše zapołožki ({ $shortcut }) pokazać
 dynamic-shortcut-tooltip-reload = Aktualnu stronu ({ $shortcut }) znowa začitać
 dynamic-shortcut-tooltip-stop = Čitanje tuteje strony ({ $shortcut }) zastajić
 dynamic-shortcut-tooltip-downloads = Postup běžnych sćehnjenjow ({ $shortcut }) zwobraznić
@@ -1417,6 +1418,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Skalowanski schodźenk ({ $shortcut
 dynamic-shortcut-tooltip-zoom-reset = Skalowanski schodźenk ({ $shortcut }) wróćo stajić
 dynamic-shortcut-tooltip-zoom-in = Powjetšić ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Pomjeńšić ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Čitanski napohlad přepinać ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
