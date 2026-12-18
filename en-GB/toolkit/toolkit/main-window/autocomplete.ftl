@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Use a Securely Generated Password
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } will save this password for this web site.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = From this web site
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Edit login
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Manage Passwords
 
