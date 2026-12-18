@@ -277,6 +277,23 @@ toolbar-button-zoom-in-without-shortcut =
     .label = झूम इन करचें
     .tooltiptext = झूम इन करचें
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = तुमचे बूकमार्क्स ({ $shortcut }) दाखयात
+dynamic-shortcut-tooltip-downloads = चालू आशिल्ल्या डावनलोडांची ({ $shortcut }) प्रगती दाखयात
+dynamic-shortcut-tooltip-fullscreen = विंडो पुराय पड्ड्यान ({ $shortcut }) दाखयात
+dynamic-shortcut-tooltip-new-window = नवो विंडो ({ $shortcut }) उगडात
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = नवो टॅब ({ $shortcut }) उगडात
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
