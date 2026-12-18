@@ -25,6 +25,11 @@ autocomplete-import-learn-more = Saber mais
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Esta ligação não é segura. Credenciais aqui introduzidas podem ser comprometidas.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Utilizar uma palavra-passe gerada com segurança
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
