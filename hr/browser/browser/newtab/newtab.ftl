@@ -1776,6 +1776,15 @@ newtab-activation-window-message-values-focus-message = { -brand-product-name } 
 newtab-nova-customization-callout-primary-button =
     .label = Odaberi svoj izgled
 
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Istraži pozadine
+
 ## Strings for the Clock widget
 
 # Context menu item: toggle the clock card off.
