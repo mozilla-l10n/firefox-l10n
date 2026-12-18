@@ -61,18 +61,41 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 可能的錨�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = 中斷宣告。
+css-declaration-skipped = 略過，從下個宣告開始繼續處理。
+css-unknown-property = 發現未知屬性「{ $snippet }」。
+css-value-parsing-error = 分析「{ $snippet }」的值時發生錯誤。
+css-unknown-at-rule = 分析 at-rule「{ $snippet }」時找到無法辨識的規則或是錯誤。
+css-namespace-unexpected-token = 在 @namespace 中找到未預期的 token:「{ $snippet }」。
+css-keyframes-bad-name = @keyframes 規則名稱預期應為識別符。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = 缺少 @property 語法描述子。
+css-property-syntax-empty = @property 語法描述子空白。
+css-property-syntax-expected-pipe = @property 語法描述子「{ $snippet }」包含了一組中間沒有 pipe 的元件。
+css-property-syntax-invalid-name-start = @property 語法描述子「{ $snippet }」包含名稱以無效字元開頭的一組元件。
+css-property-syntax-invalid-name = @property 語法描述子「{ $snippet }」包含名稱無效的一組元件。
+css-property-syntax-unclosed-data-type-name = @property 語法描述子「{ $snippet }」包含未結束的資料類型名稱。
+css-property-syntax-unexpected-eof = @property 語法描述子「{ $snippet }」不完整。
+css-property-syntax-unknown-data-type-name = @property 語法描述子「{ $snippet }」包含未知的資料類型名稱。
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = 缺少 @property 的 inherits 描述子。
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property 的 inherits 描述子「{ $snippet }」不符合指定的語法。
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = 由於有錯誤的選擇器所以略過規則組。
+css-selector-expected = 應該要有選擇器。
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = 媒體清單中有未預期的運算子。
+css-media-query-unexpected-token = 媒體清單中有未預期的 token「{ $snippet }」。
 
 ## CSS rendering warnings, reported in the web console.
 
