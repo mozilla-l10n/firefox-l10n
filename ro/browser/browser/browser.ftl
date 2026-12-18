@@ -1405,6 +1405,9 @@ dynamic-shortcut-tooltip-new-tab-container =
     Apasă lung pentru a deschide o filă container nouă
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Resetează nivelul zoomului ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Resetează nivelul zoomului ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Mărește ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Micșorează ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
