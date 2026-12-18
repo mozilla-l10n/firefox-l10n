@@ -17,19 +17,42 @@ layout-image-map-poly-odd-number-of-coords = Η ιδιότητα «coords» τη
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Αυτός ο ιστότοπος φαίνεται να χρησιμοποιεί ένα εφέ τοποθέτησης συνδεδεμένο με κύλιση. Αυτό ενδέχεται να μην λειτουργήσει καλά με το ασύγχρονο panning· δείτε το { $url } για περισσότερες λεπτομέρειες και για να συμμετάσχετε στη συζήτηση για σχετικά εργαλεία και λειτουργίες!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
 layout-principal-writing-mode-propagation-warning = Κατά την απεικόνιση του στοιχείου <html>, οι χρησιμοποιούμενες τιμές των ιδιοτήτων CSS «writing-mode», «direction» και «text-orientation» στο στοιχείο <html> λαμβάνονται από τις υπολογισμένες τιμές του στοιχείου <body>, όχι από τις ίδιες τις τιμές του στοιχείου <html>. Σκεφτείτε το ενδεχόμενο να ορίσετε αυτές τις ιδιότητες στην ψευδοκλάση :root CSS. Για περισσότερες πληροφορίες, δείτε το «The Principal Writing Mode» στο { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Η αγκύρωση κύλισης απενεργοποιήθηκε σε έναν περιέκτη κύλισης εξαιτίας υπερβολικά πολλών διαδοχικών προσαρμογών ({ $adjustments }) με πολύ λίγη συνολική απόσταση (μέσος όρος: { $average } px, σύνολο: { $total } px).
+layout-forced-layout-start = Η διάταξη επιβλήθηκε πριν από την πλήρη φόρτωση της σελίδας. Αν τα φύλλα μορφοποίησης δεν έχουν φορτωθεί ακόμα, αυτό ενδέχεται να προκαλέσει μια αναλαμπή του μη μορφοποιημένου περιεχομένου.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή η περιοχή του καρέ ({ NUMBER($frameArea, useGrouping: "false") }) είναι πολύ μεγάλη σε σχέση με την περιοχή προβολής (μεγαλύτερη από { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συμμείκτη επειδή το μέγεθος του καρέ ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) είναι πολύ μεγάλο σε σχέση με την περιοχή προβολής (μεγαλύτερο από ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) ή μεγαλύτερο από τη μέγιστη επιτρεπόμενη τιμή ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
 layout-compositor-animation-warning-non-scaling-stroke = Τα εφέ κίνησης του «transform» στο περιεχόμενο που περιέχει στοιχεία non-scaling-stroke δεν μπορούν να εκτελεστούν στον συνθέτη
 layout-compositor-animation-warning-transform-svg = Δεν είναι δυνατή η εκτέλεση των εφέ κίνησης του «transform» σε στοιχεία με μεταμορφώσεις SVG
+layout-compositor-animation-warning-transform-frame-inactive = Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το καρέ δεν επισημάνθηκε ως ενεργό για το εφέ κίνησης «transform»
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Το εφέ κίνησης «transform» δεν μπορεί να εκτελεστεί στο πρόγραμμα σύνθεσης, επειδή οι ιδιότητες σχετικά με το «transform» παρακάμπτονται από κανόνες !important
+layout-compositor-animation-warning-opacity-frame-inactive = Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το καρέ δεν επισημάνθηκε ως ενεργό για το εφέ κίνησης «opacity»
+layout-compositor-animation-warning-has-rendering-observer = Δεν είναι δυνατή η εκτέλεση του εφέ κίνησης στον συνθέτη επειδή το στοιχείο έχει παρατηρητές απεικόνισης (-moz-element ή απόκομμα/μεταμφίεση SVG)
+layout-compositor-animation-warning-has-current-color = Τα εφέ κίνησης του ‘background-color’ δεν μπορούν να εκτελεστούν στο πρόγραμμα σύνθεσης με το βασικό καρέ ‘current-color’.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
