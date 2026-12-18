@@ -30,16 +30,43 @@ profile-manager-use-selected =
     .accesskey = ช
 profile-has-selectable-profiles-title = ไม่สามารถลบโปรไฟล์ที่เชื่อมโยงกับโปรไฟล์อื่นได้
 profile-has-selectable-profiles-message = หากต้องการลบโปรไฟล์นี้ ให้เปิดโปรไฟล์นี้แล้วเลือก “จัดการโปรไฟล์” จากส่วนโปรไฟล์ในเมนู { -brand-short-name } หลังจากลบโปรไฟล์เพิ่มเติมที่คุณสร้างไว้ที่นี่แล้ว คุณสามารถกลับไปที่ about:profiles แล้วลบโปรไฟล์นี้ได้
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = โปรไฟล์: ‘{ $name }’ - เส้นทาง: ‘{ $path }’
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.
 
+profile-selection-no-profile-selected-title = เลือกโปรไฟล์
+profile-selection-no-profile-selected-message = โปรดเลือกโปรไฟล์ที่จะเริ่ม { -brand-short-name } หรือสร้างโปรไฟล์ใหม่
 
 ## Prompts displayed when renaming a profile.
 
+profile-selection-rename-title = เปลี่ยนชื่อโปรไฟล์
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = เปลี่ยนชื่อโปรไฟล์ “{ $name }” เป็น:
+profile-selection-invalid-name-title = ชื่อโปรไฟล์ไม่ถูกต้อง
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = ไม่อนุญาตให้ใช้ชื่อโปรไฟล์ “{ $name }”
 
 ## Prompts displayed when deleting a profile.
 
+profile-selection-delete-title = ลบโปรไฟล์
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    การลบโปรไฟล์จะเอาโปรไฟล์ออกจากรายการโปรไฟล์ที่มีและไม่สามารถเลิกทำได้
+    คุณยังอาจเลือกที่จะลบไฟล์ข้อมูลของโปรไฟล์ รวมไปถึงการตั้งค่า, ใบรับรอง และข้อมูลที่เกี่ยวข้องกับผู้ใช้ ตัวเลือกนี้จะลบโฟลเดอร์ “{ $path }” และไม่สามารถเลิกทำได้
+    คุณต้องการลบไฟล์ข้อมูลของโปรไฟล์หรือไม่?
+profile-selection-delete-files-button = ลบไฟล์
+profile-selection-dont-delete-files-button = ไม่ลบไฟล์
+profile-selection-deletion-failed-title = การลบล้มเหลว
+profile-selection-deletion-failed-message = โปรไฟล์ไม่สามารถลบได้เนื่องจากอาจยังถูกใช้งานอยู่
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
