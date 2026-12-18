@@ -62,7 +62,15 @@ layout-compositor-animation-warning-has-current-color = Animationer af 'backgrou
 
 css-declaration-dropped = Erklæring droppet.
 css-declaration-skipped = Skippet til næste erklæring.
+css-declaration-expected = Forventede erklæring, men fandt '{ $snippet }'.
 css-unknown-property = Ukendt egenskab '{ $snippet }'.
+css-value-parsing-error = Fejl i fortolkningen af værdien for '{ $snippet }'.
+css-important-declaration-error = Egenskaben kan ikke erklæres som !important i denne sammenhæng.
+css-unknown-at-rule = Ugenkendelig at-regel eller fejl under tolkning af at-regel '{ $snippet }'.
+css-namespace-unexpected-token = Uventet token i @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Forventede 'identifier' for navn på @keyframes-regel.
+css-import-rule-disallowed = @import-regler er ikke gyldige endnu i konstruerede stylesheets.
+css-unknown-font-face-descriptor = Ukendt deskriptor '{ $snippet }' i @font-face regel.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -77,14 +85,39 @@ css-property-syntax-unexpected-eof = @property-syntax-deskriptor'en '{ $snippet 
 css-property-syntax-unknown-data-type-name = @property-syntax-deskriptor'en '{ $snippet }' indeholder et ukendt datatype-navn.
 # Do not translate “inherits”, it’s a technical term.
 css-property-inherits-missing = @property-inherts-deskriptor'en mangler.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property-inherts-deskriptor'en '{ $snippet }' modsvarer ikke den angivne syntaks.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Regelsæt ignoreret pga. ugyldig selector.
+css-selector-expected = Selector forventet.
+css-selector-dangling-combinator = Dinglende combinator.
+css-class-selector-not-identifier = Forventede identifier for klasse-selector, men fandt '{ $snippet }'.
+css-type-selector-not-type = Forventede element navn eller '*', men fandt '{ $snippet }'.
+css-unknown-namespace-prefix = Ukendt namespace-præfiks '{ $snippet }'.
+css-attribute-name-expected = Forventede identifier til attributnavn, men fandt '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Forventede attributnavn eller namespace, men fandt '{ $snippet }'.
+css-attribute-selector-no-bar = Forventede '|', men fandt '{ $snippet }'.
+css-attribute-selector-unexpected-token = Uventet token i attribut-selector: '{ $snippet }'.
+css-attribute-selector-bad-value = Forventede identifier eller streng til værdi i attribut-selector, men fandt '{ $snippet }'.
+css-pseudo-selector-bad-name = Forventede identifier til pseudoklasse eller pseudoelement, men fandt '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Forventede afslutning af selector eller en brugerhandling-pseudoklasse efter pseudoelement men fandt '{ $snippet }'.
+css-pseudo-selector-unknown = Ukendt pseudoklasse eller pseudoelement '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Forventede identifier for pseudoklasse parameter men fandt '{ $snippet }'.
+css-never-matching-host-selector = Selektoren :host i '{ $snippet }' er ikke uden egenskaber og vil aldrig matche. Havde du måske tænkt dig at bruge :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Uventet operator i media-liste.
+css-media-query-unexpected-token = Uventet token ‘{ $snippet }’ i media-liste.
+css-media-query-expected-feature-name = Forventede media feature name men fandt '{ $snippet }'.
+css-media-query-min-max-without-value = Media features med min- eller max- skal have en værdi.
+css-media-query-invalid-feature-value = Fandt ugyldig værdi for media feature.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Radius på border er for stor til at kunne bruge 'dashed' (grænsen er 100000px). Bruger i stedet 'solid'.
+css-border-radius-too-large-dotted = Radius på border er for stor til at kunne bruge 'dotted' (grænsen er 100000px). Bruger i stedet 'solid'.
