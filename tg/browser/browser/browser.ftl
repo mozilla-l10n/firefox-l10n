@@ -1189,6 +1189,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Намоиш додани хатбаракҳои худ ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Аз нав бор кардани саҳифаи ҷорӣ ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Қатъ кардани боркунии ин саҳифа ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Намоиш додани раванди боргириҳои ҷорӣ ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Намоиш додани равзана дар экрани пурра ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Кушодани равзанаи нав ({ $shortcut })
@@ -1197,6 +1199,8 @@ dynamic-shortcut-tooltip-new-tab = Кушодани варақаи нав ({ $sh
 dynamic-shortcut-tooltip-new-tab-container =
     Кушодани варақаи нав ({ $shortcut })
     Барои кушодани варақаи нави дарбаргиранда ин тугмаро зер карда, доред
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Бозсозии андозаи миқёс ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Бозсозии андозаи миқёс ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Калон кардан ({ $shortcut })
