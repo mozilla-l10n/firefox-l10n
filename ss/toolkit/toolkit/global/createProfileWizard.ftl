@@ -32,6 +32,9 @@ create-profile-name-empty = Libito lephrofayili lengenalutfo alikavunyelwa.
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
 create-profile-name-invalid-character = Lilunga "{ $character }" alikavunywa kumabito emniningwane. Khetsalibito lelihlukile.
+create-profile-name-exists = Iphrofayili lenalelibito iyatfolakala. Khetsa lelinye libito.
 
 ## Prompt displayed when the profile couldn’t be created.
 
+create-profile-creation-failed-title = Ehlulekile kwakheka emaphrofayili
+create-profile-creation-failed-message = Imininingwane ayikakheki. Mhlawumbe lefolda lekhetsiwe ayibhaleki.

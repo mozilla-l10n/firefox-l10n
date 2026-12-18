@@ -51,6 +51,14 @@ profile-selection-invalid-name-message = Libito lemniningwane "{ $name }" alikav
 ## Prompts displayed when deleting a profile.
 
 profile-selection-delete-title = Cisha imininingwane
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Kucisha umniningwane kutosusa umniningwane kuleluhla lemininingwane futsi angeke kungenteki.
+    Ungakhetsa kucisha emafayela elwati lemniningwane, kanye neliposi lelilondvolotiwe, tinhlelo, netitifiketi. Lendlela itocisha ifolda "{ $path }" futsi angeke ingenteki.
+    Ungatsandza kucisha imininingwane yelwati lelikumafayela?
+profile-selection-delete-files-button = Cisha emafayela
+profile-selection-dont-delete-files-button = Ungacishi lamafayela
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
