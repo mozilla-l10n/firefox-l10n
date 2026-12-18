@@ -1129,6 +1129,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Adderaouekaat al live zoum ({ $shor
 dynamic-shortcut-tooltip-zoom-reset = Adderaouekaat al live zoum ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zoum brasaat ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Zoum bihanaat ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Trec'haoliñ ar mod lenn ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
