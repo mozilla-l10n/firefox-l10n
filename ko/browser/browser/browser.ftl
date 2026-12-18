@@ -1350,6 +1350,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = 북마크 보기 ({ $shortcut })
 dynamic-shortcut-tooltip-reload = 현재 페이지 새로 고침 ({ $shortcut })
 dynamic-shortcut-tooltip-stop = 이 페이지 로드 중지 ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = 진행 중인 다운로드 상태 표시 ({ $shortcut })
