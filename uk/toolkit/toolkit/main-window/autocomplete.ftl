@@ -27,6 +27,12 @@ autocomplete-insecure-login-warning = Це з'єднання не захищен
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Використати надійний згенерований пароль
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } збереже пароль для цього вебсайту.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = З цього вебсайту
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Керувати паролями
 
