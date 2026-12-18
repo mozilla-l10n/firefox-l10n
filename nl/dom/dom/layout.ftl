@@ -120,3 +120,5 @@ css-media-query-invalid-feature-value = Ongeldige waarde voor mediafunctie gevon
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border-straal is te groot voor ‘dashed’ stijl (de limiet is 100.000px). Wordt gerenderd als solid.
+css-border-radius-too-large-dotted = Border-straal is te groot voor ‘dotted’ stijl (de limiet is 100.000px). Wordt gerenderd als solid.
