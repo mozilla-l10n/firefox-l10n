@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = W atribùce "coords" znakòwnika <a
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Òpùszczonô deklaracjô.
+css-declaration-skipped = Skòkni do nôslédny deklaracje.
+css-declaration-expected = Bëło żdóné za deklaracją, nalazłé je równak "{ $snippet }".
+css-unknown-property = Nieznónô wôrtnota "{ $snippet }".
+css-value-parsing-error = Fela przë przerôbianiu wôrtnotë dlô '{ $snippet }'.
+css-unknown-at-rule = Nierozpòznónô regla "at" abò fela przerôbianiô reglë "at" '{ $snippet }'.
+css-namespace-unexpected-token = Niespòdzajny token bënë @namespace: "{ $snippet }".
+css-keyframes-bad-name = Bëło żdóné za jindentifikatorã dlô miona @reglë klôtków.
+css-unknown-font-face-descriptor = Nieznóny deskriptór '{ $snippet }' w reglë @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,27 @@ layout-image-map-poly-odd-number-of-coords = W atribùce "coords" znakòwnika <a
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Zbiérk reglów zignorowóny przez lëchi selektor.
+css-selector-expected = Bëło żdóné za selektorã.
+css-selector-dangling-combinator = Lëchi fùnkcjowi selektor.
+css-class-selector-not-identifier = Bëło żdóné za jindentifikatorã dlô selektora klasë, nalazłé je równak "{ $snippet }".
+css-type-selector-not-type = Bëło żdóné za mionã elemntu abò "*", nalazłé je równak "{ $snippet }".
+css-unknown-namespace-prefix = Nieznóny prefiks rumù mionów "{ $snippet }".
+css-attribute-name-expected = Bëło żdóné za jindentifikatorã dlô miona atribùta, nalazłé je równak "{ $snippet }".
+css-attribute-name-or-namespace-expected = Bëło żdóné za mionã atribùta abò rumã mionów, nalazłé je równak "{ $snippet }".
+css-attribute-selector-no-bar = Bëło żdóné za "|", nalazłé je równak "{ $snippet }".
+css-attribute-selector-unexpected-token = Nieznóny token w selektorze atribùtu: "{ $snippet }".
+css-attribute-selector-bad-value = Bëło żdóné za identifikatorã abò régą céchów dlô wôrtnotë w selektorze atribùtu, nalazłé je równak "{ $snippet }".
+css-pseudo-selector-bad-name = Bëło żdóné za identifikatorã dlô pseudoklasë abò pseudoelemtu, nalazłé je równak "{ $snippet }".
+css-pseudo-selector-unknown = Nieznónô pseudoklasa abò pseudoelement "{ $snippet }".
+css-pseudo-class-argument-not-identifier = Bëło żdóné za identifikatorã dlô parametru pseudoklasë, nalazłé je równak "{ $snippet }".
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Bëło żdóné za mionã céchë mediów, nalazłé je równak "{ $snippet }".
+css-media-query-min-max-without-value = Céchë mediów naczënającé sã na min- i max- mùszą miec wôrtnotã.
+css-media-query-invalid-feature-value = Nalazłô lëchô wôrtnota céchë mediów.
 
 ## CSS rendering warnings, reported in the web console.
 
