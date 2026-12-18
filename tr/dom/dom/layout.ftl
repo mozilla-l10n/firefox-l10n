@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> etiketi içindeki “coords” özniteliği “left,top,right,bottom” biçiminde değil.
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> etiketi içindeki “coords” özniteliği “center-x,center-y,radius” biçiminde değil.
+layout-image-map-circle-negative-radius = <area shape="circle"> etiketi içindeki “coords” özniteliği negatif bir yarıçap değerine eşit.
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> etiketi içindeki “coords” özniteliği “x1,y1,x2,y2 …” biçiminde değil.
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> etiketi içindeki “coords” özniteliğinde son “y” koordinatı eksik (doğru biçim: “x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Bu sitede scroll-linked positioning efekti kullanılıyor gibi görünüyor. Bu efekt, asenkron panning ile birlikte düzgün çalışmayabilir. Ayrıntılar için { $url } adresine bakabilir, ilgili araçlar ve özelliklerle ilgili tartışmaya katılabilirsiniz.
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
