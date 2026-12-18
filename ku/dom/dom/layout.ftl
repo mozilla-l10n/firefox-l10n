@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = Wesfa "coords" a taga <area shape="
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Daxuyanî tê de ye.
+css-declaration-skipped = Derbasî daxuyaniya din bû.
+css-declaration-expected = Deklerasyon dihat hêvîkirin lê '{ $snippet }' hat dîtin.
+css-unknown-property = Taybetmendiya nenas '{ $snippet }'.
+css-value-parsing-error = Di veçirandina nirxê ji bo '{ $snippet }' de çewtî.
+css-unknown-at-rule = at-rule ya nehatî pejirandin an jî çewtiya veçirandina at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Nebendeya nehatî girtin bi @namespace re: '{ $snippet }'.
+css-keyframes-bad-name = Ji bilî nasnameyên rêbazên @kayframeyan.
+css-unknown-font-face-descriptor = Raveya nenas '{ $snippet }' di qeydeyên @font-face de.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,27 @@ layout-image-map-poly-odd-number-of-coords = Wesfa "coords" a taga <area shape="
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Ruleset ji hêla hilbijêra xirab ve hate astenkirin.
+css-selector-expected = Hilbijêr bende.
+css-selector-dangling-combinator = Combinatora hilawestî.
+css-class-selector-not-identifier = Nasnamekara ji bo polê ya bende lê '{ $snippet }' hat dîtin.
+css-type-selector-not-type = Navê tê hêvîkirin a elementê an jî '*' lê nehat dîtin '{ $snippet }'.
+css-unknown-namespace-prefix = Niçika namespace ya nenas '{ $snippet }'.
+css-attribute-name-expected = Nasnamekirina bende ji bo navê taybetmendiyê lê '{ $snippet }' hat dîtin.
+css-attribute-name-or-namespace-expected = Navê taybetiyê an jî valahiya navê dihat hêvîkirin lê '{ $snippet }' hat dîtin.
+css-attribute-selector-no-bar = '|' a bende lê '{ $snippet }' hat dîtin.
+css-attribute-selector-unexpected-token = Standina ne bende di hilbijêra taybetmendiyê de: '{ $snippet }'.
+css-attribute-selector-bad-value = Nasnamekar an jî rêzika ji bo nirxê di hilbijêra taybetmendiyê de lê '{ $snippet }' hat dîtin.
+css-pseudo-selector-bad-name = Nasnamekara bende ya ji bo pseudo-class an jî pseudo-element lê '{ $snippet }' hat dîtin.
+css-pseudo-selector-unknown = Pseudo-class an jî pseudo-element a nenas '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Ji bo parametreya pseudo-class nasker dihat hêvîkirin lê '{ $snippet }' hat dîtin.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Navê taybetiya medyayê dihat hêvîkirin lê '{ $snippet }' hat dîtin.
+css-media-query-min-max-without-value = Taybetiyên medyayê ên bi min- an jî max- divê xwediyê nirxekê be.
+css-media-query-invalid-feature-value = Ji bo taybetiya medyayê nirxwe nederbasdar hat dîtin.
 
 ## CSS rendering warnings, reported in the web console.
 
