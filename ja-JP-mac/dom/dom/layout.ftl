@@ -46,6 +46,13 @@ layout-compositor-animation-warning-content-too-large-area = フレームの領�
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = フレームサイズ ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) がビューポートに対して大きい (({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) より大きい) か、許容される最大値 ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") }) より大きいため、このコンポジターではアニメーションを実行できません。
+layout-compositor-animation-warning-non-scaling-stroke = このコンポジターでは non-scaling-strokes 要素を含むコンテンツの ‘transform’ のアニメーションを実行できません。
+layout-compositor-animation-warning-transform-svg = このコンポジターでは SVG 変形を伴う要素上の ‘transform’ アニメーションを実行できません。
+layout-compositor-animation-warning-transform-frame-inactive = フレームに ‘transform’ アニメーションがアクティブであることを示すマークがないため、このコンポジターではアニメーションを実行できません。
+layout-compositor-animation-warning-transform-blocked-by-important-rules = transform 関連のプロパティが !important 規則により上書きされているため、このコンポジターでは transform アニメーションを実行できません。
+layout-compositor-animation-warning-opacity-frame-inactive = フレームに ‘opacity’ アニメーションがアクティブであることを示すマークがないため、このコンポジターではアニメーションを実行できません。
+layout-compositor-animation-warning-has-rendering-observer = 要素の描画が -moz-element または SVG clipping/masking により監視されているため、このコンポジターではアニメーションを実行できません。
+layout-compositor-animation-warning-has-current-color = この ‘current-color’ キーフレームを持つコンポジターでは ‘background-color’ のアニメーションを実行できません。
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
