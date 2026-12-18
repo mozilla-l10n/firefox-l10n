@@ -60,6 +60,9 @@ layout-compositor-animation-warning-has-current-color = Animacje „background-c
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaracja opuszczona.
+css-declaration-skipped = Przeskoczono do następnej deklaracji.
+css-unknown-property = Nieznana własność „{ $snippet }”.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
