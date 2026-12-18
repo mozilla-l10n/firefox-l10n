@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> tegi "coords" a
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Bayonot tashlandi.
+css-declaration-skipped = Keyingi deklaratsiyaga tashlab o‘tildi
+css-declaration-expected = Bayonot kutilgandi, ammo '{ $snippet }' topildi.
+css-unknown-property = Noma’lum '{ $snippet }' xossa.
+css-value-parsing-error = '{ $snippet }' uchun qiymat ajratilayotganda xatolik.
+css-unknown-at-rule = Qoidadagi aniqlanmadi yoki '{ $snippet }' qoidadagi ajratishda xatolik.
+css-namespace-unexpected-token = @namespace ichida marker kutilmagandi: '{ $snippet }'.
+css-keyframes-bad-name = @keyframes qoidasi nomi uchun identifikator kutilgandi.
+css-unknown-font-face-descriptor = @font-face qoidasida '{ $snippet }' noma’lum ta’riflagich.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,28 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> tegi "coords" a
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Yomon tanlagich bo‘lgani uchun qoidalar to‘plami rad qilindi.
+css-selector-expected = Tanlagich kutilgandi.
+css-selector-dangling-combinator = Osilib turgan kombinator.
+css-class-selector-not-identifier = class tanlagich uchun identifikator kutilgandi, ammo '{ $snippet }' topildi.
+css-type-selector-not-type = Element nomi yoki '*' kutilgandi, ammo '{ $snippet }' topildi.
+css-unknown-namespace-prefix = '{ $snippet }' noma’lum joy nomi prefiksi.
+css-attribute-name-expected = Atribut nomi uchun identifikator kutilgandi, ammo '{ $snippet }' topildi.
+css-attribute-name-or-namespace-expected = Atribut nomi yoki nom joyi kutilgandi, ammo '{ $snippet }' topildi.
+css-attribute-selector-no-bar = '|' kutilgandi, ammo '{ $snippet }' topildi.
+css-attribute-selector-unexpected-token = Atribut tanlagichda marker kutilmagandi: '{ $snippet }'.
+css-attribute-selector-bad-value = Atribut tanlagichda qiymat uchun qator yoki identifikator kutilgandi, ammo '{ $snippet }' topildi.
+css-pseudo-selector-bad-name = pseudo-class yoki pseudo-element uchun identifikator kutilgandi, ammo '{ $snippet }' topildi.
+css-pseudo-selector-end-or-user-action = Tanlagich tugashi yoki pseudo-element’dan so‘ng foydalanuvchi pseudo-class amali kutilgandi. ammo '{ $snippet }' topildi.
+css-pseudo-selector-unknown = Noma’lum pseudo-class yoki pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = pseudo-class parameter uchun identifikator kutilgandi, ammo '{ $snippet }' topildi.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Media xususiyati nomi kutilgandi, ammo '{ $snippet }' topildi.
+css-media-query-min-max-without-value = min- yoki max- bor media xususiyatlarda qiymat bo‘lishi kerak.
+css-media-query-invalid-feature-value = Media xususiyat uchun noto‘g‘ri qiymat topildi.
 
 ## CSS rendering warnings, reported in the web console.
 
