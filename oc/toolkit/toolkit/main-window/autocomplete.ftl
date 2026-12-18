@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Utilizar un senhal generat secrètament
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } enregistrarà lo senhal per aqueste site web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = D’aqueste site web
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Gestion dels senhals
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
