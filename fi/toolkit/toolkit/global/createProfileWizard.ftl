@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Käytä oletuskansiota
     .accesskey = O
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Valitse profiilikansio
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Luo tämä profiili napsauttamalla valmis.
+       *[other] Luo tämä profiili napsauttamalla valmis.
+    }
+create-profile-name-empty = Profiililla ei voi olla tyhjää nimeä.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Merkkiä "{ $character }" ei voi käyttää profiilin nimessä. Anna toinen nimi.
+create-profile-name-exists = Samanniminen profiili on jo olemassa. Anna uusi nimi.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profiilin luonti epäonnistui
+create-profile-creation-failed-message = Profiilia ei voitu luoda. Luultavasti valittuun kansioon ei ole kirjoitusoikeuksia.
