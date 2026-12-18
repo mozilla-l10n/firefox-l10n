@@ -1138,6 +1138,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Показване на отметките ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Презареждане на текущата страница ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Спиране зареждането на страницата ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Напредък на текущите изтегляния ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Показване на прозореца на цял екран ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Отваряне на нов прозорец ({ $shortcut })
@@ -1146,6 +1148,8 @@ dynamic-shortcut-tooltip-new-tab = Отваряне на раздел ({ $shortc
 dynamic-shortcut-tooltip-new-tab-container =
     Отваряне на нов раздел ({ $shortcut })
     За отваряне на раздел в изолатор натиснете и задръжте
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Нулиране на мащабирането ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Нулиране на мащабирането ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Увеличаване ({ $shortcut })
