@@ -684,6 +684,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Ցուցադրել էջանիշերը ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Կրկին բեռնել ընթացիկ էջը ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Կանգնեցնել էջի բեռնումը ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Ցուցադրել շարունակական ներբեռնումների առաջընթացը։ ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Ցուցադրել պատուհանը լիեկրան ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Բացել նոր պատուհան ({ $shortcut })
@@ -692,10 +694,13 @@ dynamic-shortcut-tooltip-new-tab = Բացել նոր ներդիր ({ $shortcut }
 dynamic-shortcut-tooltip-new-tab-container =
     Բացէք նոր ներդիր ({ $shortcut })
     Սեղմէք եւ պահէք նոր բեռնարկղի ներդիրը բացելու համար
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Վերակայել խոշորացման մակարդակը ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Վերակայել խոշորացման մակարդակը ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Խոշորացնել ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Փոքրացնել ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Փոխարկել դիւրընթերցման ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
