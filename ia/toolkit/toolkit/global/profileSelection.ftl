@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = Impossibile deler un profilo que es ligate a altere profilos
 profile-has-selectable-profiles-message = Pro deler iste profilo, aperi lo e selige ”Gerer profilos” ab le section profilos del menu de { -brand-short-name }. Post deler qualcunque altere profilo que tu ha create ci, tu pote retornar a about:profiles e deler iste profilo.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Reinitiar { -brand-short-name }
+profile-selection-flush-failed-exit-button = Exir
