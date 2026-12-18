@@ -1256,6 +1256,7 @@ dynamic-shortcut-tooltip-reader-mode = เปิด/ปิดมุมมอง�
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = เลือกที่แยกข้อมูลที่จะใช้เปิดแท็บใหม่
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
