@@ -791,6 +791,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = మీ ఇష్టాంశాలను చూడండి ({ $shortcut })
 dynamic-shortcut-tooltip-reload = ప్రస్తుత పేజీని రీలోడ్ చెయ్యి ({ $shortcut })
 dynamic-shortcut-tooltip-stop = ఈ పేజీని లోడు చెయ్యడం ఆపివేయి ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = అవుతున్న దింపుకోళ్ళ ప్రగతిని చూపించు ({ $shortcut })
