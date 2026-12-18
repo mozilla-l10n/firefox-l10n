@@ -688,11 +688,11 @@ urlbar-result-dates-countdown =
 #   $daysUntilStart (integer) - The number of days until the event starts.
 urlbar-result-dates-countdown-range =
     { $daysUntilStart ->
-        [one] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
-        [two] { $name } · Kregiñ a ra e { $daysUntilEnd } zeiz
-        [few] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
-        [many] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
-       *[other] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
+        [one] { $name } · Kregiñ a ra e { $daysUntilStart } deiz
+        [two] { $name } · Kregiñ a ra e { $daysUntilStart } zeiz
+        [few] { $name } · Kregiñ a ra e { $daysUntilStart } deiz
+        [many] { $name } · Kregiñ a ra e { $daysUntilStart } deiz
+       *[other] { $name } · Kregiñ a ra e { $daysUntilStart } deiz
     }
 # The name of a multiple day long event and the number of days until it ends
 # separated by a middot.

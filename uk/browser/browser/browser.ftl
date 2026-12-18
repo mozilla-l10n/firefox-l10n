@@ -1604,7 +1604,7 @@ content-analysis-indicator-tooltip =
 content-analysis-panel-title2 = Запобігання втраті даних
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
-content-analysis-panel-text-styled2 = Ваша організація використовує <b>{ $agentName }</b> для контролю обміну конфіденційними даними. <a data-l10n-name=«info»>Докладніше</a>
+content-analysis-panel-text-styled2 = Ваша організація використовує <b>{ $agentName }</b> для контролю обміну конфіденційними даними. <a data-l10n-name="info">Докладніше</a>
 content-analysis-panel-title = Захист даних
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
