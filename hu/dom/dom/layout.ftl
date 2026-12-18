@@ -12,6 +12,12 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = A <html> elem megjelenítése közben a <html> elem CSS tulajdonságainak „writing-mode”, „direction” és „text-orientation” tulajdonságainak értékeit a <body> elem számított értékeiből veszi, nem pedig a <html> elem saját értékeiből. Fontolja meg ezeknek a tulajdonságoknak a beállítását a :root CSS pszeudo-osztályon. További információkért lásd „A fő írásmód” oldalt itt: { $url }
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
