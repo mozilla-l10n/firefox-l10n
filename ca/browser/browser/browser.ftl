@@ -1349,6 +1349,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Reinicia el nivell de zoom ({ $shor
 dynamic-shortcut-tooltip-zoom-reset = Reinicia el nivell de zoom ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Amplia ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Redueix ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Activa/desactiva el mode de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
