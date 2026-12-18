@@ -1391,6 +1391,11 @@ dynamic-shortcut-tooltip-new-tab = Yeni sekme aç ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Yeni sekme aç ({ $shortcut })
     Yeni bir kapsayıcı sekme açmak için basılı tutun
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Yakınlaştırma düzeyini sıfırla ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Yakınlaştır ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Uzaklaştır ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Okuyucu görünümünü aç/kapat ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
