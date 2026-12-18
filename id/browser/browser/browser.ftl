@@ -1252,6 +1252,10 @@ dynamic-shortcut-tooltip-new-tab-container =
     Tekan dan tahan untuk membuka tab kontainer baru
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Setel ulang tingkat perbesaran ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Setel ulang tingkat perbesaran ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Perbesar ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Perkecil ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Aktif/nonaktifkan tampilan baca ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
