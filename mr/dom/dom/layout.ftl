@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> टॅगचे "निबंधक" गुणधर्मातील "डावी,वर,उजवी,खाली" सुस्थित प्रकारात नाही.
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> टॅगचे "निबंधक" गुणधर्मातील "मध्यभाग-x,मध्यभाग-y,त्रिज्या" सुस्थित प्रकारात नाही.
+layout-image-map-circle-negative-radius = <area shape="circle"> "निबंधक" गुणधर्मातील टॅगला नकारार्थी त्रिज्या आहे.
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> टॅगचे "निबंधक" गुणधर्मातील "x1,y1,x2,y2 ..." प्रकारात नाही.
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> टॅगचे "निबंधक" गुणधर्मातील शेवटचे "y" निबंधक आढळले नाही (व्यवस्थित प्रकार असा आहे "x1,y1,x2,y2 ...").
 
 ##
 
