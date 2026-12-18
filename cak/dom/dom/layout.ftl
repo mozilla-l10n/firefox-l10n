@@ -1,0 +1,56 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Messages reported to the Web Console by layout code.
+
+
+## Warnings for invalid values of the “coords” attribute of <area> elements.
+## Do not translate the attribute name (“coords”) and the HTML markup.
+
+
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Man tikirel ta nisamajib'ëx ri silonem pa ri b'anonel ruma chi ri ruk'ojlem ruchi' ({ NUMBER($frameArea, useGrouping: "false") }) yalan nïm chuwäch ri rutzuwach wachib'enïk (nïm chuwäch ri { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Ri meximojri'ïl silonem chupül ruma ri runimilem ri rusilowachib'alil ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) nïm chuwäch ri ruk'ojlib'al tz'etoj (nïm chuwäch ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) o nïm chuwäch ri ruyuqunem najowäx ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-transform-svg = Taq rusilonel 'transform' chi kij taq ch'akulal rik'in SVG taq jalwachinïk man yeb'anatäj ta pa ri chojmirisanel
+layout-compositor-animation-warning-transform-frame-inactive = Ri silonem man tikirel ta nib'an pa ri chojmirisanel ruma chi ri ruchi' kajtz'ik majun retal chi tzijïl richin ri 'transform' silonem
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Man tikirel ta nisamajïx ri silonem k'exoj pa ri nuk'ub'äl ruma chi ri taq rub'anikil k'exoj yechup rik'in nïm taq etab'äl
+layout-compositor-animation-warning-opacity-frame-inactive = Ri silonem man tikirel ta nib'an pa ri chojmirisanel ruma chi ri ruchi' kajtz'ik majun retal chi tzijïl richin ri 'opacity' silonem
+layout-compositor-animation-warning-has-rendering-observer = Ri silonem man tikirel ta nib'anatäj pa ri chojmirisanel ruma chi ri ch'akulal e k'o rutz'etonela' richin nitzij (ri taq ch'akulaj -moz o SVG qupinïk/wiqoj)
+layout-compositor-animation-warning-has-current-color = Ri taq silob'äl ‘rub'onil-rupam’ man yesamäj ta pa ri nuk'unel rik'in ri ruk'ojlem ruchajinik ‘rub'onil-wakami’.
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
