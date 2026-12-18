@@ -778,6 +778,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Lähtesta suurendamine ({ $shortcut
 dynamic-shortcut-tooltip-zoom-reset = Lähtesta suurendamine ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Suurenda ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Vähenda ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Lülita lugemisvaade sisse/välja ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
