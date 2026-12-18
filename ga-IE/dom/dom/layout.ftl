@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Níl an aitreabúid “coords” den chlib <area shape="rect"> san fhormáid “left,top,right,bottom”.
+layout-image-map-circle-wrong-number-of-coords = Níl an aitreabúid “coords” den chlib <area shape="circle"> san fhormáid “lárphointe-x,lárphointe-y,ga”.
+layout-image-map-circle-negative-radius = Tá ga diúltach ag an aitreabúid “coords” den chlib <area shape="circle">.
+layout-image-map-poly-wrong-number-of-coords = Níl an aitreabúid “coords” den chlib <area shape="poly"> san fhormáid “x1,y1,x2,y2 …”.
+layout-image-map-poly-odd-number-of-coords = Tá an “y” deireanach den aitreabúid “coords” den chlib <area shape="poly"> ar iarraidh (“x1,y1,x2,y2 …” an fhormáid cheart).
 
 ##
 
