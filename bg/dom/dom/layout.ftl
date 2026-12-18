@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Анимацият�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Декларацията е пренебрегната.
+css-declaration-skipped = Прескачане до следващата декларация.
+css-declaration-expected = Очакваше се декларация, но имаше „{ $snippet }“.
+css-unknown-property = Свойството „{ $snippet }“ е неизвестно.
+css-value-parsing-error = Свойството „{ $snippet }“ е с неразпозната стойност.
+css-unknown-at-rule = Неразпознато кльомба-правило или грешка при разпознаване на кльомба-правило „{ $snippet }“.
+css-namespace-unexpected-token = Неочакван токен вътре в @namespace: „{ $snippet }“.
+css-keyframes-bad-name = Очакваше се идентификатор на име на правило @keyframes.
+css-unknown-font-face-descriptor = Неизвестен дескриптор „{ $snippet }“ в правило @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = Анимацият�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Наборът от правила е пренебрегнат поради лош селектор.
+css-selector-expected = Очакваше се селектор.
+css-selector-dangling-combinator = Висящ комбинатор.
+css-class-selector-not-identifier = Очакваше се идентификатор за селектор на клас, но имаше „{ $snippet }“.
+css-type-selector-not-type = Очакваше се име на елемент или „*“, но имаше „{ $snippet }“.
+css-unknown-namespace-prefix = Неизвестна представка на пространство от имена „{ $snippet }“.
+css-attribute-name-expected = Очакваше се идентификатор за име на атрибут, но имаше „{ $snippet }“.
+css-attribute-name-or-namespace-expected = Очакваше се име на атрибут или пространство от имена, но имаше „{ $snippet }“.
+css-attribute-selector-no-bar = Очакваше се „|“, но имаше „{ $snippet }“.
+css-attribute-selector-unexpected-token = Неочаквана токен в селектор на атрибут: „{ $snippet }“.
+css-attribute-selector-bad-value = Очакваше се идентификатор или низ като стойност в селектор на атрибут, но имаше „{ $snippet }“.
+css-pseudo-selector-bad-name = Очакваше се идентификатор за псевдоклас или псевдоелемент, но имаше „{ $snippet }“.
+css-pseudo-selector-end-or-user-action = Очакваше се край на селектор или потребителски псевдоклас след псевдоелемент, но имаше „{ $snippet }“.
+css-pseudo-selector-unknown = Неизвестен псевдоклас или псевдоелемент „{ $snippet }“.
+css-pseudo-class-argument-not-identifier = Очакваше се идентификатор за параметър на псевдоклас, но имаше „{ $snippet }“.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Неочакван оператор в списък с медии.
+css-media-query-unexpected-token = Неочакван символ „{ $snippet }“ в списък с медии.
+css-media-query-expected-feature-name = Очакваше се име на възможност на медия, но имаше „{ $snippet }“.
+css-media-query-min-max-without-value = Признаците на медия с min- или max- трябва да имат стойност.
+css-media-query-invalid-feature-value = Невалидна стойност за признак на медия.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Радиусът на рамката е твърде голям за „dashed“ (при ограничение от 100000px). Рамката ще се показва плътна.
+css-border-radius-too-large-dotted = Радиусът на рамката е твърде голям за „dotted“ (при ограничение от 100000px). Рамката ще се показва плътна.
