@@ -1381,14 +1381,29 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = თქვენი სანიშნების ჩვენება ({ $shortcut })
 dynamic-shortcut-tooltip-reload = გვერდის ხელახლა გახსნა ({ $shortcut })
 dynamic-shortcut-tooltip-stop = გვერდის ჩატვირთვის შეჩერება ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = მიმდინარე ჩამოტვირთვების ნახვა ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = ფანჯრის სრულ ეკრანზე ჩვენება ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = ახალი ფანჯრის გახსნა ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = ახალი ჩანართის გახსნა ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    ახალი ჩანართის გახსნა ({ $shortcut })
+    ხანგრძლივი დაწოლით, გაიხსნება სათავსი ჩანართი
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = საწყის ზომაზე დაბრუნება ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = საწყის ზომაზე დაყენება ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = გადიდება ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = დაპატარავება ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = საკითხავ ხედზე გადართვა ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = სათავსის შერჩევა ახალი ჩანართის გასახსნელად
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
