@@ -1392,6 +1392,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Показати закладки ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Оновити поточну сторінку ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Зупинити завантаження сторінки ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Показати стан поточних завантажень ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Показати вікно на весь екран ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Відкрити нове вікно ({ $shortcut })
@@ -1400,6 +1402,8 @@ dynamic-shortcut-tooltip-new-tab = Відкрити нову вкладку ({ $
 dynamic-shortcut-tooltip-new-tab-container =
     Відкрити нову вкладку ({ $shortcut })
     Натисніть і утримуйте, щоб відкрити нову вкладку в контейнері
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Відновити масштаб ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Скинути масштаб ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Збільшити ({ $shortcut })
