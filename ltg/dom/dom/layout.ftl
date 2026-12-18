@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Animation cannot be
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaraceja atmasta.
+css-declaration-skipped = Izlaists leidz nuokamajai deklaracejai.
+css-declaration-expected = Tyka gaideita deklaraceja, bet atsaroda '{ $snippet }'.
+css-unknown-property = Nazynuoma eipašeiba '{ $snippet }'.
+css-value-parsing-error = Klaida, apstruodojūt '{ $snippet }' eipašeibys vierteibu.
+css-unknown-at-rule = Naatpazeits at-lykums voi klaida, apstruodojūt at-lykumu '{ $snippet }'.
+css-namespace-unexpected-token = Nagaideita virkne @namespace lykumā: '{ $snippet }'.
+css-keyframes-bad-name = Tyka gaideits @keyframes nūsacejuma vuorda identifikators.
+css-unknown-font-face-descriptor = Nazynuoms apraksteituojs '{ $snippet }' fonta @font-face lykumā.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = Animation cannot be
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Lykumu kūpa ignoreita švaka selektora dieļ.
+css-selector-expected = Gaideits selektors.
+css-selector-dangling-combinator = Kariniejušs kombinators.
+css-class-selector-not-identifier = Tyka gaideits klases selektora identifikators, bet atsaroda '{ $snippet }'.
+css-type-selector-not-type = Tyka gaideits elementa nūsaukums voi '*', bet atsaroda '{ $snippet }'.
+css-unknown-namespace-prefix = Nazynuoms vuordtelpys prefikss '{ $snippet }'.
+css-attribute-name-expected = Tyka gaideits atributa nūsaukuma identifikators, bet atsaroda '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Tyka gaideits atributa nūsaukums voi vuordtelpa, bet atsaroda '{ $snippet }'.
+css-attribute-selector-no-bar = Tyka gaideits '|', bet atsaroda '{ $snippet }'.
+css-attribute-selector-unexpected-token = Nagaideita virkne atributa izavielietajā: '{ $snippet }'.
+css-attribute-selector-bad-value = Tyka gaideits atributa selektora vierteibys identifikators voi virkne, bet atsaroda '{ $snippet }'.
+css-pseudo-selector-bad-name = Tyka gaideits pseido-klases voi pseido-elementa identifikatorūs, bet atsaroda '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Tyka gaideitys selektora beigys voi lītuotuoja darbeibys pseido klase piec pseido elementa, bet atsaroda '{ $snippet }'.
+css-pseudo-selector-unknown = Nazynuoms pseido elements voi pseido klase '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Tyka gaideits pseido klases identifikators, bet atsaroda '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Nasaprūtams operators medeju sarokstā.
+css-media-query-unexpected-token = Nasaprūtama zeime ‘{ $snippet }’ medeju sarokstā.
+css-media-query-expected-feature-name = Tyka gaideits medeju izteiksmes nūsaukums, bet atsaroda '{ $snippet }'.
+css-media-query-min-max-without-value = Medeju izteiksmem ar min- voi max- juobyut nūruodeitajom vierteibom.
+css-media-query-invalid-feature-value = Atrosta nadereiga medeju izteiksmes vierteiba.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
+css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
