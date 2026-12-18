@@ -1099,14 +1099,23 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Sken ticraḍ n yisebtar-inek ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Sali-d asebter amiran ({ $shortcut }) i tikkelt-nniḍen
 dynamic-shortcut-tooltip-stop = Seḥbes asali n usebter-a ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Sken asfari n yisadaren imiranen ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Ldi asfaylu amaynut ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Ldi iccer amaynut ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Ldi iccer amaynut ({ $shortcut })
+    Senned daɣen eǧǧ aḍad-ik akken ad teldiḍ iccer amagbar amaynut
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Wennez aswir n usemɣeṛ/asemẓi ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Fren amagbar ad teldiḍ iccer amaynut
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
