@@ -63,8 +63,15 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Les animations
 
 css-declaration-dropped = Déclaration abandonnée.
 css-declaration-skipped = Passage à la déclaration suivante.
+css-declaration-expected = Déclaration attendue, mais « { $snippet } » trouvé.
 css-unknown-property = Propriété « { $snippet } » inconnue.
 css-value-parsing-error = Erreur d’analyse de la valeur pour « { $snippet } ».
+css-important-declaration-error = La propriété ne peut pas être déclarée comme !important dans ce contexte.
+css-unknown-at-rule = Règle @ non reconnue ou erreur d’analyse de la règle « { $snippet } ».
+css-namespace-unexpected-token = Token inattendu au sein de @namespace : « { $snippet } ».
+css-keyframes-bad-name = Identificateur attendu pour le nom de la règle @keyframes.
+css-import-rule-disallowed = Les règles @import ne sont pas encore valides dans les feuilles de style construites.
+css-unknown-font-face-descriptor = Descripteur « { $snippet } » inconnu dans la règle @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -85,10 +92,33 @@ css-property-inherits-invalid = Le descripteur @property inherits « { $snippet
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Jeu de règles ignoré suite à un mauvais sélecteur.
+css-selector-expected = Sélecteur attendu.
+css-selector-dangling-combinator = Combinateur bloquant.
+css-class-selector-not-identifier = Identifiant pour un sélecteur de classe attendu, mais « { $snippet } » trouvé.
+css-type-selector-not-type = Nom d’élément ou « * » attendu, mais « { $snippet } » trouvé.
+css-unknown-namespace-prefix = Préfixe d’espace de noms « { $snippet } » inconnu.
+css-attribute-name-expected = Identifiant pour un nom d’attribut attendu, mais « { $snippet } » trouvé.
+css-attribute-name-or-namespace-expected = Nom d’attribut ou espace de noms attendu, mais « { $snippet } » trouvé.
+css-attribute-selector-no-bar = « | » attendu, mais « { $snippet } » trouvé.
+css-attribute-selector-unexpected-token = Token inattendu dans un sélecteur d’attribut : « { $snippet } ».
+css-attribute-selector-bad-value = Identifiant ou chaîne pour la valeur attendu dans un sélecteur d’attribut, mais « { $snippet } » trouvé.
+css-pseudo-selector-bad-name = Identifiant pour pseudo-classe ou pseudo-élément attendu, mais « { $snippet } » trouvé.
+css-pseudo-selector-end-or-user-action = Fin de sélecteur ou pseudo-classe d’action utilisateur attendu après un pseudo-élément mais « { $snippet } » trouvé.
+css-pseudo-selector-unknown = Pseudo-classe ou pseudo-élément « { $snippet } » inconnu.
+css-pseudo-class-argument-not-identifier = Identifiant pour paramètre de pseudo-classe attendu, mais « { $snippet } » trouvé.
+css-never-matching-host-selector = Le sélecteur :host dans « { $snippet } » n’est pas sans caractéristiques et ne correspondra jamais à rien. Peut-être aviez-vous l’intention d’utiliser :host() ?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Opérateur inattendu « %1$S » dans la liste des médias.
+css-media-query-unexpected-token = Jeton inattendu « { $snippet } » dans la liste des médias.
+css-media-query-expected-feature-name = Nom de fonctionnalité média attendue, mais « { $snippet } » trouvé.
+css-media-query-min-max-without-value = Les fonctionnalités média avec min- ou max- doivent avoir une valeur.
+css-media-query-invalid-feature-value = Valeur non valide trouvée pour la fonctionnalité de média.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = La valeur de border radius est trop importante pour le style « dashed » (la limite est 100000 px). Le rendu sera effectué avec le style « solid ».
+css-border-radius-too-large-dotted = La valeur de border radius est trop importante pour le style « dotted » (la limite est 100000 px). Le rendu sera effectué avec le style « solid ».
