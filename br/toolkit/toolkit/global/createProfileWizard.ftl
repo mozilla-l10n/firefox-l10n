@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Arverañ an teuliad dre ziouer
     .accesskey = u
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Dibabit an teuliad aelad
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klikit war Graet evit sevel an aelad nevez-se.
+       *[other] Klikañ war Echuiñ evit krouiñ an aelad nevez.
+    }
+create-profile-name-empty = N'eo ket aotreet un anv aelad goullo.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = An arouezenn "{ $character }" n'eo ket aotreet e anvioù aeladoù. Dibabit un anv all, mar plij.
+create-profile-name-exists = Un aelad gant an anv-mañ zo anezhañ endeo. Dibabit un anv all, mar plij.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = C'hwitadenn war krouidigezh an aelad
+create-profile-creation-failed-message = N'haller ket krouiñ an aelad. N'eo ket skrivus an teuliad dibabet moarvat.
