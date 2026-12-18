@@ -1,0 +1,52 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Messages reported to the Web Console by layout code.
+
+
+## Warnings for invalid values of the “coords” attribute of <area> elements.
+## Do not translate the attribute name (“coords”) and the HTML markup.
+
+
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Hindi maaaring patakbuhin ang animation sa kompositor dahil ang laki ng frame ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) ay masyadong malaki sa viewport (mas malaki kaysa sa ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) o mas malaki kaysa sa maximum na pinapayagang halaga ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-transform-svg = Ang mga animation ng 'pagbabagong-anyo' sa mga elemento na may SVG transform ay hindi maaaring tumakbo sa kompositor
+layout-compositor-animation-warning-transform-frame-inactive = Ang animation ay hindi maaaring tumakbo sa kompositor dahil ang frame ay hindi minarkahan ng aktibo para sa 'ibahin ang anyo' animation
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Hindi kayang patakbuhin ang transform animation sa compositor dahil ang mga property na may kinalaman sa transform ay napapatungan ng mga !important rules
+layout-compositor-animation-warning-opacity-frame-inactive = Ang animation ay hindi maaaring tumakbo sa kompositor dahil ang frame ay hindi minarkahan ng aktibo para sa animation ng 'opacity'
+layout-compositor-animation-warning-has-rendering-observer = Ang animation ay hindi maaaring patakbuhin sa kompositor dahil ang elemento ay may rendering observers (-moz-element or SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Ang mga animation ng ‘background-color’ ay hindi pwedeng patakbuhin sa compositor na may ‘current-color’ na keyframe.
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
