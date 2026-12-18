@@ -34,3 +34,9 @@ password-manager-update-password-button-deny =
 password-manager-no-username-placeholder = ഉപയോക്തൃനാമമില്ല
 password-manager-confirm-password-change = ഒളിവാക്കുമാറ്റം തീര്‍ച്ചപ്പെടുത്തുക
 password-manager-select-username = ഏത് പ്രവേശനം ആണ് പുതുക്കേണ്ടത് എന്ന് തെരഞ്ഞെടുക്കുക:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })
