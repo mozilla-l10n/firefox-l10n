@@ -28,3 +28,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Ateityje neklausiant naudoti nurodytą profilį
     .accesskey = A
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Perleisti „{ -brand-short-name }“
+profile-selection-flush-failed-exit-button = Išeiti
