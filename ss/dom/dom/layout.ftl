@@ -29,6 +29,9 @@ layout-image-map-poly-odd-number-of-coords = I "coords" luphawu lwe <area shape=
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Simemetelo siyekelwe.
+css-declaration-skipped = Sigalajiselwe kulokulandzelako simemetelo.
+css-unknown-property = Into Lengatiwa ngu le '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
