@@ -683,6 +683,7 @@ toolbar-button-zoom-in-without-shortcut =
 
 dynamic-shortcut-tooltip-bookmarks-menu = আপোনাৰ পত্ৰচিহ্নসমূহ ({ $shortcut }) দেখুৱাওক
 dynamic-shortcut-tooltip-downloads = চলি থকা ডাউনল'ডসমূহৰ প্ৰগতি দেখুৱাওক ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = উইণ্ড'ক পূৰ্ণপৰ্দাত প্ৰদৰ্শন কৰক ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = এটা নতুন উইণ্ড' খোলক ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = এটা নতুন টেব খোলক ({ $shortcut })
