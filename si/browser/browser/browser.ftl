@@ -846,6 +846,7 @@ toolbar-button-zoom-in-without-shortcut =
 dynamic-shortcut-tooltip-reload = වත්මන් පිටුව යළි පූරණය ({ $shortcut })
 dynamic-shortcut-tooltip-stop = මෙම පිටුව පූරණය නවත්වන්න ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = පවතින බාගැනීම්වල ප්‍රගතිය පෙන්වන්න ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = කවුළුව පූර්ණ තිරයේ පෙන්වන්න ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = නව කවුළුවක් අරින්න ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = නව පටිත්තක් අරින්න ({ $shortcut })
