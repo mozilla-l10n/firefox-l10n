@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = యానిమే�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ప్రకటించినది విరమించబడింది.
+css-declaration-skipped = తదుపరి ప్రకటనకు దాటవేయబడింది.
+css-declaration-expected = ఊహించినది డిక్లరేషన్ ను అయితే '{ $snippet }' కనుగొనబడింది .
+css-unknown-property = తెలియని లక్షణం ‘{ $snippet }’.
+css-value-parsing-error = '{ $snippet }' కోసం పార్సింగ్ విలువలో లోపం.
+css-unknown-at-rule = గుర్తించని at-rule లేదా at-rule '{ $snippet }' పార్శింగ్‌లో దోషం.
+css-namespace-unexpected-token = @namespace: '{ $snippet }' లో ఊహించని టోకెన్.
+css-keyframes-bad-name = @keyframes నియమపు పేరు కొరకు ఊహించిన ఐడెంటిఫైర్‌.
+css-unknown-font-face-descriptor = @font-face నియమములో తెలియని వివరము '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,30 @@ layout-compositor-animation-warning-has-rendering-observer = యానిమే�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = చెడ్డ ఎంపిక వలన నియమసమితి విస్మరించబడినది.
+css-selector-expected = సెలెక్టర్ కనుగొనబడింది.
+css-selector-dangling-combinator = Dangling combinator.
+css-class-selector-not-identifier = క్లాస్ సెలెక్టర్ కొరకు ఐడెంటిఫైర్ ని ఊహిస్తే '{ $snippet }' కనుగొనబడింది.
+css-type-selector-not-type = మూలకపు పేరు లేదా ‘*’ ఊహిస్తే ‘{ $snippet }’ కనబడింది.
+css-unknown-namespace-prefix = తెలియని నేమ్ స్పేస్ ప్రిఫిక్సు '{ $snippet }'.
+css-attribute-name-expected = యాట్రిబ్యూట్ పేరు కోసం ఐడెంటిఫైర్ని ఊహిస్తే '{ $snippet }' కనుగొనబడింది.
+css-attribute-name-or-namespace-expected = యాట్రిబ్యూట్ పేరు లేదా నేమ్ స్పేస్ కోసం ఐడెంటిఫైర్ని ఊహిస్తే '{ $snippet }' కనుగొనబడింది.
+css-attribute-selector-no-bar = ఊహించినది '|' అయితే '{ $snippet }' కనుగొనబడింది.
+css-attribute-selector-unexpected-token = యాట్రిబ్యూట్ సెలెక్టర్: '{ $snippet }'లో అనుకోని టోకెన్.
+css-attribute-selector-bad-value = యాట్రిబ్యూట్ సెలెక్టర్లోని విలువ కొరకు ఊహించినది ఐడెంటిఫైర్ని లేదా స్ట్రింగ్‌ను అయితే కనుగొన్నది '{ $snippet }'.
+css-pseudo-selector-bad-name = సూడో-క్లాస్లేదా సూడో-మూలకం కొరకు ఊహించినది ఐడెంటిఫైర్ అయితే '{ $snippet }' కనుగొనబడింది.
+css-pseudo-selector-end-or-user-action = సూడో-మూలకం తరువాత ఐడెంటిఫైర్ ని అంత్యము లేదా వాడుకరి చర్య సూడో-క్లాస్కావలసినది అయితే '{ $snippet }' కనుగొనబడింది.
+css-pseudo-selector-unknown = తెలియని సూడో-క్లాస్ లేదా తెలియని సూడో-మూలకం '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = సూడో-క్లాస్పారామితికి ఐడెంటిఫైర్ అనుకోవ‍డం జరిగింది అయితే '{ $snippet }' కనుగొనబడింది.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = మాధ్యమపు లక్షణము పేరు కనబడుతుంది అనుకొంటే '{ $snippet }' కనుగొనబడింది .
+css-media-query-min-max-without-value = min- or max- మాధ్యమపు లక్షణాలకు ఒక విలువ వుండాలి.
+css-media-query-invalid-feature-value = మాధ్యమపు లక్షణమునకు సరికాని విలువ కనుగొనబడింది.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = బోర్డర్ వ్యాసార్థం 'గీతల' శైలి కోసం చాలా పెద్దది (పరిమితి 100000px ఉంది). ఘన రెండరింగ్.
+css-border-radius-too-large-dotted = బోర్డర్ వ్యాసార్థం 'డాటెడ్' శైలి కోసం చాలా పెద్దది (పరిమితి 100000px ఉంది). ఘన రెండరింగ్.
