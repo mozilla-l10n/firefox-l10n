@@ -1391,6 +1391,9 @@ dynamic-shortcut-tooltip-fullscreen = Ablak megjelenítése teljes képernyős m
 dynamic-shortcut-tooltip-new-window = Új ablak megnyitása ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Új lap megnyitása ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Új lap megnyitása ({ $shortcut })
+    Nyomja meg és tartsa lenyomva egy új konténerlap megnyitásához
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Nagyítási szint visszaállítása ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
@@ -1402,6 +1405,7 @@ dynamic-shortcut-tooltip-reader-mode = Olvasó nézet átkapcsolása ({ $shortcu
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Válasszon konténert az új lap megnyitásához
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
