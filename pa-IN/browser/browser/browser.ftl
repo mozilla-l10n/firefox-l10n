@@ -1384,11 +1384,19 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-downloads = ਜਾਰੀ ਡਾਊਨਲੋਡ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਵੇਖੋ ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = ਵਿੰਡੋ ਪੂਰੀ ਸਕਰੀਨ 'ਤੇ ਵੇਖਾਓ ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = ਨਵੀਂ ਵਿੰਡੋ ਨੂੰ ਖੋਲ੍ਹੋ ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = ਨਵੀਂ ਟੈਬ ਨੂੰ ਖੋਲ੍ਹੋ ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    ਨਵੀਂ ਟੈਬ ({ $shortcut }) ਖੋਲ੍ਹੋ
+    ਨਵੀਂ ਕਨਟੇਨਰ ਟੈਬ ਖੋਲ੍ਹਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = ਨਵੀਂ ਟੈਬ ਖੋਲ੍ਹਣ ਲਈ ਕਨਟੇਨਰ ਚੁਣੋ
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
