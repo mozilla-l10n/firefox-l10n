@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Uporabi varno ustvarjeno geslo
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } bo shranil geslo za to spletno mesto.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = S tega spletnega mesta
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Uredi prijavo
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Upravljanje gesel
 
