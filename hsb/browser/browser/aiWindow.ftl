@@ -795,9 +795,33 @@ smartwindow-tasks-chat-limit-reached =
        *[other] Maće { $count } aktiwnych wobkedźbowanskich nadawkow, kotrež su aktualny limit. Zo byšće nowy nadawk wutworił, dźiće k <a data-l10n-name="tasks">about:smartwindowtasks</a> a zhašejće jedyn, kotryž hižo njetrjebaće.
     }
 smartwindow-tasks-chat-setup = Wutwormy nadawk, zo bychmy tutu stronu wobkedźbowali. Ćim podrobnišo wopisujeće, štož pytaće, čim lěpše.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Njemóžu tutu stronu wobkedźbować – wobkedźbowanje na normalnych webstronach funguje, nic na internych wobrazowkach { -brand-short-name }.<br/>
+    Wočińće stronu, kotruž chceće kontrolować a zapodajće tam { $command }.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Stronu wobkedźbować
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Kontroluju { $monitorName } kóždy dźeń w { DATETIME($time, hour: "numeric", minute: "2-digit") }. Informuju was, hdyž wobsah namakam, kotryž wašemu nadawkej wotpowěduje. Móžeće sej tutón nadawk kóždy čas w <a data-l10n-name="tasks">about:smartwindowtasks</a> wobhladać abo wobdźěłać.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Kontroluju { $monitorName } kóždy tydźeń na slědowacym wšědnym dnju: { DATETIME($time, weekday: "long") } w { DATETIME($time, hour: "numeric", minute: "2-digit") }. Informuju was, hdyž wobsah namakam, kotryž wašemu nadawkej wotpowěduje. Móžeće sej tutón nadawk kóždy čas w <a data-l10n-name="tasks">about:smartwindowtasks</a> wobhladać abo wobdźěłać.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
