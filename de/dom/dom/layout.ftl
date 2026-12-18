@@ -26,6 +26,13 @@ layout-compositor-animation-warning-content-too-large-area = Animation kann nich
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Animation kann nicht auf dem Compositor ausgeführt werden, weil die Framegröße ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) relativ zum Viewport zu groß ist (größer als ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) oder größer ist als der maximal erlaubte Wert ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Animationen von 'transform' auf Inhalten, die Elemente mit non-scaling-stroke enthalten, können nicht auf dem Compositor ausgeführt werden
+layout-compositor-animation-warning-transform-svg = Animationen von 'transform' auf Elementen mit SVG-Transformationen können nicht auf dem Compositor ausgeführt werden.
+layout-compositor-animation-warning-transform-frame-inactive = Animation kann nicht auf dem Compositor ausgeführt werden, da der Frame nicht als aktiv für eine 'transform'-Animation markiert wurde.
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Transform-Animation kann nicht auf dem Compositor ausgeführt werden, weil zu 'transform' gehörende Eigenschaften mit '!important'-Regeln überschrieben werden.
+layout-compositor-animation-warning-opacity-frame-inactive = Animation kann nicht auf dem Compositor ausgeführt werden, da der Frame nicht als aktiv für eine 'opacity'-Animation markiert wurde.
+layout-compositor-animation-warning-has-rendering-observer = Animation kann nicht auf dem Compositor ausgeführt werden, da das Element durch Rendering-Observers (-moz-element oder SVG clipping/masking) beobachtet wird.
+layout-compositor-animation-warning-has-current-color = Animationen mit "background-color" können nicht auf dem Compositor mit "current-color"-Keyframes ausgeführt werden.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
