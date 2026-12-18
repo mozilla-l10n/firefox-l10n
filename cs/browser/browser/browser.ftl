@@ -1475,6 +1475,11 @@ dynamic-shortcut-tooltip-new-tab = Otevře nový panel ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Otevře nový panel ({ $shortcut })
     Podržením stisknutého tlačítka otevře nový kontejnerový panel
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Obnoví velikost stránky ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zvětší velikost stránky ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zmenší velikost stránky ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Přepne zobrazení čtečky ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
