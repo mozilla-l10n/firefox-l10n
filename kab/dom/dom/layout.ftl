@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Imyerr "coords" n tebzimt <area shape="rect"> ur telli ara desg umsal "aẓelmaḍ, afella,ayeffus,adda".
+layout-image-map-circle-wrong-number-of-coords = Imyerr "coords" n tebzimt <area shape="circle"> ur telli ara deg umasal "alemmas-x,alemmas-y,aqqaṛ".
+layout-image-map-circle-negative-radius = Imyerr "coords" n tebzimt <area shape="circle"> ɣuṛ-s aqqaṛ ibaw.
+layout-image-map-poly-wrong-number-of-coords = Imyerr "coords" n tebzimt <area shape="poly"> ur yelli ara deg umasal "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Imyerr "coords" n tebzimt <area shape="poly"> ur yegbir ara amsideg aneggaru  "y" (amasal ameɣtu d "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Asmel-a yettban dakken iseqdac asemdu n useflu scroll-linked. Aya yezmer ur itteddu ara akken iwata ɣef ugalis aramtawan; wali{ $url } i wugar n telqayt, akked tmerna ɣer usqerdec i icudden ɣer yifecka d tmahilin!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
