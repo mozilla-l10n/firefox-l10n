@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Атрибутът „coords“ на етикета <area shape="rect"> не е във формата „ляво,горе,дясно,долу“.
+layout-image-map-circle-wrong-number-of-coords = Атрибутът „coords“ на етикета <area shape="circle"> не е във формата „център-x,център-y,радиус“.
+layout-image-map-circle-negative-radius = Атрибутът „coords“ на етикета <area shape="circle"> има отрицателен радиус.
+layout-image-map-poly-wrong-number-of-coords = Атрибутът „coords“ на етикета <area shape="poly"> не е във формата „x1,y1,x2,y2…“.
+layout-image-map-poly-odd-number-of-coords = Атрибутът „coords“ на етикета <area shape="poly"> има липсваща координата „y“ (правилният формат е „x1,y1,x2,y2…“).
 
 ##
 
