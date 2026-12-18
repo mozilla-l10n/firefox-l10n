@@ -29,6 +29,12 @@ layout-image-map-poly-odd-number-of-coords = "coords" xihlawulekisi xa <area sha
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Leswi bohiweke swi tshikiwile.
+css-declaration-skipped = Tlulela eka leswi bohiweke leswi landzelaka.
+css-declaration-expected = Ku languteriwile leswi bohiweke kambe ku kumekile '{ $snippet }'.
+css-unknown-property = Swihlawulekisi leswi nga tivekiki swa '{ $snippet }'.
+css-unknown-at-rule = Nawu wa at wo ka wu nga tiveki kumbe xihoxo xa nawu wa at wa '{ $snippet }'.
+css-namespace-unexpected-token = Thokene leyi nga languteriwangiki eka @namespace ra ndhawu '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,6 +43,19 @@ layout-image-map-poly-odd-number-of-coords = "coords" xihlawulekisi xa <area sha
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Milawu ya ku lulamisa yi tshikiwile hikwalaho ka nhlawulo wo hoxeka.
+css-selector-expected = Ku languteriwile xihlawuri.
+css-selector-dangling-combinator = Xihlanganisi xa dangling.
+css-class-selector-not-identifier = Ku languteriwile xikombi xa nhlawulo wa tlilasi kambe ku kuimekile '{ $snippet }'.
+css-type-selector-not-type = Ku languteriwile vito ra elemente kambe ku '*' kumekile '{ $snippet }'.
+css-unknown-namespace-prefix = Xirhangi xa ndhawu ya vito lexi nga tivekiki xa '{ $snippet }'.
+css-attribute-name-expected = Ku languteriwile xikombi xa vito leri tirhisiwaka kambe ku kumekile '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Ku languteriwile vito leri tirhisiwaka kumbe ndhawu ya vito kambe ku kumekile '{ $snippet }'.
+css-attribute-selector-no-bar = Ku languteriwile '|' kambe ku kumekile '{ $snippet }'.
+css-attribute-selector-unexpected-token = Thokeni leyi nga languteriwangiki ya vito leri tirhisiwaka: '{ $snippet }'.
+css-attribute-selector-bad-value = Ku languteriwile xikombi kumbe ntambhu ya nkoka wa xihlawuri xa leswi tirhisiwaka kambe ku kumekile '{ $snippet }'.
+css-pseudo-selector-bad-name = Ku languteriwile xikombi xa pseudo-tlilasi kumbe pseudo-elemente kambe ku kumekile '{ $snippet }'.
+css-pseudo-selector-unknown = Pseudo-tlilasi kumbe pseudo-elemente yo ka yi nga tiveki ya '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
