@@ -728,6 +728,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Pokoż twoje zokłodki ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Przeladuj aktualno strōna ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Przestōń ladować ta strōna ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Pokoż postymp pobiyranio ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Pokoż ôkno we trybie cołkigo ekranu ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Ôdewrzij nowe ôkno ({ $shortcut })
@@ -736,10 +738,13 @@ dynamic-shortcut-tooltip-new-tab = Ôdewrzij nowo karta ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Ôdewrzij nowo karta ({ $shortcut })
     Prziciś i trzimej, coby ôdewrzić nowo kōntynerowo karta
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Wrōć bazowo srogość ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Kasuj zmiany srogości strōny ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zwiynksz strōna ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Zmyńsz strōna ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Przełōncz na widok do czytanio ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
