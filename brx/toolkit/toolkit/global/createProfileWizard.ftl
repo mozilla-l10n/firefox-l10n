@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = डिफल्ट फल्डार बाहाय
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = प्रफाइल फल्डार बासिख
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] बे गोदान प्रफाइल सोरजिनो मावखांबायाव क्लिक खालाम।
+       *[other] बे गोदान प्रफाइल सोरजिनो जोबनायाव क्लिक खालाम।
+    }
+create-profile-name-empty = मोनसे लांदां प्रफाइल मुंखौ गनायथि होआ।
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" हांखोखौ प्रफाइल मुंआव गनायथि होनाय जाया। अननानै गुबुन मुंखौ बासिख।
+create-profile-name-exists = बे मुंनि मोनसे प्रफाइल सिगां निफ्रायनो दङ। अननानै गुबुन मोनसे मुं सायख।
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = प्रफाइल सोरजिनाया फेलें जाबाय
+create-profile-creation-failed-message = प्रफाइल सोरजिनो हायाखै। जानो हागौ सायखनाय फल्डारा लिरजाथाव नङा।
