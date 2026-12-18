@@ -35,3 +35,9 @@ primary-password-prompt-message = 請輸入您的主控密碼。
 password-manager-no-username-placeholder = 無使用者名稱
 password-manager-confirm-password-change = 確定變更密碼
 password-manager-select-username = 選擇要更新哪筆登入資訊:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username }（{ DATETIME($date, dateStyle: "medium") }）
