@@ -6,13 +6,13 @@
 ## These strings are used so that the window has a title in tools that
 ## enumerate/look for window titles. It is not normally visible anywhere.
 
-webrtc-indicator-title = { -brand-short-name } - Бөлісу индикаторы
+webrtc-indicator-title = { -brand-short-name } — Бөлісу индикаторы
 
 ## Used as list items in sharing menu
 
 webrtc-item-camera = камера
 webrtc-item-microphone = микрофон
-webrtc-item-audio-capture = бет аудиосы
+webrtc-item-audio-capture = бет дыбысы
 webrtc-item-application = қолданба
 webrtc-item-screen = экран
 webrtc-item-window = терезе
@@ -21,18 +21,18 @@ webrtc-item-browser = бет
 ##
 
 # This is used for the website origin for the sharing menu if no readable origin could be deduced from the URL.
-webrtc-sharing-menuitem-unknown-host = Белгісіз шыққан жері
+webrtc-sharing-menuitem-unknown-host = Сайт белгісіз
 # Variables:
 #   $origin (String): The website origin (e.g. www.mozilla.org)
 #   $itemList (String): A formatted list of items (e.g. "camera, microphone and tab audio")
 webrtc-sharing-menuitem =
     .label = { $origin } ({ $itemList })
 webrtc-sharing-menu =
-    .label = Бөлісетін құрылғылары бар беттер
-    .accesskey = Б
-webrtc-sharing-window = Сіз басқа қолданба терезесімен бөлісудесіз.
-webrtc-sharing-browser-window = Сіз { -brand-short-name } бөлісудесіз.
-webrtc-sharing-screen = Сіз бүкіл экранмен бөлісудесіз.
+    .label = Құрылғыларды бөлісіп жатқан беттер
+    .accesskey = б
+webrtc-sharing-window = Басқа қолданбаның терезесін көрсетіп жатырсыз.
+webrtc-sharing-browser-window = { -brand-short-name } браузерінің терезесін көрсетіп жатырсыз.
+webrtc-sharing-screen = Бүкіл экранды көрсетіп жатырсыз.
 webrtc-stop-sharing-button = Бөлісуді тоқтату
 webrtc-microphone-unmuted =
     .title = Микрофонды сөндіру
@@ -43,18 +43,18 @@ webrtc-camera-unmuted =
 webrtc-camera-muted =
     .title = Камераны іске қосу
 webrtc-minimize =
-    .title = Индикаторды қайыру
+    .title = Индикаторды жиып қою
 
 ## These strings will display as a tooltip on supported systems where we show
 ## device sharing state in the OS notification area. We do not use these strings
 ## on macOS, as global menu bar items do not have native tooltips.
 
 webrtc-camera-system-menu =
-    .label = Сіз камерамен бөлісудесіз. Бөлісуді басқару үшін шертіңіз.
+    .label = Камера көрінісін көрсетіп жатырсыз. Бөлісуді басқару үшін шертіңіз.
 webrtc-microphone-system-menu =
-    .label = Сіз микрофонмен бөлісудесіз. Бөлісуді басқару үшін шертіңіз.
+    .label = Микрофон дыбысын таратып жатырсыз. Бөлісуді басқару үшін шертіңіз.
 webrtc-screen-system-menu =
-    .label = Сіз терезе немесе экранмен бөлісудесіз. Бөлісуді басқару үшін шертіңіз.
+    .label = Терезені немесе экранды көрсетіп жатырсыз. Бөлісуді басқару үшін шертіңіз.
 
 ## These strings are only used on Mac for menus attached to icons
 ## near the clock on the mac menubar.
@@ -65,113 +65,113 @@ webrtc-screen-system-menu =
 webrtc-indicator-menuitem-control-sharing =
     .label = Бөлісуді басқару
 webrtc-indicator-menuitem-control-sharing-on =
-    .label = "{ $streamTitle }" бетімен бөлісуді басқару
+    .label = «{ $streamTitle }» бетіндегі бөлісуді басқару
 webrtc-indicator-menuitem-sharing-camera-with =
-    .label = Камерамен "{ $streamTitle }" бетімен бөлісудесіз
+    .label = «{ $streamTitle }» беті камераны қолданып жатыр
 webrtc-indicator-menuitem-sharing-camera-with-n-tabs =
     .label =
         { $tabCount ->
-            [one] Камерамен { $tabCount } бетпен бөлісу
-           *[other] Камерамен { $tabCount } бетпен бөлісу
+            [one] { $tabCount } бет камераны қолданып жатыр
+           *[other] { $tabCount } бет камераны қолданып жатыр
         }
 webrtc-indicator-menuitem-sharing-microphone-with =
-    .label = Микрофонмен "{ $streamTitle }" бетімен бөлісудесіз
+    .label = «{ $streamTitle }» беті микрофонды қолданып жатыр
 webrtc-indicator-menuitem-sharing-microphone-with-n-tabs =
     .label =
         { $tabCount ->
-            [one] Микрофонмен { $tabCount } бетпен бөлісу
-           *[other] Микрофонмен { $tabCount } бетпен бөлісу
+            [one] { $tabCount } бет микрофонды қолданып жатыр
+           *[other] { $tabCount } бет микрофонды қолданып жатыр
         }
 webrtc-indicator-menuitem-sharing-application-with =
-    .label = "{ $streamTitle }" үшін қолданбамен бөлісу
+    .label = Қолданба «{ $streamTitle }» бетіне көрсетіліп жатыр
 webrtc-indicator-menuitem-sharing-application-with-n-tabs =
     .label =
         { $tabCount ->
-            [one] Қолданбамен { $tabCount } бетпен бөлісу
-           *[other] Қолданбамен { $tabCount } бетпен бөлісу
+            [one] Қолданба көрінісі { $tabCount } бетке көрсетіліп жатыр
+           *[other] Қолданба көрінісі { $tabCount } бетке көрсетіліп жатыр
         }
 webrtc-indicator-menuitem-sharing-screen-with =
-    .label = Экранмен "{ $streamTitle }" бетімен бөлісудесіз
+    .label = Экран «{ $streamTitle }» бетіне көрсетіліп жатыр
 webrtc-indicator-menuitem-sharing-screen-with-n-tabs =
     .label =
         { $tabCount ->
-            [one] Экранмен { $tabCount } бетпен бөлісу
-           *[other] Экранмен { $tabCount } бетпен бөлісу
+            [one] Экран { $tabCount } бетке көрсетіліп жатыр
+           *[other] Экран { $tabCount } бетке көрсетіліп жатыр
         }
 webrtc-indicator-menuitem-sharing-window-with =
-    .label = Тереземен "{ $streamTitle }" бетімен бөлісудесіз
+    .label = Терезе «{ $streamTitle }» бетіне көрсетіліп жатыр
 webrtc-indicator-menuitem-sharing-window-with-n-tabs =
     .label =
         { $tabCount ->
-            [one] Тереземен { $tabCount } бетпен бөлісу
-           *[other] Тереземен { $tabCount } бетпен бөлісу
+            [one] Терезе көрінісі { $tabCount } бетке көрсетіліп жатыр
+           *[other] Терезе көрінісі { $tabCount } бетке көрсетіліп жатыр
         }
 webrtc-indicator-menuitem-sharing-browser-with =
-    .label = "{ $streamTitle }" үшін бетпен бөлісудесіз
+    .label = Бет мазмұны «{ $streamTitle }» бетіне көрсетіліп жатыр
 # This message is shown when the contents of a tab is shared during a WebRTC
 # session, which currently is only possible with Loop/Hello.
 webrtc-indicator-menuitem-sharing-browser-with-n-tabs =
     .label =
         { $tabCount ->
-            [one] Бетпен { $tabCount } бетпен бөлісу
-           *[other] Бетпен { $tabCount } бетпен бөлісу
+            [one] Бет мазмұны { $tabCount } бетке көрсетіліп жатыр
+           *[other] Бет мазмұны { $tabCount } бетке көрсетіліп жатыр
         }
 
 ## Variables:
 ##   $origin (String): the website origin (e.g. www.mozilla.org).
 
-webrtc-allow-share-audio-capture = { $origin } үшін бұл беттің аудиосын тыңдауды рұқсат ету керек пе?
-webrtc-allow-share-camera = { $origin } үшін камераңызды қолдану рұқсат ету керек пе?
-webrtc-allow-share-microphone = { $origin } үшін микрофоныңызды қолдану рұқсат ету керек пе?
-webrtc-allow-share-screen = { $origin } үшін экраныңызды қолдану рұқсат ету керек пе?
+webrtc-allow-share-audio-capture = { $origin } сайтына осы беттің дыбысын тыңдауға рұқсат беру керек пе?
+webrtc-allow-share-camera = { $origin } сайтына камераңызды қолдануға рұқсат беру керек пе?
+webrtc-allow-share-microphone = { $origin } сайтына микрофоныңызды қолдануға рұқсат беру керек пе?
+webrtc-allow-share-screen = { $origin } сайтына экраныңызды көруге рұқсат беру керек пе?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker = { $origin } үшін басқа динамиктерді қолдану рұқсат ету керек пе?
-webrtc-allow-share-camera-and-microphone = { $origin } үшін камера және микрофоныңызды қолдануды рұқсат ету керек пе?
-webrtc-allow-share-camera-and-audio-capture = { $origin } үшін камераңызды қолдануды және бұл беттің аудиосын тыңдауға рұқсат ету керек пе?
-webrtc-allow-share-screen-and-microphone = { $origin } үшін микрофонды қолданып, экраныңызды көруді рұқсат ету керек пе?
-webrtc-allow-share-screen-and-audio-capture = { $origin } үшін бұл беттің аудиосын тыңдау және экраныңызды көруге рұқсат ету керек пе?
+webrtc-allow-share-speaker = { $origin } сайтына басқа дыбыс шығару құрылғысын қолдануға рұқсат беру керек пе?
+webrtc-allow-share-camera-and-microphone = { $origin } сайтына камераңыз бен микрофоныңызды қолдануға рұқсат беру керек пе?
+webrtc-allow-share-camera-and-audio-capture = { $origin } сайтына камераңызды қолдануға және осы беттің дыбысын тыңдауға рұқсат беру керек пе?
+webrtc-allow-share-screen-and-microphone = { $origin } сайтына микрофоныңызды қолдануға және экраныңызды көруге рұқсат беру керек пе?
+webrtc-allow-share-screen-and-audio-capture = { $origin } сайтына осы беттің дыбысын тыңдауға және экраныңызды көруге рұқсат беру керек пе?
 
 ## Special phrasing for sharing devices when the origin is a file url.
 
-webrtc-allow-share-audio-capture-with-file = Бұл жергілікті файл үшін бұл беттің аудиосын тыңдауды рұқсат ету керек пе?
-webrtc-allow-share-camera-with-file = Бұл жергілікті файл үшін камераңызды қолдану рұқсат ету керек пе?
-webrtc-allow-share-microphone-with-file = Бұл жергілікті файл үшін микрофоныңызды қолдану рұқсат ету керек пе?
-webrtc-allow-share-screen-with-file = Бұл жергілікті файл үшін экраныңызды көруге рұқсат ету керек пе?
+webrtc-allow-share-audio-capture-with-file = Бұл жергілікті файлға осы беттің дыбысын тыңдауға рұқсат беру керек пе?
+webrtc-allow-share-camera-with-file = Бұл жергілікті файлға камераңызды қолдануға рұқсат беру керек пе?
+webrtc-allow-share-microphone-with-file = Бұл жергілікті файлға микрофоныңызды қолдануға рұқсат беру керек пе?
+webrtc-allow-share-screen-with-file = Бұл жергілікті файлға экраныңызды көруге рұқсат беру керек пе?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker-with-file = Бұл жергілікті файл үшін басқа динамиктерді пайдалануға рұқсат ету керек пе?
-webrtc-allow-share-camera-and-microphone-with-file = Бұл жергілікті файл үшін камера және микрофоныңызды қолдануды рұқсат ету керек пе?
-webrtc-allow-share-camera-and-audio-capture-with-file = Бұл жергілікті файл үшін камераңызды қолдануды және бұл беттің аудиосын тыңдауға рұқсат ету керек пе?
-webrtc-allow-share-screen-and-microphone-with-file = Бұл жергілікті файл үшін микрофонды қолданып, экраныңызды көруді рұқсат ету керек пе?
-webrtc-allow-share-screen-and-audio-capture-with-file = Бұл жергілікті файл үшін бұл беттің аудиосын тыңдау және экраныңызды көруге рұқсат ету керек пе?
+webrtc-allow-share-speaker-with-file = Бұл жергілікті файлға басқа дыбыс шығару құрылғысын қолдануға рұқсат беру керек пе?
+webrtc-allow-share-camera-and-microphone-with-file = Бұл жергілікті файлға камераңыз бен микрофоныңызды қолдануға рұқсат беру керек пе?
+webrtc-allow-share-camera-and-audio-capture-with-file = Бұл жергілікті файлға камераңызды қолдануға және осы беттің дыбысын тыңдауға рұқсат беру керек пе?
+webrtc-allow-share-screen-and-microphone-with-file = Бұл жергілікті файлға микрофоныңызды қолдануға және экраныңызды көруге рұқсат беру керек пе?
+webrtc-allow-share-screen-and-audio-capture-with-file = Бұл жергілікті файлға осы беттің дыбысын тыңдауға және экраныңызды көруге рұқсат беру керек пе?
 
 ## Variables:
 ##   $origin (String): the first party origin.
 ##   $thirdParty (String): the third party origin.
 
-webrtc-allow-share-audio-capture-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін бұл беттін аудиосын тыңдау рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-camera-unsafe-delegation = { $origin } { $thirdParty } үшін камераңызға қатынау рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-microphone-unsafe-delegation = { $origin } { $thirdParty } үшін микрофоныңызға қатынау рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-screen-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін экраныңызды көру рұқсатын беруді рұқсат ету керек пе?
+webrtc-allow-share-audio-capture-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына осы беттің дыбысын тыңдауға рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-camera-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына камераңызды қолдануға рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-microphone-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына микрофоныңызды қолдануға рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-screen-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына экраныңызды көруге рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
 # "Speakers" is used in a general sense that might include headphones or
 # another audio output connection.
-webrtc-allow-share-speaker-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін басқа динамиктерге қатынау рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-camera-and-microphone-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін камера және микрофоныңызға қатынау рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-camera-and-audio-capture-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін камераңызға қатынау және бұл беттің аудиосын тыңдау рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-screen-and-microphone-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін микрофоныңызға қатынау және экраныңызды көру рұқсатын беруді рұқсат ету керек пе?
-webrtc-allow-share-screen-and-audio-capture-unsafe-delegation = { $origin } өніміне { $thirdParty } үшін бұл беттің аудиосын тыңдау және экраныңызды көру рұқсатын беруді рұқсат ету керек пе?
+webrtc-allow-share-speaker-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына басқа дыбыс шығару құрылғысын қолдануға рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-camera-and-microphone-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына камераңыз бен микрофоныңызды қолдануға рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-camera-and-audio-capture-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына камераңызды қолдануға және осы беттің дыбысын тыңдауға рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-screen-and-microphone-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына микрофоныңызды қолдануға және экраныңызды көруге рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
+webrtc-allow-share-screen-and-audio-capture-unsafe-delegation = { $origin } сайты { $thirdParty } сайтына осы беттің дыбысын тыңдауға және экраныңызды көруге рұқсат бергісі келеді. Бұған рұқсат беру керек пе?
 
 ##
 
-webrtc-share-screen-warning = Тек өзіңіз сенетін сайттармен экраныңызбен бөлісіңіз. Бөлісу зиянкес сайттарға сіздің атыңыздан интернетті шолып, жеке деректеріңізді ұрлау мүмкіндігін береді.
-webrtc-share-browser-warning = Тек өзіңіз сенетін сайттармен { -brand-short-name } бөлісіңіз. Бөлісу зиянкес сайттарға сіздің атыңыздан интернетті шолып, жеке деректеріңізді ұрлау мүмкіндігін береді.
+webrtc-share-screen-warning = Экраныңызды тек сенетін сайттарға көрсетіңіз. Алдамшы сайттар экранды бөлісуді пайдаланып, сіздің атыңыздан вебті шолуы және жеке деректеріңізді ұрлауы мүмкін.
+webrtc-share-browser-warning = { -brand-short-name } браузерінің терезесін тек сенетін сайттарға көрсетіңіз. Алдамшы сайттар терезені бөлісуді пайдаланып, сіздің атыңыздан вебті шолуы және жеке деректеріңізді ұрлауы мүмкін.
 webrtc-pick-window-or-screen = Терезе немесе экранды таңдаңыз
-webrtc-share-entire-screen = Толық экран
+webrtc-share-entire-screen = Бүкіл экран
 webrtc-share-pipe-wire-portal = Операциялық жүйе баптауларын қолдану
 # Variables:
 #   $monitorIndex (String): screen number (digits 1, 2, etc).
-webrtc-share-monitor = Экран { $monitorIndex }
+webrtc-share-monitor = { $monitorIndex }-экран
 # Variables:
 #   $windowCount (Number): the number of windows currently displayed by the application.
 #   $appName (String): the name of the application.
@@ -202,7 +202,7 @@ webrtc-remember-allow-checkbox = Осы таңдауымды есте сақта
 webrtc-remember-allow-checkbox-camera = Барлық камералар үшін есте сақтау
 webrtc-remember-allow-checkbox-microphone = Барлық микрофондар үшін есте сақтау
 webrtc-remember-allow-checkbox-camera-and-microphone = Барлық камералар мен микрофондар үшін есте сақтау
-webrtc-mute-notifications-checkbox = Бөлісу кезінде веб-сайт хабарламаларының дыбысын сөндіру
-webrtc-reason-for-no-permanent-allow-screen = { -brand-short-name } сізің экраныңызға тұрақты қатынауды рұқсат ете алмайды.
-webrtc-reason-for-no-permanent-allow-audio = { -brand-short-name } бет аудиосына тұрақты қатынауды қай бетпен бөлісуді сұрамай рұқсат ете алмайды.
-webrtc-reason-for-no-permanent-allow-insecure = Бұл сайтқа сіздің байланысыңыз қауіпсіз емес. Сізді қорғау мақсатында, { -brand-short-name } тек бұл сессия ішінде қатынауды рұқсат етеді.
+webrtc-mute-notifications-checkbox = Бөлісу кезінде веб-сайт хабарландыруларының дыбысын сөндіру
+webrtc-reason-for-no-permanent-allow-screen = { -brand-short-name } браузері экраныңызды көруге тұрақты рұқсат бере алмайды.
+webrtc-reason-for-no-permanent-allow-audio = { -brand-short-name } браузері қай беттің дыбысын бөлісетініңізді сұрамай, бет дыбысына тұрақты рұқсат бере алмайды.
+webrtc-reason-for-no-permanent-allow-insecure = Бұл сайтпен қосылым қауіпсіз емес. Сізді қорғау үшін { -brand-short-name } браузері тек осы сессияда қол жеткізуге рұқсат береді.

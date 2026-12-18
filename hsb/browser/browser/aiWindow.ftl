@@ -687,9 +687,11 @@ smartwindow-tasks-form-required-note = * Trěbny
 
 smartwindow-tasks-page-title = Nadawki
 smartwindow-tasks-page-create-button = Nadawk wutworić
+smartwindow-tasks-page-description = { -smart-window-brand-name } móže płaćizny a wobsah na wubranych stronach wobgkedźbować. Dóstanjeće zdźělenku, hdyž wotpowědnik namaka.
 smartwindow-tasks-page-unavailable-title = Nadawki { -smart-window-brand-name } we wašim regionje k dispoziciji njejsu
 smartwindow-tasks-page-unavailable-message = Dalše informacije <a data-l10n-name="smart-window-link">wo { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = Nadawki { -smart-window-brand-name } so we wodźenskich elementach KI blokuja
+smartwindow-tasks-page-empty-description = Wutworće nadawk, aby płaćiznam abo wobsahej na wubranych stronach slědować. Dóstanjeće zdźělenku, hdyž { -smart-window-brand-name } wotpowědnik namaka.
 smartwindow-tasks-page-empty-title = Wobchowajće we wóčku, štož je wažne
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiwny
@@ -739,6 +741,9 @@ smartwindow-tasks-form-error-max-urls =
         [few] Móžeće hač do { $maxUrls } stronow wobkedźbować. Zhašejće jednu, zo byšće druhu přidał.
        *[other] Móžeće hač do { $maxUrls } stronow wobkedźbować. Zhašejće jednu, zo byšće druhu přidał.
     }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Sće limit aktiwnych nadawkow docpěł. Zastajće abo zhašejće jedyn, zo byšće druhi přidał abo pokročował.
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Njeda so namjet pisać. Spytajće hišće raz.
 
@@ -752,6 +757,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Wuslědk
+smartwindow-tasks-details-history-description = Wuslědki pokazuja, štož { -smart-window-brand-name } je namakało za kóždu kontrolu. Wočińće stronu, zo byšće wobkrućił.
 smartwindow-tasks-details-pages = Strony, kotrež so maja wobkedźbować
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Mje informować, hdyž
@@ -777,6 +783,18 @@ smartwindow-tasks-status-paused = Zastajeny
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Maće { $count } aktiwny wobkedźbowanski nadawk, kotryž je aktualny limit. Zo byšće nowy nadawk wutworił, dźiće k <a data-l10n-name="tasks">about:smartwindowtasks</a> a zhašejće jedyn, kotryž hižo njetrjebaće.
+        [two] Maće { $count } aktiwnej wobkedźbowanskej nadawkaj, kotrejž stej aktualny limit. Zo byšće nowy nadawk wutworił, dźiće k <a data-l10n-name="tasks">about:smartwindowtasks</a> a zhašejće jedyn, kotryž hižo njetrjebaće.
+        [few] Maće { $count } aktiwne wobkedźbowanske nadawki, kotrež su aktualny limit. Zo byšće nowy nadawk wutworił, dźiće k <a data-l10n-name="tasks">about:smartwindowtasks</a> a zhašejće jedyn, kotryž hižo njetrjebaće.
+       *[other] Maće { $count } aktiwnych wobkedźbowanskich nadawkow, kotrež su aktualny limit. Zo byšće nowy nadawk wutworił, dźiće k <a data-l10n-name="tasks">about:smartwindowtasks</a> a zhašejće jedyn, kotryž hižo njetrjebaće.
+    }
+smartwindow-tasks-chat-setup = Wutwormy nadawk, zo bychmy tutu stronu wobkedźbowali. Ćim podrobnišo wopisujeće, štož pytaće, čim lěpše.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Stronu wobkedźbować

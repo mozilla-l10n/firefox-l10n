@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Nekatere lastnosti animacije
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - Animacija CSS
-animation-inspector-css-transition-name = { $name } - Prehod CSS
-animation-inspector-script-animation-name = { $name } - skriptna animacija
+animation-inspector-css-animation-name = { $name } – Animacija CSS
+animation-inspector-css-transition-name = { $name } – Prehod CSS
+animation-inspector-script-animation-name = { $name } – skriptna animacija
 animation-inspector-script-animation-unnamed = Skriptna animacija
 
 ##

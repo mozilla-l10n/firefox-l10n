@@ -17,22 +17,22 @@
 
 mui-text-welcome-info-title = { $BrandFullNameDA } орнату шеберіне қош келдіңіз
 mui-text-welcome-info-text =
-    Бұл шебер сізге { $BrandFullNameDA } орнатуға көмектеседі.
+    Бұл шебер { $BrandFullNameDA } браузерін орнатуға көмектеседі.
     
-    Орнатуды бастау алдында барлық қосылып тұрған бағдарламаларды сөндіру ұсынылады. Бұл компьютеріңізді өшірмей-ақ орнатуды өткізуге мүмкіндік береді.
+    Орнатуды бастамас бұрын басқа қолданбалардың бәрін жабу ұсынылады. Осылайша компьютерді қайта іске қоспай, қажетті жүйелік файлдарды жаңартуға болады.
     
     { $ClickInstructions }
-mui-text-components-title = Құрамасын таңдаңыз
-mui-text-components-subtitle = Орнатқыңыз келетін { $BrandFullNameDA } құрамасын таңдаңыз.
+mui-text-components-title = Құрамдастарды таңдаңыз
+mui-text-components-subtitle = { $BrandFullNameDA } браузерінің орнатқыңыз келетін мүмкіндіктерін таңдаңыз.
 mui-innertext-components-description-title = Сипаттамасы
-mui-innertext-components-description-info = Құрама тұралы ақпарат алу үшін, оған тышқанды апарыңыз.
-mui-text-directory-title = Орнатылатын жерді көрсетіңіз
+mui-innertext-components-description-info = Құрамдастың сипаттамасын көру үшін оған тышқан меңзерін апарыңыз.
+mui-text-directory-title = Орнату орнын таңдаңыз
 mui-text-directory-subtitle = { $BrandFullNameDA } орнатқыңыз келетін буманы таңдаңыз.
 mui-text-installing-title = Орнату
 mui-text-installing-subtitle = { $BrandFullNameDA } орнатылғанша күте тұрыңыз.
 mui-text-finish-title = Орнату аяқталды
 mui-text-finish-subtitle = Орнату сәтті аяқталды.
-mui-text-abort-title = Орнату үрдісі үзілді
+mui-text-abort-title = Орнату тоқтатылды
 mui-text-abort-subtitle = Орнату сәтсіз аяқталды.
 mui-buttontext-finish = Дайын
     .accesskey = Д
@@ -40,33 +40,33 @@ mui-text-finish-info-title = { $BrandFullNameDA } орнату шеберіні�
 mui-text-finish-info-text =
     { $BrandFullNameDA } компьютеріңізге орнатылды.
     
-    Шеберді жабу үшін Дайын батырмасын басыңыз.
-mui-text-finish-info-reboot = { $BrandFullNameDA } орнатуды аяқтау үшін компьютеріңізді қайта қосу керек. Қазір жасаймыз ба?
+    Шеберді жабу үшін «Дайын» батырмасын басыңыз.
+mui-text-finish-info-reboot = { $BrandFullNameDA } орнатуды аяқтау үшін компьютеріңізді қайта қосу керек. Компьютерді қазір қайта қосқыңыз келе ме?
 mui-text-finish-rebootnow = Қазір қайта қосу
 mui-text-finish-rebootlater = Кейін қайта қосамын
-mui-text-startmenu-title = Бастау мәзірінен бума таңдау
-mui-text-startmenu-subtitle = Бастау мәзіріндегі { $BrandFullNameDA } жарлықтары орналасатын буманы таңдаңыз.
-mui-innertext-startmenu-top = Бастау мәзірінде бағдарламаның жарлықтарын орналасқыңыз келетін буманы тандаңыз. Сіз жаңа буманы жасау үшін оның атын енгізе аласыз.
-mui-text-abortwarning = { $BrandFullName } орнату бағдарламасынан шығуды шынымен қалайсыз ба?
+mui-text-startmenu-title = «Бастау» мәзіріндегі буманы таңдаңыз
+mui-text-startmenu-subtitle = «Бастау» мәзіріндегі { $BrandFullNameDA } жарлықтары орналасатын буманы таңдаңыз.
+mui-innertext-startmenu-top = «Бастау» мәзірінде бағдарлама жарлықтарын орналастыратын буманы таңдаңыз. Жаңа бума жасау үшін оның атауын енгізе аласыз.
+mui-text-abortwarning = { $BrandFullName } орнату бағдарламасынан шығуды растайсыз ба?
 mui-untext-welcome-info-title = { $BrandFullNameDA } өшіру шеберіне қош келдіңіз
 mui-untext-welcome-info-text =
-    Бұл шебер сізге { $BrandFullNameDA } өшіруге көмектеседі.
+    Бұл шебер { $BrandFullNameDA } өшіруге көмектеседі.
     
-    Орнатуды бастау алдында { $BrandFullNameDA } қосылмағанына көз жеткізіңіз.
+    Өшіруді бастамас бұрын { $BrandFullNameDA } іске қосылмағанына көз жеткізіңіз.
     
     { $ClickInstructions }
 mui-untext-confirm-title = { $BrandFullNameDA } өшіру
-mui-untext-confirm-subtitle = { $BrandFullNameDA } сіздің компьютеріңізден өшіру.
+mui-untext-confirm-subtitle = { $BrandFullNameDA } компьютеріңізден өшіріңіз.
 mui-untext-uninstalling-title = Өшіру
 mui-untext-uninstalling-subtitle = { $BrandFullNameDA } өшірілгенше күте тұрыңыз.
 mui-untext-finish-title = Өшіру аяқталды
 mui-untext-finish-subtitle = Өшіру сәтті аяқталды.
-mui-untext-abort-title = Өшіру үрдісі үзілді
+mui-untext-abort-title = Өшіру тоқтатылды
 mui-untext-abort-subtitle = Өшіру сәтсіз аяқталды.
 mui-untext-finish-info-title = { $BrandFullNameDA } өшіру шеберінің жұмысын аяқтау
 mui-untext-finish-info-text =
-    { $BrandFullNameDA } сіздің компьютеріңізден өшірілді.
+    { $BrandFullNameDA } компьютеріңізден өшірілді.
     
-    Шеберден шығу үшін Дайын батырмасын басыңыз.
-mui-untext-finish-info-reboot = { $BrandFullNameDA } өшіруді аяқтау үшін компьютеріңізді қайта қосу керек. Қазір жасаймыз ба?
-mui-untext-abortwarning = { $BrandFullName } өшіруден шығуды шынымен қалайсыз ба?
+    Шеберді жабу үшін «Дайын» батырмасын басыңыз.
+mui-untext-finish-info-reboot = { $BrandFullNameDA } өшіруді аяқтау үшін компьютеріңізді қайта қосу керек. Компьютерді қазір қайта қосқыңыз келе ме?
+mui-untext-abortwarning = { $BrandFullName } өшіру шеберінен шығуды растайсыз ба?

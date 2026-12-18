@@ -56,11 +56,11 @@ memory-census-display-inverted-call-stack =
 # Dominators view.
 memory-toolbar-label-by = Označi po:
 memory-toolbar-label-by-tooltip =
-    .title = Spremni način označevanja objektov
+    .title = Spremeni način označevanja objektov
 memory-label-display-type =
     .title = Označi objekte po razširjeni kategoriji, v katero spadajo
 memory-label-display-call-stack =
-    .title = Označi objekte po skladu JavaScript, ki je bil zabeležen od dodelitvi
+    .title = Označi objekte po skladu JavaScript, ki je bil zabeležen ob dodelitvi
 memory-tree-map-display-type =
     .title = Označi objekte po razširjeni kategoriji, v katero spadajo
 memory-toolbar-filter =
@@ -75,7 +75,7 @@ memory-toolbar-viewing-individuals = ⁂ Pogled posameznikov v skupini
 ## Snapshot list
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
-memory-snapshot-title-loading = Obdelava ...
+memory-snapshot-title-loading = Obdelovanje ...
 memory-snapshot-save = Shrani
 memory-snapshot-delete-button =
     .title = Izbriši
@@ -92,7 +92,7 @@ memory-snapshot-file-filter = Posnetki kopice { -brand-product-name }a
 
 memory-snapshot-state-saving = Shranjevanje podatkov …
 memory-snapshot-state-saving-full = Shranjevanje podatkov …
-memory-snapshot-state-importing = Uvoz posnetka ...
+memory-snapshot-state-importing = Uvažanje posnetka …
 memory-snapshot-state-reading = Branje podatkov …
 memory-snapshot-state-reading-full = Branje podatkov …
 memory-snapshot-state-saving-census = Shranjevanje popisa …
@@ -112,8 +112,8 @@ memory-diffing-prompt-select-baseline = Izberite osnovni posnetek
 memory-diffing-prompt-select-comparison = Izberite posnetek za primerjavo z osnovnim
 memory-diffing-state-error = Napaka
 memory-diffing-state-error-full = Med primerjavo posnetkov se je pojavila napaka
-memory-diffing-state-taking-diff = Računanje razlike ...
-memory-diffing-state-taking-diff-full = Računanje razlike ...
+memory-diffing-state-taking-diff = Računanje razlike …
+memory-diffing-state-taking-diff-full = Računanje razlike …
 memory-diffing-state-selecting = Izberite dva posnetka za primerjavo
 memory-diffing-state-selecting-full = Izberite dva posnetka za primerjavo
 
@@ -131,7 +131,7 @@ memory-dominator-tree-state-error-full = Med obdelavo drevesa dominatorjev je pr
 ## Individual objects in a group
 
 memory-individuals-state-error = Napaka
-memory-individuals-state-error-full = Med pridobivanje posameznikov v skupini je prišlo do napake
+memory-individuals-state-error-full = Med pridobivanjem posameznikov v skupini je prišlo do napake
 memory-individuals-state-fetching = Pridobivanje …
 memory-individuals-state-fetching-full = Pridobivanje posameznikov v skupini …
 

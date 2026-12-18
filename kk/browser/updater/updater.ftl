@@ -18,8 +18,8 @@
 # Title of the window shown while an update is being installed.
 updater-window-title = { $BrandShortName } жаңарту
 # Text shown in the window while an update is being installed.
-updater-installing-message = { $BrandShortName } жаңартуларды орнатып жатыр. Біраз күте тұрыңыз…
+updater-installing-message = { $BrandShortName } жаңартуларды орнатып жатыр және сәлден соң іске қосылады…
 # Description of the Windows service, shown in the Windows Services management
 # console. The service is shared by all versions of Firefox installed on the
 # computer.
-updater-maintenance-service-description = Mozilla техникалық қызметі компьютеріңізде Mozilla Firefox қолданбасының ең соңғы нұсқасы істеп жатқанын қамтамасыз етеді. Firefox қолданбасының ең соңғы нұсқасын қолдану желідегі қауіпсіздігіңіз үшін міндетті, сол үшін Mozilla бұл қызметті іске қосулы түрінде ұстауды қатаң түрде ұсынады.
+updater-maintenance-service-description = Mozilla техникалық қызметі компьютеріңізде Mozilla Firefox браузерінің ең жаңа әрі ең қауіпсіз нұсқасы орнатылуын қамтамасыз етеді. Желідегі қауіпсіздігіңіз үшін Firefox браузерін уақтылы жаңартып отыру өте маңызды. Mozilla бұл қызметті қосулы қалдыруды қатаң ұсынады.

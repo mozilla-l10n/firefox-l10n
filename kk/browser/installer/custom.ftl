@@ -16,95 +16,95 @@
 ##   $MinSupportedVer (String) - The minimum supported version of Windows (e.g. Microsoft Windows 10).
 ##   $MinSupportedCPU (String) - The CPU feature required to run the application (e.g. SSE2).
 
-reg-app-desc = { $BrandShortName } веб-сайттармен жұмысыңызды жеңіл және қауіпсіз қылады. Таныс пайдаланушы интерфейсі, жақсартылған қауіпсіздік жүйесі, соның ішінде жеке ақпаратты ұрлаудан қорғаныс және құрамдағы іздеу жүйесі Интернеттен көбірек алуды мүмкін етеді.
-brief-app-desc = Интернетті жылдам және жеке шолу
+reg-app-desc = { $BrandShortName } браузері вебті оңай әрі қауіпсіз шолуға мүмкіндік береді. Таныс интерфейс, жеке деректерді желіде ұрлаудан қорғауды қамтитын қауіпсіздік мүмкіндіктері және кіріктірілген іздеу вебті тиімдірек пайдалануға көмектеседі.
+brief-app-desc = Жекелікті сақтап, Интернетті жылдам шолу
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-text-2" in browser.ftl
 private-browsing-shortcut-title = { $BrandShortName } жекелік шолу режимі
-context-options = { $BrandShortName } Баптаулары
+context-options = { $BrandShortName } баптаулары
     .accesskey = Б
-context-safe-mode = { $BrandShortName } Қауіпсіз режимі
+context-safe-mode = { $BrandShortName } қауіпсіз режимі
     .accesskey = Қ
-options-page-title = Орнатудың түрі
-options-page-subtitle = Орнатудың баптауларын таңдау
+options-page-title = Орнату түрі
+options-page-subtitle = Орнату баптауларын таңдау
 shortcuts-page-title = Жарлықтарды орнату
-shortcuts-page-subtitle = Бағдарламаның таңбашаларын орнату
-components-page-title = Қосымша құраманы орнату
-components-page-subtitle = Қосымша ұсынылатын құрама
-optional-components-desc = Техникалық қызмет сервисі сізге { $BrandShortName } үшін жаңартуларды фонда орнатуға мүмкін етеді.
-maintenance-service-checkbox-desc = Техникалық қызметті орнату
+shortcuts-page-subtitle = Бағдарлама таңбашаларын жасау
+components-page-title = Қосымша құрамдастарды орнату
+components-page-subtitle = Ұсынылатын қосымша құрамдастар
+optional-components-desc = Техникалық қызмет көрсету қызметі { $BrandShortName } браузерін фондық режимде хабарландырусыз жаңарта алады.
+maintenance-service-checkbox-desc = Техникалық қызмет көрсету қызметін орнату
     .accesskey = Т
-summary-page-title = Жиынды мәлімет
-summary-page-subtitle = { $BrandShortName } орнатуды бастауға дайын
-summary-installed-to = { $BrandShortName } келесі жерге орнатылады:
-summary-reboot-required-install = Орнатуды аяқтау үшін компьютеріңізді қайта қосу керек болуы мүмкін.
-summary-reboot-required-uninstall = Өшіруді аяқтау үшін компьютеріңізді қайта қосу керек болуы мүмкін.
-summary-install-click = Жалғастыру үшін Орнату батырмасын шертіңіз.
-summary-upgrade-click = Жалғастыру үшін Жаңарту батырмасын шертіңіз.
-launch-text = { $BrandShortName } қазір қосу
+summary-page-title = Қорытынды
+summary-page-subtitle = { $BrandShortName } браузерін орнатуды бастауға дайын
+summary-installed-to = { $BrandShortName } мына бумаға орнатылады:
+summary-reboot-required-install = Орнатуды аяқтау үшін компьютеріңізді қайта іске қосу керек болуы мүмкін.
+summary-reboot-required-uninstall = Браузерді өшіруді аяқтау үшін компьютеріңізді қайта іске қосу керек болуы мүмкін.
+summary-install-click = Жалғастыру үшін «Орнату» батырмасын басыңыз.
+summary-upgrade-click = Жалғастыру үшін «Жаңарту» батырмасын басыңыз.
+launch-text = { $BrandShortName } браузерін қазір іске қосу
     .accesskey = о
-create-icons-desc = { $BrandShortName } үшін жарлықтар орналастыру:
-icons-desktop = Менің Жұмыс Үстелімде
+create-icons-desc = { $BrandShortName } браузерінің жарлықтарын орналастыру:
+icons-desktop = Жұмыс үстелінде
     .accesskey = Ж
-icons-startmenu = Бастау мәзірінің ішінде
+icons-startmenu = «Бастау» мәзірінің «Бағдарламалар» бумасында
     .accesskey = Б
-icons-taskbar = Менің тапсырмалар панелінде
+icons-taskbar = Тапсырмалар панелінде
     .accesskey = т
 warn-manually-close-app-install =
-    Орнатуды жалғастыру үшін { $BrandShortName } бағдарламасын жабу керек.
+    Орнатуды жалғастыру үшін { $BrandShortName } браузерін жабу керек.
     
-    { $BrandShortName } жабыңыз.
+    { $BrandShortName } браузерін жабыңыз.
 warn-manually-close-app-uninstall =
-    Өшіруді жалғастыру үшін { $BrandShortName } жабылу керек.
+    Өшіруді жалғастыру үшін { $BrandShortName } браузерін жабу керек.
     
-    Жалғастыру үшін { $BrandShortName } жабыңыз.
+    Жалғастыру үшін { $BrandShortName } браузерін жабыңыз.
 warn-manually-close-app-refresh =
-    Жаңғыртуды жалғастыру үшін { $BrandShortName } жабылу керек.
+    Жаңғыртуды жалғастыру үшін { $BrandShortName } браузерін жабу керек.
     
-    Жалғастыру үшін { $BrandShortName } жабыңыз.
+    Жалғастыру үшін { $BrandShortName } браузерін жабыңыз.
 warn-write-access =
-    Сіздің орнату бумасына жазуға құқығыңыз жоқ.
+    Орнату бумасына жазуға рұқсатыңыз жоқ.
     
     Басқа буманы таңдау үшін ОК батырмасын басыңыз.
 warn-disk-space =
-    Таңдалған орынға орнату үшін дисктегі бос орын жеткіліксіз.
+    Таңдалған орынға орнату үшін дискідегі бос орын жеткіліксіз.
     
-    Басқа орналасу таңдау үшін ОК батырмасын басыңыз.
-warn-min-supported-osver-msg = Кешіріңіз, { $BrandShortName } орнату мүмкін емес. { $BrandShortName } бұл нұсқасы { $MinSupportedVer } немесе жаңалау нұсқасын талап етеді. Қосымша ақпаратты алу үшін ОК батырмасын басыңыз.
-warn-min-supported-cpu-msg = Кешіріңіз, { $BrandShortName } орнату мүмкін емес. { $BrandShortName } бұл нұсқасы { $MinSupportedCPU } қолдауы бар процессорды талап етеді. Қосымша ақпаратты алу үшін ОК батырмасын басыңыз.
-warn-min-supported-osver-cpu-msg = Кешіріңіз, { $BrandShortName } орнату мүмкін емес. { $BrandShortName } бұл нұсқасы { $MinSupportedVer } немесе жаңалау нұсқасын және { $MinSupportedCPU } қолдауы бар процессорды талап етеді. Қосымша ақпаратты алу үшін ОК батырмасын басыңыз.
-warn-restart-required-uninstall = Алдыңғы { $BrandShortName } өшіруін аяқтау үшін компьютерді қайта қосу керек. Қайта қосуды қазір орындауды қалайсыз ба?
-warn-restart-required-upgrade = Алдыңғы { $BrandShortName } жаңартылуын аяқтау үшін компьютерді қайта қосу керек. Қайта қосуды қазір орындауды қалайсыз ба?
-error-create-directory-prefix = Буманы жасау қатесі:
+    Басқа бума таңдау үшін ОК батырмасын басыңыз.
+warn-min-supported-osver-msg = { $BrandShortName } браузерін орнату мүмкін емес. { $BrandShortName } браузерінің бұл нұсқасына { $MinSupportedVer } немесе одан жаңа нұсқа қажет. Қосымша ақпарат алу үшін ОК батырмасын басыңыз.
+warn-min-supported-cpu-msg = { $BrandShortName } браузерін орнату мүмкін емес. { $BrandShortName } браузерінің бұл нұсқасына { $MinSupportedCPU } қолдауы бар процессор қажет. Қосымша ақпарат алу үшін ОК батырмасын басыңыз.
+warn-min-supported-osver-cpu-msg = { $BrandShortName } браузерін орнату мүмкін емес. { $BrandShortName } браузерінің бұл нұсқасына { $MinSupportedVer } немесе одан жаңа нұсқа және { $MinSupportedCPU } қолдауы бар процессор қажет. Қосымша ақпарат алу үшін ОК батырмасын басыңыз.
+warn-restart-required-uninstall = { $BrandShortName } браузерін өшіруді аяқтау үшін компьютерді қайта іске қосу керек. Компьютерді қазір қайта іске қосқыңыз келе ме?
+warn-restart-required-upgrade = { $BrandShortName } браузерінің алдыңғы жаңартуын аяқтау үшін компьютерді қайта іске қосу керек. Компьютерді қазір қайта іске қосқыңыз келе ме?
+error-create-directory-prefix = Бума жасау кезінде қате орын алды:
 error-create-directory-suffix =
-    Орнатуды тоқтату үшін Бас тарту, ал
-    қайталау үшін Қайталау батырмасын басыңыз.
-un-confirm-page-title = { $BrandFullName } өшіру
-un-confirm-uninstalled-from = { $BrandShortName } келесі орналасудан жойылады:
-un-refresh-page-title = Оның орнына { $BrandShortName } жаңғырту керек пе?
+    Орнатуды тоқтату үшін «Бас тарту», ал
+    қайталап көру үшін «Қайталау» батырмасын басыңыз.
+un-confirm-page-title = { $BrandFullName } браузерін өшіру
+un-confirm-uninstalled-from = { $BrandShortName } браузері мына бумадан өшіріледі:
+un-refresh-page-title = Оның орнына { $BrandShortName } браузерін жаңғырту керек пе?
 un-refresh-page-explanation =
-    Егер сізде { $BrandShortName } мәселесі бар болса, оны жаңғырту көмектесуі мүмкін.
+    { $BrandShortName } браузері дұрыс жұмыс істемесе, оны жаңғыртып көріңіз.
     
-    Бұл үнсіз келісім баптауларын қалпына келтіріп, қосымшаларды өшіреді. Оптималды өнімділік үшін жаңадан бастаңыз.
+    Жаңғырту бастапқы баптауларды қалпына келтіреді және қосымшаларды алып тастайды. Бұл браузердің жұмысын жақсартуы мүмкін.
 un-refresh-learn-more = Көбірек білу
     .accesskey = л
-un-refresh-button = { $BrandShortName } жаңғырту
+un-refresh-button = { $BrandShortName } браузерін жаңғырту
     .accesskey = ы
-banner-check-existing = Бұрыннан бар орнатуды тексеру…
-status-install-app = { $BrandShortName } орнату…
-status-uninstall-main = { $BrandShortName } өнімін өшіру…
-status-cleanup = Тазарту…
-un-survey-checkbox-label = { $BrandShortName } неге өшіргеніңіз туралы Mozilla-ға айтыңыз
+banner-check-existing = Бұрын орнатылған нұсқа тексерілуде…
+status-install-app = { $BrandShortName } браузері орнатылуда…
+status-uninstall-main = { $BrandShortName } браузері өшіріліп жатыр…
+status-cleanup = Тазартылуда…
+un-survey-checkbox-label = { $BrandShortName } браузерін неге өшіргеніңізді Mozilla ұйымына хабарлау
 # This string should fit in one line (approximately 65 characters).
-options-summary = Қалаған орнату түрін таңдап, Келесі батырмасын басыңыз.
+options-summary = Орнату түрін таңдап, «Келесі» батырмасын басыңыз.
 # This string should fit in one line (approximately 65 characters).
-option-standard-desc = { $BrandShortName } қалыпты түрде орнатылады.
+option-standard-desc = { $BrandShortName } ең жиі қолданылатын баптаулармен орнатылады.
 option-standard-radio = Қалыпты
     .accesskey = а
 # This string should fit in two lines (approximately 65 characters per line).
-option-custom-desc = Қалаған баптауларды ғана орнату. Білетін пайдаланушыларға ұсынылады.
-option-custom-radio = Қалауымша
-    .accesskey = л
+option-custom-desc = Орнатылатын құрамдастарды өзіңіз таңдаңыз. Тәжірибелі пайдаланушыларға ұсынылады.
+option-custom-radio = Таңдауыңызша
+    .accesskey = т
 # This text replaces the Install button text on the summary page.
 upgrade-button = Жаңарту
     .accesskey = а

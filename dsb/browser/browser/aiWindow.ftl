@@ -743,7 +743,7 @@ smartwindow-tasks-form-error-max-urls =
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.
-smartwindow-tasks-error-active-limit = Sćo dojśpił limit aktiwnych nadawkow. Zastajśo abo wulašujśo jaden, aby drugi pśidał abo pókšacowaś
+smartwindow-tasks-error-active-limit = Sćo dojśpił limit aktiwnych nadawkow. Zastajśo abo wulašujśo jaden, aby drugi pśidał abo pókšacował.
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Njedajo se naraźenje pisaś. Wopytajśo hyšći raz.
 
@@ -757,7 +757,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Wuslědk
-smartwindow-tasks-details-history-description = Wuslědki pokazuju, což { -smart-window-brand-name } jo namakało za kuždu kontrolu. Wócyńśo bok, aby wobkšuśijośo.
+smartwindow-tasks-details-history-description = Wuslědki pokazuju, což { -smart-window-brand-name } jo namakało za kuždu kontrolu. Wócyńśo bok, aby wobkšuśił.
 smartwindow-tasks-details-pages = Boki, kótarež se maju wobglědowaś
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Mě informěrowaś, gaž

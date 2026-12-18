@@ -54,7 +54,7 @@ a11y-role-html-content = Vsebina HTML
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = aplikacija
 # The role description for a tab button.
-a11y-role-tab = tabulator
+a11y-role-tab = zavihek
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = izraz
 # The role description for a definition in a definition list (HTML dd element).
