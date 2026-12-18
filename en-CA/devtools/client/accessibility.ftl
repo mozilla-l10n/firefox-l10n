@@ -53,6 +53,8 @@ accessibility-filter-all = All Issues
 accessibility-filter-contrast = Contrast
 accessibility-filter-keyboard = Keyboard
 accessibility-filter-text-label = Text Labels
+# Turns off the simulation.
+accessibility-simulation-none = None
 
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.

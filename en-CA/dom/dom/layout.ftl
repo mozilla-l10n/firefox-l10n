@@ -54,6 +54,8 @@ layout-compositor-animation-warning-opacity-frame-inactive = Animation cannot be
 layout-compositor-animation-warning-has-rendering-observer = Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animations of a potential anchor and their ancestors cannot be run on the compositor
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Error in parsing CSS.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Unexpected token within @namespace: “{ $snipp
 css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-import-rule-disallowed = @import rules are not yet valid in constructed stylesheets.
 css-unknown-font-face-descriptor = Unknown descriptor “{ $snippet }” in @font-face rule.
+css-unknown-view-transition-descriptor = Unknown descriptor “{ $snippet }” in @view-transition rule.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

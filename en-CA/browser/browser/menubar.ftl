@@ -90,6 +90,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Close Window
     .accesskey = d
+menu-file-close-all-windows =
+    .label = Close All Windows
 menu-file-save-page =
     .label = Save Page As…
     .accesskey = A
@@ -138,6 +140,12 @@ menu-edit-find-selection =
 menu-edit-bidi-switch-text-direction =
     .label = Switch Text Direction
     .accesskey = w
+menu-edit-find-submenu =
+    .label = Find
+menu-edit-find-next =
+    .label = Find Next
+menu-edit-find-previous =
+    .label = Find Previous
 
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
