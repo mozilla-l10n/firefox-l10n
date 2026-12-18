@@ -1348,6 +1348,23 @@ toolbar-button-zoom-in-without-shortcut =
     .label = 拡大
     .tooltiptext = 拡大
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = ブックマークを表示します ({ $shortcut })
+dynamic-shortcut-tooltip-reload = このページを再読み込みします ({ $shortcut })
+dynamic-shortcut-tooltip-stop = このページの読み込みを中止します ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = ウインドウを画面全体に表示します ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = 拡大／縮小をリセットします ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
