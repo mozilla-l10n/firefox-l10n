@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = r
 profile-has-selectable-profiles-title = Kan geen profiel dat aan andere profielen is gekoppeld verwijderen
 profile-has-selectable-profiles-message = Om dit profiel te verwijderen, opent u het en selecteert u ‘Profielen beheren’ in de sectie Profielen van het { -brand-short-name }-menu. Na het verwijderen van eventuele aanvullende profielen die u hier hebt aangemaakt, kunt u terugkeren naar about:profiles en dit profiel verwijderen.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } herstarten
+profile-selection-flush-failed-exit-button = Afsluiten
