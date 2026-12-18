@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ಟ್ಯಾಗ
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ಘೋಷಣೆಯು ತ್ಯಜಿಸಲ್ಪಟ್ಟಿದೆ.
+css-declaration-skipped = ಮುಂದಿನ ಘೋಷಣೆಗೆ ತೆರಳಿದೆ.
+css-declaration-expected = ನಿರೀಕ್ಷಿತ ಘೋಷಣೆಯು '{ $snippet }'ನಲ್ಲಿ ಕಂಡುಬಂದಿದೆ.
+css-unknown-property = ಅಜ್ಞಾತ ಗುಣ '{ $snippet }'.
+css-value-parsing-error = '{ $snippet }' ಗಾಗಿನ ಮೌಲ್ಯವನ್ನು ಪಾರ್ಸ್ ಮಾಡುವಲ್ಲಿ ದೋಷ.
+css-unknown-at-rule = ಗುರುತಿಸಲಾಗದ at-rule ಅಥವ  at-rule '{ $snippet }' ಅನ್ನು ವಿವರಿಸುವಲ್ಲಿ ದೋಷ.
+css-namespace-unexpected-token = @namespace ನಲ್ಲಿನ ಅನಿರೀಕ್ಷಿತ  ಟೋಕನ್: '{ $snippet }'.
+css-keyframes-bad-name = @keyframes ನಿಯಮದ ಹೆಸರಿಗಾಗಿ ಐಡೆಂಟಿಫಯರ್ ಅನ್ನು ಗುರುತಿಸಲಾಗಿದೆ.
+css-unknown-font-face-descriptor = @font-face ನಿಯಮದಲ್ಲಿ ಅಜ್ಞಾತ ವಿವರಣೆಗಾರ '{ $snippet }' ಕಂಡುಬಂದಿದೆ.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,28 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ಟ್ಯಾಗ
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ಕೆಟ್ಟ ಆಯ್ಕೆಗಾರನ ಕಾರಣದಿಂದಾಗಿ ನಿಯಮ ಸೆಟ್ ನಿರ್ಲಕ್ಷಿತಗೊಂಡಿದೆ
+css-selector-expected = ಆಯ್ಕೆಗಾರನನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು.
+css-selector-dangling-combinator = ಡ್ಯಾಂಗ್ಲಿಂಗ್ ಕಾಂಬಿನೇಟರ್.
+css-class-selector-not-identifier = ವರ್ಗ ಆಯ್ಕೆಗಾರದಲ್ಲಿ ಐಡೆಂಟಿಫೈಯರನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }' ಕಂಡು ಬಂದಿದೆ.
+css-type-selector-not-type = ಘಟಕದ ಹೆಸರು ಅಥವ '*' ಅನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }'ವು ಕಂಡುಬಂದಿದೆ.
+css-unknown-namespace-prefix = ಅಜ್ಞಾತ ನೇಮ್‍ಸ್ಪೇಸ್ ಪೂರ್ವ ಪ್ರತ್ಯಯ '{ $snippet }'.
+css-attribute-name-expected = ವೈಶಿಷ್ಟ್ಯದ ಹೆಸರಿನಲ್ಲಿ ಐಡೆಂಟಿಫಯರನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }'ಕಂಡು ಬಂದಿದೆ.
+css-attribute-name-or-namespace-expected = ವೈಶಿಷ್ಟ್ಯದ ಹೆಸರು ಅಥವ ನೇಮ್‍ಸ್ಪೇಸನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }' ಕಂಡು ಬಂದಿದೆ.
+css-attribute-selector-no-bar = '|' ಅನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ  '{ $snippet }' ಕಂಡು ಬಂದಿದೆ.
+css-attribute-selector-unexpected-token = ವೈಶಿಷ್ಟ್ಯ ಆಯ್ಕೆಗಾರನಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಟೋಕನ್: '{ $snippet }'.
+css-attribute-selector-bad-value = ವೈಶಿಷ್ಟ್ಯ ಆಯ್ಕೆಗಾರನ ಮೌಲ್ಯದಲ್ಲಿ ಐಡೆಂಟಿಫಯರ್ ಅಥವ ಪದಸಮುಚ್ಚಯವನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }' ಯು ಕಂಡು ಬಂದಿದೆ.
+css-pseudo-selector-bad-name = ಮಿಥ್ಯಾ-ವರ್ಗ ಅಥವ ಮಿಥ್ಯಾ-ಘಟಕಕ್ಕಾಗಿ ಐಡೆಂಟಿಫಯರನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }'ಕಂಡು ಬಂದಿದೆ.
+css-pseudo-selector-end-or-user-action = ಮಿಥ್ಯಾ-ಘಟಕದ ನಂತರ ಆಯ್ಕೆಗಾರನ ಅಂತ್ಯ ಅಥವ ಬಳಕೆದಾರನ ಕ್ರಿಯೆಯ ಮಿಥ್ಯಾ-ವರ್ಗವನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು, ಆದರೆ '{ $snippet }' ಕಂಡುಬಂದಿದೆ.
+css-pseudo-selector-unknown = ಅಜ್ಞಾತ ಮಿಥ್ಯಾ-ವರ್ಗ ಅಥವ ಮಿಥ್ಯಾ-ಘಟಕ'{ $snippet }'.
+css-pseudo-class-argument-not-identifier = ಮಿಥ್ಯಾ-ವರ್ಗದಲ್ಲಿ ಐಡೆಂಟಿಫೈರ್ ಅನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ '{ $snippet }' ಕಂಡುಬಂದಿದೆ.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = ಮಾಧ್ಯಮ ಸೌಲಭ್ಯದ ಹೆಸರನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ  '{ $snippet }' ಕಂಡುಬಂದಿದೆ.
+css-media-query-min-max-without-value = ಕನಿಷ್ಟ- ಅಥವ ಗರಿಷ್ಟದೊಂದಿಗಿನ ಮಾಧ್ಯವಮ ಸೌಲಭ್ಯವು ಒಂದು ಬೆಲೆಯನ್ನು ಹೊಂದಿರಬೇಕು.
+css-media-query-invalid-feature-value = ಮಾಧ್ಯಮ ಸೌಲಭ್ಯದಲ್ಲಿ ಅಮಾನ್ಯವಾದ ಮೌಲ್ಯವು ಕಂಡುಬಂದಿದೆ.
 
 ## CSS rendering warnings, reported in the web console.
 
