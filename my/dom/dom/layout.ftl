@@ -38,6 +38,15 @@ layout-compositor-animation-warning-has-rendering-observer = လှုပ်ရ�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ကြေညာချက် ရုပ်သိမ်းပြီ။
+css-declaration-skipped = နောက်ထပ် ကြေညာချက်ဆီ ခုန်သွားပါ။
+css-declaration-expected = ကြေ​ညာချက်ကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့ရှိတယ်။
+css-unknown-property = အမည်မသိ ဂုဏ်အင်္ဂါရပ် '{ $snippet }'။
+css-value-parsing-error = '{ $snippet }' ဖေါ်ပြတဲ့ တန်ဖိုး မှားနေတယ်။
+css-unknown-at-rule = Unrecognized at-rule or error parsing at-rule '{ $snippet }'.
+css-namespace-unexpected-token = @namespace ထဲမှ မမျှော်လင့်ထားတဲ့ အမှတ်အသား '{ $snippet }'.
+css-keyframes-bad-name = @keyframes စည်းမျဉ်းအမည်အတွက် identifier ကို မျှော်မှန်းထားသည်။
+css-unknown-font-face-descriptor = @font-face စည်းကမ်းထဲမှ အမည်မသိ ဖေါ်ပြကိရိယာ '{ $snippet }'။
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -46,10 +55,30 @@ layout-compositor-animation-warning-has-rendering-observer = လှုပ်ရ�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ဆိုးတဲ့ ရွေးချယ်သူကြောင့် စည်းကမ်း ချမှတ်ချက်ကို ​လျစ်လျူရှုထားတယ်။
+css-selector-expected = မျှော်လင့်ထားတဲ့ ရွေးချယ်သူ။
+css-selector-dangling-combinator = တွဲလွဲကျ ပေါင်းစပ်ပေးသူ။
+css-class-selector-not-identifier = အမျိုးအစား ​ရွေးချယ်သူ အတွက် ထုတ်ဖေါ်သူကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့ရှိတယ်။
+css-type-selector-not-type = Expected element name or '*' but found '{ $snippet }'.
+css-unknown-namespace-prefix = အမည်မသိ အမည်ပေးစနစ် ရှေ့ဆက် '{ $snippet }'။
+css-attribute-name-expected = ပင်ကိုယ်အရည်အသွေး အမည်အတွက် ထုတ်ဖေါ်သူကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့​ရှိတယ်။
+css-attribute-name-or-namespace-expected = ပင်ကိုယ်အရည်အသွေး အမည် (သို့) အမည်ပေးစနစ်ကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့​ရှိတယ်။
+css-attribute-selector-no-bar = '|' ကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့​ရှိတယ်။
+css-attribute-selector-unexpected-token = ပင်ကိုယ်အရည်အသွေး ရွေးချယ်​သူဆီမှ မမျှော်လင့်ထားတဲ့ အမှတ်အသား - : '{ $snippet }'။
+css-attribute-selector-bad-value = Expected identifier or string for value in attribute selector but found '{ $snippet }'.
+css-pseudo-selector-bad-name = pseudo-class (သို့) pseudo-element အတွက် ထုတ်ဖေါ်သူကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့ရှိတယ်။
+css-pseudo-selector-end-or-user-action = pseudo-element ၏ နောက်တွင် selector သို့မဟုတ် user action pseudo-class ၏ အပိတ်ကို မျှော်မှန်းထားသော်လည်း ‘{ $snippet }’ ကိုသာ တွေ့ရသည်။
+css-pseudo-selector-unknown = အမည်မသိ pseudo-class or pseudo-element '{ $snippet }'။
+css-pseudo-class-argument-not-identifier = pseudo-class အကန့်အသတ် အတွက် ထုတ်ဖေါ်သူကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့ရှိတယ်။
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = မီဒီယာ အင်္ဂါရပ်အမည်ကို မျှော်လင့်ထားပေမဲ့ '{ $snippet }' ကို တွေ့ရှိတယ်။
+css-media-query-min-max-without-value = အနည်း- (သို့) အများ- တန်ဖိုး တခု ရှိနေရမဲ့ မီဒီယာ အင်္ဂါရပ်များ
+css-media-query-invalid-feature-value = မီဒီယာ အင်္ဂါရပ်အတွက် မမှန်တဲ့ တန်ဖိုးကို တွေ့ရှိတယ်။
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
+css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
