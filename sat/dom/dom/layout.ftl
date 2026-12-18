@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = “ᱥᱚᱢᱟᱱᱟᱠ ᱠᱚ” ᱡᱟᱭᱜᱟ ᱵᱮᱡᱟᱣ <area shape="rect"> ᱛᱚᱞ ᱫᱚ “ᱞᱮᱸᱜᱟ, ᱪᱚᱴ, ᱡᱚᱡᱚᱢ, ᱞᱟᱛᱟᱨ” ᱨᱮ ᱫᱚ ᱵᱟᱝ᱾
+layout-image-map-circle-wrong-number-of-coords = “ᱥᱚᱢᱟᱱᱟᱜ ᱠᱚ” <area shape="circle"> ᱨᱮᱭᱟᱠ ᱜᱟᱞᱟᱝ ᱛᱚᱞ ᱫᱚ “ᱛᱟᱞᱟᱢᱟ -x, ᱛᱟᱞᱢᱟ -y, ᱱᱤᱜᱷᱟᱹᱜᱟᱨ” ᱛᱮᱭᱟᱨ ᱫᱮ ᱵᱟᱝ ᱾
+layout-image-map-circle-negative-radius = “ᱥᱚᱢᱟᱱᱟᱜ ᱠᱚ” <area shape="circle"> ᱨᱮᱭᱟᱠ ᱜᱟᱞᱟᱝ ᱛᱚᱞ ᱨᱮ ᱢᱤᱫ ᱠᱚᱢᱚᱜᱟᱠ ᱱᱤᱜᱷᱟᱹ ᱜᱟᱨ ᱢᱮᱱᱟᱜ ᱟ ᱾
+layout-image-map-poly-wrong-number-of-coords = “ᱥᱚᱢᱟᱱᱟᱜ ᱠᱚ" <area shape="poly"> ᱨᱮᱭᱟᱠ ᱜᱟᱞᱟᱝ ᱛᱚᱞ ᱫᱚ "x1,y1,x2,y2 …" ᱛᱮᱭᱟᱨ ᱫᱚ ᱵᱟᱝ ᱾
+layout-image-map-poly-odd-number-of-coords = “ᱥᱚᱢᱟᱱᱟᱜ ᱠᱚ” <area shape="poly"> ᱛᱚᱞ ᱫᱚ ᱢᱩᱪᱟᱫᱟᱠ ᱟᱫ ᱠᱟᱱᱟ “y” ᱥᱚᱢᱟᱱᱟᱜ (ᱥᱩᱦᱤ ᱛᱮᱭᱟᱨ ᱫᱚ “x1,y1,x2,y2…”)᱾
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱫᱚ ᱢᱤᱫᱴᱟᱝ ᱥᱠᱨᱚᱞᱼᱞᱤᱝᱠ ᱡᱟᱭᱜᱟᱭᱤᱱ ᱤᱯᱷᱮᱠᱴ ᱵᱮᱵᱷᱟᱨ ᱮᱫᱟᱭ ᱾ ᱱᱚᱶᱟ ᱫᱚ ᱮᱥᱤᱱᱠᱨᱚᱢᱤᱥ ᱯᱞᱟᱱᱤᱝ ᱨᱮ ᱴᱷᱤᱠ ᱥᱮ ᱵᱟᱭ ᱠᱟᱹᱢᱤᱭᱟᱭ ; ᱡᱩᱲᱟᱹᱣ ᱦᱟᱹᱛᱤᱭᱟᱨ ᱟᱨ ᱯᱷᱤᱪᱚᱨ ᱠᱚ ᱟᱨ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱲᱟᱭ ᱞᱟᱹᱜᱤᱫ ᱛᱮ { $url } ᱧᱮᱞ ᱢᱮ!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
