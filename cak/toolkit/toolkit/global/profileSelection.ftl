@@ -28,3 +28,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Tokisäx ri ruwäch b'i'aj cha'on, majun tik'utüx toq nitikirisäx.
     .accesskey = T
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Titikirisäx chik ri { -brand-short-name }
+profile-selection-flush-failed-exit-button = Tel
