@@ -1220,6 +1220,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Mostre i tiei segnelibris ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Torne cjarie cheste pagjine ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Ferme di cjariâ cheste pagjine ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Visualize l'avanzament dai file che si sta discjamant ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Visualize il barcon a plen visôr ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Vierç un gnûf barcon ({ $shortcut })
@@ -1228,10 +1230,13 @@ dynamic-shortcut-tooltip-new-tab = Vierç une gnove schede ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Vierç une gnove schede ({ $shortcut })
     Ten fracât par vierzi une gnove schede contignidôr
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Ristabilìs il nivel di ingrandiment ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Azere nivel di ingrandiment ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Ingrandìs ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Impiçulìs ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Comute viodude di leture ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
