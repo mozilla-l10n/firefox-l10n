@@ -28,3 +28,7 @@ profile-missing-message = আপনার { -brand-product-name } প্রো�
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = { -brand-product-name } এর পুরাতন ডাটা
