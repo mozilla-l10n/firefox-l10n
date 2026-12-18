@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Les animations
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Erreur lors de l’analyse du CSS.
 css-declaration-dropped = Déclaration abandonnée.
 css-declaration-skipped = Passage à la déclaration suivante.
 css-declaration-expected = Déclaration attendue, mais « { $snippet } » trouvé.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Token inattendu au sein de @namespace : « { 
 css-keyframes-bad-name = Identificateur attendu pour le nom de la règle @keyframes.
 css-import-rule-disallowed = Les règles @import ne sont pas encore valides dans les feuilles de style construites.
 css-unknown-font-face-descriptor = Descripteur « { $snippet } » inconnu dans la règle @font-face.
+css-unknown-view-transition-descriptor = Descripteur « { $snippet } » inconnu dans la règle @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

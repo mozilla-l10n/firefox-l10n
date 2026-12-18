@@ -566,3 +566,19 @@ smartwindow-tasks-notification-match-body =
     }
 smartwindow-tasks-notification-snooze = Odložit
 smartwindow-tasks-notification-dismiss = Zavřít
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Stránka { $site } je nyní sledována. Jakmile dojde ke shodě, zobrazí se podobné oznámení.
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Tento úkol byl automaticky pozastaven po { $days } dni bez shody. Kdykoli v něm můžete pokračovat.
+        [few] Tento úkol byl automaticky pozastaven po { $days } dnech bez shody. Kdykoli v něm můžete pokračovat.
+       *[other] Tento úkol byl automaticky pozastaven po { $days } dnech bez shody. Kdykoli v něm můžete pokračovat.
+    }
