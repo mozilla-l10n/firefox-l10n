@@ -62,8 +62,15 @@ layout-compositor-animation-warning-has-current-color = Animacje „background-c
 
 css-declaration-dropped = Deklaracja opuszczona.
 css-declaration-skipped = Przeskoczono do następnej deklaracji.
+css-declaration-expected = Oczekiwano deklaracji, ale odnaleziono „{ $snippet }”.
 css-unknown-property = Nieznana własność „{ $snippet }”.
 css-value-parsing-error = Błąd podczas przetwarzania wartości dla „{ $snippet }”.
+css-important-declaration-error = W tym kontekście nie można zadeklarować własności jako „!important”.
+css-unknown-at-rule = Nierozpoznana reguła @ lub błąd przetwarzania reguły @ „{ $snippet }”.
+css-namespace-unexpected-token = Nieoczekiwany token wewnątrz @namespace: „{ $snippet }”.
+css-keyframes-bad-name = Oczekiwano identyfikatora dla nazwy reguły @keyframes.
+css-import-rule-disallowed = Reguły @import nie są jeszcze prawidłowe w zbudowanych arkuszach stylów.
+css-unknown-font-face-descriptor = Nieznany deskryptor „{ $snippet }” w regule @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -84,10 +91,33 @@ css-property-inherits-invalid = Deskryptor dziedziczenia @property „{ $snippet
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Zbiór reguł zignorowany z powodu błędnego selektora.
+css-selector-expected = Oczekiwano selektora.
+css-selector-dangling-combinator = Nieprawidłowy selektor funkcyjny.
+css-class-selector-not-identifier = Oczekiwano identyfikatora dla selektora klasy, ale odnaleziono „{ $snippet }”.
+css-type-selector-not-type = Oczekiwano nazwy elementu lub „*”, ale odnaleziono „{ $snippet }”.
+css-unknown-namespace-prefix = Nieznany przedrostek przestrzeni nazw „{ $snippet }”.
+css-attribute-name-expected = Oczekiwano identyfikatora dla nazwy atrybutu, ale odnaleziono „{ $snippet }”.
+css-attribute-name-or-namespace-expected = Oczekiwano nazwy atrybutu lub przestrzeni nazw, ale odnaleziono „{ $snippet }”.
+css-attribute-selector-no-bar = Oczekiwano „|”, ale odnaleziono „{ $snippet }”.
+css-attribute-selector-unexpected-token = Nieoczekiwany token w selektorze atrybutu: „{ $snippet }”.
+css-attribute-selector-bad-value = Oczekiwano identyfikatora lub ciągu znaków dla wartości w selektorze atrybutu, ale odnaleziono „{ $snippet }”.
+css-pseudo-selector-bad-name = Oczekiwano identyfikatora dla pseudoklasy lub pseudoelementu, ale odnaleziono „{ $snippet }”.
+css-pseudo-selector-end-or-user-action = Oczekiwano końca selektora lub pseudoklasy dla czynności użytkownika po pseudoelemencie, ale odnaleziono „{ $snippet }”.
+css-pseudo-selector-unknown = Nieznana pseudoklasa lub pseudoelement „{ $snippet }”.
+css-pseudo-class-argument-not-identifier = Oczekiwano identyfikatora dla parametru pseudoklasy, ale odnaleziono „{ $snippet }”.
+css-never-matching-host-selector = Selektor :host w „{ $snippet }” nie jest pozbawiony funkcji i nigdy nie będzie pasował. Czy chodziło o :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Nieoczekiwany operator na liście mediów.
+css-media-query-unexpected-token = Nieoczekiwana wartość „{ $snippet }” na liście mediów.
+css-media-query-expected-feature-name = Oczekiwano nazwy cechy mediów, ale odnaleziono „{ $snippet }”.
+css-media-query-min-max-without-value = Cechy mediów zaczynające się na min- i max- muszą mieć wartość.
+css-media-query-invalid-feature-value = Odnaleziono nieprawidłową wartość cechy mediów.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Promień obramowania jest zbyt duży dla stylu „dashed” (limit to 100000 px), wyświetlanie jako „solid”.
+css-border-radius-too-large-dotted = Promień obramowania jest zbyt duży dla stylu „dotted” (limit to 100000 px), wyświetlanie jako „solid”.
