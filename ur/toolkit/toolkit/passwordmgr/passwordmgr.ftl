@@ -22,3 +22,9 @@ primary-password-prompt-message = براہ مہربانی اپنا بنیادی 
 password-manager-no-username-placeholder = کوئی نام صارف نہیں
 password-manager-confirm-password-change = پاس ورڈ کی تبدیلی کی تصدیق کریں
 password-manager-select-username = جس لاگ ان کی تازہ کاری کرنی ہے منتخب کریں:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })
