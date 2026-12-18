@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Использовать сложный с
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } сохранит этот пароль для этого веб-сайта.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = С этого веб-сайта
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Изменить логин
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Управление паролями
 
