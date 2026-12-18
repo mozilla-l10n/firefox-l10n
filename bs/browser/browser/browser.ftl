@@ -1048,6 +1048,10 @@ dynamic-shortcut-tooltip-new-tab-container =
     Pritisnite i držite da biste otvorili novi kontejnerski tab
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Poništi stepen uvećanja ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Poništi stepen uvećanja ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Uvećaj ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Umanji ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Uključi/isključi prikaz čitača ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
