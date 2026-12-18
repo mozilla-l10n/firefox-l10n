@@ -559,6 +559,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = دلخوازەکانت پیشان بدە ({ $shortcut })
+dynamic-shortcut-tooltip-reload = پەڕەی ئێستا باربکەرەوە ({ $shortcut })
+dynamic-shortcut-tooltip-stop = بوەستە لە بارکردنی ئەم پەڕەیە ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = پەنجەرەیکی نوێ بکەرەوە ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = بازدەرێکی نوێ بکەرەوە ({ $shortcut })
