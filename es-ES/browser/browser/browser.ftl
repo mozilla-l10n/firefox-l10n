@@ -1330,6 +1330,7 @@ dynamic-shortcut-tooltip-fullscreen = Mostrar la ventana en pantalla completa ({
 dynamic-shortcut-tooltip-zoom-reset = Reiniciar nivel de ampliación ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Aumentar tamaño ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Reducir tamaño ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Cambiar vista de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
