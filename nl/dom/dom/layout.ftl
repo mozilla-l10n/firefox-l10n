@@ -9,9 +9,23 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Het ‘coords’-attribuut van de <area shape="rect">-tag heeft niet de ‘linkerkant, bovenkant, rechterkant, onderkant’-indeling.
+layout-image-map-circle-wrong-number-of-coords = Het ‘coords’-attribuut van de <area shape="circle">-tag heeft niet de ‘midden-x, midden-y, straal’-indeling.
+layout-image-map-circle-negative-radius = Het ‘coords’-attribuut van de <area shape="circle">-tag heeft een negatieve straal.
+layout-image-map-poly-wrong-number-of-coords = Het ‘coords’-attribuut van de <area shape="poly">-tag heeft niet de ‘x1, y1, x2, y2 …’-indeling.
+layout-image-map-poly-odd-number-of-coords = Het ‘coords’-attribuut van de <area shape="poly">-tag mist de laatste ‘y’-coördinaat (de juiste indeling is ‘x1, y1, x2, y2 …’).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Deze website lijkt een ‘scroll-linked’ positioneringseffect te gebruiken. Mogelijk werkt dit niet goed met asynchrone panning; zie { $url } voor verdere details en het bijdragen aan de discussie over gerelateerde hulpmiddelen en functies!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Bij het renderen van het element <html> worden de gebruikte waarden van CSS-eigenschappen ‘writing mode’, ‘direction’ en ‘text-orientiation’ op het element <html> overgenomen uit de berekende waarden van het element <body>, en niet uit de eigen waarden van het element <html>. Overweeg deze eigenschappen in te stellen op de :root CSS pseudoklasse. Zie ‘The Principal Writing Mode’ op { $url } voor meer informatie.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
