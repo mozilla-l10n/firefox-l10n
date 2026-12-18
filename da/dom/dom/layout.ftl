@@ -67,6 +67,16 @@ css-unknown-property = Ukendt egenskab '{ $snippet }'.
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property-syntax-deskriptor'en mangler.
+css-property-syntax-empty = @property-syntax-deskriptor'en er tom.
+css-property-syntax-expected-pipe = @property-syntax-deskriptor'en '{ $snippet }' indeholder elementer uden en pipe ('|') mellem dem.
+css-property-syntax-invalid-name-start = @property-syntax-deskriptor'en '{ $snippet }' indeholder et element-navn, der starter med et ugyldigt tegn.
+css-property-syntax-invalid-name = @property-syntax-deskriptor'en '{ $snippet }' indeholder et komponent-navn med et ugyldigt tegn.
+css-property-syntax-unclosed-data-type-name = @property-syntax-deskriptor'en '{ $snippet }' indeholder et datatype-navn, der ikke er lukket.
+css-property-syntax-unexpected-eof = @property-syntax-deskriptor'en '{ $snippet }' er ikke komplet.
+css-property-syntax-unknown-data-type-name = @property-syntax-deskriptor'en '{ $snippet }' indeholder et ukendt datatype-navn.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property-inherts-deskriptor'en mangler.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
