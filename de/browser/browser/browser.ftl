@@ -1395,6 +1395,10 @@ dynamic-shortcut-tooltip-new-tab-container =
     Anklicken und gedrückt halten, um Tab in einer Tab-Umgebung zu öffnen
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Zoomfaktor zurücksetzen ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Zoomfaktor zurücksetzen ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Vergrößern ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Verkleinern ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Leseansicht umschalten ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
