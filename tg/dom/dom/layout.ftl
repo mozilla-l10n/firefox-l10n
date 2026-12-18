@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = Аниматсияҳои
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Изҳорот гум шудааст.
+css-declaration-skipped = То изҳороти навбатӣ гузаронида шуд.
+css-declaration-expected = Изҳоротро мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-unknown-property = Хусусияти номаълум ‘{ $snippet }’.
+css-value-parsing-error = Ҳангоми таҷзияи қимати «{ $snippet }» хато ба миён омад.
+css-important-declaration-error = Хусусият дар ин мазмун ҳамчун «!important» эълон карда намешавад.
+css-unknown-at-rule = Қоидаи номаълуми «at-rule» ё хатои таҷзияи «at-rule { $snippet }».
+css-namespace-unexpected-token = Нишони ногаҳон дар дохили @namespace: «{ $snippet }».
+css-keyframes-bad-name = Муайянкунандаро барои номи қоидаи «@keyframes» мунтазир аст.
+css-import-rule-disallowed = Қоидаҳои @import дар варақаҳои услубҳои эҷодшуда ҳанӯз эътибор надоранд.
+css-unknown-font-face-descriptor = Тавсифгари номаълуми «{ $snippet }» дар қоидаи @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Василаи тафсирии наҳви «@property» намерасад.
+css-property-syntax-empty = Василаи тафсирии наҳви «@property» холӣ аст.
+css-property-syntax-expected-pipe = Василаи тафсирии наҳви «@property»-и «{ $snippet }» дорои унсурҳое мебошад, ки байни онҳо хати амудиро дар бар намегирад.
+css-property-syntax-invalid-name-start = Василаи тафсирии наҳви «@property»-и «{ $snippet }» дорои номи унсуре мебошад, ки бо аломати нодуруст оғоз меёбад.
+css-property-syntax-invalid-name = Василаи тафсирии наҳви «@property»-и «{ $snippet }» дорои номи унсуре мебошад, ки аломати нодурустро дар бар мегирад.
+css-property-syntax-unclosed-data-type-name = Василаи тафсирии наҳви «@property»-и «{ $snippet }» дорои номи навъи маълумоте мебошад, ки пӯшида намебошад.
+css-property-syntax-unexpected-eof = Василаи тафсирии наҳви «@property»-и «{ $snippet }» нопурра аст.
+css-property-syntax-unknown-data-type-name = Василаи тафсирии наҳви «@property»-и «{ $snippet }» дорои номи навъи маълумоте мебошад, ки номаълум аст.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Василаи тафсирии меросбарии «@property» намерасад.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Василаи тафсирии меросбарии «@property» барои «{ $snippet }» ба наҳви муайяншуда мувофиқат намекунад.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Маҷмуи қоидаҳо ба сабаби интихобкунандаи нодуруст рад карда шуд.
+css-selector-expected = Интихобкунандаро мунтазир аст.
+css-selector-dangling-combinator = Пайвасткунандаи овезон.
+css-class-selector-not-identifier = Муайянкунандаро барои интихобкунандаи синф мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-type-selector-not-type = Номи унсур ё «*»-ро мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-unknown-namespace-prefix = Пешванди номаълум дар номҳои фазои «{ $snippet }».
+css-attribute-name-expected = Муайянкунандаро барои номи сифат мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-attribute-name-or-namespace-expected = Номи сифат ё фазои номро мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-attribute-selector-no-bar = «|»-ро мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-attribute-selector-unexpected-token = Нишони ногаҳон дар интихобкунандаи сифат: «{ $snippet }».
+css-attribute-selector-bad-value = Муайянкунанда ё сатрро барои қимат дар интихобкунандаи сифат мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-pseudo-selector-bad-name = Муайянкунандаро барои фарзсинф ё фарзунсур мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-pseudo-selector-end-or-user-action = Анҷоми интихобкунанда ё фарзсинфи амали корбарро пас аз фарзунсур интизор аст, аммо «{ $snippet }» ба миён меояд.
+css-pseudo-selector-unknown = Фарзсинф ё фарзунсури «{ $snippet }» номаълум аст.
+css-pseudo-class-argument-not-identifier = Муайянкунандаро барои бузургии фарзсинф мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-never-matching-host-selector = Интихобкунандаи :host дар «{ $snippet }» бе хусусият намебошад ва ҳеҷ гоҳ мувофиқат намекунад. Шояд шумо ният доред, ки аз :host() истифода баред?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Оператори ногаҳон дар рӯйхати расона.
+css-media-query-unexpected-token = Нишони ногаҳони «{ $snippet }» дар рӯйхати расона.
+css-media-query-expected-feature-name = Номи хусусияти расонаро мунтазир аст, аммо «{ $snippet }» ба миён меояд.
+css-media-query-min-max-without-value = Хусусиятҳои расона бо «min-» ё «max-» бояд қиматеро дар бар гиранд.
+css-media-query-invalid-feature-value = Барои хусусияти расона қимати нодуруст ба миён омад.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Радиуси гирдсозии марз барои услуби «dashed» хеле калон аст (маҳдуд 100000px аст). Ҳамчун яклухт нишон дода мешавад.
+css-border-radius-too-large-dotted = Радиуси гирдсозии марз барои услуби «dotted» хеле калон аст (маҳдуд 100000px аст). Ҳамчун яклухт нишон дода мешавад.
