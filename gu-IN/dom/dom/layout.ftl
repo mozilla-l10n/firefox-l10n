@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = એનિમેશ�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = જાહેરાત મૂકી દેવાઈ.
+css-declaration-skipped = આગળની જાહેરાત સુધી રદ થયેલ.
+css-declaration-expected = જાહેરાત ઈચ્છિત છે પરંતુ '{ $snippet }' મળ્યું.
+css-unknown-property = અજ્ઞાત મિલકત '{ $snippet }'.
+css-value-parsing-error = '{ $snippet }' માટેની કિંમતનું પદચ્છેદન કરવામાં ભૂલ..
+css-unknown-at-rule = અપરિચિત at-rule અથવા at-rule '{ $snippet }' નું પદચ્છેદ કરવામાં ભૂલ.
+css-namespace-unexpected-token = @namespace માં અનિચ્છનિય ટોકન: '{ $snippet }'.
+css-keyframes-bad-name = @keyframes નિયમનાં નામ માટે ઇચ્છિત ઓળખનાર.
+css-unknown-font-face-descriptor = @font-face નિયમમાં અજ્ઞાત વર્ણનકાર '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = એનિમેશ�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ખરાબ પસંદગીકારકને કારણે નિયમસમૂહ અવગણાયેલ
+css-selector-expected = પસંદગીકારક ઈચ્છિત છે.
+css-selector-dangling-combinator = ડેંગલીંગ જોડનાર.
+css-class-selector-not-identifier = ક્લાસ પસંદગીકારક માટે ઈચ્છિત સૂચક પરંતુ '{ $snippet }' મળ્યું.
+css-type-selector-not-type = ઈચ્છિત ઘટક નામ અથવા '*' પરંતુ '{ $snippet }' મળ્યું.
+css-unknown-namespace-prefix = અજ્ઞાત નામજગ્યા પૂર્વગ '{ $snippet }'.
+css-attribute-name-expected = લક્ષણ નામ માટે ઈચ્છિત સૂચક પરંતુ '{ $snippet }' મળ્યું.
+css-attribute-name-or-namespace-expected = ઈચ્છિત લક્ષણ નામ અથવા નામજગ્યા પરંતુ '{ $snippet }' મળ્યું.
+css-attribute-selector-no-bar = ઈચ્છિત '|' પરંતુ '{ $snippet }' મળ્યું.
+css-attribute-selector-unexpected-token = લક્ષણ પસંદગીકારકમાં અનિચ્છનીય ટોકન: '{ $snippet }'.
+css-attribute-selector-bad-value = લક્ષણ પસંદગીકારકમાંની કિંમત માટે ઈચ્છિત સૂચક અથવા શબ્દમાળા પરંતુ '{ $snippet }' મળ્યું.
+css-pseudo-selector-bad-name = pseudo-class અથવા pseudo-element માટે ઈચ્છિત સૂચક પરંતુ '{ $snippet }' મળ્યું.
+css-pseudo-selector-end-or-user-action = pseudo-element પછી end of selector અથવા user action pseudo-class ઇચ્છિત પરંતુ '{ $snippet }' મળ્યું.
+css-pseudo-selector-unknown = અજ્ઞાત pseudo-class અથવા pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = pseudo-class પરિમાણ માટે ઈચ્છિત ઓળખનાર પરંતુ '{ $snippet }' મળ્યો.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = મીડિયા સૂચિમાં અનપેક્ષિત ચાલક.
+css-media-query-unexpected-token = મીડિયા સૂચિમાં અનપેક્ષિત ટોકન ‘{ $snippet }’.
+css-media-query-expected-feature-name = મીડિયા લક્ષણ નામ ઈચ્છિત હતું પરંતુ '{ $snippet }' મળ્યું.
+css-media-query-min-max-without-value = min- અથવા max- લક્ષણો સાથેના મીડિયા લક્ષણોનો કિંમત હોવી જ જોઈએ.
+css-media-query-invalid-feature-value = મીડિયા લક્ષણ માટે અયોગ્ય કિંમત મળી.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ‘ડેશ’ શૈલી (મર્યાદા 100000px છે) માટે બોર્ડર ત્રિજ્યા ખૂબ મોટી છે. ઘન તરીકે રેન્ડરિંગ.
+css-border-radius-too-large-dotted = ‘ડોટેડ’ શૈલી (મર્યાદા 100000px) માટે બોર્ડર ત્રિજ્યા ખૂબ મોટી છે. ઘન તરીકે રેન્ડરિંગ.
