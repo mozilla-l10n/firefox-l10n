@@ -59,18 +59,58 @@ layout-compositor-animation-warning-has-current-color = ‘background-color’ �
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ ᱟᱲᱟᱜ ᱠᱟᱫᱼᱟ ᱾
+css-declaration-skipped = ᱤᱱᱟᱹ ᱛᱟᱭᱚᱢᱟᱜ ᱞᱟᱹᱭ ᱥᱚᱫᱚᱨ ᱞᱟᱹᱜᱤᱫ ᱟᱲᱟᱜ ᱠᱟᱫ ᱟ ᱾
+css-declaration-expected = ᱜᱷᱚᱥᱬᱟ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ‘{ $snippet }’ ᱧᱟᱢ ᱮᱱᱟ ᱾
+css-unknown-property = ᱵᱟᱝ ᱵᱟᱲᱟᱭ ᱜᱩᱱ ‘{ $snippet }’ ᱾
+css-value-parsing-error = '{ $snippet }' ᱞᱟᱹᱜᱤᱫ ᱜᱚᱱᱚᱝ ᱵᱮᱭᱟᱱ ᱨᱮ ᱵᱷᱩᱞ ᱾
+css-unknown-at-rule = ᱱᱤᱭᱚᱢ ᱟᱨ ᱵᱟᱝ ‘{ $snippet }’ ᱱᱤᱭᱚᱢ ᱨᱮ ᱵᱷᱩᱞ ᱵᱮᱭᱟᱱ ᱵᱟᱝ ᱪᱤᱱᱦᱟᱹᱣ ᱞᱮᱱ ᱛᱟᱦᱮᱸᱱᱟ ᱾
+css-namespace-unexpected-token = @namespace ᱧᱩᱛᱩᱢ ᱡᱟᱭᱜᱟ ᱵᱷᱤᱛᱤᱨ ᱨᱮ ᱵᱟᱝ ᱟᱸᱥ ᱞᱮᱱ ᱴᱚᱠᱮᱱ : ‘{ $snippet }’ ᱾
+css-keyframes-bad-name = @keyframes ᱱᱤᱭᱚᱢ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱱᱦᱟᱹᱣ ᱪᱷᱚᱣᱟᱜ ᱟᱸᱥ ᱞᱮᱱ ᱛᱟᱦᱮᱸᱱᱟ ᱾
+css-import-rule-disallowed = @import ᱱᱤᱭᱚᱢ ᱫᱚ ᱱᱤᱛ ᱫᱷᱟᱹᱵᱤᱡᱛᱮ ᱛᱮᱭᱟᱨ stylesheets ᱨᱮ ᱵᱟᱭ ᱴᱷᱮᱠ ᱟ ᱾
+css-unknown-font-face-descriptor = @font-face ᱱᱤᱭᱚᱢ ᱨᱮ ᱵᱟᱝ ᱵᱟᱰᱟᱭ ᱵᱤᱵᱨᱚᱬᱤᱭᱟᱹ ‘{ $snippet }’ ᱾
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-empty = @property ᱥᱤᱱᱴᱟᱠᱥ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ᱫᱚ ᱠᱷᱟᱹᱞᱤ ᱜᱮᱭᱟ ᱾
+css-property-syntax-expected-pipe = @property ᱥᱤᱱᱴᱟᱠ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ‘{ $snippet }’ ᱴᱷᱮᱱ ᱵᱤᱱᱟ ᱯᱟᱭᱤᱯ ᱛᱟᱞᱟ ᱨᱮ ᱡᱤᱱᱤᱥᱠᱚ ᱢᱮᱱᱟᱜᱼᱟ ᱾
+css-property-syntax-invalid-name-start = @property ᱥᱤᱱᱴᱟᱠ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ‘{ $snippet }’ ᱴᱷᱮᱱ ᱢᱤᱫᱴᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱢᱤᱫᱴᱟᱝ ᱵᱷᱩᱞ ᱪᱤᱠᱤ ᱠᱷᱚᱱ ᱮᱛᱦᱚᱵᱚᱜᱼᱟ ᱾
+css-property-syntax-invalid-name = @property ᱥᱤᱱᱴᱟᱠ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ‘{ $snippet }’ ᱴᱷᱮᱱ ᱢᱤᱫᱴᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱧᱩᱛᱩᱢ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱢᱤᱫᱴᱟᱝ ᱵᱷᱩᱞ ᱪᱤᱠᱤ ᱠᱷᱚᱱ ᱮᱛᱦᱚᱵᱚᱜᱼᱟ ᱾
+css-property-syntax-unclosed-data-type-name = @property ᱥᱤᱱᱴᱮᱠᱥ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ‘{ $snippet }’ ᱴᱷᱮᱱ ᱢᱤᱫᱴᱟᱝ ᱵᱟᱝ ᱵᱚᱸᱫ ᱰᱟᱴᱟ ᱯᱨᱚᱠᱟᱨ ᱧᱩᱛᱩᱢ ᱢᱮᱱᱟᱜᱼᱟ ᱾
+css-property-syntax-unexpected-eof = @property ᱥᱤᱱᱴᱟᱠ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ‘{ $snippet }’ ᱫᱚ ᱵᱟᱭ ᱪᱟᱵᱟ ᱠᱟᱱᱟ ᱾
+css-property-syntax-unknown-data-type-name = @property ᱥᱤᱱᱴᱮᱠᱥ ᱰᱮᱥᱠᱨᱤᱯᱴᱚᱨ ‘{ $snippet }’ ᱴᱷᱮᱱ ᱢᱤᱫᱴᱟᱝ ᱵᱟᱝᱵᱟᱲᱟᱭ ᱰᱟᱴᱟ ᱯᱨᱚᱠᱟᱨ ᱧᱩᱛᱩᱢ ᱢᱮᱱᱟᱜᱼᱟ ᱾
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ᱵᱟᱹᱲᱤᱡ ᱵᱟᱪᱷᱟᱣᱟᱜ ᱠᱷᱟᱹᱛᱤᱨ ᱱᱤᱭᱚᱢ ᱥᱟᱡᱟᱣ ᱟᱲᱟᱜ ᱜᱤᱲᱤ ᱮᱱᱟ ᱾
+css-selector-expected = ᱵᱟᱪᱷᱣᱤᱡ ᱟᱸᱥᱞᱮᱱᱟ ᱾
+css-selector-dangling-combinator = ᱢᱮᱥᱟ ᱚᱪᱚᱭᱤᱡ ᱰᱷᱤᱞᱣᱟᱝᱚᱜ ᱠᱟᱱᱟ᱾
+css-class-selector-not-identifier = ᱪᱟᱱᱮᱪ ᱵᱟᱪᱷᱟᱣᱤᱡ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱱᱦᱟᱹᱣᱤᱡ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ᱧᱟᱢᱮᱱᱟ‘{ $snippet }’ ᱾
+css-type-selector-not-type = ᱡᱤᱱᱤᱥ ᱧᱩᱛᱩᱢ ᱟᱨ ᱵᱟᱝ '*' ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ '{ $snippet }'ᱧᱟᱢᱮᱱᱟ ᱾
+css-unknown-namespace-prefix = ᱵᱟᱝ ᱵᱟᱲᱟᱭ ᱧᱩᱛᱩᱢ ᱯᱷᱟᱫᱟ ᱨᱮ ᱥᱟᱵᱟᱫᱽ ᱢᱟᱬᱟᱝ ᱛᱚᱸᱜᱮ '{ $snippet }' ᱾
+css-attribute-name-expected = ᱪᱟᱱᱮᱪ ᱵᱟᱪᱷᱣᱤᱡ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱱᱦᱟᱹᱣᱤᱡ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ᱧᱟᱢᱮᱱᱟ'{ $snippet }' ᱾
+css-attribute-name-or-namespace-expected = ᱜᱟᱞᱟᱝ ᱧᱩᱛᱩᱢ ᱟᱨ ᱵᱟᱝ ᱧᱩᱛᱩᱢ ᱯᱷᱟᱸᱠ ᱟᱸᱥᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ᱧᱟᱢᱮᱱᱟ'{ $snippet }' ᱾
+css-attribute-selector-no-bar = '|' ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ '{ $snippet }' ᱧᱟᱢᱮᱱᱟ ᱾
+css-attribute-selector-unexpected-token = ᱜᱚᱱᱚᱝ ᱵᱟᱪᱷᱟᱣᱟᱜ ᱨᱮ ᱵᱟᱝ ᱟᱸᱥ ᱞᱮᱱ ᱴᱚᱠᱮᱱ : ‘{ $snippet }’ ᱾
+css-attribute-selector-bad-value = ᱪᱟᱱᱮᱪ ᱵᱟᱪᱷᱟᱣᱤᱡ ᱟᱨᱵᱟᱝ ᱮᱴᱨᱤᱵᱭᱩᱴᱚᱨ ᱨᱮ ᱜᱚᱱᱚᱝ ᱞᱟᱹᱛᱤᱫ ᱥᱴᱨᱤᱝ ᱪᱤᱱᱦᱟᱹᱣᱤᱡ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ‘{ $snippet }’ ᱧᱟᱢᱮᱱᱟ ᱾
+css-pseudo-selector-bad-name = ᱪᱟᱱᱮᱪ ᱵᱟᱪᱷᱣᱤᱡ ᱞᱟᱹᱜᱤᱫ ᱥᱤᱰᱩ ᱠᱞᱟᱥ ᱵᱟᱝᱠᱷᱟᱱ ᱥᱤᱰᱩ ᱛᱚᱛᱣᱚ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ‘{ $snippet }’ ᱧᱟᱢᱮᱱᱟ ᱾
+css-pseudo-selector-end-or-user-action = ᱵᱟᱪᱷᱟᱣᱤᱡ ᱢᱩᱪᱟᱹᱫ ᱟᱸᱥ ᱞᱮᱱ ᱛᱟᱦᱮᱸᱱᱟ ᱟᱨ ᱵᱟᱝ ᱮᱲᱮ ᱡᱤᱱᱤᱥ ᱛᱟᱭᱚᱢ ᱮᱲᱮ ᱪᱟᱱᱮᱪ ᱢᱤᱫ ᱵᱮᱵᱷᱟᱨᱤᱡᱟᱜ ᱠᱟᱹᱢᱤ ᱢᱮᱱᱠᱷᱟᱱ ᱧᱟᱢ ᱮᱱᱟ ‘{ $snippet }’ ᱾
+css-pseudo-selector-unknown = ᱵᱟᱝ ᱵᱟᱲᱟᱭ ᱮᱲᱮ ᱪᱟᱱᱟᱪ ᱟᱨ ᱵᱟᱝ ᱮᱲᱮ ᱡᱤᱱᱤᱥ ‘{ $snippet }’ ᱾
+css-pseudo-class-argument-not-identifier = ᱪᱟᱱᱮᱪ ᱵᱟᱪᱷᱟᱣᱤᱡ ᱞᱟᱹᱜᱤᱫ ᱮᱲᱮ ᱪᱟᱱᱮᱪ ᱯᱨᱟᱪᱚᱞ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ‘{ $snippet }’ ᱧᱟᱢᱮᱱᱟ ᱾
+css-never-matching-host-selector = ‘{ $snippet }’ ᱨᱮ :host ᱵᱟᱪᱷᱟᱣᱤᱭᱟᱹ ᱫᱚ ᱯᱷᱤᱪᱚᱨᱞᱮᱥ ᱵᱟᱝ ᱠᱟᱱᱟ ᱟᱨ ᱛᱤᱥ ᱦᱚᱸ ᱵᱟᱭ ᱡᱩᱲᱟᱹᱣᱜᱼᱟ ᱾ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱟᱢ :host() ᱵᱮᱵᱷᱟᱨ ᱥᱟᱱᱟᱢ ᱠᱷᱟᱱ ?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = ᱢᱤᱰᱤᱭᱟ ᱞᱤᱥᱴᱤ ᱨᱮ ᱟᱪᱠᱟ ᱚᱯᱨᱮᱴᱚᱨ ᱾
+css-media-query-unexpected-token = ᱢᱤᱰᱤᱭᱟ ᱞᱤᱥᱴᱤ ᱨᱮ ᱟᱪᱠᱟ ᱴᱚᱠᱮᱱ ‘{ $snippet }’ ᱾
+css-media-query-expected-feature-name = ᱢᱤᱰᱤᱭᱟ ᱯᱷᱤᱪᱚᱨ ᱟᱸᱥ ᱞᱮᱱᱟ ᱢᱮᱱᱠᱷᱟᱱ ‘{ $snippet }’ ᱧᱟᱢ ᱮᱱᱟ ᱾
+css-media-query-min-max-without-value = ᱠᱚᱢ ᱩᱛᱟᱹᱨ ᱟᱨ ᱵᱟᱝ ᱰᱷᱮᱨ ᱩᱛᱟᱹᱨ ᱢᱤᱰᱤᱭᱟ ᱵᱟᱝᱟᱜ ᱠᱚᱨᱮ ᱢᱤᱫ ᱜᱚᱱᱚᱝ ᱦᱩᱭᱩᱜ ᱞᱟᱹᱠᱛᱤ ᱾
+css-media-query-invalid-feature-value = ᱢᱤᱰᱤᱭᱟ ᱵᱟᱝᱟᱜ ᱞᱟᱫᱜᱤᱫ ᱵᱟᱝ ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱜᱚᱱᱚᱝ ᱧᱟᱢᱮᱱᱟ ᱾
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ᱵᱚᱰᱚᱨ ᱨᱮᱰᱤᱭᱚᱥ ᱫᱚ ‘dashed’ ᱥᱴᱤᱭᱤᱞ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤᱜᱮ ᱢᱟᱨᱟᱝ ᱟ (ᱞᱤᱢᱤᱴ ᱫᱚ 100000px ᱠᱟᱱᱟ) ᱾ ᱥᱚᱞᱤᱰ ᱞᱮᱠᱷᱟ ᱨᱤᱱᱰᱚᱨᱤᱝ ᱾
+css-border-radius-too-large-dotted = ᱵᱚᱰᱚᱨ ᱨᱮᱰᱤᱭᱚᱥ ᱫᱚ ‘dotted’ ᱥᱴᱤᱭᱤᱞ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤᱜᱮ ᱢᱟᱨᱟᱝ ᱟ (ᱞᱤᱢᱤᱴ ᱫᱚ 100000px ᱠᱟᱱᱟ) ᱾ ᱥᱚᱞᱤᱰ ᱞᱮᱠᱷᱟ ᱨᱤᱱᱰᱚᱨᱤᱝ ᱾
