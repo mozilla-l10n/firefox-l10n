@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଫୋଲଡ଼ର ବ୍ୟବହାର କରନ୍ତୁ
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ରୂପରେଖ ଫୋଲଡର ଚୟନ କରନ୍ତୁ
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ଏହି ନୂତନ ରୂପରେଖକୁ ନିର୍ମାଣ କରିବା ପାଇଁ ସମାପ୍ତିକୁ ଦବାନ୍ତୁ.
+       *[other] ଏହି ନୂତନ ରୂପରେଖକୁ ନିର୍ମାଣ କରିବା ପାଇଁ ସମାପ୍ତିକୁ ଦବାନ୍ତୁ.
+    }
+create-profile-name-empty = ଖାଲି ରୂପରେଖର ନାମକୁ ଅନୁମତି ଦିଆଯିବ ନାହିଁ.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = ରୂପରେଖର ନାମରେ ଅକ୍ଷର "{ $character }" ଅନୁମତି ଦିଆଯାଇ ନାହିଁ. ଦୟାକରି ଭିନ୍ନ ନାମ ବାଛନ୍ତୁ.
+create-profile-name-exists = ଏହି ନାମରେ ଗୋଟିଏ ରୂପରେଖ ପୂର୍ବରୁ ଅବସ୍ଥିତ ଅଛି. ଦୟାକରି ଅନ୍ୟଏକ ନାମ ଚୟନ କରନ୍ତୁ.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = ରୂପରେଖ ନିର୍ମାଣ ବିଫଳ ହେଲା
+create-profile-creation-failed-message = ରୂପରେଖ ନିର୍ମାଣ କରିପାରିବେ ନାହିଁ. ସମ୍ଭବତଃ ବଛାଯାଇଥିବା ଫୋଲଡରଟି ଲିଖନଯୋଗ୍ୟ ନୁହଁ.
