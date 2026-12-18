@@ -18,6 +18,10 @@ autocomplete-insecure-login-warning = Այս կապակցումն անվտանգ
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Օգտագործել անվտանգ գաղտնաբառ
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name }-ը այս կայքերի համար կպահ գաղտնաբառերը։
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Այս կայքից
 # Footer of the popup, opens the saved passwords.
