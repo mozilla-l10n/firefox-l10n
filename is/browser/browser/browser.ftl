@@ -1236,6 +1236,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Endurstilla aðdrátt ({ $shortcut 
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Endurstilla aðdrátt ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Minnka aðdrátt ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Víxla lesham ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
