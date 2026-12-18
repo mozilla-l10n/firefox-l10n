@@ -18,6 +18,12 @@
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
 layout-principal-writing-mode-propagation-warning = A <html> elem megjelenítése közben a <html> elem CSS tulajdonságainak „writing-mode”, „direction” és „text-orientation” tulajdonságainak értékeit a <body> elem számított értékeiből veszi, nem pedig a <html> elem saját értékeiből. Fontolja meg ezeknek a tulajdonságoknak a beállítását a :root CSS pszeudo-osztályon. További információkért lásd „A fő írásmód” oldalt itt: { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = A görgetési rögzítés a görgetőtárolóban letiltva, mert túl sok egymást követő módosítás történt ({ $adjustments }), túl kevés össztávolsággal (átlagosan { $average } képpont, összesen { $total } képpont).
+layout-forced-layout-start = Az elrendezés az oldal teljes betöltése előtt lett kényszerítve. Ha a stíluslapok még nem töltődtek be, akkor ez stílus nélküli tartalom felvillanását okozhatja.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
