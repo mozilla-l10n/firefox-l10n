@@ -1382,7 +1382,11 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Oppdater denne sida ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stopp oppdatering av denne sida ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Vis vindauget i fullskjerm ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Nullstill skaleringsnivå ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Tilbakestill zoom-nivå ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zoom inn ({ $shortcut })
