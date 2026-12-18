@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Użyj bazowego katalogu
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Ôbier katalog z profilym
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Kliknij Fertich, coby zrychtować nowy profil.
+       *[other] Kliknij Skōńcz, coby zrychtować nowy profil.
+    }
+create-profile-name-empty = Niy śmiysz dać miana profilu bez żodnych znakōw.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Znak „{ $character }“ niy śmiy stoć w mianie profilu. Ôbier inksze miano.
+create-profile-name-exists = Już je inkszy profil z takim mianym. Ôbier inksze miano.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Zrychtowanie profilu sie niy podarziło
+create-profile-creation-failed-message = Niy szło zrychtować profilu. Zdo sie, iże niy idzie spamiyntować do ôbranego katalogu.
