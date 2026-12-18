@@ -518,6 +518,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Amuesa los marcadores ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Volver cargar la páxina actual ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Parar la carga d'esta páxina ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Amuesa'l progresu de les descargues en cursu ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Amuesa la ventana en pantalla completa ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Abre una ventana nueva ({ $shortcut })
