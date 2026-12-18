@@ -59,6 +59,16 @@ layout-compositor-animation-warning-has-current-color = Las animacions de « ba
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declaracion abandonada.
+css-declaration-skipped = Passatge a la declaracion seguenta.
+css-declaration-expected = Una declaracion èra esperada, mas « { $snippet } » es estat trobat.
+css-unknown-property = Proprietat « { $snippet } » desconeguda.
+css-value-parsing-error = Error dins l'analisi de la valor de '{ $snippet }'.
+css-unknown-at-rule = Règla « at » pas reconeguda o error d'analisi de la règla « { $snippet } ».
+css-namespace-unexpected-token = Token inesperat al sen de @namespace : « { $snippet } ».
+css-keyframes-bad-name = Identificador esperat pel nom de la règla @keyframes.
+css-import-rule-disallowed = Las règlas @import son pas encara validas dins de fuèlhs d’estil construits.
+css-unknown-font-face-descriptor = Descriptor desconegut « { $snippet } » dins la règla @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -67,10 +77,33 @@ layout-compositor-animation-warning-has-current-color = Las animacions de « ba
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Jòc de règlas ignorat en seguida d’un selector marrit.
+css-selector-expected = Selector inesperat.
+css-selector-dangling-combinator = Combinator blocant.
+css-class-selector-not-identifier = Identificant per un selector de classa inesperat, mas « { $snippet } » es estat trobat.
+css-type-selector-not-type = Nom d'element o « * » inesperat, mas « { $snippet } » es estat trobat.
+css-unknown-namespace-prefix = Prefix d'espaci de nom « { $snippet } » desconegut.
+css-attribute-name-expected = Identificant per un nom d'atribut inesperat, mas « { $snippet } » es estat trobat.
+css-attribute-name-or-namespace-expected = Nom d'atribut o espaci de nom inesperat, mas « { $snippet } » es estat trobat.
+css-attribute-selector-no-bar = « | » esperat, mas « { $snippet } » es estat trobat.
+css-attribute-selector-unexpected-token = Token inesperat dins un selector d'atribut : « { $snippet } ».
+css-attribute-selector-bad-value = Identificant o cadena per la valor esperada dins un selector d'atribut, mas « { $snippet } » es estat trobat.
+css-pseudo-selector-bad-name = Identificant per pseudoclassa o pseudoelement esperat, mas « { $snippet } » es estat trobat.
+css-pseudo-selector-end-or-user-action = Fin de selector o pseudòclassa d'accion utilizaire esperat aprèp un pseudòelement mas pseudòclassa « { $snippet } » trobada.
+css-pseudo-selector-unknown = Pseudoclassa o pseudoelement « { $snippet } » desconegut.
+css-pseudo-class-argument-not-identifier = Identificant per paramètre de pseudoclassa esperat, mas « { $snippet } » es estat trobat.
+css-never-matching-host-selector = Lo selector :host dins « { $snippet } » es pas sens caracteristica e correspondrà pas jamai a res. Benlèu aviatz l’idèa d’utilizar :host() ?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operator pas esperat a la lista dels mèdias
+css-media-query-unexpected-token = Geton pas esperat « { $snippet } » a la lista dels mèdias
+css-media-query-expected-feature-name = Nom de foncionalitat media esperat mas « { $snippet } » trobat.
+css-media-query-min-max-without-value = Las foncionalitats de media amb min- or max- devon aver una valor.
+css-media-query-invalid-feature-value = Valor invalida trobada per la foncionalitat de media.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = La valor del contorn es tròp importanta per l'estil « dashed » (lo limit es 100000 px). Lo rendut se donarà amb l'estil « solid ».
+css-border-radius-too-large-dotted = La valor del contorn es tròp importanta per l'estil « dotted » (lo limit es 100000 px). Lo rendut se donarà amb l'estil « solid ».
