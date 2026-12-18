@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = r
 profile-has-selectable-profiles-title = Ezin da ezabatu beste profiletara lotuta dagoen profil bat
 profile-has-selectable-profiles-message = Profil hau ezabatzeko, ireki ezazu eta hautatu 'Kudeatu profilak' aukera { -brand-short-name } menuko profilen atalean. Hemen sortutako gainerako profilak ezabatzean, about:profiles helbidera itzul zaitezke eta profil hau ezabatu.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Berrabiarazi { -brand-short-name }
+profile-selection-flush-failed-exit-button = Irten
