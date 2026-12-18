@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = جہڑیلے تُہاݙا ڈیٹا خلاف ورزی تِھین٘دی پئی ہووے تاں چِتاوݨیاں گِھنّو۔
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } گھنو
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = اپݨی ویب سائٹ فوراً بݨاؤ تے اپݨا ذاتی کسٹم ڈومین مفت وچ ڄوڑو۔
-more-from-moz-solo-button = آزماؤ { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } اے آئی ویب سائٹ کریٹر
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = مفت، جامع گائیڈز تے ریفرنسز نال ویب ڈیویلپمنٹ سکھو۔
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = ہک تیز ایپ وچ اپݨی ای میل، کیلنڈرز تے رابطیاں تک رسائی ڳھنو۔
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = اپݨی ویب سائٹ فوراً بݨاؤ تے اپݨا ذاتی کسٹم ڈومین مفت وچ ڄوڑو۔
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = ساڈے تازہ ترین خیالاں تے تجرباتی ٹیکنالوجیز کوں ایکسپلور کرو۔
     .label = { -vendor-short-name } نویاں پراڈکٹس
@@ -104,7 +95,5 @@ more-from-moz-mdn-box-link =
     .label = MDN تک رسائی
 more-from-moz-thunderbird-box-link =
     .label = ڳھنو { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = آزماؤ { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = نویاں پراڈکٹس ݙیکھو

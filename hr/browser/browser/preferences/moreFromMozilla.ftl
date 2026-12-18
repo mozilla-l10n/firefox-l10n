@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Primaj obavijesti o povredi tvojh podataka.
 more-from-moz-mozilla-monitor-button = Nabavi { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Stvori svoju web-stranicu i poveži vlastitu prilagođenu domenu besplatno.
-more-from-moz-solo-button = Isprobaj { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } izrađivač web-stranica pomoću umjetne inteligencije
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Nauči programirati za web uz besplatne, detaljne tutorijale i poveznice.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Upravljanje preglednikom za regulirane i sigurnosno osjetljive organizacije.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = U tren oka stvori svoju web stranicu i spoji svoju vlastitu domenu besplatno.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Istraži naše najnovije ideje i eksperimentalne tehnologije.
     .label = Novi proizvodi od { -vendor-short-name(case: "gen") }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Nabavi { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Saznaj više o { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Isprobaj { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Pogledaj nove proizvode

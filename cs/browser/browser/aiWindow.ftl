@@ -447,6 +447,14 @@ ai-smart-form-fill-autocomplete-open-tabs = Otevřete stránky související s t
 ai-smart-form-fill-close-review-button =
     .label = Zavřít
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } zdroj
+        [few] { $count } zdroje
+       *[other] { $count } zdrojů
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -458,12 +466,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Upravit zdroje
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Úprava zdrojů
+ai-smart-form-fill-saved-addresses-heading = Uložené adresy
 ai-smart-form-fill-suggested-tabs-heading = Navrhované panely
 ai-smart-form-fill-other-tabs-heading = Další panely
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Přepnout výběr panelu „{ $tabTitle }“
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Přepnout výběr uložené adresy pro „{ $address }“
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Zrušit
 ai-smart-form-fill-accept-tab-select-button =
@@ -505,3 +518,51 @@ ai-smart-form-fill-error-heading = Návrhy se nepodařilo přidat
 ai-smart-form-fill-error-description = Něco se nepovedlo. Zkuste to znovu: vyberte pole formuláře a zvolte možnost Vyplnit ze zdrojů.
 ai-smart-form-fill-try-again-button =
     .label = Zkusit znovu
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Úkoly
+    .tooltiptext = Úkoly
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Úkoly
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nové shody
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nedávné
+smartwindow-tasks-panel-empty-description = Popište změnu, kterou chcete na vybraných stránkách sledovat. { -smart-window-brand-name } vás upozorní, jakmile ji zaznamená.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Sledovat tuto stránku
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Shoda
+smartwindow-tasks-panel-result-no-match = Žádná shoda
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Kontrola se nezdařila
+smartwindow-tasks-panel-create = Vytvořit úkol
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Vytvořit úkol
+    .title = Dosáhli jste maximálního počtu aktivních úkolů. Pozastavením nebo odstraněním jednoho přidáte další.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Vytvoření úkolu
+smartwindow-tasks-panel-manage = Spravovat úkoly
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Shoda nalezena
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } nalezlo shodu na stránce, kterou sledujete.
+        [one] { -smart-window-brand-name } nalezlo shodu na stránkách, které sledujete.
+        [few] { -smart-window-brand-name } nalezlo shodu na stránkách, které sledujete.
+       *[other] { -smart-window-brand-name } nalezlo shodu na stránkách, které sledujete.
+    }
+smartwindow-tasks-notification-snooze = Odložit
+smartwindow-tasks-notification-dismiss = Zavřít

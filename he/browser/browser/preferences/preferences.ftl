@@ -106,9 +106,6 @@ should-restart-title = הפעלת { -brand-short-name } מחדש
 should-restart-ok = הפעלת { -brand-short-name } מחדש כעת
 cancel-no-restart-button = ביטול
 restart-later = הפעלה מחדש מאוחר יותר
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>‏{ $name }</strong> שולטת בהגדרה זו.
@@ -793,9 +790,6 @@ browsing-cfr-features =
     .accesskey = ת
 browsing-group =
     .label = דפדוף
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = נגישות
 preferences-default-zoom-select =
@@ -910,9 +904,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = הרחבה ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = דף בית מותאם אישית
 home-custom-homepage-subpage =
     .heading = דף בית מותאם אישית
@@ -928,9 +919,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = אתרים ששמרת או ביקרת בהם
 home-prefs-shortcuts-by-option-sponsored =
     .label = קיצורי דרך ממומנים
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = סיפורים מומלצים
 home-prefs-recommended-by-description-generic = תוכן יוצא דופן שנבחר בקפידה על־ידי משפחת { -brand-product-name }
@@ -1206,11 +1194,6 @@ sync-signedin-login-failure = נא להיכנס לחשבון כדי להתחבר
 sync-signedin-login-failure2 =
     .description = יש להיכנס שוב כדי להתחבר מחדש ולהתחיל לסנכרן את הנתונים שלך.
     .label = התנתקת מ־{ $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1476,9 +1459,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = מידע נוסף
 forms-windows-sso-desc = ניהול חשבונות בהגדרות במכשיר
 windows-passkey-settings-label = ניהול passkeys בהגדרות המערכת
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = קבלת סיוע בהגנה על המידע שלך ברשת ב־{ -brand-short-name }.
     .label = הגדרות חלונית הפרטיות
@@ -1839,9 +1819,6 @@ content-blocking-fingerprinters = רכיבי זהות דיגיטלית
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = רכיבי זהות דיגיטלית ידועים וחשודים
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = הגנת עוגיות מלאה מגבילה עוגיות לאתר שבו אתה נמצא, כך שרכיבי מעקב לא יכולים להשתמש בהן כדי לעקוב אחריך בין אתרים.
 content-blocking-etp-standard-tcp-rollout-learn-more = מידע נוסף

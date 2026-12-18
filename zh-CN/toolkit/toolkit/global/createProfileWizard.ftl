@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = 创建配置文件向导
     .style = min-width: 45em; min-height: 32em;
+    .title = 创建配置文件向导
 
 ## First wizard page
 

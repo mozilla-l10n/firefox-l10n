@@ -64,6 +64,3 @@ profile-selection-delete-files-button = Dosyaları sil
 profile-selection-dont-delete-files-button = Dosyaları silme
 profile-selection-deletion-failed-title = Silme Muvaffaqiyetsiz
 profile-selection-deletion-failed-message = Profil silinamadı çünki qullanımda olabilir.
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

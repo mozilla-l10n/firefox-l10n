@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = ပရိုဖိုင် ပျောက်ဆုံးနေပါတယ်
 profile-missing-message = သင့်ရဲ့ { -brand-product-name } ပရိုဖိုင် ကို ဆွဲတင်လို့မရပါ။ ပရိုဖိုင် ပျောက်ဆုံးနေတာသော်လည်းကောင်း အသုံးပြုခွင့်မရတာသော်လည်းကောင်း ဖြစ်နိုင်ပါတယ်။
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -33,16 +33,3 @@ autocomplete-use-generated-password = Kasuta turvaliselt genereeritud parooli
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } salvestab selle parooli selle saidi jaoks.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Sellelt saidilt
-
-## Secondary actions shown on form autocomplete dropdown rows.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Confirmation shown before a record is removed from the autocomplete dropdown.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Device sign-in prompt shown before a password is removed from the autocomplete
-## dropdown. The -win and -macosx variants are selected at runtime; other platforms
-## do not support device sign-in and fall back to the Primary Password dialog.
-

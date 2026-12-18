@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = ಪ್ರೊಫೈಲ್ ಕಾಣೆಯಾಗಿದೆ
 profile-missing-message = ನಿಮ್ಮ { -brand-product-name } ಪ್ರೊಫೈಲನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಅದು ಕಾಣೆಯಾಗಿರಬಹುದು ಅಥವ ನಿಲುಕಿಸಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಿರದೆ ಇರಬಹುದು.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

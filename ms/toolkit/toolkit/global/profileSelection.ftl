@@ -64,6 +64,3 @@ profile-selection-delete-files-button = Buang Fail
 profile-selection-dont-delete-files-button = Jangan Buang Profil
 profile-selection-deletion-failed-title = Gagal Membuang
 profile-selection-deletion-failed-message = Profil tidak dapat dihapuskan kerana sedang digunakan.
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

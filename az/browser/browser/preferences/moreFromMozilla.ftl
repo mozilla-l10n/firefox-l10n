@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Məlumatlarınız sızmada olduqda xəbərdarlıqlar alın.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } əldə et
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Veb-saytınızı dərhal yaradın və öz xüsusi domeninizi pulsuz qoşun.
-more-from-moz-solo-button = { -solo-ai-brand-name } sına
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } Süni İntellekt Veb-sayt Yaradıcısı
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Pulsuz, əhatəli bələdçilər və arayışlarla veb tərtibatını öyrənin.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Tənzimlənən və təhlükəsizliyə həssas təşkilatlar üçün səyyah idarəetməsi.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Veb-saytınızı dərhal yaradın və öz xüsusi domeninizi pulsuz qoşun.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Ən son ideyalarımızı və eksperimental texnologiyalarımızı kəşf edin.
     .label = { -vendor-short-name } Yeni Məhsullar
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } əldə et
 more-from-moz-firefox-enterprise-box-link =
     .label = { -firefox-enterprise-brand-name } haqqında öyrənin
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } sına
 more-from-moz-new-products-box-link =
     .label = Yeni məhsullara bax

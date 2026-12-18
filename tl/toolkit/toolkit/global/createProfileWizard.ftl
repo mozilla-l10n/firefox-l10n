@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Wizard sa Paglikha ng Profile
     .style = min-width: 45em; min-height: 32em;
+    .title = Wizard sa Paglikha ng Profile
 
 ## First wizard page
 

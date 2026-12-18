@@ -34,12 +34,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Fáðu tilkynningar þegar gögnin þín hafa komið við sögu í gagnaráni.
 more-from-moz-mozilla-monitor-button = Fáðu þér { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Búðu til þitt eigið vefsvæði í hvelli og tengdu þitt eigið sérsniðið lén ókeypis.
-more-from-moz-solo-button = Prófaðu { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI-vefsíðugerð
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Lærðu vefþróun með ókeypis, ítarlegum leiðbeiningum og heimildum.

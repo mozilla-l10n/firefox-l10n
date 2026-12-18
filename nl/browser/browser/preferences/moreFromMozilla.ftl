@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Ontvang waarschuwingen wanneer uw gegevens voorkomen in een datalek.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } downloaden
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Maak direct uw website en koppel gratis uw eigen aangepaste domein.
-more-from-moz-solo-button = { -solo-ai-brand-name } proberen
-more-from-moz-solo-title-2 = { -solo-ai-brand-name }-AI-websitemaker
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Leer webontwikkeling met gratis, uitgebreide gidsen en referenties.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Browsergovernance voor gereguleerde en beveiligingsgevoelige organisaties.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Maak in een handomdraai uw website en verbind gratis uw eigen aangepaste domein.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Verken onze nieuwste ideeën en experimentele technologieën.
     .label = Nieuwe producten van { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } downloaden
 more-from-moz-firefox-enterprise-box-link =
     .label = Meer info over { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } proberen
 more-from-moz-new-products-box-link =
     .label = Nieuwe producten bekijken

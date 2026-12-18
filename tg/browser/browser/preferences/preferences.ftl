@@ -93,9 +93,6 @@ should-restart-title = Аз нав оғоз кардани «{ -brand-short-name
 should-restart-ok = «{ -brand-short-name }» ҳозир аз нав оғоз карда шавад
 cancel-no-restart-button = Бекор кардан
 restart-later = Баъдтар аз нав оғоз карда шавад
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> ин танзимро идора мекунад.
@@ -564,9 +561,6 @@ update-in-progress-ok-button = &Рад кардан
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Идома додан
 
-## About Firefox
-
-
 ## Firefox updates
 
 update-application-suppress-prompts-heading =
@@ -581,9 +575,6 @@ support-get-help =
     .label = Гирифтани кумак
 support-share-ideas =
     .label = Паҳн кардани фикру ақидаҳо ва изҳори назар
-
-## Firefox newsletter
-
 
 ## General Section - Performance
 
@@ -642,9 +633,6 @@ browsing-cfr-features =
     .accesskey = Т
 browsing-group =
     .label = Тамошобинӣ
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Қобилияти дастрасӣ
 preferences-default-zoom-select =
@@ -655,9 +643,6 @@ preferences-fonts-size =
 preferences-fonts-advanced-settings =
     .label = Танзимоти иловагӣ
     .accesskey = Т
-
-## General Section - Proxy
-
 
 ## Home Section
 
@@ -747,9 +732,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Васеъшавӣ ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Саҳифаи асосии фармоишӣ
 home-custom-homepage-subpage =
     .heading = Саҳифаи асосии фармоишӣ
@@ -765,9 +747,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сомонаҳое, ки шумо нигоҳ медоред ё ба онҳо ворид мешавед
 home-prefs-shortcuts-by-option-sponsored =
     .label = Миёнбурҳои сарпарастӣ
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Ҳикояҳои тавсияшуда
 home-prefs-recommended-by-description-generic = Муҳтавои мустасно аз тарафи оилаи «{ -brand-product-name }» дастгирӣ карда мешавад
@@ -970,11 +949,6 @@ sync-signedin-login-failure = Лутфан, барои аз нав пайвас�
 sync-signedin-login-failure2 =
     .description = Барои аз нав пайваст шудан ва оғоз кардани ҳамоҳангсозии маълумоти худ, лутфан, ворид шавед.
     .label = Шумо аз { $email } баромадед
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1201,9 +1175,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Маълумоти бештар
 forms-windows-sso-desc = Ҳисобҳоро дар танзимоти дастгоҳи худ идора кунед
 windows-passkey-settings-label = Идоракунии шоҳкалидҳо дар танзимоти низоми компютерӣ
-
-## Privacy Panel Settings
-
 
 ## OS Authentication dialog
 
@@ -1477,9 +1448,6 @@ content-blocking-fingerprinters = Хонандаи нақши ангушт
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Хонандаи нақши ангуштони маълум ва гумонбар
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = «Муҳофизати пурра аз кукиҳо» ҳамаи кукиҳоро аз сомонаи ҷорие, ки шумо тамошо карда истодаед, нигоҳ медорад, то ки васоити пайгирӣ шуморо байни сомонаҳо назорат карда натавонанд.
 content-blocking-etp-standard-tcp-rollout-learn-more = Маълумоти бештар
@@ -1573,19 +1541,6 @@ permissions-notification2 =
     .label = Огоҳномаҳо
 pane-permissions-data-title2 = Иҷозатҳо ва маълумот
     .title = Иҷозатҳо ва маълумот
-
-## Options of the dropdown on each row of the website notifications list.
-## If notifications can also be delivered while the browser is closed, the
-## options are "Always", "When { -brand-short-name } is open" and "Never".
-## Otherwise they are "Allow" and "Never".
-
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -1751,10 +1706,6 @@ preferences-doh-select-resolver-label =
 preferences-doh-header2 =
     .heading = «DNS» тавассути «HTTPS»
 
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
-
 ## Connection and software security section
 
 preferences-connection-link-button =
@@ -1837,9 +1788,3 @@ preferences-etp-custom-suspect-fingerprinting-protection-enabled =
     .label = Хонандаи нақши ангуштони номаълум
 preferences-etp-custom-suspect-fingerprinting-protection-enabled-context =
     .aria-label = Хонандаи нақши ангуштони номаълум
-
-## Warnings section
-
-
-## Referrals Section
-

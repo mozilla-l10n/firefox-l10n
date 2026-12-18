@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Gin makwako peke
 profile-missing-message = Cano profile mamegi { -brand-product-name } pe olare. Twero bedo pe onyo pe nonge.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -64,6 +64,3 @@ profile-selection-delete-files-button = ફાઇલો દૂર કરો
 profile-selection-dont-delete-files-button = ફાઇલો દૂર ન કરો
 profile-selection-deletion-failed-title = કાઢી નાખવામાં નિષ્ફળ
 profile-selection-deletion-failed-message = પ્રોફાઇલ ઉપયોગમાં હોઈ શકે તેથી કાઢી નાખી શકાતી નથી.
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

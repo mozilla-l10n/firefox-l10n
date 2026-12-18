@@ -38,7 +38,6 @@
         [loc] Firefoksie Enterprise
        *[nom] Firefox Enterprise
     }
--solo-ai-brand-name = Solo
 -thunderbird-brand-name =
     { $case ->
         [gen] Mozilli Thunderbird

@@ -18,8 +18,9 @@ screenshots-notification-link-copied-details = आपके शॉट के ल
 screenshots-notification-image-copied-title = शॉट प्रतिलिपि बनाई गई
 screenshots-notification-image-copied-details = आपके शॉट के लिंक क्लिपबोर्ड पर कॉपी किए गए हैं. पेस्ट करने के लिए { screenshots-meta-key }-V दबाएँ.
 
-## The below strings are used to capture keydown events so the strings should
-## not be changed unless the keyboard layout in the locale requires it.
+## These are the letters shown in the copy and download button tooltips.
+## Changing them will not change the shortcut, which always uses the C and S
+## keys, so they should not be changed.
 
 screenshots-component-download-key = S
 screenshots-component-copy-key = C

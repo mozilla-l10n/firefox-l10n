@@ -39,11 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = ඔබගේ දත්ත උල්ලංඝනය වී ඇති විට ඇඟවීම් ලබා ගන්න.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } ගන්න
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = ඔබගේ අඩවිය ක්‍ෂණිකව සාදා නොමිලේ ඔබගේම අභිරුචි වසමක් සම්බන්ධ කරන්න.
-more-from-moz-solo-button = { -solo-ai-brand-name } බලන්න.
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-title2 = { -mdn-brand-name }
@@ -64,9 +59,6 @@ more-from-moz-new-products-button = නව නිෂ්පාදන බලන්
 more-from-moz-mozilla-monitor-card =
     .description = නොමිලේ පරික්‍ෂාවකින් අන්තර්ජාලය තුළ ඔබගේ පෞද්ගලික තොරතුරු හෙළි වී ඇත්නම් කොතැනදැයි සොයා බලන්න.
     .label = { -mozmonitor-brand-name }
-more-from-moz-solo-card-1 =
-    .description = ඔබගේ අඩවිය ක්‍ෂණිකව සාදා නොමිලේ ඔබගේම අභිරුචි වසමක් සම්බන්ධ කරන්න.
-    .label = { -solo-ai-brand-name }
 more-from-moz-mozilla-monitor-box-link =
     .label = { -monitor-brand-short-name } ගන්න
 more-from-moz-mozilla-vpn-box-link =
@@ -77,7 +69,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } ගන්න
 more-from-moz-firefox-enterprise-box-link =
     .label = { -firefox-enterprise-brand-name } ගැන දැනගන්න
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } බලන්න
 more-from-moz-new-products-box-link =
     .label = නව නිෂ්පාදන බලන්න

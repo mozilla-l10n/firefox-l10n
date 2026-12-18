@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Erhalten Sie Warnungen, wenn Ihre Daten von einem Leck betroffen sind.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } holen
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Erstellen Sie Ihre Website im Handumdrehen und verbinden Sie kostenlos Ihre eigene Domain.
-more-from-moz-solo-button = { -solo-ai-brand-name } ausprobieren
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } KI Website-Ersteller
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Lernen Sie Web-Entwicklung mit kostenlosen, umfassenden Anleitungen und Referenzen.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Browser-Governance für regulierte und sicherheitsbewusste Organisationen.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Erstellen Sie Ihre Website sofort und verbinden Sie Ihre eigene benutzerdefinierte Domain kostenlos.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Entdecken Sie unsere neuesten Ideen und experimentellen Technologien.
     .label = { -vendor-short-name } neue Produkte
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Holen Sie sich { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Mehr über { -firefox-enterprise-brand-name } erfahren
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } ausprobieren
 more-from-moz-new-products-box-link =
     .label = Neue Produkte ansehen

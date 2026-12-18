@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = 데이터가 유출되면 알림을 받으세요.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } 받기
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = 즉시 웹 사이트를 만들고 나만의 도메인을 무료로 연결하세요.
-more-from-moz-solo-button = { -solo-ai-brand-name } 사용해보기
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI 웹 사이트 생성기
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = 무료 종합 가이드와 참조 자료를 통해 웹 개발을 배워보세요.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = 규제를 받고 보안에 민감한 조직을 위한 브라우저 거버넌스입니다.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = 웹 사이트를 즉시 만들고, 무료로 나만의 도메인을 연결하세요.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = 최신 아이디어와 실험적인 기술을 살펴보세요.
     .label = { -vendor-short-name } 새 제품
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } 받기
 more-from-moz-firefox-enterprise-box-link =
     .label = { -firefox-enterprise-brand-name }에 대해 알아보기
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } 사용해보기
 more-from-moz-new-products-box-link =
     .label = 새 제품 보기

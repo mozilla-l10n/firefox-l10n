@@ -124,9 +124,6 @@ should-restart-ok =
     }
 cancel-no-restart-button = Откажи
 restart-later = Поново покрени касније
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> контролише ово подешавање.
@@ -699,9 +696,6 @@ support-get-help =
 support-share-ideas =
     .label = Поделите идеје и повратне информације
 
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Сазнајте више
@@ -779,9 +773,6 @@ browsing-cfr-features =
     .accesskey = ф
 browsing-group =
     .label = Прегледање
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Приступачност
 preferences-default-zoom-select =
@@ -894,9 +885,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Додатак ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Прилагођена почетна страница
 home-custom-homepage-subpage =
     .heading = Прилагођена почетна страница
@@ -912,9 +900,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сачувани или посећени сајтови
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонзорисане пречице
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Препоручене приче
 home-prefs-recommended-by-description-generic = Изузетан садржај који припрема { -brand-product-name } породица
@@ -1168,11 +1153,6 @@ sync-signedin-login-failure = Пријавите се да поново пове
 sync-signedin-login-failure2 =
     .description = Пријавите се поново да бисте се поново повезали и започели усклађивање својих података.
     .label = Одјављени сте са { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1403,9 +1383,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Сазнајте више
 forms-windows-sso-desc = Управљајте налозима у подешавањима вашег уређаја
 windows-passkey-settings-label = Управљајте приступним кључевима у системским подешавањима
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Прибавите помоћ за заштиту ваших информација на мрежи у { -brand-short-name }-у.
     .label = Подешавања површи приватности
@@ -1748,9 +1725,6 @@ content-blocking-fingerprinters = Сакупљачи дигиталних оти
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Познати и сумњиви сакупљачи дигиталних отисака
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Свеобухватна заштита од колачића везује колачиће за сајт на ком се тренутно налазите, тако да елементи за праћење не могу да их користе за даље праћење.
 content-blocking-etp-standard-tcp-rollout-learn-more = Сазнајте више
@@ -1859,19 +1833,6 @@ permissions-data-section =
     .heading = Дозволе и подаци
 pane-permissions-data-title2 = Дозволе и подаци
     .title = Дозволе и подаци
-
-## Options of the dropdown on each row of the website notifications list.
-## If notifications can also be delivered while the browser is closed, the
-## options are "Always", "When { -brand-short-name } is open" and "Never".
-## Otherwise they are "Allow" and "Never".
-
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -2123,10 +2084,6 @@ preferences-doh-custom-provider-label =
     .aria-label = Унесите произвољну адресу достављача
 preferences-doh-header2 =
     .heading = DNS преко HTTPS-а
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
 
 ## Connection and software security section
 

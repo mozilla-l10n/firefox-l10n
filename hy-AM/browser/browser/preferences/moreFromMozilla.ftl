@@ -38,11 +38,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Ստացեք ծանուցումներ՝ երբ Ձեր տվյալներն արտահոսում են
 more-from-moz-mozilla-monitor-button = Ստանալ { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-button = Փորձեք { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } ԱԲ վեբ-կայքի ստեղծող
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-button = Սովորեք վեբ մշակում
@@ -70,9 +65,6 @@ more-from-moz-firefox-mobile-email-link = Ուղարկեք ներբեռնման 
 more-from-moz-mozilla-monitor-card =
     .description = Անվճար սկանավորման միջոցով պարզեք, թե որտեղ են ձեր անձնական տվյալները բացահայտվել առցանց։
     .label = { -mozmonitor-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Ստեղծեք ձեր կայքը անմիջապես և միացրեք ձեր սեփական դոմեյնը անվճար։
-    .label = { -solo-ai-brand-name }
 more-from-moz-mozilla-monitor-box-link =
     .label = Ստանալ { -monitor-brand-short-name }-ը
 more-from-moz-mozilla-vpn-box-link =
@@ -83,7 +75,5 @@ more-from-moz-mdn-box-link =
     .label = Մուտք MDN-ին
 more-from-moz-thunderbird-box-link =
     .label = Ստանալ { -thunderbird-brand-short-name }-ը
-more-from-moz-solo-box-link =
-    .label = Փորձեք { -solo-ai-brand-name }-ը
 more-from-moz-new-products-box-link =
     .label = Տեսեք նոր ապրանքները

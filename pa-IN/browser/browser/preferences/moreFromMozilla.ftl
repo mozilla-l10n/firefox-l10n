@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = ਜਦੋਂ ਤੁਹਾਡੇ ਡਾਟੇ ਨੂੰ ਸੰਨ੍ਹ ਲੱਗੇ ਤਾਂ ਚੇਤਾਵਨੀਆਂ ਲਵੋ।
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } ਲਵੋ
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = ਆਪਣੀ ਵੈੱਬਸਾਈਟ ਫ਼ੌਰਨ ਬਣਾਓ ਅਤੇ ਮੁਫ਼ਤ ਵਿੱਚ ਆਪਣੀ ਪਸੰਦੀਦਾ ਡੋਮੇਨ ਨਾਲ ਕਨੈਕਟ ਕਰੋ।
-more-from-moz-solo-button = { -solo-ai-brand-name } ਨੂੰ ਅਜ਼ਮਾਓ
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI ਵੈੱਬਸਾਈਟ ਸਿਰਜਣਹਾਰ
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = ਮੁਫ਼ਤ, ਸੰਪੂਰਨ ਗਾਈਡਾਂ ਅਤੇ ਹਵਾਲਿਆਂ ਨਾਲ ਵੈੱਬ ਡਿਵੈਲਪਮੈਂਟ ਸਿੱਖੋ।
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = ਰੈਗੂਲੇਟ ਕੀਤੀਆਂ ਅਤੇ ਸੁਰੱਖਿਆ ਲਈ ਸੰਵੇਦਨਸ਼ੀਲ ਸੰਗਠਨਾਂ ਲਈ ਬਰਾਊਜ਼ਰ ਪ੍ਰਬੰਧ।
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = ਆਪਣੀ ਵੈੱਬਸਾਈਟ ਫ਼ੌਰਨ ਬਣਾਓ ਅਤੇ ਆਪਣੀ ਖੁਦ ਦੀ ਡੋਮੇਨ ਨਾਲ ਮੁਫ਼ਤ ਵਿੱਚ ਕਨੈਕਟ ਕਰੋ।
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = ਸਾਡੇ ਨਵੇਂ ਵਿਚਾਰਾਂ ਅਤੇ ਤਜਰਬੇ ਅਧੀਨ ਤਕਨੀਕਾਂ ਦੀ ਛਾਣਬੀਣ ਕਰੋ।
     .label = { -vendor-short-name } ਨਵੇਂ ਉਤਪਾਦ
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } ਲਵੋ
 more-from-moz-firefox-enterprise-box-link =
     .label = { -firefox-enterprise-brand-name } ਬਾਰੇ ਜਾਣੋ
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } ਨੂੰ ਅਜ਼ਮਾਓ
 more-from-moz-new-products-box-link =
     .label = ਨਵੇਂ ਉਤਪਾਦ ਵੇਖੋ

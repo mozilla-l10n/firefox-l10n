@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = Атрибутът „coords“ на �
 layout-image-map-poly-wrong-number-of-coords = Атрибутът „coords“ на етикета <area shape="poly"> не е във формата „x1,y1,x2,y2…“.
 layout-image-map-poly-odd-number-of-coords = Атрибутът „coords“ на етикета <area shape="poly"> има липсваща координата „y“ (правилният формат е „x1,y1,x2,y2…“).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = Неразпознато кльомба-правило и�
 css-namespace-unexpected-token = Неочакван токен вътре в @namespace: „{ $snippet }“.
 css-keyframes-bad-name = Очакваше се идентификатор на име на правило @keyframes.
 css-unknown-font-face-descriptor = Неизвестен дескриптор „{ $snippet }“ в правило @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

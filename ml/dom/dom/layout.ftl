@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ടാഗിന�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly">ടാഗിന്റെ  "coords"  വിശേഷത  "x1,y1,x2,y2 ..." എന്ന ക്റമത്തിലല്ല.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly">ടാഗിന്റെ  "coords"  വിശേഷതയില്‍ അവസാനമുള്ള "y" കോറ്‍ഡിനേറ്റ് ലഭ്യമല്ല(ശരിയായ ക്റമം "x1,y1,x2,y2 ..."എന്നാകുന്നു).
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = അപരിചിതമായ  at-rule അല്ലെങ
 css-namespace-unexpected-token = @namespace-നുള്ളില്‍ അപ്രതീക്ഷിതമായ ടോക്കന്‍: '{ $snippet }'
 css-keyframes-bad-name = @keyframes നിയമത്തിന്റെ പേരു് പ്രതീക്ഷിയ്ക്കുന്ന ഐഡന്റിഫയര്‍.
 css-unknown-font-face-descriptor = @font-face നിയമത്തിന്റെ അപരിചിതമായ വിശദീരണം '{ $snippet }'.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -68,6 +56,3 @@ css-pseudo-class-argument-not-identifier = pseudo-class പരാമീറ്റ
 css-media-query-expected-feature-name = മീഡിയാ വിശേഷതാ നാമം പ്രതീക്ഷിച്ചു, പക്ഷേ ലഭ്യമായതു് '{ $snippet }'.
 css-media-query-min-max-without-value = min- അല്ലെങ്കില്‍ max- ഉള്ള മീഡിയാ വിശേഷതകള്‍ക്കു് ഒരു മൂല്ല്യമുണ്ടായിരിയ്ക്കണം.
 css-media-query-invalid-feature-value = മീഡിയാ വിശേഷതയ്ക്കു് തെറ്റായ മൂല്ല്യം ലഭ്യമായി.
-
-## CSS rendering warnings, reported in the web console.
-

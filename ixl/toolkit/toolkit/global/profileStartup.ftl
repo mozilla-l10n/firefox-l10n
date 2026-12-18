@@ -9,14 +9,3 @@
 # Used as the title of the prompt, and as the label of the button closing
 # the running copy of the application.
 profile-locked-title = Jupa { -brand-product-name }
-
-## Prompt displayed at startup when the profile can’t be found.
-
-
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
-##
-

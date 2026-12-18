@@ -33,16 +33,3 @@ autocomplete-use-generated-password = Utilitza una contrasenya generada segura
 autocomplete-generated-password-will-be-saved = El { -brand-shorter-name } desarà la contrasenya d'este lloc web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = D'este lloc web
-
-## Secondary actions shown on form autocomplete dropdown rows.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Confirmation shown before a record is removed from the autocomplete dropdown.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Device sign-in prompt shown before a password is removed from the autocomplete
-## dropdown. The -win and -macosx variants are selected at runtime; other platforms
-## do not support device sign-in and fall back to the Primary Password dialog.
-

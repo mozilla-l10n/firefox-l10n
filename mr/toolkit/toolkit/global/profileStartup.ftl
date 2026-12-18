@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = प्रोफाइल आढळले नाही
 profile-missing-message = आपले { -brand-product-name } प्रोफाइल लोड करणे अशक्य. कदाचित आढळण्याजोगी नसावे किंवा प्रवेश अशक्य असावे.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

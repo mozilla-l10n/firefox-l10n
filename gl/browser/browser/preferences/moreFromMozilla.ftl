@@ -34,11 +34,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Recibir alertas cando os teus datos estean nunha filtración.
 more-from-moz-mozilla-monitor-button = Obter { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Crea o teu sitio web ao instante e conecta o teu propio dominio personalizado de balde.
-more-from-moz-solo-button = Proba { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Aprende desenvolvemento web con guías e referencias gratuítas e completas.

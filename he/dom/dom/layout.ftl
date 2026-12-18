@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = The "coords" attribute of the <area sh
 layout-image-map-poly-wrong-number-of-coords = The "coords" attribute of the <area shape="poly"> tag is not in the "x1,y1,x2,y2 ..." format.
 layout-image-map-poly-odd-number-of-coords = The "coords" attribute of the <area shape="poly"> tag is missing the last "y" coordinate (the correct format is "x1,y1,x2,y2 ...").
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = Unrecognized at-rule or error parsing at-rule '{ $snippet 
 css-namespace-unexpected-token = Unexpected token within @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-unknown-font-face-descriptor = Unknown descriptor '{ $snippet }' in @font-face rule.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

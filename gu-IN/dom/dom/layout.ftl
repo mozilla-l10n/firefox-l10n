@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ટેગના 
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ટેગનું "coords" લક્ષણ એ "x1,y1,x2,y2 ..." બંધારણમાં નથી.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ટેગનું "coords" લક્ષણને છેલ્લો "y" અક્ષ ગુમ થયેલ છે (સાચું બંધારણ "x1,y1,x2,y2 ..." છે).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = અપરિચિત at-rule અથવા at-rule '{ $sni
 css-namespace-unexpected-token = @namespace માં અનિચ્છનિય ટોકન: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes નિયમનાં નામ માટે ઇચ્છિત ઓળખનાર.
 css-unknown-font-face-descriptor = @font-face નિયમમાં અજ્ઞાત વર્ણનકાર '{ $snippet }'.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Warnowanja dostaś, gaž waše daty su byli w źěrje datow.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } wobstaraś
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Napórajśo swójo websedło ned a zwěžćo swójsku domenu zadermo.
-more-from-moz-solo-button = Wopytajśo { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Twóriśel websedłow KI { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Wukniśo webwuwiśe z dermotnymi, wobšyrnymi rozpokazanjami a referencami.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Kontrola wobglědowaka za regulěrowane a na wěstotu źiwajuce organizacije.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Napórajśo ned swójo websedło a zwěžćo swójsku domenu zadermo.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Wuslěźćo naše nejnowše ideje a eksperimentelne technologije.
     .label = Nowe produkty { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } wobstaraś
 more-from-moz-firefox-enterprise-box-link =
     .label = Zgóńśo wěcej wó { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Wopytajśo { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Woglědajśo se nowe produkty

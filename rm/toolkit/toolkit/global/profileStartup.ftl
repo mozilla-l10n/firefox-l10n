@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Profil manca
 profile-missing-message = Tes profil { -brand-product-name } na po betg vegnir chargià. El n'exista betg u n'è betg accessibel.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

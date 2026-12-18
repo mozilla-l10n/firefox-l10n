@@ -38,11 +38,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Получавайте сигнали, когато вашите данни са били взломени.
 more-from-moz-mozilla-monitor-button = Вземете { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Създайте бързо ваш уеб сайт и свържете безплатно към собствен домейн.
-more-from-moz-solo-button = Опитайте { -solo-ai-brand-name }
-
 ## These strings are for the config-based (SRD) moreFromMozilla page using
 ## moz-promo, moz-fieldset (.label/.description), and moz-box-link (.label).
 

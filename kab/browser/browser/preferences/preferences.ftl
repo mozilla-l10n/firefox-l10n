@@ -70,9 +70,6 @@ should-restart-title = Ales asenker i { -brand-short-name }
 should-restart-ok = Ales asenker { -brand-short-name } tura
 cancel-no-restart-button = Sefsex
 restart-later = Ales asenker ticki
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> issenqad aɣewwar-a.
@@ -405,18 +402,6 @@ update-in-progress-ok-button = &Kkes
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kemmel
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Issin ugar
@@ -472,12 +457,6 @@ browsing-cfr-features =
 browsing-group =
     .label = Tunigin
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = Isfuyla d yiccaren imaynuten
@@ -526,9 +505,6 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Asiɣzef ({ $extension })
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Agbur { -firefox-home-brand-name }
@@ -540,9 +516,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Ismal i teskelseḍ neɣ wuɣur terziḍ
 home-prefs-shortcuts-by-option-sponsored =
     .label = Inegzumen yettwarefden
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Tiqsiḍin yelhan
 
@@ -618,9 +591,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = Amsedday n unadi amezwer
 
-## Containers Section
-
-
 ## Account and sync
 
 sync-group-label =
@@ -671,11 +641,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } ur ittusenqed ara.
 sync-signedin-login-failure = Ma ulac aɣilif sesteb akken ad tkecmeḍ { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -849,9 +814,6 @@ forms-windows-sso-learn-more-link = Issin ugar
 forms-windows-sso-desc = Sefrek imiḍanen deg yiɣewwaren n yibenk-ik·im
 windows-passkey-settings-label = Sefrek tisura n unekcum deg yiɣewwaren n unagraw
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -1010,9 +972,6 @@ content-blocking-all-windows-tracking-content = Agbur yettwaseqdec i uḍfaṛ d
 content-blocking-all-cross-site-cookies = Meṛṛa inagan n tuqqna gar yismal
 content-blocking-cryptominers = Ikripṭuminaren
 content-blocking-fingerprinters = Idsilen umḍinen
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Ammesten asemday mgal inagan n tuqqna itegg talast i yinagan n tuqqna ɣef usmel ideg telliḍ, ineḍfaren ur ssawaḍen ara ad ak·akem-ḍefren seg usmel ɣer wayeḍ.
 content-blocking-etp-standard-tcp-rollout-learn-more = Issin ugar
@@ -1078,19 +1037,6 @@ permissions-microphone2 =
     .label = Asawaḍ
 permissions-notification2 =
     .label = Ilɣa
-
-## Options of the dropdown on each row of the website notifications list.
-## If notifications can also be delivered while the browser is closed, the
-## options are "Always", "When { -brand-short-name } is open" and "Never".
-## Otherwise they are "Allow" and "Never".
-
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -1192,34 +1138,12 @@ preferences-doh-manage-exceptions =
     .label = Sefrek tisuraf
     .accesskey = f
 
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
-
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Tanarit
 downloads-folder-name = Isadaren
 
-## Appearance page
-
-
-## AI controls page
-
-
-## Privacy and security status card
-
-
 ## Enhanced Tracking Protection (ETP) status section
 
 preferences-etp-custom-cookie-behavior-isolate-cross-site-cookies =
     .label = Ɛzel inagan n tuqqna gar yismal
-
-## Warnings section
-
-
-## Referrals Section
-

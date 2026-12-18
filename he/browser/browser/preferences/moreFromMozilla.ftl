@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = קבלת התרעות כאשר הנתונים שלך היו חלק מדליפה.
 more-from-moz-mozilla-monitor-button = קבלת { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = יצירת אתר משלך באופן מיידי וחיבור המתחם המותאם אישית שלך בחינם.
-more-from-moz-solo-button = לנסות את { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI Website Creator
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = למידה של פיתוח אתרים בעזרת מדריכים מקיפים חינמיים.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = ניהול מדיניות דפדפן בארגונים מפוקחים ובארגונים בעלי דרישות אבטחה מחמירות.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = יצירת אתר אינטרנט באופן מיידי וחיבור מתחם מותאם אישית משלך בחינם.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = גלו את הרעיונות החדשים והטכנולוגיות הניסיוניות שלנו.
     .label = מוצרים חדשים של { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = קבלת { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = מידע נוסף על { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = לנסות את { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = הצגת מוצרים חדשים

@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Tog̃uahẽ kyhyjerã ne mba’ekuaarã oñemboguáramo.
 more-from-moz-mozilla-monitor-button = Erekóke { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Emoheñói ne ñanduti rendarã ha eiporu hendatee voi viru’ỹetére.
-more-from-moz-solo-button = Eiporu { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } IA ñanduti rogue moheñoiha
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Eikuaa ñanduti ñemboguata kuaukaha ndive ha opamba’e reigua ha tuichaháicha.
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = Eike ñanduti vevépe, arapapaha ha ñe’ẽrã tembiporu’i ipya’évape.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Emoheñói ne ñanduti rogue pya’e ha embojoaju ne rendaite teéva reiete.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Eikuaa ore remiandu ha tembiporupyahu ipyahuvéva.
     .label = { -vendor-short-name } Apopyre pyahu
@@ -106,7 +97,5 @@ more-from-moz-thunderbird-box-link =
     .label = Erekóke { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Eikuaave { -firefox-enterprise-brand-name } rehegua
-more-from-moz-solo-box-link =
-    .label = Eiporu { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Ehecha apopyre pyahu

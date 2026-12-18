@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = নিখোঁজ প্রোফাইল
 profile-missing-message = আপনার { -brand-product-name } প্রোফাইল লোড করা যায়নি। এটি হারিয়ে গেছে বা ঢোকা যাচ্ছে না।
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

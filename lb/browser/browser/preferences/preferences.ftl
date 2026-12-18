@@ -30,17 +30,6 @@ should-restart-title = { -brand-short-name } nei starten
 should-restart-ok = { -brand-short-name } elo nei starten
 cancel-no-restart-button = Ofbriechen
 restart-later = Méi spéit nei starten
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
-
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #

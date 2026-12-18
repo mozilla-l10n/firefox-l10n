@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Nawawala ang Profile
 profile-missing-message = Ang iyong { -brand-product-name } profile ay hindi maaring ikarga. Ito ay hindi mahanap o hindi ma-idirekta sa inyo.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

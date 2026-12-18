@@ -46,7 +46,6 @@
 -relay-brand-short-name = Relay
 -fakespot-brand-name = Fakespot
 -firefox-enterprise-brand-name = Firefox Enterprise
--solo-ai-brand-name = Solo
 -thunderbird-brand-name = Mozilla Thunderbird
 -thunderbird-brand-short-name = Thunderbird
 -mdn-brand-name = MDN web dokumenti

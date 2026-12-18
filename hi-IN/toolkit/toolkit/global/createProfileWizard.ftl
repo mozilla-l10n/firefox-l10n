@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = प्रोफाइल विज़ार्ड बनायें
     .style = min-width: 75em; min-height: 32em;
+    .title = प्रोफाइल विज़ार्ड बनायें
 
 ## First wizard page
 

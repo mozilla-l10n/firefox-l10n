@@ -34,11 +34,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Primajte obavještenja kada su vaši podaci zloupotrijebljeni.
 more-from-moz-mozilla-monitor-button = Preuzmite { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Kreirajte svoju web stranicu odmah i povežite vlastitu prilagođenu domenu besplatno.
-more-from-moz-solo-button = Isprobajte { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Naučite web razvoj uz besplatne, sveobuhvatne vodiče i reference.

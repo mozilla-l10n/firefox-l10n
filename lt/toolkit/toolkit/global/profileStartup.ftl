@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Profilis nerastas
 profile-missing-message = Nepavyko įkelti jūsų „{ -brand-product-name }“ profilio. Gali būti, kad jis pašalintas arba nepasiekiamas.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

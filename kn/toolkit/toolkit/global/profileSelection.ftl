@@ -62,6 +62,3 @@ profile-selection-delete-message =
     ನೀವು ಪ್ರೊಫೈಲ್‌ನ ಮಾಹಿತಿ ಕಡತಗಳನ್ನು ಅಳಿಸಲು ಬಯಸುತ್ತೀರೆ?
 profile-selection-delete-files-button = ಕಡತಗಳನ್ನು ಅಳಿಸಿಹಾಕು
 profile-selection-dont-delete-files-button = ಕಡತಗಳನ್ನು ಅಳಿಸಿಹಾಕಬೇಡ
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

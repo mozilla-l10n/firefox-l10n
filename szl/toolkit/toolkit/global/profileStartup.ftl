@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Chybio profilu
 profile-missing-message = Niy idzie zaladować profilu { -brand-product-name }. Zdo sie, iże go niy ma, abo je niydostympny.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

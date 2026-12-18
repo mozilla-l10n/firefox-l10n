@@ -49,6 +49,3 @@ profile-selection-invalid-name-message = ຊື່ໂປຣໄຟລ໌ “{ $na
 
 profile-selection-delete-title = ລົບໂປຣຟາຍ
 profile-selection-delete-files-button = ລົບໄຟລ໌
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

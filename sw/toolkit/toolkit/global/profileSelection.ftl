@@ -59,6 +59,3 @@ profile-selection-delete-message =
     Ungetaka kufuta faili za data ya profaili?
 profile-selection-delete-files-button = Futa Faili
 profile-selection-dont-delete-files-button = Usifute Faili
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

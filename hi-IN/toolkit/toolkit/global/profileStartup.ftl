@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = प्रोफाइल गुम
 profile-missing-message = आपका { -brand-product-name } प्रोफ़ाइल लोड नहीं किया जा सकता है. यह अनुपस्थित हो सकता है या पहुँच से बाहर.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

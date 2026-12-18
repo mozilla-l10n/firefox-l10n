@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = පැතිකඩ මඟහැරී ඇත
 profile-missing-message = ඔබගේ { -brand-product-name } පැතිකඩ පූරණය කළ නොහැකිය. එය මඟහැරී හෝ ප්‍රවේශ වීමට නොහැකිය.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

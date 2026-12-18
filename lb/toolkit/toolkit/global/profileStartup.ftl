@@ -13,11 +13,3 @@ profile-locked-title = { -brand-product-name } zoumaachen
 ## Prompt displayed at startup when the profile can’t be found.
 
 profile-missing-title = Profil feelt
-
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
-##
-

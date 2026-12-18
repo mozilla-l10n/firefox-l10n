@@ -11,6 +11,7 @@ taskbar-tab-urlbar-button-open =
     .tooltiptext = Ավելացնել ներդիրը խնդրագոտիում
 taskbar-tab-urlbar-button-close =
     .tooltiptext = Հեռացնել ներդիրը խնդրագոտուց
+taskbar-tab-urlbar-button-show = Ցուցադրել վեբ հավելվածի էջի գործողությունը
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:

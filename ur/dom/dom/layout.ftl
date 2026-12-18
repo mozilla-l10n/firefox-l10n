@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ٹیگ کے "coo
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ٹیگ کا "coords" وصف "x1,y1,x2,y2 ..." وضع میں نہیں ہے۔
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ٹیگ کے "coords" وصف کا آخری "y" معدد غائب ہے (صحیح وضع "x1,y1,x2,y2 ..." ہے)۔
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -47,10 +44,6 @@ css-unknown-at-rule = غیر پہچان ایٹ-رول یا ایٹ-رول '{ $sni
 css-namespace-unexpected-token = @namespace میں غیرمتوقع ٹوکن: '{ $snippet }'۔
 css-keyframes-bad-name = @keyframes کے قائدہ کا متوقع شناخت کنندہ نام۔
 css-unknown-font-face-descriptor = @font-face کے قائدہ میں نامعلوم ویورنک '{ $snippet }'۔
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

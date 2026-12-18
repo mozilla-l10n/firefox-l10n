@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Nhận thông báo khi dữ liệu của bạn bị rò rỉ.
 more-from-moz-mozilla-monitor-button = Sử dụng { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Tạo trang web của bạn ngay lập tức và kết nối tên miền tùy chỉnh của riêng bạn miễn phí.
-more-from-moz-solo-button = Thử { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Trình tạo trang web bằng AI của { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Tìm hiểu phát triển web với các hướng dẫn và tài liệu tham khảo miễn phí và toàn diện.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Quản trị trình duyệt dành cho các tổ chức chịu sự điều chỉnh và nhạy cảm về an ninh.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Tạo trang web của bạn ngay lập tức và kết nối với tên miền tùy chỉnh của riêng bạn hoàn toàn miễn phí.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Khám phá những ý tưởng và công nghệ thử nghiệm mới nhất của chúng tôi.
     .label = Sản phẩm mới của { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Nhận { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Tìm hiểu thêm về { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Thử { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Xem sản phẩm mới

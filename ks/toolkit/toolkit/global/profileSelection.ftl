@@ -62,6 +62,3 @@ profile-selection-delete-message =
     کیاہ توہیہ کْرواہ پسند ڈیلیٹ کرنِہ یم پروفایل ڈاٹا فایلْہ؟
 profile-selection-delete-files-button = فائلز كریو خئرج
 profile-selection-dont-delete-files-button = فائلز مئ كریو خئرج
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

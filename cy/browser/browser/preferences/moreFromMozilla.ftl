@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Derbyn rhybuddion pan fydd eich data wedi'i ddatgelu.
 more-from-moz-mozilla-monitor-button = Cael { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Crëwch eich gwefan yn syth a chysylltu'ch parth personol eich hun am ddim.
-more-from-moz-solo-button = Rhowch gynnig ar { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } Crëwr Gwefannau AI
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Dysgwch sut i ddatblygu'r we gyda chanllawiau a chyfeiriadau cynhwysfawr am ddim.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Rheoli porwr ar gyfer sefydliadau wedi'u rheoleiddio ac sy'n sensitif i ddiogelwch.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Crëwch eich gwefan yn syth a chysylltu i'ch parth cyfaddas am ddim.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Darllenwch am ei syniadau diweddaraf a'n technolegau arbrofol
     .label = Cynnyrch Newydd { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Cael { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Dysgu rhagor am { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Rhowch gynnig ar { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Gweld ein cynnyrch newydd

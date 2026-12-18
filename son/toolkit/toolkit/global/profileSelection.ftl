@@ -62,6 +62,3 @@ profile-selection-delete-message =
     War ga baa war ma alhal bayhaya tukey tuusu wala?
 profile-selection-delete-files-button = Tukey tuusu
 profile-selection-dont-delete-files-button = War ma ši tukey tuusu
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

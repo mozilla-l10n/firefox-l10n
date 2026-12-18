@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Encontu pa crear perfiles
     .style = min-width: 45em; min-height: 32em;
+    .title = Encontu pa crear perfiles
 
 ## First wizard page
 
@@ -40,6 +40,3 @@ create-profile-finish-text =
        *[other] Primi «Finar» pa crear esti perfil.
     }
 create-profile-name-exists = Yá esiste un perfil con esti nome. Escueyi otru nome, por favor.
-
-## Prompt displayed when the profile couldn’t be created.
-

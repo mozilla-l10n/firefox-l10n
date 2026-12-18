@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Λάβετε ειδοποιήσεις όταν τα δεδομένα σας έχουν παραβιαστεί.
 more-from-moz-mozilla-monitor-button = Απόκτηση του { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Δημιουργήστε άμεσα τον ιστότοπό σας και συνδέστε τον δικό σας προσαρμοσμένο τομέα δωρεάν.
-more-from-moz-solo-button = Δοκιμή του { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } — Δημιουργία ιστοτόπων με ΤΝ
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Μάθετε προγραμματισμό web με δωρεάν, ολοκληρωμένους οδηγούς και αναφορές.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Διακυβέρνηση προγράμματος περιήγησης για εποπτευόμενους και οργανισμούς ευαίσθητους στην ασφάλεια.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Δημιουργήστε άμεσα τον ιστότοπό σας και συνδέστε δωρεάν τον δικό σας προσαρμοσμένο τομέα.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Εξερευνήστε τις τελευταίες ιδέες και πειραματικές τεχνολογίες μας.
     .label = Νέα προϊόντα της { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Απόκτηση του { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Μάθετε για το { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Δοκιμή του { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Προβολή νέων προϊόντων

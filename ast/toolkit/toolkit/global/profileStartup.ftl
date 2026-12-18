@@ -14,11 +14,3 @@ profile-locked-title = Zarru de { -brand-product-name }
 
 profile-missing-title = Falta un perfil
 profile-missing-message = El perfil de { -brand-product-name } nun pudo cargase. Pue ser que falte o nun seya accesible.
-
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
-##
-

@@ -47,17 +47,6 @@ should-restart-title = { -brand-short-name } পুনরায় শুরু ক
 should-restart-ok = { -brand-short-name } পুনরায় শুরু করুন
 cancel-no-restart-button = বাতিল
 restart-later = পরে রিস্টার্ট করা হবে
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
-
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #

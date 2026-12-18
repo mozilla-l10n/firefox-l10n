@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Saņemiet brīdinājumus, ja jūsu dati tika nopludināti.
 more-from-moz-mozilla-monitor-button = Iegūt { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Izveidojiet savu vietni acumirklī un pievienojiet savu pielāgoto domēnu bez maksas.
-more-from-moz-solo-button = Izmēģiniet { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI Website Creator
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Apgūstiet tīmekļa izstrādi, izmantojot bezmaksas, visaptverošus ceļvežus un atsauces.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Pārlūka pārvaldība noteiktiem noteikumiem pakļautām un ar drošību saistītām apvienībām.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Izveidojiet savu vietni acumirklī un pievienojiet savu pielāgoto domēnu bez maksas.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Iepazīstieties ar mūsu jaunākajām idejām un eksperimentālajām tehnoloģijām.
     .label = { -vendor-short-name } Jauni produkti
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Iegūt { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Uzzināt par { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Izmēģiniet { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Skatīt jaunus produktus

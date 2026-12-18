@@ -70,10 +70,6 @@ css-keyframes-bad-name = Turėtų būti „@keyframes“ taisyklės pavadinimas 
 css-import-rule-disallowed = Kol kas „@import“ taisyklės nėra galimos konstruotuose stilių aprašuose.
 css-unknown-font-face-descriptor = Nežinomas aprašas „{ $snippet }“ „@font-face“ taisyklėje.
 
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
-
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 

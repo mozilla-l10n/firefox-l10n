@@ -6,8 +6,18 @@ menu-view-genai-chat =
     .label = ԱԲ չաթբոտ
 menu-view-contextual-password-manager =
     .label = Գաղտնաբառեր
+menu-view-resource-monitor =
+    .label = Ռեսուրսների մոնիտոր
+# Label for the Open Tabs entry in the View > Sidebars menu bar menu.
+# "Open Tabs" is a noun phrase referring to the tabs currently open in
+# the browser, not an instruction to open tabs.
+menu-view-open-tabs =
+    .label = Բացել ներդիրները
 sidebar-options-menu-button =
     .title = Բացել ցանկը
+# Accessible label for the splitter used to resize the sidebar.
+sidebar-resize-splitter =
+    .aria-label = Փոխել կողային վահանակի չափը
 
 ## Labels for sidebar history panel
 
@@ -35,6 +45,14 @@ sidebar-history-sort-option-date-and-site =
     .label = Ամսաթվի և կայքի
 sidebar-history-sort-option-last-visited =
     .label = Վերջին այցելության
+sidebar-history-sort-option-most-visited =
+    .label = Ամենաշատ այցելվող
+# Promo shown in the history panel to people with a new profile, inviting them
+# to import their browsing history from another browser.
+sidebar-history-import-promo =
+    .message = Ինչ-որ բան բաց թողնե՞լ եք։ Վերցրեք պատմությունը մեկ այլ զննարկչից։
+sidebar-history-import-promo-button =
+    .label = Ներմուծել { -brand-short-name }
 
 ## Labels for sidebar search
 
@@ -49,6 +67,8 @@ sidebar-search-results-header =
 sidebar-customize-firefox-settings = Կառավարել { -brand-short-name }-ի կարգավորումները
 sidebar-vertical-tabs =
     .label = Ուղղահայաց ներդիրներ
+sidebar-settings2 =
+    .label = Կարգավորումներ
 sidebar-hide-tabs-and-sidebar =
     .label = Թաքցնել ներդիրները և կողագոտին
 sidebar-open-tools-from-sidebar =
@@ -61,6 +81,14 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = Ընդարձակել կողագոտին վրան պահելիս
+# Option to show a preview of the most recently active tabs when the mouse
+# pointer hovers over the Open Tabs button in the sidebar.
+sidebar-show-preview-on-hover =
+    .label = Ցուցադրել նախադիտումը մկնիկի սլաքը պահելու ժամանակ
+sidebar-manage-extensions2 = Կառավարեք բոլոր ընդլայնումները
+sidebar-customize-extensions-header2 = Ընդլայնումներ
+sidebar-customize-firefox-tools-header2 =
+    .label = Գործիքներ
 
 ## Labels for sidebar context menu items
 
@@ -131,6 +159,9 @@ sidebar-history-context-menu-bookmark-page =
     .label = Էջանշել էջը…
 sidebar-history-context-menu-delete-pages =
     .label = Ջնջել էջերը պատմությունից
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete =
+    .label = Ջնջել
 sidebar-history-context-menu-delete-page-3 =
     .label = Ջնջել էջը պատմությունից
     .accesskey = Ջ
@@ -140,6 +171,47 @@ sidebar-history-context-menu-bookmark-page2 =
 sidebar-history-context-menu-delete-pages2 =
     .label = Ջնջել էջերը պատմությունից
     .accesskey = Ջ
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Ջնջել
+    .accesskey = Ջ
+
+## Labels for sidebar bookmarks context menu items
+
+sidebar-bookmarks-context-menu-edit-bookmark =
+    .label = Խմբագրել Էջանիշը…
+sidebar-bookmarks-context-menu-delete-bookmark =
+    .label = Ջնջել էջանիշը
+sidebar-bookmarks-context-menu-delete-separator =
+    .label = Ջնջել
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Խմբագրել Էջանիշը…
+    .accesskey = Խ
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Ջնջել էջանիշը
+    .accesskey = Ջ
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Ջնջել
+    .accesskey = Ջ
+
+## Labels for sidebar open tabs context menu items
+
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab =
+    .label = Փակել ներդիրը
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Փակել ներդիրը
+    .accesskey = Փ
+
+## Labels for the open tabs panel options menu
+
+# Heading in the Open Tabs panel options menu for the group of
+# tab sorting options, which appear directly beneath this heading.
+sidebar-opentabs-sort-by-heading =
+    .label = Տեսակավորել ըստ
 
 ## Labels for sidebar menu items.
 

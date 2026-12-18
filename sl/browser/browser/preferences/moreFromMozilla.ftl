@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Prejmite opozorilo v primeru, da pride do izpostavitve vaših podatkov.
 more-from-moz-mozilla-monitor-button = Pridobite { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = V hipu ustvarite svojo spletno stran in brezplačno povežite svojo domeno po meri.
-more-from-moz-solo-button = Preizkusite { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } – ustvarjalnik spletnih strani z UI
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Naučite se spletnega razvoja z brezplačnimi obsežnimi vodniki in napotki.
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = E-pošta, koledar in imenik, združeni v zmogljivem in hitrem programu.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = V trenutku si izdelajte spletno mesto in brezplačno povežite lastno domeno po meri.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Raziščite naše najnovejše zamisli in poskusne tehnologije.
     .label = Novi izdelki { -vendor-short-name(sklon: "rodilnik") }
@@ -106,7 +97,5 @@ more-from-moz-thunderbird-box-link =
     .label = Namestite { -thunderbird-brand-short-name(sklon: "tozilnik") }
 more-from-moz-firefox-enterprise-box-link =
     .label = Spoznajte { -firefox-enterprise-brand-name(sklon: "tozilnik") }
-more-from-moz-solo-box-link =
-    .label = Preizkusite { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Oglejte si nove izdelke

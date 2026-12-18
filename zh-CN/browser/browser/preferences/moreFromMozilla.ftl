@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = 在您的数据遭受外泄时发出警报。
 more-from-moz-mozilla-monitor-button = 使用 { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = 弹指间创建自己的网站，还可使用自己的域名。无需付费。
-more-from-moz-solo-button = 试用 { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI 网站创建工具
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = 详尽且免费的指南和参考，助力学习 Web 开发。
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = 面向安全敏感型和有合规需求组织的浏览器管理方案
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = 弹指间创建自己的网站，并免费连接到自定义域名。
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = 探索我们的最新创意和实验技术。
     .label = { -vendor-short-name } 新产品
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = 下载 { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = 详细了解 { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = 试用 { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = 查看新产品

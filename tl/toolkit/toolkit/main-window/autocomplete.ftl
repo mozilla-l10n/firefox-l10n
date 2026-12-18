@@ -33,16 +33,3 @@ autocomplete-use-generated-password = Gumamit ng Matibay na Password
 autocomplete-generated-password-will-be-saved = Ise-save ng { -brand-shorter-name } ang password para sa website na ito.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Mula sa website na ito
-
-## Secondary actions shown on form autocomplete dropdown rows.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Confirmation shown before a record is removed from the autocomplete dropdown.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Device sign-in prompt shown before a password is removed from the autocomplete
-## dropdown. The -win and -macosx variants are selected at runtime; other platforms
-## do not support device sign-in and fall back to the Primary Password dialog.
-

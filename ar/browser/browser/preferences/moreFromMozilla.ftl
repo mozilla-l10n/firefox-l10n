@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = احصل على تنبيهات عندما تُخترق بياناتك.
 more-from-moz-mozilla-monitor-button = احصل على { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = أنشئ موقع الوِب الخاص بك على الفور ووصّل نطاقك المخصص مجانًا.
-more-from-moz-solo-button = جرّب { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } صانع موقع وِب يعمل بالذكاء الاصطناعي
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = تعلّم تطوير الوِب مع أدلة ومراجع شاملة ومجانية.
@@ -98,7 +92,5 @@ more-from-moz-mdn-box-link =
     .label = صل إلى MDN
 more-from-moz-thunderbird-box-link =
     .label = احصل على { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = جرّب { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = اطّلع على المنتجات الجديدة

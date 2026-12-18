@@ -18,7 +18,6 @@
 -monitor-brand-name = Firefox Monitor
 -monitor-brand-short-name = Monitor
 -mozilla-vpn-brand-name = Mozilla VPN
--solo-ai-brand-name = Solo
 -thunderbird-brand-name = Mozilla Thunderbird
 -thunderbird-brand-short-name = Thunderbird
 -yelp-brand-name = Yelp

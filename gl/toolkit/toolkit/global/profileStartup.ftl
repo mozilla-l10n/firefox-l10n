@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Falta o perfil
 profile-missing-message = Non é posíbel cargar o seu perfil { -brand-product-name }. Pode que estea inaccesíbel ou que falte.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Отримуйте сповіщення, коли ваші дані було розкрито.
 more-from-moz-mozilla-monitor-button = Отримати { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Миттєво створіть свій сайт і під'єднайте власний домен безплатно.
-more-from-moz-solo-button = Спробуйте { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } ШІ творець вебсайтів
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Вивчайте веброзробку за допомогою безплатних, вичерпних посібників та довідників.
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = Користуйтеся електронною поштою, календарем і контактами в єдиній швидкій програмі.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Створіть свій вебсайт за лічені секунди та безплатно під'єднайте власний домен.
-    .label = { -solo-ai-brand-name }
 more-from-moz-mozilla-monitor-box-link =
     .label = Отримати { -monitor-brand-short-name }
 more-from-moz-mozilla-vpn-box-link =
@@ -101,7 +92,5 @@ more-from-moz-mdn-box-link =
     .label = Відкрити MDN
 more-from-moz-thunderbird-box-link =
     .label = Отримати { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = Спробувати { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Переглянути нові продукти

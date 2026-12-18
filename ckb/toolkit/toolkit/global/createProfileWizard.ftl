@@ -3,9 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## First wizard page
-
-
 ## Second wizard page
 
 # Title of the file picker used to select the folder for the new profile.

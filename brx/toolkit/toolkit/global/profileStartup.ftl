@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = प्रफाइल गैया
 profile-missing-message = नोंथांनि { -brand-product-name } प्रफाइलखौ ल'ड खालामनो हाया। बेयो गैया जानो हागौ एबा बेयो हाबनो हाया जानो हागौ।
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

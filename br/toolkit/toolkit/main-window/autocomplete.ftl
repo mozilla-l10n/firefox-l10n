@@ -36,14 +36,6 @@ autocomplete-login-from-this-website = Eus al lec'hienn-mañ
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Merañ ar gerioù-tremen
 
-## Secondary actions shown on form autocomplete dropdown rows.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
-## Confirmation shown before a record is removed from the autocomplete dropdown.
-## Gated by the browser.autocomplete.removeRecords.enabled pref.
-
-
 ## Device sign-in prompt shown before a password is removed from the autocomplete
 ## dropdown. The -win and -macosx variants are selected at runtime; other platforms
 ## do not support device sign-in and fall back to the Primary Password dialog.

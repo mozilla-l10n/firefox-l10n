@@ -67,10 +67,6 @@ css-keyframes-bad-name = K'utüy oyob'en richin ri rub'i' @keyframes b'eyal.
 css-import-rule-disallowed = @import b'eyal k'a man e okel ta pa ruxaq b'anikil yenuk'.
 css-unknown-font-face-descriptor = Man etaman ta ruwäch ri tzijöy '{ $snippet }' pa @font-face rub'eyal.
 
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
-
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 

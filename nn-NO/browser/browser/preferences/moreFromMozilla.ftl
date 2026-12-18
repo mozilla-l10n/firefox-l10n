@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Få varsel når dataa dine har vore i ein datalekkasje.
 more-from-moz-mozilla-monitor-button = Få { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Lag nettstaden din direkte og kople til ditt eige tilpassa domene gratis.
-more-from-moz-solo-button = Prøv { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } KI-nettstadbyggar
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Lær webutvikling med gratis, omfattande guidar og referansar.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Nettlesarstyring for regulerte og sikkerheitssensitive organisasjonar.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Opprett nettstaden din med ein gong og kople til ditt eige, eigendefinerte domene gratis.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Utforsk våre nyaste idear og eksperimentelle teknologiar.
     .label = { -vendor-short-name } nye produkt
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Få { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Les om { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Prøv { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Sjå nye produkt

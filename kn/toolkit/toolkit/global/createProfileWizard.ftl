@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = ಹೊಸ ಪ್ರೊಫೈಲ್‌ ಗಾರುಡಿ
     .style = min-width: 45em; min-height: 34em;
+    .title = ಹೊಸ ಪ್ರೊಫೈಲ್‌ ಗಾರುಡಿ
 
 ## First wizard page
 

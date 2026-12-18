@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Si perfil Missing
 profile-missing-message = Na’ue gi’iaj cargandoj si perfil { -brand-product-name }. Si guruhuaj nī nitāj si huaj akuan’ nïn.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

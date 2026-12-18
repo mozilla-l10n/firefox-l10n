@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ట్యాగ�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ "x1,y1,x2,y2 ..." రూపీకరణలో లేదు.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ చివరి "y" కోఆర్డినేట్ ను తప్పిపోతోంది (ఖచ్చితమైన రూపీకరణ "x1,y1,x2,y2 ...").
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = గుర్తించని at-rule లేదా at-rul
 css-namespace-unexpected-token = @namespace: '{ $snippet }' లో ఊహించని టోకెన్.
 css-keyframes-bad-name = @keyframes నియమపు పేరు కొరకు ఊహించిన ఐడెంటిఫైర్‌.
 css-unknown-font-face-descriptor = @font-face నియమములో తెలియని వివరము '{ $snippet }'.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

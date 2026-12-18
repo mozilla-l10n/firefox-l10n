@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = "coords" বৈশিষ্ট্য�
 layout-image-map-poly-wrong-number-of-coords = "coords" বৈশিষ্ট্যত <area shape="poly"> টেগৰ "x1,y1,x2,y2 ..." বিন্যাসত নাই।
 layout-image-map-poly-odd-number-of-coords = "coords" বৈশিষ্ট্যত <area shape="poly"> টেগৰ শেষৰ "y" অক্ষ নাই (সঠিক বিন্যাস হ'ল "x1,y1,x2,y2 ...")।
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -39,10 +31,6 @@ css-namespace-unexpected-token = @namespace ৰ মাজত অপ্ৰত্�
 css-keyframes-bad-name = @keyframes নিয়মৰ নামৰ বাবে প্ৰত্যাশিত পৰিচয়ক।
 css-import-rule-disallowed = নিৰ্মিত ষ্টাইলশ্বীটত @import নীতি-নিয়ম এতিয়ালৈকে বৈধ নহয়।
 css-unknown-font-face-descriptor = অজ্ঞাত ডেস্ক্ৰিপ্টৰ '{ $snippet }' @font-face নিয়মত।
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

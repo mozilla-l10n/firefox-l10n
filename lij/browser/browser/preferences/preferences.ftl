@@ -32,17 +32,6 @@ should-restart-title = Arvi torna o { -brand-short-name }
 should-restart-ok = Arvi torna { -brand-short-name } òua
 cancel-no-restart-button = Anulla
 restart-later = Arvi torna Dòppo
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
-
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #

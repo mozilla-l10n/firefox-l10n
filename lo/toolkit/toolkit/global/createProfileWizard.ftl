@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = ຕົວຊ່ວຍສ້າງໂປຣໄຟລ໌
     .style = min-width: 45em; min-height: 32em;
+    .title = ຕົວຊ່ວຍສ້າງໂປຣໄຟລ໌
 
 ## First wizard page
 
@@ -37,10 +37,3 @@ create-profile-use-default =
     .accesskey = U
 # Title of the file picker used to select the folder for the new profile.
 create-profile-choose-folder-title = ເລືອກໂຟນເດີສຳລັບໂປຣໄຟລ໌
-
-## Messages displayed at the bottom of the second wizard page, either to
-## complete the process or to report an invalid profile name.
-
-
-## Prompt displayed when the profile couldn’t be created.
-

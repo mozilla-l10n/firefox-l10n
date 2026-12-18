@@ -17,6 +17,7 @@ screenshots-notification-link-copied-title = Հղումը պատճենվել է
 screenshots-notification-link-copied-details = Ձեր պատկերի հղումը պատճենվել է: Սեղմեք { screenshots-meta-key }-V՝ այն փակցնելու համար:
 screenshots-notification-image-copied-title = Պատճենվել է
 screenshots-notification-image-copied-details = Ձեր պատկերը պատճենվել է սեղմատախտակին։ Սեղմեք { screenshots-meta-key }-V փակցնելու համար։
+screenshots-too-large-error-title = Ձեր էկրանի նկարը կտրվեց, քանի որ այն չափազանց մեծ էր
 screenshots-component-retry-button =
     .aria-label = Կրկին նկարել էկրանը
     .title = Կրկին նկարել էկրանը
@@ -37,9 +38,31 @@ screenshots-component-copy-button-2 = Պատճենել
 screenshots-component-download-button-2 = Ներբեռնել
     .aria-label = Ներբեռնել
     .title = Ներբեռնել ({ $shortcut })
+# Variables
+#   $shortcut (String) - A keyboard shortcut for the screenshot command.
+screenshot-toolbar-button =
+    .label = Պատկերը
+    .tooltiptext = Սքրինշոթ անել ({ $shortcut })
+# Used instead of screenshot-toolbar-button while taking a screenshot has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+screenshot-toolbar-button-without-shortcut =
+    .label = Պատկերը
+    .tooltiptext = Ստանալ էկրանի հանույթը
 
-## The below strings are used to capture keydown events so the strings should
-## not be changed unless the keyboard layout in the locale requires it.
+## These are the letters shown in the copy and download button tooltips.
+## Changing them will not change the shortcut, which always uses the C and S
+## keys, so they should not be changed.
 
 screenshots-component-download-key = S
 screenshots-component-copy-key = C
+
+##
+
+# This string represents the selection size area
+# "×" here represents "by" (i.e 123 by 456)
+# Variables:
+#   $width (Number) - The width of the selection region in pixels
+#   $height (Number) - The height of the selection region in pixels
+screenshots-overlay-selection-region-size-3 = { $width } × { $height }
+screenshots-overlay-preview-face-label =
+    .aria-label = Ընտրեք այս տարածաշրջանը

@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Wizard profyl oanmeitsje
     .style = min-width: 50em; min-height: 37em;
+    .title = Wizard profyl oanmeitsje
 
 ## First wizard page
 

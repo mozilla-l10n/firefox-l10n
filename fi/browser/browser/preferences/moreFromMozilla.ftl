@@ -39,11 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Vastaanota hälytyksiä, kun tietosi ovat joutuneet osaksi tietovuotoa.
 more-from-moz-mozilla-monitor-button = Hanki { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Luo verkkosivusto välittömästi ja yhdistä oma verkkotunnuksesi ilmaiseksi.
-more-from-moz-solo-button = Kokeile { -solo-ai-brand-name }a
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Opi web-kehitystä ilmaisten, kattavien oppaiden ja referenssien avulla.
@@ -87,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = Käytä sähköpostia, kalentereita ja yhteystietoja yhdessä nopeassa sovelluksessa.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Luo verkkosivusto hetkessä ja yhdistä omavalintainen verkkotunnus veloituksetta.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Tutki uusimpia ideoita ja kokeellisia teknologioita.
     .label = { -vendor-short-name }n uudet tuotteet
@@ -103,7 +95,5 @@ more-from-moz-mdn-box-link =
     .label = Käytä MDN:ää
 more-from-moz-thunderbird-box-link =
     .label = Hanki { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = Kokeile { -solo-ai-brand-name }a
 more-from-moz-new-products-box-link =
     .label = Katso uudet tuotteet

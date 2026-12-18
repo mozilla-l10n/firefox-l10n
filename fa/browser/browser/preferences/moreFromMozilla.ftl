@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = وقتی داده‌های شما در یک رخنه‌اطلاعاتی قرار گرفتند، هشدار دریافت کنید.
 more-from-moz-mozilla-monitor-button = دریافت { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = فوراً وب‌سایت خود را بسازید و دامنهٔ اختصاصی خود را رایگان متصل کنید.
-more-from-moz-solo-button = امتحان { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = سازندهٔ وب‌سایت با هوش مصنوعی { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = توسعهٔ وب را با راهنماها و مراجع جامع و رایگان بیاموزید.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = حاکمیت مرورگر برای سازمان‌های تحت مقررات و حساس به امنیت.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = فوراً وب‌سایت خود را بسازید و دامنهٔ اختصاصی خود را رایگان متصل کنید.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = جدیدترین ایده‌ها و فناوری‌های آزمایشی ما را کاوش کنید.
     .label = محصولات جدید { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = دریافت { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = دربارهٔ { -firefox-enterprise-brand-name } بدانید
-more-from-moz-solo-box-link =
-    .label = امتحان { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = مشاهدهٔ محصولات جدید

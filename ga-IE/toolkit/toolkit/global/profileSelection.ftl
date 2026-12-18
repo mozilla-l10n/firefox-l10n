@@ -62,6 +62,3 @@ profile-selection-delete-message =
     An bhfuil fonn ort comhaid sonraí na bpróifílí a scriosadh?
 profile-selection-delete-files-button = Scrios Comhaid
 profile-selection-dont-delete-files-button = Ná Scrios Comhaid
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

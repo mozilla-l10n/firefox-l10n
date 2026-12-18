@@ -100,9 +100,6 @@ should-restart-title = Start { -brand-short-name } på nytt
 should-restart-ok = Start { -brand-short-name } på nytt no
 cancel-no-restart-button = Avbryt
 restart-later = Start på nytt seinare
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> kontrollerer denne innstillinga.
@@ -754,9 +751,6 @@ browsing-cfr-features =
     .accesskey = T
 browsing-group =
     .label = Nettlesing
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Tilgjengelegheit
 preferences-default-zoom-select =
@@ -871,9 +865,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Utviding ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Tilpassa startside
 home-custom-homepage-subpage =
     .heading = Tilpassa startside
@@ -889,9 +880,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Nettstadar du lagrar eller besøkjer
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponsa hurtigtastar
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Tilrådde artiklar
 home-prefs-recommended-by-description-generic = Eineståande innhald utvalt av { -brand-product-name }-familien
@@ -1164,11 +1152,6 @@ sync-signedin-login-failure = Logg inn for å kople til på nytt { $email }
 sync-signedin-login-failure2 =
     .description = Logg inn igjen for å kople til på nytt og byrje å synkronisere dataa dine.
     .label = Du er logga ut av { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1438,9 +1421,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Les meir
 forms-windows-sso-desc = Handsam konton i einingsinnstillingane dine
 windows-passkey-settings-label = Handsam passnøkkel i systeminnstillingane
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Få hjelp til å beskytte informasjonen din på nettet i { -brand-short-name }.
     .label = Innstillingar for personvernpanelet
@@ -1801,9 +1781,6 @@ content-blocking-fingerprinters = Nettlesaravtrykk
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Kjende og mistenkte nettlesaravtrykk
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Totalt vern mot infokapslar isolerer infokapslar til nettstaden du er på, så sporarar ikkje kan bruke dei til å følgje deg mellom nettstadar.
 content-blocking-etp-standard-tcp-rollout-learn-more = Les meir
@@ -2256,10 +2233,6 @@ preferences-doh-custom-provider-label =
     .aria-label = Skriv inn ein eigendefinert leverandør-URL
 preferences-doh-header2 =
     .heading = DNS over HTTPS
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
 
 ## Connection and software security section
 

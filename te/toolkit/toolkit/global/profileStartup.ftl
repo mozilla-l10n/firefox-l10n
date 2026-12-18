@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = పరిచయపత్రం తప్పిపోయింది
 profile-missing-message = మీ { -brand-product-name } పరిచయపత్రం లోడ్ కాలేదు. అది తప్పిపోయివుండవచ్చు లేదా యాక్సెస్‌బుల్ కాకపోయి వుండవచ్చు.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

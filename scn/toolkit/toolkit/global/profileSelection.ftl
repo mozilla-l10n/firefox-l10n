@@ -62,6 +62,3 @@ profile-selection-delete-message =
     Vo’ scancillari macari i dati dû prufilu?
 profile-selection-delete-files-button = Scancella i prichi
 profile-selection-dont-delete-files-button = Nun scancillari i prichi
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

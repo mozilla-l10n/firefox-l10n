@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Trình tạo mới hồ sơ
     .style = min-width: 45em; min-height: 32em;
+    .title = Trình tạo mới hồ sơ
 
 ## First wizard page
 

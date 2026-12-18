@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = ରୂପରେଖା ଅନୁପସ୍ଥିତ
 profile-missing-message = ଆପଣଙ୍କର { -brand-product-name } ରୂପରେଖାକୁ ଧାରଣ କରିପାରିବେ ନାହିଁ। ଏହା ହୁଏତଃ ହଜିଯାଇଛି ଅଥବା ଅପହଞ୍ଚ ଅଟେ।
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

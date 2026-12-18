@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Manca o profî
 profile-missing-message = O teu profî { -brand-product-name } o no peu ese caregou. O porieiva ese mancante o inacesibile.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

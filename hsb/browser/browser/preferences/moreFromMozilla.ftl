@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Warnowanja dóstać, hdyž su waše daty w dźěrje datow byli.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } wobstarać
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Wutworće swoje websydło hnydom a zwjazajće swójsku domenu zadarmo.
-more-from-moz-solo-button = Spytajće { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Twórc websydłow KI { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Wukńće webwuwiće z darmotnymi, wobšěrnymi nawodami a referencami.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Kontrola wobhladowaka za regulowane a na wěstotu dźiwace organizacije.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Wutworće hnydom swoje websydło a zwjazajće swójsku domenu zadarmo.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Wuslědźće naše najnowše ideje a eksperimentalne technologije.
     .label = Nowe produkty { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } wobstarać
 more-from-moz-firefox-enterprise-box-link =
     .label = Zhońće wjace wo { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Spytajće { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Wobhladajće sej nowe produkty

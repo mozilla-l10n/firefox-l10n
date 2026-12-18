@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Kapjon értesítést, ha az adatai adatvédelmi incidensben voltak érintettek.
 more-from-moz-mozilla-monitor-button = A { -monitor-brand-short-name } beszerzése
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Hozza létre azonnal a weboldalát, és kapcsolja hozzá ingyenesen a saját egyéni domainjét.
-more-from-moz-solo-button = A { -solo-ai-brand-name } kipróbálása
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } MI weboldal-készítő
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Tanuljon a webfejlesztésről ingyenes, átfogó útmutatók és referenciák segítségével.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Böngészőirányítás szabályozott és a biztonságra érzékeny szervezetek számára.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Hozza létre azonnal a webhelyét, és kapcsolja hozzá a saját domainjét ingyenesen.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Fedezze fel legújabb ötleteinket és kísérleti megoldásainkat.
     .label = A { -vendor-short-name } új termékei
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = A { -thunderbird-brand-short-name } beszerzése
 more-from-moz-firefox-enterprise-box-link =
     .label = Tudjon meg többet a { -firefox-enterprise-brand-name }-ról
-more-from-moz-solo-box-link =
-    .label = A { -solo-ai-brand-name } kipróbálása
 more-from-moz-new-products-box-link =
     .label = Új termékek megtekintése

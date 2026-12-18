@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = รับการเตือนเมื่อข้อมูลของคุณรั่วไหล
 more-from-moz-mozilla-monitor-button = รับ { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = สร้างเว็บไซต์ของคุณทันทีและเชื่อมต่อโดเมนที่กำหนดเองของคุณได้ฟรี
-more-from-moz-solo-button = ลองใช้ { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = ตัวสร้างเว็บไซต์ด้วย AI ของ { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = เรียนรู้การพัฒนาเว็บฟรีพร้อมคำแนะนำและเอกสารอ้างอิงแบบครบวงจร
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = เข้าถึงอีเมล ปฏิทิน และรายชื่อผู้ติดต่อผ่านแอปที่รวดเร็วแอปเดียว
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = สร้างเว็บไซต์ได้ทันที และเชื่อมต่อเข้ากับโดเมนที่กำหนดเองได้ของคุณฟรี
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = สำรวจไอเดียล่าสุดและเทคโนโลยีในขั้นทดสอบของเรา
     .label = ผลิตภัณฑ์ใหม่ของ { -vendor-short-name }
@@ -104,7 +95,5 @@ more-from-moz-mdn-box-link =
     .label = เข้าถึง MDN
 more-from-moz-thunderbird-box-link =
     .label = รับ { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = ลองใช้ { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = ดูผลิตภัณฑ์ใหม่

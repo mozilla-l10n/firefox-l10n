@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Profiel vermis
 profile-missing-message = Die { -brand-product-name }-profiel kan nie gelaai word nie. Dit word dalk vermis of is ontoeganklik.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -115,6 +115,14 @@ sanitize-button-ok2 =
     .label = Մաքրել
 sanitize-button-ok-on-shutdown =
     .label = Պահել փոփոխությունները
+# Confirm button used whenever this dialog is opened to delete data, whichever
+# entry point it was opened from.
+sanitize-button-delete =
+    .label = Ջնջել
+# Icon-only button in the dialog's top right corner. Dismisses the dialog
+# without deleting anything, the same as the Cancel button.
+sanitize-dialog-close-button =
+    .title = Փակել
 # The label for the default button between the user clicking it and the window
 # closing.  Indicates the items are being cleared.
 sanitize-button-clearing =
@@ -127,3 +135,6 @@ sanitize-everything-warning = Ողջ պատմությունը կջկջվի:
 # Recent History dialog, provided that the user has modified the default set of
 # history items to clear.
 sanitize-selected-warning = Բոլոր նշվածները կմաքրվեն:
+# Label shown next to the loading spinner while calculating the size of cached data
+# and cookies in the clear data dialog.
+sanitize-calculating-size = Հաշվարկվում է…

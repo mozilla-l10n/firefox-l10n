@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Получайте оповещения, когда ваши данные оказались в утечке.
 more-from-moz-mozilla-monitor-button = Получить { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Мгновенно создайте свой веб-сайт и подключите собственный домен бесплатно.
-more-from-moz-solo-button = Попробовать { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Создатель ИИ-веб-сайта { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Изучите веб-разработку с помощью бесплатных подробных руководств и ссылок.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Управление браузерами для регулируемых организаций и организаций, чувствительных к безопасности.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Создайте свой веб-сайт мгновенно и подключите свой собственный пользовательский домен бесплатно.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Ознакомьтесь с нашими новейшими идеями и экспериментальными технологиями.
     .label = Новые продукты { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Скачать { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Подробнее о { -firefox-enterprise-brand-name(case: "instrumental") }
-more-from-moz-solo-box-link =
-    .label = Попробовать { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Посмотреть новые продукты

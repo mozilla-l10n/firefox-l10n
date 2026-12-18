@@ -57,9 +57,6 @@ should-restart-title = Resztatuj aplikacyjo { -brand-short-name }
 should-restart-ok = Resztatuj aplikacyjo { -brand-short-name } teroz
 cancel-no-restart-button = Pociep
 restart-later = Resztartuj niyskorzij
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/><strong>{ $name }</strong> kōntroluje tyn sztalōnek.
@@ -346,18 +343,6 @@ update-in-progress-ok-button = &Pociep
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Idź dalij
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Przewiydz sie wiyncyj
@@ -407,12 +392,6 @@ browsing-cfr-features =
 browsing-group =
     .label = Przeglōndanie
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = Nowe ôkna i karty
@@ -456,9 +435,6 @@ choose-bookmark =
 home-homepage-new-tabs =
     .label = Nowe karty
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-search-header =
@@ -468,9 +444,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Spamiyntane i nawiydzane strōny
 home-prefs-shortcuts-by-option-sponsored =
     .label = Spōnsorowane skrōty
-
-## Home Section - Firefox Home Content Customization
-
 
 ##
 
@@ -531,9 +504,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = Wychodno wyszukowarka
 
-## Containers Section
-
-
 ## Account and sync
 
 sync-group-label =
@@ -580,11 +550,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = Kōnto { $email } niy ma zweryfikowane.
 sync-signedin-login-failure = Wloguj sie, coby zaś połōnczyć kōnto { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -715,9 +680,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Przewiydz sie wiyncyj
 forms-windows-sso-desc = Regiyruj kōntami w sztalōnkach masziny
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -728,9 +690,6 @@ primary-password-os-auth-dialog-message-win = Żeby zrychtować głōwne hasło,
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = zrychtuj głōwne hasło
 master-password-os-auth-dialog-caption = { -brand-full-name }
-
-## Privacy section - Autofill
-
 
 ## Privacy Section - History
 
@@ -780,9 +739,6 @@ sitedata-cookies-exceptions =
     .accesskey = x
 cookies-site-data-group =
     .label = Cookies i dane strōn
-
-## Privacy Section - Cookie Banner Blocking
-
 
 ## Search Section
 
@@ -839,9 +795,6 @@ content-blocking-unvisited-cookies = Cookies z niynawiydzōnych strōn
 content-blocking-all-windows-tracking-content = Śledzōnce elymynta we wszyskich ôknach
 content-blocking-cryptominers = Elymynta, co fedrujōm kryptopiniōndze
 content-blocking-fingerprinters = Elymynta, co rychtujōm ôdcisk ôd przeglōndarki
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Połno ôchrōna cookies trzimie cookies na strōnie, na keryj żeś je, tak co elymynty śledzōnce niy idōm za tobōm miyndzy strōnami.
 content-blocking-etp-standard-tcp-rollout-learn-more = Przewiydz sie wiyncyj
@@ -893,19 +846,6 @@ permissions-microphone2 =
 permissions-notification2 =
     .label = Powiadōmiynia
 
-## Options of the dropdown on each row of the website notifications list.
-## If notifications can also be delivered while the browser is closed, the
-## options are "Always", "When { -brand-short-name } is open" and "Never".
-## Otherwise they are "Allow" and "Never".
-
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
-
 ## Privacy Section - Data Collection
 
 data-collection-health-report-telemetry-disabled =
@@ -943,35 +883,7 @@ httpsonly-radio-enabled =
 httpsonly-radio-enabled-pbm =
     .label = Załōncz tryb "ino HTTPS" ino w prywatnych ôknach
 
-## DoH Section
-
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
-
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Biōrko
 downloads-folder-name = Pobrania
-
-## Appearance page
-
-
-## AI controls page
-
-
-## Privacy and security status card
-
-
-## Enhanced Tracking Protection (ETP) status section
-
-
-## Warnings section
-
-
-## Referrals Section
-

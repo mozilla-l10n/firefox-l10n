@@ -64,6 +64,3 @@ profile-selection-delete-files-button = Scancella i schedai
 profile-selection-dont-delete-files-button = No scancelâ i schedai
 profile-selection-deletion-failed-title = Scancelaçion falia
 profile-selection-deletion-failed-message = O profî o no se peu scancelâ perché quarchedun o deuvia.
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

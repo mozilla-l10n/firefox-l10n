@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Guiden Opret profil
     .style = min-width: 47em; min-height: 35em;
+    .title = Guiden Opret profil
 
 ## First wizard page
 

@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = Die "coords"-attribuut van die <area s
 layout-image-map-poly-wrong-number-of-coords = Die "coords"-attribuut van die <area shape="poly">-merker is nie in die formaat "x1,y1,x2,y2 …" nie.
 layout-image-map-poly-odd-number-of-coords = Die "coords"-attribuut van die <area shape="poly">-merker ontbreek die laaste "y"-koördinaat (die korrekte formaat is "x1,y1,x2,y2 …").
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = Nieherkende by-reël of kon nie by-reël '{ $snippet }' on
 css-namespace-unexpected-token = Onverwagse teken in @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Identifiseerder vir naam van @keyframes-reël verwag.
 css-unknown-font-face-descriptor = Onbekende beskrywer '{ $snippet }' in @font-face-reël.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -67,6 +55,3 @@ css-pseudo-class-argument-not-identifier = Identifiseerder vir pseudoklas-parame
 css-media-query-expected-feature-name = Mediakenmerknaam verwag, maar '{ $snippet }' gevind.
 css-media-query-min-max-without-value = Mediakenmerke met min- of maks- moet 'n waarde hê.
 css-media-query-invalid-feature-value = Ongeldige waarde vir mediakenmerk gevind.
-
-## CSS rendering warnings, reported in the web console.
-

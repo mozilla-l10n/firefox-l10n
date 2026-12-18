@@ -33,9 +33,3 @@ more-from-moz-firefox-relay-button = ເອົາ { -relay-brand-short-name }
 more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = ຮັບການແຈ້ງເຕືອນເມື່ອເກີດການຮົ່ວໄຫລຂໍ້ມູນຂອງທ່ານ.
 more-from-moz-mozilla-monitor-button = ດາວໂຫລດ { -monitor-brand-short-name }
-
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = ສ້າງເວັບໄຊທຂອງທ່ານທັນທີ ແລະ ເຊື່ອມຕໍ່ກັບໂດເມນທີ່ທ່ານກຳນົດເອງໄດ້ໂດຍບໍ່ເສຍຄ່າ.
-more-from-moz-solo-button = ທົດລອງນຳໃຊ້ { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = ຜູ້ສ້າງເວັບໄຊທດ້ວຍ AI ຂອງ { -solo-ai-brand-name }

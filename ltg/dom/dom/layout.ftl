@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = Atributs "coords" nu <area shape="circ
 layout-image-map-poly-wrong-number-of-coords = Atributs "coords" nu <area shape="poly"> taga nav formatā "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = Atributam "coords" nu <area shape="poly"> taga nav pādejuos y koordinatys (pareizais formats ir "x1,y1,x2,y2 …").
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = Naatpazeits at-lykums voi klaida, apstruodojūt at-lykumu 
 css-namespace-unexpected-token = Nagaideita virkne @namespace lykumā: '{ $snippet }'.
 css-keyframes-bad-name = Tyka gaideits @keyframes nūsacejuma vuorda identifikators.
 css-unknown-font-face-descriptor = Nazynuoms apraksteituojs '{ $snippet }' fonta @font-face lykumā.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

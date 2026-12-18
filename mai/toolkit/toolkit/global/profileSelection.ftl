@@ -62,6 +62,3 @@ profile-selection-delete-message =
     की अहाँ प्रोफाइल आँकड़ा फाइल मेटाएब चाहैत  अछि ?
 profile-selection-delete-files-button = फाइल मेटाउ
 profile-selection-dont-delete-files-button = फाइल नहि मेटाउ
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

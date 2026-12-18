@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = விவரக்குறிப்பு விடுப்பட்டுள்ளது
 profile-missing-message = Your { -brand-product-name } விவரக்குறிப்பை ஏற்ற முடியவில்லை. அது விடுபட்டிருக்கலாம் அல்லது அணுக முடியாததாக இருக்கும்.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

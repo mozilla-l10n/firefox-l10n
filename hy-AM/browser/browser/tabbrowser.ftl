@@ -32,6 +32,15 @@ tabbrowser-close-tabs-button =
             [one] Փակել ներդիրը
            *[other] Փակել { $tabCount } ներդիրները
         }
+tab-splitview-splitter =
+    .aria-label = Չափափոխել բաժանված տեսքի ներդիրները
+tab-devtools-splitter =
+    .aria-label = Չափափոխել մշակողի գործիքների վահանակը
+# Used for the "Add to Group" submenu when opened on a split view.
+# The split view's two tabs are added to the group together.
+tab-context-add-split-view-to-group =
+    .label = Հավելել ներդիրները խմբում
+    .accesskey = Հ
 
 ## Tooltips for tab audio control
 ## Variables:
@@ -150,6 +159,7 @@ tabbrowser-confirm-caretbrowsing-checkbox = Այլևս ցույց չտալ ին�
 ## Confirmation dialog for closing all duplicate tabs
 
 tabbrowser-confirm-close-all-duplicate-tabs-title = Փակե՞լ կրկնօրինակված ներդիրները:
+tabbrowser-confirm-close-all-duplicate-tabs-text = Այս պատուհանում մենք կփակենք կրկնօրինակ ներդիրները։ Վերջին ակտիվ ներդիրը կմնա բաց։
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Փակել ներդիրները
 
 ## Confirmation dialog when reloading a page that was the result of a form
@@ -160,6 +170,10 @@ tabbrowser-confirm-repost-resend-button = Կրկին ուղարկել
 
 ##
 
+# Variables:
+#   $domain (String): URL of the page that is trying to steal focus.
+tabbrowser-allow-dialogs-to-get-focus =
+    .label = Թույլատրել { $domain }-ից այսպիսի ծանուցումները ձեզ տանել նրանց ներդիր
 tabbrowser-customizemode-tab-title = Հարմարեցնել { -brand-short-name }-ը
 
 ## Context menu buttons, of which only one will be visible at a time
@@ -167,9 +181,15 @@ tabbrowser-customizemode-tab-title = Հարմարեցնել { -brand-short-name 
 tabbrowser-context-mute-tab =
     .label = Լռեցնել ներդիրը
     .accesskey = M
+tabbrowser-context-mute-tab2 =
+    .label = Անձայն
+    .accesskey = Ա
 tabbrowser-context-unmute-tab =
     .label = Ապալռեցնել ներդիրը
     .accesskey = m
+tabbrowser-context-unmute-tab2 =
+    .label = Միացնել ձայնը
+    .accesskey = Մ
 # The accesskey should match the accesskey for tabbrowser-context-mute-tab
 tabbrowser-context-mute-selected-tabs =
     .label = Լռեցնել ներդիրները
@@ -252,6 +272,14 @@ tab-context-unnamed-group =
     .label = Անանուն խումբ
 tab-group-name-default = Անանուն խումբ
 
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+# Title placed over a list of all of the user's tab groups
+tab-groups-list-title = Ներդիրների խմբեր
+
 ## When collapsed, the tab group label's aria-description will indicate
 ## whether the hover menu is open or closed.
 
@@ -268,6 +296,14 @@ tab-context-move-tab-to-new-group =
            *[other] G
         }
     .accesskey = G
+tab-context-add-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] Ավելացնել խմբում
+            [one] Ավելացնել { $tabCount } ներդիր խմբում
+           *[other] Ավելացնել { $tabCount } ներդիր խմբում
+        }
+    .accesskey = Ա
 tab-context-move-tab-to-group =
     .label =
         { $tabCount ->
@@ -298,6 +334,15 @@ tab-group-editor-action-new-tab =
     .label = Նոր ներդիր խմբում
 tab-group-editor-action-new-window =
     .label = Տեղափոխել խումբը նոր պատուհան
+# Variables:
+#  $linkCount (Number): the number of shareable links in the group.
+tab-group-editor-action-copy-links =
+    .label =
+        { $linkCount ->
+            [1] Պատճենել հղումը խմբում
+            [one] Պատճենել { $linkCount } հղումները խմբում
+           *[other] Պատճենել { $linkCount } հղումները խմբում
+        }
 tab-group-editor-action-save =
     .label = Պահել և փակել խումբը
 tab-group-editor-action-ungroup =
@@ -377,5 +422,11 @@ tab-context-badge-new = Նոր
 
 ## Manage Split View (icon in the address bar & three-dot menu in the footer)
 
+# "Separate" is a verb, as in "separate the split view tabs and display them normally".
+split-view-menuitem-separate-tabs =
+    .label = Առանձին ներդիրներ
+# "Reverse" is a verb, as in "reverse the order of split view tabs".
+split-view-menuitem-reverse-tabs =
+    .label = Հակադարձ ներդիրներ
 split-view-menuitem-close-both-tabs =
     .label = Փակել երկու ներդիրները

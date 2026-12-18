@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = გაცნობებთ, თუ თქვენი მონაცემები მიტაცებული აღმოჩნდება.
 more-from-moz-mozilla-monitor-button = გამოიყენეთ { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = შექმენით თქვენი ვებსაიტი მყისიერად და დააკავშირეთ საკუთარ სამისამართო ჯგუფთან უფასოდ.
-more-from-moz-solo-button = გამოცადეთ { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } – ვებსაიტის შემდგენელი ხელგო.
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = შეისწავლეთ ვებშემუშავება უფასო, ამომწურავი სახელმძღვანელო მასალებითა და ცნობარებით.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = ბრაუზერის მართვა-გამგებლობისა და უსაფრთხოების დაცვისკენ მიმართული დაწესებულებებისთვის.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = შექმენით თქვენი ვებსაიტი მყისიერად და დააკავშირეთ საკუთარ სამისამართო სახელთან უფასოდ.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = გაეცანით ჩვენს უახლეს ჩანაფიქრებსა და საცდელ ტექნოლოგიებს
     .label = { -vendor-short-name } – უახლესი ქმნილებები
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = გამოიყენეთ { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = უკეთ გაიცანით { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = გამოცადეთ { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = იხილეთ ახალი პროდუქტები

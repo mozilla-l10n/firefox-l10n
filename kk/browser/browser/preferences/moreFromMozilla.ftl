@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Деректеріңіз бұзылған кезде ескертулер алыңыз.
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } алу
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Өз сайтыңызды бірден жасап, жеке доменіңізді тегін қосыңыз.
-more-from-moz-solo-button = { -solo-ai-brand-name } қолданып көру
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } веб-сайттарды ЖИ жасаушысы
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Тегін, жан-жақты нұсқаулықтар мен сілтемелер арқылы веб-әзірлеуді үйреніңіз.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Реттелетін және қауіпсіздікке сезімтал ұйымдар үшін браузерді басқару.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Веб-сайтыңызды лезде жасаңыз және жеке доменіңізді тегін қосыңыз.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Соңғы идеяларымыз бен тәжірибелік технологияларымызды зерттеңіз.
     .label = { -vendor-short-name } жаңа өнімдері
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } алу
 more-from-moz-firefox-enterprise-box-link =
     .label = { -firefox-enterprise-brand-name } туралы білу
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } қолданып көру
 more-from-moz-new-products-box-link =
     .label = Жаңа өнімдерді қарау

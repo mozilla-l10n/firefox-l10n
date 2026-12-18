@@ -46,7 +46,6 @@
         [orodnik] Firefoxom za podjetja
        *[imenovalnik] Firefox za podjetja
     }
--solo-ai-brand-name = Solo
 -thunderbird-brand-name = Mozilla Thunderbird
 -thunderbird-brand-short-name =
     { $sklon ->

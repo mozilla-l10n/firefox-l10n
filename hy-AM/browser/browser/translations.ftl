@@ -24,6 +24,9 @@ urlbar-translations-button-loading =
     .tooltiptext = Թարգմանությունն ընթացքի մեջ է
 translations-panel-settings-button =
     .aria-label = Կառավարել թարգմանության կարգավորումները
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Թարգմանել այս էջը
 
 ## Options in the Firefox Translations settings.
 
@@ -99,6 +102,10 @@ translations-panel-choose-language =
     .label = Ընտրել լեզու
 translations-panel-restore-button =
     .label = Ցուցադրել բնօրինակը
+# The label for the target-language dropdown in the revisit view. This may need
+# to be translated differently from translations-panel-to-label to convey that
+# selecting a language will translate the page again.
+translations-panel-revisit-to-label = Թարգմանել հետևյալի՝
 translations-manage-header = Թարգմանություններ
 translations-manage-settings-button =
     .label = Կարգավորումներ...
@@ -171,6 +178,11 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Թարգմանել հղման տեքստը { $language }
     .accesskey = գ
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Թարգմանել էջը…
+    .accesskey = Թ
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Թարգմանություն
 # Text displayed above the from-language dropdown menu.

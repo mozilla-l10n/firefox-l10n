@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = Negatibo ti radio ti atributo a "coord
 layout-image-map-poly-wrong-number-of-coords = Saan ti pormato a "x1,y1,x2,y2 …" ti atributo a "coords" ti etiketa a <area shape="poly">.
 layout-image-map-poly-odd-number-of-coords = Maaw-awanan ti atributo a "coords" ti etiketa a <area shape="poly"> ti maudi a koordinato a "y" (ti maipateg a pormato ket "x1,y1,x2,y2 …").
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -33,10 +25,6 @@ css-value-parsing-error = Rimsua ti kammali bayat ti panagusig iti pateg ti '{ $
 css-unknown-at-rule = Di-Nailasin nga 'at-rule' wenno rimsua ti kammali batay ti panagusig ti 'at-rule' a'{ $snippet }'.
 css-keyframes-bad-name = Inar-arig ti pamigbig ti nagan ti @keyframes nga alagad.
 
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
-
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -46,6 +34,3 @@ css-attribute-name-or-namespace-expected = Inar-arig ti nagan ti atributo wenno 
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-invalid-feature-value = Naduktalan ti di-maipateg a pateg agpaay iti langa ti media.
-
-## CSS rendering warnings, reported in the web console.
-

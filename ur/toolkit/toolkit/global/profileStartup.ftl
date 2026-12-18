@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = پروفائل غائب ہے
 profile-missing-message = آپ کا { -brand-product-name } پروفائل لوڈ نہیں ہو سکتا۔ یہ غائب یا رسائی سے باہر ہو سکتا ہے۔
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = ప్రొఫైల్ విజార్డును సృష్టించు
     .style = min-width: 45em; min-height: 32em;
+    .title = ప్రొఫైల్ విజార్డును సృష్టించు
 
 ## First wizard page
 

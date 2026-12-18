@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Leiðarvísir við að búa til notanda
     .style = min-width: 45em; min-height: 32em;
+    .title = Leiðarvísir við að búa til notanda
 
 ## First wizard page
 

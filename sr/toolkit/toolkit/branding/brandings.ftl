@@ -169,17 +169,6 @@
     }
     .declinable = true
     .gender = masculine
--solo-ai-brand-name =
-    { $case ->
-        [gen] Solo-а
-        [dat] Solo-у
-        [acc] Solo
-        [ins] Solo-ом
-        [loc] Solo-у
-       *[nom] Solo
-    }
-    .declinable = true
-    .gender = masculine
 -thunderbird-brand-name = Mozilla Thunderbird
 -thunderbird-brand-short-name = Thunderbird
 -mdn-brand-name = MDN Web Docs

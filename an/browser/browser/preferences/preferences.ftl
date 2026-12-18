@@ -35,17 +35,6 @@ should-restart-title = Reiniciar o { -brand-short-name }
 should-restart-ok = Reiniciar agora lo { -brand-short-name }
 cancel-no-restart-button = Cancelar
 restart-later = Reiniciar mas entabant
-
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
-
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #

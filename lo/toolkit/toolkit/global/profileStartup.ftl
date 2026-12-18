@@ -10,14 +10,6 @@
 # the running copy of the application.
 profile-locked-title = ປິດ { -brand-product-name }
 
-## Prompt displayed at startup when the profile can’t be found.
-
-
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

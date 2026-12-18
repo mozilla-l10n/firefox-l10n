@@ -69,6 +69,10 @@ toolbar-context-menu-auto-hide-downloads-button-2 =
 toolbar-context-menu-always-open-downloads-panel =
     .label = Ցույց տալ վահանակը, երբ ներբեռնումը սկսվում է
     .accesskey = S
+# Label of checkbox menu item to toggle visibility of Extensions Button.
+toolbar-context-menu-always-show-extensions-button =
+    .label = Միշտ ցուցադրել գործիքագոտում
+    .accesskey = Մ
 toolbar-context-menu-remove-from-toolbar =
     .label = Հեռացնել Գործիքավահանակից
     .accesskey = R

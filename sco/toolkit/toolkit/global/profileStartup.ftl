@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Profile Tint
 profile-missing-message = Yer { -brand-product-name } profile cannae be loadit. It micht be tint or ayont ingang.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

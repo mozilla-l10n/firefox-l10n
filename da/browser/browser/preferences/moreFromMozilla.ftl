@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Få besked, når dine data forekommer i en datalæk.
 more-from-moz-mozilla-monitor-button = Hent { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Opret din hjemmeside på et øjeblik og opret gratis forbindelse til dit eget domæne.
-more-from-moz-solo-button = Prøv { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = AI-værktøj fra { -solo-ai-brand-name } til at skabe websteder
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Lær webudvikling med omfattende, gratis guider og dokumentation.
@@ -80,9 +74,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = Få adgang til dine mails, kalendere og kontakter i én hurtig app.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Opret din hjemmeside på et øjeblik og opret gratis forbindelse til dit eget domæne.
-    .label = { -solo-ai-brand-name }
 more-from-moz-mozilla-monitor-box-link =
     .label = Få { -monitor-brand-short-name }
 more-from-moz-mozilla-vpn-box-link =
@@ -93,7 +84,5 @@ more-from-moz-mdn-box-link =
     .label = Få adgang til MDN
 more-from-moz-thunderbird-box-link =
     .label = Få { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = Prøv { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Se nye produkter

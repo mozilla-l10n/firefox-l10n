@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Alhaali kumante
 profile-missing-message = War { -brand-product-name } alhaaloo ši hin ka zumandi. A ga hin ka kaŋ a ga kuma wal'a ši duwandi.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

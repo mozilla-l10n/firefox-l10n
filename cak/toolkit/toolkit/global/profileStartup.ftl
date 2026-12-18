@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Xsacho' el ri' ri ruwäch b'i'aj
 profile-missing-message = Ri ruwäch ab'i' { -brand-product-name } man tikirel ta nisamäj. Rik'in jub'a' elesan el o man tikirel ta yatok chupam.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

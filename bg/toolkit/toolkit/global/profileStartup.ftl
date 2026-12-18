@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Липсва профил
 profile-missing-message = Профилът на { -brand-product-name } не може да бъде зареден. Може да липсва или да е недостъпен.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

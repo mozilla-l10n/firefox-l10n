@@ -62,6 +62,3 @@ profile-selection-delete-message =
     តើ​អ្នក​ចង់​លុប​ឯកសារ​ទិន្នន័យ​ទម្រង់​ដែរ​ឬ​ទេ ?
 profile-selection-delete-files-button = លុប​ឯកសារ
 profile-selection-dont-delete-files-button = កុំ​លុប​ឯកសារ
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

@@ -37,12 +37,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Retzi un’avisu si is datos tuos sunt istados agatados in una violatzione.
 more-from-moz-mozilla-monitor-button = Otene { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Crea su situ web tuo a lestru e connete cun unu domìniu personalizadu de badas.
-more-from-moz-solo-button = Proa { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Creadore de { -solo-ai-brand-name } de sitos cun IA
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Impara isvilupu web cun ghias e documentatzione cumpletas e de badas.

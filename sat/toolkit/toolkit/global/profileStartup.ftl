@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = ᱯᱨᱚᱯᱷᱟᱤᱞ ᱟᱫ ᱟᱠᱟᱱᱟ
 profile-missing-message = ᱟᱢᱟᱜ { -brand-product-name } ᱯᱨᱚᱯᱷᱟᱤᱞ ᱵᱟᱝ ᱞᱟᱫᱮ ᱫᱟᱲᱮᱭᱟᱜ ᱟ᱾ ᱱᱚᱣᱟ ᱟᱫ ᱟᱨ ᱵᱟᱝ ᱵᱟᱝ ᱟᱹᱛᱩᱨ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜ ᱟ᱾
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

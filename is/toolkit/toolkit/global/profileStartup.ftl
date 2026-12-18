@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Vantar notanda
 profile-missing-message = Ekki er hægt að hlaða inn notanda { -brand-product-name }. Það gæti verið að notandann vanti eða sé óaðgengilegur.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

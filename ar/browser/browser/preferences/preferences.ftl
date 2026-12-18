@@ -100,9 +100,6 @@ should-restart-title = أعِد تشغيل { -brand-short-name }
 should-restart-ok = أعد تشغيل { -brand-short-name } الآن
 cancel-no-restart-button = ألغِ
 restart-later = أعِد التشغيل لاحقًا
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = يتحكم <img data-l10n-name="icon"/><strong>{ $name }</strong> في هذا الإعداد.
@@ -672,9 +669,6 @@ support-get-help =
 support-share-ideas =
     .label = شارك الأفكار والتعليقات
 
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = اطّلع على المزيد
@@ -756,9 +750,6 @@ browsing-cfr-features =
     .accesskey = س
 browsing-group =
     .label = التّصفّح
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = الإتاحة
 preferences-default-zoom-select =
@@ -871,9 +862,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = الامتداد ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = صفحة بداية مخصّصة
 home-custom-homepage-subpage =
     .heading = صفحة بداية مخصّصة
@@ -889,9 +877,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = المواقع التي حفظتها أو زُرتها
 home-prefs-shortcuts-by-option-sponsored =
     .label = الاختصارات المموّلة
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = القصص المُقترحة
 home-prefs-recommended-by-description-generic = محتوى استثنائي منتقى بعناية من قبل عائلة { -brand-product-name }
@@ -1156,11 +1141,6 @@ sync-signedin-login-failure = من فضلك لج لإعادة التوصيل { $
 sync-signedin-login-failure2 =
     .description = لِج مرة أخرى لإعادة الاتصال وبدء مزامنة بياناتك.
     .label = لقد سُجّل خروجك من { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1406,9 +1386,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = اطّلع على المزيد
 forms-windows-sso-desc = أدِر الحسابات في إعدادات الجهاز
 windows-passkey-settings-label = أدر مفاتيح السر (passkeys) في إعدادات النظام
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = احصل على المساعدة لحماية معلوماتك عبر الإنترنت في { -brand-short-name }.
     .label = إعدادات لوحة الخصوصية
@@ -1742,9 +1719,6 @@ content-blocking-fingerprinters = مسجّلات البصمات
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = المسجّلات المشتبه بها والمعروفة
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = يحتوي حماية كاملة لملفات تعريف الارتباط على ملفات تعريف الارتباط الخاصة بالموقع الذي تتصفحه، لذلك لا يمكن لبرامج التتبع استخدامها لمتابعتك بين المواقع.
 content-blocking-etp-standard-tcp-rollout-learn-more = اطّلع على المزيد
@@ -1915,13 +1889,6 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = اسمح
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -2161,10 +2128,6 @@ preferences-doh-custom-provider-label =
     .aria-label = أدخل عنوان URL مخصصًا لمزود الخدمة
 preferences-doh-header2 =
     .heading = DNS عبر HTTPS
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
 
 ## Connection and software security section
 

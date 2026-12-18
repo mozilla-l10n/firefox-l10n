@@ -62,6 +62,3 @@ profile-selection-delete-message =
     Profil ma`lumot fayllarini oʻchirishni xohlaysizmi?
 profile-selection-delete-files-button = Fayllarni oʻchirish
 profile-selection-dont-delete-files-button = Fayllar oʻchirilmasin
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

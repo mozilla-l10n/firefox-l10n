@@ -63,6 +63,3 @@ profile-selection-delete-message =
 profile-selection-delete-files-button = கோப்புகளை நீக்கு
 profile-selection-dont-delete-files-button = கோப்புகளை நீக்காதே
 profile-selection-deletion-failed-title = அழிப்பு தோல்வியடைந்தது
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

@@ -61,6 +61,3 @@ profile-selection-delete-message =
     သင့်ရဲ့ အပြင်အဆင်များ၊ လက်မှတ်များနဲ့ အခြား သုံးစွဲသူ အချက်အလက်ကြမ်း အပါအ၀င် ကိုယ်ရေးမှတ်တမ်း အချက်အလက်ကြမ်း ဖိုင်များကိုလည်း ပယ်ဖျက်ဖို့ သင်ရွေးချယ်နိုင်သေးတယ်။ ဒီရွေးစရာက "{ $path }" ဖိုင်တွဲကို ပယ်ဖျက်ပေးမှာ ဖြစ်ပြီး ပြန်ဖြည်လို့ မရနိုင်ဘူး။
 profile-selection-delete-files-button = ဖိုင်များကို ဖျက်ရန်
 profile-selection-dont-delete-files-button = ဖိုင်များကို မဖျက်ပါနှင့်
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

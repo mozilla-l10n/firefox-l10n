@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Profil ustasini yaratish
     .style = min-width: 45em; min-height: 32em;
+    .title = Profil ustasini yaratish
 
 ## First wizard page
 

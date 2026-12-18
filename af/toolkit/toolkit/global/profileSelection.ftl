@@ -64,6 +64,3 @@ profile-selection-delete-files-button = Skrap lêers
 profile-selection-dont-delete-files-button = Moenie lêers skrap nie
 profile-selection-deletion-failed-title = Skrapping het misluk
 profile-selection-deletion-failed-message = Die profiel kon nie geskrap word nie, want dit is in gebruik.
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

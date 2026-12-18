@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Próifíl Ar Iarraidh
 profile-missing-message = Ní féidir do phróifíl { -brand-product-name } a lódáil. Seans go bhfuil sé ar iarraidh nó doshroichte.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

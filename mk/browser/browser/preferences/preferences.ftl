@@ -96,9 +96,6 @@ should-restart-title = Рестарирај го { -brand-short-name }
 should-restart-ok = Рестарирај го { -brand-short-name } сега
 cancel-no-restart-button = Откажи
 restart-later = Рестартирај подоцна
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/><strong>{ $name }</strong> ја контролира оваа поставка.
@@ -278,18 +275,6 @@ update-in-progress-ok-button = &Отфрли
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Продолжи
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = Дознајте повеќе
@@ -324,18 +309,9 @@ browsing-use-cursor-navigation =
 browsing-group =
     .label = Прелистување
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = Нови прозорци и јазичиња
-
-## Home Section - Default Browser
-
 
 ## Custom Homepage subpage
 
@@ -362,18 +338,12 @@ choose-bookmark =
 home-homepage-new-tabs =
     .label = Нови јазичиња
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-search-header =
     .label = Веб-пребарување
 home-prefs-shortcuts-header =
     .label = Кратенки
-
-## Home Section - Firefox Home Content Customization
-
 
 ##
 
@@ -423,16 +393,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = Основен пребарувач
 
-## Containers Section
-
-
-## Account and sync
-
-
-## Firefox account - Signed out. Note that "Sync" and "Firefox account" are now
-## more discrete ("signed in" no longer means "and sync is connected").
-
-
 ## Firefox account - Signed in
 
 sync-profile-picture-with-alt =
@@ -444,11 +404,6 @@ sync-profile-picture-with-alt =
 ## $name (string) - Name used for Firefox account
 
 sync-signedin-unverified = { $email } не е потврдена.
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -521,15 +476,9 @@ forms-master-pw-change =
     .accesskey = г
 forms-master-pw-fips-desc = Промената на лозинката не успеа
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 master-password-os-auth-dialog-caption = { -brand-full-name }
-
-## Privacy section - Autofill
-
 
 ## Privacy Section - History
 
@@ -565,9 +514,6 @@ sitedata-option-block-unvisited =
 cookies-site-data-group =
     .label = Колачиња и податоци за мрежно место
 
-## Privacy Section - Cookie Banner Blocking
-
-
 ## Search Section
 
 addressbar-locbar-bookmarks-option =
@@ -581,18 +527,11 @@ addressbar-locbar-openpage-option =
 
 content-blocking-learn-more = Дознајте повеќе
 
-## These strings are used to define the different levels of
-## Enhanced Tracking Protection.
-
-
 ## Privacy Section - Content Blocking
 
 content-blocking-all-cookies = Сите колачиња
 content-blocking-unvisited-cookies = Колачиња од непосетени места
 content-blocking-fingerprinters = Отпечатоци
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 content-blocking-warning-learn-how = Дознајте како
 content-blocking-tracking-protection-option-all-windows =
     .label = Во сите прозорци
@@ -606,9 +545,6 @@ content-blocking-cookies-label =
 content-blocking-expand-section =
     .tooltiptext = Повеќе информации
 
-## Privacy Section - Tracking
-
-
 ## Privacy Section - Permissions
 
 permissions-location2 =
@@ -621,19 +557,6 @@ permissions-microphone2 =
     .label = Микрофон
 permissions-notification2 =
     .label = Известувањa
-
-## Options of the dropdown on each row of the website notifications list.
-## If notifications can also be delivered while the browser is closed, the
-## options are "Always", "When { -brand-short-name } is open" and "Never".
-## Otherwise they are "Allow" and "Never".
-
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -655,40 +578,12 @@ security-block-downloads =
 
 certs-devices-enable-fips = Овозможи FIPS
 
-## Privacy Section - HTTPS-Only
-
-
-## DoH Section
-
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
-
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Работна површина
 downloads-folder-name = Преземања
 
-## Appearance page
-
-
 ## AI controls page
 
 preferences-ai-controls-header3 =
     .heading = Контроли за ВИ
-
-## Privacy and security status card
-
-
-## Enhanced Tracking Protection (ETP) status section
-
-
-## Warnings section
-
-
-## Referrals Section
-

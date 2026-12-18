@@ -203,7 +203,15 @@ bar-tooltip-cryptominer =
            *[other] { $count } գաղտնազերծիչներ ({ $percentage }%)
         }
     .title = Գաղտնազերծիչներ
+# Variables:
+#   $count (Number) - Number of fingerprinters blocked
+privacy-metrics-fingerprinters =
+    { $count ->
+        [one] { $count } մատնահետք
+       *[other] { $count } մատնահետքեր
+    }
 
 ## VPN promo card and banner
 
+protections-vpn-title-subscribed = VPN: Բաժանորդագրված
 protections-vpn-banner-link = Ստացեք { -mozilla-vpn-brand-name }-ը

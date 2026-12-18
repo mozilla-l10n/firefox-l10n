@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = சுயவிவரத்தை உருவாக்கும் வழிகாட்டி
     .style = min-width: 45em; min-height: 32em;
+    .title = சுயவிவரத்தை உருவாக்கும் வழிகாட்டி
 
 ## First wizard page
 

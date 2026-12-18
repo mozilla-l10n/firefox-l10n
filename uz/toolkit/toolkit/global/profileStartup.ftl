@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Profil kerak
 profile-missing-message = { -brand-product-name } profilingizni yuklab boʻlmaydi. U yoʻq yoki ruxsat berilmagan.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

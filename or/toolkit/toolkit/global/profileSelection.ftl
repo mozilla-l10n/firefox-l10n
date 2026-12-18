@@ -62,6 +62,3 @@ profile-selection-delete-message =
     ଆପଣ ରୂପରେଖ ତଥ୍ୟ ଫାଇଲକୁ ଅପସାରଣ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?
 profile-selection-delete-files-button = ଫାଇଲକୁ ଅପସାରଣ କରନ୍ତୁ
 profile-selection-dont-delete-files-button = ଫାଇଲକୁ ଅପସାରଣ କରନ୍ତୁ ନାହିଁ
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

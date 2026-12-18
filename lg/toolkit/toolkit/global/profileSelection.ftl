@@ -59,6 +59,3 @@ profile-selection-delete-message =
     Okyayagala okusangula fayiro za pulofailo?
 profile-selection-delete-files-button = Sangula Fayiro
 profile-selection-dont-delete-files-button = Tosangula Fayiro
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

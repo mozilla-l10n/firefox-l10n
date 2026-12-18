@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = អ្នក​ជំនួយ​ការ​បង្កើត​ទម្រង់​
     .style = min-width: 45em; min-height: 32em;
+    .title = អ្នក​ជំនួយ​ការ​បង្កើត​ទម្រង់​
 
 ## First wizard page
 

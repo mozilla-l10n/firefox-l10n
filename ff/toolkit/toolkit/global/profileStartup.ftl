@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Heftinirde ena Ŋakki
 profile-missing-message = Heftinirde maa { -brand-product-name } horiima looweede. Maa taw ende ŋakki walla nde heɓotaako.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

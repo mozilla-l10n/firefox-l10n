@@ -39,17 +39,41 @@ fxa-menu-sync-description = Համացանցային հասանելիությո�
 # Subtitle shown under the account email on the signed-in account button in the
 # account menu, indicating that activating it opens account management.
 fxa-menu-manage-account-subtitle = Կառավարել հաշիվը
+# Promo shown in the account menu when the user is signed out and no previously
+# signed-in account is remembered, prompting them to sign in and sync.
+fxa-menu-sign-in-promo-heading = Մուտք գործեք՝ համաժամեցնելու համար
+fxa-menu-sign-in-promo-message = Ստացեք ձեր տվյալները ամենուրեք
+fxa-menu-sign-in-promo-button =
+    .label = Մուտք գործել
+# Card shown in the account menu when a previously signed-in account is
+# remembered but the user needs to sign in again. Shows the remembered email,
+# a reason, and a button to sign back in.
+fxa-menu-signed-out-sign-in-button =
+    .label = Մուտք գործել
+# Reason shown when the session expired or credentials are no longer valid.
+fxa-menu-signed-out-message-login-failed = Դուք դուրս եք եկել հաշվից
+# Reason shown when the remembered account still needs to verify their email.
+fxa-menu-signed-out-message-unverified = Ավարտել կարգավորումը
+# Shown by the same card, and by the app menu's sign-in row, once the user has
+# signed out - the account they signed out of can no longer be identified, so
+# this copy stands in for the email.
+fxa-menu-signed-out-title = Մուտք գործեք համաժամեցման համար
+fxa-menu-signed-out-description = Դուք դուրս եք եկել հաշվից
 fxa-avatar-sign-in = Մուտք գործել
 fxa-avatar-sign-up = Գրանցվել
 fxa-avatar-tooltip =
     .tooltiptext = Մուտք գործեք ձեր հաշիվ
 sync-setup-verify-continue = Շարունակել
 sync-setup-verify-title = Միացնել զգուշացումը
+sync-setup-verify-heading = Are you sure you want to sign in to sync?
 
 ## Sync warning strings that support the browser profiles feature, these will be shown when the user might be merging data
 
 # Dialog 2 - account signed in on another profile without option to merge
 sync-account-in-use-header = Հաշիվն արդեն գոյություն ունի
+# Variables:
+#   $profileName (String) - Name of the profile to switch to
+sync-button-switch-profile = Անցնել «{ $profileName }»-ին
 sync-button-create-profile = Ստեղծել նոր պրոֆիլ
 sync-button-sync-and-merge = Համաժամեցնել և ձուլել տվյալները
 # Variables:

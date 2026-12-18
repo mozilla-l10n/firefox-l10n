@@ -34,16 +34,6 @@ profile-manager-use-selected =
 profile-selection-list-item =
     .tooltiptext = Perfil: «{ $name }» — Camín: «{ $path }»
 
-## Prompt displayed when trying to start the application without selecting
-## a profile.
-
-
-## Prompts displayed when renaming a profile.
-
-
-## Prompts displayed when deleting a profile.
-
-
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
 profile-selection-flush-failed-message = Un fallu inesperáu evitó que los cambeos se guardaren.

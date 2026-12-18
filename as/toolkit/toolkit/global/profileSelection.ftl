@@ -62,6 +62,3 @@ profile-selection-delete-message =
     আপুনি আলেখ্যৰ তথ্যৰ ফাইল আঁতৰাব বিচাৰে নেকি ?
 profile-selection-delete-files-button = ফাইলসমূহ মচক
 profile-selection-dont-delete-files-button = ফাইলসমূহ নমচিব।
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

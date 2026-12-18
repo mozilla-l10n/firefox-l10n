@@ -91,9 +91,6 @@ should-restart-title = Վերամեկնարկել { -brand-short-name }-ը
 should-restart-ok = Վերամեկնարկել { -brand-short-name }-ը
 cancel-no-restart-button = Չեղարկել
 restart-later = Վերամեկնարկել հետո
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }-ը</strong> կառավարում է այս կարգավորումը։
@@ -732,9 +729,6 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Դիտարկում
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Մատչելիություն
 preferences-default-zoom-select =
@@ -849,9 +843,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Ընդլայնում ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Հարմարեցված տնէջ
 home-custom-homepage-subpage =
     .heading = Հարմարեցված տնէջ
@@ -867,9 +858,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Ձեր պահած կամ այցելած կայքերը
 home-prefs-shortcuts-by-option-sponsored =
     .label = Հովանավորված դյուրանցումներ
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Առաջարկվող պատմություններ
 home-prefs-recommended-by-description-generic = { -brand-product-name } ընտանիքի կողմից ընտրված բացառիկ բովանդակություն
@@ -1125,11 +1113,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } նույնականացրած չէ:
 sync-signedin-login-failure = Նախ մուտք գործեք { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1385,9 +1368,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Իմանալ ավելին
 forms-windows-sso-desc = Կառավարել հաշիվը ձեր սարքի կարգավորումներում
 windows-passkey-settings-label = Կառավարել անցանիշերը համակարգի կարգավորումներում
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Ստացեք օգնություն ձեր տեղեկությունների առցանց պաշտպանության վերաբերյալ { -brand-short-name } կայքում։
     .label = Գաղտնիության վահանակի կարգավորումներ
@@ -1535,11 +1515,17 @@ history-clear-on-close-option =
 history-clear-on-close-settings =
     .label = Կարգավորումներ...
     .accesskey = ր
+history-shutdown-exceptions =
+    .label = Կառավարել բացառությունները
+    .accesskey = Կ
 history-clear-button =
     .label = Մաքրել պատմությունը…
     .accesskey = s
 history-header2 =
     .heading = Պատմություն
+history-section-header =
+    .description = Ընտրեք, թե ինչ եք ուզում, որ { -brand-short-name }-ը հիշի, երբ փակում եք դիտարկիչը։
+    .label = Պատմություն
 history-custom-section-header =
     .description = Անհատականացրեք այն, ինչ ուզում եք, որ { -brand-short-name }-ը հիշի, երբ փակում եք դիտարկիչը։
     .label = Ընդլայնված կարգավորումներ
@@ -1561,6 +1547,9 @@ sitedata-learn-more = Իմանալ ավելին
 sitedata-delete-on-close2 =
     .label = Մաքրել թխուկները և կայքի տվյալները ամեն անգամ, երբ փակում եք { -brand-short-name }-ը
     .accesskey = c
+sitedata-delete-on-close-private-browsing4 =
+    .heading = Պատմությունը չի պահպանվի։
+    .message = { -brand-short-name }-ը մաքրում է ձեր սեսիայից թխուկները և կայքի տվյալները, երբ դուք փակում եք զննարկիչը։
 sitedata-option-block-cross-site-trackers =
     .label = Միջակայքային հետևումներ
 sitedata-option-block-cross-site-tracking-cookies =
@@ -1689,9 +1678,6 @@ content-blocking-fingerprinters = Մատնահետքեր
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Հայտնի և կասկածելի մատնահետքեր
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Թխուկների ամբողջական պաշտպանությունը պարունակում է այն կայքի թխուկները, որում դուք գտնվում եք, որպեսզի հեռագծիչները չկարողանան օգտագործել դրանք՝ կայքերի միջև ձեզ հետևելու համար:
 content-blocking-etp-standard-tcp-rollout-learn-more = Իմանալ ավելին
@@ -1867,13 +1853,6 @@ notifications-option-never =
 notifications-option-allow =
     .label = Թույլատրել
 
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
-
 ## Privacy Section - Data Collection
 
 nimbus-rollouts =
@@ -1981,6 +1960,9 @@ httpsonly-label2 =
 ## DoH Section
 
 preferences-doh-header = DNS-ը HTTPS-ի միջով
+dns-over-https-group2 =
+    .description = HTTPS-ի (DoH) միջոցով դոմեյնային անունների համակարգը կոդավորում է կայքերի որոնումները, ուստի ձեր ինտերնետ մատակարարի կամ ուրիշների համար ավելի դժվար է տեսնել, թե որ կայքերն եք այցելելու։
+    .label = DNS-ը HTTPS-ի միջով
 preferences-doh-description2 = Տիրույթի անվան համակարգը (DNS) HTTPS-ի միջով ուղարկում է Ձեր հարցումները տիրույթի անվան համար գաղտնագրված կապով՝ ստեղծելով անվտանգ DNS և ուրիշների համար դժարացնելով տեսնել այն կայքը, որին հասանելիություն ունենալու շեմին եք:
 # Variables:
 #   $status (string) - The status of the DoH connection
@@ -2038,6 +2020,15 @@ preferences-doh-overview-default =
 preferences-doh-overview-custom =
     .description = Միշտ օգտագործեք անվտանգ DNS՝ ձեր մատակարարի և պահեստային ռեժիմի վերահսկողությամբ։
     .label = Հարմարեցված
+preferences-doh-overview-off =
+    .description = Օգտագործեք ձեր լռելյայն DNS լուծիչը։
+    .label = Անջ.
+preferences-doh-advanced-button-on =
+    .description = DNS-ը HTTPS-ի միջոցով միացված է։
+    .label = Ընդլայնված կարգավորումներ
+preferences-doh-advanced-button-off =
+    .description = DNS-ը HTTPS-ի միջոցով անջատված է։
+    .label = Ընդլայնված կարգավորումներ
 preferences-doh-advanced-button =
     .label = Ընդլայնված կարգավորումներ
 preferences-doh-advanced-section =
@@ -2059,6 +2050,14 @@ preferences-doh-fallback-label =
     .label = Միշտ զգուշացրեք ինձ, եթե անվտանգ DNS-ը հասանելի չէ
 preferences-doh-status-item-off =
     .message = HTTPS-ի միջոցով DNS-ը անջատված է
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = HTTPS-ի միջոցով DNS-ը անջատված է
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = HTTPS-ի միջոցով ավտոմատ DNS-ը դեռևս հասանելի չէ { $region }-ում։
+preferences-doh-select-resolver-label =
+    .label = Ընտրել մատակարարին՝
 preferences-doh-custom-provider-label =
     .aria-label = Մուտքագրեք հատուկ մատակարարի URL-ը
 preferences-doh-header2 =
@@ -2067,11 +2066,18 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-vpn = VPN-ը օգտագործվում է։
+preferences-doh-heuristic-proxy = Օգտագործվում է պրոքսի։
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Ձեր համակարգն ունի անվանման լուծման քաղաքականության աղյուսակի կանոններ։
 
 ## Connection and software security section
 
 preferences-connection-header =
     .heading = Կապի և ծրագրային ապահովման անվտանգություն
+preferences-connection-link-section =
+    .description = Տեսեք, թե ինչպես են կապերը մնում անվտանգ, վնասակար ծրագրերը արգելափակվում և կայքերը ստուգվում։
+    .label = Կապի և ծրագրային ապահովման անվտանգություն
 preferences-connection-link-button =
     .label = Լրացուցիչ կարգավորումներ
 
@@ -2089,6 +2095,22 @@ browser-theme-group =
     .label = Դիտարկիչի ոճ
 browser-theme-manage-link =
     .label = Կառավարել { -brand-short-name }-ի ոճերը
+appearance-window-density-group =
+    .description = Կարգավորեք պատուհանի տարրերի, ինչպիսիք են գործիքագոտին, ներդիրները և կողային վահանակը, շուրջ հեռավորությունը։
+    .label = Պատուհանների խտությունը
+appearance-window-density-radio-group =
+    .aria-label = Պատուհանների խտությունը
+appearance-window-density-standard =
+    .description = Հավասարակշռված տարածություն էկրանների մեծ մասի համար
+    .label = Սովորական
+appearance-window-density-auto-touch-mode =
+    .label = Պլանշետի ռեժիմի համար օգտագործեք հպման հեռավորությունը
+appearance-window-density-compact =
+    .description = Փոքր էկրանների համար կրճատված տարածություն
+    .label = Սեղմել
+appearance-window-density-touch =
+    .description = Ավելի մեծ պատուհանի տարրեր և սեղմման թիրախներ, օպտիմալացված սենսորային էկրանների համար
+    .label = Հպել
 related-settings-group =
     .label = Առնչվող կարգավորումներ
 related-settings-accessibility-link =
@@ -2115,6 +2137,12 @@ preferences-ai-controls-translations-more-link = Թարգմանության ավ
 preferences-ai-controls-tab-group-suggestions-control =
     .description = Ստացեք առաջարկներ՝ ձեր ներդիրները անվանելու և կազմակերպելու համար։
     .label = Ներդիրների խմբի առաջարկներ
+preferences-ai-controls-key-points-control =
+    .description = Հղումը բացելուց առաջ տե՛ս համառոտ ամփոփումը։
+    .label = Հղումների նախադիտման հիմնական կետերը
+preferences-ai-controls-speech-recognition-control =
+    .description = Տառադարձեք խոսքը տեղական մակարդակով։
+    .label = Խոսքի ճանաչում
 preferences-ai-controls-sidebar-chatbot-group =
     .description = Դիտարկելիս տեսադաշտում պահեք չաթբոտը։ Ընտրեք Anthropic Claude, ChatGPT, Copilot, Google Gemini և Le Chat Mistral տարբերակներից։
     .label = ԱԲ չաթբոտերի մատակարարներ կողային վահանակում
@@ -2225,6 +2253,3 @@ security-privacy-issue-warning-fingerprinters =
 security-privacy-issue-warning-password-manager =
     .description = Գաղտնաբառերի կառավարիչները կօգնեն ձեզ պահպանել ուժեղ գաղտնաբառեր ձեր հաշիվների համար։
     .label = Գաղտնաբառերի կառավարիչն անջատված է
-
-## Referrals Section
-

@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = L'atributo "coords" d'a etiqueta <area
 layout-image-map-poly-wrong-number-of-coords = L'atributo "coords" d'a etiqueta <area shape="poly"> no ye en o formato "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = A l'atributo "coords" d'a etiqueta <area shape="poly"> le falta a zaguera coordenada "y" (o formato correcto ye "x1,y1,x2,y2 …").
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -52,10 +49,6 @@ css-namespace-unexpected-token = Token inasperau endentro de @namespace: '{ $sni
 css-keyframes-bad-name = Identificador asperau ta lo nombre d'un regle @keyframes.
 css-import-rule-disallowed = Las reglas @import no son encara validas en pachinas d'estilos construyidas.
 css-unknown-font-face-descriptor = Descriptor desconoixiu  '{ $snippet }' en o regle @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle"> टेगनि 
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> टेगनि "coords" एट्‌ट्रिबिउटआ "x1,y1,x2,y2 …" फरमेटआव गैया।
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> टेगनि "coords" एट्‌ट्रिबिउटहा जोबथा "y" क'अर्डिनेट गैया (गेबें फरमेटआ "x1,y1,x2,y2 …")
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = रुल-आव सिनायथि खालामै 
 css-namespace-unexpected-token = @मुंजायगा सिङाव मिजिंथियै टकेन: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes rule नि मुंनि थाखाय मिजिंथिनाय सिनायथिहोग्रा
 css-unknown-font-face-descriptor = '{ $snippet }' मोनथिमोनै बेखेवथिग्राया @font-face rule आव दं।
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -68,6 +56,3 @@ css-pseudo-class-argument-not-identifier = नंखाय-थाखो पा�
 css-media-query-expected-feature-name = मेडिया आखुथायनि मुं मिजिंथिबाय नाथाय '{ $snippet }' मोनबाय।
 css-media-query-min-max-without-value = min- एबा max- जों मेडिया आखुथाया मोनसे बेसेन जानांगोन।
 css-media-query-invalid-feature-value = मेडिया आखुथायनि थाखाय बाहायजायै बेसेन मोनबाय।
-
-## CSS rendering warnings, reported in the web console.
-

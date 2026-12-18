@@ -19,6 +19,7 @@ installer-win-caption = { $BrandShortName }-ի տեղադրիչ
 stub-cleanup-paveover-button = Թարմացնել
 stub-cleanup-reinstall-button = Կրկին տեղադրել
 stub-installing-label = Տեղադրվում է...
+stub-blurb-second = Արագ։ Անվտանգ։ Ավտոմատ կերպով արգելափակում է հետևորդները։
 stub-cancel-prompt-heading = Ցանկանու՞մ եք տեղադրել { $BrandShortName }-ը:
 stub-cancel-prompt-message = Եթե չեղարկեք, { $BrandShortName }-ը չի տեղադրվի:
 stub-cancel-prompt-button-continue = Տեղադրել { $BrandShortName }-ը

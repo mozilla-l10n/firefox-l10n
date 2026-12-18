@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Primești alerte când datele tale au fost implicate într-o încălcare a securității datelor.
 more-from-moz-mozilla-monitor-button = Obține { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Creează-ți instantaneu site-ul web și conectează-ți gratuit propriul domeniu personalizat.
-more-from-moz-solo-button = Încearcă { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Creator de site-uri web cu AI { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Învață dezvoltare web cu ghiduri și referințe gratuite și complete.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Gestionarea browserelor pentru organizații reglementate și cu exigențe stricte privind siguranța.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Creează-ți website-ul instant și conectează-ți propriul domeniu pe gratis.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Explorează ultimele noastre idei și experimente tehnologice.
     .label = Produse noi { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Obține { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Află mai multe despre { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Încearcă { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Vezi produsele noi

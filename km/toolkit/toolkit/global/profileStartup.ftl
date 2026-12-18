@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = បាត់​ទម្រង់
 profile-missing-message = មិន​អាច​ផ្ទុក​ទម្រង់ { -brand-product-name } របស់​អ្នក​បាន​ឡើយ ។ វា​ប្រហែលជា​បាត់ ឬ​មិន​អាច​ចូល​ប្រើ​បាន ។
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

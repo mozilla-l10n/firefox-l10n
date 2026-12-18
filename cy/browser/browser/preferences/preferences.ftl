@@ -106,9 +106,6 @@ should-restart-title = Ailgychwyn { -brand-short-name }
 should-restart-ok = Ailgychwynnwch { -brand-short-name } nawr
 cancel-no-restart-button = Diddymu
 restart-later = Ailgychwyn Rhywbryd Eto
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> sy'n rheoli'r gosodiad hwn.
@@ -813,9 +810,6 @@ browsing-cfr-features =
     .accesskey = n
 browsing-group =
     .label = Pori
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Hygyrchedd
 preferences-default-zoom-select =
@@ -930,9 +924,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Estyniad ( { $extension } )
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Tudalen Cartref Cyfaddas
 home-custom-homepage-subpage =
     .heading = Tudalen Cartref Cyfaddas
@@ -948,9 +939,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Gwefannau rydych yn eu cadw neu'n ymweld â nhw
 home-prefs-shortcuts-by-option-sponsored =
     .label = Llwybrau byr wedi'u noddi
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Straeon cymeradwy
 home-prefs-recommended-by-description-generic = Cynnwys eithriadol wedi'i gasglu gan deulu { -brand-product-name }
@@ -1230,11 +1218,6 @@ sync-signedin-login-failure = Ail fewngofnodwch er mwyn ailgysylltu { $email }
 sync-signedin-login-failure2 =
     .description = Mewngofnodwch i ailgysylltu ac i gychwyn cydweddu'ch data.
     .label = Rydych wedi allgofnodi o { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1504,9 +1487,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Darllen rhagor
 forms-windows-sso-desc = Rheoli cyfrifon yn eich gosodiadau dyfais
 windows-passkey-settings-label = Rheoli cyfrinallweddi o fewn gosodiadau system
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Cael cymorth i ddiogelu eich manylion ar-lein o fewn { -brand-short-name }.
     .label = Gosodiadau panel preifatrwydd
@@ -1867,9 +1847,6 @@ content-blocking-fingerprinters = Bysbrintwyr
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Bysbrintwyr hysbys ac amheus
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Mae Diogelwch Cwcis Llwyr yn cyfyngu cwcis i'r wefan rydych chi arni, felly nid yw tracwyr yn gallu eu defnyddio i'ch dilyn rhwng gwefannau.
 content-blocking-etp-standard-tcp-rollout-learn-more = Darllen rhagor

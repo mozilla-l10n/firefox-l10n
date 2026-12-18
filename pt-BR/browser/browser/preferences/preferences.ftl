@@ -106,9 +106,6 @@ should-restart-title = Reiniciar o { -brand-short-name }
 should-restart-ok = Reiniciar o { -brand-short-name } agora
 cancel-no-restart-button = Cancelar
 restart-later = Reiniciar depois
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> controla esta configuração.
@@ -765,9 +762,6 @@ browsing-cfr-features =
     .accesskey = R
 browsing-group =
     .label = Navegação
-
-## Accessibility page
-
 preferences-accessibility-header =
     .heading = Acessibilidade
 preferences-default-zoom-select =
@@ -882,9 +876,6 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extensão ({ $extension })
-
-## Custom Homepage subpage
-
 home-custom-homepage-header = Página inicial personalizada
 home-custom-homepage-subpage =
     .heading = Página inicial personalizada
@@ -900,9 +891,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sites que você salva ou visita
 home-prefs-shortcuts-by-option-sponsored =
     .label = Atalhos patrocinados
-
-## Home Section - Firefox Home Content Customization
-
 home-prefs-recommended-by-header-generic =
     .label = Histórias recomendadas
 home-prefs-recommended-by-description-generic = Conteúdo excepcional selecionado pela família { -brand-product-name }
@@ -1167,11 +1155,6 @@ sync-signedin-login-failure = Entre para reconectar { $email }
 sync-signedin-login-failure2 =
     .description = Entre novamente na sua conta para reconectar e começar a sincronizar seus dados.
     .label = Você está desconectado do { $email }
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1441,9 +1424,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Saiba mais
 forms-windows-sso-desc = Gerencie contas nas configurações do seu dispositivo
 windows-passkey-settings-label = Gerenciar chaves de acesso nas configurações do sistema
-
-## Privacy Panel Settings
-
 privacy-panel-settings-header =
     .description = Obtenha ajuda para proteger suas informações online no { -brand-short-name }.
     .label = Configurações do painel de privacidade
@@ -1804,9 +1784,6 @@ content-blocking-fingerprinters = Fingerprinters (rastreadores de identidade dig
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Rastreadores de identidade digital (fingerprinters) suspeitos e conhecidos
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = A proteção total contra cookies isola os cookies do site em que você está, assim os rastreadores não conseguem usá-los para te seguir de um site para outro.
 content-blocking-etp-standard-tcp-rollout-learn-more = Saiba mais
@@ -1997,13 +1974,6 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Permitir
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -2243,10 +2213,6 @@ preferences-doh-custom-provider-label =
     .aria-label = Insira uma URL de provedor personalizado
 preferences-doh-header2 =
     .heading = DNS sobre HTTPS
-
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
 
 ## Connection and software security section
 

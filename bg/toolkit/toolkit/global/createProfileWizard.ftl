@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = Помощник за създаване на профил
     .style = min-width: 50em; min-height: 32em;
+    .title = Помощник за създаване на профил
 
 ## First wizard page
 

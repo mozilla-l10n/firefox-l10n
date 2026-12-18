@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = Uphawu loyelelwano lwe-"coords" <area 
 layout-image-map-poly-wrong-number-of-coords = Uphawu loyelelwano lwe-"coords" <area shape="poly"> ilebhile ayikhokwi-"x1,y1,x2,y2 …" yolungiselelo.
 layout-image-map-poly-odd-number-of-coords = Uphawu loyelelwano lwe-"coords" <area shape="poly"> ilebhile idukelwe liqabane lokugqibela i-"y" c (ulungiselelo oluchanekileyo yi-"x1,y1,x2,y2 …").
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -37,10 +29,6 @@ css-value-parsing-error = Imposiso kwixabiso elahlulahlulayo ukwenzela inkcazelo
 css-unknown-at-rule = Asichongeki ku-mthetho okanye imposiso yokwahlulahlula ku-mthetho i-'{ $snippet }'.
 css-namespace-unexpected-token = Umqondiso obungalindelekanga kwi-@namespace: '{ $snippet }'.
 css-unknown-font-face-descriptor = Isichazi esingaziwayo '{ $snippet }' kwi @counter-style rule
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -59,10 +47,3 @@ css-attribute-selector-bad-value = Umchongi olindelekileyo okanye umtya wexabiso
 css-pseudo-selector-bad-name = Umchongi obelindelekile kasinga-ludidi okanye usinga-siqalelo kodwa kufunyenwe i-'{ $snippet }'.
 css-pseudo-selector-unknown = Usinga-ludidi ongaziwayo okanye usinga-siqalelo i-'{ $snippet }'.
 css-pseudo-class-argument-not-identifier = Umchongi olindelekileyo womda wenkcazelo ngosinga-ludidi wolwimi kodwa kufunyenwe i-'{ $snippet }'.
-
-## CSS parser errors in media queries.
-## $snippet is the CSS source text of the media rule.
-
-
-## CSS rendering warnings, reported in the web console.
-

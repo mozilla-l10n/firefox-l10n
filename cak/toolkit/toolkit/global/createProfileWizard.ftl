@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = To'onel richin kinuk'ik taq ruwäch b'i'aj
     .style = min-width: 45em; min-height: 32em;
+    .title = To'onel richin kinuk'ik taq ruwäch b'i'aj
 
 ## First wizard page
 

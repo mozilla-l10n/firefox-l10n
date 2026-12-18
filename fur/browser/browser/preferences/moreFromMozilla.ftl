@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Ricêf avîs cuant che i tiei dâts a son stâts cjapâts dentri di une violazion di dâts.
 more-from-moz-mozilla-monitor-button = Oten { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Cree daurman il to sît web e conet in mût gratuit il to domini personalizât.
-more-from-moz-solo-button = Prove { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } — Creazion di sîts web cu la IA
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Impare a svilupâ pal web cun vuidis e riferiments gratuits e complets.
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = Jentre te tô e-mail, tai calendaris e dopre i contats cuntune svelte aplicazion.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Cree il to sît web intun lamp e conet il to domini personalizât a gratis.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Esplore lis nestris ultimis ideis e tecnologjiis sperimentâls.
     .label = Gnûfs prodots { -vendor-short-name }
@@ -104,7 +95,5 @@ more-from-moz-mdn-box-link =
     .label = Jentre su MDN
 more-from-moz-thunderbird-box-link =
     .label = Oten { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = Prove { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Scuvierç i gnûfs prodots

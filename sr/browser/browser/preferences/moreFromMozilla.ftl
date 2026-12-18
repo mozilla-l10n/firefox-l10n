@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Добијајте обавештења када су ваши подаци угрожени.
 more-from-moz-mozilla-monitor-button = Преузмите { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Направите своју веб страницу тренутно и повежите сопствени прилагођени домен бесплатно.
-more-from-moz-solo-button = Испробајте { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } ВИ творац веб страница
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Научите веб развој уз бесплатне, свеобухватне водиче и референце.
@@ -88,9 +82,6 @@ more-from-moz-mdn-card =
 more-from-moz-thunderbird-card =
     .description = Приступите својој е-пошти, календарима и контактима у једном брзом програму.
     .label = { -thunderbird-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Направите своју страницу тренутно и повежите сопствени домен бесплатно.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Истражите наше најновије идеје и експерименталне технологије.
     .label = { -vendor-short-name } нови производи
@@ -104,7 +95,5 @@ more-from-moz-mdn-box-link =
     .label = Приступите MDN-у
 more-from-moz-thunderbird-box-link =
     .label = Прибавите { -thunderbird-brand-short-name }
-more-from-moz-solo-box-link =
-    .label = Испробајте { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Погледајте нове производе

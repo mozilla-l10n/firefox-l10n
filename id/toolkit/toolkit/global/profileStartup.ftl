@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Profil Hilang
 profile-missing-message = Profile { -brand-product-name } Anda tidak dapat dimuat. Kemungkinan hilang atau tidak dapat diakses.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

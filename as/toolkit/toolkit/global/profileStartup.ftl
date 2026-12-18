@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = আলেখ্য সন্ধানহীন
 profile-missing-message = আপোনাৰ { -brand-product-name } আলেখ্য ল'ড কৰিব নোৱাৰি। এইটো খুবসম্ভব সন্ধানহীন অথবা ইয়ালৈ প্ৰবেশাধিকাৰ নাই।
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

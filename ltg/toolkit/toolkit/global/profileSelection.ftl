@@ -64,6 +64,3 @@ profile-selection-delete-files-button = Dzēst failus
 profile-selection-dont-delete-files-button = Nadziest failus
 profile-selection-deletion-failed-title = Dziešona naizadeve
 profile-selection-deletion-failed-message = Profilu navar dzēst cikam jis ir lītōšonā.
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

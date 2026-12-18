@@ -59,6 +59,3 @@ profile-selection-delete-message =
     Ndax bëgg nga màbbal dencukaayi rootaani jëmmalin bi?
 profile-selection-delete-files-button = Màbbal dencukaayi yi
 profile-selection-dont-delete-files-button = Bul màbbal dencukaay yi
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

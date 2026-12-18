@@ -48,6 +48,8 @@ icons-desktop = Իմ Աշխատասեղանին
     .accesskey = Ա
 icons-startmenu = Start ցանկի ծրագրերի պանակում
     .accesskey = S
+icons-taskbar = Իմ խնդրագոտում
+    .accesskey = Ի
 warn-manually-close-app-install =
     { $BrandShortName }-ը պետք է փակվի, որպեսզի սկսվի տեղակայումը:
     

@@ -62,6 +62,3 @@ profile-selection-delete-message =
     Aɗa yiɗi momtude piille keɓe heftinirde ndee?
 profile-selection-delete-files-button = Momtu Piille
 profile-selection-dont-delete-files-button = Hoto Momtu Piille
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

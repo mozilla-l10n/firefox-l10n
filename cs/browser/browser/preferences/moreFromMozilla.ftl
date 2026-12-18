@@ -63,12 +63,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Dostávejte upozornění na narušení bezpečnosti vašich údajů.
 more-from-moz-mozilla-monitor-button = Získat { -monitor-brand-short-name(case: "acc") }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Okamžitě si vytvořte webové stránky a zdarma připojte vlastní doménu.
-more-from-moz-solo-button = Vyzkoušet { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Tvůrce webových stránek { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Naučte se vyvíjet webové stránky pomocí bezplatných, komplexních průvodců a referencí.
@@ -115,9 +109,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Správa prohlížeče pro regulované organizace a organizace s vysokými bezpečnostními požadavky.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Vytvořte si webové stránky během chvilky a připojte k nim zdarma svou vlastní doménu.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Seznamte se s našimi nejnovějšími nápady a experimentálními technologiemi.
     .label = Nové produkty { -vendor-short-name(case: "gen") }
@@ -133,7 +124,5 @@ more-from-moz-thunderbird-box-link =
     .label = Získat { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Zjistit více o službě { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Vyzkoušet { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Podívejte se na nové produkty

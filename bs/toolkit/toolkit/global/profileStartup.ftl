@@ -29,11 +29,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Nedostaje profil
 profile-missing-message = Vaš { -brand-product-name } profil ne može biti učitan. Nedostupan je ili nedostaje.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

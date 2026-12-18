@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = Joopannde “coords” maantorde <area
 layout-image-map-poly-wrong-number-of-coords = Joopannde “coords” maantorde <area shape="poly"> wonaa mbayka “x1,y1,x2,y2 …” kaa.
 layout-image-map-poly-odd-number-of-coords = Joopannde “coords” maantorde <area shape="poly"> ina ŋakki kumi “y” cakkitiiɗi ɗii (mbayka feewka kaa ko “x1,y1,x2,y2 …”).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = Doosgal 'at' hevtinaaka walla ko juumre juurnitagol doosga
 css-namespace-unexpected-token = Seede nde ɗaminaaka e ndeer @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Ɗamuya annditorde innde doosgal @keyframes.
 css-unknown-font-face-descriptor = Ciforgal ngal anndaaka ‘{ $snippet }’ nder doosgal @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

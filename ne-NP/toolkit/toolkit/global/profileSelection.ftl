@@ -64,6 +64,3 @@ profile-selection-delete-files-button = फाइलहरू मेट्नु
 profile-selection-dont-delete-files-button = फाइलहरू नमेट्नुहोस्
 profile-selection-deletion-failed-title = मेट्न असफल भयो
 profile-selection-deletion-failed-message = प्रोफाइल मेट्न असफल भयो, यो प्रयोगमा हुन सक्छ।
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

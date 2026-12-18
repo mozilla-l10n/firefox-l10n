@@ -62,6 +62,3 @@ profile-selection-delete-message =
     Ungathanda ukuzicima iifayile zengcombolo yeprofayile?
 profile-selection-delete-files-button = Cima iifayile
 profile-selection-dont-delete-files-button = Musa Ukucima Iifayile
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-

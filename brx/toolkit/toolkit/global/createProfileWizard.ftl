@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 create-profile-window2 =
-    .title = प्रफाइल उइजार्ड सोरजि
     .style = min-width: 45em; min-height: 32em;
+    .title = प्रफाइल उइजार्ड सोरजि
 
 ## First wizard page
 

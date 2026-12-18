@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Merrni sinjalizime, kur të dhënat tuaja janë bërë pjesë e një cenimi.
 more-from-moz-mozilla-monitor-button = Merrni { -monitor-brand-short-name }-in
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Krijoni menjëherë sajtin tuaj dhe lidhni përkatësinë tuaj vetjake, falas
-more-from-moz-solo-button = Provoni { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = Krijues IA Sajtesh { -solo-ai-brand-name }
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Mësoni zhvillim web me udhërrëfyes dhe referenca falas, shteruese.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Drejtim shfletuesi për ente me rregullore dhe kërkesa të posaçme sigurie.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Krijoni menjëherë sajtin tuaj dhe lidhni përkatësinë tuaj vetjake, falas
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Eksploroni idetë tona më të reja dhe teknologji eksperimentale.
     .label = Produkte { -vendor-short-name } të Reja
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Merrni { -thunderbird-brand-short-name }-in
 more-from-moz-firefox-enterprise-box-link =
     .label = Mësoni rreth { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Provoni { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Shihni produkte të reja

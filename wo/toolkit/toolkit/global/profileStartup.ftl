@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = Jëmmalin bu manke
 profile-missing-message = Kenn mënula fat jëmmalin { -brand-product-name }. Mën na am dafa manke walla mëneesuko jot.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -46,9 +46,6 @@ should-restart-title = ເລີ່ມເຮັດວຽກ { -brand-short-name 
 should-restart-ok = ເລີ່ມເຮັດວຽກ { -brand-short-name } ໃຫມ່ດຽວນີ້
 cancel-no-restart-button = ຍົກເລີກ
 restart-later = ເລີ່ມເຮັດວຽກໃຫມ່ພາຍຫລັງ
-
-## Browser Restart Dialog
-
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> ຄວບຄຸມການຕັ້ງຄ່ານີ້.
@@ -301,18 +298,6 @@ update-in-progress-ok-button = &ຍົກເລີກ
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &ສືບຕໍ່
 
-## About Firefox
-
-
-## Firefox updates
-
-
-## Firefox support
-
-
-## Firefox newsletter
-
-
 ## General Section - Performance
 
 performance-settings-learn-more = ຮຽນຮູ້ເພີ່ມເຕີມ
@@ -359,12 +344,6 @@ browsing-cfr-recommendations =
 browsing-group =
     .label = ການທ່ອງເວັບ
 
-## Accessibility page
-
-
-## General Section - Proxy
-
-
 ## Home Section
 
 home-new-windows-tabs-header = ວິນໂດແລະແທັບໃຫມ່
@@ -408,9 +387,6 @@ choose-bookmark =
 home-homepage-new-tabs =
     .label = ແທັບໃຫມ່
 
-## Custom Homepage subpage
-
-
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = { -firefox-home-brand-name } ເນື້ອໃນ
@@ -422,9 +398,6 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = ເວັບໄຊທທີ່ທ່ານໄດ້ບັນທຶກໄວ້ ຫລື ເຂົ້າໄປເບິງມາ
 home-prefs-shortcuts-by-option-sponsored =
     .label = ທາງລັດສະປອນເຊີ
-
-## Home Section - Firefox Home Content Customization
-
 
 ##
 
@@ -480,9 +453,6 @@ search-engine-group =
 search-default-engine =
     .aria-label = ເຄື່ອງມືການຊອກຫາເລີ່ມຕົ້ນ
 
-## Containers Section
-
-
 ## Account and sync
 
 sync-group-label =
@@ -529,11 +499,6 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } ຍັງບໍ່ທັນຖືກກວດສອບ.
 sync-signedin-login-failure = ກະລຸນາລົງຊື່ເຂົ້າໃຊ້ເພື່ອເຊື່ອມຕໍ່ { $email } ໃຫມ່
-
-## Variables
-## $email (string) - Email used for Firefox account
-## $name (string) - Name used for Firefox account
-
 
 ##
 
@@ -662,9 +627,6 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = ຮຽນຮູ້ເພີ່ມເຕີມ
 forms-windows-sso-desc = ຈັດການບັນຊີໃນການຕັ້ງຄ່າອຸປະກອນຂອງທ່ານ
 
-## Privacy Panel Settings
-
-
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -675,9 +637,6 @@ primary-password-os-auth-dialog-message-win = ເພື່ອສ້າງລະ�
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = ສ້າງລະຫັດຜ່ານຫຼັກ
 master-password-os-auth-dialog-caption = { -brand-full-name }
-
-## Privacy section - Autofill
-
 
 ## Privacy Section - History
 
@@ -794,9 +753,6 @@ content-blocking-all-windows-tracking-content = ການຕິດຕາມເ�
 content-blocking-all-cross-site-cookies = ຄຸກກີຂ້າມເວັບໄຊທັງໝົດ
 content-blocking-cryptominers = ຕົວຂຸດຫລຽນດິຈິຕໍລ
 content-blocking-fingerprinters = ລາຍນິ້ວມື
-
-# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
-
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = ການປົກປ້ອງຄຸກກີທັງໝົດມີຄຸກກີ້ໄປຫາເວັບໄຊທີ່ເຈົ້າຢູ່ໃນ, ດັ່ງນັ້ນຜູ້ຕິດຕາມບໍ່ສາມາດໃຊ້ພວກມັນເພື່ອຕິດຕາມເຈົ້າລະຫວ່າງເວັບໄຊໄດ້.
 content-blocking-etp-standard-tcp-rollout-learn-more = ຮຽນຮູ້ເພີ່ມເຕີມ
@@ -848,19 +804,6 @@ permissions-microphone2 =
     .label = ໄມໂຄຣໂຟນ
 permissions-notification2 =
     .label = ການແຈ້ງເຕືອນ
-
-## Options of the dropdown on each row of the website notifications list.
-## If notifications can also be delivered while the browser is closed, the
-## options are "Always", "When { -brand-short-name } is open" and "Never".
-## Otherwise they are "Allow" and "Never".
-
-
-## Announced to screen readers after a change on the website notifications list,
-## since changes apply immediately without a confirmation. The state should
-## match the option chosen in the dropdown.
-## Variables:
-##   $site (string) - Host of the website that changed, e.g. "example.com".
-
 
 ## Privacy Section - Data Collection
 
@@ -955,32 +898,7 @@ preferences-doh-manage-exceptions =
     .label = ຈັດການຂໍ້ຍົກເວັ້ນ...
     .accesskey = x
 
-## Network conditions that keep DNS over HTTPS off, shown in the message of
-## preferences-doh-status-item-off-reasons.
-
-
-## Connection and software security section
-
-
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = ເດສກ໌ທັອບ
 downloads-folder-name = ດາວໂຫລດ
-
-## Appearance page
-
-
-## AI controls page
-
-
-## Privacy and security status card
-
-
-## Enhanced Tracking Protection (ETP) status section
-
-
-## Warnings section
-
-
-## Referrals Section
-

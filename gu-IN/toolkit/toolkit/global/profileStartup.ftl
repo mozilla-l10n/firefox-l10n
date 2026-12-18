@@ -22,11 +22,6 @@ profile-locked-unlocker-message =
 profile-missing-title = ગુમ થયેલ રૂપરેખા
 profile-missing-message = તમારી { -brand-product-name } રૂપરેખાને લોડ કરી શકાતી નથી. તે ગુમ થયેલ અથવા ન વાપરી શકાય તેવી હોઇ શકે છે.
 
-## Prompts displayed at startup when the encryption state of the profile
-## databases (database-at-rest encryption) doesn’t match the configuration
-## of the application.
-
-
 ##
 
 # Name of the folder created when refreshing the profile, used to store a

@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle">ಟ್ಯಾಗ�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ಟ್ಯಾಗ್‍ನ  "coords" ವೈಶಿಷ್ಟ್ಯವು    "x1,y1,x2,y2 ..." ಮಾದರಿಯಲ್ಲಿಲ್ಲ.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ಟ್ಯಾಗ್‍ನ  "coords" ವೈಶಿಷ್ಟ್ಯದಲ್ಲಿ ಕೊನೆಯ  "y" ನಿರ್ದೇಶಾಂಕವು(ಕೊಆರ್ಡಿನೇಟ್) ಕಾಣೆಯಾಗಿದೆ (ಸರಿಯಾದ ಮಾದರಿಯು  "x1,y1,x2,y2 ...").
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = ಗುರುತಿಸಲಾಗದ at-rule ಅಥವ  at-ru
 css-namespace-unexpected-token = @namespace ನಲ್ಲಿನ ಅನಿರೀಕ್ಷಿತ  ಟೋಕನ್: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes ನಿಯಮದ ಹೆಸರಿಗಾಗಿ ಐಡೆಂಟಿಫಯರ್ ಅನ್ನು ಗುರುತಿಸಲಾಗಿದೆ.
 css-unknown-font-face-descriptor = @font-face ನಿಯಮದಲ್ಲಿ ಅಜ್ಞಾತ ವಿವರಣೆಗಾರ '{ $snippet }' ಕಂಡುಬಂದಿದೆ.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -68,6 +56,3 @@ css-pseudo-class-argument-not-identifier = ಮಿಥ್ಯಾ-ವರ್ಗದಲ
 css-media-query-expected-feature-name = ಮಾಧ್ಯಮ ಸೌಲಭ್ಯದ ಹೆಸರನ್ನು ನಿರೀಕ್ಷಿಸಲಾಗಿತ್ತು ಆದರೆ  '{ $snippet }' ಕಂಡುಬಂದಿದೆ.
 css-media-query-min-max-without-value = ಕನಿಷ್ಟ- ಅಥವ ಗರಿಷ್ಟದೊಂದಿಗಿನ ಮಾಧ್ಯವಮ ಸೌಲಭ್ಯವು ಒಂದು ಬೆಲೆಯನ್ನು ಹೊಂದಿರಬೇಕು.
 css-media-query-invalid-feature-value = ಮಾಧ್ಯಮ ಸೌಲಭ್ಯದಲ್ಲಿ ಅಮಾನ್ಯವಾದ ಮೌಲ್ಯವು ಕಂಡುಬಂದಿದೆ.
-
-## CSS rendering warnings, reported in the web console.
-

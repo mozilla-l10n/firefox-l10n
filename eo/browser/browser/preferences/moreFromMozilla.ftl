@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = Ricevu atentigojn kiam viaj datumoj estas elmetitaj de datumfuĝo.
 more-from-moz-mozilla-monitor-button = Elŝuti { -monitor-brand-short-name }
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = Kreu vian propran retejon tuj kaj konektu senpage vian personecitigan nomregnon.
-more-from-moz-solo-button = Provu { -solo-ai-brand-name }
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } Kreanto de retejoj per AI
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = Lernu teksaĵan programadon per liberaj, kompletaj gvidiloj kaj referencoj.
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .description = Administro de retumiloj por reguligitaj organizoj, por kiuj sekureco estas tre grava.
     .label = { -firefox-enterprise-brand-name }
-more-from-moz-solo-card-1 =
-    .description = Tuje kreu vian retejon kaj senpage konektu vian personecigitan nomregnon al ĝi.
-    .label = { -solo-ai-brand-name }
 more-from-moz-new-products-card2 =
     .description = Esploru niajn lastajn ideojn kaj eksperimentajn teknologiojn.
     .label = Novaj produktoj de { -vendor-short-name }
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = Elŝuti { -thunderbird-brand-short-name }
 more-from-moz-firefox-enterprise-box-link =
     .label = Pli da informo pri { -firefox-enterprise-brand-name }
-more-from-moz-solo-box-link =
-    .label = Provi { -solo-ai-brand-name }
 more-from-moz-new-products-box-link =
     .label = Vidi novajn produktojn

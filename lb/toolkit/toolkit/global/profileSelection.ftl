@@ -7,9 +7,6 @@ profile-selection-button-accept =
 profile-selection-button-cancel =
     .label = Verloossen
 
-## Messages used in the profile manager
-
-
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.
 
@@ -24,6 +21,3 @@ profile-selection-rename-title = Profil ëmbenennen
 profile-selection-delete-title = Profil läschen
 profile-selection-delete-files-button = Fichiere läschen
 profile-selection-dont-delete-files-button = Fichieren net läschen
-
-## Prompt displayed when changes to profiles couldn’t be saved.
-
