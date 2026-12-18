@@ -75,6 +75,14 @@ css-unknown-font-face-descriptor = Descritor ‘{ $snippet }’ desconhecido na 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Falta o descritor de sintaxe de @property.
+css-property-syntax-empty = O descritor de sintaxe @property está vazio.
+css-property-syntax-expected-pipe = O descritor de sintaxe @property ‘{ $snippet }’ contém componentes sem um pipe entre eles.
+css-property-syntax-invalid-name-start = O descritor de sintaxe @property ‘{ $snippet }’ contém um nome de componente que começa com um caractere inválido.
+css-property-syntax-invalid-name = O descritor de sintaxe @property ‘{ $snippet }’ contém um nome de componente com um caractere inválido.
+css-property-syntax-unclosed-data-type-name = O descritor de sintaxe @property ‘{ $snippet }’ contém um nome de tipo de dado não fechado.
+css-property-syntax-unexpected-eof = O descritor de sintaxe @property ‘{ $snippet }’ está incompleto.
+css-property-syntax-unknown-data-type-name = O descritor de sintaxe @property ‘{ $snippet }’ contém um nome de tipo de dado desconhecido.
 # Do not translate “inherits”, it’s a technical term.
 css-property-inherits-missing = Falta o descritor inherits de @property.
 # Do not translate “inherits”, it’s a technical term.
