@@ -19,6 +19,8 @@ profile-locked-unlocker-message =
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = Profael ayera
+profile-missing-message = Wɔ enntumi ennlood wo { -brand-product-name } profael no. Ebetumi aba no sɛ ayera anaaso nsa nntumi nka no.
 
 ## Prompts displayed at startup when the encryption state of the profile
 ## databases (database-at-rest encryption) doesn’t match the configuration
@@ -27,3 +29,7 @@ profile-locked-unlocker-message =
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = { -brand-product-name } Data dadaw
