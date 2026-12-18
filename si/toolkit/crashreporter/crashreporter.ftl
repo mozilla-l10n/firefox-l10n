@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 crashreporter-branded-title = { -brand-short-name } බිඳවැටීම් වාර්තාකරු
+crashreporter-apology = අපට කණගාටුයි
 crashreporter-plea = ගැටලුව විශ්ලේෂණය කර විසඳීමට සහාය වීම සඳහා ඔබට බිඳවැටීම් වාර්තාවක් එවීමට හැකිය.
 crashreporter-button-details = විස්තර…
 crashreporter-view-report-title = වාර්තාවේ අන්තර්ගතය
@@ -19,6 +20,3 @@ crashreporter-button-ok = හරි
 crashreporter-button-close = වසන්න
 # $id (String) - the crash id from the server, typically a UUID
 crashreporter-crash-identifier = බිදවැටුම් අංකය: { $id }
-
-# Error strings
-

@@ -127,9 +127,9 @@ accessibility-contrast-large-text = liels teksts
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to
 ## the documentation about color contrast.
 
-accessibility-contrast-annotation-aa = Atbilst WCAG AA standartiem attiecībā uz piekļūstamu tekstu. <a>Uzzināt vairāk</a>
-accessibility-contrast-annotation-aaa = Atbilst WCAG AAA standartiem attiecībā uz piekļūstamu tekstu. <a>Uzzināt vairāk</a>
-accessibility-contrast-annotation-fail = Neatbilst WCAG standartiem attiecībā uz piekļūstamu tekstu. <a>Uzzināt vairāk</a>
+accessibility-contrast-annotation-aa = Atbilst WCAG piekļūstama teksta AA standartiem. <a>Uzzināt vairāk</a>
+accessibility-contrast-annotation-aaa = Atbilst WCAG piekļūstama teksta AAA standartiem. <a>Uzzināt vairāk</a>
+accessibility-contrast-annotation-fail = Neatbilst WCAG piekļūstama teksta standartiem. <a>Uzzināt vairāk</a>
 
 ## Text labels and keyboard checks
 

@@ -697,53 +697,48 @@ smartwindow-tasks-page-group-count = { $count }
 # Button below a group of tasks that shows the rest of the group.
 # Variables:
 #   $count (number) - The number of tasks currently hidden
-smartwindow-tasks-page-group-show-more =
-    { $count ->
-        [one] Rādīt vēl { $count }
-        [zero] Rādīt vēl { $count }
-       *[other] Rādīt vēl { $count }
-    }
+smartwindow-tasks-page-group-show-more = Rādīt vēl { $count }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Rādīt mazāk
 
 ## Error Messages - Validation and error messages for task alert creation
 
 # Shown under the task name field when it is left empty on submit
-smartwindow-tasks-form-error-name-required = Ievadiet šī uzdevuma nosaukumu.
+smartwindow-tasks-form-error-name-required = Ievadi šī uzdevuma nosaukumu!
 # Shown under the "Notify me when" field when it is left empty on submit
-smartwindow-tasks-form-error-condition-required = Ievadiet, ko vēlaties skatīties.
+smartwindow-tasks-form-error-condition-required = Ievadi, ko vēlies vērot!
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
-smartwindow-tasks-form-error-invalid-url = Ievadiet derīgu URL.
+smartwindow-tasks-form-error-invalid-url = Jāievada derīgs URL.
 smartwindow-tasks-form-error-duplicate-url = Šis URL jau ir pievienots.
 # Shown under the page field when submitting with no pages added
-smartwindow-tasks-form-error-no-pages = Pievienojiet vismaz vienu lapu, ko skatīties.
+smartwindow-tasks-form-error-no-pages = Jāpievieno vismaz viena vērojamā lapa.
 # Variables:
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls =
     { $maxUrls ->
-        [one] Varat noskatīties līdz { $maxUrls } lappusei. Izdzēsiet to, lai pievienotu citu.
-        [zero] Varat noskatīties līdz { $maxUrls } lapām. Izdzēsiet vienu, lai pievienotu citu.
-       *[other] Varat noskatīties līdz { $maxUrls } lapām. Izdzēsiet vienu, lai pievienotu citu.
+        [zero] Var vērot ne vairāk kā'{ $maxUrls } lapu. Jāizdzēš kāda, lai pievienotu vēl citu.
+        [one] Var vērot ne vairāk kā { $maxUrls } lapu. Jāizdzēš kāda, lai pievienotu vēl citu.
+       *[other] Var vērot ne vairāk kā { $maxUrls } lapas. Jāizdzēš kāda, lai pievienotu vēl citu.
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.
-smartwindow-tasks-error-active-limit = Jūs esat sasniedzis aktīvo uzdevumu ierobežojumu. Lai pievienotu vai atsāktu citu, apturiet vai izdzēsiet vienu uzdevumu.
+smartwindow-tasks-error-active-limit = Ir sasniegts darbojošos uzdevumu ierobežojums. Jāaptur vai jāizdzēš kāds, lai pievienot vai atsāktu citu.
 # Shown next to the "Write it for me" button when no suggestion could be written
-smartwindow-tasks-form-error-suggestion-failed = Nevarēja uzrakstīt ieteikumu. Mēģiniet vēlreiz.
+smartwindow-tasks-form-error-suggestion-failed = Nevarēja uzrakstīt ieteikumu. Jāmēģina vēlreiz.
 
 ## Accessibility - ARIA labels and accessibility text
 
 smartwindow-tasks-show-details =
-    .aria-label = Rādīt uzdevuma informāciju
+    .aria-label = Rādīt informāciju par uzdevumu
 smartwindow-tasks-form-add-page =
     .aria-label = Pievienot lapu
 
 ## Task Alert Display - Strings used when displaying task alert details
 
-smartwindow-tasks-details-history = Rezultāts
-smartwindow-tasks-details-history-description = Rezultāti parāda, ko { -smart-window-brand-name } atrada katras pārbaudes laikā. Atveriet lapu, lai apstiprinātu.
-smartwindow-tasks-details-pages = Lapas, kuras vērts vērot
+smartwindow-tasks-details-history = Iznākums
+smartwindow-tasks-details-history-description = Iznākumos tiek parādīts, ko { -smart-window-brand-name } atrada katras pārbaudes laikā. Jāatver lapa, lai apstiprinātu.
+smartwindow-tasks-details-pages = Vērojamās lapas
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Paziņot man, kad
 
@@ -751,19 +746,19 @@ smartwindow-tasks-details-condition = Paziņot man, kad
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
-smartwindow-tasks-details-schedule-daily = Pārbaudiet katru dienu plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-sunday = Pārbaudiet katru nedēļu svētdienā plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-monday = Pārbaudiet katru nedēļu pirmdienā plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-tuesday = Pārbaudiet katru nedēļu otrdienās plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-wednesday = Pārbaudiet katru nedēļu trešdienās plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-thursday = Pārbaudiet katru nedēļu ceturtdienā plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-friday = Pārbaudiet katru nedēļu piektdienās plkst. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-saturday = Pārbaudiet katru nedēļu sestdienā plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-daily = Pārbaudīt katru dienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Pārbaudīt katru svētdienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Pārbaudīt katru pirmdienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Pārbaudīt katru otrdienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Pārbaudīt katru trešdienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Pārbaudīt katru ceturtdienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Pārbaudīt katru piektdienu plkst. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Pārbaudīt katru sestdienu plkst. { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 
-smartwindow-tasks-status-active = Aktīvs
-smartwindow-tasks-status-paused = Apturēta
+smartwindow-tasks-status-active = Darbojas
+smartwindow-tasks-status-paused = Apstādināts
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
