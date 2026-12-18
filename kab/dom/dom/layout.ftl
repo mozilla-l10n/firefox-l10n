@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Deg tuɣalin n tririt n uferdis <html>, azalen yettwasqedcen n tmeẓliyin CSS "writing-mode", "direction", akked "text-orientation" deg uferdis <html> ttwakksen-d seg-s wazalen yettwasiḍnen n uferdis <body>, mačči seg wazalen n uferdis <html>. Ihi wali amek ara tesbaduḍ timeẓliyin-a deg wazun taneɣrit :root CSS. Ɣef wugar n yisallen, wali "Askar agejdan n tira" deg { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Tamdeyt n udrurem tensa deg umagbar n udrurem ɣef sebba n ddeqs n uṣeggem yettemseḍfaṛen ({ $adjustments }) s teɣzi tamatut meẓẓiyen aṭas ({ $average } px deg tlemmast, { $total } px amatu).
+layout-forced-layout-start = Tarusi n yisebtar tettuḥettem uqbel asali ummir n usebter. Ma yella tiferkiyin n uɣanib ur d-ulint ara yakan, aya yezmer ad d-yeglu s urgigi n ugbur ur nesɛi ara aɣanib.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
