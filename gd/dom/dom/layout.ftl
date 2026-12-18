@@ -59,6 +59,16 @@ layout-compositor-animation-warning-has-current-color = Animations of ‘backgro
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Chaidh am foirgheall a leagail mu làr.
+css-declaration-skipped = Air leum a thoirt dhan ath-fhoirgheall.
+css-declaration-expected = Bha dùil ri foirgheall ach fhuaradh "{ $snippet }".
+css-unknown-property = Feart neo-aithnichte "{ $snippet }".
+css-value-parsing-error = Mearachd rè parsadh an luach airson “{ $snippet }”.
+css-unknown-at-rule = Riaghailt @ neo-aithnichte no mearachd ann am parsadh riaghailt @ “{ $snippet }”.
+css-namespace-unexpected-token = Tòcan ris nach robh dùil am broinn @namespace: “{ $snippet }”.
+css-keyframes-bad-name = Aithnichear ris a bha dùil mar ainm na riaghail @keyframes.
+css-import-rule-disallowed = @import rules are not yet valid in constructed stylesheets.
+css-unknown-font-face-descriptor = Tuairisgeulaiche neo-aithnichte '{ $snippet }' anns an righailte @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -67,10 +77,33 @@ layout-compositor-animation-warning-has-current-color = Animations of ‘backgro
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Chaidh seata de riaghailtean a leigeil seachad air sgàth droch-roghnaicheir.
+css-selector-expected = Bha dùil ri roghnaichear.
+css-selector-dangling-combinator = Co-cheanglaiche air bhogadan.
+css-class-selector-not-identifier = Bha dùil ri aithnichear airson roghnaichear clas ach fhuaradh “{ $snippet }”.
+css-type-selector-not-type = Bha dùil ri ainm eileamaid no "*" ach fhuaradh "{ $snippet }".
+css-unknown-namespace-prefix = Ro-leasachan spàs ainm neo-aithnichte "{ $snippet }".
+css-attribute-name-expected = Bha dùil ri aithnichear airson ainm fearta ach fhuaradh "{ $snippet }".
+css-attribute-name-or-namespace-expected = Bha dùil ri ainm fearta no spàs ainm ach fhuaradh "{ $snippet }".
+css-attribute-selector-no-bar = Bha dùil ri "|" ach fhuaradh "{ $snippet }".
+css-attribute-selector-unexpected-token = Tòcan ris nach robh dùil ann an roghnaichear fearta: "{ $snippet }".
+css-attribute-selector-bad-value = Bha dùil ri aithnichear no sreang airson luach anns an roghnaichear fhearta ach fhuaradh "{ $snippet }".
+css-pseudo-selector-bad-name = Bha dùil ri aithnichear airson clas fuadain no eileamaid fhuadain ach fhuaradh "{ $snippet }".
+css-pseudo-selector-end-or-user-action = Expected end of selector or a user action pseudo-class after pseudo-element but found '{ $snippet }'.
+css-pseudo-selector-unknown = Clas fuadain no eileamaid fhuadain neo-aithnichte: "{ $snippet }".
+css-pseudo-class-argument-not-identifier = Bha dùil ri aithnichear do pharamadair clas fuadain ach fhuaradh "{ $snippet }".
+css-never-matching-host-selector = :host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Unexpected operator in media list.
+css-media-query-unexpected-token = Unexpected token ‘{ $snippet }’ in media list.
+css-media-query-expected-feature-name = Bha dùil ri ainm de dh'fheart meadhain ach fhuaradh '{ $snippet }'.
+css-media-query-min-max-without-value = Feumaidh luach a bhith aig feartean meadhain le min- no max-.
+css-media-query-invalid-feature-value = Fhuaradh luach mì-dhligheach airson feart meadhain.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
+css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
