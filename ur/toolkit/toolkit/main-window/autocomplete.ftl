@@ -21,6 +21,8 @@ autocomplete-insecure-login-warning = یہ کنکشن ناقابل بھروسا 
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = محفوظ طریقے سے تیار کردہ پاس ورڈ کا استعمال کریں
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = اس ویب سائٹ سے
 
