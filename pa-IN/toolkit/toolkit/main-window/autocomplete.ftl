@@ -21,8 +21,14 @@ autocomplete-insecure-login-warning = ਇਹ ਕਨੈਕਸ਼ਨ ਸੁਰੱ�
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = ਸੁਰੱਖਿਅਤ ਰੂਪ ‘ਚ ਤਿਆਰ ਕੀਤਾ ਪਾਸਵਰਡ ਵਰਤੋਂ
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = ਇਸ ਵੈੱਬਸਾਈਟ ਲਈ { -brand-shorter-name } ਇਹ ਪਾਸਵਰਡ ਨੂੰ ਸੰਭਾਲੇਗਾ।
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = ਇਸ ਵੈੱਬਸਾਈਟ ਤੋਂ
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = ਪਾਸਵਰਡਾਂ ਦਾ ਇੰਤਜ਼ਾਮ
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
