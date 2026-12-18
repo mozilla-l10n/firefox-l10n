@@ -451,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Más lapok
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Lapkiválasztás be/ki ehhez: „{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = A(z) „{ $address }” mentett cím kijelölése be/ki
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Mégse
 ai-smart-form-fill-accept-tab-select-button =
@@ -642,6 +646,66 @@ smartwindow-tasks-pause-button = Szünet
 smartwindow-tasks-resume-button = Folytatás
 smartwindow-tasks-check-now-button =
     .label = Ellenőrzés most
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Írja meg helyettem
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Előállítás…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Újra
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Feladat létrehozása
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Kötelező
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Feladatok
+smartwindow-tasks-page-create-button = Feladat létrehozása
+smartwindow-tasks-page-description = Az { -smart-window-brand-name(case: "lower") } megtekintheti az árakat és a tartalmakat a kiválasztott oldalakon. Értesítést fog kapni, ha találat van.
+smartwindow-tasks-page-unavailable-title = Az { -smart-window-brand-name(case: "lower") } feladatai nem érhetők el a régiójában
+smartwindow-tasks-page-unavailable-message = Tudjon meg többet az <a data-l10n-name="smart-window-link">{ -smart-window-brand-name(case: "lower") }ról</a>.
+smartwindow-tasks-page-blocked-title = Az { -smart-window-brand-name(case: "lower") } feladatai le vannak tiltva az MI-vezérlőkben
+smartwindow-tasks-page-empty-title = Figyeljen arra, ami számít
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktív
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Szüneteltetve
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } / { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] { $count } további megjelenítése
+       *[other] { $count } további megjelenítése
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Kevesebb megjelenítése
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Adjon meg egy nevet ennek a feladatnak.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Adja meg a figyelendő tartalmat.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Adjon meg egy érvényes webcímet.
 
 ## Accessibility - ARIA labels and accessibility text
 
