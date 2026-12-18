@@ -27,8 +27,14 @@ autocomplete-insecure-login-warning = මෙම සම්බන්‍ධතා�
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = ආරක්‍ෂිතව උත්පාදිත මුරපදයක් යොදා ගන්න
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } මගින් අඩවිය සඳහා මෙම මුරපදය සුරකිනු ඇත.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = මෙම අඩවියෙන්
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = මුරපද කළමනාකරණය
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
