@@ -359,6 +359,7 @@ main-context-menu-audio-email =
 main-context-menu-send-to-mobile-2 =
     .label = Kas d’ur pellgomzer hezoug
     .accesskey = K
+main-context-menu-send-to-mobile-device-missing2 = Ne welit ket ho trevnad?
 
 ##
 
@@ -455,3 +456,25 @@ main-context-menu-reveal-password =
     .accesskey = D
 # The label of a badge shown in menu items to call out new features.
 main-context-menu-new-feature-badge = Nevez
+# The label of a badge shown in menu items to call out features that are in beta.
+main-context-menu-beta-feature-badge = Beta
+main-context-menu-pdfjs-copy-page2 =
+    .label = Eilañ ar bajenn
+    .accesskey = o
+main-context-menu-pdfjs-cut-page2 =
+    .label = Troc’hañ ar bajenn
+    .accesskey = g
+main-context-menu-pdfjs-delete-page2 =
+    .label = Dilemel ar bajenn
+    .accesskey = l
+main-context-menu-pdfjs-save-page2 =
+    .label = Enrollañ an diuzad evel…
+    .accesskey = E
+main-context-menu-pdfjs-copy-page =
+    .label = Eilañ ar bajenn
+main-context-menu-pdfjs-cut-page =
+    .label = Troc’hañ ar bajenn
+main-context-menu-pdfjs-delete-page =
+    .label = Dilemel ar bajenn
+main-context-menu-pdfjs-save-page =
+    .label = Enrollañ an diuzad evel…

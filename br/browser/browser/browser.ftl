@@ -5,6 +5,8 @@
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } Merdeiñ prevez
+# This MUST match the translation of "brief-app-desc" in installer/custom.ftl
+browser-shortcut-description = Merdeiñ buan ha prevez
 # This is the initial default title for the browser window.
 # It gets updated based on loaded tabs or private browsing state.
 browser-main-window-default-title = { -brand-full-name }
@@ -15,6 +17,21 @@ browser-main-private-window-title =
         [macos] { -brand-full-name } — Merdeiñ prevez
        *[other] { -brand-full-name } Merdeiñ prevez
     }
+# This is only used on macOS; on other OSes we use the full private window
+# title (so including the brand name) as a suffix
+browser-main-private-suffix-for-content = Merdeiñ prevez
+# Caption shown in the native macOS share picker for the items being shared.
+# Variables:
+#   $count (Number) - The number of links being shared.
+menu-share-links =
+    .label =
+        { $count ->
+            [one] { $count } liamm
+            [two] { $count } liamm
+            [few] { $count } liamm
+            [many] { $count } liamm
+           *[other] { $count } liamm
+        }
 # macOS-only item that opens the system share picker, used when a single link
 # is shared. "AirDrop" and "Messages" are names of macOS apps, so they should
 # match the macOS translation of those names where possible.
@@ -28,6 +45,11 @@ menu-share-mac-picker-single =
 menu-share-mac-picker-multiple =
     .label = Kemennadennoù, posteloù hag all…
     .accesskey = K
+# Share entry in the addressbar context menu. Opens the macOS share picker
+# directly, hence the ellipsis.
+urlbar-share-url =
+    .label = Rannañ…
+    .accesskey = R
 urlbar-identity-button =
     .aria-label = Gwelout titouroù al lec'hienn
 
@@ -87,6 +109,11 @@ urlbar-result-menu-tip-get-help2 = Skoazell
     .accesskey = S
 urlbar-result-menu-manage-firefox-suggest2 = Merañ { -firefox-suggest-brand-name }
     .accesskey = M
+# Shown in the urlbar input field context menu to remove an adaptive autofill
+# URL from history.
+urlbar-input-remove-from-history =
+    .label = Dilemel eus ar roll-istor
+    .accesskey = D
 urlbar-result-menu-learn-more =
     .label = Gouzout hiroc’h
     .accesskey = G
@@ -99,6 +126,9 @@ urlbar-result-menu-tip-get-help =
 urlbar-result-menu-manage-firefox-suggest =
     .label = Merañ { -firefox-suggest-brand-name }
     .accesskey = M
+# Used for Split Button.
+urlbar-splitbutton-dropmarker =
+    .title = Digeriñ al lañser
 # A message shown in the urlbar when the user submits feedback on a suggestion
 # (e.g., it shows an inaccurate location, it's shown too often, etc.).
 urlbar-feedback-acknowledgment = Trugarez da vezañ roet hoc’h ali!
@@ -290,6 +320,7 @@ quickactions-restart = Adloc'hañ { -brand-short-name }
 quickactions-cmd-restart = adloc'hañ
 # Opens the screenshot tool
 quickactions-screenshot3 = Kemer un dapadenn-skramm
+quickactions-cmd-translate = treiñ
 # Opens about:preferences
 quickactions-settings2 = Merañ an arventennoù
 # Opens about:addons page in the themes section
