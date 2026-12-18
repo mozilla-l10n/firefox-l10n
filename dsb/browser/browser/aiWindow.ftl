@@ -866,6 +866,11 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } jo wuś�
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } nachylu z pśewjele napšašowanjami wobchada. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } jo nachylu napšašowanjam zwisk zawoborało. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } jo blokěrowało toś to napšašowanje z pśicynow wěstoty. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } jo mógło toś to napšašowanje pśeźěłaś. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } jo dojśpiło swój wužywański limit. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } se pomina, až se pla { -mozilla-account-brand-name } pśizjawjaśo, togodla njejo se nic pśirownało. Gaž se pśizjawjaśo, dejała pśiduca kontrola funkcioněrowaś.
 smartwindow-tasks-history-error-canceled = Sćo zastajił toś tu kontrolu, nježli až jo se skóńcyła, togodla njejo se nic pśirownało.
 
 ## Smartbar command palette

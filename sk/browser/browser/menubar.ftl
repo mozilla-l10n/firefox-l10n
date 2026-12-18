@@ -92,6 +92,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Zavrieť okno
     .accesskey = v
+menu-file-close-all-windows =
+    .label = Zavrieť všetky okná
 menu-file-save-page =
     .label = Uložiť stránku ako…
     .accesskey = r
@@ -144,6 +146,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Hľadať
+menu-edit-find-next =
+    .label = Hľadať ďalej
+menu-edit-find-previous =
+    .label = Hľadať naspäť
 menu-edit-use-selection-for-find =
     .label = Použiť označený text na vyhľadávanie
 

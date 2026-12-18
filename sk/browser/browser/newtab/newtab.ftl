@@ -142,7 +142,7 @@ home-prefs-recent-activity-select =
 home-prefs-weather-header-srd =
     .label = Počasie
 home-prefs-support-firefox-header-srd =
-    .label = Podpora pre { -brand-product-name(case: "acc") }
+    .label = Podporiť { -brand-product-name(case: "acc") }
 home-prefs-mission-message-learn-more-link-srd = Pozrite sa ako
 
 ## Strings for the Privacy widget
@@ -934,7 +934,7 @@ newtab-widget-manage-widget-button =
     .label = Spravovať miniaplikácie
 # Tooltip for close button
 newtab-custom-close-menu-button =
-    .aria-label = Ponuka Zavrieť
+    .aria-label = Zavrieť ponuku
     .title = Zavrieť
 newtab-custom-settings = Ďalšie nastavenia
 
@@ -1435,7 +1435,7 @@ newtab-widget-lists-label-beta =
 #   $number (number) - Amount of list items marked complete
 newtab-widget-lists-completed-list = Dokončené ({ $number })
 newtab-widget-lists-celebration-headline = Dobrá práca
-newtab-widget-lists-celebration-subhead = Vymazať všetko
+newtab-widget-lists-celebration-subhead = Všetko hotovo
 newtab-widget-task-list-menu-copy = Kopírovať
 newtab-widget-lists-menu-edit = Upraviť názov zoznamu
 newtab-widget-lists-menu-edit2 =
@@ -1766,7 +1766,7 @@ newtab-sports-widget-third-place = Tretie miesto
 # Runner-up is the team in 2nd place.
 newtab-sports-widget-runner-up = Druhé miesto
 newtab-sports-widget-champions = Víťaz
-newtab-sports-widget-world-cup-champions = Majstrovstvá sveta vo futbale 2026
+newtab-sports-widget-world-cup-champions = Majstri sveta vo futbale 2026
 # Variables:
 #   $date (Date) - The match start time
 newtab-sports-widget-match-time = { DATETIME($date, hour: "2-digit", minute: "2-digit") }

@@ -491,7 +491,7 @@ ipprotection-bandwidth-reset-button = Rozumiem
 ## IP Protection add-on breakage warnings
 
 ipp-activator-breakage-sign-in-warning = <strong>Táto webová stránka nemusí fungovať s VPN.</strong> Skúste sa prihlásiť alebo vypnúť VPN počas používania tejto webovej stránky.
-ipp-activator-breakage-turn-off-warning = <strong>Táto webová stránka nemusí fungovať s VPN.</strong> Skúste sa prihlásiť alebo vypnúť VPN počas používania tejto webovej stránky.
+ipp-activator-breakage-turn-off-warning = <strong>Táto webová stránka nemusí fungovať s VPN.</strong> Skúste vypnúť VPN počas používania tejto webovej stránky.
 
 ## IP Protection alerts
 

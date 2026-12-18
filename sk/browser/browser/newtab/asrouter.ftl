@@ -105,7 +105,7 @@ cfr-doorhanger-milestone-close-button = Zavrieť
 
 ## DOH Message
 
-cfr-doorhanger-doh-body = Na vašom súkromí záleží. Prehliadač { -brand-short-name } teraz posiela vaše požiadavky DNS na partnerskú službu v záujme vašej ochrany zabezpečene.
+cfr-doorhanger-doh-body = Na vašom súkromí záleží. Prehliadač { -brand-short-name } teraz vždy, keď je to možné, bezpečne posiela vaše požiadavky DNS partnerskej službe, aby vás chránil pri prehliadaní.
 cfr-doorhanger-doh-header = Bezpečnejšie a šifrované vyhľadávanie DNS
 cfr-doorhanger-doh-primary-button-2 = OK
     .accesskey = O

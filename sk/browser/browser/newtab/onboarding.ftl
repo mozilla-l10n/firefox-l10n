@@ -349,11 +349,11 @@ onboarding-new-tabs-subtitle = V nastaveniach bočného panela voľbu kedykoľve
 # Setup screen for vertical tabs - too many tabs variation
 onboarding-many-tabs-title = Vaše karty, vaša cesta
 # Setup screen for vertical tabs - subtitle for too many tabs variation
-onboarding-many-tabs-subtitle = Nechať otvorených veľa kariet? Vyskúšajte svoje karty na bočnej strane, aby ste získali efektívnejšie zobrazenie. Alebo to ponechajte klasické so záložkami navrchu. Prepnúť môžete kedykoľvek.
+onboarding-many-tabs-subtitle = Nechať otvorených veľa kariet? Vyskúšajte svoje karty na bočnej strane, aby ste získali efektívnejšie zobrazenie. Alebo to ponechajte klasické s kartami navrchu. Prepnúť môžete kedykoľvek.
 # Setup screen for vertical tabs - focused variation
 onboarding-focused-tabs-title = Vyberte rozloženie kariet
 # Setup screen for vertical tabs - subtitle for focused variation
-onboarding-focused-tabs-subtitle = Ak chcete získať efektívnejší pohľad, ktorý vám pomôže sústrediť sa, vyskúšajte karty na boku. Alebo to ponechajte klasické so záložkami navrchu. Prepnúť to môžete kedykoľvek.
+onboarding-focused-tabs-subtitle = Ak chcete získať efektívnejší pohľad, ktorý vám pomôže sústrediť sa, vyskúšajte karty na boku. Alebo to ponechajte klasické s kartami navrchu. Prepnúť to môžete kedykoľvek.
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Karty na bočnej strane
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.

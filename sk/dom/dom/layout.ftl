@@ -74,6 +74,7 @@ css-namespace-unexpected-token = Neočakávaný token v @namespace: '{ $snippet 
 css-keyframes-bad-name = Očakávaný identifikátor pre pravidlo @keyframes.
 css-import-rule-disallowed = Pravidlá @import nie sú v zostavených šablónach so štýlmi zatiaľ platné.
 css-unknown-font-face-descriptor = Neznámy popisovač '{ $snippet }' v pravidle @font-face.
+css-unknown-view-transition-descriptor = Neznámy deskriptor “{ $snippet }” v pravidle @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

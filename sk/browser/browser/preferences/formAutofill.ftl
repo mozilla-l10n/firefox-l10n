@@ -55,7 +55,7 @@ autofill-address-organization = Organizácia
 autofill-address-street-address = Ulica
 autofill-address-street = Ulica
 # Used in Iran (IR), Mexico (MX) as sublocality (civil entity below a locality, e.g. within a city).
-autofill-address-neighborhood = Susedstvo
+autofill-address-neighborhood = Štvrť
 # Used in Malaysia (MY) as sublocality (civil entity below a locality, e.g. within a city).
 autofill-address-village-township = Obec alebo township
 autofill-address-island = Ostrov

@@ -27,5 +27,5 @@ panic-button-day =
 
 panic-button-action-desc = Pokračovaním:
 panic-button-delete-cookies = odstránite nedávno vytvorené <strong>cookies</strong>
-panic-button-delete-history = vymažete <strong>históriu</strong> prehliadania
+panic-button-delete-history = vymažete nedávnu <strong>históriu</strong> prehliadania
 panic-button-delete-tabs-and-windows = zavriete všetky <strong>karty</strong> a <strong>okná</strong>

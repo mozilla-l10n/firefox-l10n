@@ -67,9 +67,9 @@ fonts-langgroup-thai =
 fonts-langgroup-tibetan =
     .label = Tibetské
 fonts-langgroup-canadian =
-    .label = Jednotné kanadské
+    .label = Jednotné kanadské slabičné písmo
 fonts-langgroup-other =
-    .label = Iné typy písma
+    .label = Iné systémy písma
 
 ## Default fonts and their sizes
 
