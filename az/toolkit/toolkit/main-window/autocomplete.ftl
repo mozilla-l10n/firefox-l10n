@@ -23,6 +23,8 @@ autocomplete-use-generated-password = Təhlükəsiz yaradılmış parolu işlət
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } bu parolu bu sayt üçün saxlayacaq.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Bu saytdan
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Parolları idarə et
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
