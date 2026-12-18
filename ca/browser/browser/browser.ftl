@@ -1333,13 +1333,22 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Actualitza la pàgina actual ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Atura la càrrega d'aquesta pàgina ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Mostra el progrés de les baixades en curs ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Mostra la finestra a pantalla completa ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Obre una finestra nova ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Obre una pestanya nova ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Obre una pestanya nova ({ $shortcut })
     Manteniu premut per obrir una pestanya de contenidor nova
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Reinicia el nivell de zoom ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reinicia el nivell de zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Amplia ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Redueix ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
