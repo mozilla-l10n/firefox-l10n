@@ -107,15 +107,7 @@ should-restart-ok = { -brand-short-name } nětko znowa startować
 cancel-no-restart-button = Přetorhnyć
 restart-later = Pozdźišo znowa startować
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -166,6 +158,10 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> wodźi, k
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> waše nastajenja DNS přez HTTPS wodźi.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> tute nastajenje wodźi.
 
 ## Preferences UI Search Results
 
@@ -807,6 +803,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Přehladowanje
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Bjezbarjernosć
 preferences-default-zoom-select =
@@ -921,6 +920,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Rozšěrjenje ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Swójska startowa strona
 home-custom-homepage-subpage =
     .heading = Swójska startowa strona
@@ -936,6 +938,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sydła, kotrež składujeće abo wopytujeće
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponserowane zwjazanja
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Doporučene stawiznički
 home-prefs-recommended-by-description-generic = Wuwzaćowy wobsah, kotryž so přez swójbu { -brand-product-name } hlada
@@ -1213,6 +1218,11 @@ sync-signedin-login-failure = Prošu zregistrujće so, zo byšće znowa zwjazał
 sync-signedin-login-failure2 =
     .description = Přizjewće so zaso, zo byšće so znowa zwjazał a započńće swoje daty synchronizować.
     .label = Sće wot { $email } wotzjewjeny
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1482,6 +1492,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Dalše informacije
 forms-windows-sso-desc = Konta we wašich gratowych nastajenjach rjadować
 windows-passkey-settings-label = Hesłowe kluče w systemowych nastajenjach rjadować
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Wobstarajće sej pomoc, zo byšće swoje informacije online w { -brand-short-name } škitał.
     .label = Nastajenja wokna priwatnosće
@@ -1842,6 +1855,9 @@ content-blocking-fingerprinters = Hromadźaki porstowych wotćišćow
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Znate a podhladne hromadźaki porstowych wotćišćow
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Dospołny plackowy škit placki k sydłu, na kotrymž sće, zo njebychu přesćěhowaki móhli je wužiwać, zo bychu was na rozdźělnych sydłach slědowali.
 content-blocking-etp-standard-tcp-rollout-learn-more = Dalše informacije
