@@ -60,10 +60,18 @@ layout-compositor-animation-warning-has-current-color = Las animaciones de ‘ba
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declaración rechazada.
+css-declaration-skipped = Ignorado hasta la siguiente declaración.
+css-unknown-property = Propiedad desconocida '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-invalid-name-start = el descriptor de sintaxis @property ‘{ $snippet }’ contiene un nombre de componente que comienza con un carácter no válido.
+css-property-syntax-invalid-name = el descriptor de sintaxis @property ‘{ $snippet }‘ contiene un nombre de componente con un carácter no válido.
+css-property-syntax-unclosed-data-type-name = el descriptor de sintaxis @property ‘{ $snippet }‘ contiene un nombre de tipo de datos abierto.
+css-property-syntax-unexpected-eof = el descriptor de sintaxis de @property ‘{ $snippet }‘ está incompleto.
+css-property-syntax-unknown-data-type-name = el descriptor de sintaxis @property ‘{ $snippet }‘ contiene un nombre de tipo de datos desconocido.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
