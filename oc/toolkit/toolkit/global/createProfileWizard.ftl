@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Utilizar lo dossièr per defaut
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Causir lo dossièr de perfil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Clicatz sus Acabar per crear aqueste perfil novèl.
+       *[other] Clicatz sus Acabar per crear aqueste perfil novèl.
+    }
+create-profile-name-empty = Un nom de perfil pòt pas èsser void.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Lo caractèr « { $character } » es pas autorizat dins un nom de perfil. Causissètz un nom diferent.
+create-profile-name-exists = Un perfil amb aqueste nom existís ja. Causissètz-ne un autre.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Creacion de perfil fracassada
+create-profile-creation-failed-message = Lo perfil a pas pogut èsser creat. Lo dossièr causit es probablament protegit en escritura.
