@@ -115,7 +115,7 @@ css-never-matching-host-selector = Le sélecteur :host dans « { $snippet } »
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
-css-media-query-unexpected-operator = Opérateur inattendu « %1$S » dans la liste des médias.
+css-media-query-unexpected-operator = Opérateur inattendu dans la liste des médias.
 css-media-query-unexpected-token = Jeton inattendu « { $snippet } » dans la liste des médias.
 css-media-query-expected-feature-name = Nom de fonctionnalité média attendue, mais « { $snippet } » trouvé.
 css-media-query-min-max-without-value = Les fonctionnalités média avec min- ou max- doivent avoir une valeur.

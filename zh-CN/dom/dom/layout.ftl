@@ -76,7 +76,6 @@ css-unknown-font-face-descriptor = @font-face 规则中未知的描述符 '{ $sn
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
 css-property-syntax-missing = 缺少 @property 语法描述符。
-css-property-syntax-empty = @property 语法描述符“%S”为空。
 css-property-syntax-expected-pipe = @property 语法描述符“{ $snippet }”包含相互间无 pipe 的组件。
 css-property-syntax-invalid-name-start = @property 语法描述符“{ $snippet }”包含无效字符开头的组件。
 css-property-syntax-invalid-name = @property 语法描述符“{ $snippet }”包含无效字符命名的组件。

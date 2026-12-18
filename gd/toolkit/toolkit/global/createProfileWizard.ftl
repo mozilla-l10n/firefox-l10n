@@ -49,7 +49,7 @@ create-profile-choose-folder-title = Tagh pasgan na pròifile
 
 create-profile-finish-text =
     { PLATFORM() ->
-        [macos] Briog air &quot;Dèanta&quot; gus a' phròifil ùr seo a chruthachadh.
+        [macos] Briog air "Dèanta" gus a' phròifil ùr seo a chruthachadh.
        *[other] Briog air "Crìochnaich" gus a' phròifil ùr seo a chruthachadh.
     }
 create-profile-name-empty = Chan fhaod ainm pròifil a bhith bàn.
