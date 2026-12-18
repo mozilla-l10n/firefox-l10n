@@ -1138,6 +1138,7 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-downloads = Напредък на текущите изтегляния ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Показване на прозореца на цял екран ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Отваряне на нов прозорец ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Отваряне на раздел ({ $shortcut })
