@@ -1392,6 +1392,14 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Показать ваши закладки ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Показать ход текущих загрузок ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Открыть новое окно ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Открыть новую вкладку ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Открыть новую вкладку ({ $shortcut })
+    Нажмите и удерживайте, чтобы открыть новую вкладку в контейнере
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Сбросить масштаб ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Увеличить ({ $shortcut })
@@ -1400,6 +1408,7 @@ dynamic-shortcut-tooltip-zoom-out = Уменьшить ({ $shortcut })
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Выберите контейнер, чтобы открыть новую вкладку
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
