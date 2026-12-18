@@ -28,3 +28,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Cleachd a' phròifil a thagh mi 's na faighnich dhìom nuair a thòisicheas e
     .accesskey = s
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Ath-thòisich { -brand-short-name }
+profile-selection-flush-failed-exit-button = Fàg an-seo
