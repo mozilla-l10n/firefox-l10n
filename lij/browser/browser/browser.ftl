@@ -696,14 +696,26 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Amia i segnalibbri ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Recarega a pagina corente ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Fermite de caregâ sta pagina ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Mostra l’avansamento di descaregamenti in corso ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Mostra o barcon a tutto schermo ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Arvi 'n neuvo barcon ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Arvi neuvo feuggio ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Repiggia o livello de zoom ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reinpòsta o zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom ciù grande ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom ciù picin ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Cangia a-o mòddo leuta ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Çerni un contegnitô pe arvî un neuvo feuggio
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
