@@ -41,6 +41,12 @@ layout-compositor-animation-warning-content-too-large-area = Animacioni nuk shfa
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Animacioni nuk mund të xhirohet te hartuesi, ngaqë madhësia e kuadrove ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) është shumë e madhe kundrejt viewport-it (më e madhe se ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) ose më e madhe se vlera maksimum e lejuar ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = S’mund të xhirohen në hartues animacione të ‘transform’ mbi lëndë që përmban elementë non-scaling-stroke
+layout-compositor-animation-warning-transform-svg = Animacionet e ‘transform’ mbi elementë me shndërrime SVG s’mund të xhirohen në hartues
+layout-compositor-animation-warning-transform-frame-inactive = Animacioni s’mund të xhirohet në hartues, ngaqë kuadrit nuk i qe vënë shenjë si aktiv për animacion ‘transform’
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Animacioni i shndërrimit s’mund të xhirohet në hartues, ngaqë vetitë e lidhura me shndërrimin anashkalohen nga rregulla !important
+layout-compositor-animation-warning-opacity-frame-inactive = Animacioni s’mund të xhirohet në hartues, ngaqë kuadrit nuk i qe vënë shenjë si aktiv për animacion ‘opacity’
+layout-compositor-animation-warning-has-rendering-observer = Animacioni s’mund të xhirohet në hartues, ngaqë elementi ka vëzhgues vizatimi (-moz-element or SVG clipping/masking)
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
