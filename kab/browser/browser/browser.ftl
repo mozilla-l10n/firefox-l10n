@@ -1103,6 +1103,7 @@ dynamic-shortcut-tooltip-bookmarks-menu = Sken ticraḍ n yisebtar-inek ({ $shor
 dynamic-shortcut-tooltip-reload = Sali-d asebter amiran ({ $shortcut }) i tikkelt-nniḍen
 dynamic-shortcut-tooltip-stop = Seḥbes asali n usebter-a ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Sken asfari n yisadaren imiranen ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Sken asfaylu deg ugdil ačaran ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Ldi asfaylu amaynut ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Ldi iccer amaynut ({ $shortcut })
