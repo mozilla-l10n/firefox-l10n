@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = "coords" alhaaloo <area shape="rect"> kanjoo še šii "wowa,beene,guma,ganda" tenjiyan takari ra.
+layout-image-map-circle-wrong-number-of-coords = "coords" alhaali <area shape="circle"> kanjoo še šii "gam-x,gam-y,humekarfu" takari ra.
+layout-image-map-circle-negative-radius = "coords" alhaali <area shape="circle"> kanjoo še goo nda yaada gamkuunari.
+layout-image-map-poly-wrong-number-of-coords = "coords" alhaali <area shape="poly"> kanjoo še šii "x1,y1,x2,y2 …" takari ra.
+layout-image-map-poly-odd-number-of-coords = "coords" alhaali <area shape="poly"> kanjoo še ši duwandi "y" dobu koraa ra (takari boryaa ti "x1,y1,x2,y2 …").
 
 ##
 
