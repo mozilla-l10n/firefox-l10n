@@ -795,9 +795,26 @@ smartwindow-tasks-chat-limit-reached =
        *[other] Maśo { $count } aktiwnych wobglědowańskich nadawkow, kótarež su aktualny limit. Aby nowy nadawk napórał, źiśo k <a data-l10n-name="tasks">about:smartwindowtasks</a> a lašujśo jaden, kótaryž wěcej njetrjebaśo.
     }
 smartwindow-tasks-chat-setup = Napórajmy nadawk, aby toś ten bok wobglědowali. Śim pódrobnjej wopisujośo, což pytaśo, šym lěpše.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Njamóžom toś ten bok wobglědowaś – wobglědowanje na normalnych webbokach funkcioněrujo, nic na internych wobrazowkach { -brand-short-name }.<br/>
+    Wócyńśo bok, kótaryž cośo kontrolěrowaś a zapódajśo tam { $command }.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Bok wobglědowaś
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Kontrolěrujom { $monitorName } kuždy źeń w { DATETIME($time, hour: "numeric", minute: "2-digit") }. Dajom wam powěsć, gaž wopśimjeśe namakajom, kótarež wašomu nadawkoju wótpowědujo. Móžośo se toś ten nadawk kuždy cas w <a data-l10n-name="tasks">about:smartwindowtasks</a> woglědaś abo wobźěłaś.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched

@@ -382,8 +382,8 @@ tab-group-editor-action-ungroup =
 tab-group-editor-action-delete =
     .label = Izdzēst kopu
 tab-group-editor-done =
-    .label = Gatavs (D)
-    .accessKey = D
+    .label = Gatavs
+    .accessKey = G
 # Share is a verb here. Meaning to "Share" the "tab group"
 tab-group-editor-action-share-group =
     .label = Kopīgot grupu

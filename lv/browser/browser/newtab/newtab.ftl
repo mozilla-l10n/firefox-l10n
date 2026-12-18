@@ -1640,7 +1640,7 @@ newtab-widget-timer-celebration-heading-break = Tava atpūta ir beigusies
 # Message shown inside the Timer widget after a focus session ends.
 newtab-widget-timer-celebration-message-focus = Vai nepieciešams pārtraukums?
 # Message shown inside the Timer widget after a break session ends.
-newtab-widget-timer-celebration-message-break = Gatavs koncentrēties?
+newtab-widget-timer-celebration-message-break = Esi gatavībā pievērsties?
 
 ##
 

@@ -95,9 +95,8 @@ smart-window-closed-tabs-label =
     }
 smart-window-closed-tabs-summary =
     { $count ->
-        [one] Gatavs! Cilne aizvērta.
-        [zero] Gatavs! Cilnes aizvērtas.
-       *[other] Gatavs! Cilnes aizvērtas.
+        [1] Gatavs. Cilne aizvērta.
+       *[other] Gatavs. Cilnes aizvērtas.
     }
 smart-window-closed-tabs-row-label = Aizvērtās cilnes
 smart-window-closed-and-restored-label = Aizvērtās un atjaunotās cilnes
