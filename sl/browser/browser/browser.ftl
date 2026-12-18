@@ -1356,6 +1356,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Ponovno naloži trenutno stran ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Ustavi nalaganje te strani ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Prikaži napredek prenosov v teku ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Prikaži okno čez celoten zaslon ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Odpri novo okno ({ $shortcut })
@@ -1364,6 +1366,8 @@ dynamic-shortcut-tooltip-new-tab = Odpri nov zavihek ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Odprite nov zavihek ({ $shortcut })
     Pritisnite in pridržite, da odprete nov vsebniški zavihek
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Ponastavi povečavo ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
