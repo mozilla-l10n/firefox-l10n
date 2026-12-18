@@ -93,7 +93,7 @@ item-active-logins =
     .label = Aktive innlogginger
     .accesskey = A
 item-cache =
-    .label = Hurtiglager for nettsider
+    .label = Hurtiglager
     .accesskey = H
 # Variables:
 #   $amount (Number) - Amount of cached data
