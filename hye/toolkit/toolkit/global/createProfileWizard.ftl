@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Աւգտագործել նախանշուած թղթապանակը
     .accesskey = Ա
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Ընտրել հաշուի թղթապանակը
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Այս հաշիւը ստեղծելու համար սեղմէք աւարտել:
+       *[other] Նոր հաշիը ստեղծելու համար սեղմէք աւարտել:
+    }
+create-profile-name-empty = Հաշուի անունը դատարկ չի թոյլատրուում
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Հաշուի անուան մէջ «{ $character }» գրանշանն անթոյլատրելի է: Խնդրում եմ ընտրէք այլ անուն:
+create-profile-name-exists = Նշուած անուամբ հաշիւ արդեն առկայ է: Խնդրում եմ ընտրէք մէկ այլ անուն:
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Հաշուի ստեղծումը խափանուեց
+create-profile-creation-failed-message = Հնարաւոր չէ ստեղծել հաշիւը: Հաւանաբար նշուած պնակում հնարաւոր չէ գրել:
