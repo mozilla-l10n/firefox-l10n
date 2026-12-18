@@ -843,6 +843,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = ඔබගේ පොත්යොමු පෙන්වන්න ({ $shortcut })
 dynamic-shortcut-tooltip-reload = වත්මන් පිටුව යළි පූරණය ({ $shortcut })
 dynamic-shortcut-tooltip-stop = මෙම පිටුව පූරණය නවත්වන්න ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = පවතින බාගැනීම්වල ප්‍රගතිය පෙන්වන්න ({ $shortcut })
