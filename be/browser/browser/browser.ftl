@@ -1393,19 +1393,29 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Паказаць вашы закладкі ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Абнавіць дзейную старонку ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Спыніць загрузку старонкі ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Паказаць прагрэс бягучых сцягванняў ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Паказаць акно на увесь экран ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Адкрыць новае вакно ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Адкрыць новую картку ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Адкрыць новую картку ({ $shortcut })
+    Націсніце і ўтрымлівайце, каб адкрыць новую картку кантэйнера
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Аднавіць маштаб ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Скінуць узровень павелічэння ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Павялічыць ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Паменшыць ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Пераключыць рэжым чытальніка ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Выберыце кантэйнер, каб адкрыць новую картку
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
