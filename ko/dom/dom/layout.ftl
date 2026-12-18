@@ -1,0 +1,52 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Messages reported to the Web Console by layout code.
+
+
+## Warnings for invalid values of the “coords” attribute of <area> elements.
+## Do not translate the attribute name (“coords”) and the HTML markup.
+
+
+##
+
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = 연속 조정이 너무 많고 ({ $adjustments }) 전체 거리가 너무 작어서 (평균 { $average } px, 전체 { $total } px) 스크롤 컨테이너에서 스크롤 고정이 비활성화되었습니다.
+layout-forced-layout-start = 페이지가 완전히 로드되기 전에 레이아웃이 강제로 적용되었습니다. 스타일시트가 아직 로드되지 않은 경우 스타일이 지정되지 않은 콘텐츠가 깜박일 수 있습니다.
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = 프레임 크기({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") })가 뷰포트(({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) 이상)보다 크거나 최대 허용 값({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })보다 커서 애니메이션을 컴포지터에서 실행할 수 없음
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
