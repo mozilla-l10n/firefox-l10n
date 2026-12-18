@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly">ടാഗിന�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ഡിക്ലറേഷന്‍ ഉപേക്ഷിച്ചിരിക്കുന്നു.
+css-declaration-skipped = അടുത്ത ഡിക്ലറേഷനിലേക്ക് കടന്നിരിക്കുന്നു.
+css-declaration-expected = ഡിക്ളറേഷന്‍  പ്രതീക്ഷിച്ചു, പക്ഷേ ലഭ്യമായത്  '{ $snippet }'.
+css-unknown-property = '{ $snippet }' എന്ന അപ്രതീക്ഷിതമായ വസ്തു.
+css-value-parsing-error = '{ $snippet }' എന്ന വസ്തുവിന്റെ മൂല്ല്യം പാഴ്സ് ചെയ്യുന്നതില്‍ പിശക്.
+css-unknown-at-rule = അപരിചിതമായ  at-rule അല്ലെങ്കില്‍   at-rule '{ $snippet }' പാഴ്സ് ചെയ്യുന്നതില്‍ പിശക്.
+css-namespace-unexpected-token = @namespace-നുള്ളില്‍ അപ്രതീക്ഷിതമായ ടോക്കന്‍: '{ $snippet }'
+css-keyframes-bad-name = @keyframes നിയമത്തിന്റെ പേരു് പ്രതീക്ഷിയ്ക്കുന്ന ഐഡന്റിഫയര്‍.
+css-unknown-font-face-descriptor = @font-face നിയമത്തിന്റെ അപരിചിതമായ വിശദീരണം '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,28 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly">ടാഗിന�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = തെറ്റായ സിലക്ടര്‍ കാരണം റൂള്‍സെറ്റ് ഉപേക്ഷിച്ചിരിക്കുന്നു.
+css-selector-expected = സിലക്ടര്‍ പ്രതീക്ഷിച്ചു.
+css-selector-dangling-combinator = ഡാങ്ക്ലിങ് കോംമ്പിനേറ്റര്‍.
+css-class-selector-not-identifier = ക്ളാസ്സ് സിലക്ടറിന് ഐഡന്റിഫയര്‍ പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-type-selector-not-type = എലമെന്റിന്റെ പേര് അല്ലെങ്കില്‍  '*' പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-unknown-namespace-prefix = അപരിചിതമായ  namespace പ്രിഫിക്സ് '{ $snippet }'.
+css-attribute-name-expected = ആട്രിബ്യൂട്ടിനുള്ള പേരിന് ഒരു ഐഡന്റിഫയര്‍ പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-attribute-name-or-namespace-expected = ആട്രിബ്യൂട്ടിനുള്ള പേരിന് അല്ലെങ്കില്‍  namespace പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-attribute-selector-no-bar = '|' പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-attribute-selector-unexpected-token = ആട്രിബ്യൂട്ട് സിലക്ടറില്‍ അപ്രതീക്ഷിതമായ ടോക്കന്‍ : '{ $snippet }'.
+css-attribute-selector-bad-value = ആട്രിബ്യൂട്ട് സിലക്ടറില്‍  ഐഡന്റിഫയര്‍ അല്ലെങ്കില്‍ മൂല്ല്യത്തിനുള്ള സ്ട്രിങ് പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-pseudo-selector-bad-name = pseudo-class അല്ലെങ്കില്‍ pseudo-element-നുള്ള ഐഡന്റിഫയര്‍  പ്രതീക്ഷിച്ചു പക്ഷേ  '{ $snippet }'ലഭ്യമായി.
+css-pseudo-selector-end-or-user-action = സ്യൂഡോ-എലമെന്റിനു് ശേഷം സെലക്ടറിന്റെ അവസാനം അല്ലെങ്കില്‍ സ്യൂഡോ ക്ലാസ്സ് പ്രതീക്ഷിച്ചു, പക്ഷേ ലഭ്യമായതു് '{ $snippet }'.
+css-pseudo-selector-unknown = അപരിചിതമായ  pseudo-class അല്ലെങ്കില്‍  pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = pseudo-class പരാമീറ്ററിന് ഐഡന്റിഫയര്‍  പ്രതീക്ഷിച്ചു, പക്ഷേ ലഭ്യമായത്  '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = മീഡിയാ വിശേഷതാ നാമം പ്രതീക്ഷിച്ചു, പക്ഷേ ലഭ്യമായതു് '{ $snippet }'.
+css-media-query-min-max-without-value = min- അല്ലെങ്കില്‍ max- ഉള്ള മീഡിയാ വിശേഷതകള്‍ക്കു് ഒരു മൂല്ല്യമുണ്ടായിരിയ്ക്കണം.
+css-media-query-invalid-feature-value = മീഡിയാ വിശേഷതയ്ക്കു് തെറ്റായ മൂല്ല്യം ലഭ്യമായി.
 
 ## CSS rendering warnings, reported in the web console.
 
