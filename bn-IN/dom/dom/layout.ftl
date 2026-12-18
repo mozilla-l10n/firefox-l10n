@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ট্যাগ
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ডিক্লারেশন গ্রহণ করা হয়নি।
+css-declaration-skipped = ডিক্লারেশন অগ্রাহ্য করে পরবর্তীটিতে এগিয়ে যাওয়া হয়েছে।
+css-declaration-expected = প্রত্যাশিত ডিক্লারেশনের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-unknown-property = অজ্ঞাত বৈশিষ্ট্য '{ $snippet }'.
+css-value-parsing-error = '{ $snippet }'-র মান পার্স করতে ত্রুটি।
+css-unknown-at-rule = অজ্ঞাত at-rule অথবা at-rule '{ $snippet }' পার্স করতে সমস্যা।
+css-namespace-unexpected-token = @namespace-র মধ্যে অপ্রত্যাশিত টোকেন: '{ $snippet }'.
+css-keyframes-bad-name = @keyframes নিয়মের জন্য আইডেন্টিফায়ারের নাম প্রত্যাশিত ছিল।
+css-unknown-font-face-descriptor = @font-face নিয়মের মধ্যে অজানা ডিস্ক্রিপ্টর '{ $snippet }'।
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,28 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ট্যাগ
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = সঠিক নির্বাচক উপস্থি না থাকায় Ruleset অগ্রাহ্য করা হয়েছে।
+css-selector-expected = নির্বাচক প্রত্যাশিত।
+css-selector-dangling-combinator = বর্ধিত সংযোজনকারী।
+css-class-selector-not-identifier = ক্লাস নির্বাচকের প্রত্যাশিত আইডিন্টিফাইয়ারের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-type-selector-not-type = সত্ত্বার নাম অথবা '*'-র পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-unknown-namespace-prefix = অজ্ঞাত namespace প্রেফিক্স '{ $snippet }'।
+css-attribute-name-expected = বৈশিষ্ট্যের নামের প্রত্যাশিত আইডেন্টিফাইয়ারের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-attribute-name-or-namespace-expected = প্রত্যাশিত বৈশিষ্ট্যের নাম অথবা namespace-র পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-attribute-selector-no-bar = প্রত্যাশিত '|'-র পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-attribute-selector-unexpected-token = বৈশিষ্ট্য নির্বাচকের মধ্যে অপ্রত্যাশিত টোকেন: '{ $snippet }'.
+css-attribute-selector-bad-value = বৈশিষ্ট্য নির্বাচকের প্রত্যাশিত মান হিসাবে আইডেন্টিফাইয়ার অথবা পংক্তির পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-pseudo-selector-bad-name = pseudo-class অথবা pseudo-element-র প্রত্যাশিত আইডেন্টিফাইয়ারের পরিবর্তে '{ $snippet }' পাওয়া গিয়েছে।
+css-pseudo-selector-end-or-user-action = প্রত্যাশিত সিলেক্টর এর শেষ অথবা pseudo-element এর পরে একটি ইউসার অ্যাকশন pseudo-class কিন্তু পাওয়া গেল '{ $snippet }'।
+css-pseudo-selector-unknown = অজ্ঞাত pseudo-class অথবা pseudo-element '{ $snippet }'।
+css-pseudo-class-argument-not-identifier = pseudo-class পরামিতির আইডেন্টিফায়ার প্রত্যাশিত হলেও '{ $snippet }' পাওয়া গিয়েছে।
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = প্রত্যাশিত মিডিয়া বৈশিষ্ট্যের নামের পরিবর্তে '{ $snippet }' প্রাপ্ত হয়েছে।
+css-media-query-min-max-without-value = min- অথবা max- সহ মিডিয়া বৈশিষ্ট্যগুলির ক্ষেত্রে মান উপস্থিত থাকা আবশ্যক।
+css-media-query-invalid-feature-value = মিডিয়া বৈশিষ্ট্যের জন্য প্রাপ্ত মান বৈধ নয়।
 
 ## CSS rendering warnings, reported in the web console.
 
