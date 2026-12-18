@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = L'atributo "coords" d'a etiqueta <area shape="rect"> no ye en o formato "cuha, alto, dreita, abaixo".
+layout-image-map-circle-wrong-number-of-coords = L'atributo "coords" d'a etiqueta <area shape="circle"> no ye en o formato "centro-x,centro-y,rayo".
+layout-image-map-circle-negative-radius = L'atributo "coords" d'a etiqueta <area shape="circle"> tiene un rayo negativo.
+layout-image-map-poly-wrong-number-of-coords = L'atributo "coords" d'a etiqueta <area shape="poly"> no ye en o formato "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = A l'atributo "coords" d'a etiqueta <area shape="poly"> le falta a zaguera coordenada "y" (o formato correcto ye "x1,y1,x2,y2 …").
 
 ##
 
