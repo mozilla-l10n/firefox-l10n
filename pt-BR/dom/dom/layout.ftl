@@ -20,6 +20,12 @@ layout-image-map-poly-odd-number-of-coords = O atributo “coords” do tag <are
 # Variables:
 #   $url (String) - URL of a page with more information about scroll-linked effects.
 layout-scroll-linked-effect-found = Este site parece usar um efeito de posicionamento scroll-linked. Isso pode não funcionar bem com panning assíncrono. Consulte mais detalhes em { $url } e participe da discussão sobre ferramentas e recursos relacionados!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Ao renderizar o elemento <html>, os valores usados das propriedades CSS “writing-mode”, “direction” e “text-orientation” no elemento <html> são obtidos dos valores calculados do elemento <body>, não dos próprios valores do elemento <html>. Considere definir essas propriedades na pseudo-classe CSS :root. Para mais informações, consulte “The Principal Writing Mode” em { $url }
 # Variables:
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
