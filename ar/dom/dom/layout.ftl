@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = صفة ”coords“ في وسم <ar
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = أسقط الإعلان.
+css-declaration-skipped = تمّ التجاوز للإعلان التالي.
+css-declaration-expected = توقّعت تصريحا لكن وجدت ’{ $snippet }‘.
+css-unknown-property = خاصية مجهولة ’{ $snippet }‘.
+css-value-parsing-error = حصل خطأ أثناء تحليل قيمة ’{ $snippet }‘.
+css-unknown-at-rule = قاعدة at-rule تعذر تمييزها أو خطأ أثناء تحليل قاعدة at-rule ‏’{ $snippet }‘.
+css-namespace-unexpected-token = علامة غير متوقّعة ضمن ‪@‬namespace:‏ ’{ $snippet }‘.
+css-keyframes-bad-name = توقعت معرّفًا لاسم قاعدة @keyframes.
+css-unknown-font-face-descriptor = الواصف’{ $snippet }‘ في قاعدة ‪@font-face‬ غير معروف.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,27 @@ layout-image-map-poly-odd-number-of-coords = صفة ”coords“ في وسم <ar
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = تمّ تجاهل مجموعة القواعد بسبب منتقي سيئ.
+css-selector-expected = توقّعت منتقي.
+css-selector-dangling-combinator = مركّب متدلّي.
+css-class-selector-not-identifier = توقّعت معرّفا لمنتقي الفئة لكن وجدت ’{ $snippet }‘.
+css-type-selector-not-type = توقّعت اسم العنصر أو ’*‘ لكن وجدت ’{ $snippet }‘.
+css-unknown-namespace-prefix = سابقة نطاق أسماء مجهولة ’{ $snippet }‘.
+css-attribute-name-expected = توقّعت معرفا لاسم الخاصيّة لكن وجدت ’{ $snippet }‘.
+css-attribute-name-or-namespace-expected = توقّعت اسم خاصيّة أو مجال لكن وجدت ’{ $snippet }‘.
+css-attribute-selector-no-bar = توقّعت ’|‘ لكن وجدت ’{ $snippet }‘.
+css-attribute-selector-unexpected-token = علامة غير متوقّعة في منتقي الخاصيّة ’{ $snippet }‘.
+css-attribute-selector-bad-value = توقّعت معرّفا أو سلسلة للقيمة في منتقي الخاصيّة لكن وجدت ’{ $snippet }‘.
+css-pseudo-selector-bad-name = توقّعت معرّفا ل‍ seudo-class أو pseudo-element لكن وجدت ’{ $snippet }‘.
+css-pseudo-selector-unknown = pseudo-class أو pseudo-element مجهول ’{ $snippet }‘.
+css-pseudo-class-argument-not-identifier = كان المتوقع وجود معرّف لصفة pseudo-class ولكن وُجِد ’{ $snippet }‘.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = وُجِدَ ’{ $snippet }‘ بدلًا من اسم ميزة الوسائط المتوقع.
+css-media-query-min-max-without-value = ميزات الوسائط التي لها قيمة قصوى أو دنيا يجب أن يكون لها قيمة.
+css-media-query-invalid-feature-value = قيمة ميزة الوسائط غير صالحة.
 
 ## CSS rendering warnings, reported in the web console.
 
