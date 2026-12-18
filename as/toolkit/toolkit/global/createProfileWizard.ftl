@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = অবিকল্পিত ফোল্ডাৰ ব্যৱহাৰ কৰক
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = আলেখ্যৰ ফোল্ডাৰ নিৰ্বাচন কৰক।
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] এই নতুন আলেখ্য সৃষ্টি কৰিবলৈ কৰা হ'ল টিপক।
+       *[other] এই নতুন আলেখ্য সৃষ্টি কৰিবলৈ অন্ত টিপক।
+    }
+create-profile-name-empty = ৰিক্ত আলেখ্যৰ নামৰ আজ্ঞা নাই।
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = আলেখ্যৰ নামত "{ $character }" থাকিব নোৱাৰে। অনুগ্ৰহ কৰি এটা অন্য নাম নিৰ্বাচন কৰক।
+create-profile-name-exists = এই নামৰ আলেখ্যৰ নাম ইতিমধ্যে আছে। অনুগ্ৰহ কৰি এটা অন্য নাম নিৰ্বাচন কৰক।
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = আলেখ্যৰ সৃষ্টি বিফল হ'ল।
+create-profile-creation-failed-message = আলেখ্য সৃষ্টি কৰিব নোৱাৰি। হয়তো নিৰ্বাচন কৰা ফোল্ডাৰত লিখিব নোৱাৰি।
