@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Mae'r fysell hon eisoes wedi'i haseinio i { $confl
 customkeys-reset-all-confirm = Ydych chi'n siŵr eich bod am ailosod pob llwybr byr bysellfwrdd i'w rhagosodiadau?
 customkeys-file-duplicate-tab = Dyblygu Tab
 customkeys-file-copy-tab-url = Copïo URL Tab
+customkeys-file-unload-tab = Dadlwytho Tab
 customkeys-file-focus-search = Canolbwyntio'r Bar Chwilio
 customkeys-history-reopen-tab = Ail agor Tabiau Caewyd Diwethaf
 customkeys-history-reopen-window = Ail agor ffenestr Caewyd Diwethaf
