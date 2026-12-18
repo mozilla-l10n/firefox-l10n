@@ -29,6 +29,14 @@ layout-image-map-poly-odd-number-of-coords = Uphawu loyelelwano lwe-"coords" <ar
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Isibhengezo silahliwe.
+css-declaration-skipped = Kutsityelwe kwisibhengezo esilandelayo.
+css-declaration-expected = Kulindeleke isibhengezo kodwa kufunyenwe i-'{ $snippet }'.
+css-unknown-property = Yinkcazelo ngophawu engaziwyo i-'{ $snippet }'.
+css-value-parsing-error = Imposiso kwixabiso elahlulahlulayo ukwenzela inkcazelo yophawu i-'{ $snippet }'.
+css-unknown-at-rule = Asichongeki ku-mthetho okanye imposiso yokwahlulahlula ku-mthetho i-'{ $snippet }'.
+css-namespace-unexpected-token = Umqondiso obungalindelekanga kwi-@namespace: '{ $snippet }'.
+css-unknown-font-face-descriptor = Isichazi esingaziwayo '{ $snippet }' kwi @counter-style rule
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,6 +45,20 @@ layout-image-map-poly-odd-number-of-coords = Uphawu loyelelwano lwe-"coords" <ar
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Ayihoywa iseti yemithetho ngenxa yokukhetha okungalunganga.
+css-selector-expected = Kulindeleke umkhthi.
+css-selector-dangling-combinator = Isidibanisi esilengalengayo.
+css-class-selector-not-identifier = Isichongi esilindelekileyo ukwenzela umkhethi wodidi kodwa kufunyenwe i-'{ $snippet }'.
+css-type-selector-not-type = Igama lesiqalelo esilindelekileyo okanye '*' kodwa kufunyewe i-'{ $snippet }'.
+css-unknown-namespace-prefix = Isimaphambiki sesithuba segama esingaziwayo '{ $snippet }'.
+css-attribute-name-expected = Isichongi esilindelekileyo segama lophawu loyelelwano kodwa kufunyenwe i-'{ $snippet }'.
+css-attribute-name-or-namespace-expected = Igama lophawu loyelelwano elilindelekileyo okanye isithuba segama kodwa kufunyenwe i-'{ $snippet }'.
+css-attribute-selector-no-bar = Bekulindeleke i-'|' kodwa kufunyenwe i-'{ $snippet }'.
+css-attribute-selector-unexpected-token = Umqondiso obungalindelekanga womkhethi wophawu loyelelwano: i-'{ $snippet }'.
+css-attribute-selector-bad-value = Umchongi olindelekileyo okanye umtya wexabiso kumkhethi wophawu loyelelwano kodwa kufunyenwe i-'{ $snippet }'.
+css-pseudo-selector-bad-name = Umchongi obelindelekile kasinga-ludidi okanye usinga-siqalelo kodwa kufunyenwe i-'{ $snippet }'.
+css-pseudo-selector-unknown = Usinga-ludidi ongaziwayo okanye usinga-siqalelo i-'{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Umchongi olindelekileyo womda wenkcazelo ngosinga-ludidi wolwimi kodwa kufunyenwe i-'{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
