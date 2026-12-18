@@ -783,6 +783,18 @@ smartwindow-tasks-status-paused = Zastajony
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Maśo { $count } aktiwny wobglědowański nadawk, kótaryž jo aktualny limit. Aby nowy nadawk napórał, źiśo k <a data-l10n-name="tasks">about:smartwindowtasks</a> a lašujśo jaden, kótaryž wěcej njetrjebaśo.
+        [two] Maśo { $count } aktiwnej wobglědowańskej nadawka, kótarejž stej aktualny limit. Aby nowy nadawk napórał, źiśo k <a data-l10n-name="tasks">about:smartwindowtasks</a> a lašujśo jaden, kótaryž wěcej njetrjebaśo.
+        [few] Maśo { $count } aktiwne wobglědowańske nadawki, kótarež su aktualny limit. Aby nowy nadawk napórał, źiśo k <a data-l10n-name="tasks">about:smartwindowtasks</a> a lašujśo jaden, kótaryž wěcej njetrjebaśo.
+       *[other] Maśo { $count } aktiwnych wobglědowańskich nadawkow, kótarež su aktualny limit. Aby nowy nadawk napórał, źiśo k <a data-l10n-name="tasks">about:smartwindowtasks</a> a lašujśo jaden, kótaryž wěcej njetrjebaśo.
+    }
+smartwindow-tasks-chat-setup = Napórajmy nadawk, aby toś ten bok wobglědowali. Śim pódrobnjej wopisujośo, což pytaśo, šym lěpše.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Bok wobglědowaś
