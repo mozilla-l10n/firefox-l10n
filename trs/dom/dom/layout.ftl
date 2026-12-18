@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Si ga'ue gunaj anim
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Nù gìda'à man si nùguan't.
+css-declaration-skipped = Dà a'ngò ñūn gìda'à man si nùguan't.
+css-declaration-expected = Sì ana'huij ma deklaración, sanì ganari'ìj ‘{ $snippet }’.
+css-unknown-property = Se sà ni'ì huin ma ‘{ $snippet }’.
+css-value-parsing-error = Gìre' sa nadigi'ñun daj du'uè ma guendà ‘{ $snippet }’.
+css-unknown-at-rule = Na'ue nani'ì ma regla at, na'e nahia ma regla at '{ $snippet }'.
+css-namespace-unexpected-token = 'Ngò token nit si Hua hue'è 'ninj siganinj @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = Sa nani'īn si yugui regla @keyframes.
+css-unknown-font-face-descriptor = Se sa ni'ìn huin deskritor na '{ $snippet }' riña regla @font-face rule.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,30 @@ layout-compositor-animation-warning-has-rendering-observer = Si ga'ue gunaj anim
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Nej regla nū gini'ianj daden' nū ganahuì hue'è'.
+css-selector-expected = Si ana'uij ma 'ngò sa nahui.
+css-selector-dangling-combinator = Sa dunachej hue'è.
+css-class-selector-not-identifier = Si ana'uij ma 'ngo sa nata' daj hua ma, sani ganari'ij '{ $snippet }'.
+css-type-selector-not-type = Si ana'uij ma si yogui ma '*', sani ganari'ij '{ $snippet }'.
+css-unknown-namespace-prefix = Nuni'in' daj hua si yugui ma '{ $snippet }'.
+css-attribute-name-expected = Si ana'uij ma 'ngo ssi yugui 'ngo atributo, sani ganari'ij '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Si ana'uij ma si yugui ma atributo, sani ganari'ij '{ $snippet }'.
+css-attribute-selector-no-bar = Si ana'uij ma ‘|’ sani ganari'ij ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Nitaj si ana'uij atributo 'ngo token: '{ $snippet }'.
+css-attribute-selector-bad-value = Si ana'uij ma 'ngo sa nani'ìn da'nga' daj du'ue sa nahui atributo, sani ganari'ij '{ $snippet }'.
+css-pseudo-selector-bad-name = Si ana'uij ma 'ngo sa nani'īn pseudo-clase net si pseudo-elemento, sani ganari'ij '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Si ana'uij ma ganahuij sa nani'īn pseudo-clase nej si pseudo-elemento, sani ganari'ij '{ $snippet }'.
+css-pseudo-selector-unknown = Nitaj si ni'īn' Pseudo-clase nej si pseudo-elemento na '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Si ana'uij ma 'ngo sa nani'īn daj hua pseudo-clase, sani ganari'ij '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Si ana'uij ma si yuguî medios, sani ngà ganari'ij '{ $snippet }'.
+css-media-query-min-max-without-value = Nej sa nikaj ñu'unj min- nej si max- nej sa nū ruhua multimedia da'ui' galui' 'ngo du'uej
+css-media-query-invalid-feature-value = Nitaj si hua hue'è sa nikaj ñu'unj medio.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Ûta yachij ma guenda ‘dashed’ (dà hiuj ga'ue huin 100000 px). Sa ran doj.
+css-border-radius-too-large-dotted = Ûta yachij ma guenda ‘dotted’ (dà hiuj ga'ue huin 100000 px). Sa ran doj.
