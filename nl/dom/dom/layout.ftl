@@ -26,6 +26,12 @@ layout-scroll-linked-effect-found = Deze website lijkt een ‘scroll-linked’ p
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
 layout-principal-writing-mode-propagation-warning = Bij het renderen van het element <html> worden de gebruikte waarden van CSS-eigenschappen ‘writing mode’, ‘direction’ en ‘text-orientiation’ op het element <html> overgenomen uit de berekende waarden van het element <body>, en niet uit de eigen waarden van het element <html>. Overweeg deze eigenschappen in te stellen op de :root CSS pseudoklasse. Zie ‘The Principal Writing Mode’ op { $url } voor meer informatie.
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Scrolverankering is uitgeschakeld in een scrolcontainer vanwege te veel opeenvolgende aanpassingen ({ $adjustments }) met te weinig totale afstand ({ $average } px gemiddeld, { $total } px totaal).
+layout-forced-layout-start = Lay-out werd geforceerd voordat de pagina volledig was geladen. Als stylesheets nog niet zijn geladen, kan dit een flits van onopgemaakte inhoud veroorzaken.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
@@ -47,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Animatie kan niet op de compositor worden uitgevoerd, omdat het frame niet actief is gemarkeerd voor ‘opacity’-animatie
 layout-compositor-animation-warning-has-rendering-observer = Animatie kan niet op de compositor worden uitgevoerd, omdat het element rendering observers heeft (-moz-element of SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Animaties van het type ‘background-color’ kunnen niet op de compositor worden uitgevoerd met het keyframe ‘current-color’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animaties van een mogelijk anker en de bovenliggende elementen ervan kunnen niet door de compositor worden uitgevoerd
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
