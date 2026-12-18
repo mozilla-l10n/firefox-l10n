@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Koristi sigurno generiranu lozinku
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } će spremiti lozinku za ovu stranicu.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Od ove stranice
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Upravljanje lozinkama
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
