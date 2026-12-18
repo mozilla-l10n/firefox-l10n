@@ -58,15 +58,7 @@ should-restart-ok = Perleisti „{ -brand-short-name }“ dabar
 cancel-no-restart-button = Atsisakyti
 restart-later = Perleisti vėliau
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -110,6 +102,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = Šį nusta
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>„{ $name }“</strong> valdo „{ -brand-short-name }“ jungimosi prie interneto būdą.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = Šį nustatymą valdo <strong>„{ $name }“</strong>.
 
 ## Preferences UI Search Results
 
@@ -350,6 +346,18 @@ update-in-progress-ok-button = &Atmesti
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Tęsti
 
+## About Firefox
+
+
+## Firefox updates
+
+
+## Firefox support
+
+
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Sužinoti daugiau
@@ -399,6 +407,12 @@ browsing-cfr-features =
 browsing-group =
     .label = Naršymas
 
+## Accessibility page
+
+
+## General Section - Proxy
+
+
 ## Home Section
 
 home-new-windows-tabs-header = Nauji langai ir kortelės
@@ -442,6 +456,9 @@ choose-bookmark =
 home-homepage-new-tabs =
     .label = Naujos kortelės
 
+## Custom Homepage subpage
+
+
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = „{ -firefox-home-brand-name }“ turinys
@@ -453,6 +470,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Jūsų įrašytos arba lankomos svetainės
 home-prefs-shortcuts-by-option-sponsored =
     .label = Rėmėjų leistukai
+
+## Home Section - Firefox Home Content Customization
+
 
 ##
 
@@ -513,6 +533,9 @@ search-engine-group =
 search-default-engine =
     .aria-label = Numatytoji ieškyklė
 
+## Containers Section
+
+
 ## Account and sync
 
 sync-group-label =
@@ -559,6 +582,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = Paskyra { $email } yra nepatvirtinta.
 sync-signedin-login-failure = Prie { $email } reikia prisijungti iš naujo
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -690,6 +718,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Sužinoti daugiau
 forms-windows-sso-desc = Tvarkykite paskyras savo įrenginio nuostatose
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -700,6 +731,9 @@ primary-password-os-auth-dialog-message-win = Norėdami sukurti pagrindinį slap
 # notes are only valid for English. Please test in your locale.
 primary-password-os-auth-dialog-message-macosx = sukurti pagrindinį slaptažodį
 master-password-os-auth-dialog-caption = { -brand-full-name }
+
+## Privacy section - Autofill
+
 
 ## Privacy Section - History
 
@@ -749,6 +783,9 @@ sitedata-cookies-exceptions =
     .accesskey = m
 cookies-site-data-group =
     .label = Slapukai ir svetainių duomenys
+
+## Privacy Section - Cookie Banner Blocking
+
 
 ## Search Section
 
@@ -809,6 +846,9 @@ content-blocking-unvisited-cookies = Slapukai iš nelankytų svetainių
 content-blocking-all-windows-tracking-content = Stebėjimui naudojamas turinys visuose languose
 content-blocking-cryptominers = Kriptovaliutų kasėjai
 content-blocking-fingerprinters = Skaitmeninių atspaudų stebėjimas
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Visapusiška slapukų apsauga riboja slapukų pasiekimą jūsų lankomoje svetainėje, todėl stebėjimo elementai negali jų naudoti jūsų sekimui tarp svetainių.
 content-blocking-etp-standard-tcp-rollout-learn-more = Sužinoti daugiau
@@ -861,6 +901,19 @@ permissions-microphone2 =
 permissions-notification2 =
     .label = Pranešimai
 
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+
 ## Privacy Section - Data Collection
 
 privacy-segmentation-section-header = Naujos funkcijos, kurios pagerina jūsų naršymą
@@ -904,7 +957,35 @@ httpsonly-radio-enabled =
 httpsonly-radio-enabled-pbm =
     .label = Įjungti tik HTTPS veikseną privačiojo naršymo languose
 
+## DoH Section
+
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Darbalaukis
 downloads-folder-name = Atsiuntimų aplankas
+
+## Appearance page
+
+
+## AI controls page
+
+
+## Privacy and security status card
+
+
+## Enhanced Tracking Protection (ETP) status section
+
+
+## Warnings section
+
+
+## Referrals Section
+
