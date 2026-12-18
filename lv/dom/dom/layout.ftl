@@ -61,18 +61,64 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Iespējamā en
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarācija atmesta.
+css-declaration-skipped = Izlaists līdz nākamai deklarācijai.
+css-declaration-expected = Tika gaidīta deklarācija, bet atradās '{ $snippet }'.
+css-unknown-property = Nezināma īpašība '{ $snippet }'.
+css-value-parsing-error = Kļūda, apstrādājot '{ $snippet }' īpašības vērtību.
+css-important-declaration-error = Šajā kontekstā īpašumu nevar pasludināt par !important.
+css-unknown-at-rule = Neatpazīts at-likums vai kļūda, apstrādājot at-likumu '{ $snippet }'.
+css-namespace-unexpected-token = Negaidīta virkne @namespace likumā: '{ $snippet }'.
+css-keyframes-bad-name = Tika gaidīts @keyframes noteikuma vārda identifikators.
+css-import-rule-disallowed = @import noteikumi vēl nav derīgi veidotajās stila lapās.
+css-unknown-font-face-descriptor = Nezināms aprakstītājs '{ $snippet }' fonta @font-face likumā.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = trūkst @property sintaktiskā deskriptora.
+css-property-syntax-empty = @property sintakses deskriptors ir tukšs.
+css-property-syntax-expected-pipe = @īpašības pieraksta atslēgvārds ‘{ $snippet }’ satur sastāvdaļas bez stateniskas līnijas starp tām.
+css-property-syntax-invalid-name-start = @īpašības pieraksta atslēgvārds ‘{ $snippet }’ satur sastāvdaļas nosaukumu, kas sākas ar nederīgu rakstzīmi.
+css-property-syntax-invalid-name = @īpašības pieraksta atslēgvārds ‘{ $snippet }’ satur sastāvdaļas nosaukumu ar nederīgu rakstzīmi.
+css-property-syntax-unclosed-data-type-name = @property sintakses atslēgvārds ‘{ $snippet }’ satur neaizvērtu datu veida nosaukumu.
+css-property-syntax-unexpected-eof = @property sintakses deskriptors ‘{ $snippet }’ ir nepilnīgs.
+css-property-syntax-unknown-data-type-name = @property sintakses atslēgvārds ‘{ $snippet }’ satur nezināmu datu veida nosaukumu.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = trūkst @property mantošanas deskriptora.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property mantotais deskriptors ‘{ $snippet }’ neatbilst norādītajai sintaksei.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Likumu kopa ignorēta slikta selektora dēļ.
+css-selector-expected = Gaidīts selektors.
+css-selector-dangling-combinator = Karājošs kombinators.
+css-class-selector-not-identifier = Tika gaidīts klases selektora identifikators, bet atradās '{ $snippet }'.
+css-type-selector-not-type = Tika gaidīts elementa nosaukums vai '*', bet atradās '{ $snippet }'.
+css-unknown-namespace-prefix = Nezināms vārdtelpas priedēklis ‘{ $snippet }’.
+css-attribute-name-expected = Tika gaidīts atribūta nosaukuma identifikators, bet atradās '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Tika gaidīts atribūta nosaukums vai vārdtelpa, bet atradās '{ $snippet }'.
+css-attribute-selector-no-bar = Tika gaidīts '|', bet atradās '{ $snippet }'.
+css-attribute-selector-unexpected-token = Negaidīta virkne atribūta izvēlētājā: '{ $snippet }'.
+css-attribute-selector-bad-value = Tika gaidīts atribūta selektora vērtības identifikators vai virkne, bet atradās '{ $snippet }'.
+css-pseudo-selector-bad-name = Tika gaidīts pseido-klases vai pseido-elementa identifikatoros, bet atradās '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Tika gaidītas selektora beigas vai lietotāja darbības pseido klase pēc pseido elementa, bet atradās '{ $snippet }'.
+css-pseudo-selector-unknown = Nezināms pseido elements vai pseido klase '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Tika gaidīts pseido klases identifikators, bet atradās '{ $snippet }'.
+css-never-matching-host-selector = :host selektors iekš ‘{ $snippet }’ nav bezfunkcionāls un nekad neatbildīs prasībām. Varbūt jūs gribējāt izmantot :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Unexpected operator in media list.
+css-media-query-unexpected-token = Unexpected token ‘{ $snippet }’ in media list.
+css-media-query-expected-feature-name = Tika gaidīts mēdiju izteiksmes nosaukums, bet atradās '{ $snippet }'.
+css-media-query-min-max-without-value = Mēdiju izteiksmēm ar min- vai max- jābūt norādītām vērtībām.
+css-media-query-invalid-feature-value = Atrasta nederīga mēdiju izteiksmes vērtība.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Robežu rādiuss ir pārāk liels ‘dashed’ stilam (limits ir 100000px). Attēlo, kā solid.
+css-border-radius-too-large-dotted = Robežu rādiuss ir pārāk liels ‘dotted’ stilam (limits ir 100000px). Attēlo, kā solid.
