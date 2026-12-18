@@ -61,6 +61,9 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animeringar av
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Ignorerad deklaration.
+css-declaration-skipped = Hoppar till nästa deklaration.
+css-unknown-property = Okänd egenskap ‘{ $snippet }’.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
