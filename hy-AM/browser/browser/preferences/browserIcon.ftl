@@ -55,3 +55,10 @@ appearance-browser-icon-minimal =
 # Kit is the name of the new Firefox mascot, it shouldn't be translated.
 appearance-browser-icon-kit =
     .label = Հավաքածու
+appearance-browser-icon-pixelated =
+    .label = Պիքսելացված
+# @heyheymomodraws is the social-media handle of the icon's author and must be
+# kept verbatim - do not translate or otherwise change it.
+appearance-browser-icon-momo =
+    .description = Ստեղծվել է @heyheymomodraws-ի կողմից
+    .label = Մոմո

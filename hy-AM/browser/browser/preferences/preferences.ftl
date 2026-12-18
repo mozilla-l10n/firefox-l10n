@@ -363,6 +363,8 @@ website-language-heading =
     .label = Կայքի լեզուն
 website-preferred-language =
     .label = Նախընտրելի լեզուներ
+website-language-list =
+    .aria-label = Նախընտրելի լեզուներ
 website-add-language =
     .label = Ավելացնել լեզու
 website-add-language-button =
@@ -394,6 +396,9 @@ browser-language-heading =
     .label = Դիտարկիչի լեզուն
 browser-language-preferred-label =
     .label = Նախընտրելի լեզու
+browser-language-fallback-label =
+    .description = Օգտագործվում է, երբ նախընտրելի լեզվի տեղայնացումը թերի է։
+    .label = Պահեստային լեզու
 browser-language-install-error =
     .message = { -brand-short-name }-ը չի կարող արդիացնել ձեր լեզուները հիմա: Ստուգեք՝ արդյոք կապակցված եք համացանցին և կրկին փորձեք:
 fx-translate-web-pages = { -translations-brand-name }
@@ -604,6 +609,9 @@ update-application-background-enabled =
     .accesskey = W
 update-application-warning-cross-user-setting-2 =
     .message = Այս կարգավորումը կգործադրվի բոլոր Windows-ի էջերի և { -brand-short-name }-ի հատկագրերի վրա օգտագործելով { -brand-short-name }-ի այս ներբեռնումը։
+update-application-suppress-prompts-2 =
+    .label = Ցուցադրել ավելի քիչ թարմացման հիշեցումներ
+    .accesskey = Ց
 update-setting-write-failure-title2 = Թարմացման կարգավորումների պահման սխալ
 # Variables:
 #   $path (string) - Path to the configuration file
@@ -632,6 +640,8 @@ update-application-heading =
     .label = { -brand-short-name }-ի թարմացումներ
 update-application-suppress-prompts-heading =
     .label = Ծանուցումներ
+update-application-updates-managed-by-os =
+    .message = Թարմացումները կառավարվում են ձեր օպերացիոն համակարգի կողմից
 
 ## Firefox support
 
@@ -642,6 +652,14 @@ support-get-help =
     .label = Ստանալ օգնություն
 support-share-ideas =
     .label = Կիսվեք գաղափարներով և արձագանքներով
+
+## Firefox newsletter
+
+newsletter-settings-heading =
+    .description = Ստացեք հրահանգներ, խորհուրդներ և նորություններ, որպեսզի ձեր { -brand-product-name } փորձը լավագույնս աշխատի ձեզ համար։
+    .label = { -brand-product-name } լրատու
+newsletter-sign-up-link =
+    .label = Գրանցվել
 
 ## General Section - Performance
 
@@ -659,6 +677,10 @@ performance-default-content-process-count =
     .label = { $num } (սկզբնադիր)
 performance-group =
     .label = Արտադրողականություն
+performance-use-recommended-settings-checkbox-2 =
+    .description = Այս կարգավորումները հարմարեցված են ձեր սարքավորմանը և օպերացիոն համակարգին։
+    .label = Օգտ. արտադրողականության հանձնարարելի կարգավորումները
+    .accesskey = Օ
 
 ## Accessibility page
 
@@ -718,6 +740,9 @@ preferences-accessibility-header =
     .heading = Մատչելիություն
 preferences-default-zoom-select =
     .aria-label = Սկզբնադիր դիտափոխում
+preferences-fonts-family =
+    .label = Տառատեսակների ընտանիք
+    .accesskey = Տ
 preferences-fonts-size =
     .label = Տառատեսակի չափ
     .accesskey = s
@@ -798,6 +823,8 @@ home-homepage-custom-homepage-button =
 # Subheader on the Custom Homepage subpage. Followed by a form to enter URLs and a list of URLs already saved, if any.
 home-custom-homepage-card-header =
     .label = Վեբ-կայքի հասցե(ներ)
+home-custom-homepage-list =
+    .aria-label = Կայքի հասցեն
 home-custom-homepage-address =
     .placeholder = Մուտքագրեք հասցե
 home-custom-homepage-address-button =
@@ -914,6 +941,14 @@ search-separate-default-engine-2 =
     .accesskey = U
 search-separate-default-engine-dropdown =
     .aria-label = Սկզբնադիր որոնիչ գաղտնի պատուհաններում
+# "Navigation" here means moving around within the address bar and its results
+# list, not navigation to the address bar.
+addressbar-navigation-group =
+    .label = Հասցեագոտու տեղադրություն
+# "Results menu" refers to the menu available on each row of the address bar
+# results list, which offers actions such as dismissing the result.
+addressbar-skip-result-menu-on-tab =
+    .label = Բաց թողնել արդյունքների ցանկը, երբ օգտագործում եք Tab ստեղնը՝ ֆոկուսը տեղափոխելու համար
 search-suggestions-header-2 =
     .label = Որոնիչների առաջարկներ
 search-one-click-header2 = Որոնման դյուրանցումներ
@@ -921,8 +956,14 @@ search-one-click-desc = Ընտրեք այլընտրանքային որոնիչն
 search-one-click-header-3 =
     .description = Ընտրեք, թե որ որոնիչը և դյուրանցումները երևան ձեր հասցեագոտիում:
     .label = Լրացուցիչ որոնողական համակարգեր
+search-engine-list =
+    .aria-label = Որոնողական համակարգեր և կարճ հղումներ
+update-search-engine-success =
+    .message = Որոնողական համակարգը հաջողությամբ թարմացվեց
 search-edit-engine-2 =
     .title = Խմբագրել որոնիչը
+search-delete-engine =
+    .title = Ջնջել որոնողական համակարգը
 search-enable-engine =
     .title = Միացնել որոնիչը
 search-outlink-to-extensions-page =
@@ -974,11 +1015,38 @@ search-section =
 
 containers-section-header2 =
     .heading = Պարունակի կարգավորումներ
+containers-card-header2 =
+    .description = Առանձնացրեք թխուկները ըստ կոնտեյների, որպեսզի կարողանաք օգտագործել տարբեր հաշիվներ նույն կայքում և սահմանափակել կայքերի միջև հետևումը։
+    .label = Պարունակներ
 containers-add-button2 =
     .label = Ավելացնել նոր պարունակ
     .accesskey = A
+containers-list =
+    .aria-label = Պարունակներ
+containers-new-tab-check3 =
+    .label = Ընտրեք պարունակ յուրաքանչյուր նոր ներդիրի համար
+    .accesskey = Ը
 containers-settings-button2 =
     .title = Կարգավորումներ
+containers-remove-button3 =
+    .title = Ջնջել
+containers-sites-card-header =
+    .description = Ընտրեք կայքի համար կոնտեյներ, և { -brand-short-name }-ը կօգտագործի այն ամեն անգամ, երբ կայքը բացվի։
+    .label = Կայքին հատուկ կոնտեյներներ
+containers-sites-add-button =
+    .label = Հավելել կայք
+    .accesskey = Հ
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Ներառյալ ենթադոմենները
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Խմբագրել { $site }-ը
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Ջնջել { $site }-ը
 containers-site-remove-button =
     .title = Ջնջել
 containers-remove-button2 =
@@ -1350,6 +1418,10 @@ autofill-payment-methods-manage-payments-button =
 autofill-reauth-payment-methods-checkbox-2 =
     .label = Պահանջել սարքում մուտք գործել՝ վճարման եղանակները ինքնալրացնելու և կառավարելու համար
     .accesskey = o
+# Security codes are the CVV/CVC card codes
+autofill-payment-methods-save-security-codes-checkbox =
+    .label = Պահել անվտանգության կոդերը
+    .accesskey = Պ
 autofill-payment-methods-add-button = Ավելացնել նոր վճարամիջոց
 payments-list-header =
     .label = Վճարամիջոցներ

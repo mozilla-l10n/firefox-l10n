@@ -139,6 +139,9 @@ permissions-site-notification-desc = Հետևյալ կայքերը պահանջ�
 permissions-site-notification-disable-label =
     .label = Արգելափակել ծանոցումները թույլատրելու նոր պահանջները
 permissions-site-notification-disable-desc = Սա կկանխի ցանկում չնշված որևէ կայքի՝ ծանոցումներ ուղարկելու թույլտվություն պահանջելուց: Ծանոցումների արգելափակումը կարող է խախտել կայքերի որոշ հատկություններ:
+# Notes that the operating system's own notification settings can still block
+# notifications delivered while the browser is closed.
+permissions-site-notification-closed-delivery-desc = Ձեր օպերացիոն համակարգի ծանուցումների կարգավորումները նույնպես կիրառվում են։
 
 ## Site Permissions - Location
 

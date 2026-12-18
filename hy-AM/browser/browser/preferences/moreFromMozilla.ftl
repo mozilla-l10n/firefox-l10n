@@ -54,9 +54,22 @@ more-from-moz-thunderbird-title = { -thunderbird-brand-name }
 more-from-moz-thunderbird-description = Անվճար էլ. փոստ, օրացույց և կոնտակտներ՝ կազմակերպված ձեր ձևով։
 more-from-moz-thunderbird-button = Ստանալ { -thunderbird-brand-short-name }-ը
 
+## These strings are for the Mozilla New Products card in about:preferences moreFromMozilla page
+
+more-from-moz-new-products-title = { -vendor-short-name }-ի հաշիվ
+more-from-moz-new-products-button = Տեսեք նոր ապրանքները
+
+## These strings are for the config-based (SRD) moreFromMozilla page using
+## moz-promo, moz-fieldset (.label/.description), and moz-box-link (.label).
+
+more-from-moz-firefox-mobile-email-link = Ուղարկեք ներբեռնման հղումը ձեր հեռախոսին
+
 ## Product card strings for the config-based path. Each entry provides both
 ## .label (title) and .description for a moz-fieldset inside a moz-card.
 
+more-from-moz-mozilla-monitor-card =
+    .description = Անվճար սկանավորման միջոցով պարզեք, թե որտեղ են ձեր անձնական տվյալները բացահայտվել առցանց։
+    .label = { -mozmonitor-brand-name }
 more-from-moz-solo-card-1 =
     .description = Ստեղծեք ձեր կայքը անմիջապես և միացրեք ձեր սեփական դոմեյնը անվճար։
     .label = { -solo-ai-brand-name }

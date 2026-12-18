@@ -8,6 +8,7 @@
 ##   $host (String) - the origin of the website requesting access to the location.
 
 perm-geolocation-share-with-site = Թույլատրե՞լ { $host }-ին մատչել ձեր տեղադրությունը:
+perm-geolocation-share-with-file = Թույլատրե՞լ այս տեղական ֆայլին մուտք գործել ձեր գտնվելու վայր։
 # Shown when a website embedded in another one asks for the location.
 # Variables:
 #   $host (String) - the origin of the website the user is visiting.

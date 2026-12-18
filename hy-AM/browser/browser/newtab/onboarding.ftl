@@ -563,9 +563,17 @@ onboarding-refresh-fro-tab-layout-title = Ընտրեք նոր ներդիրի դ�
 onboarding-refresh-tab-layout-top = Վերևում
 onboarding-refresh-tab-layout-side = Կողքում
 onboarding-refresh-tab-layout-minimal = Նվազագույն
+onboarding-refresh-ai-killswitch-block-notice-link = Ստացեք ավելի շատ մանրամասներ
+onboarding-refresh-primary-button-save-start = Պահել և սկսել դիտարկումը
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Ընտրեք մոդել՝ ձեր կողային վահանակում արհեստական բանականությունը հզորացնելու համար
 
 ## Smart Window ToU modal
 
+# Existing users
+smartwindow-existing-user-fx-tou-title = { -brand-product-name } Օգտագործման պայմաններ
 smartwindow-existing-user-fx-tou-accept = Ընդունել
 smartwindow-existing-user-fx-tou-go-back = Գնալ ետ
 
@@ -576,6 +584,7 @@ smartwindow-onboarding-primary-button = Շարունակել
 ## Smart Window Sidebar Auto-Open Pref
 
 smartwindow-sidebar-auto-open-callout-title = Ուզո՞ւմ եք օգնականը փակ պահել։
+smartwindow-sidebar-auto-open-callout-body = Դուք դեռ կարող եք այն բացել, երբ անհրաժեշտ լինի։
 smartwindow-sidebar-auto-open-callout-accept = Այո, պահել փակ
 smartwindow-sidebar-auto-open-callout-dismiss = Ոչ, շնորհակալ եմ
 smartwindow-sidebar-auto-open-callout-accepted-title = Օգնականը կմնա փակ
@@ -597,13 +606,28 @@ onboarding-carousel-nav =
 
 welcome-back-onboarding-primary-button-label = Սկսել դիտարկումը
 welcome-back-onboarding-secondary-button-label = Տեսեք, թե ինչն է նոր
+# Pill label for features that allow you to tidy up your tabs
+welcome-back-onboarding-pill-label-tabs = Կոկիկ ներդիրներ
 welcome-back-onboarding-pill-label-vpn = Ներկառուցված VPN
 welcome-back-onboarding-pill-label-pdf = PDF գործիքներ
+welcome-back-onboarding-card-label-tabs = Կարգավորեք ձեր տարածքը ուղղահայաց ներդիրներով և խմբերով
+welcome-back-onboarding-card-label-vpn = Մնացեք թաքնված ներկառուցված VPN-ի միջոցով
+welcome-back-onboarding-card-label-pdf = Նշեք, ստորագրեք և աշխատեք PDF ֆայլերի հետ
 welcome-back-onboarding-card-tilebutton-label = Փորձել
 
 ## New Tab Onboarding cards
 
 hnt-card-import-primary-button = Ներմուծել դիտարկիչի տվյալները
+hnt-card-default-primary-button = Բացեք հղումները { -brand-short-name }-ով
+hnt-card-pin-header = Պահեք { -brand-short-name }-ը մեկ սեղմումով հեռու
 hnt-card-mobile-primary-button2 = Ստացեք { -brand-product-name }-ը բջջայինի համար
+hnt-card-wallpaper-header = Ընտրեք թարմ պաստառ
+hnt-card-wallpaper-body = Թող այս էկրանը ձեզ տան պես զգաք՝ օգտագործելով ձեր սիրելի ֆոնը։
+hnt-card-wallpaper-primary-button = Սկսեք անհատականացնել
+hnt-card-taskbar-tabs-header = Ավելացրեք ձեր նախընտրած կայքերը ձեր Windows-ի առաջադրանքների վահանակում
 hnt-card-taskbar-tabs-primary-button = Ավելացնել ներդիրը խնդրագոտիում
+hnt-card-extensions-body = Անհատականացրեք ձեր զննարկիչը մեր ամենասիրված ընդլայնումներով։
 hnt-card-extensions-primary-button = Դիտարկել
+# "Do your thing" is an idiom meaning to do what you are interested in or skilled at,
+# rather than simply doing what everyone else does.
+hnt-card-last-card-header-start = Ամեն ինչ պատրաստ է։ Գնա՛, արա քո գործը։
