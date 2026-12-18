@@ -1309,6 +1309,9 @@ dynamic-shortcut-tooltip-new-tab-container =
     Притисните и задржите да бисте отворили нови језичак у контејнеру
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Врати оригиналну величину ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Врати оригиналну величину ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Увећај ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Умањи ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Укључи/искључи приказ читача ({ $shortcut })
 
