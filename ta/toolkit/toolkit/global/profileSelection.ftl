@@ -27,3 +27,42 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = துவங்கும்போது கேட்காமலே தேர்ந்தெடுத்த விவரக்குறிப்பை பயன்படுத்தவும்(s)
     .accesskey = s
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = சுயவிவரம்: '{ $name }' - பாதை: '{ $path }'
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = விவரத்தை தேர்வு செய்
+profile-selection-no-profile-selected-message = { -brand-short-name } ஐ துவக்க விவரத்தை தேர்வு செய்யவும், அல்லது புதிய விவரக்குறிப்பை உருவாக்கவும்.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = விவரக்குறிப்பின் பெயரை மாற்று
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = "{ $name }" விவரக்குறிப்பின் பெயரை மாற்றவும்:
+profile-selection-invalid-name-title = செல்லாத விவரக்குறிப்பு பெயர்
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = விவரக்குறிப்பு பெயர் "{ $name }" க்கு அனுமதி இல்லை.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = விவரக்குறிப்பை நீக்கு
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    இருக்கும் விவரக்குறிப்பு பட்டியலிலிருந்து ஒரு விவரக்குறிப்பை அழிப்பது அதனை நீக்கும் மற்றும் செய்யப்படாது.
+    நீங்கள் விவரக்குறிப்பு தரவு கோப்புகளை, உங்கள் அமைவுகள், சான்றிதழ்கள் மற்றும் வேறு பயனர் தொடர்பான தரவு ஆகியவற்றையும் அழிக்க தேர்ந்தெடுக்கலாம். இந்த விருப்பம் அடைவு "{ $path }"ஐ அழித்து மீண்டும் செய்யப்படாது.
+    விவரக்குறிப்பு தரவு கோப்புகளை அழிக்க வேண்டுமா?
+profile-selection-delete-files-button = கோப்புகளை நீக்கு
+profile-selection-dont-delete-files-button = கோப்புகளை நீக்காதே
+profile-selection-deletion-failed-title = அழிப்பு தோல்வியடைந்தது
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
