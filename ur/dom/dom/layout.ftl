@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> ٹیگ کا "coords" وصف "left,top,right,bottom" وضع میں نہیں ہے۔
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> ٹیگ کا "coords" وصف "center-x,center-y,radius" وضع میں نہیں ہے۔
+layout-image-map-circle-negative-radius = <area shape="circle"> ٹیگ کے "coords" وصف کا منفی نصف قطر ہے۔
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ٹیگ کا "coords" وصف "x1,y1,x2,y2 ..." وضع میں نہیں ہے۔
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ٹیگ کے "coords" وصف کا آخری "y" معدد غائب ہے (صحیح وضع "x1,y1,x2,y2 ..." ہے)۔
 
 ##
 
