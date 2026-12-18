@@ -20,6 +20,18 @@ layout-image-map-poly-odd-number-of-coords = Дар сифати «coords» аз
 # Variables:
 #   $url (String) - URL of a page with more information about scroll-linked effects.
 layout-scroll-linked-effect-found = Чунин ба назар мерасад, ки ин сомона аз таъсири ҷойгиркунии марбут ба ҳаракати саҳифа истифода мебарад. Он метавонад бо манзарасозии ноҳамгом ба таври дилхоҳ кор накунад; барои гирифтани маълумоти муфассал ва пайвастан ба музокирот оид ба абзорҳо ва хусусиятҳо, ба сомонаи { $url } ворид шавед!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Ҳангоми намоиши унсури <html>, қиматҳои истифодашуда дохили хусусиятҳои «CSS», ба монанди «writing-mode», «direction» ва «text-orientation» дар унсури <html> аз қиматҳои ҳисобшудаи унсури <body> гирифта шудаанд, на аз қиматҳои хусусии унсури <html>. Кӯшиш кунед, ки аз танзими хусусиятҳои болозик дар фарзсинфи «CSS»-и :root истифода баред. Барои маълумоти бештар, лутфан, ба банди «The Principal Writing Mode» дар сомонаи { $url } нигаред.
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Васлсозии имкони ҳаракат дар дарбаргирандаи ҳаракат ғайрифаъол карда шуд, зеро ки аз ҳад зиёд танзимоти пай дар пай ({ $adjustments }) бо масофаи умумии аз ҳад хурд ({ $average } px ба ҳисоби миёна, { $total } px дар ҳаҷми умумӣ) ба миён омад.
+layout-forced-layout-start = Тарҳбандӣ пеш аз боршавии пурраи саҳифа ба таври маҷбурӣ татбиқ карда шуд. Агар варақаҳои услубҳо то ҳол бор нашудаанд, ин метавонад намоиши муҳтавои беуслубро ба вуҷуд орад.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
