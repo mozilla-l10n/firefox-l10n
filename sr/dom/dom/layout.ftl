@@ -18,6 +18,10 @@
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
 # Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Анимација се не може покренути на композитору јер је област фрејма ({ NUMBER($frameArea, useGrouping: "false") }) превелика у односну на viewport (већа од { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
