@@ -1382,6 +1382,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Erakutsi laster-markak ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Berritu uneko orria ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Utzi orria kargatzeari ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Bistaratu abiarazitako deskargen aurrerapena ({ $shortcut })
