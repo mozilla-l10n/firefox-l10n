@@ -9,9 +9,18 @@
 # Used as the title of the prompt, and as the label of the button closing
 # the running copy of the application.
 profile-locked-title = Chiuji { -brand-product-name }
+# Displayed when the running copy of the application can be closed
+# automatically.
+profile-locked-unlocker-message =
+    { PLATFORM() ->
+        [macos] Già grapisti na copia di { -brand-product-name }. A copia chi sta firrijannu di { -brand-product-name } sarà chiujuta pi gràpiri chist’autra.
+       *[other] { -brand-product-name } sta già firrijannu, ma nun arrispunni. S’àvi a chiùjiri u vecchiu prucessu { -brand-product-name } pi ràpiri na nova finestra.
+    }
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = Prufilu mancanti
+profile-missing-message = U to prufilu { -brand-product-name } non po èssiri carricatu. Po èssiri ca manca o nun è accissìbbili.
 
 ## Prompts displayed at startup when the encryption state of the profile
 ## databases (database-at-rest encryption) doesn’t match the configuration
