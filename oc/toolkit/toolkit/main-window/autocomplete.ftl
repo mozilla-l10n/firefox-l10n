@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Aquesta connexion es pas segura. Los ident
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Utilizar un senhal generat secrètament
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } enregistrarà lo senhal per aqueste site web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = D’aqueste site web
 
