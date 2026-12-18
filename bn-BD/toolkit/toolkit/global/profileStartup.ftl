@@ -19,6 +19,7 @@ profile-locked-unlocker-message =
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = নিখোঁজ প্রোফাইল
 profile-missing-message = আপনার { -brand-product-name } প্রোফাইল লোড করা যায়নি। এটি হারিয়ে গেছে বা ঢোকা যাচ্ছে না।
 
 ## Prompts displayed at startup when the encryption state of the profile
