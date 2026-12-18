@@ -1,0 +1,53 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Messages reported to the Web Console by layout code.
+
+
+## Warnings for invalid values of the “coords” attribute of <area> elements.
+## Do not translate the attribute name (“coords”) and the HTML markup.
+
+
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = L’animation ne peut pas être exécutée sur le compositeur, car la zone du cadre ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) est trop grande par rapport à la fenêtre d’affichage (plus grande que ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) ou est plus grande que la valeur maximale autorisée ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Les animations « transform » sur du contenu comportant des éléments non-scaling-stroke ne peuvent pas être exécutées sur le compositeur
+layout-compositor-animation-warning-transform-svg = Les animations « transform » sur des éléments comportant des transformations SVG ne peuvent pas être exécutées sur le compositeur
+layout-compositor-animation-warning-transform-frame-inactive = L’animation ne peut pas être exécutée sur le compositeur, car le cadre n’a pas été marqué actif pour les animations « transform »
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Impossible d’exécuter l’animation « transform » sur le compositeur, car les propriétés liées à « transform » sont remplacées par des règles !important
+layout-compositor-animation-warning-opacity-frame-inactive = L’animation ne peut pas être exécutée sur le compositeur, car le cadre n’a pas été marqué actif pour les animations « opacity »
+layout-compositor-animation-warning-has-rendering-observer = L’animation ne peut pas être exécutée sur le compositeur, car l’élément possède des observateurs de rendu (« -moz-element » ou « SVG clipping/masking »)
+layout-compositor-animation-warning-has-current-color = Les animations de « background-color » ne peuvent pas être exécutées sur le compositeur avec l’image-clé « current-color ».
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
