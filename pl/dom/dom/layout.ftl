@@ -63,10 +63,23 @@ layout-compositor-animation-warning-has-current-color = Animacje „background-c
 css-declaration-dropped = Deklaracja opuszczona.
 css-declaration-skipped = Przeskoczono do następnej deklaracji.
 css-unknown-property = Nieznana własność „{ $snippet }”.
+css-value-parsing-error = Błąd podczas przetwarzania wartości dla „{ $snippet }”.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Brakuje deskryptora składni @property.
+css-property-syntax-empty = Deskryptor składni @property jest pusty.
+css-property-syntax-expected-pipe = Deskryptor składni @property „{ $snippet }” zawiera składniki bez potoku między nimi.
+css-property-syntax-invalid-name-start = Deskryptor składni @property „{ $snippet }” zawiera nazwę składnika zaczynającą się od nieprawidłowego znaku.
+css-property-syntax-invalid-name = Deskryptor składni @property „{ $snippet }” zawiera nazwę składnika z nieprawidłowym znakiem.
+css-property-syntax-unclosed-data-type-name = Deskryptor składni @property „{ $snippet }” zawiera niezamkniętą nazwę typu danych.
+css-property-syntax-unexpected-eof = Deskryptor składni @property „{ $snippet }” jest niepełny.
+css-property-syntax-unknown-data-type-name = Deskryptor składni @property „{ $snippet }” zawiera nieznaną nazwę typu danych.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Brakuje deskryptora dziedziczenia @property.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Deskryptor dziedziczenia @property „{ $snippet }” nie pasuje do podanej składni.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
