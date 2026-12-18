@@ -28,6 +28,13 @@ layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ट्या�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = घोषणा छोडियो ।
+css-declaration-skipped = पछिल्लो घोषणा फड्काइयो ।
+css-declaration-expected = वर्णन अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-unknown-property = अज्ञात गूण '{ $snippet }' ।
+css-value-parsing-error = ‘{ $snippet }’ को लागि मान पदवर्णन गर्न त्रुटि भयो ।
+css-unknown-at-rule = at-rule '{ $snippet }' पद वर्णन गर्दा त्रुटि वा at-rule चिनिएन ।
+css-namespace-unexpected-token = @namespace भित्र अनपेक्षित टोकन: '{ $snippet }' ।
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -36,6 +43,20 @@ layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ट्या�
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = खराब चयनकर्ताको कारणले गर्दा रुलसेट उपेक्षा गरियो ।
+css-selector-expected = चयनकर्ता अपेक्षित।
+css-selector-dangling-combinator = हल्लिरहेको संयोजनकर्ता।
+css-class-selector-not-identifier = वर्ग चयनकर्ताको लागि पहिचायक अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-type-selector-not-type = वस्तु नाम वा '*' अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-unknown-namespace-prefix = अज्ञात नेमस्पेस उपसर्ग '{ $snippet }' ।
+css-attribute-name-expected = विशेषता नामको लागि पहिचायक अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-attribute-name-or-namespace-expected = विशेषता नाम वा नेमस्पेस अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-attribute-selector-no-bar = '|' अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-attribute-selector-unexpected-token = विशेषता चयनकर्तामा अनपेक्षित टोकन: '{ $snippet }' ।
+css-attribute-selector-bad-value = विशेषता चयनकर्तामा मानको लागि अपेक्षित पहिचायक वा स्ट्रिङ्ग तर '{ $snippet }' फेला पर्यो ।
+css-pseudo-selector-bad-name = pseudo-class वा pseudo-element को लागि पहिचायक अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
+css-pseudo-selector-unknown = अज्ञात pseudo-class वा pseudo-element '{ $snippet }' ।
+css-pseudo-class-argument-not-identifier = pseudo-class वा pseudo-element को लागि पहिचायक अपेक्षा गरियो तर '{ $snippet }' फेला पर्यो ।
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
