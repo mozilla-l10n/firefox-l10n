@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Biztonságosan előállított jelszó hasz
 autocomplete-generated-password-will-be-saved = A { -brand-shorter-name } elmenti a jelszavait ehhez a webhelyhez.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Erről a weboldalról
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Jelszavak kezelése
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
