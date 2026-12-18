@@ -19,6 +19,8 @@ profile-locked-unlocker-message =
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = Аат суох
+profile-missing-message = «{ -brand-product-name }» ааты киллэрэр табыллыбата. Суоҕа буолуо эбэтэр кыайан киирэр кыах суох буолуо.
 
 ## Prompts displayed at startup when the encryption state of the profile
 ## databases (database-at-rest encryption) doesn’t match the configuration
@@ -27,3 +29,7 @@ profile-locked-unlocker-message =
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = { -brand-product-name } эргэ дааннайдар
