@@ -267,6 +267,7 @@ toolbar-button-copy =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Deng Lieszeeche weisen ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Aktuell Säit nei lueden ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Eng nei Fënster opmaachen ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
