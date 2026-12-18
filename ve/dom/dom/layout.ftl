@@ -29,6 +29,12 @@ layout-image-map-poly-odd-number-of-coords = Ndeme ya "coords" ya <area shape="p
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Mbofho yo wisiwa.
+css-declaration-skipped = Yo pfukela kha mbofho i tevhelaho.
+css-declaration-expected = Nḓivhadzo yo lavhelelwa fhedzi ha wanala '{ $snippet }'.
+css-unknown-property = Ndaka i sa ḓivheiho '{ $snippet }'.
+css-unknown-at-rule = Kha-mulayo u songo ḓivheaho kana vhukhakhi musi hu tshi khou phasi kha-mulayo '{ $snippet }'.
+css-namespace-unexpected-token = Tshiga tshi songo lavhelelwaho ngomu kha @namespace: '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,6 +43,19 @@ layout-image-map-poly-odd-number-of-coords = Ndeme ya "coords" ya <area shape="p
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Mutevhe wa milayo a wo ngo dzhielwa nzhele nga mulandu wa u nanga hu si ha vhuḓi.
+css-selector-expected = Munangi o lavhelelwa.
+css-selector-dangling-combinator = Muṱanganyisi ane a khou nembelela.
+css-class-selector-not-identifier = Musumbi o lavhelelwaho wa u nanga maimo fhedzi ha wanala '{ $snippet }'.
+css-type-selector-not-type = Dzina la tshipiḓa ḽo lavhelelwaho kana '*' fhedzi ha wanala '{ $snippet }'.
+css-unknown-namespace-prefix = Mutshila wa tshikhala tsha dzina tshi sa ḓivhei '{ $snippet }'.
+css-attribute-name-expected = Musumbi o lavhelelwaho wa dzina ḽa vhunzani fhedzi ha wanala '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Dzinal la vhunzani lo lavhelelwaho kana tshikhala tsha dzina fhedzi ha wanala '{ $snippet }'.
+css-attribute-selector-no-bar = '|' yo lavhelelwaho fhedzi ha wanala '{ $snippet }'.
+css-attribute-selector-unexpected-token = Tshiga tshi songo lavhelelwaho kha tshipiḓa tsha vhunzan: '{ $snippet }'.
+css-attribute-selector-bad-value = Musumbi o lavhelelwaho kana mutevhe wa ndeme kha munangi wa vhunzani fhedzi ha wanala '{ $snippet }'.
+css-pseudo-selector-bad-name = Musumbi o lavhelelwaho wa maimo a khole-khole kana tshipiḓa tsha khole-khole fhedzi ha wanala '{ $snippet }'.
+css-pseudo-selector-unknown = Kiḽasi ya khole-khole i sa ḓivheiho kana tshipiḓa tsha khole-khole '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
