@@ -63,19 +63,58 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Không thể c
 
 css-declaration-dropped = Khai báo bị bỏ.
 css-declaration-skipped = Nhảy sang khai báo kế tiếp.
+css-declaration-expected = Cần declaration nhưng lại thấy ‘{ $snippet }’.
 css-unknown-property = Không rõ thuộc tính '{ $snippet }'.
+css-value-parsing-error = Lỗi trong khi phân tích giá trị cho '{ $snippet }'.
+css-important-declaration-error = Thuộc tính không thể được khai báo là !important trong ngữ cảnh này.
+css-unknown-at-rule = Không nhận dạng at-rule hoặc lỗi phân tích at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Token lỗi trong @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Cần định danh cho tên của quy tắc @keyframes.
+css-import-rule-disallowed = Quy tắc @import hiện chưa hợp lệ trong stylesheets được xây dựng.
+css-unknown-font-face-descriptor = Không rõ descriptor ‘{ $snippet }’ trong quy tắc @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Thiếu mô tả cú pháp @property.
+css-property-syntax-empty = Bộ mô tả cú pháp @property bị trống.
+css-property-syntax-expected-pipe = Mô tả cú pháp @property ‘{ $snippet }’ chứa các thành phần không có dấu gạch đứng ở giữa.
+css-property-syntax-invalid-name-start = Bộ mô tả cú pháp @property ‘{ $snippet }’ chứa tên thành phần bắt đầu bằng ký tự không hợp lệ.
+css-property-syntax-invalid-name = Bộ mô tả cú pháp @property ‘{ $snippet }’ chứa tên thành phần có ký tự không hợp lệ.
+css-property-syntax-unclosed-data-type-name = Bộ mô tả cú pháp @property ‘{ $snippet }’ chứa một tên kiểu dữ liệu không tìm thấy điểm kết thúc.
+css-property-syntax-unexpected-eof = Bộ mô tả cú pháp @property ‘{ $snippet }’ chưa hoàn chỉnh.
+css-property-syntax-unknown-data-type-name = Bộ mô tả cú pháp @property ‘{ $snippet }’ chứa một tên kiểu dữ liệu không xác định.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Bộ quy tắc bị bỏ qua do bộ chọn tồi.
+css-selector-expected = Cần selector.
+css-selector-dangling-combinator = Kết hợp Dangling
+css-class-selector-not-identifier = Cần định danh cho lớp selector nhưng lại thấy '{ $snippet }'.
+css-type-selector-not-type = Cần tên thành phần hoặc '*' nhưng lại thấy '{ $snippet }'.
+css-unknown-namespace-prefix = Không rõ tiền tố namespace '{ $snippet }'.
+css-attribute-name-expected = Cần định danh cho tên thuộc tính nhưng lại thấy '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Cần tên thuộc tính hoặc namespace nhưng lại thấy '{ $snippet }'.
+css-attribute-selector-no-bar = Cần '|' nhưng lại thấy '{ $snippet }'.
+css-attribute-selector-unexpected-token = Dấu thừa trong thuộc tính selector: '{ $snippet }'.
+css-attribute-selector-bad-value = Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy '{ $snippet }'.
+css-pseudo-selector-bad-name = Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Yêu cầu kết thúc bộ chọn hoặc hành động người dùng pseudo-class sau pseudo-element nhưng lại thấy ‘{ $snippet }’.
+css-pseudo-selector-unknown = Không rõ pseudo-class hoặc pseudo-element ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Cần định danh cho tham số pseudo-class nhưng lại thấy ‘{ $snippet }’.
+css-never-matching-host-selector = Selector :host trong ‘{ $snippet }’ không hữu dụng và sẽ không bao giờ khớp kết quả. Có thể bạn muốn sử dụng :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Toán tử lỗi trong danh sách phương tiện.
+css-media-query-unexpected-token = Token lỗi ‘{ $snippet }’ trong danh sách phương tiện.
+css-media-query-expected-feature-name = Yêu cầu tên chức năng đa phương tiện nhưng lại thấy ‘{ $snippet }’.
+css-media-query-min-max-without-value = Tính năng đa phương tiện với min- hoặc max- phải có một giá trị.
+css-media-query-invalid-feature-value = Đã tìm thấy giá trị không hợp lệ đối với tính năng đa phương tiện.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius quá lớn với kiểu ‘dashed’ (giới hạn là 100000px). Đang render với kiểu solid.
+css-border-radius-too-large-dotted = Border radius quá lớn với kiểu ‘dotted’ (giới hạn là 100000px). Đang render với kiểu solid.
