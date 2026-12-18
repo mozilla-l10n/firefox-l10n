@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Varsayılan klasörü kullan
     .accesskey = k
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profil klasörünü seçin
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Bu yeni kimliği oluşturmak için Bitti düğmesine tıklayın.
+       *[other] Bu yeni profili oluşturmayı bitirmek Bitir düğmesine tıklayın.
+    }
+create-profile-name-empty = Boş bir profil adı kullanamazsınız.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = “{ $character }” karakteri profil adlarında kullanılamaz. Lütfen farklı bir ad seçin.
+create-profile-name-exists = Aynı adla başka bir profil mevcut. Lütfen başka bir ad seçin.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profil oluşturma başarısız oldu
+create-profile-creation-failed-message = Profil oluşturulamadı. Muhtemelen seçtiğiniz klasöre yazılamıyor.
