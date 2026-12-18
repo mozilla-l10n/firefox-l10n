@@ -1383,10 +1383,19 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Visa dina bokmärken ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Visa förloppet för pågående filhämtningar ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Visa fönstret i helskärm ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Öppna ett nytt fönster ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Öppna en ny flik ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Öppna en ny flik ({ $shortcut })
+    Tryck och håll kvar för att öppna en ny innehållsflik
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Välj behållare för att öppna en ny flik
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
