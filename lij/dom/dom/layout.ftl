@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = L'animaçion a no p
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Diciaraçion scancelâ.
+css-declaration-skipped = Sato a pròscima diciaraçion.
+css-declaration-expected = M'aspetavo 'na diciaraçion ma ò trovou '{ $snippet }'.
+css-unknown-property = Propietæ sconosciua '{ $snippet }'.
+css-value-parsing-error = Erô inte l'analixi do valô pe '{ $snippet }'.
+css-unknown-at-rule = Regola no conosciua ò erô inte l'analixi da regola '{ $snippet }'.
+css-namespace-unexpected-token = No m'aspetavo sto token con @namespace: '{ $snippet }'.
+css-keyframes-bad-name = M'aspetavo 'n'identificatô pe-o nomme da regola @keyframes.
+css-unknown-font-face-descriptor = Descritô sconosciuo '{ $snippet }' inta regola @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = L'animaçion a no p
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Set de regole ignoræ pe caxon de 'n seleçionatô cativo.
+css-selector-expected = M'aspeto o seleto.
+css-selector-dangling-combinator = Conbinatô ch'o lòccia.
+css-class-selector-not-identifier = M'aspetavo 'n'identificatô pe-a classe selector ma ò trovou '{ $snippet }'.
+css-type-selector-not-type = M'aspetavo o nomme de l'elemento ò '*' ma ò trovou '{ $snippet }'.
+css-unknown-namespace-prefix = Prefisso '{ $snippet }' sconosciuo.
+css-attribute-name-expected = M'aspetavo 'n'identificatô pe-o nomme de l'atributo ma ò trovou '{ $snippet }'.
+css-attribute-name-or-namespace-expected = M'aspetavo o nomme de l'atributo ò do namespace ma ò trovou '{ $snippet }'.
+css-attribute-selector-no-bar = M'aspetavo '|' ma ò trovou '{ $snippet }'.
+css-attribute-selector-unexpected-token = No m'aspetavo o token into seletô de l'atributo: '{ $snippet }'.
+css-attribute-selector-bad-value = M'aspetavo 'n'identificatô ò stringa comme valô inte seletô de l'atributo ma ò trovou '{ $snippet }'.
+css-pseudo-selector-bad-name = M'aspetavo 'n'identificatô pe-a pseodo-classe ma ò trovou '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = M'aspetavo a fin do seletô ò pseodo-classe user action dòppo pseudo-elemento, invece ò atrovou '{ $snippet }'.
+css-pseudo-selector-unknown = Pseodo-classe ò pseodo-elemento sconosciuo '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = M'aspetavo 'n'identificatô pe-a pseodo-classe ma ò trovou '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = No m'aspetavo sto operatô inta lista di media.
+css-media-query-unexpected-token = No m'aspetavo sto token ‘{ $snippet }’ inta lista di media.
+css-media-query-expected-feature-name = M'aspetavo 'n nomme de 'na carateristica media ma ò trovou '{ $snippet }'.
+css-media-query-min-max-without-value = Carateristica media con min- ò max- deve avei 'n valo.
+css-media-query-invalid-feature-value = Ò trovou 'n valô no valido pe-a carateristica media.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = O raggio do bòrdo a l'é tròppo larga pe-o stile ‘dashed’ (o limite o l'é 100000px). Generandolo comme sòlido.
+css-border-radius-too-large-dotted = O raggio do bòrdo a l'é tròppo larga pe-o stile ‘dotted’ (o limite o l'é 100000px). Generandolo comme sòlido.
