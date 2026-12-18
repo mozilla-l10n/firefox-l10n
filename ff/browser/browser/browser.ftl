@@ -500,6 +500,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Fuɗɗito tolno lonngo ({ $shortcut
 dynamic-shortcut-tooltip-zoom-reset = Fuɗɗito tolno lonngo ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Lonngo ara ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Yi'to yaajngo boowal ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Toggilo yiyngo tarorde ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
