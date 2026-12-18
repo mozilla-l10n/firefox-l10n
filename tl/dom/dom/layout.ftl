@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Ang attribute na “coords” ng tag ng <area shape="rect"> ay wala sa format na ”left,top,right,bottom”.
+layout-image-map-circle-wrong-number-of-coords = Ang attribute na "coords" ng tag ng <area shape="circle"> ay wala sa "center-x,center-y,radius" na format.
+layout-image-map-circle-negative-radius = Ang “coords” attribute ng <area shape="circle"> tag ay may negatibong radius.
+layout-image-map-poly-wrong-number-of-coords = Ang attribute na “coords” ng tag ng <area shape="poly"> ay wala sa “x1,y1,x2,y2 …” na format.
+layout-image-map-poly-odd-number-of-coords = Ang attribute na “coords” ng tag na <area shape="poly"> ay nawawala ang huling “y” na coordinate (ang wastong format ay “x1,y1,x2,y2 …”).
 
 ##
 
