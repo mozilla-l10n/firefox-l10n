@@ -60,10 +60,23 @@ layout-compositor-animation-warning-has-current-color = Umi ñemokyre’ỹ ‘t
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Haiñemi oñemboykéva
+css-declaration-skipped = Oñemboykéva ambue haiñemi meve
+css-unknown-property = Mba’etee ojeikuaa’ỹva ‘{ $snippet }’.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Ndaipóri ñe’ẽjuajukatu moha’ãngaha @property.
+css-property-syntax-empty = Pe ñe’ẽjuajukatu moha’ãngaha @property inandi.
+css-property-syntax-expected-pipe = Pe ñe’ẽjuajukatu moha’ãngaha @property ‘{ $snippet }’ oguereko mba’e oipe’a’ỹva ojekuaa’ỹva.
+css-property-syntax-invalid-name-start = Pe ñe’ẽjuajukatu moha’ãngaha @property ‘{ $snippet }’ oguereko peteĩ téra oñepyrũva taichagua oiko’ỹva.
+css-property-syntax-invalid-name = Pe ñe’ẽjuajukatu moha’ãngaha @property ‘{ $snippet }’ oguereko peteĩ téra oñepyrũva taichagua oiko’ỹva.
+css-property-syntax-unclosed-data-type-name = Pe ñe’ẽjuajukatu moha’ãngaha @property ‘{ $snippet }’ oreko téra mba’ekuaarã ojekuaa’ỹva.
+css-property-syntax-unexpected-eof = Pe ñe’ẽjuajukatu moha’ãngaha ‘{ $snippet }’ noĩmbái.
+css-property-syntax-unknown-data-type-name = Pe ñe’ẽjuajukatu moha’ãngaha @property ‘{ $snippet }’ oreko téra mba’ekuaarã ojekuaa’ỹva.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Ndaipóri herencia moha’ãngaha @property.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
