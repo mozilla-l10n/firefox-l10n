@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = No se puede eliminar un perfil que esté vinculado a otros perfiles
 profile-has-selectable-profiles-message = Para eliminar este perfil, ábrelo y selecciona "Administrar perfiles" en la sección de perfiles del menú de { -brand-short-name }. Después de eliminar cualquier perfil adicional que hayas creado aquí, puedes volver a about:profiles y eliminar este perfil.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Reiniciar { -brand-short-name }
+profile-selection-flush-failed-exit-button = Salir
