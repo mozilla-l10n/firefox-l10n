@@ -1393,6 +1393,11 @@ dynamic-shortcut-tooltip-new-tab = ਨਵੀਂ ਟੈਬ ਨੂੰ ਖੋਲ੍
 dynamic-shortcut-tooltip-new-tab-container =
     ਨਵੀਂ ਟੈਬ ({ $shortcut }) ਖੋਲ੍ਹੋ
     ਨਵੀਂ ਕਨਟੇਨਰ ਟੈਬ ਖੋਲ੍ਹਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ਜ਼ੂਮ ਪੱਧਰ ਮੁੜ-ਸੈੱਟ ਕਰੋ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = ਜ਼ੂਮ ਇਨ ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ਜ਼ੂਮ ਆਉਟ ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = ਰੀਡਰ ਝਲਕ ਬਦਲੋ ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
