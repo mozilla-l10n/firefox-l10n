@@ -63,11 +63,15 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animationen ei
 
 css-declaration-dropped = Deklaration ignoriert.
 css-declaration-skipped = Übersprungen bis zur nächsten Deklaration
+css-declaration-expected = Deklaration erwartet, aber '{ $snippet }' gefunden.
 css-unknown-property = Unbekannte Eigenschaft '{ $snippet }'.
 css-value-parsing-error = Fehler beim Verarbeiten des Wertes für '{ $snippet }'.
+css-important-declaration-error = Eigenschaft kann in diesem Kontext nicht als !important deklariert werden.
 css-unknown-at-rule = Unerkannte at-Regel oder Fehler beim Verarbeiten der at-Regel '{ $snippet }'.
 css-namespace-unexpected-token = Unerwartetes Token in @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Identifikator für Name einer @keyframes-Regel erwartet.
+css-import-rule-disallowed = @import-Regeln sind in Constructed Stylesheets noch nicht gültig.
+css-unknown-font-face-descriptor = Unbekannter Deskriptor '{ $snippet }' in '@font-face'-Regel.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -98,12 +102,23 @@ css-attribute-name-expected = Identifikator für Attributname erwartet, aber '{ 
 css-attribute-name-or-namespace-expected = Attributname oder Namespace erwartet, aber '{ $snippet }' gefunden.
 css-attribute-selector-no-bar = '|' erwartet, aber '{ $snippet }' gefunden.
 css-attribute-selector-unexpected-token = Unerwartetes Token im Attribut-Selektor: '{ $snippet }'.
+css-attribute-selector-bad-value = Identifikator oder String für Wert in Attribut-Selektor erwartet, aber ‘{ $snippet }’ gefunden.
+css-pseudo-selector-bad-name = Identifikator für Pseudoklasse oder Pseudoelement erwartet, aber '{ $snippet }' gefunden.
+css-pseudo-selector-end-or-user-action = Ein Ende des Selektors oder eine Benutzeraktions-Pseudoklasse nach dem Pseudo-Element wurde erwartet, aber '{ $snippet }' wurde gefunden.
+css-pseudo-selector-unknown = Unbekannte Pseudoklasse oder Pseudoelement '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Identifikator für Pseudoklassenparameter erwartet, aber '{ $snippet }' gefunden.
+css-never-matching-host-selector = :host-Selektor in '{ $snippet }' ist nicht funktionslos und wird nie Übereinstimmungen haben. Vielleicht wollten Sie :host() verwenden?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = Unerwarteter Operator in Medienliste
 css-media-query-unexpected-token = Unerwartetes Token '{ $snippet }' in Medienliste
+css-media-query-expected-feature-name = Name einer Medienfunktion erwartet, aber '{ $snippet }' gefunden.
+css-media-query-min-max-without-value = Medienfunktionen mit min- oder max- müssen einen Wert haben.
+css-media-query-invalid-feature-value = Ungültiger Wert für eine Medienfunktion gefunden.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Rahmenradius ist zu groß für Stil "dashed" (Maximalwert ist 100000px). Darstellung erfolgt als "solid".
+css-border-radius-too-large-dotted = Rahmenradius ist zu groß für Stil "dotted" (Maximalwert ist 100000px). Darstellung erfolgt als "solid".
