@@ -32,7 +32,13 @@ layout-compositor-animation-warning-opacity-frame-inactive = Animation cannot be
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declaration dropped.
+css-declaration-skipped = Skipped to next declaration.
 css-declaration-expected = Expected declaration but found '{ $snippet }'.
+css-unknown-property = Unknown property '{ $snippet }'.
+css-value-parsing-error = Error in parsing value for '{ $snippet }'.
+css-unknown-at-rule = Unrecognised at-rule or error parsing at-rule '{ $snippet }'.
+css-namespace-unexpected-token = Unexpected token within @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-unknown-font-face-descriptor = Unknown descriptor '{ $snippet }' in @font-face rule.
 
