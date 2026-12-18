@@ -1382,6 +1382,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Сіздің бетбелгілерді көрсету ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Ағымдағы бетті жаңарту ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Бұл беттің жүктелуін тоқтату ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Ағымдағы жүктемелердің орындалуын көрсету ({ $shortcut })
@@ -1398,6 +1399,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Масштабты тастау ({ 
 dynamic-shortcut-tooltip-zoom-reset = Масштабты тастау ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Үлкейту ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Кішірейту ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Оқу режимін іске қосу/сөндіру ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
