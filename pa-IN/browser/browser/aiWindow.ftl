@@ -492,3 +492,106 @@ smartwindow-tasks-panel-title = ਟਾਸਕ
 smartwindow-tasks-panel-new-matches = ਨਵੇਂ ਮੇਲ
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = ਤਾਜ਼ਾ
+smartwindow-tasks-panel-empty-title = ਜਾਂਚ ਕਰਨ ਤੇ ਘੱਟ ਸਮਾਂ ਬਿਤਾਓ
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = ਇਸ ਸਫ਼ੇ ਨੂੰ ਵੇਖੋ
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = ਮੇਲ
+smartwindow-tasks-panel-result-no-match = ਕੋਈ ਮੇਲ ਨਹੀਂ
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ
+smartwindow-tasks-panel-create = ਟਾਸਕ ਬਣਾਓ
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = ਕੋਈ ਟਾਸਕ ਬਣਾਓ
+smartwindow-tasks-panel-manage = ਟਾਸਕਾਂ ਦਾ ਇੰਤਜ਼ਾਮ
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = ਮੇਲ ਲੱਭਿਆ
+smartwindow-tasks-notification-snooze = ਟਾਲੋ
+smartwindow-tasks-notification-dismiss = ਖ਼ਾਰਜ ਕਰੋ
+smartwindow-tasks-notification-resume = ਮੁੜ-ਪ੍ਰਾਪਤ
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = ਇਹ ਟਾਸਕ ਚਲਾਈ ਨਹੀਂ ਜਾ ਸਕੀ। ਜਾਂਚ ਕਰੋ।
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = ਟਾਸਕ ਦਾ ਨਾਂ
+smartwindow-tasks-form-frequency-label = ਕਿੰਨੀ ਵਾਰ ਜਾਂਚ ਕਰਨੀ ਹੈ
+smartwindow-tasks-form-time-label = ਜਾਂਚ ਕਰਨ ਦਾ ਸਮਾਂ
+smartwindow-tasks-form-day-label = ਦਿਨ
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = ਰੋਜ਼ਾਨਾ
+smartwindow-tasks-form-schedule-weekly =
+    .label = ਹਫ਼ਤੇਵਾਰ
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = ਐਤਵਾਰ
+smartwindow-tasks-form-weekday-monday =
+    .label = ਸੋਮਵਾਰ
+smartwindow-tasks-form-weekday-tuesday =
+    .label = ਮੰਗਲਵਾਰ
+smartwindow-tasks-form-weekday-wednesday =
+    .label = ਬੁੱਧਵਾਰ
+smartwindow-tasks-form-weekday-thursday =
+    .label = ਵੀਰਵਾਰ
+smartwindow-tasks-form-weekday-friday =
+    .label = ਸ਼ੁੱਕਰਵਾਰ
+smartwindow-tasks-form-weekday-saturday =
+    .label = ਸ਼ਨਿੱਚਰਵਾਰ
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = ਬਣਾਓ
+smartwindow-tasks-form-cancel-button = ਰੱਦ ਕਰੋ
+smartwindow-tasks-form-save-button = ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੰਭਾਲੋ
+smartwindow-tasks-delete-button =
+    .aria-label = ਟਾਸਕ ਨੂੰ ਹਟਾਓ
+smartwindow-tasks-edit-button = ਸੋਧੋ
+smartwindow-tasks-pause-button = ਵਿਰਾਮ
+smartwindow-tasks-resume-button = ਮੁੜ-ਪ੍ਰਾਪਤ
+smartwindow-tasks-check-now-button =
+    .label = ਹੁਣੇ ਜਾਂਚੋ
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = ਮੇਰੇ ਲਈ ਇਹ ਲਿਖੋ
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = …ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = ਮੁੜ-ਕੋਸ਼ਿਸ਼
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = ਕੋਈ ਟਾਸਕ ਬਣਾਓ
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * ਲੋੜੀਂਦਾ
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = ਟਾਸਕ
+smartwindow-tasks-page-create-button = ਟਾਸਕ ਬਣਾਓ
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = ਸਰਗਰਮ
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = ਵਿਰਾਮ ਹੈ
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $limit } ਵਿੱਚੋਂ { $count }
