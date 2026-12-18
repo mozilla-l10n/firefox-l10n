@@ -1381,6 +1381,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Shfaqni faqerojtësit tuaj ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Ringarkoni faqen e tanishme ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Ndalni ngarkimin e kësaj faqeje ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Shfaqni ecurinë e shkarkimeve që kryhen ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Shfaqeni dritaren sa krejt ekrani ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Hapni një dritare të re ({ $shortcut })
@@ -1389,6 +1391,8 @@ dynamic-shortcut-tooltip-new-tab = Hapni një skedë të re ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Hape në një skedë të re ({ $shortcut })
     Shtypeni dhe mbajeni të shtypur që të hapet një skedë e re kontejneri
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Zeroni shkallën e zoom-it ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Zeroni shkallën e zoom-it ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zmadhojeni ({ $shortcut })
