@@ -41,6 +41,8 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Fa difɔlt folda di dwuma
     .accesskey = a
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Paw profael folda
 
 ## Messages displayed at the bottom of the second wizard page, either to
 ## complete the process or to report an invalid profile name.

@@ -24,13 +24,29 @@ profile-manager-description = { -brand-short-name } sie infɔmehyen wɔ wo nhyeh
 profile-manager-work-offline =
     .label = Yɛ adwuma ɔflaen
     .accesskey = d
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profael: '{ $name }' -Kwan: '{ $path }'
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.
 
+profile-selection-no-profile-selected-title = Paw profael
+profile-selection-no-profile-selected-message = Paw profael de hyɛ { -brand-short-name } ase, anaa bɔ profael foforo.
 
 ## Prompts displayed when renaming a profile.
 
+profile-selection-rename-title = san to profael yi din
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = San to profael "{ $name }" din kɔ:
+profile-selection-invalid-name-title = Profael din ndi mu
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Profael din "{ $name }" nni kwan.
 
 ## Prompts displayed when deleting a profile.
 
