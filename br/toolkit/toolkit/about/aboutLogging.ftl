@@ -34,6 +34,9 @@ about-logging-error = Fazi:
 ## set to true. It is false by default, except on Android.
 
 about-logging-save-button = Enrollañ
+# Variables:
+#   $path (string) - The path where the profile can be found.
+about-logging-saved = Enrollet war { $path }
 
 ## Uploaded Profiles section
 

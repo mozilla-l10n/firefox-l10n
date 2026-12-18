@@ -484,6 +484,8 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Lec’hiennoù a enrollit pe a weladennit
 home-prefs-shortcuts-by-option-sponsored =
     .label = Berradennoù paeroniet
+home-prefs-recommended-by-header-generic =
+    .label = Pennadoù erbedet
 
 ##
 
@@ -685,6 +687,10 @@ sync-engine-passwords =
     .label = Gerioù-tremen
     .tooltiptext = Gerioù tremen ho peus enrollet
     .accesskey = G
+sync-engine-addresses2 =
+    .label = Chomlec’hioù
+    .tooltiptext = Chomlec’hioù ho peus enrollet e { -brand-short-name }
+    .accesskey = e
 sync-engine-payment-methods3 =
     .label = Doareoù paeañ
     .tooltiptext = Doareoù paeañ ho peus enrollet
@@ -812,8 +818,16 @@ autofill-addresses-checkbox-message =
     .accesskey = E
 addresses-delete-address-prompt-cancel-button = Nullañ
 autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
+autofill-personal-info-checkbox-message =
+    .label = Enrollañ ha leuniañ an titouroù personel en un doare emgefreek
+passports-list-header =
+    .label = Paseporzhioù
+passports-delete-passport-prompt-title = Dilemel ar paseporzh-mañ?
 passports-delete-passport-prompt-cancel-button = Nullañ
 autofill-passports-add-button = Ouzhpennañ ur paseporzh nevez
+# This message is displayed when no passports are stored in Firefox
+passports-no-passports-stored-message =
+    .label = Paseporzh ebet ouzhpennet
 # Used in place of payment-moz-box-item when a security code is saved alongside
 # the card. Only the presence of a saved security code is ever shown, never the
 # code itself.

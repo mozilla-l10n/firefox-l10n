@@ -259,6 +259,11 @@ pdfjs-editor-free-highlight-thickness-input = Tevded
 pdfjs-editor-signature-add-signature-button =
     .title = Ouzhpennañ ur sinadur nevez
 pdfjs-editor-signature-add-signature-button-label = Ouzhpennañ ur sinadur nevez
+# Used on the button to use an already saved signature.
+# Variables:
+#   $description (String) - a string describing/labeling the signature.
+pdfjs-editor-add-saved-signature-button =
+    .title = Sinadur enrollet: { $description }
 
 ## Alt-text dialog
 
@@ -301,6 +306,10 @@ pdfjs-editor-new-alt-text-error-close-button = Serriñ
 
 pdfjs-editor-alt-text-settings-close-button = Serriñ
 
+## Controls
+
+pdfjs-editor-add-signature-save-checkbox = Enrollañ ar sinadur
+
 ## Dialog buttons
 
 pdfjs-editor-add-signature-cancel-button = Nullañ
@@ -319,3 +328,9 @@ pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
 # Badge used to promote a new feature in the UI, keep it as short as possible.
 # It's spelled uppercase for English, but it can be translated as usual.
 pdfjs-new-badge-content = NEVEZ
+
+## Main menu for adding/removing signatures
+
+pdfjs-editor-delete-signature-button1 =
+    .title = Dilemel ar sinadur enrollet
+pdfjs-editor-delete-signature-button-label1 = Dilemel ar sinadur enrollet

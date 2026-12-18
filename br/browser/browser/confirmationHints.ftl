@@ -15,6 +15,7 @@ confirmation-hint-payment-method-saved = Doare paeañ enrollet
 confirmation-hint-credit-card-created = Kartenn enrollet
 confirmation-hint-credit-card-updated = Kartenn hizivaet
 confirmation-hint-passport-created = Paseporzh enrollet
+confirmation-hint-passport-updated = Paseporzh hizivaet
 confirmation-hint-pin-tab = Spilhennet!
 confirmation-hint-pin-tab-description = Klikit dehou war an ivinell evit e zispilhennañ.
 confirmation-hint-send-to-device = Kaset!

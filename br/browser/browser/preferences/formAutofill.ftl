@@ -28,6 +28,9 @@ address-capture-save-button =
 address-capture-not-now-button =
     .label = Pas diouzhtu
     .accessKey = P
+address-capture-never-save-addresses-button =
+    .label = Arabat enrollañ ar chomlec’hioù
+    .accessKey = V
 address-capture-cancel-button =
     .label = Nullañ
     .accessKey = N
@@ -117,3 +120,21 @@ autofill-card-expires-month = Miz diamzeriñ
 autofill-card-expires-year = Bloaz diamzeriñ
 autofill-card-billing-address = Chomlec'h fakturenniñ
 autofill-card-network = Rizh kartenn
+
+## The passport autofill management dialog in browser preferences
+
+# The dialog title for creating a passport in browser preferences.
+autofill-add-passport-title = Ouzhpennañ ur paseporzh
+# The dialog title for editing a passport in browser preferences.
+autofill-edit-passport-title = Kemmañ ar paseporzh
+
+## The passport capture doorhanger
+
+# Header of the doorhanger shown when Firefox offers to save a passport.
+passport-capture-save-doorhanger-header = Enrollañ ar paseporzh?
+passport-capture-save-button =
+    .label = Enrollañ
+    .accessKey = E
+passport-capture-never-save-button =
+    .label = Arabat enrollañ ar paseporzhioù
+    .accessKey = A

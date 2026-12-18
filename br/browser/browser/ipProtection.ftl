@@ -5,7 +5,11 @@
 
 ## Location controls
 
+# The button displays the selected VPN location.
+# This shows the default selection, "Recommended" which is the recommended location as determined by Firefox.
+ipprotection-recommended-location-button = Lec’hiadur: Erbedet
 ipprotection-recommended-location-badge = NEVEZ
+ipprotecion-locations-subview-recommended-label = Erbedet
 
 ## Messages and errors
 

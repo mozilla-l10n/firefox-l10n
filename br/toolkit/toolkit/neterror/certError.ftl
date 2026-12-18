@@ -62,6 +62,8 @@ cert-error-details-cert-chain-label = Chadenn testeni:
 # Variables:
 #   $hostname (string) - Hostname of the website blocked by csp or xfo error.
 csp-xfo-blocked-long-desc = Evit gwareziñ ho surentez, { $hostname } na aotreo ket { -brand-short-name } da ziskouez ar bajenn ma vez ul lec’hienn all enkorfet enni. Evit gwelout ar bajenn-mañ ho peus ezhomm da zigeriñ anezhi en ur prenestr nevez.
+fp-certerror-return-to-previous-page-recommended-button-2 = Distreiñ (Erbedet)
+    .accesskey = D
 
 ## Messages used for certificate error titles
 

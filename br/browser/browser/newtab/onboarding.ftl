@@ -288,6 +288,10 @@ multi-profile-callout-cta = Krouiñ ur profil
 
 dismiss-button-label = Argas
 
+## Fx Backup onboarding: Create Backup spotlight
+
+create-backup-screen-1-flair = Erbedet
+
 ## These strings appear as a confirmation of which items will or won't be included as part of the selected backup method.
 
 fx-backup-confirmation-screen-all-data-item-text-2 = Enrollet war ho trevnad

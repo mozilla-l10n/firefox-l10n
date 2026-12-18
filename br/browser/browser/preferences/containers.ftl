@@ -4,6 +4,9 @@
 
 containers-window-close =
     .key = w
+containers-dialog2 =
+    .buttonlabelaccept = Enrollañ
+    .buttonaccesskeyaccept = E
 containers-dialog =
     .buttonlabelaccept = Mat eo
     .buttonaccesskeyaccept = M
@@ -12,6 +15,9 @@ containers-dialog =
 
 containers-site-container-label =
     .label = Endalc’her
+containers-site-dialog =
+    .buttonlabelaccept = Enrollañ
+    .buttonaccesskeyaccept = E
 
 ## Container creation panel, anchored to the URL bar.
 

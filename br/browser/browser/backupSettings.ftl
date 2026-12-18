@@ -14,6 +14,10 @@ settings-data-toggle-encryption-support-link = Gouzout hiroc’h
 
 # "Location" refers to the save location or a folder where users want backups stored.
 turn-on-scheduled-backups-location-label = Lec’hiadur
+# Variables:
+#   $recommendedFolder (String) - Name of the recommended folder for saving backups
+turn-on-scheduled-backups-location-default-folder =
+    .value = { $recommendedFolder } (erbedet)
 turn-on-scheduled-backups-location-choose-folder =
     .value = Dibab ul lec’hiadur
 turn-on-scheduled-backups-cancel-button = Nullañ

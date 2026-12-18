@@ -284,6 +284,8 @@ newtab-custom-row-selector2 =
             [many] { $num } a renkoù
            *[other] { $num } renk
         }
+newtab-recommended-stories-toggle =
+    .label = Pennadoù erbedet
 newtab-custom-settings = Merañ muioc'h a arventennoù
 
 ## New Tab Wallpapers

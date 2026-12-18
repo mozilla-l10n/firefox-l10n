@@ -115,6 +115,43 @@ aiwindow-new-chat =
 
 aiwindow-fullpage-new-chat =
     .label = Kaozeadenn nevez
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Muioc’h
+    .title = Muioc’h
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Kaozeadennoù
+    .label = Kaozeadennoù
+    .tooltiptext = Kaozeadennoù
+smartwindow-footer-history =
+    .aria-label = Roll istor
+    .label = Roll istor
+    .tooltiptext = Roll istor
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = An IA a c’hall faziañ.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Kaozeadennoù
+    .title = Kaozeadennoù
+firefoxview-chats-header = Kaozeadennoù
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Hiziv - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Dec’h - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
 
 ## Count displayed in fxview chat search results
 
@@ -190,6 +227,9 @@ aiwindow-starter-dismiss =
 ## Single-page onboarding
 
 smartwindow-onboarding-model-label = Dibabit ho patrom IA
+smartwindow-onboarding-model-auto = Emgefreek
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Erbedet
 smartwindow-onboarding-save =
     .label = Enrollañ ha kenderc’hel
 
