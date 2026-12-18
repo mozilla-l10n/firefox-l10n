@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Arvarus eo ar c'hennask. Gallout a ra an t
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Implijout ur ger-tremen savet en un doare gwarezet
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } a enrollo ger-tremen al lec'hienn-mañ.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Eus al lec'hienn-mañ
 
