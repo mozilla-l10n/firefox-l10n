@@ -1370,6 +1370,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Prikaži tvoje zabilješke ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Ponovo učitaj trenutačnu stranicu ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Zaustavi učitavanje stranice ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Prikaži napredak aktivnih preuzimanja ({ $shortcut })
@@ -1382,6 +1383,9 @@ dynamic-shortcut-tooltip-new-tab-container =
     Pritisni i drži pritisnutim za otvaranje nove kontejnerske kartice
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Resetiraj zumiranje ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Resetiraj zumiranje ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Uvećaj ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Umanji ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Uključivanje prikaza čitača ({ $shortcut })
 
