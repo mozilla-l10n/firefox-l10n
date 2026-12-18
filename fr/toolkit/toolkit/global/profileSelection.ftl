@@ -70,5 +70,7 @@ profile-selection-deletion-failed-message = Le profil n’a pas pu être supprim
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
+profile-selection-flush-failed-title = Modifications non enregistrées
+profile-selection-flush-failed-message = Une erreur inattendue a empêché l’enregistrement de vos modifications.
 profile-selection-flush-failed-restart-button = Redémarrer { -brand-short-name }
 profile-selection-flush-failed-exit-button = Quitter
