@@ -1325,11 +1325,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Əlfəcinlərimi göstər ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Davam edən endirmələrin gedişatını göstər ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Pəncərəni tam ekranda göstər ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Yeni pəncərə aç ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Yeni vərəq aç ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Yaxınlaşdırma səviyyəsini sıfırla ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Yaxınlaşdır ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Uzaqlaşdır ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Oxuyucu Görünüşünü çevir ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
