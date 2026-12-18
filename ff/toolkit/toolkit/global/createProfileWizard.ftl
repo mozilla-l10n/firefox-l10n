@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Huutoro Runngere Woowaande
     .accesskey = H
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Suɓo Runngere Heftinirde
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Dobo Gasii ngam sosde ndee heftinirde hesere.
+       *[other] Dobo Gaynu ngam sosde ndee heftinirde hesere.
+    }
+create-profile-name-empty = Innde heftinirde ɓolde yamiraaka.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Alkulal "{ $character }" yamiraaka e inɗe keftinirɗe. Tiiɗno suɓo innde wooɗnde.
+create-profile-name-exists = Heftinirde jogiinde ndee innde ena woodi tawo. Tiiɗno suɓo innde woɗnde.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Cosgol Heftinirde Woorii
+create-profile-creation-failed-message = Heftinirde horiima soseede. Maa taw runngere suɓaande ndee winndotaako.
