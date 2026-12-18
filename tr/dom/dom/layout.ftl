@@ -1,0 +1,53 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### Messages reported to the Web Console by layout code.
+
+
+## Warnings for invalid values of the “coords” attribute of <area> elements.
+## Do not translate the attribute name (“coords”) and the HTML markup.
+
+
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Animasyon bu compositor’da oynatılamıyor çünkü çerçeve boyutu ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) görüntüleme alanına göre çok geniş [{ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") } değerinden veya üst sınır değerlerinden ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") }) büyük]
+layout-compositor-animation-warning-non-scaling-stroke = non-scaling-stroke elemanları içeren içeriklerdeki ‘transform’ animasyonu bu compositor’da çalıştırılamaz
+layout-compositor-animation-warning-transform-svg = SVG transform’ları olan elemanlardaki ‘transform’ animasyonu bu compositor’da çalıştırılamaz
+layout-compositor-animation-warning-transform-frame-inactive = Çerçeve ‘transform’ animasyonu için etkin olarak işaretlenmediğinden animasyon bu compositor’da çalıştırılamaz
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Transform ile ilgili özelliklerin üzerinde !important kuralları yazıldığı için transform animasyonu compositor’da çalışamıyor
+layout-compositor-animation-warning-opacity-frame-inactive = Çerçeve ‘opacity’ animasyonu için etkin olarak işaretlenmediğinden animasyon bu compositor’da çalıştırılamaz
+layout-compositor-animation-warning-has-rendering-observer = Elemanın çizim gözcüleri olduğundan (-moz-element veya SVG kırpma/maskeleme) animasyon bu compositor’da çalıştırılamaz
+layout-compositor-animation-warning-has-current-color = ‘background-color’ animasyonları ‘current-color’ keyframe ile compositor’da çalıştırılamaz.
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
