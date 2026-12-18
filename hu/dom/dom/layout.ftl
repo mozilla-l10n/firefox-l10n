@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = A tra
 layout-compositor-animation-warning-opacity-frame-inactive = Az animáció nem futtatható a kompozitálón, mert a keret nem lett megjelölve aktívként az „opacity” animációhoz
 layout-compositor-animation-warning-has-rendering-observer = Az animáció nem futtatható a kompozitálón, mert az elemnek megjelenítésfigyelői vannak  (-moz-element vagy SVG vágás/maszkolás)
 layout-compositor-animation-warning-has-current-color = A „background-color” animációi nem futtathatók a kompozitoron a „current-color” kulcsképkockával.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = A lehetséges horgonyelem és annak őseinek animációi nem futtathatók a kompozitoron
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
