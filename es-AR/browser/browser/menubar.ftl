@@ -91,6 +91,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Cerrar ventana
     .accesskey = e
+menu-file-close-all-windows =
+    .label = Cerrar todas las ventanas
 menu-file-save-page =
     .label = Guardar página como…
     .accesskey = a
@@ -143,6 +145,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Buscar
+menu-edit-find-next =
+    .label = Buscar siguiente
+menu-edit-find-previous =
+    .label = Buscar anterior
 menu-edit-use-selection-for-find =
     .label = Usar selección para buscar
 
