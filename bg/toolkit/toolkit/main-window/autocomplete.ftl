@@ -29,6 +29,8 @@ autocomplete-insecure-login-warning = Връзката е незащитена. 
 
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = От страницата
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Управляване на пароли
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
