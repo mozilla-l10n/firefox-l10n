@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = Impussibel dad exequir a
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Ignorà la decleraziun.
+css-declaration-skipped = Sursiglì fin a la proxima decleraziun
+css-declaration-expected = Spetgà decleraziun, ma chattà '{ $snippet }'.
+css-unknown-property = Caracteristica nunenconuschenta '{ $snippet }'.
+css-value-parsing-error = Errur cun analisar la valur per '{ $snippet }'.
+css-important-declaration-error = Impussibel da declerar la caracteristica sco !important en quest context.
+css-unknown-at-rule = Regla at nunenconuschenta u errur cun elavurar la regla at '{ $snippet }'.
+css-namespace-unexpected-token = Token nunspetgà en @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Spetgà in identificatur per il num da la regla da @keyframes.
+css-import-rule-disallowed = Las reglas @import n'èn anc betg validas en stylesheets construids.
+css-unknown-font-face-descriptor = Descripziun nunenconuschenta '{ $snippet }' en la regla '@font-face'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Il descriptur da sintaxa @property manca.
+css-property-syntax-empty = Il descriptur da sintaxa @property è vid.
+css-property-syntax-expected-pipe = Il descriptur da sintaxa @property «{ $snippet }» cuntegna cumponentas betg separadas dal caracter pipe (|).
+css-property-syntax-invalid-name-start = Il descriptur da sintaxa @property «{ $snippet }» cuntegna in num da cumponenta che cumenza cun in caracter nunvalid.
+css-property-syntax-invalid-name = Il descriptur da sintaxa @property «{ $snippet }» cuntegna in num da cumponenta cun in caracter nunvalid.
+css-property-syntax-unclosed-data-type-name = Il descriptur da sintaxa @property «{ $snippet }» cuntegna in num da tip da datas betg serrà.
+css-property-syntax-unexpected-eof = Il descriptur da sintaxa @property «{ $snippet }» è incumplet.
+css-property-syntax-unknown-data-type-name = Il descriptur da sintaxa @property «{ $snippet }» cuntegna in num da tip da datas nunenconuschent.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Il descriptur @property inherits manca.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Il descriptur @property inherits «{ $snippet }» na correspunda betg a la sintaxa specifitgada.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Ignorà la seria da reglas pervia d'in selectur nunvalid.
+css-selector-expected = Spetgà in selectur.
+css-selector-dangling-combinator = Cumbinatur utilisà a moda faussa.
+css-class-selector-not-identifier = Spetgà l'identificatur per il selectur da classa, ma chattà '{ $snippet }'.
+css-type-selector-not-type = Spetgà in num da l'element u '*', ma chattà '{ $snippet }'.
+css-unknown-namespace-prefix = Prefix dal spazi da num nunenconuschent '{ $snippet }'.
+css-attribute-name-expected = Spetgà l'identificatur per il num da l'attribut, ma chattà '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Spetgà il num da l'attribut u il spazi da num, ma chattà '{ $snippet }'.
+css-attribute-selector-no-bar = Spetgà '|', ma chattà '{ $snippet }'.
+css-attribute-selector-unexpected-token = Token nunspetgà en il selectur da l'attribut: '{ $snippet }'.
+css-attribute-selector-bad-value = Spetgà in identificatur u in string per la valur en il selectur d'attribut, ma chattà '{ $snippet }'.
+css-pseudo-selector-bad-name = Spetgà in identificatur per la pseudoclassa u il pseudo-element, ma chattà '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Spetgà la fin d'in selectur u ina classa pseudo dad acziuns d'utilisader suenter in element pseudo, ma chattà '{ $snippet }'.
+css-pseudo-selector-unknown = Pseudoclassa u pseudo-element nunenconuschent '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Spetgà l'identificatur per il parameter da la pseudoclassa, ma chattà '{ $snippet }'.
+css-never-matching-host-selector = Il selectur :host en «{ $snippet }» n'è mai senza funcziuns e la correspundenza n'è mai dada. Has ti vulì utilisar :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operatur nunspetgà en la glista da medias.
+css-media-query-unexpected-token = Token nunspetgà «{ $snippet }» en la glista da medias.
+css-media-query-expected-feature-name = Spetgà in num d'ina funcziun da medias, ma chattà '{ $snippet }'.
+css-media-query-min-max-without-value = Funcziuns da medias cun min- u max- ston avair ina valur.
+css-media-query-invalid-feature-value = Chattà ina valur nunvalida per ina funcziun da medias.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Il radius da la bordura e memia grond per il stil ‘dashed’ (la limita è 100000px). Il stil ‘solid‘ vegn utilisà.
+css-border-radius-too-large-dotted = Il radius da la bordura e memia grond per il stil ‘dotted’ (la limita è 100000px). Il stil ‘solid‘ vegn utilisà.
