@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = គុណលក្ខណៈ "coords
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = បាន​ទម្លាក់​ការ​ប្រកាស ។
+css-declaration-skipped = រំលង​ទៅ​ការ​ប្រកាស​បន្ទាប់ ។
+css-declaration-expected = បាន​រំពឹង​ការ​ប្រកាស ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
+css-unknown-property = មិន​ស្គាល់​លក្ខណ​សម្បត្តិ '{ $snippet }' ។
+css-value-parsing-error = កំហុស​ក្នុង​ការ​ញែក​តម្លៃ​សម្រាប់ '{ $snippet }' ។
+css-unknown-at-rule = មិន​ស្គាល់ at-rule ឬ​មាន​កំហុស​ក្នុង​ការ​ញែក at-rule '{ $snippet }' ។
+css-namespace-unexpected-token = ថូខឹន​ដែល​មិន​រំពឹង​នៅ​ក្នុង @namespace ៖ '{ $snippet }' ។
+css-keyframes-bad-name = គ្រឿង​សម្គាល់​ដែល​បាន​រំពឹង​​សម្រាប់​ឈ្មោះ​របស់​ច្បាប់ @keyframes ។
+css-unknown-font-face-descriptor = មិន​ស្គាល់​កម្មវិធី​ពណ៌នា '{ $snippet }' នៅ​ក្នុង​ច្បាប់ @font-face ទេ ។
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,30 @@ layout-image-map-poly-odd-number-of-coords = គុណលក្ខណៈ "coords
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = មិន​បាន​អើពើ Ruleset ដោយសារតែ​កម្មវិធី​ជ្រើស​មិន​ល្អ ។
+css-selector-expected = កម្មវិធី​ជ្រើស​ដែល​បាន​រំពឹង ។
+css-selector-dangling-combinator = កម្មវិធី​ផ្សំ​យោល ។
+css-class-selector-not-identifier = គ្រឿង​សម្គាល់​ដែល​បាន​រំពឹង​សម្រាប់​កម្មវិធី​ជ្រើស ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
+css-type-selector-not-type = សញ្ញា '*' ឬ​ឈ្មោះ​ធាតុ​ដែល​បាន​រំពឹង ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }'​។
+css-unknown-namespace-prefix = បុព្វបទ namespace ដែល​មិន​ស្គាល់ '{ $snippet }' ។
+css-attribute-name-expected = គ្រឿង​សម្គាល់​ដែល​បាន​រំពឹង​សម្រាប់​ឈ្មោះ​គុណ​លក្ខណៈ ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
+css-attribute-name-or-namespace-expected = namespace ឬ​ឈ្មោះ​គុណ​លក្ខណៈ​ដែល​បាន​រំពឹង ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }'​ ។
+css-attribute-selector-no-bar = សញ្ញា '|' ដែល​បាន​រំពឹង ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }'​ ។
+css-attribute-selector-unexpected-token = ថូខឹន​ដែល​បាន​រំពឹង​នៅ​ក្នុង​កម្មវិធី​ជ្រើស​គុណ​លក្ខណៈ ៖ '{ $snippet }' ។
+css-attribute-selector-bad-value = ខ្សែ​អក្សរ ឬ​គ្រឿង​សម្គាល់​ដែល​បាន​រំពឹង​សម្រាប់​តម្លៃ​នៅ​ក្នុង​កម្មវិធី​ជ្រើស​គុណ​លក្ខណៈ ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
+css-pseudo-selector-bad-name = គ្រឿង​សម្គាល់​ដែល​បាន​រំពឹង​សម្រាប់ pseudo-class ឬ pseudo-element ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
+css-pseudo-selector-end-or-user-action = បាន​រំពឹង​នៅ​ខាង​ចុង​បញ្ចប់​​របស់​កម្មវិធី​ជ្រើស ឬ​សកម្មភាព​ប្រើ pseudo-class បន្ទាប់​ពី pseudo-element បាន​រក​ឃើញ '{ $snippet }' ។
+css-pseudo-selector-unknown = មិន​ស្គាល់ pseudo-class ឬ pseudo-element '{ $snippet }' ។
+css-pseudo-class-argument-not-identifier = គ្រឿង​សម្គាល់​ដែល​បាន​រំពឹង​សម្រាប់​ប៉ារ៉ាម៉ែត្រ pseudo-class ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = បាន​រំពឹង​ឈ្មោះ​លក្ខណៈ​ពិសេស​មេឌៀ ប៉ុន្តែ​បាន​រក​ឃើញ '{ $snippet }' ។
+css-media-query-min-max-without-value = លក្ខណៈ​ពិសេស​មេឌៀ​ជាមួយ​អតិ. ឬ​អប្ប. ត្រូវតែ​មាន​តម្លៃ ។
+css-media-query-invalid-feature-value = បាន​រក​ឃើញ​តម្លៃ​មិន​ត្រឹមត្រូវ​សម្រាប់​លក្ខណៈ​ពិសេស​មេឌៀ ។
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = កាំ​ស៊ុម​គឺ​ធំ​ពេក​សម្រាប់​រចនាប័ទ្ម ‘dashed’ (ដែន​កំណត់​គឺ 100000px)។ ការ​បង្ហាញ​ដែល​ល្អ។
+css-border-radius-too-large-dotted = កាំ​ស៊ុម​គឺ​ធំ​ពេក​សម្រាប់​រចនាប័ទ្ម ‘dotted’ (ដែន​កំណត់​គឺ 100000px)។ ការ​បង្ហាញ​ដែល​ច្បាស់។
