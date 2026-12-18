@@ -61,6 +61,9 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Không thể c
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Khai báo bị bỏ.
+css-declaration-skipped = Nhảy sang khai báo kế tiếp.
+css-unknown-property = Không rõ thuộc tính '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
