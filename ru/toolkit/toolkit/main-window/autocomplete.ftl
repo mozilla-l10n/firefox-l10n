@@ -27,6 +27,8 @@ autocomplete-insecure-login-warning = Это соединение не защи�
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Использовать сложный сгенерированный пароль
 # Shown below the generated password.
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } сохранит этот пароль для этого веб-сайта.
 # Shown below a saved login that belongs to the current website.
