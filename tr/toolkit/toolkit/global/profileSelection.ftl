@@ -70,5 +70,7 @@ profile-selection-deletion-failed-message = Profil kullanımda olabileceği içi
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
+profile-selection-flush-failed-title = Değişiklikler kaydedilmedi
+profile-selection-flush-failed-message = Beklenmeyen bir hata nedeniyle değişiklikleriniz kaydedilemedi.
 profile-selection-flush-failed-restart-button = { -brand-short-name } tarayıcısını yeniden başlat
 profile-selection-flush-failed-exit-button = Çık

@@ -33,6 +33,14 @@ profile-missing-message = { -brand-product-name } profiliniz yüklenemedi. Kayı
 ## databases (database-at-rest encryption) doesn’t match the configuration
 ## of the application.
 
+profile-encrypted-but-pref-off-title = Şifrelenmiş profil
+profile-encrypted-but-pref-off-message = { -brand-product-name } profilinizde şifrelenmiş veritabanları var ama bu { -brand-product-name } sürümü onları şifrelenmemiş olarak açacak şekilde yapılandırılmış. Profilin bozulmasını önlemek için { -brand-product-name } açılmayacak. Ayarlarınızdan veya ilkelerinizden veritabanı şifrelemeyi etkinleştirip yeniden deneyin.
+profile-not-encrypted-but-pref-on-title = Profilinizin taşınması gerekiyor
+profile-not-encrypted-but-pref-on-message = { -brand-product-name } profiliniz şifrelenmemiş veritabanları içeriyor ama bu { -brand-product-name } derlemesi şifrelemeyi zorunlu tutacak şekilde yapılandırılmış. { -brand-product-name } mevcut verileri otomatik olarak taşıyamıyor. Devam etmek için şifreleme gereksinimini devre dışı bırakın veya yeni bir profil kullanın.
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = Eski { -brand-product-name } verileri
