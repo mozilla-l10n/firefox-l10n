@@ -63,11 +63,15 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animácie pote
 
 css-declaration-dropped = Deklarácia vynechaná.
 css-declaration-skipped = Preskočené na ďalšiu deklaráciu.
+css-declaration-expected = Očakávaná deklarácia, ale bolo nájdené '{ $snippet }'.
 css-unknown-property = Neznáma vlastnosť '{ $snippet }'.
 css-value-parsing-error = Chyba pri spracovaní hodnoty pre '{ $snippet }'.
+css-important-declaration-error = Vlastnosť nemôže byť v tomto kontexte deklarovaná ako !important.
 css-unknown-at-rule = Neznáme @-pravidlo alebo chyba pri analýze @-pravidla '{ $snippet }'.
 css-namespace-unexpected-token = Neočakávaný token v @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Očakávaný identifikátor pre pravidlo @keyframes.
+css-import-rule-disallowed = Pravidlá @import nie sú v zostavených šablónach so štýlmi zatiaľ platné.
+css-unknown-font-face-descriptor = Neznámy popisovač '{ $snippet }' v pravidle @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -102,12 +106,19 @@ css-attribute-selector-bad-value = Očakávaný identifikátor alebo reťazec pr
 css-pseudo-selector-bad-name = Očakávaný identifikátor pre pseudotriedu/pseudoprvok, ale bolo nájdené '{ $snippet }'.
 css-pseudo-selector-end-or-user-action = Za pseudoprvkom sa očakáva ukončenie selektora alebo pseudotrieda s akciou používateľa, ale bolo nájdené '{ $snippet }.
 css-pseudo-selector-unknown = Neznáma pseudotrieda alebo pseudoprvok '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Očakávaný identifikátor pre parameter pseudotriedy, ale bol nájdený ‘{ $snippet }’.
+css-never-matching-host-selector = Selektor :host uvedený v ‘{ $snippet }’ nie je selektorom bez funkcie a teda nikdy nebude aplikovaný. Nechceli ste namiesto neho použiť :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = Neočakávaný operátor v zozname médií.
 css-media-query-unexpected-token = Neočakávaný token ‘{ $snippet }’ v zozname médií.
+css-media-query-expected-feature-name = Očakávaný názov funkcií médií, ale bolo nájdené '{ $snippet }'.
+css-media-query-min-max-without-value = Funkcie médií s predponou min- alebo max- musia mať nastavenú hodnotu.
+css-media-query-invalid-feature-value = Nájdená neplatná hodnota pre funkciu médií.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Hodnota polomeru ohraničenia je moc vysoká pre štýl ‘dashed’ (limit je 100000 px). Vykreslené ako neprerušované.
+css-border-radius-too-large-dotted = Hodnota polomeru ohraničenia je moc vysoká pre štýl ‘dotted’ (limit je 100000 px). Vykreslené ako neprerušované.
