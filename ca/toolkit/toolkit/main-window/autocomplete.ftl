@@ -25,6 +25,15 @@ autocomplete-import-learn-more = Més informació
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Aquesta connexió no és segura. Les dades d'inici de sessió que introduïu aquí podrien estar en risc.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Utilitza una contrasenya generada segura
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = El { -brand-shorter-name } desarà la contrasenya d'aquest lloc web.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = D'aquest lloc web
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
