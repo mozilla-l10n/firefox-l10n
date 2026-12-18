@@ -1357,13 +1357,21 @@ toolbar-button-zoom-in-without-shortcut =
 dynamic-shortcut-tooltip-bookmarks-menu = ブックマークを表示します ({ $shortcut })
 dynamic-shortcut-tooltip-reload = このページを再読み込みします ({ $shortcut })
 dynamic-shortcut-tooltip-stop = このページの読み込みを中止します ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = ダウンロードの進行状況を表示します ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = ウインドウを画面全体に表示します ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = 新規ウインドウを開きます ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = 新規タブを開きます ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    新規タブを開きます ({ $shortcut })
+    長押しすると新規コンテナータブを開きます
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = 拡大／縮小をリセットします ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = 新規タブを開くコンテナーを選択します
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
