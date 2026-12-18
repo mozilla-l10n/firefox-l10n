@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Paylaş…
     .accesskey = P
+
+##
+
 urlbar-identity-button =
     .aria-label = Site bilgilerini göster
 
@@ -776,6 +779,11 @@ urlbar-result-weather-title-city-only = { $city } şu anda <strong>{ $temperatur
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsorlu
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Sor
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1369,6 +1377,26 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Yakınlaştır
     .tooltiptext = Yakınlaştır
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-downloads = Devam eden indirme işlemlerinin durumunu göster ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Pencereyi tam ekran olarak göster ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Yeni bir pencere aç ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Yeni sekme aç ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Yeni sekme aç ({ $shortcut })
+    Yeni bir kapsayıcı sekme açmak için basılı tutun
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Yeni sekme açmak için kapsayıcı seçin
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1501,6 +1529,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = ö
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1768,6 +1799,13 @@ file-picker-crashed-open = Windows dosya iletişim kutusu çöktü. Hiçbir dosy
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows dosya iletişim kutusu çöktü. Dosya { $path } konumuna kaydedilecek.
 file-picker-crashed-save-nowhere = Windows dosya iletişim kutusu çöktü. Varsayılan klasör bulunamadı. Dosya kaydedilmeyecektir.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Klasörde göster
     .accessKey = l
@@ -1863,6 +1901,9 @@ trustpanel-blocker-see-trackers-button = Takip kodlarını göster
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = { $host } izlenme korumaları
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
