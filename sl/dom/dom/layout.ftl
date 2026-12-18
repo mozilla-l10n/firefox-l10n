@@ -60,6 +60,9 @@ layout-compositor-animation-warning-has-current-color = Animacij ‘background-c
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Najava opuščena.
+css-declaration-skipped = Preskok na naslednjo najavo.
+css-unknown-property = Neznana lastnost '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
