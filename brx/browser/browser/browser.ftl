@@ -501,6 +501,11 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = नोंथांनि बुकमार्क ({ $shortcut }) खौ दिन्थि
+dynamic-shortcut-tooltip-downloads = दा सोलिबाय थानाय डाउनल'ड ({ $shortcut }) खौ दिन्थिफुं
+dynamic-shortcut-tooltip-new-window = गोदान उइन्ड' ({ $shortcut }) खौ खेव
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = गोदान टेब ({ $shortcut }) खौ खेव
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = ({ $shortcut }) जुम लेभेलखौ फिन फज
 
