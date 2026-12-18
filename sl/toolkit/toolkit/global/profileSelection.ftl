@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = Profila, ki je povezan z drugimi profili, ni mogoče izbrisati
 profile-has-selectable-profiles-message = Ta profil lahko izbrišete tako, da ga odprete in v meniju { -brand-short-name(sklon: "rodilnik") } v razdelku s profili izberete "Upravljanje profilov". Potem ko izbrišete morebitne dodatne profile, ki ste jih tam ustvarili, se lahko vrnete na about:profiles in izbrišete ta profil.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Ponovno zaženi { -brand-short-name }
+profile-selection-flush-failed-exit-button = Izhod
