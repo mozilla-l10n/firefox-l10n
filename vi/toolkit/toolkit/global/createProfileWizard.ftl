@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Sử dụng thư mục mặc định
     .accesskey = S
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Chọn thư mục hồ sơ
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Nhấn “Xong” để tạo hồ sơ mới này.
+       *[other] Nhấn “Hoàn thành” để tạo hồ sơ mới này.
+    }
+create-profile-name-empty = Không được phép để trống tên hồ sơ.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Kí tự "{ $character }" không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.
+create-profile-name-exists = Một hồ sơ có cùng tên này đã tồn tại. Vui lòng chọn một tên khác.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Thất bại khi tạo hồ sơ
+create-profile-creation-failed-message = Không thể tạo hồ sơ. Có thể là do thư mục đã chọn không cho phép ghi vào.
