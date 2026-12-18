@@ -1999,7 +1999,7 @@ notifications-option-always =
     .label = 總是
 # The website can send notifications only while the browser is running.
 notifications-option-when-open =
-    .label = 當 { -brand-short-name } 啟動時
+    .label = 當 { -brand-short-name } 開啟時
 notifications-option-never =
     .label = 永不
 # The website can send notifications. Used when notifications cannot be

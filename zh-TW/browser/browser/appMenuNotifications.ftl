@@ -39,7 +39,7 @@ appmenu-update-other-instance =
     .label = { -brand-shorter-name } 無法自動更新至最新版本。
     .secondarybuttonlabel = 現在不要
     .secondarybuttonaccesskey = N
-appmenu-update-other-instance-message = { -brand-shorter-name } 已經推出，但由於有另一份 { -brand-shorter-name } 仍在執行，無法安裝。請將其關閉來完成更新，或是點擊「仍然更新」（但那一份 { -brand-shorter-name } 在重新啟動前運作可能會不正常）。
+appmenu-update-other-instance-message = { -brand-shorter-name } 已推出更新，但由於有另一份 { -brand-shorter-name } 仍在執行，無法安裝。請將其關閉來完成更新，或是點擊「仍然更新」（但那一份 { -brand-shorter-name } 在重新啟動前運作可能會不正常）。
 appmenu-addon-post-install-message3 = 透過應用程式選單管理您的附加元件與佈景主題。
 # This string is used in the confirmation popup displayed after an extension
 # has been installed, when the data collection feature is enabled.

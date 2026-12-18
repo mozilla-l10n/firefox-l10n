@@ -40,13 +40,13 @@ boxmodel-dimensions = { $width }×{ $height }
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 # Example: Size: Width 100, height 200
-boxmodel-size-label = 大小: 寬度 { $width }，高度 { $height }
+boxmodel-size-label = 大小：寬度 { $width }，高度 { $height }
 # Variables:
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 #   $position (String): The value of the CSS position property, e.g. static.
 # Example: Dimensions: Width 100, height 200, position static
-boxmodel-info-label = 尺寸: 寬度 { $width }，高度 { $height }，位置 { $position }
+boxmodel-info-label = 尺寸：寬度 { $width }，高度 { $height }，位置 { $position }
 # Label of each value of the box model that can be clicked for editing.
 # Variables:
 #   $property (String): The CSS property, e.g. margin-left.

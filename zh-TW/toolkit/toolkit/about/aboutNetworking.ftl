@@ -151,7 +151,7 @@ about-networking-ssl-tokens-cert-issuer = 簽發者
 # Header of the column with the end of each certificate's validity period
 about-networking-ssl-tokens-cert-not-after = 不晚於
 # Header of the column with the number of times tokens use each certificate
-about-networking-ssl-tokens-cert-references = 參考資料
+about-networking-ssl-tokens-cert-references = 參照次數
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = 大小
 # $size (Number) - Cache space taken by the certificate, in bytes
@@ -176,7 +176,7 @@ about-networking-ssl-tokens-summary-certs-term = 憑證
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
 about-networking-ssl-tokens-summary-certs-stored = 已儲存 { $count } 份（{ $bytes } 位元組）
 # $references (Number) - Number of times tokens use a stored certificate
-about-networking-ssl-tokens-summary-certs-references = { $references } 筆參考資料
+about-networking-ssl-tokens-summary-certs-references = { $references } 次參照
 about-networking-ssl-tokens-summary-capacity-term = 快取
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes

@@ -64,7 +64,7 @@ appmenu-tab-hide-controlled =
     .buttonaccesskey = K
     .label = Access Your Hidden Tabs
     .secondarybuttonlabel = Disable Extension
-    .secondarybuttonaccesskey = D
+    .secondarybuttonaccesskey = x
 
 ## Descriptions of the doorhangers shown when an extension changes a setting.
 ## The <img data-l10n-name="addon-icon"/> element is the icon of the extension.

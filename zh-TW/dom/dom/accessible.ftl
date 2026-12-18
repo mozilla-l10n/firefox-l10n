@@ -10,7 +10,7 @@
 a11y-action-jump = 跳至
 a11y-action-press = 按下
 a11y-action-check = 勾選
-a11y-action-uncheck = 不勾選
+a11y-action-uncheck = 取消勾選
 a11y-action-select = 選擇
 a11y-action-open = 開啟
 a11y-action-close = 關閉
@@ -54,7 +54,7 @@ a11y-role-html-content = HTML 內容
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = 應用程式
 # The role description for a tab button.
-a11y-role-tab = Tab 鍵
+a11y-role-tab = 分頁
 # The role description for a term in a definition list (HTML dt element).
 a11y-role-term = 詞彙
 # The role description for a definition in a definition list (HTML dd element).
@@ -125,8 +125,8 @@ a11y-android-role-textcontainer = 文字容器
 a11y-android-role-togglebutton = 開關按鈕
 a11y-android-role-treetable = 樹狀表格
 a11y-android-role-caption = 表格標題
-a11y-android-role-comboboxlist = 複選下拉清單
-a11y-android-role-comboboxoption = 複選下拉清單項目
+a11y-android-role-comboboxlist = 下拉清單
+a11y-android-role-comboboxoption = 下拉清單項目
 a11y-android-role-imagemap = 影像地圖
 a11y-android-role-listboxoption = 下拉選單項目
 a11y-android-role-listbox = 下拉選單

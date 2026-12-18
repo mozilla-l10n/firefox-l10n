@@ -68,10 +68,10 @@ about-processes-column-memory-resident = 記憶體
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab2 = CPU
-    .title = 佔所有核心 CPU 負荷的百分比。一起開啟的分頁將會依照估計比例顯示。
+    .title = 佔所有核心 CPU 負荷的百分比。同時執行的分頁將會依照估計比例顯示。
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = RAM
-    .title = 一起開啟的分頁將會依照其記憶體估計比例顯示。
+    .title = 同時執行的分頁將會依照其記憶體估計比例顯示。
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = 佔 CPU 所有核心總容量的百分比
