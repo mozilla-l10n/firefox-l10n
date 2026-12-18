@@ -1377,6 +1377,7 @@ dynamic-shortcut-tooltip-bookmarks-menu = Techaukaha jehechauka ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Embohekopyahu kuatiarogue ag̃agua ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Anive emyanyhẽ ko kuatiarogue ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Ñemboguejy oikóva jehecha ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Ovetã jehechauka mba’erechaha tuichavévape ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Peteĩ ovetã pyahu jepe’a ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Tendayke pyahúpe jeike ({ $shortcut })
