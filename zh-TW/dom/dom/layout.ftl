@@ -63,11 +63,15 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 可能的錨�
 
 css-declaration-dropped = 中斷宣告。
 css-declaration-skipped = 略過，從下個宣告開始繼續處理。
+css-declaration-expected = 預期要有宣告，但找到「{ $snippet }」。
 css-unknown-property = 發現未知屬性「{ $snippet }」。
 css-value-parsing-error = 分析「{ $snippet }」的值時發生錯誤。
+css-important-declaration-error = 無法在此環境中將屬性宣告為 !important。
 css-unknown-at-rule = 分析 at-rule「{ $snippet }」時找到無法辨識的規則或是錯誤。
 css-namespace-unexpected-token = 在 @namespace 中找到未預期的 token:「{ $snippet }」。
 css-keyframes-bad-name = @keyframes 規則名稱預期應為識別符。
+css-import-rule-disallowed = @import 規則在建構的樣式表中尚未生效。
+css-unknown-font-face-descriptor = 不明描述「{ $snippet }」，位於 @font-face 。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -90,12 +94,31 @@ css-property-inherits-invalid = @property 的 inherits 描述子「{ $snippet }�
 
 css-ruleset-ignored-bad-selector = 由於有錯誤的選擇器所以略過規則組。
 css-selector-expected = 應該要有選擇器。
+css-selector-dangling-combinator = 多餘的組合子（combinator）。
+css-class-selector-not-identifier = 類別選擇器應該要有識別符卻出現了「{ $snippet }」。
+css-type-selector-not-type = 預期應要有元素名稱或「*」，卻出現「{ $snippet }」。
+css-unknown-namespace-prefix = 未知的 namespace 前置詞「{ $snippet }」。
+css-attribute-name-expected = 預期應有屬性名稱識別符，卻出現「{ $snippet }」。
+css-attribute-name-or-namespace-expected = 應該要有 attribute 名稱或 namespace 卻出現了「{ $snippet }」。
+css-attribute-selector-no-bar = 預期應有「|」卻出現「{ $snippet }」。
+css-attribute-selector-unexpected-token = 屬性選擇器中有未預期的 token:「{ $snippet }」。
+css-attribute-selector-bad-value = 屬性選擇器的值應為識別符或字串，卻出現了「{ $snippet }」。
+css-pseudo-selector-bad-name = Pseudo-class 或 pseudo-element 應該要有識別符卻出現了「{ $snippet }」。
+css-pseudo-selector-end-or-user-action = 在 pseudo-element 後預期應為選擇器的結尾或 user action pseudo-class，卻出現「{ $snippet }」。
+css-pseudo-selector-unknown = 未知的 pseudo-class 或 pseudo-element「{ $snippet }」
+css-pseudo-class-argument-not-identifier = Pseudo-class 的參數應為識別符或字串，卻出現了「{ $snippet }」。
+css-never-matching-host-selector = 「{ $snippet }」當中的 :host 選擇器會有作用，不會符合任何項目。也許您要用的是 :host()？
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = 媒體清單中有未預期的運算子。
 css-media-query-unexpected-token = 媒體清單中有未預期的 token「{ $snippet }」。
+css-media-query-expected-feature-name = 預期應有媒體功能名稱，卻出現「{ $snippet }」。
+css-media-query-min-max-without-value = 以 max- 或 min- 開頭的媒體功能必須要有值。
+css-media-query-invalid-feature-value = 找到無效的媒體功能值。
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = 「dashed」樣式的邊框半徑太大（限制為 100000px），以 solid 描繪。
+css-border-radius-too-large-dotted = 「dotted」樣式的邊框半徑太大（限制為 100000px），以 solid 描繪。
