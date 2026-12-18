@@ -10,9 +10,16 @@
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
 layout-image-map-rect-bounds-error = Atribút "coords" príkazu <area shape="rect"> nie je vo formáte "left,top,right,bottom".
+layout-image-map-circle-wrong-number-of-coords = Atribút “coords” príkazu <area shape="circle"> nie je v požadovanom formáte “center-x,center-y,radius”.
+layout-image-map-circle-negative-radius = Atribút “coords” príkazu <area shape="circle"> má záporný polomer.
+layout-image-map-poly-wrong-number-of-coords = Atribút "coords" príkazu <area shape="poly"> nie je v požadovanom formáte "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Atribútu “coords” s príkazom <area shape="poly"> chýba posledná súradnica “y”. Správny formát je “x1,y1,x2,y2 …”.
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Zdá sa, že táto stránka používa efekt pozicioningu na základe udalosti scroll. Toto nemusí korektne fungovať v spojení s asynchrónnym panningom. Ďalšie informácie nájdete na stránke { $url }, kde sa môžete pripojiť aj do diskusie k nástrojom a funkciám!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -45,6 +52,8 @@ layout-compositor-animation-warning-transform-frame-inactive = Animáciu nie je 
 layout-compositor-animation-warning-transform-blocked-by-important-rules = Animáciu vlastnosti 'transform' nie je možné v kompozitore spustiť, pretože vlastnosti súvisiace s transformáciou sú prepísané pravidlom !important
 layout-compositor-animation-warning-opacity-frame-inactive = Animáciu nie je možné v kompozitore spustiť, pretože rámec nebol označený ako aktívny pre animáciu vlastnosti ‘opacity’
 layout-compositor-animation-warning-has-rendering-observer = Animáciu nie je možné v kompozitore spustiť, pretože prvok má nastavený observer prekreslovania (-moz-element alebo SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Animáciu vlastnosti ‘background-color’ nie je možné spustiť v kompozitore s kľúčovým rámcom ‘current-color’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animácie potenciálnej kotvy ani jej predkov nemožno spustiť v kompozitore
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
