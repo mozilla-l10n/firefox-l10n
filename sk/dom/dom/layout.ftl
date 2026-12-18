@@ -61,18 +61,53 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animácie pote
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarácia vynechaná.
+css-declaration-skipped = Preskočené na ďalšiu deklaráciu.
+css-unknown-property = Neznáma vlastnosť '{ $snippet }'.
+css-value-parsing-error = Chyba pri spracovaní hodnoty pre '{ $snippet }'.
+css-unknown-at-rule = Neznáme @-pravidlo alebo chyba pri analýze @-pravidla '{ $snippet }'.
+css-namespace-unexpected-token = Neočakávaný token v @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Očakávaný identifikátor pre pravidlo @keyframes.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Chýbajúci popisovač 'syntax' pre @property.
+css-property-syntax-empty = Popisovač 'syntax' pre @property je prázdny.
+css-property-syntax-expected-pipe = Popisovač 'syntax' pre @property ‘{ $snippet }’ obsahuje komponenty bez prepojky medzi nimi.
+css-property-syntax-invalid-name-start = Popisovač 'syntax' pre @property ‘{ $snippet }’ obsahuje názov komponentu, ktorý začína neplatným znakom.
+css-property-syntax-invalid-name = Popisovač 'syntax' pre @property ‘{ $snippet }’ obsahuje názov komponentu s neplatným znakom.
+css-property-syntax-unclosed-data-type-name = Popisovač 'syntax' pre @property ‘{ $snippet }’ obsahuje neuzavretý názov dátového typu.
+css-property-syntax-unexpected-eof = Popisovač 'syntax' pre @property ‘{ $snippet }’ je neúplný.
+css-property-syntax-unknown-data-type-name = Popisovač 'syntax' pre @property ‘{ $snippet }’ obsahuje neznámy názov dátového typu.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Chýbajúci popisovač 'inherits' pre @property.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Popisovač 'inherits' pre @property ‘{ $snippet }’ nezodpovedá zadanej syntaxi.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Pravidlá ignorované kvôli nesprávnemu selektoru.
+css-selector-expected = Očakávaný selektor.
+css-selector-dangling-combinator = Nesprávne umiestnený spojovník.
+css-class-selector-not-identifier = Očakávaný identifikátor selektoru triedy, ale bolo nájdené '{ $snippet }'.
+css-type-selector-not-type = Očakávaný názov prvku alebo '*', ale bolo nájdené '{ $snippet }'.
+css-unknown-namespace-prefix = Neznáma predpona priestoru názvov '{ $snippet }'.
+css-attribute-name-expected = Očakávaný identifikátor názvu atribútu, ale bolo nájdené '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Očakávaný názov atribútu alebo priestoru názvov, ale bolo nájdené '{ $snippet }'.
+css-attribute-selector-no-bar = Očakávaný znak '|', ale bolo nájdené '{ $snippet }'.
+css-attribute-selector-unexpected-token = Neočakávaný token v selektore atribútu: '{ $snippet }'.
+css-attribute-selector-bad-value = Očakávaný identifikátor alebo reťazec pre hodnotu v atribúte selektor, ale bolo nájdené '{ $snippet }'.
+css-pseudo-selector-bad-name = Očakávaný identifikátor pre pseudotriedu/pseudoprvok, ale bolo nájdené '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Za pseudoprvkom sa očakáva ukončenie selektora alebo pseudotrieda s akciou používateľa, ale bolo nájdené '{ $snippet }.
+css-pseudo-selector-unknown = Neznáma pseudotrieda alebo pseudoprvok '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Neočakávaný operátor v zozname médií.
+css-media-query-unexpected-token = Neočakávaný token ‘{ $snippet }’ v zozname médií.
 
 ## CSS rendering warnings, reported in the web console.
 
