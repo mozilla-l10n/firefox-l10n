@@ -25,6 +25,11 @@ autocomplete-import-learn-more = Află mai multe
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Această conexiune nu este sigură. Datele de autentificare introduse aici ar putea fi compromise.
 
+## Login autocomplete
+
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Din acest site web
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
