@@ -31,7 +31,11 @@ layout-image-map-poly-odd-number-of-coords = I "coords" luphawu lwe <area shape=
 
 css-declaration-dropped = Simemetelo siyekelwe.
 css-declaration-skipped = Sigalajiselwe kulokulandzelako simemetelo.
+css-declaration-expected = Kubhekeke simemetelo kodvwa kwatfolakala '{ $snippet }'.
 css-unknown-property = Into Lengatiwa ngu le '{ $snippet }'.
+css-value-parsing-error = Kube nengoti nakuhlahlelwa licabiso lemphahla lengu '{ $snippet }'.
+css-unknown-at-rule = Kuyaphikwa esimisweni- nome ingoti ekuhlahleleni esimesweni- '{ $snippet }'.
+css-namespace-unexpected-token = Lesingakalindzeleki sibongo ekhatsi ku @namespace: '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -40,6 +44,20 @@ css-unknown-property = Into Lengatiwa ngu le '{ $snippet }'.
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Itsalaliselwe imitsetfo lebekiwe ngenca yekukhetsa lokubi.
+css-selector-expected = Kubhekeke umphawuli.
+css-selector-dangling-combinator = Sibumbanisi lesilengako.
+css-class-selector-not-identifier = Kubhekeke matisi walophawula liklilasi kodvwa kwatfolakala '{ $snippet }'.
+css-type-selector-not-type = Kubhekeke incenye yelibito nome '*' kodvwa kwatfolakala '{ $snippet }'.
+css-unknown-namespace-prefix = Libitosikhala Lelingatiwa neprefiksi '{ $snippet }'.
+css-attribute-name-expected = Kubhekeke matisi wekwetsa libito kodvwa kwatfolakala '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Kubhekeke kwetsiwe libito nome libitosikhala kodvwa kwatfolakala '{ $snippet }'.
+css-attribute-selector-no-bar = Kubhekeke '|' kodvwa kwatfolakala '{ $snippet }'.
+css-attribute-selector-unexpected-token = Kubhekeke sibongwana nje sekwetsa siphawuli: '{ $snippet }'.
+css-attribute-selector-bad-value = Kubhekeke matisi nome intsambo yelicabiso ekwetseni siphawuli kodvwa kwatfolakala '{ $snippet }'.
+css-pseudo-selector-bad-name = Kubhekeke matisi weliklilasimbumbulu nome lilungambumbulukodvwa kwatfolakala '{ $snippet }'.
+css-pseudo-selector-unknown = Liklilasimbumbulu lelingatiwa nome lilungambumbulu '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Kubhekeke matisi wepharamitha yelulwimi lweliklilasimbumbulu kodvwa kwatfolakala '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
