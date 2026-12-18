@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Usar un contrasinal xerado de forma segura
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } gardará este contrasinal para este sitio web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Deste sitio web
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Xestionar contrasinais
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
