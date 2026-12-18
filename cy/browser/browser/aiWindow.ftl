@@ -439,7 +439,7 @@ ai-smart-form-fill-close-review-button =
 ai-smart-form-fill-autocomplete-source-count =
     { $count ->
         [one] { $count } ffynhonnell
-        [zero] { $count } ffynhonnell
+        [zero] { $count } ffynonellau
         [two] { $count } ffynhonnell
         [few] { $count } ffynhonnell
         [many] { $count } ffynhonnell
@@ -532,7 +532,7 @@ smartwindow-tasks-panel-empty-title = Treuliwch lai o amser yn gwirio
 smartwindow-tasks-panel-empty-description = Disgrifiwch newid i wylio amdano ar dudalennau o'ch dewis. Bydd { -smart-window-brand-name } yn eich hysbysu pan fydd yn dod o hyd iddo.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
-    .label = Gwyliwch y dudalen hon
+    .label = Gwylio'r dudalen hon
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = Cyfatebiad
 smartwindow-tasks-panel-result-no-match = Dim cyfatebiad
@@ -627,7 +627,7 @@ smartwindow-tasks-form-name =
 # in your locale.
 smartwindow-tasks-form-condition =
     .description = Disgrifiwch yn fanwl y newid rydych chi am wylio amdano.
-    .label = Rhowch wybod i mi pryd
+    .label = Rhoi gwybod i mi pryd
     .placeholder =
         Enghreifftiau: Clustffonau JBL Tune 670NC newydd o dan $50 (heb eu hadnewyddu). 
         Mae rysáit Lasagna yn ymddangos ar gartref blog.
@@ -776,10 +776,10 @@ smartwindow-tasks-history-could-not-check = Methu gwirio
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = Doedd dim modd i { -smart-window-brand-name } gysylltu â'r dudalen hon, felly chafodd ddim byd ei gymharu. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
-smartwindow-tasks-history-error-timeout = Cymerodd y dudalen ormod o amser i ymateb. Bydd y dasg hon yn ceisio eto ar yr amser amselenwyd nesaf.
+smartwindow-tasks-history-error-timeout = Cymerodd y dudalen ormod o amser i ymateb. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 smartwindow-tasks-history-error-budget = Mae { -smart-window-brand-name } wedi cyrraedd ei derfyn gwirio wythnosol. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 smartwindow-tasks-history-error-rate-limit = Mae { -smart-window-brand-name } wedi cyrraedd ei derfyn ceisiadau am y tro. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
-smartwindow-tasks-history-error-too-large = Roedd gormod o gynnwys tudalen i gymharu mewn un siec. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
+smartwindow-tasks-history-error-too-large = Roedd gormod o gynnwys tudalen i gymharu mewn un gwiriad. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 smartwindow-tasks-history-error-capacity = Mae { -smart-window-brand-name } yn llawn. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 smartwindow-tasks-history-error-upstream-rate-limit = Mae { -smart-window-brand-name } yn trin gormod o geisiadau dros dro. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 smartwindow-tasks-history-error-connection-blocked = Mae { -smart-window-brand-name } wedi rhwystro ceisiadau rhag eich cysylltiad dros dro. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
@@ -788,12 +788,12 @@ smartwindow-tasks-history-error-request = Doedd dim modd i { -smart-window-brand
 smartwindow-tasks-history-error-service-budget = Mae { -smart-window-brand-name } wedi cyrraedd ei derfyn defnydd. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 # The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
-smartwindow-tasks-history-error-auth = Mae { -smart-window-brand-name } angen i chi fewngofnodi i'ch { -mozilla-account-brand-name(capitalization: "sentence") }, felly doedd dim i'w gymharu. Ar ôl i chi fewngofnodi, dylai'r gwiriad nesaf weithio.
+smartwindow-tasks-history-error-auth = Mae { -smart-window-brand-name } angen i chi fewngofnodi i'ch { -mozilla-account-brand-name(capitalization: "sentence") }, felly cafodd dim ei gymharu. Ar ôl i chi fewngofnodi, dylai'r gwiriad nesaf weithio.
 smartwindow-tasks-history-error-content-extraction = Doedd dim modd darllen y dudalen hon - efallai ei bod wedi'i symud neu ei dileu. Gwiriwch y cyfeiriad sydd wedi'i gadw ar y dasg hon.
 smartwindow-tasks-history-error-canceled = Rydych wedi stopio'r gwiriad hwn cyn iddo orffen, felly cafodd dim ei gymharu.
 smartwindow-tasks-history-error-interrupted = Caeodd { -brand-short-name } tra roedd y gwiriad hwn yn rhedeg, felly cafodd dim ei gymharu. Bydd y dasg hon yn ceisio eto ar yr amser arferol nesaf.
-smartwindow-tasks-history-error-model = Doedd dim modd i { -smart-window-brand-name } gyrraedd y gwasanaeth sy'n darllen tudalennau. Does dim cyfatebiad. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
-smartwindow-tasks-history-error-prompt-load = Doedd dim modd i { -smart-window-brand-name } lwytho'r cyfarwyddiadau ar gyfer y gwiriad hwn, felly ni chafodd unrhyw beth ei gymharu. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
+smartwindow-tasks-history-error-model = Doedd dim modd i { -smart-window-brand-name } gyrraedd y gwasanaeth sy'n darllen tudalennau. Does dim cymharu. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
+smartwindow-tasks-history-error-prompt-load = Doedd dim modd i { -smart-window-brand-name } lwytho'r cyfarwyddiadau ar gyfer y gwiriad hwn, felly cafodd dim ei gymharu. Bydd y dasg hon yn ceisio eto ar yr amser amserlenwyd nesaf.
 smartwindow-tasks-history-error-unknown = Aeth rhywbeth o'i le ar ein hochr ni, dyw'r gwiriad heb redeg. Heb gymharu dim.
 
 ## Smartbar command palette

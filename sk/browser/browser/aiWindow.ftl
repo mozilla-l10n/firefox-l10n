@@ -224,7 +224,7 @@ aiwindow-fullpage-more =
 
 ## Sign out dialog
 
-fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorením { -smart-window-brand-name(case: "gen", plural-form: "true") } sa prepnú na klasické okná.
+fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorené { -smart-window-brand-name(plural-form: "true") } sa prepnú na klasické okná.
 
 ## Smart Window Toggle Button (in-page)
 

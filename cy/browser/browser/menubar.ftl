@@ -95,6 +95,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Cau Ffenestr
     .accesskey = F
+menu-file-close-all-windows =
+    .label = Cau Pob Ffenestr
 menu-file-save-page =
     .label = Cadw Tudalen Fel…
     .accesskey = C
@@ -147,6 +149,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Canfod
+menu-edit-find-next =
+    .label = Canfod Nesaf
+menu-edit-find-previous =
+    .label = Canfod Blaenorol
 menu-edit-use-selection-for-find =
     .label = Defnyddiwch Dewis ar gyfer Canfod
 
