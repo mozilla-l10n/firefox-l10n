@@ -22,3 +22,7 @@ profile-missing-message = Impossibile caricare il profilo { -brand-product-name 
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = Dati precedenti di { -brand-product-name }
