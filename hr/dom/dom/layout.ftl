@@ -9,9 +9,20 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = "Coords" atribut <area shape="rect"> oznake nije u formatu "lijevo,gore,desno,dolje".
+layout-image-map-circle-wrong-number-of-coords = "Coords" atribut<area shape="circle"> oznaka nije u "središte-x,središte-y,radijus" formatu.
+layout-image-map-circle-negative-radius = "Coords" atribut <area shape="circle"> oznaka ima negativan radijus.
+layout-image-map-poly-wrong-number-of-coords = "Coords" atribut <area shape="poly"> oznaka nije u "x1,y1,x2,y2 …" formatu.
+layout-image-map-poly-odd-number-of-coords = „Coords” atribut <area shape="poly"> oznake nedostaje zadnja „y” koordinata (ispravan format je „x1,y1,x2,y2 …”).
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Prilikom prikazivanja <html> elementa, korištene vrijednosti CSS svojstava „writing-mode”, „direction” i „text-orientation” (modus pisanja, smjer i orijentacija teksta) na <html> elementu uzimaju se iz izračunatih vrijednosti <body> elementa, a ne iz vlastitih vrijednosti <html> elementa. Razmisli o postavljanju ovih svojstava na CSS pseudo-klasu :root. Za više informacija pogledaj „The Principal Writing Mode” na { $url }
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
