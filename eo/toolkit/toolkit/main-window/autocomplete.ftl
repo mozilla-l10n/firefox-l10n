@@ -25,6 +25,13 @@ autocomplete-import-learn-more = Pli da informo
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Tiu ĉi konekto ne estas sekura. La akreditiloj uzitaj ĉi tie povus esti minacataj.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Uzi sekuran, aŭtomate kreitan, pasvorton
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = El tiu ĉi retejo
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
