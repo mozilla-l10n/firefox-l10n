@@ -29,7 +29,7 @@ theme-picker-default =
     .label = Privzeto
 # Name for a warm yellow-gold theme. Refers to the color of sunlight.
 theme-picker-sun =
-    .label = Ned
+    .label = Sonce
 # Name for a warm orange theme. Refers to a small burst of fire.
 theme-picker-spark =
     .label = Iskra
@@ -74,7 +74,7 @@ theme-picker-default-aria-label =
     .aria-label = Privzeto
 # Name for a warm yellow-gold theme. Refers to the color of sunlight.
 theme-picker-sun-aria-label =
-    .aria-label = Ned
+    .aria-label = Sonce
 # Name for a warm orange theme. Refers to a small burst of fire.
 theme-picker-spark-aria-label =
     .aria-label = Iskra
