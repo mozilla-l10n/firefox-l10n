@@ -107,15 +107,7 @@ should-restart-ok = Reinitiar { -brand-short-name } ora
 cancel-no-restart-button = Cancellar
 restart-later = Reinitiar depois
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -166,6 +158,10 @@ extension-controlling-proxy-config-noicon = Le <strong>{ $name }</strong> contro
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> controla le configuration de tu DNS sur HTTPS.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = Le <strong>{ $name }</strong> controla iste parametros.
 
 ## Preferences UI Search Results
 
@@ -797,6 +793,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigation
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Accessibilitate
 preferences-default-zoom-select =
@@ -911,6 +910,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Extension ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Pagina initial personalisate
 home-custom-homepage-subpage =
     .heading = Pagina initial personalisate
@@ -926,6 +928,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sitos que tu salva o visita
 home-prefs-shortcuts-by-option-sponsored =
     .label = Accessos directe sponsorisate
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Historias recommendate
 home-prefs-recommended-by-description-generic = Contento exceptional curate per le familia de { -brand-product-name }
@@ -1201,6 +1206,11 @@ sync-signedin-login-failure = Per favor aperi session pro reconnecter { $email }
 sync-signedin-login-failure2 =
     .description = Re-accede pro reconnecter te e initia synchronisar tu datos.
     .label = Tu es disconnectite de { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1470,6 +1480,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Saper plus
 forms-windows-sso-desc = Gerer contos in le parametros de tu apparato
 windows-passkey-settings-label = Gerer claves-contrasigno in le parametros de systema
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Obtene auxilio protegente tu informationes online in { -brand-short-name }.
     .label = Configurationes del pannello del confidentialitate
@@ -1830,6 +1843,9 @@ content-blocking-fingerprinters = Dactylogrammatores
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Dactylogrammatores note e suspecte
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Le protection total contra le cookies contine le cookies del sito ubi tu es, assi le traciatores non pote sequer te inter le sitos.
 content-blocking-etp-standard-tcp-rollout-learn-more = Pro saper plus
