@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Standart jilddan foydalanish
     .accesskey = f
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profil jildini tanlang
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Ushbu yangi profilni yaratish uchun "Tayyor"ni bosing.
+       *[other] Ushbu yangi profilni yaratish uchun "Tugatish"ni bosing.
+    }
+create-profile-name-empty = Boʻsh profil nomiga ruxsat berilmaydi.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" belgisidan profil nomlarida foydalanishga ruxsat bermaydi. Boshqa nom tanlang.
+create-profile-name-exists = Ushbu nomdagi profil mavjud. Boshqa nom tanlang.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profilni yaratib boʻlmaydi
+create-profile-creation-failed-message = Profilni yaratib boʻlmaydi. Balki, tanlangan fayl yozib boʻlmaydigan fayldir.

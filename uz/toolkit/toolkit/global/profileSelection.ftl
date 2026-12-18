@@ -27,3 +27,41 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Ishga tushish vaqtida so‘ramasdan tanlangan profildan foydalanish
     .accesskey = s
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profil: '{ $name }' - Yoʻl: '{ $path }'
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Profilni tanlash
+profile-selection-no-profile-selected-message = { -brand-short-name }ni ishga tushirish uchun profil yoki  yangi profil yaratishni tanlang.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Profil nomini o'zgartirish
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = "{ $name }" profil nomini qoʻyidagiga oʻzgartirish:
+profile-selection-invalid-name-title = Notoʻgʻri profil nomi
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = "{ $name }" profil nomiga ruxsat berilmadi.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Profilni oʻchirish
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Profilni oʻchirish mavjud profillar roʻyxatidan profilni oʻchiradi va uni iziga qaytarib boʻlmaydi.
+    Shuningdek, siz profil ma`lumot fayllari, moslamalari, sertifikatlari va foydalanish bilan bogʻliq ma`lumotlarni oʻchirishni tanlashingiz mumkin. Ushbu tanlov "{ $path }" jildini oʻchiradi va orqaga qaytarib boʻlmaydi.
+    Profil ma`lumot fayllarini oʻchirishni xohlaysizmi?
+profile-selection-delete-files-button = Fayllarni oʻchirish
+profile-selection-dont-delete-files-button = Fayllar oʻchirilmasin
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
