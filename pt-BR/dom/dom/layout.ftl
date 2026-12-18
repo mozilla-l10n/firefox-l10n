@@ -60,18 +60,56 @@ layout-compositor-animation-warning-has-current-color = Animações de ‘backgr
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Declaração descartada.
+css-declaration-skipped = Passou para a próxima declaração.
+css-declaration-expected = Esperada declaração, mas encontrou ‘{ $snippet }’.
+css-unknown-property = Propriedade desconhecida ‘{ $snippet }’.
+css-value-parsing-error = Erro ao analisar o valor de ‘{ $snippet }’.
+css-important-declaration-error = Propriedade não pode ser declarada como !important neste contexto.
+css-unknown-at-rule = Regra 'at' (at-rule) não reconhecida ou erro ao analisar regra 'at' ‘{ $snippet }’.
+css-namespace-unexpected-token = Token não esperado dentro de @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = Esperado identificador de nome da regra @keyframes.
+css-import-rule-disallowed = As regras @import ainda não são válidas nas folhas de estilo construídas.
+css-unknown-font-face-descriptor = Descritor ‘{ $snippet }’ desconhecido na regra @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Falta o descritor inherits de @property.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = O descritor inherits ‘{ $snippet }’ de @property não corresponde à sintaxe especificada.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Conjunto de regras ignorado devido a seletor incorreto.
+css-selector-expected = Esperado um seletor.
+css-selector-dangling-combinator = Combinador pendente.
+css-class-selector-not-identifier = Esperado identificador de seletor de classe, mas encontrou ‘{ $snippet }’.
+css-type-selector-not-type = Esperado nome de elemento ou ‘*’, mas encontrou ‘{ $snippet }’.
+css-unknown-namespace-prefix = Prefixo de namespace desconhecido ‘{ $snippet }’.
+css-attribute-name-expected = Esperado identificador de nome de atributo, mas encontrou ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Esperado nome de atributo ou namespace, mas encontrou ‘{ $snippet }’.
+css-attribute-selector-no-bar = Esperado ‘|’, mas encontrou ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Token não esperado em seletor de atributo:  ‘{ $snippet }’.
+css-attribute-selector-bad-value = Esperado identificador ou string de valor em seletor de atributo, mas encontrou ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Esperado identificador de pseudo-classe ou pseudo-elemento, mas encontrou ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Esperado término de seletor ou uma pseudo-classe de ações do usuário após pseudo-elemento, mas encontrou ‘{ $snippet }’.
+css-pseudo-selector-unknown = Pseudo-classe ou pseudo-elemento ‘{ $snippet }’ desconhecido.
+css-pseudo-class-argument-not-identifier = Esperado identificador de parâmetro de pseudo-classe, mas encontrou ‘{ $snippet }’.
+css-never-matching-host-selector = O seletor :host em ‘{ $snippet }’ não é desprovido de recursos e nunca corresponderá. Você pretendia usar :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operador não esperado na lista de mídia.
+css-media-query-unexpected-token = Token não esperado ‘{ $snippet }’ na lista de mídia.
+css-media-query-expected-feature-name = Esperado nome de recurso de mídia, mas encontrou ‘{ $snippet }’.
+css-media-query-min-max-without-value = Recursos de mídia com min- ou max- devem ter um valor.
+css-media-query-invalid-feature-value = Encontrado valor inválido de recurso de mídia.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Raio de borda grande demais no estilo ‘dashed’ (o limite é 100000px). Renderizando como sólido.
+css-border-radius-too-large-dotted = Raio de borda grande demais no estilo ‘dotted’ (o limite é 100000px). Renderizando como sólido.
