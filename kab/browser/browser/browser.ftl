@@ -1113,6 +1113,7 @@ dynamic-shortcut-tooltip-new-tab-container =
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Wennez aswir n usemɣeṛ/asemẓi ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Wennez aswir n usemɣeṛ/asemẓi ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Semɣer ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Semẓi ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Rmed/Sens askar n tɣuri ({ $shortcut })
 
