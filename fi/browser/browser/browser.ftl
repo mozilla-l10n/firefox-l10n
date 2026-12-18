@@ -1316,6 +1316,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Päivitä avoin sivu ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Lopeta sivun lataaminen ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Näytä käynnissä olevien latausten tilanne ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Näytä ikkuna koko näytöllä ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Avaa uusi ikkuna ({ $shortcut })
@@ -1324,6 +1326,8 @@ dynamic-shortcut-tooltip-new-tab = Avaa uusi välilehti ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Avaa uusi välilehti ({ $shortcut })
     Avaa uusi eristetty välilehti painamalla ja pitämällä pohjassa
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Palauta oletuslähennystaso ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Palauta oletuslähennystaso ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Lähennä ({ $shortcut })
