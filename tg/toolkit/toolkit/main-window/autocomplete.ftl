@@ -27,6 +27,12 @@ autocomplete-insecure-login-warning = Ин пайвастшавӣ бехатар
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Истифодаи ниҳонвожаи эҷодкардашудаи боқувват
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ин ниҳонвожаро барои сомонаи ҷорӣ нигоҳ медорад.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Аз ин сомона
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Идоракунии ниҳонвожаҳо
 
