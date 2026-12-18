@@ -54,3 +54,28 @@ layout-compositor-animation-warning-opacity-frame-inactive = Impossibile eseguir
 layout-compositor-animation-warning-has-rendering-observer = Impossibile eseguire l’animazione sul programma di composizione (compositor) in quanto l’elemento ha dei rendering observer (-moz-element o SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Le animazioni di “background-color” con keyframe “current-color” non possono essere eseguite sul programma di composizione (compositor).
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Le animazioni di una potenziale ancora e dei relativi predecessori non possono essere eseguite sul programma di composizione (compositor)
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+css-declaration-dropped = Dichiarazione tralasciata.
+css-declaration-skipped = Saltato alla dichiarazione successiva.
+css-unknown-property = Proprietà sconosciuta “{ $snippet }”.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+
+## CSS rendering warnings, reported in the web console.
+
