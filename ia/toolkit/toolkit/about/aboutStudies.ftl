@@ -6,6 +6,11 @@ about-studies-page-title = Studios
 about-studies-status-enabled = Que es isto? { -brand-short-name } pote installar e conducer studios de tempore in tempore.
 about-studies-status-disabled = Isto es un lista de studios a que tu participava. Nulle nove studio essera executate.
 about-studies-learn-more = Saper plus
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Actualisar configuration
+       *[other] Actualisar preferentias
+    }
 about-studies-list-no-studies = Tu non ha participate a alcun studio.
 # Title above a list of active studies
 about-studies-list-active-title = Studios active
