@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Denna anslutning är inte säker. Inloggni
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Använd ett säkert genererat lösenord
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } kommer spara lösenordet för den här webbplatsen.
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Hantera lösenord
 
