@@ -63,15 +63,7 @@ should-restart-ok = Adloc'hañ { -brand-short-name } diouzhtu
 cancel-no-restart-button = Nullañ
 restart-later = Adloc'hañ diwezhatoc'h
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -109,6 +101,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> a reol an doare da gennaskañ ouzh ar genrouedad implijet gant { -brand-short-name }.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> reoliañ an arventenn-mañ.
 
 ## Preferences UI Search Results
 
@@ -374,6 +370,18 @@ update-in-progress-ok-button = &Argas
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kenderc'hel
 
+## About Firefox
+
+
+## Firefox updates
+
+
+## Firefox support
+
+
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Gouzout hiroc'h
@@ -422,8 +430,14 @@ browsing-cfr-features =
     .accesskey = E
 browsing-group =
     .label = Furchal
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Haezadusted
+
+## General Section - Proxy
+
 
 ## Home Section
 
@@ -475,6 +489,9 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Askouezh ({ $extension })
 
+## Custom Homepage subpage
+
+
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-search-header =
@@ -484,6 +501,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Lec’hiennoù a enrollit pe a weladennit
 home-prefs-shortcuts-by-option-sponsored =
     .label = Berradennoù paeroniet
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Pennadoù erbedet
 
@@ -624,6 +644,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } n'eo ket gwiriet.
 sync-signedin-login-failure = En em zilesait evit adkennaskañ { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -797,6 +822,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Gouzout hiroc’h
 forms-windows-sso-desc = Merañ ar c'hontoù e arventennoù ho trevnad
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -963,6 +991,9 @@ content-blocking-unvisited-cookies = Toupinoù al lec'hiennoù n'int ket bet gwe
 content-blocking-all-windows-tracking-content = Endalc'had heuliañ en holl brenestroù
 content-blocking-cryptominers = Kriptogleuzerien
 content-blocking-fingerprinters = Dinoerien roudoù niverel
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Ar gwarez toupinoù klok a endalc'h toupinoù al lec'hienn m'emaoc'h warni, evel-se n’hall ket an heulierien ober ganto evit heuliañ ac'hanoc'h etre al lec'hiennoù.
 content-blocking-etp-standard-tcp-rollout-learn-more = Gouzout hiroc’h
@@ -1013,6 +1044,19 @@ permissions-microphone2 =
     .label = Klevell
 permissions-notification2 =
     .label = Rebuzadurioù
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -1088,10 +1132,20 @@ preferences-doh-manage-exceptions =
     .label = Merañ an nemedennoù…
     .accesskey = x
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Burev
 downloads-folder-name = Pellgargadurioù
+
+## Appearance page
+
 
 ## AI controls page
 
@@ -1099,6 +1153,15 @@ preferences-ai-controls-sidebar-chatbot-control =
     .label = Chatbot er varrenn-gostez
 preferences-ai-controls-block-confirmation-cancel =
     .label = Nullañ
+
+## Privacy and security status card
+
+
+## Enhanced Tracking Protection (ETP) status section
+
+
+## Warnings section
+
 
 ## Referrals Section
 
