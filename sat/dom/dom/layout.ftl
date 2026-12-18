@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = <html> ᱱᱟᱹᱢᱩᱱᱟ ᱨᱮᱱᱰᱚᱠᱤᱝ ᱡᱷᱚᱜ, <html> ᱱᱟᱹᱢᱩᱱᱟ ᱨᱮ CSS ᱯᱨᱚᱯᱚᱨᱴᱤ “writing-mode”, “direction”, ᱟᱨ “text-orientation” ᱵᱮᱵᱷᱟᱨ ᱮᱞ ᱫᱚ <body> ᱱᱟᱹᱢᱩᱱᱟ ᱨᱮᱭᱟᱜ ᱠᱚᱢᱯᱭᱩᱴᱮᱰ ᱮᱞ ᱠᱷᱚᱱ ᱤᱫᱤ ᱠᱟᱱᱟ, <html> ᱱᱚᱢᱩᱱᱟ ᱱᱩᱡᱽ ᱮᱞ ᱠᱷᱚᱱ ᱫᱚ ᱵᱟᱝᱟ ᱾ ᱱᱚᱣᱟ ᱠᱚ ᱯᱨᱚᱯᱚᱨᱴᱤ :root CSS pseudo-class ᱨᱮ ᱥᱮᱴ ᱢᱮ ᱾ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱲᱟᱭ ᱞᱟᱹᱜᱤᱫ ᱛᱮ “The Principal Writing Mode” in { $url } ᱧᱮᱞ ᱢᱮ ᱾
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = ᱥᱠᱨᱚᱞ ᱮᱱᱠᱚᱠᱤᱝ ᱫᱚ ᱥᱠᱨᱚᱞ ᱠᱚᱱᱴᱮᱱᱚᱨ ᱨᱮ ᱵᱚᱸᱫ ᱠᱟᱱᱟ ᱪᱮᱫᱟᱜ ᱥᱮ ᱟᱹᱰᱤᱜᱟᱱ ᱮᱰᱡᱚᱥᱴᱢᱮᱱᱴ ({ $adjustments }) ᱥᱟᱶᱛᱮ ᱟᱹᱰᱤ ᱠᱚᱢ ᱢᱩᱴ ᱥᱟᱹᱝᱜᱤᱧ  ({ $average } px ᱜᱷᱩᱸᱴ, { $total } px ᱢᱩᱴ) ᱾
+layout-forced-layout-start = ᱥᱟᱦᱴᱟ ᱯᱩᱨᱟᱹ ᱞᱟᱫᱮ ᱢᱟᱲᱟᱝ ᱨᱮ ᱞᱮᱭᱟᱣᱴ ᱫᱚ ᱡᱩᱨ ᱡᱚᱵᱚᱨ ᱞᱟᱫᱮ ᱞᱮᱱᱟ ᱾ ᱡᱩᱫᱤ ᱱᱤᱛ ᱫᱷᱟᱹᱵᱤᱡᱛᱮ ᱥᱴᱟᱭᱤᱞᱥᱤᱴ ᱫᱚ ᱵᱟᱭ ᱞᱟᱫᱮᱠᱚᱜ ᱠᱷᱟᱱ ᱱᱚᱶᱟ ᱫᱚ ᱵᱤᱱᱥᱴᱟᱭᱤᱞ ᱡᱤᱱᱤᱥ ᱯᱷᱞᱟᱥ ᱠᱚᱨᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ ᱾
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
