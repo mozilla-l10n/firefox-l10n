@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = La redarea elementului <html>, valorile folosite din proprietățile CSS „writing-mode”, „direction” și „text-orientation” pe elementul <html> sun preluate din valorile calculate ale elementului <body>, nu din valorile proprii ale elementului <html>. Ia în calcul setarea acestor proprietăți pe pseudoclasa :root CSS. Pentru mai multe informații, vezi „Mod de scriere principal” pe { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Ancorarea de derulare a fost dezactivată într-un container de derulare din cauză că sunt prea multe ajustări consecutive ({ $adjustments }) cu o distanță totală prea mică ({ $average } px în medie, { $total } px în total).
+layout-forced-layout-start = Dispunerea în pagină a fost forțată înainte ca pagina să se fi încărcat complet. Dacă încă nu sunt încărcate fișele de stiluri, este posibil să producă un flash de conținut nestilizat.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
