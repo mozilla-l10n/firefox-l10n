@@ -61,10 +61,26 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Les animations
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Déclaration abandonnée.
+css-declaration-skipped = Passage à la déclaration suivante.
+css-unknown-property = Propriété « { $snippet } » inconnue.
+css-value-parsing-error = Erreur d’analyse de la valeur pour « { $snippet } ».
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Le descripteur de syntaxe @property est manquant.
+css-property-syntax-empty = Le descripteur de syntaxe @property est vide.
+css-property-syntax-expected-pipe = Le descripteur de syntaxe @property « { $snippet } » contient plusieurs composants sans caractère « | » (pipe) entre eux.
+css-property-syntax-invalid-name-start = Le descripteur de syntaxe @property « { $snippet } » contient un nom de composant qui commence par un caractère invalide.
+css-property-syntax-invalid-name = Le descripteur de syntaxe @property « { $snippet } » contient un nom de composant avec un caractère invalide.
+css-property-syntax-unclosed-data-type-name = Le descripteur de syntaxe @property « { $snippet } » contient un nom de type de données non fermé.
+css-property-syntax-unexpected-eof = Le descripteur de syntaxe @property « { $snippet } » est incomplet.
+css-property-syntax-unknown-data-type-name = Le descripteur de syntaxe @property « { $snippet } » contient un nom de type de données inconnu.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Le descripteur @property inherits est manquant.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Le descripteur @property inherits « { $snippet } » ne correspond pas à la syntaxe spécifiée.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
