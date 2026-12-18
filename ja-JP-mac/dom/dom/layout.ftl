@@ -62,21 +62,60 @@ layout-compositor-animation-warning-has-current-color = この ‘current-color�
 
 css-declaration-dropped = このスタイル宣言は無視されました。
 css-declaration-skipped = これを無視して次のスタイル宣言を処理します。
+css-declaration-expected = スタイル宣言であるべきところが ‘{ $snippet }’ になっています。
 css-unknown-property = 不明なプロパティ ‘{ $snippet }’ が使用されています。
+css-value-parsing-error = ‘{ $snippet }’ の値をパース中にエラーが発生しました。
 css-important-declaration-error = このコンテキストではプロパティに !important を宣言できません。
+css-unknown-at-rule = @ 規則 ‘{ $snippet }’ を識別できないか、パースエラーが発生しました
+css-namespace-unexpected-token = @namespace 規則中に不正なトークン ‘{ $snippet }’ が含まれています。
+css-keyframes-bad-name = @keyframes 規則名の識別子がありません。
+css-import-rule-disallowed = 後で構築されたスタイルシート内の @import 規則はまだ検証されていません。
+css-unknown-font-face-descriptor = @font-face 規則中に不明な記述子 ‘{ $snippet }’ が使用されています。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property の syntax 記述子がありません。
+css-property-syntax-empty = @property の syntax 記述子が空です。
+css-property-syntax-expected-pipe = @property の syntax 記述子 ‘{ $snippet }’ に含まれているコンポーネントの間がパイプ文字で区切られていません。
+css-property-syntax-invalid-name-start = @property の syntax 記述子 ‘{ $snippet }’ に含まれているコンポーネント名が不正な文字で始まっています。
+css-property-syntax-invalid-name = @property の syntax 記述子 ‘{ $snippet }’ に含まれているコンポーネント名に不正な文字があります。
+css-property-syntax-unclosed-data-type-name = @property の syntax 記述子 ‘{ $snippet }’ に含まれているデータタイプ名が閉じていません。
+css-property-syntax-unexpected-eof = @property の syntax 記述子 ‘{ $snippet }’ が不完全です。
+css-property-syntax-unknown-data-type-name = @property の syntax 記述子 ‘{ $snippet }’ に未知のデータタイプ名が含まれています。
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property の inherits 記述子がありません。
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property の inherits 記述子 ‘{ $snippet }’ が指定された syntax と一致しません。
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = セレクターが不正であるため、規則セットは無視されました。
+css-selector-expected = 正しいセレクターではありません。
+css-selector-dangling-combinator = セレクター結合子が連続しています。
+css-class-selector-not-identifier = クラスセレクターの識別子であるべきところが ‘{ $snippet }’ になっています。
+css-type-selector-not-type = 要素名または ‘*’ であるべきところが ‘{ $snippet }’ になっています。
+css-unknown-namespace-prefix = 不明な名前空間接頭辞 ‘{ $snippet }’ が使用されています。
+css-attribute-name-expected = 属性の識別子であるべきところが ‘{ $snippet }’ になっています。
+css-attribute-name-or-namespace-expected = 属性名または名前空間であるべきところが ‘{ $snippet }’ になっています。
+css-attribute-selector-no-bar = ‘|’ であるべきところが ‘{ $snippet }’ になっています。
+css-attribute-selector-unexpected-token = 属性セレクター中に不正なトークン ‘{ $snippet }’ が含まれています。
+css-attribute-selector-bad-value = 属性セレクター中の識別子または値の文字列であるべきところが ‘{ $snippet }’ になっています。
+css-pseudo-selector-bad-name = 擬似クラスまたは擬似要素の識別子であるべきところが ‘{ $snippet }’ になっています。
+css-pseudo-selector-end-or-user-action = セレクター末尾または擬似要素に続くユーザー操作の擬似クラスであるべきところが ‘{ $snippet }’ になっています。
+css-pseudo-selector-unknown = 不明な擬似クラスまたは擬似要素 ‘{ $snippet }’ が使用されています。
+css-pseudo-class-argument-not-identifier = 擬似クラス中の識別子であるべきところが ‘{ $snippet }’ になっています。
 css-never-matching-host-selector = ‘{ $snippet }’ の :host セレクターは Shadow ルートを対象とするため一致しません。これは :host() の使用を意図していますか？
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = メディアリスト中に不明な演算子があります。
+css-media-query-unexpected-token = メディアリスト中に不明なトークン ‘{ $snippet }’ があります。
+css-media-query-expected-feature-name = メディア特性名であるべきところが ‘{ $snippet }’ になっています。
+css-media-query-min-max-without-value = メディア特性の min- または max- に値を指定する必要があります。
+css-media-query-invalid-feature-value = メディア特性に不正な値が指定されています。
 
 ## CSS rendering warnings, reported in the web console.
 
