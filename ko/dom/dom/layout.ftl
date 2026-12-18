@@ -61,18 +61,64 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 잠재적인 �
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = 이 스타일 선언이 무시되었습니다.
+css-declaration-skipped = 다음 선언으로 건너뛰었습니다.
+css-declaration-expected = 스타일 선언이 올 곳에 '{ $snippet }'가 있습니다.
+css-unknown-property = 불명확한 속성 '{ $snippet }'가 사용되고 있습니다.
+css-value-parsing-error = ‘{ $snippet }’의 값을 파싱하는 중 오류가 발생했습니다.
+css-important-declaration-error = 이 컨텍스트에서는 속성을 !important로 선언할 수 없습니다.
+css-unknown-at-rule = 인식할 수 없는 @-규칙 또는 '{ $snippet }' 파싱 중의 오류입니다.
+css-namespace-unexpected-token = @namespace 규칙 중에 부정한 토큰 '{ $snippet }'가 포함되어 있습니다.
+css-keyframes-bad-name = @keyframes 규칙명에 대한 인식자가 필요합니다.
+css-import-rule-disallowed = @import 규칙은 생성된 스타일시트에서 아직 유효하지 않습니다.
+css-unknown-font-face-descriptor = @font-face 규칙에 '{ $snippet }' 설명자가 있습니다.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property 구문 설명자가 없습니다.
+css-property-syntax-empty = @property 구문 설명자가 비어 있습니다.
+css-property-syntax-expected-pipe = @property 구문 설명자 '{ $snippet }'에는 구성 요소 사이에 파이프가 없는 구성 요소가 포함되어 있습니다.
+css-property-syntax-invalid-name-start = @property 구문 설명자 '{ $snippet }'에 잘못된 문자로 시작하는 구성 요소 이름이 포함되어 있습니다.
+css-property-syntax-invalid-name = @property 구문 설명자 '{ $snippet }'에 잘못된 문자가 포함된 구성 요소 이름이 포함되어 있습니다.
+css-property-syntax-unclosed-data-type-name = @property 구문 설명자 '{ $snippet }'에 닫히지 않은 데이터 유형 이름이 포함되어 있습니다.
+css-property-syntax-unexpected-eof = @property 구문 설명자 '{ $snippet }'가 불완전합니다.
+css-property-syntax-unknown-data-type-name = @property 구문 설명자 '{ $snippet }'에 알 수 없는 데이터 유형 이름이 포함되어 있습니다.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property 상속 설명자가 없습니다.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = '{ $snippet }' @property 상속 설명자가 지정된 구문과 일치하지 않습니다.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = 선택자가 적법하지 않아서 규칙 모음은 무시했습니다.
+css-selector-expected = 올바른 선택자가 아닙니다.
+css-selector-dangling-combinator = 선택자 결합자가 연속하고 있습니다.
+css-class-selector-not-identifier = 클래스 선택자의 식별자가 올 곳에 '{ $snippet }'가 있습니다.
+css-type-selector-not-type = 요소명 또는 '*' 가 올 곳에 '{ $snippet }'가 있습니다.
+css-unknown-namespace-prefix = 불분명한 이름 공간 접두사 '{ $snippet }'가 사용되고 있습니다.
+css-attribute-name-expected = 속성의 식별자가 올 곳에 '{ $snippet }'가 있습니다.
+css-attribute-name-or-namespace-expected = 속성명 또는 이름 공간이 올 곳에 '{ $snippet }'가 있습니다.
+css-attribute-selector-no-bar = '|'가 올 곳에 '{ $snippet }'가 있습니다.
+css-attribute-selector-unexpected-token = 속성 선택자 중에 적법하지 토큰 '{ $snippet }'가 포함되어 있습니다.
+css-attribute-selector-bad-value = 속성 선택자 중 식별자 또는 값을 나타내는 문자열이 올 곳에 '{ $snippet }'가 있습니다.
+css-pseudo-selector-bad-name = 가상 클래스 또는 가상 요소의 식별자여야 할 곳이 '{ $snippet }'가 있습니다.
+css-pseudo-selector-end-or-user-action = 가상 요소 뒤에는 선택자가 종료되거나 사용자 동작 가상 클래스가 와야 하지만 '{ $snippet }'가 있습니다.
+css-pseudo-selector-unknown = 불분명한 가상 클래스 또는 가상 요소 '{ $snippet }'가 쓰이고 있습니다.
+css-pseudo-class-argument-not-identifier = pseudo-class 파라미터에 예상 값 찾음- '{ $snippet }'.
+css-never-matching-host-selector = ‘{ $snippet }’의 :host 선택자는 기능이 없으므로 일치하지 않습니다. 혹시 :host()를 사용하려고 하셨습니까?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = 미디어 목록에 예상치 못한 연산자가 있습니다.
+css-media-query-unexpected-token = 미디어 목록에 예상치 못한 ‘{ $snippet }’ 토큰이 있습니다.
+css-media-query-expected-feature-name = { $snippet }을(를) 찾은 후 예기치 않은 매체 정보명이 있습니다.
+css-media-query-min-max-without-value = 매체 표현인 min- 나 max-에 값이 지정되어야 합니다.
+css-media-query-invalid-feature-value = 유효하지 않은 매체 표현이 있습니다.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ‘dashed’ 스타일에 대한 border radius가 너무 큽니다(최대 100000px). solid로 랜더링합니다.
+css-border-radius-too-large-dotted = ‘dotted’ 스타일에 대한 border radius가 너무 큽니다(최대 100000px). solid로 랜더링합니다.
