@@ -54,18 +54,59 @@ layout-compositor-animation-warning-has-rendering-observer = Animacioni s’mund
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaratë e hedhur tej.
+css-declaration-skipped = Anashkaloi drejt deklaratës tjetër.
+css-declaration-expected = Pritej deklarim, por u gjet '{ $snippet }'.
+css-unknown-property = Veti '{ $snippet }' e panjohur.
+css-value-parsing-error = Gabim gjatë përtypjes së vlerës për '{ $snippet }'.
+css-important-declaration-error = Vetia s’mund të deklarohet si !important në këtë kontekst.
+css-unknown-at-rule = "At-rule" i panjohur ose gabim gjatë përtypjes së "at-rule" '{ $snippet }'.
+css-namespace-unexpected-token = Token i papritur brenda "@namespace": '{ $snippet }'.
+css-keyframes-bad-name = Pritej identifikues për emrin në rregull "@keyframes".
+css-import-rule-disallowed = Rregullat @import s’janë ende të vlefshëm në fletëstile të krijuar.
+css-unknown-font-face-descriptor = Përshkrues i panjohur '{ $snippet }' te rregull @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Mungon përshkruesi i sintaksës për @property.
+css-property-syntax-empty = Përshkruesi i sintaksës për @property është i zbrazët.
+css-property-syntax-expected-pipe = Përshkruesi i sintaksës për @property, ‘{ $snippet }’ përmban përbërës pa një “pipe” mes tyre.
+css-property-syntax-invalid-name-start = Përshkruesi i sintaksës për @property, ‘{ $snippet }’ përmban një emër përbërësi që fillon me një shenjë të pavlefshme.
+css-property-syntax-invalid-name = Përshkruesi i sintaksës për @property, ‘{ $snippet }’ përmban një emër përbërësi me një shenjë të pavlefshme.
+css-property-syntax-unclosed-data-type-name = Përshkruesi i sintaksës për @property, ‘{ $snippet }’ përmban përbërës një emër të pambyllur lloji të dhënash.
+css-property-syntax-unexpected-eof = Përshkruesi i sintaksës për @property, ‘{ $snippet }’ është i paplotë.
+css-property-syntax-unknown-data-type-name = Përshkruesi i sintaksës për @property, ‘{ $snippet }’ përmban përbërës një emër të panjohur lloji të dhënash.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = "Ruleset" i shpërfillur për shkak përzgjedhësi të gabuar/dëmtuar.
+css-selector-expected = Pritej përzgjedhës.
+css-selector-dangling-combinator = Kombinator bllokues.
+css-class-selector-not-identifier = Pritej identifikues për përzgjedhës klase, por u gjet '{ $snippet }'.
+css-type-selector-not-type = Pritej emër elementi ose '*', por u gjet '{ $snippet }'.
+css-unknown-namespace-prefix = Parashtesë emërhapësire '{ $snippet }' e panjohur.
+css-attribute-name-expected = Pritej identifikues për emër atributi, por u gjet '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Pritej emër atributi ose emërhapësire, por u gjet '{ $snippet }'.
+css-attribute-selector-no-bar = Pritej '|', por u gjet '{ $snippet }'.
+css-attribute-selector-unexpected-token = Token i papritur në përzgjedhës atributi: '{ $snippet }'.
+css-attribute-selector-bad-value = Pritej identifikues ose varg për vlerë në përzgjedhës atributi, por u gjet '{ $snippet }'.
+css-pseudo-selector-bad-name = Pritej identifikues për pseudoklasë ose pseudoelement, por u gjet '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Pritej fund përzgjedhësi ose pseudo-klasë veprimi përdoruesi pas pseudo-elementi, por u gjet '{ $snippet }'.
+css-pseudo-selector-unknown = Pseudoklasë ose pseudoelement '{ $snippet }' i panjohur.
+css-pseudo-class-argument-not-identifier = Pritej identifikues për parametër pseudoklase, por u gjet '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Operator i papritur në listë media.
+css-media-query-unexpected-token = Token ‘{ $snippet }’ i papritur në listë media.
+css-media-query-expected-feature-name = Pritej emër veçorie medie, por u gjet '{ $snippet }'.
+css-media-query-min-max-without-value = Veçoritë e mediave me min- apo max- duhet të kenë një vlerë.
+css-media-query-invalid-feature-value = U gjet vlerë e pavlefshme për veçori medie.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Rrezja e anës është shumë e gjerë për stilin ‘me vija’ (kufiri është 100000px). Po vizatohet si e mbushur.
+css-border-radius-too-large-dotted = Rrezja e anës është shumë e gjerë për stilin ‘me pika’ (kufiri është 100000px). Po vizatohet si e mbushur.
