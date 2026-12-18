@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = B
 profile-has-selectable-profiles-title = Kan ikke slette en profil som er koblet til andre profiler
 profile-has-selectable-profiles-message = For å slette denne profilen åpner du den og velger «Behandle profiler» fra profildelen i { -brand-short-name }-menyen. Etter at du har slettet eventuelle andre profiler du har opprettet her, kan du gå tilbake til about:profiles og slette denne profilen.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Start { -brand-short-name } på nytt
+profile-selection-flush-failed-exit-button = Avslutt
