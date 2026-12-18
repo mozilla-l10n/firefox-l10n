@@ -27,6 +27,10 @@ autocomplete-insecure-login-warning = Chan eil an ceangal seo tèarainte. Ma chl
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Cleachd facal-faire a chaidh a ghintinn gu tèarainte
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = Sàbhailidh { -brand-shorter-name } am facal-faire seo dhan làrach-lìn seo.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = On làrach-lìn seo
 
