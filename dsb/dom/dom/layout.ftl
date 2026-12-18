@@ -13,9 +13,13 @@ layout-image-map-rect-bounds-error = Atribut "coords" elementa <area shape="rect
 layout-image-map-circle-wrong-number-of-coords = Atribut "coords" elementa <area shape="circle"> njejo we formaśe "center-x,center-y,radius".
 layout-image-map-circle-negative-radius = Atribut "coords" elementa <area shape="circle"> ma negatiwny radius.
 layout-image-map-poly-wrong-number-of-coords = Atribut "coords" elementa <area shape="poly"> njejo we formaśe "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Atributoju "coords" elementa <area shape="poly"> slědna koordinata "y" felujo (korektny format jo "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Zda se, až sedło wužywa pozicioněrowański efekt, kótaryž jo z kulanim zwězany. To njefunkcioněrujo snaź pórědnje z asynchronym pśesuwanim; glejśo { $url } za dalšne drobnostki a aby se diskusiji wó pódobnych rědach a funkcijach pśizamknuł!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -37,6 +41,11 @@ layout-forced-layout-start = Wugótowanje jo se wunuźiło, nježli až jo se bo
 #   $frameArea (Number) - Area of the frame, in pixels.
 #   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
 layout-compositor-animation-warning-content-too-large-area = Animacija njedajo se na kompozitorje wuwjasć, dokulaž wobłuk ({ NUMBER($frameArea, useGrouping: "false") }) jo pśewjeliki w poměrje k naglědowemu woknoju (wětšy ako { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Animacija njedajo se w kompozitorje wuwjasć, dokulaž wobceŕkowa wjelikosć ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) jo pśewjelika nastupajucy naglědowe wokno (wětša ako ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) abo wětša ako dowólona maksimalna gódnota ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
 layout-compositor-animation-warning-non-scaling-stroke = Animacije z ‚transform‘ na wopśimjeśu, kótarež njeskalěrujuce elementy stroke wopśimujo, njedaju se na kompizotorje wuwjasć
 layout-compositor-animation-warning-transform-svg = Animacije z 'transform' na elementach z SVG-transformacijami njedaju se na kompzitorje wuwjasć
 layout-compositor-animation-warning-transform-frame-inactive = Animacija njedajo se na kompozitorje wuwjasć, dokulaž wobłuk njejo se ako aktiwny za animaciju 'transform' markěrował
@@ -44,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Animacija njedajo se na kompozitorje wuwjasć, dokulaž wobłuk njejo se ako aktiwny za animaciju 'opacity' markěrował
 layout-compositor-animation-warning-has-rendering-observer = Animacija njamóžo na kompozitorje běžaś, dokulaž element ma kresleńske wobglědowaki  (-moz-element abo wurězowanje/maskěrowanje SVG)
 layout-compositor-animation-warning-has-current-color = Animacije ‚background-color‘ njedaju se na kompozitorje z klucowym wobrazom ‚current-color‘ wuwjasć.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animacije potencielneje kokulki a jich nadrědowane elementy njedaju se w kompozitorje wuwjasć
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
