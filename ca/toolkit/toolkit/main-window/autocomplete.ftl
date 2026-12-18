@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Utilitza una contrasenya generada segura
 autocomplete-generated-password-will-be-saved = El { -brand-shorter-name } desarà la contrasenya d'aquest lloc web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = D'aquest lloc web
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Gestiona les contrasenyes
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
