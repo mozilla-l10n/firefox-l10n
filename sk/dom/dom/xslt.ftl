@@ -27,7 +27,7 @@ xpath-unexpected-end = Zlyhanie analýzy XPath: predčasný koniec výrazu:
 xpath-operator-expected = Zlyhanie analýzy XPath: očakával sa operátor:
 xpath-unclosed-literal = Zlyhanie analýzy XPath: neukončený literál:
 xpath-bad-colon = Zlyhanie analýzy XPath: neočakávaný znak ':' :
-xpath-bad-bang = Zlyhanie analýzy XPath: neočakávaný '!', negácia nie je ():
+xpath-bad-bang = Zlyhanie analýzy XPath: neočakávaný '!', negácia sa zapisuje ako not():
 xpath-illegal-char = Zlyhanie analýzy XPath: neplatný znak:
 xpath-binary-expected = Zlyhanie analýzy XPath: očakával sa binárny operátor:
 xslt-load-blocked-error = Načítanie šablón so štýlmi XSLT bolo zablokované z bezpečnostných dôvodov.
@@ -35,7 +35,7 @@ xpath-invalid-expression-evaluated = Vyhodnotenie neplatného príkazu.
 xpath-unbalanced-curly-brace = Chybné poradie svorkových zátvoriek.
 xslt-bad-node-name = Vytvorenie prvku s neplatným QName.
 xslt-var-already-set = Viazanie premennej tieňuje viazanie premennej v rovnakej šablóne.
-xslt-call-to-key-not-allowed = Volanie kľúčovej funkcie nie je povolené.
+xslt-call-to-key-not-allowed = Volanie funkcie key() nie je povolené.
 # Other failures, not found in the previous ones.
 # Variables:
 #   $errorCode (String) - The error code (formatted in hexadecimal)

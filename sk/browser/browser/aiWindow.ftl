@@ -615,8 +615,25 @@ smartwindow-tasks-page-group-count-of-limit = { $count } z { $limit }
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
 
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Zadajte platnú adresu URL.
+smartwindow-tasks-form-error-duplicate-url = Táto adresa URL už bola pridaná.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú chcete sledovať.
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-unknown = Na našej strane sa vyskytla chyba, preto sa táto kontrola nespustila. Nič sa neporovnalo.
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Úlohy
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Ďalšie typy úloh pribudnú už čoskoro

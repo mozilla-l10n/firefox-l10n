@@ -621,3 +621,153 @@ smartwindow-tasks-notification-error-body = Doedd dim modd i'r dasg hon redeg. G
 
 smartwindow-tasks-form-name =
     .label = Enw tasg
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Disgrifiwch yn fanwl y newid rydych chi am wylio amdano.
+    .label = Rhowch wybod i mi pryd
+    .placeholder =
+        Enghreifftiau: Clustffonau JBL Tune 670NC newydd o dan $50 (heb eu hadnewyddu). 
+        Mae rysáit Lasagna yn ymddangos ar gartref blog.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Ychwanegu hyd at { $maxPages } dudalen.
+            [zero] Ychwanegu hyd at { $maxPages } tudalennau.
+            [two] Ychwanegu hyd at { $maxPages } dudalen.
+            [few] Ychwanegu hyd at { $maxPages } tudalen.
+            [many] Ychwanegu hyd at { $maxPages } thudalen.
+           *[other] Ychwanegu hyd at { $maxPages } tudalen.
+        }
+    .label = Tudalennau i'w gwylio
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Pa mor aml i wirio
+smartwindow-tasks-form-time-label = Pryd i wirio
+smartwindow-tasks-form-day-label = Diwrnod
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Dyddiol
+smartwindow-tasks-form-schedule-weekly =
+    .label = Wythnosol
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Dydd Sul
+smartwindow-tasks-form-weekday-monday =
+    .label = Dydd Llun
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Dydd Mawrth
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Dydd Mercher
+smartwindow-tasks-form-weekday-thursday =
+    .label = Dydd Iau
+smartwindow-tasks-form-weekday-friday =
+    .label = Dydd Gwener
+smartwindow-tasks-form-weekday-saturday =
+    .label = Dydd Sadwrn
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Creu
+smartwindow-tasks-form-cancel-button = Diddymu
+smartwindow-tasks-form-save-button = Cadw newidiadau
+smartwindow-tasks-delete-button =
+    .aria-label = Dileu tasg
+smartwindow-tasks-edit-button = Golygu
+smartwindow-tasks-pause-button = Oedi
+smartwindow-tasks-resume-button = Ailgychwyn
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-weekly-friday = Gwirio'n wythnosol ar ddydd Gwener am { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Gwirio'n wythnosol ar ddydd Sadwrn am { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Gweithredol
+smartwindow-tasks-status-paused = Wedi oedi
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Mae gennych chi { $count } tasg gwylio gweithredol, sef y terfyn presennol. I greu tasg newydd, ewch i <a data-l10n-name="tasks">about:smartwindowtasks</a> a dilëwch un sydd ddim ei hangen arnoch bellach.
+        [zero] Mae gennych { $count } o dasgau gwylio gweithredol, sef y terfyn presennol. I greu tasg newydd, ewch i <a data-l10n-name="tasks">about:smartwindowtasks</a> a dilëwch un sydd ddim ei hangen arnoch bellach.
+        [two] Mae gennych { $count } o dasgau gwylio gweithredol, sef y terfyn presennol. I greu tasg newydd, ewch i <a data-l10n-name="tasks">about:smartwindowtasks</a> a dilëwch un sydd ddim ei hangen arnoch bellach.
+        [few] Mae gennych { $count } o dasgau gwylio gweithredol, sef y terfyn presennol. I greu tasg newydd, ewch i <a data-l10n-name="tasks">about:smartwindowtasks</a> a dilëwch un sydd ddim ei hangen arnoch bellach.
+        [many] Mae gennych { $count } o dasgau gwylio gweithredol, sef y terfyn presennol. I greu tasg newydd, ewch i <a data-l10n-name="tasks">about:smartwindowtasks</a> a dilëwch un sydd ddim ei hangen arnoch bellach.
+       *[other] Mae gennych { $count } o dasgau gwylio gweithredol, sef y terfyn presennol. I greu tasg newydd, ewch i <a data-l10n-name="tasks">about:smartwindowtasks</a> a dilëwch un sydd ddim ei hangen arnoch bellach.
+    }
+smartwindow-tasks-chat-setup = Gadewch i ni greu tasg i wylio'r dudalen hon. Gorau oll po fwyaf o fanylion y byddwch chi'n eu cynnwys am yr hyn rydych chi'n edrych amdano.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Does dim modd i mi wylio'r dudalen hon — mae gwylio'n gweithio ar dudalennau gwe arferol, nid ar sgriniau { -brand-short-name } ei hun.<br/>
+    Agorwch y dudalen rydych am ei gwirio a theipiwch { $command } yno.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Gwylio Tudalen
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Byddaf yn gwirio { $monitorName } yn ddyddiol am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Byddaf yn gwirio { $monitorName } yn ddyddiol am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Rwyf wedi rhoi'r gorau i wylio { $monitorName } ac wedi dileu'r dasg hon.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Wedi'i ddiddymu. A oes unrhyw beth arall gallaf wneud i'ch cynorthwyo ag ef?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Wedi'i wirio, heb gyflawni'ch tasg. Gwiriwch eto yn nes ymlaen.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Dileu'r dasg hon?
+smartwindow-tasks-delete-dialog-message = Fydd { -smart-window-brand-name } ddim yn gwylio'r tudalennau hyn bellach. I roi'r gorau i wylio dros dro, oedwch ef yn lle hynny.
+smartwindow-tasks-delete-dialog-confirm-button = Dileu
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Cyfatebiad
+    .title = Cyfatebiad
+smartwindow-tasks-last-result-no-match = Dim cyfatebiad
+    .title = Dim cyfatebiad
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Methu gwirio
+    .title = Methu gwirio
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Cyfatebiad
+smartwindow-tasks-history-no-match = Dim cyfatebiad
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Methu gwirio
