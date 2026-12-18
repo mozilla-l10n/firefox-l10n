@@ -27,3 +27,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = ആരംഭത്തില്‍ ചോദിയ്ക്കാതെ തെരഞ്ഞെടുത്ത പ്രൊഫൈല്‍ ഉപയോഗിയ്ക്കുക
     .accesskey = ഉ
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } വീണ്ടും തുടങ്ങുക
+profile-selection-flush-failed-exit-button = പുറത്തുകടക്കുക
