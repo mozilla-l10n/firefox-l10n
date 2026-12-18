@@ -4,14 +4,14 @@
 
 create-profile-window2 =
     .style = min-width: 45em; min-height: 32em;
-    .title = Profil Oluşturma Sihirbazı
+    .title = Profil oluşturma sihirbazı
 
 ## First wizard page
 
 create-profile-first-page-header2 =
     { PLATFORM() ->
         [macos] Giriş
-       *[other] { create-profile-window2.title } bölümüne hoş geldiniz
+       *[other] { create-profile-window2.title }na hoş geldiniz
     }
 profile-creation-explanation-1 = { -brand-short-name }, ayarlarınız ve tercihlerinizle ilgili bilgileri kişisel profilinizde saklar.
 profile-creation-explanation-2 = Bu { -brand-short-name } tarayıcısını başka kullanıcılarla ortak kullanıyorsanız her kullanıcının bilgilerini birbirinden ayrı tutmak için profilleri kullanabilirsiniz. Bunun için her kullanıcı kendi profilini oluşturmalıdır.
@@ -37,10 +37,10 @@ profile-default-name =
 profile-directory-explanation = Kullanıcı ayarlarınız, tercihleriniz ve diğer kullanıcı verileriniz buraya kaydedilecek:
 create-profile-choose-folder =
     .label = Klasör seç…
-    .accesskey = s
+    .accesskey = K
 create-profile-use-default =
     .label = Varsayılan klasörü kullan
-    .accesskey = k
+    .accesskey = V
 # Title of the file picker used to select the folder for the new profile.
 create-profile-choose-folder-title = Profil klasörünü seçin
 

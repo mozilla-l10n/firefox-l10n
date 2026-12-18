@@ -40,7 +40,7 @@ mui-text-finish-info-title = { $BrandFullNameDA } Kurulum Sihirbazı tamamlanıy
 mui-text-finish-info-text =
     { $BrandFullNameDA } bilgisayarınıza yüklendi.
     
-    Bu sihirbazı kapatmak için Bitir düğmesine basın.
+    Bu sihirbazı kapatmak için Bitir düğmesine tıklayın.
 mui-text-finish-info-reboot = { $BrandFullNameDA } kurulumunun tamamlanması için bilgisayarınız yeniden başlatılmalı. Şimdi yeniden başlatmak istiyor musunuz?
 mui-text-finish-rebootnow = Şimdi yeniden başlat
 mui-text-finish-rebootlater = Daha sonra kendim yeniden başlatacağım
@@ -67,6 +67,6 @@ mui-untext-finish-info-title = { $BrandFullNameDA } Kaldırma Sihirbazı tamamla
 mui-untext-finish-info-text =
     { $BrandFullNameDA } bilgisayarınızdan kaldırıldı.
     
-    Bu sihirbazı kapatmak için Bitir düğmesine basın.
+    Bu sihirbazı kapatmak için Bitir düğmesine tıklayın.
 mui-untext-finish-info-reboot = { $BrandFullNameDA } kaldırılma işleminin tamamlanması için bilgisayarınız yeniden başlatılmalı. Şimdi yeniden başlatmak istiyor musunuz?
 mui-untext-abortwarning = { $BrandFullName } kaldırma işleminden çıkmak istediğinizden emin misiniz?
