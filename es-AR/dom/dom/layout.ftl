@@ -9,19 +9,38 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = El atributo "coords" del tag <area shape="rect"> no tiene el formato "izquierda,arriba,derecha,abajo".
+layout-image-map-circle-wrong-number-of-coords = El atributo "coords" del tag <area shape="circle"> no tiene el formato "center-x,center-y,radius".
+layout-image-map-circle-negative-radius = El atributo "coords" del tag <area shape="circle"> tiene un radio negativo.
+layout-image-map-poly-wrong-number-of-coords = El atributo "coords" del tag <area shape="poly"> no tiene el formato "x1,y1,x2,y2 ...".
+layout-image-map-poly-odd-number-of-coords = El atributo “coords” del tag <area shape="poly"> no tiene la última coordenada “y” (el formato correcto es “x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Este sitio parece usar un efecto de posicionamiento scroll-linked. Puede que no funcione bien con desplazamiento asincrónico; vea { $url } para más detalles y únase a la discusión sobre herramientas y funcionalidades relacionadas.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
 # Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = La animación no se puede ejecutar en el compositor porque el área del marco ({ NUMBER($frameArea, useGrouping: "false") }) es demasiado grande en relación al lugar de visualización (mayor que { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = La animación no se puede ejecutar en el compositor porque el tamaño del marco ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) es demasiado grande respecto al tamaño de la vista (mayor que ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) o más grande que el valor máximo permitido ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Las animaciones de ‘transform’ en contenido que incluya elementos non-scaling-stroke no pueden ejecutarse en el compositor
+layout-compositor-animation-warning-transform-svg = Las animaciones de ‘transform’ en elementos con transformaciones SVG no pueden ejecutarse en el compositor
+layout-compositor-animation-warning-transform-frame-inactive = La animación no puede ejecutarse en el compositor porque el marco no fue marcado activo para ‘transform’
+layout-compositor-animation-warning-transform-blocked-by-important-rules = La animación de la transformación no se puede ejecutar en el compositor porque las propiedades relacionadas con la transformación se invalidan mediante reglas importantes
+layout-compositor-animation-warning-opacity-frame-inactive = La animación no puede ejecutarse en el compositor porque el cuadro no fue marcado activo para ‘opacity’
+layout-compositor-animation-warning-has-rendering-observer = La animación no puede ser ejecutada en el compositor ya que el elemento tiene observadores de generación (-moz-element o SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Las animaciones de "color de fondo" no se pueden ejecutar en el compositor con el punto de control de "color actual".
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
