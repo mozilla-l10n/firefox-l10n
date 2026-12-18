@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Az <area shape="rect"> tag „coords” attribútuma nem a „bal,fent,jobb,lent” formátumban van.
+layout-image-map-circle-wrong-number-of-coords = Az <area shape="circle"> tag „coords” attribútuma nem a „középpont-x, középpont-y, sugár” formátumban van.
+layout-image-map-circle-negative-radius = Az <area shape="circle"> tag „coords” attribútumában a sugár negatív.
+layout-image-map-poly-wrong-number-of-coords = Az <area shape="poly"> tag „coords” attribútuma nem „x1,y1,x2,y2 …” formátumban van.
+layout-image-map-poly-odd-number-of-coords = Az <area shape="poly"> tag „coords” attribútumából hiányzik az utolsó „y” koordináta (a helyes formátum „x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Úgy tűnik, ez az oldal görgetéshez kapcsolt pozicionálási effektust használ. Ez esetleg nem működik megfelelően az aszinkron görgetéssel, további részletekért, illetve a kapcsolódó eszközökkel és funkciókkal kapcsolatos beszélgetésért lásd: { $url }
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
