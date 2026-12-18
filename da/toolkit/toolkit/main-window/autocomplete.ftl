@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Brug en sikkert genereret adgangskode
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } gemmer denne adgangskode til webstedet.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Fra dette websted
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Håndter adgangskoder
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
