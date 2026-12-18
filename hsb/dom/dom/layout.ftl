@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Animacija njeda so w kompozitorje wuwjesć, dokelž wobłuk njeje so jako aktiwny za animaciju 'opacity' markěrował
 layout-compositor-animation-warning-has-rendering-observer = Animacija njemóže w kompozitorje běžeć, dokelž element ma rysowanske wobhladowaki (-moz-element abo wutřihowanje/maskěrowanje SVG)
 layout-compositor-animation-warning-has-current-color = Animacije ‚background-color‘ njedadźa so na kompozitorje z klučowym wobrazom ‚current-color‘ wuwjesć.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animacije potencielneje kótwički a jich nadrjadowane elementy njedadźa so w kompozitorje wuwjesć
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
