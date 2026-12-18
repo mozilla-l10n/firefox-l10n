@@ -70,5 +70,7 @@ profile-selection-deletion-failed-message = ਵਰਤੋਂ ‘ਚ ਹੋਣ ਕ
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
+profile-selection-flush-failed-title = ਤਬਦੀਲੀਆਂ ਸੰਭਾਲੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ
+profile-selection-flush-failed-message = ਅਚਨਚੇਤ ਗਲਤੀ ਨੇ ਤੁਹਾਡੀਆਂ ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੰਭਾਲਣ ਤੋਂ ਰੋਕਿਆ ਹੈ।
 profile-selection-flush-failed-restart-button = { -brand-short-name } ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰੋ
 profile-selection-flush-failed-exit-button = ਬਾਹਰ
