@@ -330,6 +330,8 @@ quickactions-update = Hizivaat { -brand-short-name }
 quickactions-cmd-update = hizivaat
 # Opens the view-source UI with current pages source
 quickactions-viewsource2 = Gwelout tarzh ar bajennad
+# Opens about:preferences:experimental (Firefox Labs)
+quickactions-labs = Digeriñ { -firefoxlabs-brand-name }
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = Gouzout hiroc’h diwar-benn an Oberoù prim
@@ -356,6 +358,9 @@ bookmark-panel-remove =
 bookmark-panel-show-editor-checkbox =
     .label = Diskouez an embanner pa enroll
     .accesskey = S
+bookmark-panel-save-button2 =
+    .label = Enrollañ
+    .accesskey = E
 bookmark-panel-save-button =
     .label = Enrollañ
 # Width of the bookmark panel.
@@ -404,7 +409,9 @@ identity-clear-site-data =
     .label = Skarzhañ an toupinoù ha roadennoù lec'hienn…
 identity-connection-not-secure-security-view = N'oc'h ket kennasket d'al lec'hienn-mañ en un doare sur.
 identity-connection-verified = Kennasket oc'h d'al lec'hienn-mañ en un doare sur.
+identity-verifier-label2 = Gwiriet gant
 identity-ev-owner-label = Testeni roet da:
+identity-verifier-label = Gwiriet gant:
 identity-description-custom-root2 = Ne adanavez ket Mozilla pourchaser an testeni-mañ. Marteze eo bet ouzhpennet gant ho reizhiad korvoiñ pe gant un ardoer.
 identity-remove-cert-exception =
     .label = Lemel an nemedenn kuit
@@ -431,6 +438,9 @@ browser-window-restore-down-button =
     .tooltiptext = Assav
 browser-window-close-button =
     .tooltiptext = Serriñ
+# Clicking this button closes the window and returns to the tab where it was opened from
+browser-window-return-to-opener =
+    .tooltiptext = Distreiñ
 
 ## Bookmarks toolbar items
 
@@ -591,6 +601,27 @@ urlbar-result-action-tabtosearch-web = Klask gant { $engine } war-eeun eus ar va
 urlbar-result-action-tabtosearch-other-engine = Klask gant { $engine } war-eeun eus ar varrenn chomlec’h
 # Action text for copying to clipboard.
 urlbar-result-action-copy-to-clipboard = Eilañ
+# The sub title of an add-on suggestion in the urlbar.
+urlbar-result-addons-subtitle = Askouezh { -brand-product-name }
+# The sub title of a mdn suggestion in the urlbar.
+urlbar-result-mdn-subtitle = { -mdn-brand-name }
+# The sub title of a Yelp suggestion in the urlbar.
+urlbar-result-yelp-subtitle = { -yelp-brand-name }
+# This string explaining that the suggestion is a recommendation.
+urlbar-result-suggestion-recommended = Erbedet
+# The title of a weather suggestion in the urlbar. The temperature and unit
+# substring should be inside a <strong> tag. If the temperature and unit are not
+# adjacent in the localization, it's OK to include only the temperature in the
+# tag.
+# Variables:
+#   $temperature (number) - The temperature value
+#   $unit (String) - The unit for the temperature, either "C" or "F"
+#   $city (String) - The name of the city the weather data is for
+#   $region (String) - The name of the city's region or country. Depending on
+#       the user's location in relation to the city, this may be the name or
+#       abbreviation of one of the city's administrative divisions like a
+#       province or state, or it may be the name of the city's country.
+urlbar-result-weather-title = <strong>{ $temperature }°{ $unit }</strong> en { $city }, { $region }
 # The title of a weather suggestion in the urlbar including a region and
 # country. The temperature and unit substring should be inside a <strong> tag.
 # If the temperature and unit are not adjacent in the localization, it's OK to
@@ -618,11 +649,70 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } · Paeroniet
+# Used for asking AI assistant chat.
+urlbar-result-action-ai-chat = Goulenn
+# This explanation is used when the result is bookmarked. The date will be
+# formatted as an absolute date like: "11 May", "11 May 2026"
+# Variables:
+#   $date (string) - A localized absolute date string
+urlbar-result-explanation-bookmarked = Ouzhpennet er sinedoù d’an { $date }
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+# This string is shown as button to activate online when realtime suggestion are disabled.
+urlbar-result-realtime-opt-in-allow = Diskouez an erbedadennoù
+# This string is shown in split button to dismiss activation the Realtime suggestion.
+urlbar-result-realtime-opt-in-not-now = Diwezhatoc’h
+urlbar-result-realtime-opt-in-dismiss = Argas
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+# The name of an event and the number of days until it starts separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown =
+    { $daysUntilStart ->
+        [one] { $name } · A-benn { $daysUntilStart } deiz
+        [two] { $name } · A-benn { $daysUntilStart } zeiz
+        [few] { $name } · A-benn { $daysUntilStart } deiz
+        [many] { $name } · A-benn { $daysUntilStart } deiz
+       *[other] { $name } · A-benn { $daysUntilStart } deiz
+    }
+# The name of a multiple day long event and the number of days until it starts
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilStart (integer) - The number of days until the event starts.
+urlbar-result-dates-countdown-range =
+    { $daysUntilStart ->
+        [one] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
+        [two] { $name } · Kregiñ a ra e { $daysUntilEnd } zeiz
+        [few] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
+        [many] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
+       *[other] { $name } · Kregiñ a ra e { $daysUntilEnd } deiz
+    }
+# The name of a multiple day long event and the number of days until it ends
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+#   $daysUntilEnd (integer) - The number of days until the event ends.
+urlbar-result-dates-ongoing =
+    { $daysUntilEnd ->
+        [one] { $name } · Echuiñ a ra e { $daysUntilEnd } deiz
+        [two] { $name } · Echuiñ a ra e { $daysUntilEnd } zeiz
+        [few] { $name } · Echuiñ a ra e { $daysUntilEnd } deiz
+        [many] { $name } · Echuiñ a ra e { $daysUntilEnd } deiz
+       *[other] { $name } · Echuiñ a ra e { $daysUntilEnd } deiz
+    }
 
 ## These strings are used for flight status suggestions in the urlbar.
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+urlbar-result-flight-status-status-cancelled = Nullet
 # Example: AC 8170, Air Canada
 # Variables:
 #   $flightNumber (string) - The flight number.
@@ -656,6 +746,14 @@ urlbar-searchmode-bookmarks4 = Sinedoù
 urlbar-searchmode-tabs4 = Ivinelloù
 urlbar-searchmode-history4 = Roll istor
 urlbar-searchmode-actions4 = Oberoù
+urlbar-searchmode-bookmarks3 = Sinedoù
+    .accesskey = S
+urlbar-searchmode-tabs3 = Ivinelloù
+    .accesskey = I
+urlbar-searchmode-history3 = Roll istor
+    .accesskey = R
+urlbar-searchmode-actions3 = Oberoù
+    .accesskey = O
 urlbar-searchmode-exit-button2 =
     .title = Serriñ
 urlbar-searchmode-default2 =
@@ -672,7 +770,10 @@ urlbar-searchmode-popup-one-off-header = Ar wech-mañ, klask gant:
 # reset after submitting.
 urlbar-searchmode-popup-header = Klask gant:
 urlbar-searchmode-popup-search-settings2 = Arventennoù enklask
+urlbar-searchmode-popup-settings2 = Arventennoù
 urlbar-searchmode-popup-search-settings = Arventennoù enklask
+    .accesskey = A
+urlbar-searchmode-popup-settings = Arventennoù
     .accesskey = A
 
 ## Action text shown in urlbar results, usually appended after the search
@@ -683,6 +784,9 @@ urlbar-result-action-search-bookmarks = Klask er sinedoù
 urlbar-result-action-search-history = Klask er roll istor
 urlbar-result-action-search-tabs = Klask ivinelloù
 urlbar-result-action-search-actions = Klask
+# Label for a quickaction result used to switch to an open tab group.
+#  $group (String): the name of the tab group to switch to
+urlbar-result-action-switch-to-tabgroup = Mont da { $group }
 # Label for a quickaction result used to re-opan a saved tab group.
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = Digeriñ { $group }
@@ -695,14 +799,28 @@ urlbar-view-context-menu-open-in-tab =
 urlbar-view-context-menu-open-in-container-tab =
     .label = Digeriñ en un ivinell endalc’her
     .accesskey = D
+urlbar-view-context-menu-open-in-window =
+    .label = Digeriñ e-barzh ur prenestr nevez
+    .accesskey = D
+urlbar-view-context-menu-open-in-private-window =
+    .label = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
+    .accesskey = D
 urlbar-view-context-menu-open-in-tab2 = Digeriñ e-barzh un ivinell nevez
     .accesskey = D
 urlbar-view-context-menu-open-in-container-tab2 = Digeriñ en un ivinell endalc’her
+    .accesskey = D
+urlbar-view-context-menu-open-in-window2 = Digeriñ e-barzh ur prenestr nevez
+    .accesskey = D
+urlbar-view-context-menu-open-in-private-window2 = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
     .accesskey = D
 urlbar-view-context-menu-search-in-tab = Klask e-barzh un ivinell nevez
     .accesskey = K
 urlbar-view-context-menu-search-in-container-tab = Klask en un ivinell endalc’her
     .accesskey = d
+urlbar-view-context-menu-search-in-window = Klask en ur prenestr nevez
+    .accesskey = n
+urlbar-view-context-menu-search-in-private-window = Klask en ur prenestr prevez nevez
+    .accesskey = p
 
 ## Labels shown above groups of urlbar results
 
@@ -724,6 +842,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = Klaskoù nevesañ
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = Berradennoù
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -872,6 +995,17 @@ toolbar-button-email-link =
 toolbar-button-logins =
     .label = Gerioù-tremen
     .tooltiptext = Gwelout ha merañ ar gerioù-tremen enrollet
+qrcode-copy-button =
+    .label = Eilañ
+qrcode-save-button =
+    .label = Enrollañ
+qrcode-window-title = Kod QR
+qrcode-dialog-title = Kod QR
+qrcode-dialog-title-download-mobile = Pellgargit { -brand-product-name } evit ho pellgomz hezoug.
+qrcode-image =
+    .aria-label = Kod QR
+qrcode-close-button =
+    .aria-label = Serriñ
 toolbar-button-save-page =
     .label = Enrollañ ar bajenn
     .tooltiptext = Enrollañ ar bajenn-mañ ({ $shortcut })
@@ -881,9 +1015,18 @@ toolbar-button-open-file =
 toolbar-button-synced-tabs =
     .label = Ivinelloù goubredet
     .tooltiptext = Diskouez ivinelloù an trevnadoù all
+toolbar-button-send-tab =
+    .label = Kas an ivinell
+    .tooltiptext = Kas an ivinell a-vremañ d’un trevnad all
 toolbar-button-new-private-window =
     .label = Prenestr merdeiñ prevez nevez
     .tooltiptext = Digeriñ ur prenestr merdeiñ prevez nevez ({ $shortcut })
+toolbar-button-share-tab =
+    .label = Rannañ
+    .tooltiptext = Rannañ ar bajenn-mañ
+toolbar-button-tab-groups =
+    .label = Strolladoù ivinelloù
+    .tooltiptext = Diskouez ho strolladoù ivinelloù
 toolbar-button-history =
     .label = Roll istor
     .tooltiptext = Diskouez ho roll istor ({ $shortcut })
@@ -951,6 +1094,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
+qrcode-save-filename-base = kodqr
 # Variables:
 #  $domain (String): The current page's domain used in the suggested filename.
 qrcode-save-filename-with-domain-base = kodqr-{ $domain }
@@ -1037,6 +1181,23 @@ panel-save-update-password-2 =
 # "More" item in macOS share menu
 menu-share-more =
     .label = Muioc'h…
+menu-share-windows =
+    .label = Dibarzhioù ouzhpenn
+# Variables:
+#   $count (Number) - The number of links that will be copied.
+menu-share-copy-links =
+    .label =
+        { $count ->
+            [one] Eilañ al liamm
+            [two] Eilañ { $count } liamm
+            [few] Eilañ { $count } liamm
+            [many] Eilañ { $count } liamm
+           *[other] Eilañ { $count } liamm
+        }
+    .accesskey = l
+menu-share-windows2 =
+    .label = Dibarzhioù ouzhpenn
+    .accesskey = D
 ui-tour-info-panel-close =
     .tooltiptext = Serriñ
 
@@ -1102,6 +1263,14 @@ tabs-toolbar-list-all-tabs =
 restore-session-startup-suggestion-message = <strong>Digeriñ an ivinelloù kent?</strong> Gallout a rit assav hoc'h estez kent adalek al lañser arload { -brand-short-name } <img data-l10n-name="icon"/>, dindan Roll istor
 restore-session-startup-suggestion-button = Diskouez din penaos ober
 
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+urlbar-addons-shortcut-moved-dismiss = Komprenet am eus
+
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
 data-reporting-notification-message = { -brand-short-name } a dreuzkas roadennoù ent emgefreek da { -vendor-short-name } evit gwellaat ho skiant-prenet.
@@ -1148,6 +1317,13 @@ reset-pbm-panel-cancel-button =
     .label = Nullañ
     .accesskey = N
 reset-pbm-panel-complete = Roadennoù an estez prevez dilamet
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
+fire-button-panel-cancel-button =
+    .label = Nullañ
+    .accesskey = N
 
 ## Autorefresh blocker
 

@@ -193,6 +193,7 @@ migration-safari-password-import-step3 = Enrollañ restr ar gerioù-tremen
 migration-safari-password-import-step4 = Klikit war "Dibab ur restr" amañ dindan ha dibabit ar restr ho peus enrollet
 migration-chrome-windows-password-import-steps-header = E-barzh Chrome:
 migration-manual-password-import-skip-button = Tremen
+migration-manual-password-import-cancel-button = Nullañ
 migration-manual-password-import-select-button = Diuzañ ar restr
 # Shown in the migration wizard after importing bookmarks from another
 # browser has completed.

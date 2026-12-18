@@ -9,6 +9,11 @@ customkeys-search = Klask:
 customkeys-file-unload-tab = Diskargañ an ivinell
 customkeys-dev-accessibility = Haezadusted
 
+## Confirmation dialogs
+
+customkeys-conflict-confirm-button-cancel = Nullañ
+customkeys-reset-all-confirm-button-cancel = Nullañ
+
 ## Sidebar
 
 # Search is a verb, as in "search through shortcuts".

@@ -303,6 +303,12 @@ newtab-wallpaper-dark-color = Furmoù ruz ha glas
 newtab-wallpaper-dark-panda = Panda ruz kuzhet er c’hoad
 newtab-wallpaper-dark-mountain = Menezioù
 
+## "Your images" is the folder of wallpapers someone has saved. A saved wallpaper
+## can be a file they uploaded, a Picture of the Day they chose to keep, or a
+## Firefox wallpaper kept for them when it was retired.
+
+newtab-wallpaper-remove-image-cancel = Nullañ
+
 ## Solid Colors
 
 newtab-wallpaper-blue = Glas
@@ -427,6 +433,7 @@ newtab-section-blocked-button = Stanket
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic-button = Stankañ { $topic }
+newtab-section-block-cancel-button = Nullañ
 
 ## Strings for custom wallpaper highlight
 
@@ -447,6 +454,14 @@ newtab-widget-lists-label-new =
     .label = Nevez
 newtab-widget-lists-menu-create = Krouiñ ur roll nevez
 newtab-widget-lists-input-menu-open-link = Digeriñ an ere
+newtab-widget-lists-edit-clear =
+    .aria-label = Nullañ
+    .title = Nullañ
+
+##
+
+newtab-sports-widget-cancel = Nullañ
+newtab-sports-widget-cancelled = Nullet
 
 ## Strings for the Clock widget
 

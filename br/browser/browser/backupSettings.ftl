@@ -16,6 +16,11 @@ settings-data-toggle-encryption-support-link = Gouzout hiroc’h
 turn-on-scheduled-backups-location-label = Lec’hiadur
 turn-on-scheduled-backups-location-choose-folder =
     .value = Dibab ul lec’hiadur
+turn-on-scheduled-backups-cancel-button = Nullañ
+
+## These strings are displayed in a modal when users want to turn off scheduled backups.
+
+turn-off-scheduled-backups-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want restore from a backup.
 

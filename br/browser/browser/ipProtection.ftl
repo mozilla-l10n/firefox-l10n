@@ -8,6 +8,11 @@
 ipprotection-connection-status-generic-error-description = Klaskit en-dro en un nebeut munutennoù.
 ipprotection-connection-status-generic-error-try-again = Klaskit en-dro diwezhatoc’h.
 
+## IP Protection dialogs
+
+ip-protection-delete-site-rule-cancel =
+    .label = Nullañ
+
 ## IP Protection alerts
 
 vpn-error-alert-body = Klaskit en-dro diwezhatoc’h.
