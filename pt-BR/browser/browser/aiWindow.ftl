@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Abrir páginas relacionadas a este f
 ai-smart-form-fill-close-review-button =
     .label = Fechar
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } origem
+       *[other] { $count } origens
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Mudar origens
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Mudar origens
+ai-smart-form-fill-saved-addresses-heading = Endereços salvos
 ai-smart-form-fill-suggested-tabs-heading = Abas sugeridas
 ai-smart-form-fill-other-tabs-heading = Outras abas
 # Variables:
@@ -483,3 +491,16 @@ ai-smart-form-fill-error-heading = As sugestões não foram adicionadas
 ai-smart-form-fill-error-description = Houve um erro. Para tentar novamente, selecione um campo do formulário e escolha Preencher a partir de origens.
 ai-smart-form-fill-try-again-button =
     .label = Tentar novamente
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tarefas
+    .tooltiptext = Tarefas
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tarefas
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Novas correspondências
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recentes
