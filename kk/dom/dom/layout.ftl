@@ -9,9 +9,29 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> элементінің "coords" атрибут пішімі "сол жақтан,үстінен,оң жақтан,астынан" пішіміне сәйкес келмейді.
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> элементінің "coords" атрибут пішімі "центр-x,центр-y,радиус" пішіміне сәйкес келмейді.
+layout-image-map-circle-negative-radius = <area shape="circle"> элементінің "coords" атрибутының радиусы теріс.
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> элементінің "coords" атрибутының пішімі "x1,y1,x2,y2 …" пішіміне сәйкес келмейді.
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> элементінің "coords" атрибутында соңғы "y" координатасы жоқ (дұрыс пішімі "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Бұл сайт айналдыруға байланысқан орналастыру эффектісін қолданатын сияқты. Бұл асинхронды емес панорамдаумен жақсы жұмыс істемеуі мүмкін, көбірек білу және оған байланысты құралдар және мүмкіндіктерді талқылау үшін { $url } шолыңыз!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = <html> элементін көрсету кезінде, <html> элементінде қолданылатын CSS "writing-mode", "direction" және "text-orientation" қасиеттері <body> элементінен есептелген мәндеріне алынады, <html> элементінің өздік мәндерінен емес. Бұл қасиеттерді :root CSS pseudo-класына орнатуды қарастырыңыз. Көбірек білу үшін, "The Principal Writing Mode" бөлімін { $url } жерінен қараңыз
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Айналдыру контейнерінде айналдыруды бекіту сөндірілді, өйткені сомалық ортақ ара қашықтықтың тым кіші болған кезіндегі ({ $average } пикс орташа, { $total } пикс барлығы) қатарлас келтірулер саны тым көп ({ $adjustments }).
+layout-forced-layout-start = Жайма беттің толық жүктелуіне дейін мәжбүрлі түрде орнатылды. Егер стильдер кестелері әлі жүктелмеген болса, стильдері жоқ мазмұн жарқылдауы мүмкін.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
