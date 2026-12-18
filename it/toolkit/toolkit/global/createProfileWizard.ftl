@@ -62,4 +62,3 @@ create-profile-name-exists = Esiste già un profilo con questo nome. Scegliere u
 
 create-profile-creation-failed-title = Creazione del profilo non riuscita
 create-profile-creation-failed-message = Il profilo non può essere creato. Probabilmente non è possibile scrivere nella cartella scelta.
-

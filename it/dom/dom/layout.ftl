@@ -125,4 +125,3 @@ css-media-query-invalid-feature-value = Rilevato valore non valido per media fea
 
 css-border-radius-too-large-dashed = Il raggio del bordo supera la dimensione massima consentita (100000px) per lo stile “dashed”. Il bordo verrà visualizzato come una linea continua.
 css-border-radius-too-large-dotted = Il raggio del bordo supera la dimensione massima consentita (100000px) per lo stile “dotted”. Il bordo verrà visualizzato come una linea continua.
-

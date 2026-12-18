@@ -41,4 +41,3 @@ password-manager-select-username = Selezionare le credenziali di accesso da aggi
 #   $username (String) - The username, or the text of password-manager-no-username-placeholder.
 #   $date (Date) - When the password was last changed.
 password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })
-
