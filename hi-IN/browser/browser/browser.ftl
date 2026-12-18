@@ -605,6 +605,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = ज़ूम स्तर पुन
 dynamic-shortcut-tooltip-zoom-reset = ज़ूम स्तर ({ $shortcut }) पुनः सेट करें
 dynamic-shortcut-tooltip-zoom-in = बड़ा करें ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = छोटा करें ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = रीडर व्यू ({ $shortcut }) टॉगल करें
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
