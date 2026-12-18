@@ -49,13 +49,13 @@ create-profile-choose-folder-title = בחירת תיקיית פרופיל
 
 create-profile-finish-text =
     { PLATFORM() ->
-        [macos] לחץ על "סיום" כדי ליצור פרופיל חדש זה.
-       *[other] לחץ על "סיום" כדי ליצור פרופיל חדש זה.
+        [macos] יש ללחוץ על ״סיום״ כדי ליצור פרופיל חדש זה.
+       *[other] יש ללחוץ על ״סיום״ כדי ליצור פרופיל חדש זה.
     }
-create-profile-name-empty = שם  פרופיל ריק אינו מורשה
+create-profile-name-empty = שם פרופיל ריק אינו מורשה
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
-create-profile-name-invalid-character = אין להשתמש בתו „{ $character }“ בשם לפרופיל. נא לבחור בשם אחר.
+create-profile-name-invalid-character = אין להשתמש בתו ״{ $character }״ בשם לפרופיל. נא לבחור בשם אחר.
 create-profile-name-exists = פרופיל בשם זה כבר קיים. נא לבחור בשם אחר.
 
 ## Prompt displayed when the profile couldn’t be created.
