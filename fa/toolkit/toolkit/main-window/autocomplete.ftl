@@ -27,6 +27,8 @@ autocomplete-use-generated-password = از یک گذرواژهٔ ایمن است
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } این گذرواژه را برای این وب‌سایت ذخیره خواهد کرد.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = از این وب‌سایت
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = ویرایش ورود
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = مدیریت گذرواژه‌ها
 
