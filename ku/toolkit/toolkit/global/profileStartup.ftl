@@ -9,6 +9,13 @@
 # Used as the title of the prompt, and as the label of the button closing
 # the running copy of the application.
 profile-locked-title = { -brand-product-name } bigire
+# Displayed when the running copy of the application can be closed
+# automatically.
+profile-locked-unlocker-message =
+    { PLATFORM() ->
+        [macos] Kopiyeke { -brand-product-name } jixwe vekiriye. Meşandina kopiya { -brand-product-name } 'ê dê vê bigire.
+       *[other] { -brand-product-name } jixwe dimeşe, lê bersivê nade. Ji bo vekirina pencereyeke nû divê pêvajoya { -brand-product-name }ê ya kevn bê girtin.
+    }
 
 ## Prompt displayed at startup when the profile can’t be found.
 
@@ -22,3 +29,7 @@ profile-missing-message = Profîla te ya { -brand-product-name } nayê barkirin.
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = Daneyên { -brand-product-name }ê yên kevn
