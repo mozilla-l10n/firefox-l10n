@@ -26,6 +26,12 @@ layout-scroll-linked-effect-found = ไซต์นี้ดูเหมือ�
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
 layout-principal-writing-mode-propagation-warning = เมื่อแสดงผลอิลิเมนต์ <html> ค่าของคุณสมบัติ CSS “writing-mode”, “direction”, และ “text-orientation” ที่ใช้บนอิลิเมนต์ <html> จะถูกนำมาจากค่าของอิลิเมนต์ <body> ที่คำนวณแล้ว ไม่ใช่จากค่าของตัวอิลิเมนต์ <html> เอง ให้พิจารณาตั้งค่าคุณสมบัติเหล่านี้บนคลาสแฝง CSS ใน :root สำหรับข้อมูลเพิ่มเติม ให้ดูที่ “The Principal Writing Mode” ใน { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = การกำหนดจุดยึดการเลื่อนถูกปิดใช้งานในตัวบรรจุการเลื่อนเนื่องจากมีการปรับเปลี่ยนอย่างต่อเนื่องมากเกินไป ({ $adjustments }) พร้อมระยะทางรวมที่น้อยเกินไป (เฉลี่ย { $average } px, รวม { $total } px)
+layout-forced-layout-start = เค้าโครงถูกบังคับก่อนที่หน้าจะโหลดอย่างครบถ้วน ถ้าสไตล์ชีตยังไม่ถูกโหลด สิ่งนี้อาจทำให้เนื้อหาที่ไม่มีการจัดรูปแบบแสดงผลแบบกะพริบได้
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
