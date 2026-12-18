@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Standardny zarědnik wužywaś
     .accesskey = S
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profilowy zarědnik wubraś
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klikniśo na Gótowo, aby toś ten nowy profil załožył.
+       *[other] Klikniśo na Dokóńcyś, aby toś ten nowy profil załožył.
+    }
+create-profile-name-empty = Prozne profilowe mě njejo dowólone.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Znamuško "{ $character }" njejo w profilowych mjenjach dowólone. Pšosym wubjeŕśo druge mě.
+create-profile-name-exists = Profil z toś tym mjenim južo eksistěrujo. Pšosym wubjeŕśo druge mě.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Załoženje profila njejo se raźiło
+create-profile-creation-failed-message = Profil njedajo se załožyś. Nejskerjej njejo móžno, do wubranego zarědnika pisaś.
