@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Ekki er hægt að k
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Skilgreiningu hent.
+css-declaration-skipped = Hoppaði yfir á næstu skilgreiningu.
+css-declaration-expected = Bjóst við skilgreiningu en fann ‘{ $snippet }’.
+css-unknown-property = Óþekktur eiginleiki ‘{ $snippet }’.
+css-value-parsing-error = Villa í þáttun á gildi fyrir ‘{ $snippet }’.
+css-unknown-at-rule = Óþekkt at-rule eða villa í þáttun at-rule ‘{ $snippet }’.
+css-namespace-unexpected-token = Óvænt teikni í @namespace: ‘{ $snippet }’.
+css-keyframes-bad-name = Bjóst við auðkenni fyrir nafn á @keyframes reglu.
+css-unknown-font-face-descriptor = Óþekkt lýsing ‘{ $snippet }’ í @font-face reglu.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = Ekki er hægt að k
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Reglusett hunsað vegna galla á veljara.
+css-selector-expected = Bjóst við veljara.
+css-selector-dangling-combinator = Ótengdur sameinari.
+css-class-selector-not-identifier = Bjóst við heiti fyrir veljara á klasa en fann ‘{ $snippet }’.
+css-type-selector-not-type = Bjóst við nafni staks eða ‘*’ en fann ‘{ $snippet }’.
+css-unknown-namespace-prefix = Óþekkt forskeyti á nafnsviði ‘{ $snippet }’.
+css-attribute-name-expected = Bjóst við heiti á eigindi en fann ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Bjóst við nafn eigindis eða nafnsviði en fann ‘{ $snippet }’.
+css-attribute-selector-no-bar = Bjóðst við ‘|’ en fann ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Óvænt teikn í eigindaveljara: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Bjóst við heiti eða streng fyrir gildi í veljara eigindis en fann ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Bjóst við heiti fyrir gerviklasa eða gervistak en fann ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Bjóst við enda á veljara eða gervi-klasa á eftir gervi-einindi en fann ‘{ $snippet }’.
+css-pseudo-selector-unknown = Óþekktur gerviklasi eða gervistak ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Bjóst við heiti fyrir gerviklasa breytu en fann ‘{ $snippet }’.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Óvæntur stjórnandi á lista af miðlum.
+css-media-query-unexpected-token = Óvænt teikn ‘‘{ $snippet }’ á lista yfir gagnamiðla.
+css-media-query-expected-feature-name = Bjóst við nafn miðilsaðgerðar en fann ‘{ $snippet }’.
+css-media-query-min-max-without-value = Miðilsaðgerð með min- eða max- verður að hafa gildi.
+css-media-query-invalid-feature-value = Fann ógilt gildi fyrir miðilsaðgerð.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Ramma radíus er of stór fyrir ‘dashed’ stíl (hámark er 100000px). Teiknað sem gegnheilt.
+css-border-radius-too-large-dotted = Radíus jaðars er of stór fyrir ‘dotted’ stíl (hámark er 100000px). Myndgert sem gegnheilt.
