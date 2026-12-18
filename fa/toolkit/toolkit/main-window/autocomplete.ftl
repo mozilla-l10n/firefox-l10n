@@ -19,6 +19,13 @@ autocomplete-import-learn-more = اطلاعات بیشتر
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = این اتصال امن نیست. اطلاعاتی که اینجا وارد می‌شوند ممکن است در معرض خطر باشند.
 
+## Login autocomplete
+
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = از این وب‌سایت
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = مدیریت گذرواژه‌ها
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
