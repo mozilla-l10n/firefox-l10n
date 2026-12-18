@@ -27,8 +27,14 @@ autocomplete-insecure-login-warning = Þessi tenging er ekki örugg. Öllum gög
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Nota öruggt útbúið lykilorð
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } mun vista þetta lykilorð fyrir þetta vefsvæði.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Af þessu vefsvæði
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Sýsla með lykilorð
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
