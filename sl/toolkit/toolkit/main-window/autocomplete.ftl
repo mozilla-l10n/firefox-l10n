@@ -25,6 +25,11 @@ autocomplete-import-learn-more = Več o tem
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Ta povezava ni varna. Prijave, ki jih vnesete, so lahko prestrežene.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Uporabi varno ustvarjeno geslo
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
