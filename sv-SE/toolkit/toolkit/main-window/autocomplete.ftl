@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Använd ett säkert genererat lösenord
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } kommer spara lösenordet för den här webbplatsen.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Från den här webbplatsen
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Redigera inloggning
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Hantera lösenord
 
