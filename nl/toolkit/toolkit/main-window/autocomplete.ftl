@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Een veilig aangemaakt wachtwoord gebruiken
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } zal dit wachtwoord voor deze website bewaren.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Van deze website
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Aanmelding bewerken
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Wachtwoorden beheren
 
