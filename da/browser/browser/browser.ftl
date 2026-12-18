@@ -1374,11 +1374,26 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Vis dine bogmærker ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Genindlæs nuværende side ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stop indlæsningen af denne side ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Åbn et nyt vindue ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Åbn et nyt faneblad ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Åbn et nyt faneblad  ({ $shortcut })
+    Tryk og hold for at åbne et nyt kontekst-faneblad
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Nulstil zoom-niveau ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Nulstil zoom-niveau ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom ind ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom ud ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Slå læsevisning til/fra ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Vælg kontekst for at åbne et nyt faneblad
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
