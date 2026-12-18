@@ -26,6 +26,13 @@ layout-compositor-animation-warning-content-too-large-area = Animaci nelze spust
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Animaci nelze spustit, protože je velikost rámce ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) příliš velká vzhledem k výřezu (větší než ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) nebo větší než maximální povolená ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Animace ‘transform’ u obsahu, který obsahuje prvky bez škálovatelnosti, nejsou v kompozitoru podporované
+layout-compositor-animation-warning-transform-svg = Animace „transform“ na prvcích se SVG transformacemi nelze spustit
+layout-compositor-animation-warning-transform-frame-inactive = Animaci nelze spustit, protože rámec nebyl označen jako aktivní pro „transform“ animace
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Animaci vlastnosti ‘transform‘ nelze spustit v kompozitoru, protože vlastnosti související s transformací jsou přepsány pravidly !important
+layout-compositor-animation-warning-opacity-frame-inactive = Animaci nelze spustit, protože rámec nebyl označen jako aktivní pro „opacity“ animace
+layout-compositor-animation-warning-has-rendering-observer = Animaci nelze spustit, protože má prvek nastaven observer překreslování (-moz-element nebo SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Animace ’background-color’ nelze spustit v kompozitoru s klíčovým rámcem ’current-color’.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
