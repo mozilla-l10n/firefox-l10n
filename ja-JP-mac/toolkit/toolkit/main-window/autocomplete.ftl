@@ -34,6 +34,8 @@ autocomplete-use-generated-password = 安全に生成されたパスワードを
 autocomplete-generated-password-will-be-saved = このウェブサイトのパスワードとして { -brand-shorter-name } に保存されます。
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = このウェブサイトから
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = ログイン情報を編集
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = パスワードを管理
 
