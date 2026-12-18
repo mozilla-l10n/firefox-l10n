@@ -1394,6 +1394,8 @@ dynamic-shortcut-tooltip-new-tab = Yeni sekme aç ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Yeni sekme aç ({ $shortcut })
     Yeni bir kapsayıcı sekme açmak için basılı tutun
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Yakınlaştırma düzeyini sıfırla ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Yakınlaştırma düzeyini sıfırla ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Yakınlaştır ({ $shortcut })
