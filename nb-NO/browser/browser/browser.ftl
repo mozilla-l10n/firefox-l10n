@@ -1383,6 +1383,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Vis bokmerkene ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Oppdater denne siden ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stopp lasting av denne siden ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Viser fremdriften til pågående nedlastinger ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Vis vinduet i fullskjerm ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Åpne et nytt vindu ({ $shortcut })
@@ -1391,6 +1393,8 @@ dynamic-shortcut-tooltip-new-tab = Åpne en ny fane ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Åpne en ny fane ({ $shortcut })
     Trykk og hold nede for å åpne en ny beholderfane
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Tilbakestill zoom ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Tilbakestill zoom-nivå ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Zoom inn ({ $shortcut })
