@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = U
 profile-has-selectable-profiles-title = Ne eblas forigi profilon kiu estas ligita al aliaj profiloj
 profile-has-selectable-profiles-message = Por forigi tiun ĉi profilon malfermu ĝin kaj elektu "Administri profilojn" el la sekcio Profiloj en la menuo de { -brand-short-name }. Post forigo de ĉiu aldona profilo kreita tie vi povos reiri al about:profiles kaj forigi tiun ĉi profilon.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Restartigi { -brand-short-name }
+profile-selection-flush-failed-exit-button = Fini
