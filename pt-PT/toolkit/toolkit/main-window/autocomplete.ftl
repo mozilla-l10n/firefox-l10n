@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Utilizar uma palavra-passe gerada com segu
 autocomplete-generated-password-will-be-saved = O { -brand-shorter-name } irá guardar esta palavra-passe para este site.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Deste site
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Editar dados de início de sessão
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Gerir palavras-passe
 
