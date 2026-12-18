@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Eigindið “coords” fyrir <area shape="rect"> tagið er ekki á “vinstri,efst,hægri,neðst” sniði.
+layout-image-map-circle-wrong-number-of-coords = Eigindið “coords” fyrir <area shape="circle"> tagið er ekki á “center-x,center-y,radius” sniði.
+layout-image-map-circle-negative-radius = Eigindið “coords” fyrir <area shape="circle"> tagið er með neikvæðan radíus.
+layout-image-map-poly-wrong-number-of-coords = Eigindið “coords” fyrir <area shape="poly"> tagið er ekki á “x1,y1,x2,y2 …” sniði.
+layout-image-map-poly-odd-number-of-coords = Eigindið “coords” fyrir <area shape="poly"> merkið vantar seinasta “y” hnitið (rétt snið er “x1,y1,x2,y2 …”).
 
 ##
 
