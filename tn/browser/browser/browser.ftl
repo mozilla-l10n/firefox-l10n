@@ -328,6 +328,23 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Godisa
     .tooltiptext = Godisa
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Bontsha matshwaotsebe a gago ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Bontsha kgatelopele ya dikopololo tse di tsweletseng ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Bontsha window ka sekerini se se tletseng ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Bula window e ntšha ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Bula thebe e ntšha ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
