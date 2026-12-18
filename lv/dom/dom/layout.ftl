@@ -19,7 +19,7 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> taga īpašība
 
 # Variables:
 #   $url (String) - URL of a page with more information about scroll-linked effects.
-layout-scroll-linked-effect-found = Šķiet, ka šī vietne izmanto ar ritināšanu saistītu pozicionēšanas efektu. Tas var nedarboties labi ar asinhronu panoramēšanu; skatiet { $url } , lai iegūtu sīkāku informāciju un pievienotos diskusijai par saistītajiem rīkiem un funkcijām!
+layout-scroll-linked-effect-found = Šķiet, ka šī vietne izmanto ar ritināšanu saistītu novietošanas efektu. Tas var nedarboties labi ar asinhronu panoramēšanu. Skatīt { $url } , lai iegūtu vairāk informācijas un pievienotos apspriedei par saistītajiem rīkiem un iespējām.
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.

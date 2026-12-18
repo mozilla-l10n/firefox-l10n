@@ -679,16 +679,16 @@ smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name } uzdevumi
 smartwindow-tasks-page-unavailable-message = Uzzini vairāk <a data-l10n-name="smart-window-link">par { -smart-window-brand-name }</a>!
 smartwindow-tasks-page-blocked-title = { -smart-window-brand-name } uzdevumi ir liegti MI vadīklās
 smartwindow-tasks-page-empty-description = Izveido uzdevumu, lai izsekotu cenas vai saturu izvēlētajās lapās. Tu saņemsi paziņojumu, kad { -smart-window-brand-name } atradīs atbilstību.
-smartwindow-tasks-page-empty-title = Skatieties, kas ir svarīgs
+smartwindow-tasks-page-empty-title = Vērot būtisko
 # Heading for the group of active tasks on the Tasks page.
-smartwindow-tasks-page-group-active = Aktīvs
+smartwindow-tasks-page-group-active = Darbībā
 # Heading for the group of paused tasks on the Tasks page.
-smartwindow-tasks-page-group-paused = Apturēts
+smartwindow-tasks-page-group-paused = Apstādināts
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group
 #   $limit (number) - The maximum number of tasks the group can hold
-smartwindow-tasks-page-group-count-of-limit = { $count } no { $limit }
+smartwindow-tasks-page-group-count-of-limit = { $count }. no { $limit }
 # Shown next to a group heading. Only the number. Localizers can add
 # surrounding punctuation if their locale needs it.
 # Variables:
