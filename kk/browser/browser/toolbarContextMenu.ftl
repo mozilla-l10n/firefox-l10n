@@ -30,18 +30,18 @@ toolbar-context-menu-reopen-closed-tabs =
         }
     .accesskey = й
 toolbar-context-turn-on-vertical-tabs2 =
-    .label = Вертикалды беттерді іске қосу
-    .accesskey = В
+    .label = Тік беттерді қосу
+    .accesskey = Т
 toolbar-context-turn-off-vertical-tabs2 =
-    .label = Вертикалды беттерді сөндіру
-    .accesskey = В
+    .label = Тік беттерді сөндіру
+    .accesskey = Т
 toolbar-context-customize-sidebar2 =
     .label = Бүйір панелін баптау
     .accesskey = Б
 toolbar-context-turn-on-vertical-tabs =
-    .label = Вертикалды беттерді іске қосу
+    .label = Тік беттерді қосу
 toolbar-context-turn-off-vertical-tabs =
-    .label = Вертикалды беттерді сөндіру
+    .label = Тік беттерді сөндіру
 toolbar-context-customize-sidebar =
     .label = Бүйір панелін баптау
 toolbar-context-menu-manage-extension =
@@ -54,13 +54,13 @@ toolbar-context-menu-remove-extension =
 # a user can use this command to submit to Mozilla an abuse report
 # related to that extension. "Report" is a verb.
 toolbar-context-menu-report-extension =
-    .label = Кеңейтуді хабарлау
+    .label = Кеңейту туралы шағым жіберу
     .accesskey = у
 # Can appear on the same context menu as toolbar-context-menu-menu-bar-cmd
 # ("Menu Bar") and personalbarCmd ("Bookmarks Toolbar"), so they should
 # have different access keys.
 toolbar-context-menu-pin-to-overflow-menu =
-    .label = Қайта аймалау мәзіріне бекіту
+    .label = Қосымша саймандар мәзіріне бекіту
     .accesskey = к
 toolbar-context-menu-auto-hide-downloads-button-2 =
     .label = Бос болған кезде батырманы жасыру
@@ -70,21 +70,21 @@ toolbar-context-menu-always-open-downloads-panel =
     .accesskey = с
 # Label of checkbox menu item to toggle visibility of Extensions Button.
 toolbar-context-menu-always-show-extensions-button =
-    .label = Құралдар тақтасында әрқашан көрсету
+    .label = Саймандар панелінде әрқашан көрсету
     .accesskey = а
 toolbar-context-menu-remove-from-toolbar =
-    .label = Құралдар панелінен өшіру
-    .accesskey = ш
+    .label = Саймандар панелінен алып тастау
+    .accesskey = п
 toolbar-context-menu-view-customize-toolbar =
     .label = Баптау…
     .accesskey = а
 toolbar-context-menu-view-customize-toolbar-2 =
-    .label = Құралдар панелін баптау…
+    .label = Саймандар панелін баптау…
     .accesskey = п
 # This is only ever shown when toolbar-context-menu-pin-to-overflow-menu
 # is hidden, so they can share access keys.
 toolbar-context-menu-pin-to-toolbar =
-    .label = Құралдар панеліне бекіту
+    .label = Саймандар панеліне бекіту
     .accesskey = б
 toolbar-context-menu-bookmarks-toolbar-always-show-2 =
     .label = Әрқашан көрсету

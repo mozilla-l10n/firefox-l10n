@@ -12,17 +12,17 @@ unified-extensions-header-title = Кеңейтулер
 unified-extensions-manage-extensions =
     .label = Кеңейтулерді басқару
 unified-extensions-discover-extensions =
-    .label = Көбірек кеңейтулерді табу
-unified-extensions-empty-reason-private-browsing-not-allowed = Сізде кеңейтулер орнатылған, бірақ жеке терезелерде іске қосылмаған
-unified-extensions-empty-reason-extension-not-enabled = Сізде кеңейнулер орнатылған, бірақ іске қосылмаған
+    .label = Басқа кеңейтулерді табу
+unified-extensions-empty-reason-private-browsing-not-allowed = Орнатылған кеңейтулер жекелік шолу терезелерінде қосылмаған
+unified-extensions-empty-reason-extension-not-enabled = Орнатылған кеңейтулер қосылмаған
 # In this headline, "go a long way", means that even a small number of extensions can have a big impact.
-unified-extensions-empty-reason-zero-extensions-onboarding2 = Бірнеше кеңейту де үлкен көмек береді
+unified-extensions-empty-reason-zero-extensions-onboarding2 = Бірнеше кеңейтудің өзі көп көмектеседі
 # In this headline, “Level up” means to enhance your browsing experience.
 unified-extensions-empty-reason-zero-extensions-onboarding = Кеңейтулер арқылы шолу мүмкіндіктерін арттырыңыз
-unified-extensions-empty-content-explain-enable2 = Оларды баптауларда іске қосу үшін, “{ unified-extensions-manage-extensions.label }” таңдаңыз.
-unified-extensions-empty-content-explain-manage2 = Баптаударда оларды басқару үшін “{ unified-extensions-manage-extensions.label }” таңдаңыз.
-unified-extensions-empty-content-explain-extensions-onboarding2 = Назар аударуды, жекелікті және т.б. жақсартуға көмектесетін ұсыныстарымыз бар.
-unified-extensions-empty-content-explain-extensions-onboarding = { -brand-short-name } жұмысы мен сыртқы түрін өзгерту немесе жекелік пен қауіпсіздікті арттыру арқылы оны жекешелендіріңіз.
+unified-extensions-empty-content-explain-enable2 = Кеңейтулерді баптаулардан қосу үшін «{ unified-extensions-manage-extensions.label }» тармағын таңдаңыз.
+unified-extensions-empty-content-explain-manage2 = Кеңейтулерді баптаулардан басқару үшін «{ unified-extensions-manage-extensions.label }» тармағын таңдаңыз.
+unified-extensions-empty-content-explain-extensions-onboarding2 = Назарыңызды сақтауға, жекелігіңізді қорғауға және шолуды жақсартуға көмектесетін кеңейтулерді ұсынамыз.
+unified-extensions-empty-content-explain-extensions-onboarding = { -brand-short-name } браузерінің көрінісі мен жұмысын өзіңізге бейімдеңіз немесе жекелік пен қауіпсіздікті күшейтіңіз.
 
 ## An extension in the main list
 
@@ -31,22 +31,22 @@ unified-extensions-empty-content-explain-extensions-onboarding = { -brand-short-
 # Variables:
 #   $extensionName (String) - Name of the extension
 unified-extensions-item-open-menu =
-    .aria-label = { $extensionName } үшін мәзірді ашу
+    .aria-label = { $extensionName } кеңейтуінің мәзірін ашу
 unified-extensions-item-message-manage = Кеңейтуді басқару
 # Variables:
 #   $extensionName (String) - Name of the user-enabled soft-blocked extension.
-unified-extensions-item-messagebar-softblocked2 = { $extensionName } шектелген. Оны пайдалану қауіпті болуы мүмкін.
+unified-extensions-item-messagebar-softblocked2 = { $extensionName } кеңейтуіне шектеу қойылған. Оны пайдалану қауіпті болуы мүмкін.
 
 ## Extension's context menu
 
 unified-extensions-context-menu-pin-to-toolbar =
-    .label = Құралдар панеліне бекіту
+    .label = Саймандар панеліне бекіту
 unified-extensions-context-menu-manage-extension =
     .label = Кеңейтуді басқару
 unified-extensions-context-menu-remove-extension =
     .label = Кеңейтуді өшіру
 unified-extensions-context-menu-report-extension =
-    .label = Кеңейтуді хабарлау
+    .label = Кеңейту туралы шағым жіберу
 unified-extensions-context-menu-move-widget-up =
     .label = Жоғары жылжыту
 unified-extensions-context-menu-move-widget-down =
@@ -56,37 +56,41 @@ unified-extensions-context-menu-move-widget-down =
 
 # .heading is processed by moz-message-bar to be used as a heading attribute
 unified-extensions-mb-quarantined-domain-message-3 =
-    .heading = Кейбір кеңейтулер рұқсат етілмеген
-    .message = Деректеріңізді қорғау үшін кейбір кеңейтулер бұл сайттағы деректерді оқи немесе өзгерте алмайды. { -vendor-short-name } арқылы шектелген сайттарға рұқсат беру үшін кеңейту параметрлерін пайдаланыңыз.
+    .heading = Кей кеңейтулерге рұқсат берілмеген
+    .message = Деректеріңізді қорғау үшін кейбір кеңейтулер бұл сайттағы деректерді оқи немесе өзгерте алмайды. { -vendor-short-name } ұйымы шектеу қойған сайттарда кеңейтуге рұқсат беру үшін оның баптауларын пайдаланыңыз.
 unified-extensions-mb-quarantined-domain-learn-more = Көбірек білу
-    .aria-label = Көбірек білу: Кейбір кеңейтулер рұқсат етілмеген
+    .aria-label = Кей кеңейтулерге неге рұқсат берілмегенін білу
 unified-extensions-mb-about-addons-link = Кеңейту баптауларына өту
 # Variables:
 #   $extensionName (String) - Name of the extension disabled through a soft-block.
 unified-extensions-mb-blocklist-warning-single2 =
-    .heading = { $extensionName } сөндірілген
-    .message = Бұл кеңейтуге шектеу қойылған және ол сөндірілді. Оны баптаулар арқылы іске қосуға болады, бірақ бұл қауіпті болуы мүмкін.
+    .heading = { $extensionName } сөндірілді
+    .message =
+        Бұл кеңейтуге шектеу қойылған және ол сөндірілді.
+        Оны баптаулар арқылы іске қосуға болады, бірақ бұл қауіпті болуы мүмкін.
 # Variables:
 #   $extensionName (String) - Name of the extension disabled through a hard-block.
 unified-extensions-mb-blocklist-error-single =
     .heading = { $extensionName } сөндірілді
-    .message = Бұл кеңейту Mozilla саясаттарын бұзады және сөндірілді.
+    .message = Бұл кеңейту Mozilla саясаттарын бұзғаны үшін сөндірілді.
 # Variables:
 #   $extensionsCount (Number) - Number of extensions disabled through both soft and hard-blocks (always going to be greater than 1)
 unified-extensions-mb-blocklist-warning-multiple2 =
     .heading =
         { $extensionsCount ->
-            [one] { $extensionsCount } кеңейту сөндірілген
-           *[other] { $extensionsCount } кеңейту сөндірілген
+            [one] { $extensionsCount } кеңейту сөндірілді
+           *[other] { $extensionsCount } кеңейту сөндірілді
         }
-    .message = Кеңейтулеріңіздің кейбіреулеріне шектеу қойылған және олар сөндірілді. Оларды баптаулар арқылы іске қосуға болады, бірақ бұл қауіпті болуы мүмкін.
+    .message =
+        Кеңейтулеріңіздің кейбіріне шектеу қойылып, олар сөндірілді.
+        Оларды баптаулар арқылы іске қосуға болады, бірақ бұл қауіпті болуы мүмкін.
 # Variables:
 #   $extensionsCount (Number) - Number of extensions disabled through hard-blocks.
 unified-extensions-mb-blocklist-error-multiple =
     .heading =
         { $extensionsCount ->
-           *[other] { $extensionsCount } кеңейту сөндірілген
+           *[other] { $extensionsCount } кеңейту сөндірілді
         }
-    .message = Кейбір кеңейтулеріңіз Mozilla саясатын бұзғаны үшін сөндірілген.
+    .message = Кейбір кеңейтулеріңіз Mozilla саясаттарын бұзғаны үшін сөндірілді.
 unified-extensions-notice-safe-mode =
-    .message = Барлық кеңейтулер Мәселелерді шешу режимімен сөндірілген.
+    .message = Барлық кеңейтулер мәселелерді шешу режимінде сөндірілді.

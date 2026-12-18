@@ -4,19 +4,19 @@
 
 # Dialog close button
 spotlight-dialog-close-button =
-    .title = Жабу
     .aria-label = Жабу
+    .title = Жабу
 
 ## Mobile download button strings
 
 spotlight-android-marketplace-button =
-    .title = Оны Google Play ішінен алыңыз
+    .title = Google Play дүкенінен алу
 spotlight-ios-marketplace-button =
-    .title = App Store ішінен жүктеп алыңыз
+    .title = App Store дүкенінен жүктеп алу
 
 ## Firefox Focus promo message strings
 
 spotlight-focus-promo-title = { -focus-brand-name } алу
 spotlight-focus-promo-subtitle = Жүктеп алу үшін QR кодын сканерлеңіз.
 spotlight-focus-promo-qr-code =
-    .alt = { -focus-brand-name } алу үшін QR кодын сканерлеңіз
+    .alt = { -focus-brand-name } қолданбасын жүктеп алу үшін QR кодын сканерлеңіз

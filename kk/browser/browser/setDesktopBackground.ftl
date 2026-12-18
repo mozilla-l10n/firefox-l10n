@@ -3,29 +3,29 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 set-desktop-background-window =
-    .title = Жұмыс үстелінің суреті ретінде орнату
+    .title = Жұмыс үстелінің фоны ретінде орнату
 set-desktop-background-accept =
-    .label = Жұмыс үстелінің суреті ретінде орнату
+    .label = Жұмыс үстелінің фоны ретінде орнату
 open-desktop-prefs =
     .label = Жұмыс үстелінің баптауларын ашу
 set-desktop-background-downloading =
-    .label = Суретті сақтау жүріп жатыр…
-set-background-preview-unavailable = Алдын-ала қарау қолжетімсіз
+    .label = Сурет сақталуда…
+set-background-preview-unavailable = Алдын ала қарау қолжетімсіз
 # Name of the file that will be used as the desktop background. The
 # extension ".png" is added by the browser.
-set-desktop-background-filename = Жұмыс үстелінің суреті
+set-desktop-background-filename = Жұмыс үстелінің фоны
 # This refers to the wallpaper "spanning" multiple monitors when the
 # user has more than one. Only some of the entire image will be on
 # each monitor. This should ideally match the wording in Windows' own
 # Desktop Background settings page.
 set-background-span =
-    .label = Созылуы
+    .label = Экрандарға жаю
 set-background-color = Түсі:
 set-background-position = Орналасуы:
 set-background-tile =
-    .label = Қасында
+    .label = Қайталап орналастыру
 set-background-center =
-    .label = Ортасына қарай
+    .label = Ортаға қою
 set-background-stretch =
     .label = Созу
 set-background-fill =

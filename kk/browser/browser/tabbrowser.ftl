@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 tabbrowser-empty-tab-title = Жаңа бет
-tabbrowser-empty-private-tab-title = Жаңа жекелік беті
+tabbrowser-empty-private-tab-title = Жаңа жекелік шолу беті
 tabbrowser-menuitem-close-tab =
     .label = Бетті жабу
 tabbrowser-menuitem-close =
@@ -33,9 +33,9 @@ tabbrowser-close-tabs-button =
            *[other] { $tabCount } бетті жабу
         }
 tab-splitview-splitter =
-    .aria-label = Бөлінген көрініс беттерінің өлшемін өзгерту
+    .aria-label = Бөлінген көріністегі беттердің өлшемін өзгерту
 tab-devtools-splitter =
-    .aria-label = Әзірлеуші құралдары панелінің өлшемін өзгерту
+    .aria-label = Әзірлеуші саймандары панелінің өлшемін өзгерту
 # Used for the "Add to Group" submenu when opened on a split view.
 # The split view's two tabs are added to the group together.
 tab-context-add-split-view-to-group =
@@ -52,44 +52,44 @@ tabbrowser-mute-tab-audio-tooltip =
     .label =
         { $tabCount ->
             [one] Бет дыбысын басу ({ $shortcut })
-           *[other] { $tabCount } бет дыбысын басу ({ $shortcut })
+           *[other] { $tabCount } беттің дыбысын басу ({ $shortcut })
         }
 # Variables:
 #   $shortcut (String): The keyboard shortcut for "Unmute tab".
 tabbrowser-unmute-tab-audio-tooltip =
     .label =
         { $tabCount ->
-            [one] Бет дыбысын іске қосу ({ $shortcut })
-           *[other] { $tabCount } бет дыбысын іске қосу ({ $shortcut })
+            [one] Бет дыбысын қосу ({ $shortcut })
+           *[other] { $tabCount } беттің дыбысын қосу ({ $shortcut })
         }
 tabbrowser-mute-tab-audio-background-tooltip =
     .label =
         { $tabCount ->
             [one] Бет дыбысын басу
-           *[other] { $tabCount } бет дыбысын басу
+           *[other] { $tabCount } беттің дыбысын басу
         }
 tabbrowser-unmute-tab-audio-background-tooltip =
     .label =
         { $tabCount ->
-            [one] Бет дыбысын іске қосу
-           *[other] { $tabCount } бет дыбысын іске қосу
+            [one] Бет дыбысын қосу
+           *[other] { $tabCount } беттің дыбысын қосу
         }
 tabbrowser-unblock-tab-audio-tooltip =
     .label =
         { $tabCount ->
-            [one] Бетті ойнату
-           *[other] { $tabCount } бетті ойнату
+            [one] Беттегі дыбысты ойнату
+           *[other] { $tabCount } беттегі дыбысты ойнату
         }
 
 ## Tooltips for tab audio control
 
 tabbrowser-unmute-tab-audio-aria-label =
-    .aria-label = Бет дыбысын іске қосу
+    .aria-label = Бет дыбысын қосу
 tabbrowser-mute-tab-audio-aria-label =
     .aria-label = Бет дыбысын басу
 # Used to unblock a tab with audio from autoplaying
 tabbrowser-unblock-tab-audio-aria-label =
-    .aria-label = Бетті ойнату
+    .aria-label = Беттегі дыбысты ойнату
 
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
@@ -117,20 +117,20 @@ tabbrowser-confirm-close-windows-button =
 ## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
 ## Windows does not show a prompt on quit when using the keyboard shortcut by default.
 
-tabbrowser-confirm-close-tabs-with-key-title = Терезені жауып, { -brand-short-name } жұмысын аяқтау керек пе?
-tabbrowser-confirm-close-tabs-with-key-button = { -brand-short-name } жұмысын аяқтау
+tabbrowser-confirm-close-tabs-with-key-title = Терезені жауып, { -brand-short-name } браузерінен шығу керек пе?
+tabbrowser-confirm-close-tabs-with-key-button = { -brand-short-name } браузерінен шығу
 # Variables:
 #   $quitKey (String): the text of the keyboard shortcut for quitting.
-tabbrowser-ask-close-tabs-with-key-checkbox = { $quitKey } көмегімен шығу алдында сұрау
+tabbrowser-ask-close-tabs-with-key-checkbox = { $quitKey } пернелер тіркесімімен шығар алдында сұрау
 
 ## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
 ## and browser.warnOnQuitShortcut is true.
 
-tabbrowser-confirm-close-warn-shortcut-title = { -brand-short-name } ішінен шығу керек пе немесе ағымдағы бетті жабу керек пе?
+tabbrowser-confirm-close-warn-shortcut-title = { -brand-short-name } браузерінен шығу керек пе, әлде ағымдағы бетті жабу керек пе?
 tabbrowser-confirm-close-windows-warn-shortcut-button =
     { PLATFORM() ->
-        [windows] { -brand-short-name } жұмысын аяқтау
-       *[other] { -brand-short-name } жұмысын аяқтау
+        [windows] { -brand-short-name } браузерінен шығу
+       *[other] { -brand-short-name } браузерінен шығу
     }
 tabbrowser-confirm-close-tab-only-button = Ағымдағы бетті жабу
 
@@ -141,16 +141,16 @@ tabbrowser-confirm-open-multiple-tabs-title = Ашуды растау
 #   $tabCount (Number): The number of tabs that will be opened.
 tabbrowser-confirm-open-multiple-tabs-message =
     { $tabCount ->
-       *[other] Сіз { $tabCount } бетті ашуға таңдадыңыз. Бұл { -brand-short-name } жұмысын біразға бөгеу мүмкін. Осыны растайсыз ба?
+       *[other] { $tabCount } бет ашылғалы тұр. Беттер жүктелгенше { -brand-short-name } браузері баяулауы мүмкін. Жалғастыру керек пе?
     }
 tabbrowser-confirm-open-multiple-tabs-button = Беттерді ашу
-tabbrowser-confirm-open-multiple-tabs-checkbox = { -brand-short-name } жұмысын бөгей алатын, беттердің көп санын ашқанда мені ескерту
+tabbrowser-confirm-open-multiple-tabs-checkbox = { -brand-short-name } браузері көп бет ашқанда баяулауы мүмкін болса, ескерту
 
 ## Confirmation dialog for enabling caret browsing
 
 tabbrowser-confirm-caretbrowsing-title = Белсенді курсор
-tabbrowser-confirm-caretbrowsing-message = F7 батырмасы белсенді курсор режимін іске қосады немесе сөндіреді. Осы режимде, курсорды бетке орналастырып, мәтінді пернетақтамен ерекшелей аласыз. Осы режимді іске қосу керек пе?
-tabbrowser-confirm-caretbrowsing-checkbox = Осы сұхбат терезесін маған келесі ретте көрсетпеу.
+tabbrowser-confirm-caretbrowsing-message = F7 пернесі белсенді курсор режимін қосады немесе сөндіреді. Бұл режимде веб-бетте жылжымалы курсор пайда болады, сол арқылы мәтінді пернетақтамен таңдай аласыз. Режимді қосу керек пе?
+tabbrowser-confirm-caretbrowsing-checkbox = Бұл диалог терезесін қайта көрсетпеу.
 
 ## Confirmation dialog for closing all duplicate tabs
 
@@ -163,16 +163,16 @@ tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Беттерді 
 ## Confirmation dialog when reloading a page that was the result of a form
 ## submission.
 
-tabbrowser-confirm-repost-message = Бұл парақты көрсету үшін, { -brand-short-name } ертерек орындалған кейбір әрекетті (іздеу не растау сияқты) қайталайтын мәліметті жіберуі керек.
-tabbrowser-confirm-repost-resend-button = Қайтадан жіберу
+tabbrowser-confirm-repost-message = Бұл бетті көрсету үшін { -brand-short-name } браузері ақпаратты қайта жіберуі керек. Сол кезде бұрын орындалған әрекет, мысалы, іздеу немесе тапсырысты растау, қайталанады.
+tabbrowser-confirm-repost-resend-button = Қайта жіберу
 
 ##
 
 # Variables:
 #   $domain (String): URL of the page that is trying to steal focus.
 tabbrowser-allow-dialogs-to-get-focus =
-    .label = { $domain } жіберген осындай хабарламаларға сізді ол бетке апаруға рұқсат ету
-tabbrowser-customizemode-tab-title = { -brand-short-name } баптау
+    .label = { $domain } сайты осындай хабар көрсеткенде сол бетке ауысуға рұқсат беру
+tabbrowser-customizemode-tab-title = { -brand-short-name } браузерін баптау
 
 ## Context menu buttons, of which only one will be visible at a time
 
@@ -183,28 +183,28 @@ tabbrowser-context-mute-tab2 =
     .label = Дыбысын сөндіру
     .accesskey = с
 tabbrowser-context-unmute-tab =
-    .label = Бет дыбысын іске қосу
+    .label = Бет дыбысын қосу
     .accesskey = с
 tabbrowser-context-unmute-tab2 =
-    .label = Дыбысын іске қосу
+    .label = Дыбысын қосу
     .accesskey = с
 # The accesskey should match the accesskey for tabbrowser-context-mute-tab
 tabbrowser-context-mute-selected-tabs =
-    .label = Беттер дыбысын басу
+    .label = Беттердің дыбысын басу
     .accesskey = б
 # The accesskey should match the accesskey for tabbrowser-context-unmute-tab
 tabbrowser-context-unmute-selected-tabs =
-    .label = Беттер дыбысын іске қосу
-    .accesskey = о
+    .label = Беттердің дыбысын қосу
+    .accesskey = с
 # This string is used as an additional tooltip and accessibility description for tabs playing audio
-tabbrowser-tab-audio-playing-description = Аудио ойнату
+tabbrowser-tab-audio-playing-description = Аудио ойнатылуда
 
 ## Ctrl-Tab dialog
 
 # Variables:
 #   $tabCount (Number): The number of tabs in the current browser window. It will always be 2 at least.
 tabbrowser-ctrl-tab-list-all-tabs =
-    .label = Барлық { $tabCount } бетті тізіп шығару
+    .label = Барлық { $tabCount } бетті көрсету
 
 ## Tab manager menu buttons
 ## Variables:
@@ -214,7 +214,7 @@ tabbrowser-ctrl-tab-list-all-tabs =
 tabbrowser-manager-mute-tab =
     .tooltiptext = Бет дыбысын басу
 tabbrowser-manager-unmute-tab =
-    .tooltiptext = Бет дыбысын іске қосу
+    .tooltiptext = Бет дыбысын қосу
 tabbrowser-manager-close-tab =
     .tooltiptext = Бетті жабу
 # This is for tab groups that have been "saved and closed" (see tab-group-editor-action-save). It does
@@ -224,11 +224,11 @@ tabbrowser-manager-closed-tab-group =
     .tooltiptext = { $tabGroupName } — Жабылған
 # .aria-description is read by screen readers after the tab group's name.
 tabbrowser-manager-current-window-tab-group-expanded =
-    .aria-description = { $tabGroupName } — топтар беті
+    .aria-description = { $tabGroupName } — Беттер тобы
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Ағымдағы терезе
 tabbrowser-manager-current-window-tab-group-collapsed =
-    .aria-description = { $tabGroupName } — Бүктелген беттер тобы
+    .aria-description = { $tabGroupName } — Жиылған беттер тобы
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Ағымдағы терезе
 tabbrowser-manager-current-window-tab-group =
@@ -239,9 +239,9 @@ tabbrowser-manager-current-window-tab-group =
 
 tab-group-editor-title-create = Беттер тобын жасау
 tab-group-editor-title-edit = Беттер тобын басқару
-tab-group-editor-name-label = Аты
+tab-group-editor-name-label = Атауы
 tab-group-editor-name-field =
-    .placeholder = Мысалы: Шоппинг
+    .placeholder = Мысалы: Сатып алулар
 tab-group-editor-cancel =
     .label = Бас тарту
     .accesskey = с
@@ -268,11 +268,11 @@ tab-group-editor-color-selector2-red = Қызыл
 tab-group-menu-closed-tab-group =
     .label = { $tabGroupName }
     .title = { $tabGroupName } — Жабылған
-tab-group-description = { $tabGroupName } — топтар беті
-tab-group-label-tooltip-collapsed = { $tabGroupName } — Бүктелген
-tab-group-label-tooltip-expanded = { $tabGroupName } — Жазық етілген
+tab-group-description = { $tabGroupName } — Беттер тобы
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Жиылған
+tab-group-label-tooltip-expanded = { $tabGroupName } — Жайылған
 tab-group-preview-name =
-    .aria-label = Қайырылған топтағы беттер
+    .aria-label = Жиылған топтағы беттер
 tab-context-unnamed-group =
     .label = Атаусыз топ
 tab-group-name-default = Атаусыз топ
@@ -320,20 +320,20 @@ tab-context-move-split-view-to-new-group =
     .label =
         { $splitViewCount ->
             [1] Бөлінген көріністі жаңа топқа қосу
-           *[other] Add Split Views to New Group
+           *[other] Бөлінген көріністерді жаңа топқа қосу
         }
     .accesskey = т
 tab-context-move-split-view-to-group =
     .label =
         { $splitViewCount ->
             [1] Бөлінген көріністі топқа қосу
-           *[other] Add Split Views to Group
+           *[other] Бөлінген көріністерді топқа қосу
         }
     .accesskey = т
 tab-context-move-tab-to-group-saved-groups =
-    .label = Жабық топтар
+    .label = Жабылған топтар
 tab-group-editor-action-new-tab =
-    .label = Топтағы жаңа бет
+    .label = Топта жаңа бет ашу
 tab-group-editor-action-new-window =
     .label = Топты жаңа терезеге жылжыту
 # Variables:
@@ -342,10 +342,10 @@ tab-group-editor-action-copy-links =
     .label =
         { $linkCount ->
             [1] Топтағы сілтемені көшіру
-           *[other] Copy { $linkCount } links in group
+           *[other] Топтағы { $linkCount } сілтемені көшіру
         }
 tab-group-editor-action-save =
-    .label = Сақтау және топты жабу
+    .label = Топты сақтау және жабу
 tab-group-editor-action-ungroup =
     .label = Беттерді топтан шығару
 tab-group-editor-action-delete =
@@ -360,15 +360,15 @@ tab-group-editor-action-share-group =
 tab-group-editor-action-share-tab-group =
     .label = Беттер тобын бөлісу
 tab-context-reopen-tab-group =
-    .label = Беттер тобын қайтадан ашу
+    .label = Беттер тобын қайта ашу
 # Variables:
 #  $groupCount (Number): the number of tab groups that are affected by the action.
 tab-context-ungroup-tab =
     .label =
         { $groupCount ->
-            [1] Топтан өшіру
-            [one] Топтан өшіру
-           *[other] Топтардан өшіру
+            [1] Топтан шығару
+            [one] Топтан шығару
+           *[other] Топтардан шығару
         }
     .accesskey = р
 # When a tab group containing the active tab is collapsed, the active tab
@@ -387,7 +387,7 @@ tab-group-overflow-count-tooltip =
 ## recommends that the user create a tab group.
 
 tab-groups-list-empty-header = Беттеріңізді ретке келтіріңіз
-tab-groups-list-empty-description = Реттеуді бастау үшін бір бетті екіншісіне сүйреңіз немесе бетті тышқанның оң жағымен шертіңіз. Біз сіздің топтарыңызды кейінірек оңай табу үшін осында сақтаймыз.
+tab-groups-list-empty-description = Беттерді реттеуді бастау үшін бір бетті екіншісінің үстіне сүйреп апарыңыз немесе бетті тышқанның оң жақ батырмасымен шертіңіз. Топтарды кейін оңай табу үшін осы жерде сақтаймыз.
 tab-groups-list-empty-button = Беттер тобын жасау
 # Text for a button that, when clicked, creates a new tab group
 tab-groups-list-create-group-button = Жаңа топ
@@ -426,16 +426,16 @@ tab-group-context-open-saved-group-in-new-window =
 ## Tab Notes
 
 tab-context-add-note =
-    .label = Түсіндірмені қосу
+    .label = Ескертпені қосу
     .accesskey = о
 tab-context-edit-note =
-    .label = Түсіндірмені түзету
+    .label = Ескертпені түзету
     .accesskey = е
 tab-context-delete-note =
-    .label = Түсіндірмені өшіру
+    .label = Ескертпені өшіру
     .accesskey = ш
-tab-note-editor-title-create = Түсіндірмені қосу
-tab-note-editor-title-edit = Түсіндірмені түзету
+tab-note-editor-title-create = Ескертпені қосу
+tab-note-editor-title-edit = Ескертпені түзету
 tab-note-editor-text-field =
     .placeholder = Бұл бет туралы нені есте сақтағыңыз келеді?
 tab-note-editor-button-cancel =
@@ -445,13 +445,13 @@ tab-note-editor-button-save =
     .label = Сақтау
     .accesskey = С
 tab-note-editor-button-delete =
-    .aria-label = Түсіндірмені өшіру
-    .title = Түсіндірмені өшіру
+    .aria-label = Ескертпені өшіру
+    .title = Ескертпені өшіру
     .accesskey = ш
 tab-note-preview-edit-icon =
-    .alt = Түсіндірмені түзету
+    .alt = Ескертпені түзету
 # Link to show the full tab note in case it was truncated.
-tab-note-preview-expand = Көбірек білу
+tab-note-preview-expand = Толық оқу
 tab-note-panel-add-note-new-badge =
     .label = Жаңа
 # Displayed within the tab note edit dialog box when the user has entered more
@@ -494,13 +494,13 @@ tab-context-badge-beta = Бета
 # "left" corresponds to the visual position. Translate literally; do not swap for RTL languages.
 # Variables:
 #   $label (String): the text label of the tab visible in the tab strip
-tabbrowser-tab-label-tab-split-view-left = { $label }, Көріністі солға бөлу
+tabbrowser-tab-label-tab-split-view-left = { $label }, бөлінген көріністің сол жағы
 # Split view tabs display their respective contents side by side
 # Displayed within the tooltip on the right tab inside of a tab split view
 # "right" corresponds to the visual position. Translate literally; do not swap for RTL languages.
 # Variables:
 #   $label (String): the text label of the tab visible in the tab strip
-tabbrowser-tab-label-tab-split-view-right = { $label }, Көріністі оңға бөлу
+tabbrowser-tab-label-tab-split-view-right = { $label }, бөлінген көріністің оң жағы
 
 ## Manage Split View (icon in the address bar & three-dot menu in the footer)
 
@@ -511,4 +511,4 @@ split-view-menuitem-separate-tabs =
 split-view-menuitem-reverse-tabs =
     .label = Беттерді кері ретпен орналастыру
 split-view-menuitem-close-both-tabs =
-    .label = Екі бетті да жабу
+    .label = Екі бетті де жабу

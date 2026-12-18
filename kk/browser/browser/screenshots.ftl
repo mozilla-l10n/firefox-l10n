@@ -4,24 +4,24 @@
 
 screenshot-shortcut =
     .key = S
-screenshots-instructions = Аймақты таңдау үшін бетте шертіңіз. Бас тарту үшін ESC басыңыз.
+screenshots-instructions = Аймақты таңдау үшін бетті шертіңіз немесе таңдауды сүйреп жасаңыз. Бас тарту үшін Esc пернесін басыңыз.
 screenshots-cancel-button = Бас тарту
-screenshots-save-visible-button = Көрінетінді сақтау
-screenshots-save-page-button = Толық парақты сақтау
+screenshots-save-visible-button = Беттің көрінетін бөлігін сақтау
+screenshots-save-page-button = Толық бетті сақтау
 screenshots-meta-key =
     { PLATFORM() ->
         [macos] ⌘
        *[other] Ctrl
     }
 screenshots-notification-link-copied-title = Сілтеме көшірілді
-screenshots-notification-link-copied-details = Сіздің скриншотыңызға сілтеме алмасу буферіне көшірілді. Кірістіру үшін { screenshots-meta-key }-V басыңыз.
+screenshots-notification-link-copied-details = Скриншот сілтемесі алмасу буферіне көшірілді. Кірістіру үшін { screenshots-meta-key }+V тіркесімін басыңыз.
 screenshots-notification-image-copied-title = Скриншот көшірілді
-screenshots-notification-image-copied-details = Сіздің скриншотыңыз алмасу буферіне көшірілді. Кірістіру үшін { screenshots-meta-key }-V басыңыз.
+screenshots-notification-image-copied-details = Скриншот алмасу буферіне көшірілді. Кірістіру үшін { screenshots-meta-key }+V тіркесімін басыңыз.
 screenshots-too-large-error-title = Скриншот тым үлкен болғандықтан қиылды
-screenshots-too-large-error-details = Ең ұзын жағындағы 32 700 пиксельден кіші немесе жалпы аумағы 124 900 000 пикселден кіші аймақты таңдап көріңіз.
+screenshots-too-large-error-details = Ең ұзын жағы 32 700 пиксельден немесе жалпы ауданы 124 900 000 пиксельден кіші аймақты таңдап көріңіз.
 screenshots-component-retry-button =
-    .aria-label = Скриншотты қайталау
-    .title = Скриншотты қайталау
+    .aria-label = Скриншотты қайта түсіру
+    .title = Скриншотты қайта түсіру
 screenshots-component-cancel-button =
     .aria-label = Бас тарту
     .title =
@@ -31,7 +31,7 @@ screenshots-component-cancel-button =
         }
 # Variables
 #   $shortcut (String) - A keyboard shortcut for copying the screenshot.
-screenshots-component-copy-button-2 = Көшіріп алу
+screenshots-component-copy-button-2 = Көшіру
     .aria-label = Көшіру
     .title = Көшіру ({ $shortcut })
 # Variables

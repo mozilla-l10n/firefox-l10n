@@ -10,9 +10,9 @@
 taskbar-tab-urlbar-button-open =
     .tooltiptext = Бетті тапсырмалар панеліне қосу
 taskbar-tab-urlbar-button-close =
-    .tooltiptext = Бетті тапсырмалар панелінен өшіру
-taskbar-tab-urlbar-button-show = Веб-қолданба бетінде әрекетті көрсету
-taskbar-tab-urlbar-button-hide = Веб-қолданба беті әрекетін жасыру
+    .tooltiptext = Бетті тапсырмалар панелінен алып тастау
+taskbar-tab-urlbar-button-show = Веб-қолданба әрекетін көрсету
+taskbar-tab-urlbar-button-hide = Веб-қолданба әрекетін жасыру
 # This string is used in the description of a Windows Start Menu
 # shortcut for a Taskbar Tab.
 # Variables:
@@ -33,7 +33,7 @@ taskbar-tab-shortcut-folder = { -brand-short-name } веб-қолданбала�
 taskbar-tab-audio-mute =
     .tooltiptext = Бет дыбысын басу
 taskbar-tab-audio-unmute =
-    .tooltiptext = Бет дыбысын іске қосу
+    .tooltiptext = Бет дыбысын қосу
 
 ## These are used as part of the window title, possibly after the content's
 ## title.
@@ -44,7 +44,7 @@ taskbar-tab-audio-unmute =
 ##  'Personal').
 ##  $profile (String): The name of the user's current profile.
 
-taskbar-tab-title-default = { -brand-full-name } ішіндегі { $name }
-taskbar-tab-title-container = { -brand-full-name } ішіндегі { $name } ({ $container })
-taskbar-tab-title-profile = { $profile } ішіндегі { $name } — { -brand-full-name }
-taskbar-tab-title-container-profile = { $profile } ішіндегі { $name } ({ $container }) — { -brand-full-name }
+taskbar-tab-title-default = { -brand-full-name } браузеріндегі { $name }
+taskbar-tab-title-container = { -brand-full-name } браузеріндегі { $name } ({ $container })
+taskbar-tab-title-profile = { $profile } профиліндегі { $name } — { -brand-full-name }
+taskbar-tab-title-container-profile = { $profile } профиліндегі { $name } ({ $container }) — { -brand-full-name }

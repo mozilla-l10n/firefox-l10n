@@ -571,6 +571,27 @@ smartwindow-tasks-notification-created-body =
         [few] Nětko so { $site } a { $extraCount } dalše strony wobkedźbuja. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
        *[other] Nětko so { $site } a { $extraCount } dalšich stronow wobkedźbuja. Dóstanjeće zdźělenku kaž tutu, hdyž je wotpowědnik.
     }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Tutón nadawk je so awtomatisce po { $days } dnju bjez wotpowědnika zastajił. Móžeće jón kóždy čas pokročować.
+        [two] Tutón nadawk je so awtomatisce po { $days } dnjomaj bjez wotpowědnika zastajił. Móžeće jón kóždy čas pokročować.
+        [few] Tutón nadawk je so awtomatisce po { $days } dnjach bjez wotpowědnika zastajił. Móžeće jón kóždy čas pokročować.
+       *[other] Tutón nadawk je so awtomatisce po { $days } dnjach bjez wotpowědnika zastajił. Móžeće jón kóždy čas pokročować.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Tutón nadawk je so awtomatisce po { $days } dnju zastajił. Móžeće jón kóždy čas pokročować.
+        [two] Tutón nadawk je so awtomatisce po { $days } dnjomaj zastajił. Móžeće jón kóždy čas pokročować.
+        [few] Tutón nadawk je so awtomatisce po { $days } dnjach zastajił. Móžeće jón kóždy čas pokročować.
+       *[other] Tutón nadawk je so awtomatisce po { $days } dnjach zastajił. Móžeće jón kóždy čas pokročować.
+    }
 smartwindow-tasks-notification-resume = Pokročować
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the

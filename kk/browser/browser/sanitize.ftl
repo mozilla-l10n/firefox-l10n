@@ -9,7 +9,7 @@ sanitize-prefs-style =
     .style = width: 17em
 sanitize-dialog-title2 =
     .style = min-width: 34em
-    .title = Шолу деректерін және cookie файлдарын өшіру
+    .title = Шолу деректері мен cookie файлдарын тазарту
 sanitize-dialog-title =
     .style = min-width: 34em
     .title = Жуырдағы тарихты өшіру
@@ -25,8 +25,8 @@ sanitize-dialog-title-everything =
 sanitize-dialog-delete-title =
     .style = min-width: 34em
     .title = Шолу деректерін өшіру
-clear-data-settings-label = { -brand-short-name } жабылған кезде, келесілерді автоөшіруі тиіс
-sanitize-on-shutdown-description = { -brand-short-name } жабылған кезде барлық белгіленген элементтерді автоматты түрде өшіру.
+clear-data-settings-label = { -brand-short-name } браузері жабылғанда мыналарды автоматты түрде тазарту
+sanitize-on-shutdown-description = { -brand-short-name } браузері жабылғанда белгіленген элементтердің бәрін автоматты түрде тазарту.
 
 ## clear-time-duration-prefix is followed by a dropdown list, with
 ## values localized using clear-time-duration-value-* messages.
@@ -37,8 +37,8 @@ sanitize-on-shutdown-description = { -brand-short-name } жабылған кез
 ## Time range to clear: (Last Hour, Today, etc.)
 
 clear-time-duration-prefix =
-    .value = Жойылатын деректер мерзімі:{ " " }
-    .accesskey = Ж
+    .value = Тазартылатын уақыт аралығы:{ " " }
+    .accesskey = т
 clear-time-duration-prefix2 =
     .value = Қашан:
     .accesskey = ш
@@ -53,9 +53,9 @@ clear-time-duration-value-last-4-hours =
 clear-time-duration-value-since-midnight =
     .label = { $midnightTime } бастап
 clear-time-duration-value-today =
-    .label = бүгінгі тарихымды
+    .label = Бүгін
 clear-time-duration-value-all-time =
-    .label = Барлық уақытта
+    .label = Бүкіл кезең
 clear-time-duration-value-everything =
     .label = Барлығы
 clear-time-duration-suffix =
@@ -66,29 +66,29 @@ clear-time-duration-suffix =
 
 history-section-label = Тарих
 item-history-and-downloads2 =
-    .label = Шолу және жүктеп алулар тарихы
+    .label = Шолу мен жүктеп алу тарихы
     .accesskey = Ш
 # Description for the "Browsing and downloads history" item, which can be selected for deletion
-item-history-and-downloads-description3 = Қаралған сайттар мен жүктеп алулар тізімі
+item-history-and-downloads-description3 = Кірген сайттар мен жүктеп алынған файлдар тізімі
 item-history-and-downloads =
-    .label = Қарап шығу және жүктемелер тарихы
+    .label = Шолу мен жүктеп алу тарихы
     .accesskey = ш
-item-history-and-downloads-description2 = Сайт пен жүктеп алу тарихын тазартады
+item-history-and-downloads-description2 = Сайттарға кіру мен жүктеп алу тарихын тазартады
 item-cookies =
-    .label = Cookies файлдары
+    .label = Cookie файлдары
     .accesskey = ф
 # Variables:
 #   $amount (Number) - Amount of site data currently stored on disk
 #   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
 item-cookies-site-data-with-size =
-    .label = Cookie файлдары және сайт деректері ({ $amount } { $unit })
+    .label = Cookie файлдары мен сайт деректері ({ $amount } { $unit })
     .accesskey = е
 item-cookies-site-data =
-    .label = Cookies файлдары және сайт деректері
+    .label = Cookie файлдары мен сайт деректері
     .accesskey = е
 # Description for the "Cookies and site data" item, which can be selected for deletion
 item-cookies-site-data-description2 = Тіркелгіден шығарады және онлайн дүкен себеттерін тазартуы мүмкін
-item-cookies-site-data-description = Сізді сайттардан шығуға немесе себеттер босатылуына әкеп соғуы мүмкін
+item-cookies-site-data-description = Сайттардағы тіркелгілерден шығып қалуыңыз немесе сауда себеттері босап қалуы мүмкін
 item-active-logins =
     .label = Белсенді сессиялар
     .accesskey = Б
@@ -110,36 +110,36 @@ item-cached-content-description2 = Сайттардың жылдамырақ ж�
 #   $amount (Number) - Amount of cached data
 #   $unit (String) - Abbreviation of the unit that $amount is in, e.g. "MB"
 item-cached-content-with-size =
-    .label = Уақытша кэштелген файлдар мен парақтар ({ $amount } { $unit })
+    .label = Уақытша кэштелген файлдар мен беттер ({ $amount } { $unit })
     .accesskey = ф
 item-cached-content =
-    .label = Уақытша кэштелген файлдар мен парақтар
+    .label = Уақытша кэштелген файлдар мен беттер
     .accesskey = ф
 item-cached-content-description = Сайттардың жылдам жүктелуіне көмектесетін элементтерді өшіреді
 item-form-search-history =
-    .label = Формалар және іздеу тарихы
+    .label = Форма толтыру мен іздеу тарихы
     .accesskey = Ф
 item-site-prefs =
     .label = Сайт баптаулары
     .accesskey = й
 item-formdata-prefs =
-    .label = Сақталған форма ақпараты
+    .label = Формаларда сақталған деректер
     .accesskey = о
 # Description for the "Saved form info" item, which can be selected for deletion
-item-formdata-description2 = Аттар, эл. пошта адрестері және форма жазбалары
+item-formdata-description2 = Аты-жөндер, электрондық пошта адрестері және формаға енгізілген деректер
 # Description for the "Site settings" item, which can be selected for deletion
 item-site-prefs-description2 = Веб-сайт рұқсаттары мен баптаулары
-item-formdata-description = Формаларда енгізген аттар, эл. пошта және басқа элементтер сияқты нәрселерді өшіреді
-item-site-prefs-description = Рұқсаттарыңыз бен сайт баптауларын бастапқы параметрлерге тастау
-data-section-label = Мәліметтер
+item-formdata-description = Формаларға енгізілген аты-жөндерді, электрондық пошта адрестерін және басқа деректерді өшіреді
+item-site-prefs-description = Рұқсаттар мен сайт баптауларын бастапқы мәндеріне қайтарады
+data-section-label = Деректер
 item-site-settings =
     .label = Сайт баптаулары
     .accesskey = С
 item-offline-apps =
-    .label = Дербес веб-сайттар деректері
-    .accesskey = Д
-sanitize-everything-undo-warning2 = Бұл әрекетті болдырмау мүмкін емес.
-sanitize-everything-undo-warning = Бұл әрекетті болдырмау мүмкін емес болады.
+    .label = Желіден тыс қолжетімді сайт деректері
+    .accesskey = д
+sanitize-everything-undo-warning2 = Бұл әрекетті кері қайтару мүмкін емес.
+sanitize-everything-undo-warning = Бұл әрекетті кері қайтару мүмкін емес.
 window-close =
     .key = w
 sanitize-button-ok =
@@ -159,7 +159,7 @@ sanitize-dialog-close-button =
 # The label for the default button between the user clicking it and the window
 # closing.  Indicates the items are being cleared.
 sanitize-button-clearing =
-    .label = Тазарту
+    .label = Тазартылуда
 # Warning that appears when "Time range to clear" is set to "Everything" in Clear
 # Recent History dialog, provided that the user has not modified the default set
 # of history items to clear.
@@ -167,7 +167,7 @@ sanitize-everything-warning = Барлық тарих өшіріледі.
 # Warning that appears when "Time range to clear" is set to "Everything" in Clear
 # Recent History dialog, provided that the user has modified the default set of
 # history items to clear.
-sanitize-selected-warning = Барлық таңдалған нәрселер өшіріледі.
+sanitize-selected-warning = Барлық таңдалған элементтер өшіріледі.
 # Label shown next to the loading spinner while calculating the size of cached data
 # and cookies in the clear data dialog.
 sanitize-calculating-size = Есептелуде…

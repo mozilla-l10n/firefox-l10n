@@ -6,9 +6,9 @@
 ## Text recognition works through a modal that presents the text that is found
 ## in an image, and copies the results to the clipboard.
 
-text-recognition-modal-searching-title = Суреттен мәтінді іздеу…
+text-recognition-modal-searching-title = Суреттен мәтін ізделуде…
 text-recognition-modal-results-title = Мәтін суреттен көшірілді
-text-recognition-modal-no-results-title = Кешіріңіз, біз ешбір мәтінді шығара алмадық. Басқа суретті қолданып көріңіз. <a data-l10n-name="error-link">Толығырақ ақпарат</a>.
+text-recognition-modal-no-results-title = Суреттен мәтін алу мүмкін болмады. Басқа суретті қолданып көріңіз. <a data-l10n-name="error-link">Толығырақ ақпарат</a>.
 text-recognition-modal-close-button = Жабу
 # The title of the the modal is only available to screen readers.
-text-recognition-modal-accessible-modal-title = Мәтінді шығару нәтижелері
+text-recognition-modal-accessible-modal-title = Суреттен мәтін алу нәтижелері

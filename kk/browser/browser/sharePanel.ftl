@@ -7,11 +7,11 @@
 
 # Address bar button that opens the share panel.
 urlbar-share-button =
-    .aria-label = Бұл бетті бөлісу
-    .tooltiptext = Бұл бетті бөлісу
+    .aria-label = Осы бетті бөлісу
+    .tooltiptext = Осы бетті бөлісу
 share-panel-heading = Бетті бөлісу
 share-panel-copy-link =
-    .label = Сілтемені көшіріп алу
+    .label = Сілтемені көшіру
 # Confirmation hint shown near the share button after the user copies the
 # current page URL from the share panel.
 confirmation-hint-link-copied = Сілтеме көшірілді
@@ -22,12 +22,12 @@ share-panel-os-share-2 =
         { PLATFORM() ->
             [windows] Windows көмегімен бөлісу…
             [macos] Mac көмегімен бөлісу…
-           *[other] Көмегімен бөлісу…
+           *[other] Қолданба арқылы бөлісу…
         }
 share-panel-mail =
-    .label = Эл. поштаны жіберу
+    .label = Электрондық пошта арқылы жіберу
 share-panel-screenshot =
-    .label = Скриншотты түсіру
+    .label = Скриншот түсіру
 share-panel-qr-code-2 =
     .label = QR кодын жасау
 # This string is shown when the user has more than 1 device signed in to their account.
@@ -47,4 +47,4 @@ share-panel-connect-device-2 =
 # Shown below the device list in the share panel's device subview. Clicking it
 # opens a support article about devices missing from the list.
 share-panel-missing-device =
-    .label = Құрылғыңыз көрінбей ме?
+    .label = Құрылғыңыз тізімде жоқ па?

@@ -7,8 +7,8 @@
 #   $count (String) - Number of blocked pop-ups
 site-permissions-open-blocked-popups =
     { $count ->
-        [one] { $count } бұғатталған атып шығатын терезені ашу…
-       *[other] { $count } бұғатталған атып шығатын терезені ашу…
+        [one] { $count } бұғатталған қалқымалы терезені ашу…
+       *[other] { $count } бұғатталған қалқымалы терезені ашу…
     }
 # This string is used to display the option to unblock a third-party redirect.
 site-permissions-unblock-redirect = Үшінші тараптың қайта бағыттауын бұғаттаудан шығару…
@@ -18,10 +18,10 @@ site-permissions-unblock-redirect = Үшінші тараптың қайта б�
 ## screen space).
 
 site-permissions-state-allowed = Рұқсат етілген
-site-permissions-state-allowed-for-session = Сессия үшін рұқсат етілген
+site-permissions-state-allowed-for-session = Тек осы сессияға рұқсат етілген
 site-permissions-state-allowed-temporarily = Уақытша рұқсат етілген
-site-permissions-state-blocked-temporarily = Уақытша блокталған
-site-permissions-state-blocked = Блокталған
+site-permissions-state-blocked-temporarily = Уақытша бұғатталған
+site-permissions-state-blocked = Бұғатталған
 site-permissions-state-always-ask = Әрқашан сұрау
 
 ## Options to choose the state of a permission, used in the page info dialog
@@ -32,15 +32,15 @@ site-permissions-option-always-ask =
 site-permissions-option-allow =
     .label = Рұқсат ету
 site-permissions-option-allow-for-session =
-    .label = Сессия үшін рұқсат ету
+    .label = Тек осы сессияға рұқсат беру
 site-permissions-option-block =
-    .label = Блоктау
+    .label = Бұғаттау
 site-permissions-option-autoplay-block-audio =
-    .label = Аудионы блоктау
+    .label = Аудионы бұғаттау
 site-permissions-option-autoplay-block-all =
-    .label = Аудио мен видеоны блоктау
+    .label = Аудио мен видеоны бұғаттау
 site-permissions-option-autoplay-allow-all =
-    .label = Аудио мен видеоны рұқсат ету
+    .label = Аудио мен видеоға рұқсат беру
 # Used to label the two states of the "keep site data when closing" permission
 # in the page info dialog. "clear-data-on-shutdown" is the default (the site's
 # data is cleared when the browser closes); "persist-data-on-shutdown" keeps it.
@@ -53,33 +53,33 @@ site-permissions-option-persist-data-on-shutdown =
 ## popup.
 
 site-permissions-name-autoplay = Автоойнату
-site-permissions-name-cookie = Cookies файлдарын орнату
-site-permissions-name-desktop-notification = Хабарламаларды жіберу
+site-permissions-name-cookie = Cookie файлдарын орнату
+site-permissions-name-desktop-notification = Хабарландыру жіберу
 site-permissions-name-camera = Камераны қолдану
 site-permissions-name-microphone = Микрофонды қолдану
-site-permissions-name-screen = Экранмен бөлісу
+site-permissions-name-screen = Экранды бөлісу
 # Short form for (permission to) "Choose and change audio output devices".
-site-permissions-name-speaker = Динамиктерді таңдау
+site-permissions-name-speaker = Дыбыс шығару құрылғысын таңдау
 site-permissions-name-install = Қосымшаларды орнату
 site-permissions-name-popup-only = Қалқымалы терезелерді ашу
-site-permissions-name-popup-and-framebusting = Қалқымалы терезелер және үшінші тарап қайта бағыттаулары
-site-permissions-name-framebusting-only = Үшінші тарап қайта бағыттаулары
-site-permissions-name-geo = Орналасуыңызды анықтау
+site-permissions-name-popup-and-framebusting = Қалқымалы терезелер мен үшінші тарап арқылы қайта бағыттау
+site-permissions-name-framebusting-only = Үшінші тарап арқылы қайта бағыттау
+site-permissions-name-geo = Орналасқан жеріңізді анықтау
 # Set by an organization's policy. Lets a site read clipboard contents without
 # showing the "Paste" confirmation.
 site-permissions-name-clipboard-read = Алмасу буферін оқу
 site-permissions-name-localhost = Бұл құрылғыға қол жеткізу
 site-permissions-name-local-network = Жергілікті желі құрылғыларына қол жеткізу
-site-permissions-name-xr = Виртуалды шынайылық құрылғыларына қатынау
-site-permissions-name-shortcuts = Пернетақта жарлықтарын үстінен басу
+site-permissions-name-xr = Виртуалды шындық құрылғыларына қол жеткізу
+site-permissions-name-shortcuts = Пернелер тіркесімдерін алмастыру
 site-permissions-name-focus-tab-by-prompt = Бұл бетке ауысу
 site-permissions-name-persistent-storage = Деректерді тұрақты қоймада сақтау
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
-site-permissions-name-persist-data-on-shutdown = Жабу кезінде сайт деректерін сақтау
-site-permissions-name-canvas = Canvas деректерін тарқату
-site-permissions-name-midi = MIDI құрылғыларына қатынау
-site-permissions-name-midi-sysex = SysEx қолдауы бар MIDI құрылғыларына қатынау
+site-permissions-name-persist-data-on-shutdown = Браузер жабылғанда сайт деректерін сақтау
+site-permissions-name-canvas = Canvas деректерін шығарып алу
+site-permissions-name-midi = MIDI құрылғыларына қол жеткізу
+site-permissions-name-midi-sysex = SysEx қолдауы бар MIDI құрылғыларына қол жеткізу
 site-permissions-name-serial = Тізбекті порттарға қол жеткізу
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Қолданбаларды ашу

@@ -6,11 +6,11 @@
 # not be translated, as it is a reflection of the un-localized BETA icon that is in the
 # panel.
 urlbar-translations-button2 =
-    .tooltiptext = Бұл парақты аудару - Beta
+    .tooltiptext = Бұл бетті аудару — Beta
 # Note that here "Beta" should not be translated, as it is a reflection of the
 # un-localized BETA icon that is in the panel.
 urlbar-translations-button-intro =
-    .tooltiptext = { -brand-shorter-name } - Beta ішіндегі жекелік аудармаларды қолданып көріңіз
+    .tooltiptext = { -brand-shorter-name } браузерінде деректерді сыртқа жібермей аударып көріңіз — Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -19,23 +19,23 @@ urlbar-translations-button-intro =
 #   $fromLanguage (string) - The original language of the document.
 #   $toLanguage (string) - The target language of the translation.
 urlbar-translations-button-translated =
-    .tooltiptext = Парақ { $fromLanguage } тілінен { $toLanguage } тіліне аударылған
+    .tooltiptext = Бет { $fromLanguage } тілінен { $toLanguage } тіліне аударылған
 urlbar-translations-button-loading =
-    .tooltiptext = Аудару орындалуда
+    .tooltiptext = Аударылуда
 translations-panel-settings-button =
     .aria-label = Аударма баптауларын басқару
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button3 =
-    .tooltiptext = Бұл парақты аудару
+    .tooltiptext = Бұл бетті аудару
 urlbar-translations-button-intro-2 =
-    .tooltiptext = { -brand-shorter-name } ішіндегі жекелік аудармаларды қолданып көріңіз
+    .tooltiptext = { -brand-shorter-name } браузерінде деректерді сыртқа жібермей аударып көріңіз
 
 ## Options in the Firefox Translations settings.
 
 translations-panel-settings-manage-languages =
     .label = Тілдерді басқару
 translations-panel-settings-about2 =
-    .label = { -brand-shorter-name } ішіндегі аудармалар туралы
+    .label = { -brand-shorter-name } браузеріндегі аударма туралы
 # Text displayed for the option to always translate a given language
 # Variables:
 #   $language (string) - The localized display name of the detected language
@@ -59,7 +59,7 @@ translations-panel-settings-never-translate-site =
 ## The translation panel appears from the url bar, and this view is the default
 ## translation view.
 
-translations-panel-header = Бұл парақты аудару керек пе?
+translations-panel-header = Бұл бетті аудару керек пе?
 translations-panel-translate-button =
     .label = Аудару
 # This button opens a separate translation tool beside the current page in Split View.
@@ -71,14 +71,14 @@ translations-panel-translate-button-loading =
 translations-panel-translate-cancel =
     .label = Бас тарту
 translations-panel-learn-more-link = Көбірек білу
-translations-panel-intro-header = { -brand-shorter-name } ішіндегі жекелік аудармаларды қолданып көріңіз
-translations-panel-intro-description = Жекелігіңіз үшін аудармалар құрылғыңыздан ешқашан кетпейді. Жаңа тілдер мен жақсартулар жақында!
+translations-panel-intro-header = { -brand-shorter-name } браузерінде деректерді сыртқа жібермей аударып көріңіз
+translations-panel-intro-description = Жекелігіңізді қорғау үшін аудармалар құрылғыңыздан тыс жерге жіберілмейді. Жақында жаңа тілдер мен жақсартулар қосылады!
 translations-panel-error-translating = Аудару кезінде мәселе орын алды. Қайталап көріңіз.
-translations-panel-error-load-languages = Тілдерді жүктеу мүмкін емес
-translations-panel-error-load-languages-hint = Интернет байланысын тексеріп, әрекетті қайталаңыз.
+translations-panel-error-load-languages = Тілдерді жүктеу мүмкін болмады
+translations-panel-error-load-languages-hint = Интернетке қосылғаныңызды тексеріп, қайталап көріңіз.
 translations-panel-error-load-languages-hint-button =
-    .label = Қайтадан көру
-translations-panel-error-unsupported = Бұл парақ үшін аударма қолжетімсіз
+    .label = Қайталап көру
+translations-panel-error-unsupported = Бұл бетті аудару мүмкіндігі қолжетімсіз
 translations-panel-error-dismiss-button =
     .label = Түсіндім
 translations-panel-error-change-button =
@@ -89,8 +89,8 @@ translations-panel-error-change-button =
 #
 # Variables:
 #   $language (string) - The language of the document.
-translations-panel-error-unsupported-hint-known-2 = Кешіріңіз, { $language } тілінен аудармаға әлі қолдау жоқ.
-translations-panel-error-unsupported-hint-unknown-2 = Кешіріңіз, бұл тілден аудармаға әлі қолдау жоқ.
+translations-panel-error-unsupported-hint-known-2 = { $language } тілінен аудару әзірге қолжетімсіз.
+translations-panel-error-unsupported-hint-unknown-2 = Бұл тілден аудару әзірге қолжетімсіз.
 
 ## The default translation view contains two language dropdowns.
 ## Each label is followed, on a new line, by a dropdown list of language names.
@@ -98,7 +98,7 @@ translations-panel-error-unsupported-hint-unknown-2 = Кешіріңіз, бұл
 ## translate them as `Source language:` and `Target language:`
 
 translations-panel-from-label = Бастапқы тіл:
-translations-panel-to-label = Мақсат тілі:
+translations-panel-to-label = Аударма тілі:
 
 ## The translation panel appears from the url bar, and this view is the "restore" view
 ## that lets a user restore a page to the original language, or translate into another
@@ -111,7 +111,7 @@ translations-panel-to-label = Мақсат тілі:
 # Variables:
 #   $fromLanguage (string) - The original language of the document.
 #   $toLanguage (string) - The target language of the translation.
-translations-panel-revisit-header = Бұл парақ { $fromLanguage } тілінен { $toLanguage } тіліне аударылған
+translations-panel-revisit-header = Бұл бет { $fromLanguage } тілінен { $toLanguage } тіліне аударылды
 translations-panel-choose-language =
     .label = Тілді таңдау
 translations-panel-restore-button =
@@ -119,12 +119,12 @@ translations-panel-restore-button =
 # The label for the target-language dropdown in the revisit view. This may need
 # to be translated differently from translations-panel-to-label to convey that
 # selecting a language will translate the page again.
-translations-panel-revisit-to-label = Мақсат тілі:
+translations-panel-revisit-to-label = Бетті қайта аудару тілі:
 translations-manage-header = Аудармалар
 translations-manage-settings-button =
     .label = Баптаулар…
     .accesskey = т
-translations-manage-intro-2 = Тілді және сайт аудармасының баптауларын орнатыңыз және желіден тыс аударма үшін жүктеліп алынған тілдерді басқарыңыз.
+translations-manage-intro-2 = Тілдер мен сайттарға арналған аударма ережелерін және желіден тыс аудару үшін жүктеп алынған тілдерді басқарыңыз.
 translations-manage-download-description = Желіден тыс аударма үшін тілдерді жүктеп алу
 translations-manage-language-download-button =
     .label = Жүктеп алу
@@ -136,40 +136,40 @@ translations-manage-language-remove-button =
 translations-manage-language-remove-all-button =
     .label = Барлығын өшіру
     .accesskey = ш
-translations-manage-error-download = Тілдік файлды жүктеп алу кезінде мәселе орын алды. Қайталап көріңіз.
-translations-manage-error-remove = Тілдік файлдарды өшіру кезінде қате орын алды. Қайталап көріңіз.
+translations-manage-error-download = Тіл файлдарын жүктеп алу кезінде мәселе туындады. Қайталап көріңіз.
+translations-manage-error-remove = Тіл файлдарын өшіру кезінде қате орын алды. Қайталап көріңіз.
 translations-manage-error-list = Аударма үшін қолжетімді тілдер тізімін алу сәтсіз аяқталды. Әрекетті қайталау үшін бетті жаңартыңыз.
 translations-settings-title =
     .style = min-width: 36em
     .title = Аударма баптаулары
 translations-settings-close-key =
     .key = w
-translations-settings-always-translate-langs-description = Келесі тілдер үшін аударма автоматты түрде орындалады
-translations-settings-never-translate-langs-description = Келесі тілдер үшін аударма ұсынылмайтын болады
-translations-settings-never-translate-sites-description = Келесі сайттар үшін аударма ұсынылмайтын болады
+translations-settings-always-translate-langs-description = Төмендегі тілдерден аудару автоматты түрде орындалады
+translations-settings-never-translate-langs-description = Төмендегі тілдерден аудару ұсынылмайды
+translations-settings-never-translate-sites-description = Төмендегі сайттарды аудару ұсынылмайды
 translations-settings-languages-column =
     .label = Тілдер
 translations-settings-remove-language-button =
-    .label = Тілді өшіру
-    .accesskey = р
+    .label = Тілді тізімнен алып тастау
+    .accesskey = т
 translations-settings-remove-all-languages-button =
-    .label = Барлық тілдерді өшіру
+    .label = Барлық тілдерді тізімнен алып тастау
     .accesskey = е
 translations-settings-sites-column =
     .label = Веб-сайттар
 translations-settings-remove-site-button =
-    .label = Сайтты өшіру
+    .label = Сайтты тізімнен алып тастау
     .accesskey = С
 translations-settings-remove-all-sites-button =
-    .label = Барлық сайттарды өшіру
-    .accesskey = ш
+    .label = Барлық сайттарды тізімнен алып тастау
+    .accesskey = р
 translations-settings-close-dialog =
     .buttonlabelaccept = Жабу
     .buttonaccesskeyaccept = ж
 # Text displayed in the right-click context menu for translating
 # selected text to a yet-to-be-determined language.
 main-context-menu-translate-selection =
-    .label = Таңдалғанды аудару…
+    .label = Таңдалған мәтінді аудару…
     .accesskey = д
 # Text displayed in the right-click context menu for translating
 # selected text to a target language.
@@ -177,7 +177,7 @@ main-context-menu-translate-selection =
 # Variables:
 #   $language (string) - The localized display name of the target language
 main-context-menu-translate-selection-to-language =
-    .label = Таңдалғанды { $language } тіліне аудару
+    .label = Таңдалған мәтінді { $language } тіліне аудару
     .accesskey = н
 # Text displayed in the right-click context menu for translating
 # the text of a hyperlink to a yet-to-be-determined language.
@@ -199,29 +199,29 @@ select-translations-panel-from-label = Қай тілден
 # Text displayed above the to-language dropdown menu.
 select-translations-panel-to-label = Қай тілге
 # Text displayed above the try-another-source-language dropdown menu.
-select-translations-panel-try-another-language-label = Басқа бастапқы тілді қолданып көру
+select-translations-panel-try-another-language-label = Басқа бастапқы тілді таңдаңыз
 select-translations-panel-cancel-button =
     .label = Бас тарту
 # Text displayed on the copy button before it is clicked.
 select-translations-panel-copy-button =
-    .label = Көшіріп алу
+    .label = Көшіру
 # Text displayed on the copy button after it is clicked.
 select-translations-panel-copy-button-copied =
     .label = Көшірілді
 select-translations-panel-done-button =
     .label = Дайын
 select-translations-panel-translate-full-page-button =
-    .label = Толық парақты аудару
+    .label = Толық бетті аудару
 select-translations-panel-translate-button =
     .label = Аудару
 select-translations-panel-try-again-button =
-    .label = Қайтадан көру
+    .label = Қайталап көру
 # Text displayed as a placeholder when the panel is idle.
-select-translations-panel-idle-placeholder-text = Аударылған мәтін осы жерде көрсетілетін болады.
+select-translations-panel-idle-placeholder-text = Аударылған мәтін осы жерде көрсетіледі.
 # Text displayed as a placeholder when the panel is actively translating.
-select-translations-panel-translating-placeholder-text = Аударуда…
+select-translations-panel-translating-placeholder-text = Аударылуда…
 select-translations-panel-init-failure-message =
-    .message = Тілдер жүктелмеді. Интернет байланысын тексеріп, әрекетті қайталаңыз.
+    .message = Тілдер жүктелмеді. Интернетке қосылғаныңызды тексеріп, қайталап көріңіз.
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = Аудару кезінде мәселе орын алды. Қайталап көріңіз.
@@ -232,9 +232,9 @@ select-translations-panel-translation-failure-message =
 # Variables:
 #   $language (string) - The language of the document.
 select-translations-panel-unsupported-language-message-known-2 =
-    .message = Кешіріңіз, { $language } тілінен аудармаға әлі қолдау жоқ.
+    .message = { $language } тілінен аудару әзірге қолжетімсіз.
 select-translations-panel-unsupported-language-message-unknown-2 =
-    .message = Кешіріңіз, бұл тілден аудармаға әлі қолдау жоқ.
+    .message = Бұл тілден аудару әзірге қолжетімсіз.
 # Text displayed on the menuitem that opens the Translation Settings page.
 select-translations-panel-open-translations-settings-menuitem =
     .label = Аударма баптаулары

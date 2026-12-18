@@ -7,23 +7,23 @@
 back = Артқа
 forward = Алға
 reload = Қайта жүктеу
-home = Үй
+home = Басты бет
 fullscreen = Толық экран
 touchbar-fullscreen-exit = Толық экраннан шығу
-find = Табу
+find = Іздеу
 new-tab = Жаңа бет
 add-bookmark = Бетбелгіні қосу
 reader-view = Оқу көрінісі
 # Meant to match the string displayed in an empty URL bar.
-open-location = Іздеу немесе адрес
+open-location = Іздеу немесе адрес енгізу
 share = Бөлісу
 close-window = Терезені жабу
 open-sidebar = Бүйір панельдер
 # This string describes shortcuts for search.
-search-popover = Іздеу жүйелер таңбашалары
+search-popover = Іздеу жарлықтары
 # Describes searches limited to a specific scope
 # (e.g. searching only in history).
-search-search-in = Қайда іздеу:
+search-search-in = Іздеу орны:
 
 ## Various categories of shortcuts for search.
 

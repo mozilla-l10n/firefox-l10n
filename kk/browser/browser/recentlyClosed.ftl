@@ -26,6 +26,6 @@ recently-closed-panel-reopen-all-windows = Барлық терезелерді �
 recently-closed-window-panel-tooltip =
     { $tabCount ->
         [0] { $winTitle }
-        [one] { $winTitle } ({ $tabCount } бет, жабылған уақыты { DATETIME($closedAt, dateStyle: "short", timeStyle: "short") })
-       *[other] { $winTitle } ({ $tabCount } бет, жабылған уақыты { DATETIME($closedAt, dateStyle: "short", timeStyle: "short") })
+        [one] { $winTitle } ({ $tabCount } бет, жабылған кезі: { DATETIME($closedAt, dateStyle: "short", timeStyle: "short") })
+       *[other] { $winTitle } ({ $tabCount } бет, жабылған кезі: { DATETIME($closedAt, dateStyle: "short", timeStyle: "short") })
     }

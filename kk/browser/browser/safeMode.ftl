@@ -3,13 +3,13 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 troubleshoot-mode-window =
-    .title = { -brand-short-name } ақаулықтарды жою режимінде ашылсын ба?
     .style = max-width: 400px
+    .title = { -brand-short-name } браузерін мәселелерді шешу режимінде ашу керек пе?
 start-troubleshoot-mode =
     .label = Ашу
 refresh-profile =
     .label = { -brand-short-name } жаңғырту
-troubleshoot-mode-description = Мәселелерді диагностикалау үшін осы { -brand-short-name } арнайы режимін қолданыңыз. Кеңейтулер мен өзгертілген баптаулар уақытша сөндіріледі.
-skip-troubleshoot-refresh-profile = Мәселелерді шешуді аттап кетіп, { -brand-short-name } өнімін жаңғыртуға болады.
+troubleshoot-mode-description = Мәселелердің себебін анықтау үшін { -brand-short-name } браузерінің осы арнайы режимін қолданыңыз. Кеңейтулеріңіз бен өзгертілген баптауларыңыз уақытша сөндіріледі.
+skip-troubleshoot-refresh-profile = Мәселелерді шешуді аттап кетіп, { -brand-short-name } браузерін жаңғыртуға болады.
 # Shown on the safe mode dialog after multiple startup crashes.
-auto-safe-mode-description = { -brand-short-name } іске қосылу кезінде күтпегенде жабылды. Бұл кеңейтулер не басқа мәселелермен туғызылған болуы мүмкін. Мәселені кетіру мақсатында қолданбаның қауіпсіз режимде ол мәселені жөндеп көре аласыз.
+auto-safe-mode-description = { -brand-short-name } браузері іске қосылып жатқанда күтпеген жерден жабылды. Бұған қосымшалар немесе басқа мәселелер себеп болуы мүмкін. Мәселені қауіпсіз режимде анықтап, шешіп көріңіз.
