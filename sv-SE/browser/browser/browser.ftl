@@ -1391,6 +1391,11 @@ dynamic-shortcut-tooltip-new-tab = Öppna en ny flik ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Öppna en ny flik ({ $shortcut })
     Tryck och håll kvar för att öppna en ny innehållsflik
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Återställ zoomnivå ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zooma in ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zooma ut ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Växla läsvy ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
