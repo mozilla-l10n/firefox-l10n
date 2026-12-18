@@ -12,11 +12,27 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Vid återgivning av <html>-elementet tas de använda värdena för CSS-egenskaper “writing-mode”, “direction” och “text-orientation” på <html>-elementet från de beräknade värdena för <body>-elementet, inte från <html>-elementets egna värden. Överväg att ange dessa egenskaper i :root CSS-pseudoklass. Mer information finns i ”The Principal Writing Mode” på { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Rullförankring inaktiverades i en rullbehållare på grund av för många justeringar i följd ({ $adjustments }) med för lite totalavstånd ({ $average } px i genomsnitt, { $total } px totalt).
+layout-forced-layout-start = Layouten tvingades innan sidan laddades fullständigt. Om stilmallen inte har laddats ännu kan det orsaka en blixt av ostylat innehåll.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Animering kan inte köras på kompositören eftersom området för ramen ({ NUMBER($frameArea, useGrouping: "false") }) är för stor i förhållande till visningsområdet (större än { NUMBER($limitArea, useGrouping: "false") })
 # Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
