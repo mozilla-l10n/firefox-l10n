@@ -18,6 +18,8 @@ autocomplete-insecure-login-warning = यह संपर्क सुरक्�
 
 ## Login autocomplete
 
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } इस वेबसाइट के लिए इस पासवर्ड को सहेजेगा।
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = इस साइट से
 
