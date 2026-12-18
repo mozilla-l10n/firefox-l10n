@@ -1382,9 +1382,17 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = نمایش نشانک‌های شما ({ $shortcut })
 dynamic-shortcut-tooltip-reload = بارگذاری مجدد این صفحه ({ $shortcut })
 dynamic-shortcut-tooltip-stop = توقف بارگذاری این صفحه ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = نمایش پیشرفت بارگیری‌های در حال انجام({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = نمایش پنجره در حالت تمام‌صفحه ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = باز کردن یک پنجره جدید ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = باز کردن یک زبانه ی جدید ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    یک زبانه جدید ({ $shortcut }) باز کنید
+    برای باز کردن یک زبانه حامل جدید کلیک کنید و نگه دارید
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = تنظیم مجدد سطح بزرگنمایی ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
@@ -1396,6 +1404,7 @@ dynamic-shortcut-tooltip-reader-mode = تغییر وضعیت نمای مطالع
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = یک محفظه برای باز کردن زبانه جدید در آن انتخاب کنید
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
