@@ -1383,6 +1383,7 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-downloads = Exibir o progresso dos downloads em andamento ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Janela em tela inteira ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Abrir uma nova janela ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
