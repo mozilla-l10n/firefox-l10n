@@ -33,6 +33,8 @@ autocomplete-use-generated-password = ใช้รหัสผ่านที่
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } จะบันทึกรหัสผ่านสำหรับเว็บไซต์นี้
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = จากเว็บไซต์นี้
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = จัดการรหัสผ่าน
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
