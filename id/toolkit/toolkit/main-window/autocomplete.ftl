@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Gunakan Sandi yang Dihasilkan dengan Aman
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } akan menyimpan sandi ini untuk situs web ini.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Dari situs ini
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Edit log masuk
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Kelola Kata Sandi
 
