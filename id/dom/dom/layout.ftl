@@ -60,10 +60,15 @@ layout-compositor-animation-warning-has-current-color = Animasi  ‘background-c
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarasi ditiadakan.
+css-declaration-skipped = Loncat ke deklarasi berikutnya.
+css-unknown-property = Properti '{ $snippet }' tidak diketahui.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Pendeskripsi sintaks @property tidak ada.
+css-property-syntax-empty = Pendeskripsi sintaks @property kosong.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
