@@ -25,6 +25,15 @@ autocomplete-import-learn-more = További tudnivalók
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Ez a kapcsolat nem biztonságos. Az itt megadott adatok lehallgathatók.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Biztonságosan előállított jelszó használata
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = A { -brand-shorter-name } elmenti a jelszavait ehhez a webhelyhez.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Erről a weboldalról
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
