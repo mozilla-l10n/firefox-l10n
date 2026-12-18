@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Gamitin ang Default Folder
     .accesskey = u
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Piliin ang Folder ng Profile
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Pindutin ang Tapusin para makagawa ng bagong profile.
+       *[other] Pindutin ang Tapusin para makagawa ng bagong profile.
+    }
+create-profile-name-empty = Ang profile na walang laman ay hindi pwede.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Ang character "{ $character }" ay hindi pwede sa mga profile names. Pumili na lang ng ibang pangalan.
+create-profile-name-exists = Mayroon nang isang profile na may ganitong pangalan. Mangyaring pumili ng isa pang pangalan.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Nabigo ang paggagawa ng profile
+create-profile-creation-failed-message = Ang pangunahing file ay hindi maaring gawin. Maaaring ang napiling panlupi ay hindi nababago.
