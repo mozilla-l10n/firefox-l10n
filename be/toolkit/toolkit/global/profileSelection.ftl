@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = ж
 profile-has-selectable-profiles-title = Нельга выдаліць профіль, звязаны з іншымі профілямі
 profile-has-selectable-profiles-message = Каб выдаліць гэты профіль, адкрыйце яго і абярыце «Кіраванне профілямі» ў раздзеле профіляў у меню { -brand-short-name }. Пасля выдалення ўсіх дадатковых профіляў, якія вы стварылі тут, вы можаце вярнуцца ў about:profiles і выдаліць гэты профіль.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Перазапусціць { -brand-short-name }
+profile-selection-flush-failed-exit-button = Выйсці
