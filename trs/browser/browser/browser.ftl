@@ -508,10 +508,23 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Dgun' nej markador ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Nagi'iaj ñunj pajinâ na ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Dunikïn' a'kun' pajinâ na ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Ni'io' daj nikò 'ngà huaj sa naduni' ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Ni'io' da'ua ngè riña pantayâ ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Na'nïn' ventana nakàa ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Na'nïn' rakïj ñanj nakàa ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Na'nïn 'ngō rakïj ñanj nakàa ({ $shortcut })
+    Ginù nâ ra'a da' ga'ue na'nïnt 'ngō rakïj ñanj nakà kontenedor
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Nagi'iaj ñu' daj gà yachij ma ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Nagi'iaj ñu' daj gà yachij ma ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Nagi'iaj li' doj ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Nagi'iaj li' doj ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Naduno' daj gahio' ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
