@@ -1355,6 +1355,11 @@ dynamic-shortcut-tooltip-fullscreen = 全屏显示此窗口 ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = 打开新窗口 ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = 打开新标签页 ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = 重置缩放级别 ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = 放大 ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = 缩小 ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = 切换阅读器视图 ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
