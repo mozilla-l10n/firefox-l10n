@@ -29,6 +29,13 @@ layout-image-map-poly-odd-number-of-coords = Letshwaopono "coords" la tag ya <ar
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Kitsiso e tlogetswe.
+css-declaration-skipped = Go tloletswe kwa kitsisong e e latelang.
+css-declaration-expected = Go ne go solofetswe kitsiso mme go fitlhetswe '{ $snippet }'.
+css-unknown-property = Tlhagotshedimosetso e e sa itsiweng '{ $snippet }'.
+css-value-parsing-error = Phoso fa go tlhalosiwa boleng jwa tlhagotshedimosetso '{ $snippet }'.
+css-unknown-at-rule = Molawana o o sa lemogweng gongwe phoso ya tlhaloso ya molawana '{ $snippet }'.
+css-namespace-unexpected-token = Letshwao le le sa solofelwang mo @namespace: '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,6 +44,20 @@ layout-image-map-poly-odd-number-of-coords = Letshwaopono "coords" la tag ya <ar
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Molawana o ikgatholositswe ka ntlha ya setlhophi se se sa siamang.
+css-selector-expected = Setlhophi se solofetswe.
+css-selector-dangling-combinator = Go akgiwa sekopanyi.
+css-class-selector-not-identifier = Go ne go solofetswe sesupi sa setlhophi sa tlelase mme go fitlhetswe '{ $snippet }'.
+css-type-selector-not-type = Go ne go solofetswe leina la elemente gongwe '*' fela go fitlhetswe '{ $snippet }'.
+css-unknown-namespace-prefix = Setlhogo sa sebaka sa leina se se sa itsiweng '{ $snippet }'.
+css-attribute-name-expected = Go ne go solofetswe sesupi sa leina la letshwaopono mme go fitlhetswe '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Go ne go solofetswe leina la letshwaopono gongwe sebaka sa leina mme go fitlhetswe '{ $snippet }'.
+css-attribute-selector-no-bar = Go ne go solofetswe 'І' mme go fitlhetswe '{ $snippet }'.
+css-attribute-selector-unexpected-token = Letshwao le le sa solofelwang mo setlhophing sa letshwaopono: '{ $snippet }'.
+css-attribute-selector-bad-value = Go ne go solofetswe sesupi gongwe mogala wa boleng mo setlhophing sa letshwaopono mme go fitlhetswe '{ $snippet }'.
+css-pseudo-selector-bad-name = Go ne go solofetswe sesupi sa tlelase-ketso gongwe elemente-ketso mme go fitlhetswe '{ $snippet }'.
+css-pseudo-selector-unknown = Tlelase-ketso gongwe elemente-ketso e e sa itsiweng '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Go ne go solofetswe sesupi sa parametara ya tlelase-ketso ya puo mme go fitlhetswe '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
