@@ -75,6 +75,27 @@ sidebar-context-menu-remove-extension2 =
 sidebar-context-menu-unpin-extension =
     .label = Lemel diouzh ar varrenn gostez
 
+## Labels for sidebar history context menu items
+
+sidebar-history-context-menu-bookmark-page =
+    .label = Lakaat ar bajenn-mañ er sinedoù…
+sidebar-history-context-menu-bookmark-page2 =
+    .label = Lakaat ar bajenn-mañ er sinedoù…
+    .accesskey = s
+
+## Labels for sidebar bookmarks context menu items
+
+sidebar-bookmarks-context-menu-edit-bookmark =
+    .label = Kemmañ ar sined…
+sidebar-bookmarks-context-menu-delete-bookmark =
+    .label = Dilemel ar sined
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = Kemmañ ar sined…
+    .accesskey = K
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = Dilemel ar sined
+    .accesskey = D
+
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =
@@ -87,6 +108,17 @@ sidebar-menu-bookmarks-label =
     .label = Sinedoù
 sidebar-menu-customize-label =
     .label = Personelaat ar varrenn gostez
+
+## Tooltips for sidebar menu items.
+
+# The tooltip to show over the bookmarks icon, when bookmarks is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-bookmarks-tooltip = Digeriñ ar sinedoù ({ $shortcut })
+# The tooltip to show over the bookmarks icon, when bookmarks is currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-close-bookmarks-tooltip = Serriñ ar sinedoù ({ $shortcut })
 
 ## Tooltips displayed over the AI chatbot icon.
 ## Variables:
@@ -104,6 +136,8 @@ sidebar-menu-history-header =
     .heading = Roll istor
 sidebar-menu-syncedtabs-header =
     .heading = Ivinelloù an trevnadoù all
+sidebar-menu-bookmarks-header =
+    .heading = Sinedoù
 sidebar-panel-header-close-button =
     .tooltiptext = Serriñ
 

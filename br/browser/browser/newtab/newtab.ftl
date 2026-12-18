@@ -26,6 +26,12 @@ home-homepage-new-windows =
 home-homepage-new-tabs =
     .label = Ivinelloù nevez
 
+## Custom URLs subpage
+
+# Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
+home-custom-homepage-bookmarks-button =
+    .label = Sinedoù…
+
 ## Firefox Home content
 
 home-prefs-search-header2 =
@@ -79,6 +85,13 @@ home-prefs-weather-header-srd =
     .label = Liv an amzer
 home-prefs-support-firefox-header-srd =
     .label = Skoazellit { -brand-product-name }
+
+## Privacy widget — promotional messages
+##
+## Rotating "promo" secondary messages suggesting another Firefox feature. Each
+## has a body plus a matched "-cta" button label.
+
+newtab-privacy-message-promo-signin-1-cta = Kennaskañ
 
 ## Strings for the Travel widget
 

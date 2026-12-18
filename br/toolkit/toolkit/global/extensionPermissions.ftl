@@ -30,3 +30,10 @@ webext-perms-description-tabs = Haeziñ ivinelloù ar merdeer
 webext-perms-description-tabHide = Diskouez ha kuzhat ivinelloù ar merdeer
 webext-perms-description-topSites = Lenn ar roll istor merdeiñ
 webext-perms-description-webNavigation = Haeziñ oberiantiz ar merdeer e-pad ar merdeiñ
+
+## Short form to be used in lists or in a string (`webext-perms-description-data-some`)
+## that formats some of the data collection permissions below using `Intl.ListFormat`.
+##
+## This is used when the data collection permissions are required.
+
+webext-perms-description-data-short-bookmarksInfo = sinedoù

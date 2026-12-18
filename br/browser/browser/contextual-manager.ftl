@@ -179,6 +179,7 @@ contextual-manager-passwords-username-field =
     .label = Anv arveriad
 contextual-manager-passwords-password-field =
     .label = Ger-tremen
+contextual-manager-passwords-password-tooltip-2 = Enankit ar ger-tremen evit kennaskañ ouzh ar gont-mañ.
 
 ## Password Card
 

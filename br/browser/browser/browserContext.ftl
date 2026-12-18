@@ -177,6 +177,9 @@ main-context-menu-open-link-new-window-2 =
 main-context-menu-open-link-new-private-window-2 =
     .label = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
     .accesskey = D
+main-context-menu-bookmark-link-3 =
+    .label = Lakaat ur sined…
+    .accesskey = S
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -368,6 +371,7 @@ main-context-menu-send-to-mobile-2 =
 main-context-menu-send-to-mobile-sign-in = Kennaskit evit kas ivinelloù
 main-context-menu-send-to-mobile-device-missing2 = Ne welit ket ho trevnad?
 main-context-menu-send-to-mobile-sign-in-from-link = Kennaskit evit kas ul liamm
+main-context-menu-send-to-mobile-sign-in-from-page = Kennaskit evit kas ur bajenn
 
 ##
 
@@ -387,6 +391,13 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Ouzhpennañ ul lusker enklask
     .accesskey = l
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = Klask “{ $text }”
 main-context-menu-link-send-to-device =
     .label = Kas an ere d’an trevnad
     .accesskey = t

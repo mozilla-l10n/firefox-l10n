@@ -37,6 +37,24 @@ fxa-menu-send-tab-to-device-syncnotready =
 fxa-menu-send-tab-to-device-description = Kasit un ivinell war-eeun d'un trevnad kennasket
 fxa-menu-sign-out =
     .label = Digennaskañ…
+fxa-menu-sign-in-promo-button =
+    .label = Kennaskañ
+# Card shown in the account menu when a previously signed-in account is
+# remembered but the user needs to sign in again. Shows the remembered email,
+# a reason, and a button to sign back in.
+fxa-menu-signed-out-sign-in-button =
+    .label = Kennaskañ
+# Shown by the same card, and by the app menu's sign-in row, once the user has
+# signed out - the account they signed out of can no longer be identified, so
+# this copy stands in for the email.
+fxa-menu-signed-out-title = Kennaskañ evit goubredañ
+fxa-avatar-sign-in = Kennaskañ
+fxa-avatar-tooltip =
+    .tooltiptext = Kennaskit ouzh ho kont
+
+## The following strings are for displaying elements in the FxA send tab submenu to prompt users to sign in, enable sync, pair a device, troubleshoot device issues, or verify account.
+
+fxa-menu-send-to-mobile-sign-in = Kennaskit evit kas ivinelloù
 
 ## Sync warning strings that support the browser profiles feature, these will be shown when the user might be merging data
 

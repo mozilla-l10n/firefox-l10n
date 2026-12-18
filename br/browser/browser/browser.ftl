@@ -1457,6 +1457,11 @@ trustpanel-clear-cookies-subview-button-cancel = Nullañ
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
 trustpanel-blocker-see-all = Gwelet pep tra
 
+## Variables
+##  $count (String): the number of trackers blocked.
+
+trustpanel-report-broken-site-button = Danevelliñ ul lec’hienn torret
+
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
 reduced-protection-infobar-never-show-button = Na ziskouez din en-dro

@@ -462,6 +462,9 @@ home-homepage-new-windows =
     .label = Prenestroù nevez
 home-homepage-new-tabs =
     .label = Ivinelloù nevez
+# Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
+home-custom-homepage-bookmarks-button =
+    .label = Sinedoù…
 # Dropdown option shown when an extension replaces the contents of new windows or tabs.
 # Variables:
 #   $extension (string) - Name of the extension
@@ -579,6 +582,9 @@ sync-signedout-caption = Kemerit ho web ganeoc'h
 sync-signedout-description2 = Goubredit ho sinedoù, roll istor, ivinelloù, gerioù-tremen, askouezhioù ha arventennoù dre veur a drevnad.
 sync-signedout-account-signin3 =
     .label = Kennaskañ evit goubredañ…
+    .accesskey = K
+sync-signedout-account-short =
+    .label = Kennaskañ
     .accesskey = K
 # This message contains two links and two icon images.
 #   `<img data-l10n-name="android-icon"/>` - Android logo icon

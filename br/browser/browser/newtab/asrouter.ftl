@@ -260,6 +260,7 @@ fxa-menu-message-close-button =
     .aria-label = Serriñ
     .title = Serriñ
 fxa-menu-message-sign-up-button = Krouiñ ur gont
+fxa-menu-message-sign-in-button = Kennaskañ
 
 ## Multi-CTA Fox Doodle Spotlight
 

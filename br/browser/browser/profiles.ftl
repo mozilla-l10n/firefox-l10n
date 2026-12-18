@@ -23,12 +23,19 @@ profile-window-logo =
 # Variables
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Dilemel ar profil { $profilename }?
+delete-profile-bookmarks = Sinedoù
 
 ##
 
 # Button label
 delete-profile-cancel = Nullañ
 
+## Alternative text for default profile icons
+
+book-avatar-alt =
+    .alt = Levr
+
 ## Tooltips for default avatar icons
 
+book-avatar = Levr
 profiles-appmenu-callout-tour-title = Prest eo ho profil nevez

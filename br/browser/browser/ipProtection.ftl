@@ -15,6 +15,7 @@ ipprotecion-locations-subview-recommended-label = Erbedet
 
 ipprotection-connection-status-generic-error-description = Klaskit en-dro en un nebeut munutennoù.
 ipprotection-connection-status-generic-error-try-again = Klaskit en-dro diwezhatoc’h.
+ipprotection-connection-status-try-again-button = Klask en-dro
 
 ## IP Protection dialogs
 
@@ -23,6 +24,8 @@ ip-protection-edit-site-rule-dialog =
     .buttonaccesskeyaccept = E
 ip-protection-delete-site-rule-cancel =
     .label = Nullañ
+ip-protection-delete-site-rule-retry =
+    .label = Klask en-dro
 
 ## IP Protection alerts
 

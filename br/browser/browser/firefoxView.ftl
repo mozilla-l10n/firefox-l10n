@@ -40,6 +40,7 @@ firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-passwo
 firefoxview-tabpickup-signed-out-header = Kennaskit en-dro
 firefoxview-tabpickup-signed-out-description2 = Evit adkennaskañ ha tapout hoc'h ivinelloù, kennaskit ouzh ho kont.
 firefoxview-tabpickup-signed-out-primarybutton = Kennaskañ
+firefoxview-tabpickup-signed-out-header-2 = Kennaskit evit gwelout hoc’h ivinelloù
 # Variables:
 #   $tabTitle (string) - Title of tab being dismissed
 firefoxview-closed-tabs-dismiss-tab =
@@ -106,6 +107,9 @@ firefoxview-search-text-box-recentbrowsing =
 # Placeholder for the input field to search in history ("search" is a verb).
 firefoxview-search-text-box-history =
     .placeholder = Klask er roll istor
+# Placeholder for the input field to search in bookmarks ("search" is a verb).
+firefoxview-search-text-box-bookmarks =
+    .placeholder = Klask er sinedoù
 # Placeholder for the input field to search in recently closed tabs ("search" is a verb).
 firefoxview-search-text-box-recentlyclosed =
     .placeholder = Klask en ivinelloù nevez serret

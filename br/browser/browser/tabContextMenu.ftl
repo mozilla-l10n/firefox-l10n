@@ -60,6 +60,10 @@ bookmark-selected-tabs =
 tab-context-bookmark-tab =
     .label = Ouzhpennañ an ivinell d'ar sinedoù…
     .accesskey = O
+# Context menu item used to bookmark 1 or more selected tabs
+tab-context-bookmark-tab2 =
+    .label = Lakaat ur sined
+    .accesskey = S
 tab-context-open-in-new-container-tab =
     .label = Digeriñ en un ivinell enderc’hel nevez
     .accesskey = e

@@ -273,6 +273,7 @@ onboarding-genai-sidebar-secondary-button = Kregiñ gant ar merdeiñ
 ## New user onboarding checklist
 
 onboarding-checklist-extension = Ouzhpennañ un askouezh
+onboarding-checklist-sign-up = Krouiñ ur gont pe kennaskañ
 
 ## Tab Groups feature onboarding strings
 
@@ -291,10 +292,13 @@ dismiss-button-label = Argas
 ## Fx Backup onboarding: Create Backup spotlight
 
 create-backup-screen-1-flair = Erbedet
+# Preceded by a green check mark indicating that these are included in "Easy setup" backup
+create-backup-screen-2-easy-list-1 = Sinedoù, roll istor, arventennoù hag all
 
 ## These strings appear as a confirmation of which items will or won't be included as part of the selected backup method.
 
 fx-backup-confirmation-screen-all-data-item-text-2 = Enrollet war ho trevnad
+fx-backup-confirmation-screen-easy-setup-item-text-1 = Sinedoù, roll istor, arventennoù hag roadennoù all ouzhpenn
 fx-backup-confirmation-screen-easy-setup-item-text-2 = Enrollet war ho trevnad
 
 ## Restored from Backup spotlight

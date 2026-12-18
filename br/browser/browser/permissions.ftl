@@ -49,6 +49,9 @@ perm-persistent-storage-block =
 speech-recognition-model-download-cancel =
     .label = Nullañ
     .accesskey = N
+speech-recognition-model-download-ok =
+    .label = Mat eo
+    .accesskey = M
 
 ## Web notifications permission prompt
 ## Variables:
