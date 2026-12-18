@@ -71,6 +71,10 @@ css-pseudo-class-argument-not-identifier = pseudo-class প্যারামি
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-min-max-without-value = min- অথবা max- যুক্ত ফিচারের মান থাকা আবশ্যক।
+css-media-query-invalid-feature-value = মিডিয়া বৈশিষ্ট্যের জন্য অকার্যকর মান পাওয়া গিয়েছে।
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = সীমানার ব্যাসার্ধ ‘dashed’ শৈলীর( 100000px অবধি) জন্য অনেক বড়। নিরেট হিসেবে রেন্ডার করা হচ্ছে।
+css-border-radius-too-large-dotted = সীমানার ব্যাসার্ধ ‘dotted’ শৈলীর( 100000px অবধি) জন্য অনেক বড়। নিরেট হিসেবে রেন্ডার করা হচ্ছে।
