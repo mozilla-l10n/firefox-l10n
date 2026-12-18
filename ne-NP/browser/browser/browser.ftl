@@ -838,6 +838,10 @@ dynamic-shortcut-tooltip-new-window = नयाँ सञ्झ्याल({ $s
 dynamic-shortcut-tooltip-new-tab = नयाँ ट्याब ({ $shortcut }) खोल्नुहोस्
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = जुम तह रिसेट गर्नुहोस् ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = जुम तह रिसेट गर्नुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = जुम इन गर्नुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = जुम आउट गर्नुहोस् ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
