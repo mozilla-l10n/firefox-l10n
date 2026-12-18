@@ -152,6 +152,10 @@ smart-window-default-promo-additional-button = Diwezhatoc’h
 aiwindow-feedback-modal-title = Reiñ hoc’h ali
 aiwindow-feedback-submit = Kas
 aiwindow-feedback-cancel = Nullañ
+aiwindow-feedback-reason-incorrect-or-misleading = Gaou pe touellus
+aiwindow-feedback-reason-doesnt-address-my-request = Ne respont ket d’am goulenn
+aiwindow-feedback-reason-other = All
+aiwindow-feedback-preview-report = Diskouez munudoù ar gaozeadenn
 
 ## Smart Window new-tab conversation starters
 ## These are short suggested user queries used to prompt the AI assistant when clicked on.
@@ -161,13 +165,142 @@ aiwindow-feedback-cancel = Nullañ
 
 aiwindow-starter-browsing-summarize = Diverrañ an ivinelloù
 
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = Argas { $text }
+    .title = Argas { $text }
+
+## Single-page onboarding
+
+smartwindow-onboarding-model-label = Dibabit ho patrom IA
+
 ## Smart Form Fill
 ## Generates values for form fields from tabs and saved addresses.
 
+ai-smart-form-fill-autocomplete-loading = O kargañ
+ai-smart-form-fill-close-review-button =
+    .label = Serriñ
+# Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } vammenn
+        [two] { $count } vammenn
+        [few] { $count } mammenn
+        [many] { $count } mammenn
+       *[other] { $count } mammenn
+    }
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } ivinell
+        [two] { $tabs } ivinell
+        [few] { $tabs } ivinell
+        [many] { $tabs } ivinell
+       *[other] { $tabs } ivinell
+    }
+ai-smart-form-fill-saved-addresses-heading = Chomlec’hioù enrollet
+ai-smart-form-fill-suggested-tabs-heading = Ivinelloù erbedet
+ai-smart-form-fill-other-tabs-heading = Ivinelloù all
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Nullañ
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Graet
+ai-smart-form-fill-fill-form-button =
+    .label = Leuniañ ar furmskrid
+ai-smart-form-fill-cancel-review-button =
+    .label = Nullañ
 ai-smart-form-fill-try-again-button =
     .label = Klask en-dro
+
+## AI Tasks Toolbar Panel
+
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nevesañ
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Evezhiañ ar bejenn-mañ
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-day-label = Deiz
 
 ## Schedule Options - Strings for scheduling task alert frequency
 
 smartwindow-tasks-form-schedule-daily =
     .label = Bemdez
+smartwindow-tasks-form-schedule-weekly =
+    .label = Sizhuniek
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Sul
+smartwindow-tasks-form-weekday-monday =
+    .label = Lun
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Meurzh
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Merc’her
+smartwindow-tasks-form-weekday-thursday =
+    .label = Yaou
+smartwindow-tasks-form-weekday-friday =
+    .label = Gwener
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sadorn
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Krouiñ
+smartwindow-tasks-form-cancel-button = Nullañ
+smartwindow-tasks-form-save-button = Enrollañ ar c’hemmoù
+smartwindow-tasks-pause-button = Ehan
+smartwindow-tasks-resume-button = Kenderc’hel
+smartwindow-tasks-check-now-button =
+    .label = Gwiriañ bremañ
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Klask en-dro
+
+## Dialog Headers - Titles for task alert dialogs
+
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Rekis
+
+## Page Content - Strings displayed on the task alerts page
+
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Oberiant
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Ehanet
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } diwar { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Diskouez { $count } all
+        [two] Diskouez { $count } all
+        [few] Diskouez { $count } all
+        [many] Diskouez { $count } all
+       *[other] Diskouez { $count } all
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Diskouez nebeutoc’h
