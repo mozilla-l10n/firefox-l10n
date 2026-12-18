@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ "ఎడమ,పైన,కుడి,క్రింద" రూపీకరణలలో లేదు.
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ "మద్య-x,మద్య-y,వ్యాసార్ధం" రూపీకరణలలో లేదు.
+layout-image-map-circle-negative-radius = <area shape="circle"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ ఋణ వ్యాసార్ధం కలిగివుంది.
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ "x1,y1,x2,y2 ..." రూపీకరణలో లేదు.
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ చివరి "y" కోఆర్డినేట్ ను తప్పిపోతోంది (ఖచ్చితమైన రూపీకరణ "x1,y1,x2,y2 ...").
 
 ##
 
