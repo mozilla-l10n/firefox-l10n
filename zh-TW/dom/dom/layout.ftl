@@ -12,11 +12,27 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = 呈現 <html> 元素時，<html> 元素所使用的「writing-mode」、「direction」及「text-orientation」都從 <body> 元素的對應值取得，而不使用 <html> 自己的值。請考慮將這些屬性設定在 :root 這個 CSS 偽類別（pseudo-class）。若需更多資訊，請參考 { $url } 當中的「The Principal Writing Mode」一節。
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = 由於有太多連續的調整（{ $adjustments }）總距離又太小（平均 { $average } px，總計 { $total } px），已停用捲動容器中的捲動錨點。
+layout-forced-layout-start = 在頁面完整載入前強制進行排版。若尚未載入樣式表，可能會造成不含樣式的內容在頁面中短暫出現。
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = 無法在合成器上執行動畫，因為畫框區域（{ NUMBER($frameArea, useGrouping: "false") }）比起 viewport（{ NUMBER($limitArea, useGrouping: "false") }）來說太大了
 # Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
