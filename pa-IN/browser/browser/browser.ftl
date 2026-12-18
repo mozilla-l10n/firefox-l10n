@@ -1385,6 +1385,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = ਆਪਣੇ ਬੁੱਕਮਾਰਕਾਂ ਨੂੰ ਵੇਖੋ ({ $shortcut })
+dynamic-shortcut-tooltip-reload = ਮੌਜੂਦਾ ਸਫ਼ੇ ਨੂੰ ਮੁੜ ਲੋਡ ਕਰੋ ({ $shortcut })
+dynamic-shortcut-tooltip-stop = ਇਸ ਸਫ਼ੇ ਨੂੰ ਲੋਡ ਹੋਣ ਤੋਂ ਰੋਕੋ ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = ਜਾਰੀ ਡਾਊਨਲੋਡ ਦੀ ਤਰੱਕੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਵੇਖੋ ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = ਵਿੰਡੋ ਪੂਰੀ ਸਕਰੀਨ 'ਤੇ ਵੇਖਾਓ ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = ਨਵੀਂ ਵਿੰਡੋ ਨੂੰ ਖੋਲ੍ਹੋ ({ $shortcut })
@@ -1393,6 +1395,8 @@ dynamic-shortcut-tooltip-new-tab = ਨਵੀਂ ਟੈਬ ਨੂੰ ਖੋਲ੍
 dynamic-shortcut-tooltip-new-tab-container =
     ਨਵੀਂ ਟੈਬ ({ $shortcut }) ਖੋਲ੍ਹੋ
     ਨਵੀਂ ਕਨਟੇਨਰ ਟੈਬ ਖੋਲ੍ਹਣ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = ਜ਼ੂਮ ਪੱਧਰ ਮੁੜ-ਸੈੱਟ ਕਰੋ ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = ਜ਼ੂਮ ਪੱਧਰ ਮੁੜ-ਸੈੱਟ ਕਰੋ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = ਜ਼ੂਮ ਇਨ ({ $shortcut })
