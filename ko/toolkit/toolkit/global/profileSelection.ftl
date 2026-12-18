@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = 다른 프로필에 연결된 프로필은 삭제할 수 없음
 profile-has-selectable-profiles-message = 이 프로필을 삭제하려면, 프로필을 열고 { -brand-short-name } 메뉴의 프로필 섹션에서 "프로필 관리"를 선택하세요. 여기에 생성한 추가 프로필을 모두 삭제한 후, about:profiles로 돌아가서 이 프로필을 삭제할 수 있습니다.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } 다시 시작
+profile-selection-flush-failed-exit-button = 종료
