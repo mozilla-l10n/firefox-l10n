@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Gairės <area shape="rect"> požymis „coords“ turi būti pavidalo „kairė,viršus,dešinė,apačia“.
+layout-image-map-circle-wrong-number-of-coords = Gairės <area shape="circle"> požymis „coords“ turi būti pavidalo „x-centras,y-centas,spindulys“.
+layout-image-map-circle-negative-radius = Gairės <area shape="circle"> požymio „coords“ spindulys neturi būti neigiamas skaičius.
+layout-image-map-poly-wrong-number-of-coords = Gairės <area shape="poly"> požymis „coords“ turi būti pavidalo „x1,y1,x2,y2 …“.
+layout-image-map-poly-odd-number-of-coords = Gairės <area shape="poly"> požymyje „coords“ trūksta paskutinės y koordinatės (teisingas pavidalas yra: „x1,y1,x2,y2 …“).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Panašu, kad ši svetainė naudoja su slinkimu susietą išdėstymo efektą. Tai gali netinkamai veikti su asinchroniniu judinimu; apsilankykite { $url } dėl išsamesnės informacijos bei prisijunkite prie diskusijų apie susijusius įrankius ir funkcijas!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
