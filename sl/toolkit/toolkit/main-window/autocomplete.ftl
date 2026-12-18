@@ -29,6 +29,12 @@ autocomplete-insecure-login-warning = Ta povezava ni varna. Prijave, ki jih vnes
 
 # Fills a newly generated password into the password field.
 autocomplete-use-generated-password = Uporabi varno ustvarjeno geslo
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } bo shranil geslo za to spletno mesto.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = S tega spletnega mesta
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Upravljanje gesel
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
