@@ -60,10 +60,26 @@ layout-compositor-animation-warning-has-current-color = Animacioj de ‘backgrou
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaro rifuzita.
+css-declaration-skipped = Pretersaltis al la sekvanta deklaro.
+css-unknown-property = Nekonata atributo'{ $snippet }'.
+css-value-parsing-error = Error in parsing value for '{ $snippet }'.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Mankas la priskribilo de sintakso @property.
+css-property-syntax-empty = La priskribilo de sintakso @property estas malplena.
+css-property-syntax-expected-pipe = La priskribilo de sintakso @property `{ $snippet }` enhavas elementojn sen la signo «|» inter ili.
+css-property-syntax-invalid-name-start = La priskribilo de sintakso @property `{ $snippet }` enhavas elementon kiu komenciĝas per nevalida signo.
+css-property-syntax-invalid-name = La priskribilo de sintakso @property `{ $snippet }` enhavas elementon kiu havas nevalidan signon.
+css-property-syntax-unclosed-data-type-name = La priskribilo de sintakso @property `{ $snippet }` enhavas nefermitan nomon de tipo de datumoj.
+css-property-syntax-unexpected-eof = La priskribilo de sintakso @property `{ $snippet }` ne estas kompleta.
+css-property-syntax-unknown-data-type-name = La priskribilo de sintakso @property `{ $snippet }` enhavas nekonatan nomon de tipo de datumoj.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Mankas la priskribilo de @property inherits.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = La priskribilo de @property inherits ‘{ $snippet }’ ne kongruas kun la specifita sintakso.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
