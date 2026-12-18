@@ -1352,6 +1352,7 @@ toolbar-button-zoom-in-without-shortcut =
 
 dynamic-shortcut-tooltip-reload = Tải lại trang này ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Dừng tải trang này ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Hiển thị cửa sổ chiếm toàn màn hình ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Đặt lại mức độ thu phóng ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
