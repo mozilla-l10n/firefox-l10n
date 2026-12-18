@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Atvaizduojant <html> elementą, CSS savybių „writing-mode“, „direction“, ir „text-orientation“ naudojamos reikšmės <html> elementui yra paimamos iš apskaičiuotų <body> elemento reikšmių, o ne iš pačio <html> elemento reikšmių. Siūlome šias savybes nurodyti ant CSS :root pseudoklasės. Daugiau sužinoti galite paskaitę „The Principal Writing Mode“ per { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Slinkimo tvirtinimas buvo išjungtas slinkimo konteineryje dėl per daug iš eilės įvykusių derinimų ({ $adjustments }) su per mažu bendru atstumu ({ $average } px vidutiniškai, { $total } px iš viso).
+layout-forced-layout-start = Išdėstymas buvo priverstinai pritaikytas prieš pilnai įkeliant tinklalapį. Jeigu stilių aprašai dar neįkelti, turinys be stiliaus gali sumirksėti.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
