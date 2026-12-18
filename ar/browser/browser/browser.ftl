@@ -38,6 +38,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = شارك…
     .accesskey = ر
+
+##
+
 urlbar-identity-button =
     .aria-label = اعرض معلومات الموقع
 
@@ -753,6 +756,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · مموّل
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = اسأل
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -858,6 +866,15 @@ urlbar-result-dates-today = { $name } · اليوم
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · ينتهي اليوم
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -1245,6 +1262,26 @@ toolbar-button-zoom-in-without-shortcut =
     .label = قرّب
     .tooltiptext = قرّب
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-reload = أعِد تحميل الصفحة الحاليّة ({ $shortcut })
+dynamic-shortcut-tooltip-stop = أوقف تحميل هذه الصفحة ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = اعرض النافذة ملء الشاشة ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = صفّر مستوى التقريب ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = صفّر مستوى التقريب ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = قرّب ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = بعّد ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1381,6 +1418,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = س
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1635,6 +1675,13 @@ file-picker-crashed-open = انهار مربع حوار ملف ويندوز. ل�
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = انهار مربع حوار ملف ويندوز. سيتم حفظ الملف في { $path }.
 file-picker-crashed-save-nowhere = انهار مربع حوار ملف ويندوز. لم يتم العثور على المجلد المبدئي؛ ولن يُحفظ الملف.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = اعرض في المجلد
     .accessKey = م
@@ -1710,6 +1757,9 @@ trustpanel-blocker-see-all = اعرض الكل
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = حماية التتبع لـ { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1796,6 +1846,17 @@ trustpanel-blocker-section-header2 =
         [many] حُظر <span data-l10n-name="count">{ $count }</span> متعقِّبات على هذا الموقع
        *[other] حُظر <span data-l10n-name="count">{ $count }</span> متعقِّبات على هذا الموقع
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
