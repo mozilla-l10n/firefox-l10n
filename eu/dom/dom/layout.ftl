@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = <html> elementua errendatzean, <html> elementuan erabilitako "writing-mode", "direction" eta "text-orientation" CSS propietateen balioak <body> elementuaren balio kalkulatuetatik hartzen dira, ez <html> elementuaren beraren balioetatik. Horren ordez, :root CSS pseudoklasean ezarri beharko zenituzke balio hauek. Informazio gehiagorako, irakurri "The Principal Writing Mode" atala { $url } helbidean
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Korritzea ainguratzea desgaitu egin da korritze-edukiontzi batean ondoz ondoko doitze gehiegi daudelako ({ $adjustments }) guztirako distantzia oso txikiarekin ({ $average } px bataz bestean, { $total } px guztira).
+layout-forced-layout-start = Diseinua behartu egin da orria erabat kargatu aurretik. Estilo-orriak oraindik kargatu ez badira, estilorik gabeko edukiaren flasha eragin lezake.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
