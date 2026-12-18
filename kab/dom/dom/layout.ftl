@@ -59,18 +59,58 @@ layout-compositor-animation-warning-has-current-color = Imrayen n ‘background-
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Taseɣṛut tettwakkes.
+css-declaration-skipped = Tiddin ɣeṛ tseɣṛut d-itteddun.
+css-declaration-expected = Taseɣṛut tetturaju, acukan nufa-d '{ $snippet }'.
+css-unknown-property = Taɣaṛa tarussint '{ $snippet }'.
+css-value-parsing-error = Tuccḍa deg tesleṭ n wazal i '{ $snippet }'.
+css-unknown-at-rule = Alugen 'at' arussin neɣ tuccḍa deg tesleṭ n ulugen '{ $snippet }'.
+css-namespace-unexpected-token = Ajiṭun ur ittuṛagu ara deg @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Asulay itturaju i yisem n ulugen @keyframes.
+css-import-rule-disallowed = Ilugan @import mačči d imeɣta akka tura deg tferikiyin n uɣanib yettwabnan.
+css-unknown-font-face-descriptor = Amglam  '{ $snippet }' arussin deg ulugen @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-empty = AneglamAneglam nn tseddast @property d ilem.
+css-property-syntax-expected-pipe = Aneglam n tseddast @property ‘{ $snippet }’ deg-s aṭas n yiferdisen war isekkilen (" | ") gar-asen.
+css-property-syntax-invalid-name-start = Aneglam n tseddast @property ‘{ $snippet }’ deg-s isem n uferdis ibeddu s usekkil arameɣtu.
+css-property-syntax-invalid-name = Aneglam n tseddast @property ‘{ $snippet }’ deg-s isem n uferdis s usekkil arameɣtu.
+css-property-syntax-unclosed-data-type-name = AneglamAneglam nn tseddast @property ‘{ $snippet }’ deg-s isem n wanaw n yisefka ur nemdil ara.
+css-property-syntax-unexpected-eof = AneglamAneglam nn tseddast @property ‘{ $snippet }’ d arummid.
+css-property-syntax-unknown-data-type-name = AneglamAneglam nn tseddast @property ‘{ $snippet }’ deg-s isem n wanaw n yisefka d arussin.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Tagrumma n ilugan teţwanef deqqal n yir amsefran.
+css-selector-expected = Amsefran itturaju.
+css-selector-dangling-combinator = Alsuddes amsewḥal.
+css-class-selector-not-identifier = Expected identifier for class selector but found '{ $snippet }'.
+css-type-selector-not-type = Isem n uferdis neɣ '*' itturaju, acukan yettwaf '{ $snippet }'.
+css-unknown-namespace-prefix = azwir n  nismawen  '{ $snippet }' d arussin.
+css-attribute-name-expected = Asulay i yisem n imyerr itturaju, acukan nufa-d '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Isem n imyerr neɣ tallunt n yismawen itturaju, acukan nufa-d '{ $snippet }'.
+css-attribute-selector-no-bar = '|' itturaju acukan nufa-d '{ $snippet }'.
+css-attribute-selector-unexpected-token = Token ur itturaju ara deg umsefran n imyerr: '{ $snippet }'.
+css-attribute-selector-bad-value = Asulay neɣ azrir i wazal yettwarǧa deg umsefran n imyerr, acu kan nufa-d '{ $snippet }'.
+css-pseudo-selector-bad-name = Expected identifier for pseudo-class or pseudo-element but found '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Tagara n umsefran neɣ pseudo-class n tigawt n useqdac tettwaṛǧa deffir n pseudo-element, ‘{ $snippet }’ yettwaf.
+css-pseudo-selector-unknown = Azun taneɣṛit neɣ azun-aferdis arussin '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Asulay ittuṛaǧi i uɣewwaṛ n wazun-taneɣṛit , acu kan nuffa-d '{ $snippet }'.
+css-never-matching-host-selector = :amefran n usenneftaɣ deg ‘{ $snippet }’ mačči d ilem deg tmahilin, urǧin ad yemṣada. Ahat tesqedceḍ :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Amahal ur nettwaṛǧa ara deg tebdart n umidyat.
+css-media-query-unexpected-token = Ajuṭun ‘{ $snippet }’ ur nettwaṛǧi ara di tebdart n teywalt.
+css-media-query-expected-feature-name = Isem n tmahilt n wallal n telɣut itturaju, acu kan '{ $snippet }' iţwaf.
+css-media-query-min-max-without-value = Issefk timahalin n wallal n teywalt s ufellay ne s wadday ad yili ɣur-s wazal.
+css-media-query-invalid-feature-value = Azal mačči d ameɣtu yettwaf deg tmahilt n wallal n teɣwalt.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
+css-border-radius-too-large-dotted = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
