@@ -5,6 +5,20 @@
 
 ## The share panel, opened from the share button in the address bar.
 
+# Address bar button that opens the share panel.
+urlbar-share-button =
+    .aria-label = Rannañ ar bajenn-mañ
+    .tooltiptext = Rannañ ar bajenn-mañ
+share-panel-heading = Rannañ ar bajenn
+# Share with Windows/Mac means to pass a given link to the native OS sharing
+# system so that a given link can be shared with native apps
+share-panel-os-share-2 =
+    .label =
+        { PLATFORM() ->
+            [windows] Rannañ gant Windows…
+            [macos] Rannañ gant Mac…
+           *[other] Rannañ gant…
+        }
 # This string is shown when the user has no other devices signed in to their account.
 # Clicking this will bring them to a place where they can connect other devices.
 share-panel-send-to-mobile =

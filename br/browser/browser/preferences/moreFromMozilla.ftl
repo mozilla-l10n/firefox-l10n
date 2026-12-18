@@ -35,3 +35,14 @@ more-from-moz-mozilla-monitor-button = Tapout { -monitor-brand-short-name }
 ## These strings are for the Solo card in about:preferences moreFromMozilla page
 
 more-from-moz-solo-button = Esaeañ { -solo-ai-brand-name }
+
+## These strings are for the Mozilla New Products card in about:preferences moreFromMozilla page
+
+more-from-moz-new-products-title = Produioù nevez { -vendor-short-name }
+more-from-moz-new-products-button = Gwelout ar produioù nevez
+
+## Product card strings for the config-based path. Each entry provides both
+## .label (title) and .description for a moz-fieldset inside a moz-card.
+
+more-from-moz-new-products-box-link =
+    .label = Gwelout ar produioù nevez

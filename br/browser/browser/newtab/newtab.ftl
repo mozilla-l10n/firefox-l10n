@@ -21,6 +21,8 @@ newtab-logo-and-wordmark =
 ## Strings for "Homepage" and "Firefox Home" sections of about:settings#home.
 ## Homepage panel
 
+home-homepage-new-windows =
+    .label = Prenestroù nevez
 home-homepage-new-tabs =
     .label = Ivinelloù nevez
 
@@ -163,6 +165,7 @@ newtab-menu-content-tooltip =
 ## Context Menu: These strings are displayed in a context menu and are meant as a call to action for a given page.
 
 newtab-menu-edit-topsites = Embann
+newtab-menu-add-topsite = Ouzhpennañ ur verradenn nevez
 newtab-menu-open-new-window = Digeriñ e-barzh ur prenestr nevez
 newtab-menu-open-new-private-window = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
 newtab-menu-dismiss = Argas
@@ -385,6 +388,8 @@ newtab-weather-menu-temperature-option-celsius = Celsius
 newtab-weather-menu-change-temperature-units-fahrenheit = Lakaat e Fahrenheit
 newtab-weather-menu-change-temperature-units-celsius = Lakaat e Celsius
 newtab-weather-menu-learn-more = Gouzout hiroc’h
+# We'll be showing static (fake) weather data if the user has not opted in to using their location
+newtab-weather-static-city = Evrog Nevez
 
 ## Topic Labels
 
@@ -457,14 +462,28 @@ newtab-widget-lists-input-menu-open-link = Digeriñ an ere
 newtab-widget-lists-edit-clear =
     .aria-label = Nullañ
     .title = Nullañ
+# the + symbol emphasises the functionality of adding a new list
+newtab-widget-lists-dropdown-create =
+    .label = + Krouiñ ur roll nevez
 
 ##
 
 newtab-sports-widget-cancel = Nullañ
 newtab-sports-widget-cancelled = Nullet
 
+## Accessible labels for match rows in the sports widget. These are read by
+## screen readers to announce the match details and status.
+## Variables shared by all messages in this group:
+##   $homeTeam (String) - The full name of the home team (e.g. "Mexico")
+##   $awayTeam (String) - The full name of the away team (e.g. "Russia")
+
+# An upcoming match row whose status is "cancelled".
+newtab-sports-widget-match-aria-label-upcoming-cancelled =
+    .aria-label = { $homeTeam } vs. { $awayTeam }, nullet
+
 ## Strings for the Clock widget
 
+newtab-clock-widget-button-cancel = Nullañ
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = New York

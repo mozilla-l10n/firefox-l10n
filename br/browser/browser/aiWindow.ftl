@@ -104,6 +104,18 @@ aiwindow-input-model-select-settings-link = Arventennoù ar patromoù
 
 aiwindow-firstrun-memories-checkbox-browsing = Merdeiñ war { -brand-product-name }
 
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Kaozeadenn nevez
+    .tooltiptext = Kaozeadenn nevez
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Kaozeadenn nevez
+
 ## Count displayed in fxview chat search results
 
 firefoxview-search-chat-results-count =

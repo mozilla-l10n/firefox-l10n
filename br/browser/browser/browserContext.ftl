@@ -171,6 +171,12 @@ main-context-menu-open-link-new-tab-2 =
 main-context-menu-open-link-container-tab-2 =
     .label = Digeriñ en un ivinell nevez
     .accesskey = D
+main-context-menu-open-link-new-window-2 =
+    .label = Digeriñ e-barzh ur prenestr nevez
+    .accesskey = D
+main-context-menu-open-link-new-private-window-2 =
+    .label = Digeriñ e-barzh ur prenestr merdeiñ prevez nevez
+    .accesskey = D
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =

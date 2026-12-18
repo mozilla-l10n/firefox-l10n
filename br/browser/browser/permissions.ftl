@@ -46,6 +46,9 @@ perm-persistent-storage-allow =
 perm-persistent-storage-block =
     .label = Stankañ
     .accesskey = S
+speech-recognition-model-download-cancel =
+    .label = Nullañ
+    .accesskey = N
 
 ## Web notifications permission prompt
 ## Variables:

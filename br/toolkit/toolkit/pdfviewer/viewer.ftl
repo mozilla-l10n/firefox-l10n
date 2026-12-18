@@ -297,3 +297,11 @@ pdfjs-editor-new-alt-text-error-close-button = Serriñ
 ## Image alt-text settings
 
 pdfjs-editor-alt-text-settings-close-button = Serriñ
+
+## Dialog buttons
+
+pdfjs-editor-add-signature-cancel-button = Nullañ
+
+##  Edit a comment dialog
+
+pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ

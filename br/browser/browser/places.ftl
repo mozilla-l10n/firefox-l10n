@@ -267,3 +267,14 @@ places-search-downloads =
 ##
 
 places-locked-prompt = Ar reizhiad sinedoù hag istor ne vo ket arc’hwelel rak ur restr eus { -brand-short-name } zo implijet gant un arload all. Ul lod eus ar meziantoù diogelroez a c'hell bezañ kaoz d'ar gudenn-mañ.
+# Share is a verb here. Meaning to "Share" the bookmark "Folder"
+# .badge used to promote the sharing menu item; keep it as short as possible.
+places-share-folder3 =
+    .badge = Nevez
+    .label = Rannañ an teuliad
+    .accesskey = a
+# Share is a verb here. Meaning to "Share" the bookmark "Folder"
+# .badge used to promote the sharing menu item; keep it as short as possible.
+places-share-folder2 =
+    .badge = Nevez
+    .label = Rannañ an teuliad

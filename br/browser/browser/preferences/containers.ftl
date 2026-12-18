@@ -16,3 +16,5 @@ containers-site-container-label =
 ## Container creation panel, anchored to the URL bar.
 
 containers-panel-title = Ouzhpennañ un endalc’her nevez
+containers-panel-cancel-button =
+    .label = Nullañ

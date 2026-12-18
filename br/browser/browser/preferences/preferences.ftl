@@ -128,6 +128,10 @@ startup-restore-windows-and-tabs =
 windows-launch-on-login =
     .label = Digeriñ { -brand-short-name } ent-emgefreek p’emañ an urzhiataer o loc’hañ
     .accesskey = D
+# Option to also opens a new tab, in addition to restoring previous tabs and windows
+windows-launch-on-login-open-new-tab =
+    .label = Digeriñ en un ivinell nevez ivez
+    .accesskey = n
 disable-extension =
     .label = Diweredekaat an askouezh
 preferences-data-migration-button =
@@ -243,6 +247,8 @@ translate-exceptions =
     .accesskey = N
 settings-translations-subpage-download-retry-button =
     .label = Klask en-dro
+settings-translations-subpage-download-cancel-button =
+    .label = Nullañ
 # Variables:
 #    $localeName (string) - Localized name of the locale to be used.
 use-system-locale =
@@ -459,6 +465,8 @@ use-current-pages =
 choose-bookmark =
     .label = Arverañ ur sined…
     .accesskey = r
+home-homepage-new-windows =
+    .label = Prenestroù nevez
 home-homepage-new-tabs =
     .label = Ivinelloù nevez
 # Dropdown option shown when an extension replaces the contents of new windows or tabs.
@@ -788,6 +796,15 @@ primary-password-os-auth-dialog-message-macosx = krouiñ ur ger-tremen pennañ
 master-password-os-auth-dialog-caption = { -brand-full-name }
 autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
+## Privacy section - Autofill
+
+autofill-payment-methods-add-button = Ouzhpennañ un doare paeañ nevez
+payments-delete-payment-prompt-cancel-button = Nullañ
+addresses-delete-address-prompt-cancel-button = Nullañ
+autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
+passports-delete-passport-prompt-cancel-button = Nullañ
+autofill-passports-add-button = Ouzhpennañ ur paseporzh nevez
+
 ## Privacy Section - History
 
 history-remember-description4 =
@@ -1036,3 +1053,12 @@ downloads-folder-name = Pellgargadurioù
 
 preferences-ai-controls-sidebar-chatbot-control =
     .label = Chatbot er varrenn-gostez
+preferences-ai-controls-block-confirmation-cancel =
+    .label = Nullañ
+
+## Referrals Section
+
+# Link that opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+referrals-link2 =
+    .label = Rannañ { -brand-product-name }

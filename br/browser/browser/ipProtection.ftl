@@ -3,6 +3,10 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Location controls
+
+ipprotection-recommended-location-badge = NEVEZ
+
 ## Messages and errors
 
 ipprotection-connection-status-generic-error-description = Klaskit en-dro en un nebeut munutennoù.
@@ -15,4 +19,5 @@ ip-protection-delete-site-rule-cancel =
 
 ## IP Protection alerts
 
+vpn-error-page-new-session = Kregiñ gant un estez nevez
 vpn-error-alert-body = Klaskit en-dro diwezhatoc’h.

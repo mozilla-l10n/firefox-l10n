@@ -341,6 +341,12 @@ tab-group-editor-action-delete =
 tab-group-editor-done =
     .label = Graet
     .accessKey = G
+# Share is a verb here. Meaning to "Share" the "tab group"
+tab-group-editor-action-share-group =
+    .label = Rannañ ar strollad
+# Share is a verb here. Meaning to "Share" the "tab group"
+tab-group-editor-action-share-tab-group =
+    .label = Rannañ ar strollad ivinelloù
 tab-context-reopen-tab-group =
     .label = Addigeriñ ar strollad ivinelloù
 # Variables:
@@ -397,5 +403,12 @@ tab-group-context-open-saved-group-in-new-window =
 
 ## Tab Notes
 
+tab-note-editor-button-cancel =
+    .label = Nullañ
+    .accesskey = N
 tab-note-panel-add-note-new-badge =
     .label = Nevez
+
+## Split View
+
+tab-context-badge-new = Nevez

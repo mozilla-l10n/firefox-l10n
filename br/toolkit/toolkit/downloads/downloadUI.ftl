@@ -39,6 +39,7 @@ download-ui-cancel-downloads-ok =
         [1] Nullañ 1 pellgargadur
        *[other] Nullañ { $downloadsCount } a bellgargadurioù
     }
+download-ui-confirm-cancel-button = Nullañ
 
 ##
 

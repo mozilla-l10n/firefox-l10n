@@ -8,6 +8,8 @@ profile-card =
     .aria-label = Digeriñ { $profileName }
     .title = Digeriñ { $profileName }
 edit-profile-page-profile-name-label = Anv ar profil
+avatar-selector-cancel-button =
+    .label = Nullañ
 new-profile-page-title = Profil nevez
 new-profile-page-header = Personelait ho profil nevez
 profile-window-logo =
@@ -18,6 +20,11 @@ profile-window-logo =
 # Variables
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Dilemel ar profil { $profilename }?
+
+##
+
+# Button label
+delete-profile-cancel = Nullañ
 
 ## Tooltips for default avatar icons
 
