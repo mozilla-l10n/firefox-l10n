@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = 使用預設資料夾
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = 選取設定檔資料夾
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] 按「完成」以建立此設定檔。
+       *[other] 按「完成」以建立此設定檔。
+    }
+create-profile-name-empty = 設定檔名稱不能為空白。
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = 字元「{ $character }」不能用於設定檔名稱。
+create-profile-name-exists = 同名的設定檔已存在，請換個名字。
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = 設定檔建立失敗
+create-profile-creation-failed-message = 無法建立設定檔。或許選定的目錄無法寫入。
