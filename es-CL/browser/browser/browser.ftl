@@ -1372,11 +1372,25 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Mostrar marcadores ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Muestra el progreso de las descargas en curso ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Mostrar la ventana a pantalla completa ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Abrir una nueva ventana ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Abre una nueva pestaña ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Abrir una nueva pestaña ({ $shortcut })
+    Mantén presionado para abrir una nueva pestaña contenedora
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reiniciar nivel de zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Acercar ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Alejar ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Cambiar vista de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Selecciona un contenedor para abrir una pestaña nueva
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
