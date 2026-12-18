@@ -60,18 +60,59 @@ layout-compositor-animation-warning-has-current-color = ‘background-color’ a
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarasyon görmezden gelindi.
+css-declaration-skipped = Sonraki deklarasyona atlandı.
+css-declaration-expected = Deklarasyon bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-unknown-property = Bilinmeyen özellik ‘{ $snippet }’.
+css-value-parsing-error = ‘{ $snippet }’ değeri işlenirken hata oluştu.
+css-unknown-at-rule = Tanınmayan at kuralı veya ‘{ $snippet }’ at kuralı işlemesinde hata.
+css-namespace-unexpected-token = @namespace içinde beklenmeyen jeton: ‘{ $snippet }’.
+css-keyframes-bad-name = @keyframes kuralının adı için beklenen tanımlayıcı.
+css-unknown-font-face-descriptor = @font-face kuralında bilinmeyen ‘{ $snippet }’ tanımlayıcısı.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property sözdizimi tanımlayıcısı eksik.
+css-property-syntax-empty = @property sözdizimi tanımlayıcısı boş.
+css-property-syntax-expected-pipe = @property sözdizimi tanımlayıcısı ‘{ $snippet }’, aralarında dikey çizgi olmayan bileşenler içeriyor.
+css-property-syntax-invalid-name-start = @property sözdizimi tanımlayıcısı ‘{ $snippet }’ geçersiz bir karakterle başlayan bir bileşen adı içeriyor.
+css-property-syntax-invalid-name = @property sözdizimi tanımlayıcısı ‘{ $snippet }’ geçersiz bir karaktere sahip bir bileşen adı içeriyor.
+css-property-syntax-unclosed-data-type-name = @property sözdizimi tanımlayıcısı ‘{ $snippet }’ kapanmamış bir veri tipi adı içeriyor.
+css-property-syntax-unexpected-eof = @property sözdizimi tanımlayıcısı ‘{ $snippet }’ eksik.
+css-property-syntax-unknown-data-type-name = @property sözdizimi tanımlayıcısı ‘{ $snippet }’ bilinmeyen bir veri tipi adı içeriyor.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property inherits tanımlayıcısı eksik.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property inherits tanımlayıcısı ‘{ $snippet }’, belirtilen sözdizimi ile eşleşmiyor.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Hatalı seçici nedeniyle kural kümesi görmezden gelindi.
+css-selector-expected = Seçici bekleniyor.
+css-selector-dangling-combinator = Asılı birleştirici.
+css-class-selector-not-identifier = Sınıf seçici için tanımlayıcı bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-type-selector-not-type = Eleman adı veya ‘*’ bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-unknown-namespace-prefix = Bilinmeyen isim uzayı ön eki ‘{ $snippet }’.
+css-attribute-name-expected = Öznitelik adı için tanımlayıcı bekleniyordu ama '{ $snippet }' bulundu.
+css-attribute-name-or-namespace-expected = Öznitelik adı veya isim uzayı bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-attribute-selector-no-bar = ‘|’ bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-attribute-selector-unexpected-token = Öznitelik seçicide beklenmeyen jeton: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Öznitelik seçicide tanımlayıcı veya değer dizgisi bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-pseudo-selector-bad-name = Sözde sınıf veya sözde eleman tanımlayıcısı bekleniyordu ama ’{ $snippet }’ bulundu.
+css-pseudo-selector-end-or-user-action = Sözde eleman sonrasında seçici sonu veya kullanıcı eylemi sözde sınıfı bekleniyordu ama ’{ $snippet }’ bulundu.
+css-pseudo-selector-unknown = Bilinmeyen sözde sınıf veya sözde eleman ’{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Sözde sınıf parametresi için tanımlayıcı bekleniyordu ama ’{ $snippet }’ bulundu.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Medya listesinde beklenmeyen operatör.
+css-media-query-unexpected-token = Medya listesinde beklenmeyen ‘{ $snippet }’ jetonu.
+css-media-query-expected-feature-name = Ortam özelliği adı bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-media-query-min-max-without-value = min- veya max- içeren ortam özelliklerinin değeri olmalıdır.
+css-media-query-invalid-feature-value = Ortam özelliği için geçersiz değer bulundu.
 
 ## CSS rendering warnings, reported in the web console.
 
