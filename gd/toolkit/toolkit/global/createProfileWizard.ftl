@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Cleachd am pasgan bunaiteach
     .accesskey = p
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Tagh pasgan na pròifile
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Briog air &quot;Dèanta&quot; gus a' phròifil ùr seo a chruthachadh.
+       *[other] Briog air "Crìochnaich" gus a' phròifil ùr seo a chruthachadh.
+    }
+create-profile-name-empty = Chan fhaod ainm pròifil a bhith bàn.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Chan eil an caractair "{ $character }" ceadaichte ann an ainmean pròifile. Tagh ainm eile.
+create-profile-name-exists = Tha pròifil ann mu thràth air a bheil an t-ainm seo. Tagh ainm eile.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Dh'fhàillig cruthachadh na pròifile
+create-profile-creation-failed-message = Cha do ghabh a' phròifil a chruthachadh. 'S mathaid gu bheil am pasgan a thagh thu ri leughadh a-mhàin.
