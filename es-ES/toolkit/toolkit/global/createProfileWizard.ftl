@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Usar carpeta predeterminada
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Elegir carpeta de perfil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Pulse Terminado para crear este nuevo perfil.
+       *[other] Pulse el botón Terminar para crear este nuevo perfil.
+    }
+create-profile-name-empty = No se permite un nombre de perfil en blanco.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = El carácter "{ $character }" no está permitido en los nombres de perfil. Escoja otro nombre.
+create-profile-name-exists = Ya existe un perfil con ese nombre. Por favor, escoja otro nombre.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Creación del perfil fallida
+create-profile-creation-failed-message = No se ha podido crear el perfil. Probablemente la carpeta escogida es de sólo lectura.
