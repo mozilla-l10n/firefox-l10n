@@ -65,9 +65,11 @@ css-declaration-skipped = Sonraki deklarasyona atlandı.
 css-declaration-expected = Deklarasyon bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-unknown-property = Bilinmeyen özellik ‘{ $snippet }’.
 css-value-parsing-error = ‘{ $snippet }’ değeri işlenirken hata oluştu.
+css-important-declaration-error = Özellik bu bağlamda !important olarak tanımlanamaz.
 css-unknown-at-rule = Tanınmayan at kuralı veya ‘{ $snippet }’ at kuralı işlemesinde hata.
 css-namespace-unexpected-token = @namespace içinde beklenmeyen jeton: ‘{ $snippet }’.
 css-keyframes-bad-name = @keyframes kuralının adı için beklenen tanımlayıcı.
+css-import-rule-disallowed = @import kuralları “constructed” stil sayfalarında henüz geçerli değildir.
 css-unknown-font-face-descriptor = @font-face kuralında bilinmeyen ‘{ $snippet }’ tanımlayıcısı.
 
 ## CSS parser errors in the descriptors of @property rules.
@@ -104,6 +106,7 @@ css-pseudo-selector-bad-name = Sözde sınıf veya sözde eleman tanımlayıcıs
 css-pseudo-selector-end-or-user-action = Sözde eleman sonrasında seçici sonu veya kullanıcı eylemi sözde sınıfı bekleniyordu ama ’{ $snippet }’ bulundu.
 css-pseudo-selector-unknown = Bilinmeyen sözde sınıf veya sözde eleman ’{ $snippet }’.
 css-pseudo-class-argument-not-identifier = Sözde sınıf parametresi için tanımlayıcı bekleniyordu ama ’{ $snippet }’ bulundu.
+css-never-matching-host-selector = ‘{ $snippet }’ içinde :host seçicisi özelliksiz değildir ve asla eşleşme sağlamaz. :host() kullanmak istemiş olabilir misiniz?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
@@ -116,3 +119,5 @@ css-media-query-invalid-feature-value = Ortam özelliği için geçersiz değer 
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = ‘dashed’ stili için kenar yarıçapı çok geniş (limit 100000px). solid olarak render ediliyor.
+css-border-radius-too-large-dotted = ‘dotted’ stili için kenar yarıçapı çok geniş (limit 100000px). solid olarak render ediliyor.
