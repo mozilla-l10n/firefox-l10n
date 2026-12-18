@@ -651,9 +651,13 @@ toolbar-button-history-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Превчитај ја страницата ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Запри го вчитувањето на оваа страница ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Отвори во нов прозорец ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Отвори во ново јазиче ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Ресетирај приказ ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
