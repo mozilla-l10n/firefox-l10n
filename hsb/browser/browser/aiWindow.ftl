@@ -834,6 +834,7 @@ smartwindow-tasks-chat-history-no-match = Přepruwowane, njewotpowěduje wašemu
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Tutón nadawk zhašeć?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } hižo njebudźe tute strony wobkedźbować. Zo byšće wobkedźbowanje na chwilu zastajił, pawsěrujće město toho.
 smartwindow-tasks-delete-dialog-confirm-button = Zhašeć
 
 ## Used in the header to show the last check result
@@ -856,6 +857,11 @@ smartwindow-tasks-history-could-not-check = Njeda so kontrolować
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } njemóžeše z tutej stronu zwjazać, tohodla njeje so ničo přirunało. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-timeout = Strona je předołho trjebała, zo by wotmołwiła. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } jo swój tydźenski limit za kontrole docpěło. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } jo nětko swój naprašowanski limit docpěło. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-too-large = Bě přewjele wobsaha strony za přirunanje w jednej kontroli. Tutón nadawk budźe to za přichodny planowany cas znowa spytać.
 smartwindow-tasks-history-error-canceled = Sće tutu kontrolu zastajił, prjedy hač je so skónčiła, tohodla njeje so ničo přirunało.
 
 ## Smartbar command palette
