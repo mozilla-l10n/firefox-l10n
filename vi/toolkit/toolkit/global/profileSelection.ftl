@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = Không thể xóa hồ sơ được liên kết với các hồ sơ khác.
 profile-has-selectable-profiles-message = Để xóa hồ sơ này, hãy mở nó lên và chọn ”Quản lý hồ sơ” từ phần hồ sơ của menu { -brand-short-name }. Sau khi xóa bất kỳ hồ sơ bổ sung nào bạn đã tạo ở đây, bạn có thể quay lại about:profiles và xóa hồ sơ này.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Khởi động lại { -brand-short-name }
+profile-selection-flush-failed-exit-button = Thoát
