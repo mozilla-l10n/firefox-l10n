@@ -304,3 +304,23 @@ smartwindow-tasks-page-group-show-more =
     }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Diskouez nebeutoc’h
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Ouzhpennañ ur bajenn
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Disoc’h
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = evezhiañ

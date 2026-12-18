@@ -99,6 +99,23 @@ appmenu-remote-tabs-unverified = Ret eo gwiriekaat ho kont.
 appmenuitem-fxa-toolbar-sync-now2 = Goubredañ bremañ
 appmenuitem-fxa-sign-in = Kennaskañ ouzh { -brand-product-name }
 appmenuitem-fxa-manage-account = Merañ ar gont
+# Button shown next to "Sync is Off" when the user is signed in but sync is
+# turned off. Turns syncing on by opening sync preferences.
+fxa-menu-sync-status-turn-on-button =
+    .label = Gweredekaat
+fxa-menu-sync-status-turn-on-button-aria-label = Gweredekaat
+fxa-menu-add-device =
+    .label = Ouzhpennañ un trevnad
+fxa-menu-manage-devices =
+    .label = Merañ ho trevnadoù
+fxa-menu-device-missing =
+    .label = Ne welit ket ho trevnad?
+# Mozilla account menu item when selected opens a panel with all devices synced to the user's account
+fxa-menu-all-devices =
+    .label = An holl drevnadoù
+# Mozilla account panel title which shows all devices synced to a user's account
+fxa-menu-all-devices-panel =
+    .title = An holl drevnadoù
 appmenu-account-header = Kont
 # Variables
 # $time (string) - Localized relative time since last sync (e.g. 1 second ago,
@@ -107,6 +124,7 @@ appmenu-fxa-last-sync = Goubredad diwezhañ { $time }
     .label = Goubredad diwezhañ { $time }
 appmenu-fxa-sync-and-save-data2 = Goubredañ hag enrollañ ar roadennoù
 appmenu-fxa-signed-in-label = Kennaskañ
+appmenu-fxa-sign-in-promo-link = Kennaskañ
 appmenu-fxa-setup-sync =
     .label = Gweredekaat ar goubredañ…
 appmenu-fxa-setup-sync-new = Gweredekaat
@@ -200,6 +218,16 @@ appmenu-recently-closed-windows =
 appmenu-search-history =
     .label = Klask er roll istor
 
+## Sync promo shown at the bottom of the History and Bookmarks panels. Its
+## variant depends on the user's account and Sync state. The sign-in heading and
+## all three call-to-action labels are shared by both panels; the remaining
+## headings are specific to the panel they appear in.
+
+appmenu-sync-promo-signin-cta = Kennaskañ
+appmenu-sync-promo-connectdevice-cta = Kennaskañ un trevnad
+appmenu-bookmarks-sync-promo-turnonsync =
+    .heading = Degasit ho sinedoù ganeoc’h
+
 ## Help panel
 
 appmenu-help-header =
@@ -207,6 +235,11 @@ appmenu-help-header =
 appmenu-about =
     .label = A-zivout { -brand-shorter-name }
     .accesskey = A
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+appmenu-referrals2 =
+    .label = Rannañ { -brand-product-name }
+    .accesskey = R
 appmenu-get-help =
     .label = Kaout skoazell
     .accesskey = s
@@ -218,6 +251,9 @@ appmenu-help-share-ideas =
     .accesskey = K
 appmenu-help-switch-device =
     .label = Tremen war un trevnad nevez
+# The header text of the app menu's Help panel.
+appmenu-help-header2 =
+    .title = Skoazell
 
 ## appmenu-help-enter-troubleshoot-mode and appmenu-help-exit-troubleshoot-mode
 ## are mutually exclusive, so it's possible to use the same accesskey for both.
@@ -243,6 +279,10 @@ appmenu-help-not-deceptive =
 
 appmenu-customizetoolbar =
     .label = Personelaat ar varrenn ostilhoù…
+appmenu-abouttranslations =
+    .label = Treiñ…
+appmenu-edit-pdf =
+    .label = Kemmañ ar PDF…
 appmenu-developer-tools-subheader = Ostilhoù ar merdeer
 appmenu-developer-tools-extensions =
     .label = Extensions for Developers
