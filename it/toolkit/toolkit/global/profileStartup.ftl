@@ -12,6 +12,8 @@ profile-locked-title = Chiudi { -brand-product-name }
 
 ## Prompt displayed at startup when the profile can’t be found.
 
+profile-missing-title = Profilo mancante
+profile-missing-message = Impossibile caricare il profilo { -brand-product-name }. Il profilo risulta mancante o non accessibile.
 
 ## Prompts displayed at startup when the encryption state of the profile
 ## databases (database-at-rest encryption) doesn’t match the configuration

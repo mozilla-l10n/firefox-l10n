@@ -41,3 +41,17 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Utilizza la cartella predefinita
     .accesskey = U
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Fare clic su Fatto per creare il nuovo profilo.
+       *[other] Fare clic su Fine per creare il profilo.
+    }
+create-profile-name-exists = Esiste già un profilo con questo nome. Scegliere un nome differente.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Creazione del profilo non riuscita
