@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = d
 profile-has-selectable-profiles-title = Nem törölhető olyan profil, amely más profilokhoz van kapcsolva
 profile-has-selectable-profiles-message = A profil törléséhez nyissa meg, és válassza a { -brand-short-name } menü profilok részében a „Profilok kezelése” lehetőséget. Az itt létrehozott további profilok törlése után visszatérhet az about:profiles oldalra, és törölheti ezt a profilt.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } újraindítása
+profile-selection-flush-failed-exit-button = Kilépés
