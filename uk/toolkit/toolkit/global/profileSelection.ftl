@@ -30,18 +30,47 @@ profile-manager-use-selected =
     .accesskey = В
 profile-has-selectable-profiles-title = Неможливо видалити профіль, пов'язаний з іншими профілями
 profile-has-selectable-profiles-message = Щоб видалити цей профіль, відкрийте його та виберіть "Керувати профілями" в розділі профілів меню { -brand-short-name }. Після видалення будь-яких додаткових профілів, які ви тут створили, можна повернутися до about:profiles і видалити цей профіль.
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Профіль: '{ $name }' – Шлях: '{ $path }'
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.
 
+profile-selection-no-profile-selected-title = Вибір профілю
+profile-selection-no-profile-selected-message = Виберіть профіль для запуску { -brand-short-name }, або створіть новий.
 
 ## Prompts displayed when renaming a profile.
 
+profile-selection-rename-title = Перейменування профілю
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Перейменувати профіль “{ $name }” на:
+profile-selection-invalid-name-title = Неприпустиме ім'я профілю
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Назва профілю “{ $name }” не дозволена.
 
 ## Prompts displayed when deleting a profile.
 
+profile-selection-delete-title = Видалення профілю
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Видалення профілю прибере його зі списку доступних профілів. Цю дію неможливо скасувати.
+    Ви можете також видалити файли даних профілю, включаючи налаштування, сертифікати та інші пов'язані дані. Це незворотна дія, що спричинить видалення теки “{ $path }”.
+    Бажаєте видалити файли даних профілю?
+profile-selection-delete-files-button = Видалити файли
+profile-selection-dont-delete-files-button = Не видаляти файли
+profile-selection-deletion-failed-title = Не вдалося видалити
+profile-selection-deletion-failed-message = Неможливо видалити профіль, тому що він може використовуватись.
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
+profile-selection-flush-failed-title = Зміни не збережено
+profile-selection-flush-failed-message = Неочікувана помилка не дозволила зберегти зміни.
 profile-selection-flush-failed-restart-button = Перезапустити { -brand-short-name }
 profile-selection-flush-failed-exit-button = Вийти
