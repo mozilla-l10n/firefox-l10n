@@ -33,6 +33,14 @@ profile-missing-message = あなたの { -brand-product-name } プロファイ�
 ## databases (database-at-rest encryption) doesn’t match the configuration
 ## of the application.
 
+profile-encrypted-but-pref-off-title = 暗号化されたプロファイル
+profile-encrypted-but-pref-off-message = あなたの { -brand-product-name } プロファイルには暗号化されたデータベースが含まれていますが、このビルドの { -brand-product-name } はこれを暗号化せずに開くよう設定されています。プロファイルの破損を避けるため { -brand-product-name } は起動しません。設定やポリシーでデータベースの暗号化を有効にしてもう一度試してください。
+profile-not-encrypted-but-pref-on-title = プロファイルの移行が必要です
+profile-not-encrypted-but-pref-on-message = あなたの { -brand-product-name } プロファイルには暗号化されていないデータベースが含まれていますが、このビルドの { -brand-product-name } は暗号化を必要とするよう設定されています。{ -brand-product-name } は既存のデータを自動的に移行できません。データベースの暗号化を必要とする設定を無効にするか、新規プロファイルを使用して続けてください。
 
 ##
 
+# Name of the folder created when refreshing the profile, used to store a
+# backup of the old profile. This folder is placed in a location visible to
+# users (e.g. their desktop).
+profile-reset-backup-folder = Old { -brand-product-name } Data

@@ -70,5 +70,7 @@ profile-selection-deletion-failed-message = プロファイルを削除できま
 
 ## Prompt displayed when changes to profiles couldn’t be saved.
 
+profile-selection-flush-failed-title = 変更は保存されません
+profile-selection-flush-failed-message = 予期しないエラーにより変更の保存が妨げられました。
 profile-selection-flush-failed-restart-button = { -brand-short-name } を再起動
 profile-selection-flush-failed-exit-button = 終了
