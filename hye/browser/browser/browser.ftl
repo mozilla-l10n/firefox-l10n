@@ -692,6 +692,8 @@ dynamic-shortcut-tooltip-new-tab = Բացել նոր ներդիր ({ $shortcut }
 dynamic-shortcut-tooltip-new-tab-container =
     Բացէք նոր ներդիր ({ $shortcut })
     Սեղմէք եւ պահէք նոր բեռնարկղի ներդիրը բացելու համար
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Վերակայել խոշորացման մակարդակը ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Խոշորացնել ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Փոքրացնել ({ $shortcut })
 
