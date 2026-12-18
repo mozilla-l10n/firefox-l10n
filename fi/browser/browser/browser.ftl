@@ -1317,12 +1317,18 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-downloads = Näytä käynnissä olevien latausten tilanne ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Näytä ikkuna koko näytöllä ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Avaa uusi ikkuna ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Avaa uusi välilehti ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Avaa uusi välilehti ({ $shortcut })
     Avaa uusi eristetty välilehti painamalla ja pitämällä pohjassa
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Palauta oletuslähennystaso ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Lähennä ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Loitonna ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Näytä/piilota lukunäkymä ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
