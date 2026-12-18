@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Анимацияны түзеткіште орындау мүмкін емес, өйткені фрейм "opacity" анимациясы үшін белсенді етіп белгіленбеген.
 layout-compositor-animation-warning-has-rendering-observer = Анимацияны араластырғышта жіберу мүмкін емес, өйткені элемент рендерингіне шектеулер қойылған (-moz-element немесе SVG қию/маскасы арқылы)
 layout-compositor-animation-warning-has-current-color = "current-color" кілттік кадры бар "background-color" анимацияларын композиторде жөнелту мүмкін емес.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Ықтимал зәкірдің және оның ата-тегі элементтерінің анимацияларын композиторда іске қосу мүмкін емес
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
