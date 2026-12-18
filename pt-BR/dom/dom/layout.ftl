@@ -12,6 +12,12 @@
 
 ##
 
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = A ancoragem de rolagem foi desativada em um contêiner de rolagem devido a ajustes consecutivos em excesso ({ $adjustments }) com distância total pequena demais ({ $average } px em média, { $total } px no total).
+layout-forced-layout-start = O layout foi forçado antes que a página fosse totalmente carregada. Se houver folhas de estilo ainda não carregadas, isso pode causar piscamento de conteúdo sem estilo.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
