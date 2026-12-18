@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = Die "coords"-attribuut van die <are
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklarasie laat val.
+css-declaration-skipped = Oorgeslaan na volgende deklarasie.
+css-declaration-expected = Deklarasie verwag, maar '{ $snippet }' gevind.
+css-unknown-property = Onbekende eienskap '{ $snippet }'.
+css-value-parsing-error = Fout in ontleedwaarde vir '{ $snippet }'.
+css-unknown-at-rule = Nieherkende by-reël of kon nie by-reël '{ $snippet }' ontleed nie.
+css-namespace-unexpected-token = Onverwagse teken in @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Identifiseerder vir naam van @keyframes-reël verwag.
+css-unknown-font-face-descriptor = Onbekende beskrywer '{ $snippet }' in @font-face-reël.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,27 @@ layout-image-map-poly-odd-number-of-coords = Die "coords"-attribuut van die <are
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Reëlstel geïgnoreer vanweë swak selektor.
+css-selector-expected = Selektor verwag.
+css-selector-dangling-combinator = Hangende kombinator.
+css-class-selector-not-identifier = Identifiseerder vir klasselektor verwag, maar '{ $snippet }' gevind.
+css-type-selector-not-type = Elementnaam of '*' verwag, maar '{ $snippet }' gevind.
+css-unknown-namespace-prefix = Onbekende naamspasie-voorvoegsel '{ $snippet }'.
+css-attribute-name-expected = Identifiseerder vir attribuutnaam verwag, maar '{ $snippet }' gevind.
+css-attribute-name-or-namespace-expected = Attribuutnaam of naamspasie verwag, maar '{ $snippet }' gevind.
+css-attribute-selector-no-bar = '|' verwag, maar '{ $snippet }' gevind.
+css-attribute-selector-unexpected-token = Onverwagse teken in attribuutselektor: '{ $snippet }'.
+css-attribute-selector-bad-value = Identifiseerder of string vir waarde in attribuutselektor verwag, maar '{ $snippet }' gevind.
+css-pseudo-selector-bad-name = Identifiseerder vir pseudoklas of pseudo-element verwag, maar '{ $snippet }' gevind.
+css-pseudo-selector-unknown = Onbekende pseudoklas of pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Identifiseerder vir pseudoklas-parameter verwag, maar '{ $snippet }' gevind.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Mediakenmerknaam verwag, maar '{ $snippet }' gevind.
+css-media-query-min-max-without-value = Mediakenmerke met min- of maks- moet 'n waarde hê.
+css-media-query-invalid-feature-value = Ongeldige waarde vir mediakenmerk gevind.
 
 ## CSS rendering warnings, reported in the web console.
 
