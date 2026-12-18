@@ -1396,6 +1396,9 @@ dynamic-shortcut-tooltip-fullscreen = הצגת החלון במסך מלא ({ $sh
 dynamic-shortcut-tooltip-new-window = פתיחת חלון חדש ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = פתיחת לשונית חדשה ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    פתיחת לשונית חדשה ({ $shortcut })
+    יש ללחוץ לחיצה ארוכה כדי לפתוח מגירת לשוניות חדשה
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = איפוס הגדרות מרחק מתצוגה ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
@@ -1407,6 +1410,7 @@ dynamic-shortcut-tooltip-reader-mode = הפעלה/כיבוי של תצוגת ק�
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = בחירת מגירה לפתיחת לשונית חדשה
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
