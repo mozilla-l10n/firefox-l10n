@@ -1367,6 +1367,11 @@ dynamic-shortcut-tooltip-new-tab-container =
     長押しすると新しいコンテナータブを開きます
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = 拡大/縮小をリセットします ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ズームをリセット ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = ズームイン ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ズームアウト ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = リーダービューに切り替えます ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
