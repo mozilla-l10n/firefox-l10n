@@ -65,6 +65,7 @@ css-declaration-dropped = Dichiarazione tralasciata.
 css-declaration-skipped = Saltato alla dichiarazione successiva.
 css-declaration-expected = Prevista una dichiarazione, invece è stato rilevato “{ $snippet }”.
 css-unknown-property = Proprietà sconosciuta “{ $snippet }”.
+css-important-declaration-error = Impossibile dichiarare la proprietà come !important in questo contesto.
 css-namespace-unexpected-token = Token non previsto nel @namespace: “{ $snippet }”.
 css-keyframes-bad-name = Previsto identificatore per il nome della regola @keyframe.
 css-import-rule-disallowed = Le regole @import non sono ancora valide in fogli di stile costruiti.
