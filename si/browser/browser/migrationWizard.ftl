@@ -19,6 +19,8 @@ migration-wizard-selection-option-without-profile = { $sourceBrowser }
 #  $sourceBrowser (String): the name of the browser to import from.
 #  $profileName (String): the name of the user profile to import from.
 migration-wizard-selection-option-with-profile = { $sourceBrowser } — { $profileName }
+# Name for the Arc browser - this should not be localized
+migration-wizard-migrator-display-name-arc = ආර්ක්
 migration-wizard-migrator-display-name-brave = බ්‍රේව්
 migration-wizard-migrator-display-name-canary = ක්‍රෝම් කැනරි
 migration-wizard-migrator-display-name-chrome = ක්‍රෝම්
@@ -29,6 +31,7 @@ migration-wizard-migrator-display-name-chromium-360se = 360 ආරක්‍ෂ�
 migration-wizard-migrator-display-name-chromium-edge = මයික්‍රොසොෆ්ට් එඩ්ගේ
 migration-wizard-migrator-display-name-chromium-edge-beta = මයික්‍රොසොෆ්ට් එඩ්ගේ බීටා
 migration-wizard-migrator-display-name-edge-legacy = මයික්‍රොසොෆ්ට් එඩ්ගේ ලෙගසි
+migration-wizard-migrator-display-name-self = { -brand-product-name }
 migration-wizard-migrator-display-name-firefox = ෆයර්ෆොක්ස්
 migration-wizard-migrator-display-name-file-password-csv = CSV ගොනුවකින් මුරපද
 migration-wizard-migrator-display-name-file-bookmarks = HTML ගොනුවකින් පොත්යොමු
@@ -42,6 +45,14 @@ migration-source-name-edge = මයික්‍රොසොෆ්ට් එඩ�
 migration-source-name-chrome = ගූගල් ක්‍රෝම්
 migration-imported-safari-reading-list = කියවීමේ ලැයිස්තුව (සෆාරි වෙතින්)
 migration-imported-edge-reading-list = කියවීමේ ලැයිස්තුව (එඩ්ගේ වෙතින්)
+# Name of the bookmark folder created when importing a space from the Arc
+# browser that the user did not give a name. Spaces are Arc's way of grouping
+# tabs, similar to tab groups.
+# Note: Arc was never localized so there are no official translastions for "Spaces"
+#
+# Variables:
+#  $number (Number): the position of the space among the imported profile's spaces, starting at 1.
+migration-imported-arc-untitled-space = අවකාශය { $number }
 
 ## These strings are shown if the selected browser data directory is unreadable.
 ## In practice, this tends to only occur on Linux when Firefox

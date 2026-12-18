@@ -891,6 +891,9 @@ prefs-syncing-button =
 prefs-syncing-button-2 =
     .label = සමමුහුර්ත වෙමින්
     .title = සමමුහුර්ත කරන්න
+# "Your sync choices" refers to the choices a user makes on what types of data they want to sync
+sync-cwts-migration-notification =
+    .message = ඔබගේ සමමුහුර්ත තේරීම් දැනට මෙම උපාංගයට පමණක් අදාළ වේ.
 
 ## The list of things currently syncing.
 
