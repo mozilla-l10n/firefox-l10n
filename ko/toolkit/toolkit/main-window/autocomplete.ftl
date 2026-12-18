@@ -33,6 +33,8 @@ autocomplete-use-generated-password = 안전하게 생성된 비밀번호 사용
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name }는 이 웹 사이트에 대한 비밀번호를 저장합니다.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = 이 웹 사이트에서
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = 비밀번호 관리
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
