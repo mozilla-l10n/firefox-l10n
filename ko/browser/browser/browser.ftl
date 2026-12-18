@@ -1350,6 +1350,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = 현재 페이지 새로 고침 ({ $shortcut })
+dynamic-shortcut-tooltip-stop = 이 페이지 로드 중지 ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = 진행 중인 다운로드 상태 표시 ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = 창을 전체 화면에 표시 ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = 새 창 열기 ({ $shortcut })
@@ -1358,6 +1360,8 @@ dynamic-shortcut-tooltip-new-tab = 새 탭 열기 ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     새 탭 열기({ $shortcut })
     새 컨테이너 탭을 열려면 길게 누르세요
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = 확대/축소 초기화 ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
