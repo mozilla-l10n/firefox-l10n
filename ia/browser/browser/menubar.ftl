@@ -148,6 +148,8 @@ menu-edit-find-submenu =
     .label = Trovar
 menu-edit-find-next =
     .label = Trovar successivo
+menu-edit-find-previous =
+    .label = Trovar previe
 menu-edit-use-selection-for-find =
     .label = Usar le selection pro trovar
 

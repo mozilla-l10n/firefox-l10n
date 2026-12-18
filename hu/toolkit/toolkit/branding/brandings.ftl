@@ -67,8 +67,4 @@
     }
 # “Account” can be localized, “Mozilla” must be treated as a brand,
 # and kept in English.
--mozilla-account-brand-name =
-    { $capitalization ->
-        [sentence] Mozilla-fiók
-       *[title] Mozilla-fiók
-    }
+-mozilla-account-brand-name = Mozilla-fiók

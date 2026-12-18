@@ -829,6 +829,10 @@ smartwindow-tasks-history-error-upstream-rate-limit = Az { -smart-window-brand-n
 smartwindow-tasks-history-error-connection-blocked = Az { -smart-window-brand-name(case: "lower") } ideiglenesen blokkolta a kapcsolatából származó kéréseket. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-request-blocked = Az { -smart-window-brand-name(case: "lower") } biztonsági okokból blokkolta ezt a kérést. A feladat újrapróbálkozik a következő ütemezett alkalommal.
 smartwindow-tasks-history-error-request = Az { -smart-window-brand-name(case: "lower") } nem tudta feldolgozni ezt a kérést. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+smartwindow-tasks-history-error-service-budget = Az { -smart-window-brand-name(case: "lower") } elérte a használati korlátját. A feladat újrapróbálkozik a következő ütemezett alkalommal.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = A { -smart-window-brand-name } használatához be kell jelentkeznie a { -mozilla-account-brand-name }jába, ezért az összehasonlítás nem történt meg. Bejelentkezés után a következő ellenőrzésnek már sikerülnie kell.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
