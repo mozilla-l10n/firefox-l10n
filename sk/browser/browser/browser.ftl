@@ -1392,6 +1392,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Zobrazí vaše záložky ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Načítať najnovšiu verziu stránky ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Zastaviť načítavanie tejto stránky ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Zobrazí stav sťahovania súborov ({ $shortcut })
