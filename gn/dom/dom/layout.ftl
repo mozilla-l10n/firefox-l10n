@@ -9,9 +9,29 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Tekome’ẽ “coords” <area shape="rect"> reramoĩ ndaipóri ysaja “left,top,right,bottom” guýpe.
+layout-image-map-circle-wrong-number-of-coords = Tekome’ẽ “coords” <area shape="circle"> reramoĩ ndaipóri “center-x,center-y,radius” ysajápe.
+layout-image-map-circle-negative-radius = Tekome’ẽ “coords” <area shape="circle"> reramoĩ gouereko peteĩ mba’e mbotovéva.
+layout-image-map-poly-wrong-number-of-coords = Tekome’ẽ “coords" <area shape="poly"> reramoĩ ndaipóri “x1,y1,x2,y2 …” ysajápe.
+layout-image-map-poly-odd-number-of-coords = Pe “coords” Tekome’ẽ <area shape="poly">- reramoĩme ndoguerekói pe ipahápe ojejapóva “y” (ysaja oĩporãva “x1,y1,x2,y2 ……”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Ko tenda oiporúvaicha ñemongu’e scroll-linked rehegua. Kóva ikatu ndoikoporãi oku’éramo uperire; ehecha { $url } eñemorandusevéramo ha eike hag̃ua ñomongeta jerépe tembiporu ha tembiapoite reheguápe.
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Ohechaukávo pe mba’eporu <html>, umi tepykue CSS mba’etee jeporupyréva “jehai reko”, “kundaharape” ha “moñe’ẽrã ñembohape” pe mba’eporu <html> ojejapyhy tepykue mba’eporu <body> reheguávagui, mdaha’éi umi tepykue ha’etéva mba’eporu <html> rehegua. Eñeha’ã emboheko ko’ã mba’etee pseudoclase: CSS rapo. Eñemomaranduve hag̃ua, eporandu "Mba’éichapa ojehai" { $url }-pe
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Pe ñembojuaju oku’éva ojepe’a mbyatyha oku’évagui oñemoĩporã memete rupi ({ $adjustments }) ag̃uieterei ({ $average } px mbytegua, { $total } px tuichaháicha).
+layout-forced-layout-start = Pe ñemoha’ãnga oiko kuatiarogue henyhẽmba mboyve. Toguekuéra nahenyhẽmbáirõ gueteri, kóva ikatu ojapo hetamba’e tetepýpe estilo’ỹre.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
