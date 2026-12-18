@@ -74,3 +74,4 @@ profile-selection-flush-failed-title = Modifiche non salvate
 profile-selection-flush-failed-message = Un errore imprevisto ha impedito il salvataggio delle modifiche.
 profile-selection-flush-failed-restart-button = Riavvia { -brand-short-name }
 profile-selection-flush-failed-exit-button = Esci
+

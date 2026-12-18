@@ -44,3 +44,4 @@ profile-not-encrypted-but-pref-on-message = Il profilo di { -brand-product-name 
 # backup of the old profile. This folder is placed in a location visible to
 # users (e.g. their desktop).
 profile-reset-backup-folder = Dati precedenti di { -brand-product-name }
+
