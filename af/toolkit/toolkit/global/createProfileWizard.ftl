@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Gebruik verstekvouer
     .accesskey = G
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Kies profielvouer
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Kliek Klaar om hierdie nuwe profiel te skep.
+       *[other] Kliek Voltooi om hierdie nuwe profiel te skep.
+    }
+create-profile-name-empty = 'n Leë profielnaam word nie toegelaat nie.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Die karakter "{ $character }" word nie in profielname toegelaat nie. Kies 'n ander naam.
+create-profile-name-exists = 'n Profiel bestaan al met hierdie naam. Kies 'n ander naam.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Kon nie profiel skep nie
+create-profile-creation-failed-message = Profiel kon nie geskep word nie. Die geselekteerde vouer is waarskynlik nie skryfbaar nie.
