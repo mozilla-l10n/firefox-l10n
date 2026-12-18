@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 잠재적인 �
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = CSS 파싱 오류
 css-declaration-dropped = 이 스타일 선언이 무시되었습니다.
 css-declaration-skipped = 다음 선언으로 건너뛰었습니다.
 css-declaration-expected = 스타일 선언이 올 곳에 '{ $snippet }'가 있습니다.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = @namespace 규칙 중에 부정한 토큰 '{ $s
 css-keyframes-bad-name = @keyframes 규칙명에 대한 인식자가 필요합니다.
 css-import-rule-disallowed = @import 규칙은 생성된 스타일시트에서 아직 유효하지 않습니다.
 css-unknown-font-face-descriptor = @font-face 규칙에 '{ $snippet }' 설명자가 있습니다.
+css-unknown-view-transition-descriptor = @view-transition 규칙에 알 수 없는 설명 구문인 '{ $snippet }'이 있습니다.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
