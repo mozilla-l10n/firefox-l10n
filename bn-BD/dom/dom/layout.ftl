@@ -22,6 +22,10 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ট্যাগ
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = কম্পোজিটরে অ্যানিমেশন চালানো যাবে না কারণ ফ্রেমের এরিয়া ({ NUMBER($frameArea, useGrouping: "false") }) ভিউপোর্টের চেয়ে অনেক বড় ({ NUMBER($limitArea, useGrouping: "false") } এর বেশি)
 layout-compositor-animation-warning-transform-svg = SVG ট্রান্সফর্ম সহ উপাদানের উপর 'transform' এর অ্যানিমেশন কম্পোজিটরের উপর চালনা করা যাবে না ।
 layout-compositor-animation-warning-transform-frame-inactive = অ্যানিমেশন কম্পোজিটর উপর চালনা করা যাবে না কারন ফ্রেম 'transform' আ্যনিমেশনের জন্য সক্রিয় হিসেবে চিহ্নিত হয়নি ।
 layout-compositor-animation-warning-opacity-frame-inactive = কম্পোজিটরের উপর অ্যানিমেশন চালনা করা যাবে না কারন ফ্রেম ‘স্বচ্ছ’ অ্যানিমেশনের জন্য সক্রিয় হিসেবে চিহ্নিত নয়
