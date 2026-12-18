@@ -1297,6 +1297,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Прикажи обележиваче ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Поново учитај тренутну страницу ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Заустави учитавање ове странице ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Прикажи напредак тренутних преузимања ({ $shortcut })
