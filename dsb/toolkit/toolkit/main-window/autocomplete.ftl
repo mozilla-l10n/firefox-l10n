@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Wěsćej napórane gronidło wužywaś
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } buźo toś to gronidło za toś to websedło składowaś.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Z toś togo websedła
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Pśizjawjenje wobźěłaś
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Gronidła zastojaś
 
