@@ -32,6 +32,9 @@ layout-compositor-animation-warning-opacity-frame-inactive = Animation cannot be
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-expected = Expected declaration but found '{ $snippet }'.
+css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
+css-unknown-font-face-descriptor = Unknown descriptor '{ $snippet }' in @font-face rule.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -40,10 +43,28 @@ layout-compositor-animation-warning-opacity-frame-inactive = Animation cannot be
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Ruleset ignored due to bad selector.
+css-selector-expected = Selector expected.
+css-selector-dangling-combinator = Dangling combinator.
+css-class-selector-not-identifier = Expected identifier for class selector but found '{ $snippet }'.
+css-type-selector-not-type = Expected element name or '*' but found '{ $snippet }'.
+css-unknown-namespace-prefix = Unknown namespace prefix '{ $snippet }'.
+css-attribute-name-expected = Expected identifier for attribute name but found '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Expected attribute name or namespace but found '{ $snippet }'.
+css-attribute-selector-no-bar = Expected '|' but found '{ $snippet }'.
+css-attribute-selector-unexpected-token = Unexpected token in attribute selector: '{ $snippet }'.
+css-attribute-selector-bad-value = Expected identifier or string for value in attribute selector but found '{ $snippet }'.
+css-pseudo-selector-bad-name = Expected identifier for pseudo-class or pseudo-element but found '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Expected end of selector or a user action pseudo-class after pseudo-element but found '{ $snippet }'.
+css-pseudo-selector-unknown = Unknown pseudo-class or pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Expected identifier for pseudo-class parameter but found '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Expected media feature name but found '{ $snippet }'.
+css-media-query-min-max-without-value = Media features with min- or max- must have a value.
+css-media-query-invalid-feature-value = Found invalid value for media feature.
 
 ## CSS rendering warnings, reported in the web console.
 
