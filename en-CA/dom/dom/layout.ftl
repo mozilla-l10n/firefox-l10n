@@ -9,6 +9,7 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = The “coords” attribute of the <area shape="rect"> tag is not in the ”left,top,right,bottom” format.
 layout-image-map-circle-wrong-number-of-coords = The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.
 layout-image-map-circle-negative-radius = The “coords” attribute of the <area shape="circle"> tag has a negative radius.
 layout-image-map-poly-wrong-number-of-coords = The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.
