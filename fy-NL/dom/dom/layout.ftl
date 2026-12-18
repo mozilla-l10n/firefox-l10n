@@ -66,9 +66,12 @@ css-declaration-skipped = Nei folgjende deklaraasje ljeppe.
 css-declaration-expected = ‘{ $snippet }’ fûn wêr deklaraasje ferwachte.
 css-unknown-property = Unbekende eigenskip ’{ $snippet }’.
 css-value-parsing-error = Flater by it parsen fan wearde foar ‘{ $snippet }’.
+css-important-declaration-error = Eigenskip kin yn dizze kontekst net as !important deklarearre wurde.
 css-unknown-at-rule = Net-bekende at-rige of flater by parsen at-rige ‘{ $snippet }’.
 css-namespace-unexpected-token = Unferwacht teken yn @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = identifikator foar namme fan @keyframes-rige ferwacht.
+css-import-rule-disallowed = @import-rigels binne noch net jildich yn konstruearre stylblêden.
+css-unknown-font-face-descriptor = Unbekende omskriuwing ‘{ $snippet }’ yn @font-face-regel.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -104,12 +107,18 @@ css-pseudo-selector-bad-name = ‘{ $snippet }’ fûn wêr identifikator foar p
 css-pseudo-selector-end-or-user-action = ‘{ $snippet }’ fûn wêr ein fan selector of in brûkeraksje pseudo-klasse nei pseudo-elemint ferwachte.
 css-pseudo-selector-unknown = Unbekende pseudo-klasse of pseudo-elemint ‘{ $snippet }’.
 css-pseudo-class-argument-not-identifier = ‘{ $snippet }’ fûn wer ydentifikator foar parameter foar pseudo-klasse ferwacht.
+css-never-matching-host-selector = :host-selector yn ‘{ $snippet }’ is net funksjeleas en sil nea oerienkomme. Miskien woene jo :host() brûke?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = Unfewachte operator yn medialist.
 css-media-query-unexpected-token = Unfewachte token ‘{ $snippet }’ yn medialist.
+css-media-query-expected-feature-name = ‘{ $snippet }’ fûn yn stee fan ferwachte mediakenmerk namme.
+css-media-query-min-max-without-value = Media-eigenskippen mei min- of maks- moatte in wearde hawwe.
+css-media-query-invalid-feature-value = Foute wearde fûn foar mediakenmerk.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border-straal is te grut foar ‘dashed’ styl (de limyt is 100.000px). Wurdt renderd as solid.
+css-border-radius-too-large-dotted = Border-straal is te grut foar ‘dotted’ styl (de limyt is 100.000px). Wurdt renderd as solid.
