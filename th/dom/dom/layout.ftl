@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = ไม่สามาร
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = ยกเลิกการประกาศ
+css-declaration-skipped = ข้ามการประกาศถัดไป
+css-declaration-expected = คาดหวังการประกาศแต่พบ ‘{ $snippet }’
+css-unknown-property = คุณสมบัติที่ไม่ทราบ ‘{ $snippet }’
+css-value-parsing-error = ผิดพลาดในการแจงค่าสำหรับ ‘{ $snippet }’
+css-important-declaration-error = ไม่สามารถประกาศคุณสมบัติเป็น !important ในบริบทนี้ได้
+css-unknown-at-rule = ไม่รู้จัก at-rule หรือผิดพลาดขณะอ่าน at-rule ‘{ $snippet }’
+css-namespace-unexpected-token = โทเค็นที่ไม่ได้คาดหวังใน @namespace: ‘{ $snippet }’
+css-keyframes-bad-name = คาดหวังตัวระบุสำหรับกฎของ @keyframes
+css-import-rule-disallowed = กฎ @import ยังไม่สามารถใช้ได้ในสไตล์ชีตที่สร้างขึ้น
+css-unknown-font-face-descriptor = ตัวบอกลักษณะที่ไม่รู้จัก ‘{ $snippet }’ ในกฎ @font-face
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = ตัวอธิบายไวยากรณ์ของ @property ขาดหายไป
+css-property-syntax-empty = ตัวอธิบายไวยากรณ์ของ @property ว่างเปล่า
+css-property-syntax-expected-pipe = ตัวอธิบายไวยากรณ์ของ @property ‘{ $snippet }’ มีส่วนประกอบที่ไม่มีไปป์คั่นกลาง
+css-property-syntax-invalid-name-start = ตัวอธิบายไวยากรณ์ของ @property ‘{ $snippet }’ มีชื่อส่วนประกอบที่ขึ้นต้นด้วยอักขระที่ไม่ถูกต้อง
+css-property-syntax-invalid-name = ตัวอธิบายไวยากรณ์ของ @property ‘{ $snippet }’ มีชื่อส่วนประกอบที่มีอักขระที่ไม่ถูกต้อง
+css-property-syntax-unclosed-data-type-name = ตัวอธิบายไวยากรณ์ของ @property ‘{ $snippet }’ มีชื่อชนิดข้อมูลที่ไม่มีการปิดท้าย
+css-property-syntax-unexpected-eof = ตัวอธิบายไวยากรณ์ของ @property ‘{ $snippet }’ ไม่สมบูรณ์
+css-property-syntax-unknown-data-type-name = ตัวอธิบายไวยากรณ์ของ @property ‘{ $snippet }’ มีชื่อชนิดข้อมูลที่ไม่รู้จัก
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = ตัวอธิบาย inherits ของ @property ขาดหายไป
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = ตัวอธิบาย inherits ของ @property ‘{ $snippet }’ ไม่ตรงตามไวยากรณ์ที่ระบุ
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ชุดกฎถูกเพิกเฉยเนื่องจาก selector ไม่ถูกต้อง
+css-selector-expected = คาดหวัง selector
+css-selector-dangling-combinator = Dangling combinator.
+css-class-selector-not-identifier = คาดหวังตัวระบุสำหรับคลาส selector แต่พบ ‘{ $snippet }’
+css-type-selector-not-type = คาดหวังชื่ออิลิเมนต์หรือ ‘*’ แต่พบ ‘{ $snippet }’
+css-unknown-namespace-prefix = ไม่ทราบคำนำเนมสเปซ ‘{ $snippet }’
+css-attribute-name-expected = คาดหวังตัวระบุสำหรับชื่อแอตทริบิวต์ แต่พบ ‘{ $snippet }’
+css-attribute-name-or-namespace-expected = คาดหวังชื่อหรือเนมสเปซแอตทริบิวต์ แต่พบ ‘{ $snippet }’
+css-attribute-selector-no-bar = คาดหวัง ‘|’ แต่พบ ‘{ $snippet }’
+css-attribute-selector-unexpected-token = โทเค็นไม่คาดหวังในเครื่องมือเลือกแอตทริบิวต์: ‘{ $snippet }’
+css-attribute-selector-bad-value = คาดหวังตัวระบุหรือสตริงสำหรับค่าในเครื่องมือเลือกแอตทริบิวต์ แต่พบ ‘{ $snippet }’
+css-pseudo-selector-bad-name = คาดหวังตัวระบุสำหรับคลาสแฝงหรืออิลิเมนต์แฝง แต่พบ ‘{ $snippet }’
+css-pseudo-selector-end-or-user-action = คาดหวังจุดสิ้นสุดของ selector หรือคลาสแฝง user action หลังจากอิลิเมนต์แฝง แต่พบ ‘{ $snippet }’
+css-pseudo-selector-unknown = ไม่รู้จักคลาสแฝงหรืออิลิเมนต์แฝง ‘{ $snippet }’
+css-pseudo-class-argument-not-identifier = คาดหวังตัวระบุสำหรับพารามิเตอร์คลาสแฝง แต่พบ ‘{ $snippet }’
+css-never-matching-host-selector = ตัวเลือก :host ใน ‘{ $snippet }’ มีฟีเจอร์อื่นอีกและจะไม่ตรงกัน คุณอาจตั้งใจใช้งาน :host() หรือไม่
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = พบตัวดำเนินการที่ไม่คาดคิดในรายการสื่อ
+css-media-query-unexpected-token = พบโทเค็น ‘{ $snippet }’ ที่ไม่คาดคิดในรายการสื่อ
+css-media-query-expected-feature-name = คาดหวังชื่อคุณลักษณะสื่อแต่พบ ‘{ $snippet }’
+css-media-query-min-max-without-value = ต้องระบุค่าให้คุณลักษณะสื่อ ที่มี min- หรือ max-
+css-media-query-invalid-feature-value = พบค่าของคุณลักษณะสื่อที่ใช้ไม่ได้
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = รัศมีเส้นขอบใหญ่เกินไปสำหรับสไตล์ ‘dashed’ (ขีดจำกัดคือ 100000px) จึงแสดงผลแบบ solid
+css-border-radius-too-large-dotted = รัศมีเส้นขอบใหญ่เกินไปสำหรับสไตล์ ‘dotted’ (ขีดจำกัดคือ 100000px) จึงแสดงผลแบบ solid
