@@ -865,7 +865,15 @@ smartwindow-tasks-history-error-too-large = Bě přewjele wobsaha strony za při
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } je wućežene. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } na chwilu z přewjele naprašowanjemi wobchadźa. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } je na chwilu zwiskej naprašowanjow zadźěwało. Tutón nadawk budźe to za přichodny planowany čas znowa spytac.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } je tute naprašowanje z přičinow wěstoty zablokowało. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } njemóžeše tute naprašowanje předźěłać. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } jo swój wužiwanski limit docpěło. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } sej wužaduje, zo so pola { -mozilla-account-brand-name } přizjewjeće, tohodla njeje so ničo přirunało. Hdyž so přizjewjeće, dyrbjała přichodna kontrola fungować.
+smartwindow-tasks-history-error-content-extraction = Tuta strona njeda so čitać – je so snano přesunyła abo zhašała. Kontrolujće adresu, kotraž je so składowała za tutón nadawk.
 smartwindow-tasks-history-error-canceled = Sće tutu kontrolu zastajił, prjedy hač je so skónčiła, tohodla njeje so ničo přirunało.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } je so začinił, mjeztym zo tuta kontrola běži, tohodla njeje so ničo přirunało. Tutón nadawk budźe to za přichodny planowany čas znowa spytać.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
