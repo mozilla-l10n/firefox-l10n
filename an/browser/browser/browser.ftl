@@ -566,13 +566,19 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Amostrar os suyos marcapachinas ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Recargar la pachina actual ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Deixar de cargar ista pachina ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Amostrar o progreso d'as descargas en curso ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Amostrar a finestra en pantalla completa ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Ubrir una finestra nueva ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Ubrir una nueva etiqueta ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Ubrir una nueva pestanya ({ $shortcut })
     Preta y mantiene pa ubrir una nueva pestanya contenedera
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Reiniciar lo nivel de zoom ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
