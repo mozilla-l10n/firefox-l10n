@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = ρ
 profile-has-selectable-profiles-title = Δεν είναι δυνατή η διαγραφή ενός προφίλ που είναι συνδεδεμένο με άλλα προφίλ
 profile-has-selectable-profiles-message = Για να διαγράψετε αυτό το προφίλ, ανοίξτε το και επιλέξτε «Διαχείριση προφίλ» από την ενότητα των προφίλ του μενού του { -brand-short-name }. Αφού διαγράψετε τυχόν πρόσθετα προφίλ που έχετε δημιουργήσει εδώ, μπορείτε να επιστρέψετε στη σελίδα about:profiles και να διαγράψετε αυτό το προφίλ.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Επανεκκίνηση του { -brand-short-name }
+profile-selection-flush-failed-exit-button = Έξοδος
