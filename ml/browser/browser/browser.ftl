@@ -999,15 +999,20 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = അടയാളങ്ങള്‍ കാണിയ്ക്കുക ({ $shortcut })
+dynamic-shortcut-tooltip-reload = നിലവിലെ താളിന് വീണ്ടും ലഭ്യമാക്കുക ({ $shortcut })
+dynamic-shortcut-tooltip-stop = ഈ പേജ് ലോഡ് ചെയ്യുന്നത് നിർത്തുക ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = നടന്നുകൊണ്ടിരിക്കുന്ന ഡൌണ്‍ലോഡുകളുടെ പുരോഗതി കാണിക്കുക ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = ജാലകം പൂര്‍ണ്ണ വലിപ്പത്തില്‍ കാണിക്കുക ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = പുതിയൊരു ജാലകം തുറക്കുക ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = പുതിയൊരു ടാബ് തുറക്കുക ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = സൂം പഴയരീതിയില്‍ ആക്കുക ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = വലിപ്പം മാറ്റുന്ന മൂല്ല്യം വീണ്ടും സജ്ജമാക്കുക ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = വലുതാക്കുക ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = വലുതാക്കുക ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = വായന കാഴ്ച ടോഗിൾ ചെയ്യുക ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
