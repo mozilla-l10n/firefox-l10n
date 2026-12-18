@@ -61,18 +61,42 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = A lehetséges 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = A deklaráció el lett dobva.
+css-declaration-skipped = Ugrás a következő deklarációra.
+css-unknown-property = Ismeretlen tulajdonság: „{ $snippet }”.
+css-value-parsing-error = Hiba a(z) „{ $snippet }” értékének értelmezése közben.
+css-important-declaration-error = A tulajdonság ebben a környezetben nem lehet !important.
+css-unknown-at-rule = Felismerhetetlen at-rule vagy hiba az at-rule értelmezése közben („{ $snippet }”).
+css-namespace-unexpected-token = Váratlan token a @namespace-en belül: „{ $snippet }”.
+css-keyframes-bad-name = A várt azonosító a @keyframes szabály neve.
+css-import-rule-disallowed = Az @import szabályok nem érvényesek a létrehozott stíluslapokban.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = A @property syntax leírója hiányzik.
+css-property-syntax-empty = A @property szintaxisleíró üres.
+css-property-syntax-expected-pipe = A(z) „{ $snippet }” @property szintaxisleíró olyan összetevőket tartalmaz, melyek nincsenek csővezetékkel elválasztva.
+css-property-syntax-invalid-name-start = A(z) „{ $snippet }” @property szintaxisleíró érvénytelen karakterrel kezdődő összetevőnevet tartalmaz.
+css-property-syntax-invalid-name = A(z) „{ $snippet }” @property szintaxisleíró érvénytelen karaktert tartalmazó összetevőnevet tartalmaz.
+css-property-syntax-unclosed-data-type-name = A(z) „{ $snippet }” @property szintaxisleíró lezáratlan adattípusnevet tartalmaz.
+css-property-syntax-unexpected-eof = A(z) „{ $snippet }” @property szintaxisleíró nem teljes.
+css-property-syntax-unknown-data-type-name = A(z) „{ $snippet }” @property szintaxisleíró ismeretlen adattípusnevet tartalmaz.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = A @property inherits leírója hiányzik.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = A @property „{ $snippet }” inherits leírója nem felel meg a megadott szintaxisnak.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-never-matching-host-selector = A(z) „{ $snippet }” :host választó nem jellegtelen, és sosem fog egyezni. Talán ezt akarta használni: :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Váratlan operátor a médialistában.
+css-media-query-unexpected-token = Váratlan „{ $snippet }” token a médialistában.
 
 ## CSS rendering warnings, reported in the web console.
 
