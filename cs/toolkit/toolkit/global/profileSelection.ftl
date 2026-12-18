@@ -50,3 +50,18 @@ profile-has-selectable-profiles-message =
         [with-cases] Pro smazání tohoto profilu ho otevřete a v nabídce { -brand-short-name(case: "gen") } vyberte v sekci profily možnost Správa profilů. Po smazání všech dalších profilů, které jste zde vytvořili, se můžete vrátit do about:profiles a tento profil smazat.
        *[no-cases] Pro smazání tohoto profilu ho otevřete a v nabídce aplikace { -brand-short-name } vyberte v sekci profily možnost Správa profilů. Po smazání všech dalších profilů, které jste zde vytvořili, se můžete vrátit do about:profiles a tento profil smazat.
     }
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Restartovat aplikaci { -brand-short-name }
+profile-selection-flush-failed-exit-button = Ukončit
