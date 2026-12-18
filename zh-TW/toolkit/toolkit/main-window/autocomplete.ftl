@@ -33,6 +33,8 @@ autocomplete-use-generated-password = 使用自動產生的安全密碼
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } 將為此網站儲存這組密碼。
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = 來自此網站
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = 編輯登入資訊
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = 管理密碼
 
