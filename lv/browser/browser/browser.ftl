@@ -1391,6 +1391,8 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Parādīt visas grāmatzīmes ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Pārlādēt pašreizējo lapu ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Apturēt šīs lapas ({ $shortcut }) ielādi
 dynamic-shortcut-tooltip-downloads = Parādīt lejupielāžu progresu ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Parādīt logu pa visu ekrānu ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Atvērt jaunu logu ({ $shortcut })
