@@ -983,6 +983,7 @@ dynamic-shortcut-tooltip-bookmarks-menu = ᱟᱢᱟᱜ ᱯᱩᱛᱷᱤ ᱪᱤᱱ
 dynamic-shortcut-tooltip-reload = ᱱᱤᱛᱚᱜᱟᱜ ᱥᱟᱦᱴᱟ ({ $shortcut }) ᱫᱩᱦᱲᱟᱹ ᱞᱟᱫᱮ ᱢᱮ
 dynamic-shortcut-tooltip-stop = ᱱᱚᱶᱟ ᱥᱟᱦᱴᱟ ({ $shortcut }) ᱠᱷᱚᱱ ᱞᱮᱫᱮ ᱵᱟᱸᱫᱚᱭ ᱢᱮ
 dynamic-shortcut-tooltip-downloads = ᱪᱟᱞᱟᱜ ᱟᱬᱜᱚ ᱠᱚ ({ $shortcut }) ᱨᱮᱭᱟᱜ ᱞᱟᱦᱟᱱᱛᱤ ᱩᱫᱩᱜᱽ ᱢᱮ
+dynamic-shortcut-tooltip-fullscreen = ᱯᱩᱨᱟᱹ ᱥᱠᱨᱤᱱ ᱨᱮ ᱣᱤᱱᱰᱚ ᱩᱫᱩᱜᱽ ᱢᱮ ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = ᱱᱟᱶᱟ ᱣᱤᱱᱰᱳ ᱡᱷᱤᱡᱽ ᱢᱮ ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = ᱢᱤᱫᱴᱟᱝ ᱱᱟᱶᱟ ᱴᱮᱵᱽ ({ $shortcut }) ᱡᱷᱤᱡᱽ ᱢᱮ
