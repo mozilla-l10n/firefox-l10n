@@ -60,18 +60,64 @@ layout-compositor-animation-warning-has-current-color = Animacije ‘pozadinske-
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Deklaracija odbačena.
+css-declaration-skipped = Preskočeno na sljedeću deklaraciju.
+css-declaration-expected = Očekivana je deklaracija ali je pronađeno '{ $snippet }'.
+css-unknown-property = Nepoznato svojstvo '{ $snippet }'.
+css-value-parsing-error = Greška u parsiranju vrijednosti za '{ $snippet }'.
+css-important-declaration-error = Svojstvo se ne može proglasiti važnom u ovom kontekstu.
+css-unknown-at-rule = Nepoznato at-pravilo ili greška pri parsiranju at-pravila '{ $snippet }'.
+css-namespace-unexpected-token = Neočekivan znak unutar @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Očekivan identifikator za ime @keyframes pravila.
+css-import-rule-disallowed = @import pravila još nisu važeća u konstruiranim stilskim listovima.
+css-unknown-font-face-descriptor = Nepoznat deskriptor '{ $snippet }' u @font-face pravilu.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = Nedostaje sintaksni deskriptor @property.
+css-property-syntax-empty = Sintaksni deskriptor @property je prazan.
+css-property-syntax-expected-pipe = Sintaksni deskriptor @property ‘{ $snippet }’ sadrži komponente bez uspravne crte između njih.
+css-property-syntax-invalid-name-start = Sintaksni deskriptor @property ‘{ $snippet }’ sadrži naziv komponente koji počinje nevažećim znakom.
+css-property-syntax-invalid-name = Sintaksni deskriptor @property ‘{ $snippet }’ sadrži naziv komponente s nevažećim znakom.
+css-property-syntax-unclosed-data-type-name = Sintaksni deskriptor @property ‘{ $snippet }’ sadrži nezatvoreni naziv tipa podataka.
+css-property-syntax-unexpected-eof = Sintaksni deskriptor @property ‘{ $snippet }’ je nepotpun.
+css-property-syntax-unknown-data-type-name = Sintaksni deskriptor @property ‘{ $snippet }’ sadrži nepoznati naziv tipa podataka.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Nedostaje deskriptor @property inherits.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property nasljeđuje deskriptor ‘{ $snippet }’ koji ne odgovara navedenoj sintaksi.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Pravilo je ignorisano zbog lošeg selektora.
+css-selector-expected = Očekivan selektor.
+css-selector-dangling-combinator = Dodatni kombinator.
+css-class-selector-not-identifier = Umjesto oznake za klasu selektora pronađeno je '{ $snippet }'.
+css-type-selector-not-type = Umjesto imena elementa ili '*' pronađeno je '{ $snippet }'.
+css-unknown-namespace-prefix = Nepoznat namespace prefiks '{ $snippet }'.
+css-attribute-name-expected = Umjesto oznake za ime atributa pronađeno je '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Očekivan namespace ili ime atributa ali je pronađen '{ $snippet }'.
+css-attribute-selector-no-bar = Umjesto '|' pronađeno je '{ $snippet }'.
+css-attribute-selector-unexpected-token = Neočekivan znak u selektoru atributa: '{ $snippet }'.
+css-attribute-selector-bad-value = Očekivan identifikator ili string za vrijednost u selektoru atributa ali je pronađeno '{ $snippet }'.
+css-pseudo-selector-bad-name = Umjesto oznake za pesudo-klasu ili pseudo-element pronađeno je '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Očekivan je kraj selektora ili korisničke pseudo-klase nakon pseudo-elementa, ali je pronađen '{ $snippet }'.
+css-pseudo-selector-unknown = Nepoznata pseudo-klasa ili pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Očekivan je identifikator parametra pseudo-klase ali je pronađeno '{ $snippet }'.
+css-never-matching-host-selector = Selektor :host u ‘{ $snippet }’ nije bez funkcija i nikada se neće podudarati. Možda ste namjeravali koristiti :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Neočekivani operator u listi medija.
+css-media-query-unexpected-token = Neočekivani token ‘{ $snippet }’ na listi medija.
+css-media-query-expected-feature-name = Očekivan naziv odlike medija ali je pronađeno '{ $snippet }'.
+css-media-query-min-max-without-value = Oblici medija sa sa min- ili max- moraju imati vrijednost.
+css-media-query-invalid-feature-value = Pronađena je pogrešna vrijednost za odlike medija.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Poluprečnik border-a je prevelič za ‘dashed’ stil (granica je 100000px). Renderujem kao solid.
+css-border-radius-too-large-dotted = Poluprečnik border-a je prevelič za ‘dotted’ stil (granica je 100000px). Renderujem kao solid.
