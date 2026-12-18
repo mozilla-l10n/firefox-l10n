@@ -34,6 +34,13 @@ layout-compositor-animation-warning-content-too-large-area = Анімація н
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Анімація не може бути виконана в композиторі, тому що розмір кадру ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) є надто великим відносно точки перегляду (більше, ніж ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })), або більшим, ніж максимально дозволене значення ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Анімації ‘transform’ для вмісту, що містить елементи non-scaling-stroke, не можна запускати в композиторі
+layout-compositor-animation-warning-transform-svg = Анімації ‘transform’ на елементаї з SVG-трансформаціями не можуть бути виконані в композиторі
+layout-compositor-animation-warning-transform-frame-inactive = Анімація не може бути виконана в композиторі, тому що кадр не був позначений активним для ‘transform’ анімації
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Анімацію перетворення не можна виконувати на композиторі, оскільки властивості, пов'язані з перетворенням, перепризначаються важливими правилами
+layout-compositor-animation-warning-opacity-frame-inactive = Анімація не може бути виконана в композиторі, тому що кадр не був позначений активним для ‘opacity’ анімації
+layout-compositor-animation-warning-has-rendering-observer = Анімація не може бути виконана в композиторі, тому що елемент має спостерігачів візуалізації (-moz-element або SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Анімації ‘background-color’ не можна запускати на композиторі з ключовим кадром ‘current-color’.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
