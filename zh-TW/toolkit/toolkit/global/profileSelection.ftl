@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = 無法刪除與其他設定檔連結的設定檔
 profile-has-selectable-profiles-message = 若要刪除此設定檔，請開啟，並從 { -brand-short-name } 選單的設定檔區段選擇「管理設定檔」。刪除此處的其他設定檔後，就可以再回到 about:profiles 刪除此設定檔。
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = 重新啟動 { -brand-short-name }
+profile-selection-flush-failed-exit-button = 結束
