@@ -857,6 +857,11 @@ smartwindow-tasks-history-could-not-check = Njedajo se kontrolěrowaś
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } njejo mógło z toś tym bokom zwězaś, togodla njejo se nic pśirownało. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-timeout = Bok jo trjebał pśedłujko, aby wótgronił. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } jo dojśpiło swój tyźeński limit za kontrole. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } jo něnto dojśpiło swój napšašowański limit. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-too-large = Jo dało pśewjele wopśimjeśa boka za pśirownanje w jadnej kontroli. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
 smartwindow-tasks-history-error-canceled = Sćo zastajił toś tu kontrolu, nježli až jo se skóńcyła, togodla njejo se nic pśirownało.
 
 ## Smartbar command palette
