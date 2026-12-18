@@ -433,6 +433,10 @@ dynamic-shortcut-tooltip-new-window = ಒಂದು ಹೊಸ ಕಿಟಕಿಯ�
 dynamic-shortcut-tooltip-new-tab = ಹೊಸ ಹಾಳೆಯನ್ನು ತೆರೆ ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = ಹಿಗ್ಗಿಸುವಿಕೆ ಮಟ್ಟವನ್ನು ಮರುಹೊಂದಿಸು ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ಹಿಗ್ಗಿಸುವಿಕೆ ಮಟ್ಟವನ್ನು ಮರುಹೊಂದಿಸು ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = ಹೊರಗೆ ಹಿಗ್ಗಿಸು ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ಹೊರಗೆ ಹಿಗ್ಗಿಸು ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
