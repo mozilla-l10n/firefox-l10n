@@ -9,9 +9,29 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Nid yw priodwedd “coords” tag <area shape="rect"> yn fformat “chwith,brig,de,gwaelod”.
+layout-image-map-circle-wrong-number-of-coords = Nid yw priodoledd “coords” y tag <area shape="circle"> yn y fformat “center-x,center-y,radius”.
+layout-image-map-circle-negative-radius = Mae gan briodoledd “coords” y tag <area shape="circle"> radiws negyddol.
+layout-image-map-poly-wrong-number-of-coords = Nid yw priodwedd “coords” tag <area shape="poly"> yn fformat “x1,y1,x2,y2…”.
+layout-image-map-poly-odd-number-of-coords = Nid yw priodwedd "coords" tag <area shape="poly"> yn brin o'r cyfesurun olaf "y" (y fformat cywir yw "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Mae'r wefan hon i weld yn defnyddio effeithiau lleoli drwy sgrolio. Efallai na fydd hwn yn gweithio'n dda gyda phanio anghydamseredig; gw. { $url } am wybodaeth bellach ac ymuno â'r drafodaeth ar yr offer a'r nodweddion cysylltiedig!
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = Wrth rendro'r elfen <html>, mae gwerthoedd a ddefnyddir priodweddau CSS “writing-mode”, “direction”, a “text-orientation” ar yr elfen <html> o werthoedd cyfrifedig yr elfen <body>, nid o werthoedd yr elfen <html> ei hun. Ystyriwch osod yr eiddo hyn ar: ffug-ddosbarth gwraidd CSS. Am fwy o wybodaeth darllenwch “The Principal Writing Mode” yn { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Cafodd angori sgrolio ei analluogi mewn cynhwysydd sgrolio oherwydd gormod o addasiadau yn olynol ({ $adjustments }) gyda rhy ychydig o bellter (cyfartaledd { $average } px, cyfanswm { $total } px).
+layout-forced-layout-start = Gorfodwyd y cynllun cyn i'r dudalen gael ei llwytho'n llawn. Os nad yw taflenni arddull wedi'u llwytho eto gall hyn achosi fflach o gynnwys heb ei stilio.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
