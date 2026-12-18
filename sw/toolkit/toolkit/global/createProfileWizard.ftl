@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Tumia Folda Chagua Msingi
     .accesskey = T
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Chagua Folda ya Maelezo Mafupi
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Bofya Kamilisha kuunda profaili hii mpya.
+       *[other] Bofya Maliza kuunda profaili mpya.
+    }
+create-profile-name-empty = Jina la profaili tupu halikubaliki.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Kibambo "{ $character }" hakikubaliwi kwenye majina la profaili. Tafadhali chagua majina tofauti.
+create-profile-name-exists = Profaili iliyo na jina hili ipo tayari. Tafadhali chagua jina lingine.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Uundaji wa Profailii umeshindwa
+create-profile-creation-failed-message = Profaili haingeundwa. Huenda folda iliyochaguliwa haiewezi kuandikiwa.
