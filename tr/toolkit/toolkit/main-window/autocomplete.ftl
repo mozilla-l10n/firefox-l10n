@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Güvenli bir parola oluştur
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } bu siteye ait bu parolayı kaydedecek.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Bu web sitesinden
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Hesabı düzenle
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Parolaları yönet
 
