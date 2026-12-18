@@ -6,6 +6,9 @@
 ## Prompts displayed at startup when the application is already running with
 ## the same profile, but is not responding to commands.
 
+# Used as the title of the prompt, and as the label of the button closing
+# the running copy of the application.
+profile-locked-title = Vala i-{ -brand-product-name }
 # Displayed when the running copy of the application can be closed
 # automatically.
 profile-locked-unlocker-message =
