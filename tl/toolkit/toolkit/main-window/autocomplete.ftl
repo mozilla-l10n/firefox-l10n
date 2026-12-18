@@ -31,6 +31,8 @@ autocomplete-insecure-login-warning = Ang koneksyong ito ay di-ligtas. Maaaring 
 autocomplete-use-generated-password = Gumamit ng Matibay na Password
 # Shown below the generated password.
 autocomplete-generated-password-will-be-saved = Ise-save ng { -brand-shorter-name } ang password para sa website na ito.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Mula sa website na ito
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
