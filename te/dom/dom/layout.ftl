@@ -18,6 +18,10 @@
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
 # Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = ఫ్రేము ({ NUMBER($frameArea, useGrouping: "false") }) ప్రదేశం వ్యూపోర్టు కంటే చాలా పెద్దగా ({ NUMBER($limitArea, useGrouping: "false") } కంటే ఎక్కువ) ఉన్నందున యానిమేషనును కంపోజిటర్లో నడపడం కుదరదు
+# Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
