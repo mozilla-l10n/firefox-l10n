@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Μάθετε περισσότερα
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Αυτή η σύνδεση δεν είναι ασφαλής. Οι συνδέσεις που γίνονται εδώ ενδέχεται να υποκλαπούν.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Χρήση ασφαλούς κωδικού πρόσβασης
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = Το { -brand-shorter-name } θα αποθηκεύσει τον κωδικό πρόσβασης αυτού του ιστοτόπου.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Από αυτόν τον ιστότοπο
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Επεξεργασία στοιχείου σύνδεσης
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Διαχείριση κωδικών πρόσβασης
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

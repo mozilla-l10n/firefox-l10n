@@ -58,6 +58,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = 共享…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = 查看网站信息
 
@@ -767,6 +770,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · 赞助
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = 询问
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1336,6 +1344,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = 放大
     .tooltiptext = 放大
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = 显示您的书签 ({ $shortcut })
+dynamic-shortcut-tooltip-reload = 刷新当前页面 ({ $shortcut })
+dynamic-shortcut-tooltip-stop = 停止加载此页面 ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = 显示下载进度 ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = 全屏显示此窗口 ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = 打开新窗口 ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = 打开新标签页 ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    打开新标签页 ({ $shortcut })
+    长按可新建身份标签页
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = 重置缩放级别 ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = 重置缩放级别 ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = 放大 ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = 缩小 ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = 切换阅读器视图 ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = 选择新建标签页时所用身份
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1464,6 +1502,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = L
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1718,6 +1759,13 @@ file-picker-crashed-open = Windows 文件对话框发生崩溃，无法选择文
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows 文件对话框发生崩溃，此文件将保存至 { $path }。
 file-picker-crashed-save-nowhere = Windows 文件对话框发生崩溃，且找不到默认文件夹，此文件将不会保存。
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = 在文件夹中显示
     .accessKey = F
@@ -1813,6 +1861,9 @@ trustpanel-blocker-see-trackers-button = 查看跟踪器
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = 跟踪保护：{ $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1870,6 +1921,9 @@ trustpanel-breachalerts-anonymous-breached-description = { -brand-product-name }
 trustpanel-breachalerts-anonymous-breached-button-dismiss = 知道了
 trustpanel-breachalerts-anonymous-breached-button-check-monitor = 开始免费扫描
 trustpanel-blocker-section-header2 = 已在此网站上拦截 <span data-l10n-name="count">{ $count }</span> 个跟踪器
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

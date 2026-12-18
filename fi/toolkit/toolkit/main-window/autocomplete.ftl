@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Lue lisää
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Yhteys ei ole suojattu. Tähän kirjoitettujen kirjautumistietojen turvallisuus voi vaarantua.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Käytä turvallisesti luotua salasanaa
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } tallentaa tämän sivuston salasanan.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Tältä verkkosivustolta
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Muokkaa kirjautumista
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Hallitse salasanoja
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Sebenzisa ifolda esisiseko
     .accesskey = S
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Khetha Isiqulathi Seefayili Zenkangeleko Yesimo
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Cofa ku-Gqibile ukuze uyile le profayile intsha.
+       *[other] Nqomfa ku-Gqiba ukuze uyile le nkangeleko yesimo intsha.
+    }
+create-profile-name-empty = Igama lenkangeleko yesimo elingenanto alivunyelwa.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Ikharakhtha "{ $character }" ayivunyelwa kumagama eprofayile. Nceda ukhethe igama elahlukileyo.
+create-profile-name-exists = Iprofayile eneli gama sele ikho. Khetha elinye igama.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Ukuyilwa Kwenkangeleko Yesimo akuphumelelanga
+create-profile-creation-failed-message = Iprofayile ayenzekanga. Mhlawumbi ifolda ekhethiweyo ayibhaleki.

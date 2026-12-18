@@ -463,6 +463,32 @@ toolbar-button-zoom-in-without-shortcut =
     .label = বড় মাপে প্রদর্শন
     .tooltiptext = বড় মাপে প্রদর্শন
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = বুকমার্ক সংকলন দেখান ({ $shortcut })
+dynamic-shortcut-tooltip-reload = বর্তমান পাতা ({ $shortcut }) রিলোড করুন
+dynamic-shortcut-tooltip-stop = এই পাতাটিকে ({ $shortcut }) লোড করা থেকে স্থগিত করুন
+dynamic-shortcut-tooltip-downloads = চলমান ডাউনলোডের গতি প্রদর্শন করা হবে ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = সম্পূর্ণ পর্দা জুড়ে উইন্ডোটি প্রদর্শন করা হবে ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = নতুন উইন্ডো খুলুন ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = নতুন ট্যাব খুলুন ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = জুম লেভেল ({ $shortcut }) রিসেট করুন
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = জুম লেভেল ({ $shortcut }) রিসেট করুন
+dynamic-shortcut-tooltip-zoom-in = বড় আকারে প্রদর্শন ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ছোট আকারে প্রদর্শন ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = পাঠক ভিউ টগোল করুন ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 

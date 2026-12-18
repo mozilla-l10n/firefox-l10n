@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Бастапқы буманы қолдану
     .accesskey = Б
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Профиль сақталатын буманы таңдау.
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Профильді жасауды аяқтау үшін "Дайын" батырмасын басыңыз.
+       *[other] Профильді жасауды аяқтау үшін "Дайын" батырмасын басыңыз.
+    }
+create-profile-name-empty = Профиль аты бос болуы мүмкін емес.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" таңбасы профиль атында қолданыла алмайды. Басқа атты таңдаңыз.
+create-profile-name-exists = Осындай атты профиль бар болып тұр. Басқа атты таңдаңыз.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Профильді жасау кезінде қате кетті
+create-profile-creation-failed-message = Профиль жасау мүмкін емес. Көрсетілген бумаға жазу құқығы жоқ болуы мүмкін.

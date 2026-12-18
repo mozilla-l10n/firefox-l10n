@@ -35,3 +35,9 @@ primary-password-prompt-message = Introduïu la contrasenya principal.
 password-manager-no-username-placeholder = Cap nom d'usuari
 password-manager-confirm-password-change = Confirmeu el canvi de contrasenya
 password-manager-select-username = Trieu quin inici de sessió s'actualitzarà:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = ಡೀಫಾಲ್ಟ್‍  ಕೋಶವನ್ನು ಬಳಸು
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ಪ್ರೊಫೈಲ್‌ನ ಕೋಶವನ್ನು ಆರಿಸಿ
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ಈ ಹೊಸ ಪ್ರೊಫೈಲ್‌ವನ್ನು ರಚಿಸಲು 'ಆಯಿತು' ಅನ್ನು ಕ್ಲಿಕ್ಕಿಸಿ.
+       *[other] ಈ ಪ್ರೊಫೈಲ್‌ ಅನ್ನು ರಚಿಸಲು 'ಪೂರ್ಣಗೊಳಿಸು' ಅನ್ನು ಕ್ಲಿಕ್ಕಿಸಿ.
+    }
+create-profile-name-empty = ಒಂದು ಖಾಲಿ ಪ್ರೊಫೈಲ್‌ನ ಹೆಸರಿಗೆ ಅವಕಾಶವಿಲ್ಲ.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = ಪ್ರೊಫೈಲ್‌ನ ಹೆಸರುಗಳಲ್ಲಿ  "{ $character }"ಅಕ್ಷರಕ್ಕೆ ಅವಕಾಶವಿಲ್ಲ. ದಯವಿಟ್ಟು ಬೇರೊಂದು ಹೆಸರನ್ನು ಆರಿಸಿ.
+create-profile-name-exists = ಈ ಪ್ರೊಫೈಲ್‌ನ ಹೆಸರು ಈಗಾಗಲೆ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ದಯವಿಟ್ಟು ಬೇರೊಂದು ಹೆಸರನ್ನು ಆರಿಸಿ.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = ಪ್ರೊಫೈಲ್‌ವನ್ನು ರಚಿಸುವಲ್ಲಿ ವಿಫಲತೆ
+create-profile-creation-failed-message = ಪ್ರೊಫೈಲ್‌ ಅನ್ನು ರಚಿಸಲಾಗಿಲ್ಲ. ಬಹುಷಃ ನೀವು ಆರಿಸಿರುವ ಕೋಶಕ್ಕೆ ಬರೆಯಲು ಅನುಮತಿ ಇಲ್ಲದಿರಬಹುದು.

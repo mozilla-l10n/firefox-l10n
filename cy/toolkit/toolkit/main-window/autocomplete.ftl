@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Darllen rhagor
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Nid yw'r cysylltiad yn ddiogel. Gall fewngofnodion sydd wedi eu rhoi yma gael eu cyfaddawdu.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Defnyddiwch Gyfrinair sydd wedi ei Gynhyrchu'n Ddiogel
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = Bydd { -brand-shorter-name } yn cadw'r cyfrinair hwn ar gyfer y wefan hon.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = O'r wefan hon
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Golygu'r mewngofnod
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Rheoli Cyfrineiriau
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

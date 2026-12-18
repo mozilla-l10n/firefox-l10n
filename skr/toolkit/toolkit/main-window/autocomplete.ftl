@@ -25,6 +25,19 @@ autocomplete-import-learn-more = ٻیا سِکھو
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = ایں کنکشن محفوظ کائنی۔ اتھاں درج کردہ لاگ ان نال سمجھوتہ کیتا ونڄ سڳدا ہے۔
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = محفوظ طریقے نال تیار کردہ پاس ورڈ استعمال کرو۔
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ایں ویب سائٹ کیتے ایں پاس ورڈ کوں ہتھیکڑا کریسے۔
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = ایں ویب سائٹ کنوں
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = لاگ اِن ترمیم کرو
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = پاس ورڈز منیج کرو
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

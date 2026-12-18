@@ -186,6 +186,20 @@ bookmarks-toolbar-placeholder-button =
 ## shortcut of the button's command is removed, for example in about:keyboard.
 
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Kyerɛ wo mbukmaak ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Kyerɛ tokura no wɔ skreen tɛtrɛtɛɛ mu ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Bue tokura foforo ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 

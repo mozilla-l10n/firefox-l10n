@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Defnyddio'r Ffolder Rhagosodedig
     .accesskey = R
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Dewiswch Ffolder Proffil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Cliciwch Gorffen i greu'r proffil newydd.
+       *[other] Cliciwch Gorffen i greu'r proffil newydd.
+    }
+create-profile-name-empty = Methu derbyn enw proffil gwag.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Methu cynnwys nod "{ $character }" mewn enw proffil. Dewiswch enw arall.
+create-profile-name-exists = Mae proffil gyda'r enw eisoes yn bod. Dewiswch enw arall.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Methodd creu Proffil
+create-profile-creation-failed-message = Methu creu proffil. Mwy na thebyg mae'r ffolder yn anysgrifenadwy.

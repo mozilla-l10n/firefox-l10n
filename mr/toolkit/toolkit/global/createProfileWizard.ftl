@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = पूर्वनिर्धारित फोल्डरचा वापर करा
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = निवडसंच संचिका निवडा
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] नवीन प्रोफाइल निर्माण करण्याकरीता झाल्यावर क्लिक करा.
+       *[other] नवीन निवडसंच निर्माण करण्यासाठी संपले वर दाबा.
+    }
+create-profile-name-empty = रिक्त निवडसंच नाव मान्य नाही.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" हे अक्षर निवडसंचामध्ये वापरण्यास परवानगी नाही. कृपया वेगळे नाव निवडा.
+create-profile-name-exists = ह्या नावाचे निवडसंच आधीपासून अस्तित्वात आहे. कृपया वेगळे नाव निवडा.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = निवडसंच निर्मीती अयशस्वी
+create-profile-creation-failed-message = निवडसंच बनवू सकत नाही. बहुदा निवडलेली संचिका लिहिता येण्याजोगी नसावा.

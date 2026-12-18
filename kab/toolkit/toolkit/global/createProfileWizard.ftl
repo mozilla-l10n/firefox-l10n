@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Seqdec akaram amezwer
     .accesskey = S
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Fren akaram n umaɣnu
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Sit ɣef Fak i tmerna n umaɣnu-a amaynut.
+       *[other] Sit ɣef Fak i tmerna n umaɣnu-a amaynut.
+    }
+create-profile-name-empty = Ur issefk ara isem n umaɣnu ad yili d ilem.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Ur issefk ara tafinaɣt "{ $character }" ad tili deg isem n umaɣnu. Ma ulac aɣilif, fren isem-nniḍen.
+create-profile-name-exists = Yella yakan umaɣnu s yisem-agi. Ma ulac aɣilif, fren isem-nniḍen.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Timerna n umaɣnu ur teddi ara
+create-profile-creation-failed-message = Amaɣnu ur yezmir ara ad yernu. Ahat akaram ittummesten mgal tira.

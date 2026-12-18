@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = મૂળભુત ફોલ્ડર વાપરો
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = રુપરેખા ફોલ્ડર પસંદ કરો
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] આ નવી રૂપરેખા બનાવવા માટે પૂર્ણ ક્લિક કરો.
+       *[other] નવી રુપરેખા બનાવવા પૂર્ણ પર ક્લિક કરો.
+    }
+create-profile-name-empty = ખાલી રુપરેખા નામ માન્ય નથી.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = અક્ષર "{ $character }" રુપરેખા નામમાં માન્ય નથી. મહેરબાની કરી બીજું નામ પસંદ કરો.
+create-profile-name-exists = આ નામ વાળી રુપરેખા હાજર છે. મહેરબાની કરી બીજુ નામ પસંદ કરો.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = રુપરેખા બનાવવામાં નિષ્ફળ
+create-profile-creation-failed-message = રુપરેખા બનાવી શકાઇ નહિ. કદાચ પસંદ કરેલ ફોલ્ડર લખવા માટેની પરવાનગી ધરાવતું નથી.

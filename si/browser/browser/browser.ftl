@@ -17,6 +17,9 @@ browser-main-private-window-title =
 # This is only used on macOS; on other OSes we use the full private window
 # title (so including the brand name) as a suffix
 browser-main-private-suffix-for-content = පෞද්ගලික පිරික්සුම
+
+##
+
 urlbar-identity-button =
     .aria-label = අඩවියේ තොරතුරු පෙන්වන්න
 
@@ -418,6 +421,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = මෙම වාරය සඳහා බෙදාගැනීමේ ආරක්‍ෂාව අබල කරන්න
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -530,11 +536,28 @@ urlbar-result-action-copy-to-clipboard = පිටපතක්
 # The sub title of an add-on suggestion in the urlbar.
 urlbar-result-addons-subtitle = { -brand-product-name } දිගුව
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
 ## These strings are used for Realtime suggestions in the urlbar.
 ## Market refers to stocks, indexes, and funds.
 
 # This string is shown as description when Market suggestion are disabled.
 urlbar-result-market-opt-in-description = ඔබ { -vendor-short-name } සමඟ සෙවුම් විමසුම් දත්ත බෙදාගන්නා විට අපගේ හවුල්කරුවන්ගෙන් වෙළඳපළ යාවත්කාලීන සහ තවත් දේ පෙන්වන්න. <a data-l10n-name="learn-more-link">තව දැනගන්න</a>
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -559,6 +582,9 @@ urlbar-result-action-search-bookmarks = පොත්යොමු සොයන්
 urlbar-result-action-search-history = ඉතිහාසය සොයන්න
 urlbar-result-action-search-tabs = සෙවුම් පටිති
 urlbar-result-action-search-actions = ක්‍රියාමාර්ග සොයන්න
+
+## Used in the menu of a urlbar result.
+
 
 ## Labels shown above groups of urlbar results
 
@@ -811,6 +837,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = විශාලනය
     .tooltiptext = විශාලනය
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = ඔබගේ පොත්යොමු පෙන්වන්න ({ $shortcut })
+dynamic-shortcut-tooltip-reload = වත්මන් පිටුව යළි පූරණය ({ $shortcut })
+dynamic-shortcut-tooltip-stop = මෙම පිටුව පූරණය නවත්වන්න ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = පවතින බාගැනීම්වල ප්‍රගතිය පෙන්වන්න ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = කවුළුව පූර්ණ තිරයේ පෙන්වන්න ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = නව කවුළුවක් අරින්න ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = නව පටිත්තක් අරින්න ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    නව පටිත්තක් අරින්න ({ $shortcut })
+    නව පටිති අඩංගුවක් විවෘත කිරීමට ඔබාගෙන සිටින්න
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = විශාලනය යළි සකසන්න ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = විශාලනය යළි සකසන්න ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = විශාලනය ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = කුඩාලනය ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = කියවන දැක්ම ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = නව පටිත්තක් විවෘත කිරීමට අඩංගුවක් තෝරන්න
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -908,7 +964,21 @@ menu-share-copy-links =
 ui-tour-info-panel-close =
     .tooltiptext = වසන්න
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
+
+
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
+##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -949,6 +1019,9 @@ tabs-toolbar-list-all-tabs =
     .label = සියළු පටිති ලේඛනය
     .tooltiptext = සියළු පටිති ලේඛනය
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -958,6 +1031,13 @@ restore-session-startup-suggestion-button = කෙසේදැයි පෙන�
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = ඔබගේ සංවිධානය මෙම පරිගණකයේ ස්ථානීය ගොනු වෙත ප්‍රවේශය අවහිර කර ඇත.
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -997,6 +1077,10 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         දිගු
         ඇතැම් දිගු සඳහා ඉඩ නොදේ
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
 
 ## Private browsing reset button
 
@@ -1060,6 +1144,13 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = බහාලුමෙහි පෙන්වන්න
     .accessKey = F
@@ -1079,8 +1170,31 @@ process-hang-stop-button =
     .label = නවතන්න
     .accesskey = S
 
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+
 ## Variables
 ##  $count (String): the number of trackers blocked.
 
 # "account on this site" refers to the (breached) site the user is currently visiting, not a Mozilla Monitor account.
 trustpanel-breachalerts-anonymous-breached-header = මෙම අඩවියේ ගිණුමක් තිබේද?
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+

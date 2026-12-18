@@ -27,3 +27,43 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Gebruik die gekose profiel sonder om te vra by aanvang
     .accesskey = s
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profiel: '{ $name }' - Pad: '{ $path }'
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Kies profiel
+profile-selection-no-profile-selected-message = Kies 'n profiel om { -brand-short-name } te begin, of skep 'n nuwe profiel.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Hernoem profiel
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Hernoem die profiel "{ $name }" na:
+profile-selection-invalid-name-title = Ongeldige profielnaam
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Die profielnaam "{ $name }" word nie toegelaat nie.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Skrap profiel
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    As u 'n profiel skrap, sal dit die profiel van die lys beskikbare profiele verwyder word, en dit kan nie ontdoen word nie.
+    U kan ook kies om die profieldatalêers te skrap, waaronder u instellings, sertifikate en ander gebruikerverwante data. Hierdie opsie sal die vouer "{ $path }" skrap, en dit kan nie ontdoen word nie.
+    Wil u die profieldatalêers skrap?
+profile-selection-delete-files-button = Skrap lêers
+profile-selection-dont-delete-files-button = Moenie lêers skrap nie
+profile-selection-deletion-failed-title = Skrapping het misluk
+profile-selection-deletion-failed-message = Die profiel kon nie geskrap word nie, want dit is in gebruik.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+

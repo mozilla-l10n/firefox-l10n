@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Usar a carpeta por defecto
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Trigue a carpeta d'o perfil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Prete Rematau ta creyar o nuevo perfil.
+       *[other] Prete o botón Rematar ta creyar o nuevo perfil.
+    }
+create-profile-name-empty = No se permite un nombre de perfil vuedo.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = No se permite o caracter "{ $character }" en os nombres de perfil. Trigue unatro nombre diferent.
+create-profile-name-exists = Ya existe un perfil con ixe nombre. Trigue unatro nombre.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = A creyación d'o perfil ha fallau
+create-profile-creation-failed-message = No s'ha puesto creyar o perfil. Probablement no se podeba escribir en a carpeta trigada.

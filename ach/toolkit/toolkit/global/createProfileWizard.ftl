@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Tii ki Boc Matye
     .accesskey = T
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Yer Boc me Gin makwako
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Dii Otum me yubo gin makwako manyeni.
+       *[other] Dii otum me yubo gin makwako manyen man.
+    }
+create-profile-name-empty = Nying gin makwako ma yie nonope kiye.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Kite "{ $character }" pe mite nying gin makwako. Tim ber i yer nying mukene.
+create-profile-name-exists = Gin makwako ma tiyo ki ningin dong tye. Tim ber kwany nying mukene.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Yubu Gin makwako pe otwere
+create-profile-creation-failed-message = Gin makwako okwero pe yube. Nen calo boc ma kiyeroni pe cone.

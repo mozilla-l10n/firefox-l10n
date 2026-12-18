@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Standardny rjadowak wužiwać
     .accesskey = S
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profilowy rjadowak wubrać
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klikńće na Hotowo, zo byšće tutón nowy profil załožił.
+       *[other] Klikńće na Dokónčić, zo byšće tutón nowy profil załožił.
+    }
+create-profile-name-empty = Prózdne profilowe mjeno njeje dowolene.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Znamješko "{ $character }" njeje w profilowych mjenach dowolene. Prošu wubjerće druhe mjeno.
+create-profile-name-exists = Profil z tutym mjenom hižo eksistuje. Prošu wubjerće druhe mjeno.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Załoženje profila njeje so poradźiło
+create-profile-creation-failed-message = Profil njeda so załožić. Najskerje njeje móžno do wubraneho rjadowaka pisać.

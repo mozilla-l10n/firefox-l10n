@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Použiť predvolený priečinok
     .accesskey = P
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Výber priečinka profilu
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Stlačením tlačidla Hotovo vytvoríte nový profil.
+       *[other] Stlačením tlačidla Dokončiť vytvoríte nový profil.
+    }
+create-profile-name-empty = Prázdny názov profilu nie je povolený.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Znak "{ $character }" nie je v názvoch profilov povolený. Vyberte iný názov.
+create-profile-name-exists = Profil s týmto názvom už existuje. Vyberte iný názov.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Nepodarilo sa vytvoriť profil
+create-profile-creation-failed-message = Profil sa nedá vytvoriť. Do zvoleného priečinka sa zrejme nedá zapisovať.

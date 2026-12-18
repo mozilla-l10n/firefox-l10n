@@ -99,15 +99,7 @@ should-restart-ok = Torne invie { -brand-short-name } cumò
 cancel-no-restart-button = Anule
 restart-later = Torne invie plui indenant
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -155,6 +147,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> al controle cemût che { -brand-short-name } si conet a internet.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> al controle cheste impostazion.
 
 ## Preferences UI Search Results
 
@@ -667,6 +663,9 @@ support-get-help =
 support-share-ideas =
     .label = Condivît ideis e opinions
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Plui informazions
@@ -739,6 +738,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = Navigazion
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Acès facilitât
 preferences-default-zoom-select =
@@ -851,6 +853,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Estension ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Pagjine iniziâl personalizade
 home-custom-homepage-subpage =
     .heading = Pagjine iniziâl personalizade
@@ -866,6 +871,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Sîts che tu salvis o visitis
 home-prefs-shortcuts-by-option-sponsored =
     .label = Scurtis sponsorizadis
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Storiis conseadis
 home-prefs-recommended-by-description-generic = Contignûts ecezionâi curâts de famee di prodots { -brand-product-name }
@@ -1098,6 +1106,11 @@ sync-signedin-login-failure = Jentre par tornâ a coneti { $email }
 sync-signedin-login-failure2 =
     .description = Torne jentre par tornâ a conetiti e inviâ la sincronizazion dai tiei dâts.
     .label = Tu sês disconetût/disconetude di { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1328,6 +1341,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Plui informazions
 forms-windows-sso-desc = Gjestìs i accounts tes tôs impostazions dal dispositîf
 windows-passkey-settings-label = Gjestìs passkeys tes impostazions di sisteme
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Oten assistence par protezi lis tôs informazions in rêt in { -brand-short-name }.
     .label = Impostazions dal panel su la riservatece
@@ -1639,6 +1655,9 @@ content-blocking-fingerprinters = Rilevadôrs di stamp numeric (fingerprinters)
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Rilevadôrs di stamp numeric cognossûts o suspiets
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Protezion totâl dai cookies al conten i cookies al sît che tu stâs navigant, cussì che i spions no puedin doprâju par stâti daûr tra i sîts.
 content-blocking-etp-standard-tcp-rollout-learn-more = Plui informazions
@@ -1747,6 +1766,19 @@ permissions-data-section =
     .heading = Permès e dâts
 pane-permissions-data-title2 = Permès e dâts
     .title = Permès e dâts
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -1987,6 +2019,10 @@ preferences-doh-custom-provider-label =
 preferences-doh-header2 =
     .heading = DNS sore HTTPS
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
 ## Connection and software security section
 
 preferences-connection-header =
@@ -2144,3 +2180,9 @@ preferences-etp-reload-tabs-hint-button =
     .label = Torne cjame dutis lis schedis
 preferences-etp-custom-cookie-behavior-isolate-cross-site-cookies =
     .label = Isole i cookies inter-sît
+
+## Warnings section
+
+
+## Referrals Section
+

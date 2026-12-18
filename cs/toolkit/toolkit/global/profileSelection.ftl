@@ -50,3 +50,47 @@ profile-has-selectable-profiles-message =
         [with-cases] Pro smazání tohoto profilu ho otevřete a v nabídce { -brand-short-name(case: "gen") } vyberte v sekci profily možnost Správa profilů. Po smazání všech dalších profilů, které jste zde vytvořili, se můžete vrátit do about:profiles a tento profil smazat.
        *[no-cases] Pro smazání tohoto profilu ho otevřete a v nabídce aplikace { -brand-short-name } vyberte v sekci profily možnost Správa profilů. Po smazání všech dalších profilů, které jste zde vytvořili, se můžete vrátit do about:profiles a tento profil smazat.
     }
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profil: „{ $name }“ - Cesta: „{ $path }“
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Volba profilu
+profile-selection-no-profile-selected-message = Zvolte prosím profil, se kterým se má { -brand-short-name } spustit nebo vytvořte nový.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Přejmenování profilu
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Přejmenovat profil „{ $name }“ na:
+profile-selection-invalid-name-title = Neplatný název profilu
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Název profilu „{ $name }“ není povolen.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Smazání profilu
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Smazání profilu odebere profil ze seznamu dostupných profilů. Tuto operaci nelze vrátit zpět.
+    Můžete také smazat soubory s daty z profilu, včetně nastavení, certifikátů a ostatních uživatelských dat. Tato volba smaže adresář „{ $path }“ a operaci rovněž nelze vrátit zpět.
+    Chcete smazat také soubory s daty uloženými v profilu?
+profile-selection-delete-files-button = Smazat soubory
+profile-selection-dont-delete-files-button = Nemazat soubory
+profile-selection-deletion-failed-title = Smazání profilu selhalo
+profile-selection-deletion-failed-message = Profil nelze smazat, protože může být používán.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = Změny nebyly uloženy
+profile-selection-flush-failed-message = Kvůli neočekávané chybě se nepodařilo vaše změny uložit.
+profile-selection-flush-failed-restart-button = Restartovat aplikaci { -brand-short-name }
+profile-selection-flush-failed-exit-button = Ukončit

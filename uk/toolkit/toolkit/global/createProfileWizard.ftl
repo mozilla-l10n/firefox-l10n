@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Використати типову теку
     .accesskey = т
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Вибір теки профілю
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Натисніть кнопку Виконано, щоб створити новий профіль.
+       *[other] Натисніть Завершити, щоб створити новий профіль.
+    }
+create-profile-name-empty = Ім'я профілю не може бути порожнім.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Символ “{ $character }” не дозволений в назвах профілів. Створіть іншу назву.
+create-profile-name-exists = Профіль з таким іменем уже існує. Виберіть інше ім'я.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Помилка створення профілю
+create-profile-creation-failed-message = Неможливо створити профіль. Можливо, запис у вказану теку заборонений.

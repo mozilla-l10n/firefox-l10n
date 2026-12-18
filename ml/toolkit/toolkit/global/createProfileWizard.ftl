@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = തനിമട്ട അറ ഉപയോഗിക്കുക
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = പ്രൊഫൈല്‍ ഫൊള്‍ഡര്‍ തെരഞ്ഞെടുക്കുക
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ഈ പുതിയ പ്രൊഫൈല്‍ ഉണ്ടാക്കുന്നതിനായി പൂര്‍ത്തിയായി എന്നതു് ക്ലിക്ക് ചെയ്യുക.
+       *[other] ഈ പുതിയ പ്രൊഫൈല്‍ ഉണ്ടാക്കുന്നതിനായി പൂര്‍ത്തിയാക്കുക എന്നതും ക്ലിക്ക് ചെയ്യുക.
+    }
+create-profile-name-empty = ശൂന്യമായ പ്രൊഫൈല്‍ അനുവദനീയമല്ല
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = { $character } എന്ന അക്ഷരം പ്രൊഫൈലിന്റെ നാമത്തില്‍ അനുവദനീയം അല്ല. മറ്റൊരു പേര്‌ ഉപയോഗിക്കുക.
+create-profile-name-exists = ഈ പേരില്‍ ഒരു പ്രൊഫൈല്‍ നിലവിലുണ്ടു്, ദയവായി മറ്റൊരു പേര് തിരഞ്ഞെടുക്കുക.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = പ്രൊഫൈല്‍ നിര്‍മ്മാണം പരാജയപ്പെട്ടു
+create-profile-creation-failed-message = പ്രൊഫൈല്‍ ഉണ്ടാക്കുവാന്‍ സാധ്യമായില്ല. നിങ്ങള്‍ തിരഞ്ഞെടുത്ത ഫോള്‍ഡറിലേക്ക് എഴുതുവാന്‍ സാധ്യമല്ല.

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = ნაგულისხმევი საქაღალდის გამოყენება
     .accesskey = ნ
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = პროფილის საქაღალდის არჩევა
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ამ ახალი პროფილის შესაქმნელად დააწკაპეთ ღილაკს „მზადაა“.
+       *[other] ამ ახალი პროფილის შესაქმნელად დააწკაპეთ „დასრულებას“.
+    }
+create-profile-name-empty = პროფილის სახელი აუცილებელია.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = სიმბოლო „{ $character }“ დაუშვებელია პროფილის სახელში. გთხოვთ სხვა სახელი მიუთითოთ.
+create-profile-name-exists = პროფილი ასეთი სახელით უკვე არსებობს. გთხოვთ სხვა სახელი შეარჩიოთ.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = პროფილის შექმნა ვერ მოხერხდა
+create-profile-creation-failed-message = პროფილი ვერ შეიქმნა. შესაძლოა, შერჩეულ საქაღალდეში ჩაწერა შეზღუდულია.

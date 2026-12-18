@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Guna Folder Piawai
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Pilih Folder Profil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klik Siap untuk mencipta profil baru ini.
+       *[other] Klik Tamat untuk mencipta profil baru ini.
+    }
+create-profile-name-empty = Nama profil kosong tidak dibenarkan.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Aksara "{ $character }" tidak dibenarkan dalam nama profil. Sila pilih nama lain.
+create-profile-name-exists = Profil dengan nama ini telah wujud. Sila pilih nama lain.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Penciptaan fail gagal
+create-profile-creation-failed-message = Profil tidak dapat dicipta. Kemungkinan folder dipilih tidak boleh ditulis.

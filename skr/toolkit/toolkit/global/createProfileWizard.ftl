@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = طے شدہ فولڈر استعمال کرو
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = پروفائل فولڈر چݨو
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ایہ نواں پروفائل بݨاوݨ کیتے Done تے کلک کرو۔
+       *[other] ایہ نواں پروفائل بݨاوݨ کیتے Finish تے کلک کرو۔
+    }
+create-profile-name-empty = کوئی خالی پروفائل ناں دی اجازت کائنی
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = پروفائل دے نانواں وِچ حرف "{ $character }" دی اجازت کائنی۔ براہ مہربانی ہک مختلف ناں منتخب کرو۔
+create-profile-name-exists = ایں ناں دا پروفائل پہلے کنوں موجود ہے۔ براہ مہربانی کوئی ٻیا ناں منتخب کرو۔
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = پرفائل دی تخلیق ناکام تھی ڳئی ہے
+create-profile-creation-failed-message = پروفائل نہیں بݨایا ونڄ سڳیا۔ شاید منتخب کردہ فولڈر قابل تحریر کائنی۔

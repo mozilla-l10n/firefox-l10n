@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Comparteix…
     .accesskey = C
+
+##
+
 urlbar-identity-button =
     .aria-label = Mostra la informació del lloc
 
@@ -776,6 +779,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Patrocinat
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Pregunta
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -908,6 +916,11 @@ urlbar-result-dates-today = { $name } · Avui
 # Variables:
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Acaba avui
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -1314,6 +1327,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Amplia
     .tooltiptext = Amplia
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Mostra les adreces d'interès ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Actualitza la pàgina actual ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Atura la càrrega d'aquesta pàgina ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Mostra el progrés de les baixades en curs ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Mostra la finestra a pantalla completa ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Obre una finestra nova ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Obre una pestanya nova ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Obre una pestanya nova ({ $shortcut })
+    Manteniu premut per obrir una pestanya de contenidor nova
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Reinicia el nivell de zoom ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reinicia el nivell de zoom ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Amplia ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Redueix ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Activa/desactiva el mode de lectura ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Selecciona un contenidor per obrir una pestanya nova
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1446,6 +1489,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = e
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1711,6 +1757,13 @@ file-picker-crashed-open = El diàleg de fitxers del Windows ha fallat. No s'ha 
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = El diàleg de fitxers del Windows ha fallat. El fitxer es desarà a { $path }.
 file-picker-crashed-save-nowhere = El diàleg de fitxers del Windows ha fallat. No s'ha trobat cap carpeta per defecte; el fitxer no es desarà.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Mostra en la carpeta
     .accessKey = M
@@ -1791,6 +1844,9 @@ trustpanel-blocker-see-all = Mostra-ho tot
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Proteccions conta el seguiment per a { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1899,6 +1955,9 @@ trustpanel-blocker-section-header2 =
        *[other] S'han bloquejat <span data-l10n-name="count">{ $count }</span> elements de seguiment en aquest lloc
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
@@ -1906,6 +1965,9 @@ trustpanel-blocker-section-header2 =
 trustpanel-site-issue-step-extensions = Extensions
 trustpanel-site-issue-step-vpn = VPN integrada
 trustpanel-site-issue-step-etp = Protecció contra el seguiment millorada
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

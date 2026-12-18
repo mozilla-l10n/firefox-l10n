@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = ใช้โฟลเดอร์เริ่มต้น
     .accesskey = ช
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = เลือกโฟลเดอร์โปรไฟล์
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] คลิก เสร็จสิ้น เพื่อสร้างโปรไฟล์ใหม่นี้
+       *[other] คลิก เสร็จสิ้น เพื่อสร้างโปรไฟล์ใหม่นี้
+    }
+create-profile-name-empty = ไม่อนุญาตให้ใช้ชื่อโปรไฟล์ว่างเปล่า
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = ไม่อนุญาตให้ใช้ตัวอักษร “{ $character }” ในชื่อโปรไฟล์ โปรดเลือกชื่ออื่น
+create-profile-name-exists = มีโปรไฟล์ที่มีชื่อนี้อยู่แล้ว โปรดเลือกชื่ออื่น
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = การสร้างโปรไฟล์ล้มเหลว
+create-profile-creation-failed-message = ไม่สามารถสร้างโปรไฟล์ โฟลเดอร์ที่เลือกอาจไม่สามารถเขียนได้

@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Mësoni më tepër
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Kjo lidhje s’është e siguruar. Kredencialet e hyrjeve këtu mund të komprometohen.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Përdor një Fjalëkalim të Prodhuar Në Mënyrë të Siguruar
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } do ta ruajë këtë fjalëkalim për këtë sajt.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Nga ky sajt
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Përpunoni kredenciale hyrjesh
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Administroni Fjalëkalime
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

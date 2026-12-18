@@ -89,7 +89,7 @@ urlbar-star-add-bookmark =
 urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = এই বুকমার্কটি সম্পাদনা
 urlbar-star-add-bookmark-without-shortcut =
-    .tooltiptext =  পাতাটি বুকমার্ক করুন
+    .tooltiptext = পাতাটি বুকমার্ক করুন
 
 ## URLbar context menu
 
@@ -462,6 +462,32 @@ toolbar-button-zoom-reset-without-shortcut-tooltip = পুনরায় স�
 toolbar-button-zoom-in-without-shortcut =
     .label = বড় আকারে প্রদর্শন
     .tooltiptext = বড় আকারে প্রদর্শন
+
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = আপনার বুকমার্কগুলি দেখান ({ $shortcut })
+dynamic-shortcut-tooltip-reload = বর্তমান পাতা ({ $shortcut }) রিলোড করুন
+dynamic-shortcut-tooltip-stop = এই পাতা ({ $shortcut }) লোড স্থগিত করুন
+dynamic-shortcut-tooltip-downloads = ডাউনলোডের অগ্রগতি প্রদর্শন ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = পূর্ণ পর্দায় উইন্ডো প্রদর্শন ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = নতুন উইন্ডো খোল ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = নতুন ট্যাব খুলুন ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = জুম লেভেল রিসেট ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = জুম লেভেল রিসেট ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = বড় আকারে প্রদর্শন ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ছোট আকারে প্রদর্শন ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = পাঠক ভিউতে টগোল ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.

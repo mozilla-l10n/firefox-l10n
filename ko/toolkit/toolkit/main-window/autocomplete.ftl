@@ -25,6 +25,19 @@ autocomplete-import-learn-more = 더 알아보기
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = 이 연결은 안전하지 않습니다. 입력된 로그인 정보가 유출될 수 있습니다.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = 안전하게 생성된 비밀번호 사용
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name }는 이 웹 사이트에 대한 비밀번호를 저장합니다.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = 이 웹 사이트에서
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = 로그인 편집
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = 비밀번호 관리
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

@@ -101,15 +101,7 @@ should-restart-ok = เริ่มการทำงาน { -brand-short-name 
 cancel-no-restart-button = ยกเลิก
 restart-later = เริ่มการทำงานใหม่ในภายหลัง
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -157,6 +149,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> ควบคุมวิธีที่ { -brand-short-name } เชื่อมต่อกับอินเทอร์เน็ต
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> ควบคุมการตั้งค่านี้
 
 ## Preferences UI Search Results
 
@@ -657,6 +653,9 @@ support-get-help =
 support-share-ideas =
     .label = แบ่งปันแนวคิดและข้อเสนอแนะ
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = เรียนรู้เพิ่มเติม
@@ -734,6 +733,9 @@ browsing-cfr-features =
     .accesskey = น
 browsing-group =
     .label = การเรียกดู
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = การช่วยเข้าถึง
 preferences-default-zoom-select =
@@ -846,6 +848,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = ส่วนขยาย ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = หน้าแรกกำหนดเอง
 home-custom-homepage-subpage =
     .heading = หน้าแรกกำหนดเอง
@@ -861,6 +866,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = ไซต์ที่คุณบันทึกหรือเยี่ยมชม
 home-prefs-shortcuts-by-option-sponsored =
     .label = ทางลัดที่ได้รับการสนับสนุน
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = เรื่องราวแนะนำ
 home-prefs-recommended-by-description-generic = เนื้อหาคัดสรรพิเศษโดยผลิตภัณฑ์ตระกูล { -brand-product-name }
@@ -1109,6 +1117,11 @@ sync-signedin-login-failure = โปรดลงชื่อเข้าเพ�
 sync-signedin-login-failure2 =
     .description = ลงชื่อเข้าอีกครั้งเพื่อเชื่อมต่อใหม่และเริ่มการซิงค์ข้อมูลของคุณ
     .label = คุณลงชื่อออกจาก { $email } แล้ว
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1339,6 +1352,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = เรียนรู้เพิ่มเติม
 forms-windows-sso-desc = จัดการบัญชีในการตั้งค่าอุปกรณ์ของคุณ
 windows-passkey-settings-label = จัดการพาสคีย์ในการตั้งค่าระบบ
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = รับการช่วยเหลือในการปกป้องข้อมูลออนไลน์ของคุณใน { -brand-short-name }
     .label = การตั้งค่าแผงความเป็นส่วนตัว
@@ -1671,6 +1687,9 @@ content-blocking-fingerprinters = ลายนิ้วมือดิจิท�
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = ลายนิ้วมือดิจิทัลที่รู้จักและต้องสงสัย
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = การป้องกันคุกกี้ทั้งหมดประกอบด้วยคุกกี้สำหรับไซต์ที่คุณเยี่ยมชม ดังนั้นตัวติดตามจึงไม่สามารถใช้คุกกี้เหล่านี้เพื่อติดตามคุณบนไซต์ต่าง ๆ ได้
 content-blocking-etp-standard-tcp-rollout-learn-more = เรียนรู้เพิ่มเติม
@@ -1779,6 +1798,19 @@ permissions-data-section =
     .heading = การกำหนดสิทธิ์และข้อมูล
 pane-permissions-data-title2 = การกำหนดสิทธิ์และข้อมูล
     .title = การกำหนดสิทธิ์และข้อมูล
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2018,6 +2050,10 @@ preferences-doh-custom-provider-label =
     .aria-label = ป้อน URL ของผู้ให้บริการที่กำหนดเอง
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 

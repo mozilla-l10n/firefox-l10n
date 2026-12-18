@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Përdor Dosje Parazgjedhje
     .accesskey = P
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Zgjidhni Dosje Profili
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Klikoni mbi Kryeje që të krijohet ky profil i ri.
+       *[other] Që të krijohet ky profil i ri, klikoni mbi “Përfundoje”.
+    }
+create-profile-name-empty = Nuk lejohen emra profili të zbrazët.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Shenja "{ $character }" nuk lejohet në emra profilesh. Ju lutemi, zgjidhni një emër tjetër.
+create-profile-name-exists = Ka tashmë një profil me këtë emër. Ju lutemi, zgjidhni një emër tjetër.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Krijimi i Profilit dështoi
+create-profile-creation-failed-message = S’mund të krijohej profili. Mundet që dosja e zgjedhur nuk është e shkruajtshme.

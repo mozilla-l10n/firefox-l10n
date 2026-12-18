@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Օգտագործել սկզբնադիր թղթապանակը
     .accesskey = Օ
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Ընտրել Հաշվի թղթապանակը
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Այս պրոֆիլը ստեղծելու համար սեղմեք Ավարտել:
+       *[other] Նոր հաշիվը ստեղծելու համար սեղմեք Եզրափակել:
+    }
+create-profile-name-empty = Հաշվի անունը դատարկ չի կարող լինել:
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Հաշվի անվան մեջ «{ $character }» գրանշանն անթույլատրելի է: Խնդրեմ նշեք այլ անուն:
+create-profile-name-exists = Նշված անվամբ հաշիվ արդեն առկա է: Խնդրեմ նշեք մեկ այլ անուն:
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Հաշվի Ստեղծումը խափանվեց
+create-profile-creation-failed-message = Անհնար է ստեղծել հաշիվը: Հավանաբար նշված պնակում հնարավոր չէ գրել:

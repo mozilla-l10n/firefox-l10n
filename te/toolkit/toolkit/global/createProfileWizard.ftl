@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = అప్రమేయ సంచయాన్ని వాడు
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ప్రొఫైలు సంచయాన్ని ఎంచుకోండి
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ఈ కొత్త ప్రొఫైలును సృష్టించుటకు అయినదిను నొక్కండి.
+       *[other] ఈ కొత్త ప్రొఫైలును సృష్టించుటకు ముగింపును నొక్కండి.
+    }
+create-profile-name-empty = ఖాళీ ప్రొఫైలు పేరు అనుమతించబడదు.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = “{ $character }” అనే అక్షరం ప్రొఫైలు పేర్లలో అనుమతించబడదు. దయచేసి వేరే పేరును ఎంచుకోండి.
+create-profile-name-exists = ఈ పేరుతో ఒక ప్రొఫైలు ఇప్పటికేవుంది. దయచేసి మరో పేరును ఎంచుకోండి.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = ప్రొఫైలు సృష్టీకరణ విఫలమైంది
+create-profile-creation-failed-message = ప్రొఫైలు సృష్టించబడలేదు. బహూశా ఎన్నుకున్న సంచయం వ్రాయుటుకు వీలుకానిదై వుంటుంది.

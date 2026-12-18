@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Zjistit více
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Toto spojení není zabezpečené. Zadané přihlašovací údaje mohou být vyzrazeny.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Použít bezpečně vygenerované heslo
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } si toto heslo pro tento server uloží.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Z tohoto serveru
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Upravit přihlašovací údaje
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Správa hesel
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

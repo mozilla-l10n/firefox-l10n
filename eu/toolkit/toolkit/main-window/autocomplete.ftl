@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Argibide gehiago
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Konexioa ez da segurua. Sartutako saio-hasierak arriskuan egon litezke.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Erabili modu seguruan sortutako pasahitz bat
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name }(e)k webgune honetarako pasahitz hau gordeko du.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Webgune honetatik
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Editatu saio-hasiera
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Kudeatu pasahitzak
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

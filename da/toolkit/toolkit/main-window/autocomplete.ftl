@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Læs mere
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Denne forbindelse er ikke sikker. Logins indtastet her kan blive kompromitteret.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Brug en sikkert genereret adgangskode
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } gemmer denne adgangskode til webstedet.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Fra dette websted
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Rediger login
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Håndter adgangskoder
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

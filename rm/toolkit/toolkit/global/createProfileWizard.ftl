@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Utilisar l'ordinatur da standard
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Tscherner in ordinatur
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Clicca sin "Terminar" per crear il nov profil.
+       *[other] Clicca sin "Terminar" per crear il nov profil.
+    }
+create-profile-name-empty = Ti stos endatar in num per il profil.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Il caracter "{ $character }" n'è betg permess en il num da profil. Tscherna per plaschair in auter num.
+create-profile-name-exists = In profil cun quest num exista gia. Tscherna per plaschair in auter num.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = I n'è betg reussì da crear in profil
+create-profile-creation-failed-message = Impussibel da crear il profil. Eventualmain è l'ordinatur tschernì mo per lectura.

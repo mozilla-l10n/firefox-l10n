@@ -5,6 +5,9 @@
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } निजी ब्राउजिङ
+
+##
+
 urlbar-identity-button =
     .aria-label = साइट जानकारी हेर्नुहोस्
 
@@ -395,6 +398,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = यस सत्रको लागि साझेदारी सुरक्षा असक्षम गर्नुहोस्
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -514,6 +520,27 @@ urlbar-result-action-tabtosearch-other-engine = ठेगाना पट्ट�
 # Action text for copying to clipboard.
 urlbar-result-action-copy-to-clipboard = प्रतिलिपि गर्नुहोस्
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -537,6 +564,9 @@ urlbar-result-action-search-bookmarks = बुकमार्कहरू खो
 urlbar-result-action-search-history = खोज इतिहास
 urlbar-result-action-search-tabs = ट्याबहरू खोज्नुहोस्
 urlbar-result-action-search-actions = खोज कार्यहरू
+
+## Used in the menu of a urlbar result.
+
 
 ## Labels shown above groups of urlbar results
 
@@ -792,6 +822,35 @@ toolbar-button-zoom-in-without-shortcut =
     .label = सानो बनाउनुहोस्
     .tooltiptext = सानो बनाउनुहोस्
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = तपाईँका पुस्तकचिनोहरू देखाउनुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-reload = हालको पृष्ठ पुनःलोड गर्नुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-stop = यो पृष्ठ लोड गर्न बन्द गर्नुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = हुँदै गरेका डाउनलोडहरूको प्रगति देखाउनुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = सञ्झ्याललाई पूरा पर्दा({ $shortcut })मा देखाउनुहोस्
+dynamic-shortcut-tooltip-new-window = नयाँ सञ्झ्याल({ $shortcut }) खोल्नुहोस्
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = नयाँ ट्याब ({ $shortcut }) खोल्नुहोस्
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = जुम तह रिसेट गर्नुहोस् ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = जुम तह रिसेट गर्नुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = जुम इन गर्नुहोस् ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = जुम आउट गर्नुहोस् ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing = यो साइटमा रहेको केही अडियो या भिडियोले DRM प्रयोग गर्दछन्, तपाईँद्वारा { -brand-short-name } मार्फत गर्ने कुरामा कमी ल्याउन सक्छ।
@@ -877,6 +936,10 @@ menu-share-more =
 ui-tour-info-panel-close =
     .tooltiptext = बन्द गर्नुहोस्
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
 
 picture-in-picture-hide-toggle =
@@ -894,6 +957,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = L
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -931,6 +997,9 @@ tabs-toolbar-list-all-tabs =
     .label = सब ट्याबहरूको सूचि बनाउनुहोस्
     .tooltiptext = सब ट्याबहरूको सूचि बनाउनुहोस्
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
@@ -940,6 +1009,13 @@ restore-session-startup-suggestion-button = कसरी देखाउनु�
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = तपाईंको संगठनले यस कम्प्युटरमा स्थानीय फाइलहरूमा पहुँच रोकेको छ
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -976,6 +1052,10 @@ unified-extensions-button-quarantined =
     .label = बिस्तारहरु
     .tooltiptext = बिस्तारहरु
 
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
 ## Private browsing reset button
 
 reset-pbm-panel-always-ask-checkbox =
@@ -985,6 +1065,10 @@ reset-pbm-panel-cancel-button =
     .label = रद्द गर्नुहोस्
     .accesskey = C
 reset-pbm-panel-complete = निजी सत्र डाटा मेटाइयो
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
 
 ## Autorefresh blocker
 
@@ -1051,6 +1135,13 @@ file-picker-crashed-open = Windows फाइल-संवाद क्र्य�
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows फाइल-संवाद क्र्यास भएको छ। फाइल { $path } मा सुरक्षित हुनेछ।
 file-picker-crashed-save-nowhere = Windows फाइल-संवाद क्र्यास भएको छ। कुनै पूर्वनिर्धारित फोल्डर फेला परेन; फाइल बचत हुनेछैन।
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = फोल्डरमा देखाउनुहोस्
     .accessKey = F
@@ -1066,3 +1157,30 @@ unsigned-addons-disabled-learn-more =
 
 process-hang-addon-learn-more =
     .value = अझै जान्नुहोस्
+
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = පෙරනිමි බහාලුම යොදාගන්න
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = පැතිකඩ බහාලුම තෝරන්න
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] මෙම නව පැතිකඩ සෑදීමට අහවරයි මත ඔබන්න.
+       *[other] මෙම නව පැතිකඩ සෑදීමට අවසන් මත ඔබන්න.
+    }
+create-profile-name-empty = පැතිකඩ නාමය හිස් වීමට නොහැකිය.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = “{ $character }” අකුර පැතිකඩ නාමයට යෙදීමට නොහැකිය. වෙනත් නමක් තෝරන්න.
+create-profile-name-exists = මෙම නම සහිත පැතිකඩක් ඇත. වෙනත් නාමක් තෝරා ගන්න.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = පැතිකඩ සෑදීමට අසමත් විය
+create-profile-creation-failed-message = පැතිකඩ සෑදීමට නොහැකි විය. තෝරාගත් බහාලුමට ලිවීමට නොහැකි සෙයකි.

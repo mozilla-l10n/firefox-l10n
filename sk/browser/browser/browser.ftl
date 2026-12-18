@@ -65,6 +65,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Zdieľať…
     .accesskey = Z
+
+##
+
 urlbar-identity-button =
     .aria-label = Zobraziť informácie o stránke
 
@@ -779,6 +782,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature } °{ $unit }</st
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorované
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Opýtať sa
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1378,6 +1386,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Priblížiť
     .tooltiptext = Priblížiť
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Zobrazí vaše záložky ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Načítať najnovšiu verziu stránky ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Zastaviť načítavanie tejto stránky ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Zobrazí stav sťahovania súborov ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Zobraziť okno na celú obrazovku ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Otvorí nové okno ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Otvorí novú kartu ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Otvoriť novú kartu ({ $shortcut })
+    Stlačte a podržte pre otvorenie novej karty v kontajneri
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Vynulovať úroveň priblíženia ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Obnoviť úroveň priblíženia ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Priblížiť stránku ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Oddialiť stránku ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Prepne zobrazenie Čítačka ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Vyberte kontajner na otvorenie novej karty
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1511,6 +1549,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = u
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1784,6 +1825,13 @@ file-picker-crashed-open = Súborové dialógové okno systému Windows zlyhalo.
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Súborové dialógové okno systému Windows zlyhalo. Súbor sa uloží do { $path }.
 file-picker-crashed-save-nowhere = Súborové dialógové okno systému Windows zlyhalo. Nenašiel sa žiadny predvolený priečinok; súbor sa neuloží.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Zobraziť v priečinku
     .accessKey = b
@@ -1879,6 +1927,9 @@ trustpanel-blocker-see-trackers-button = Zobraziť sledovacie prvky
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Ochrana pred sledovaním pre { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Сазнајте више
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Веза није безбедна. Подаци за пријаву које унесете овде могу бити злоупотребљени.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Користите безбедно направљену лозинку
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ће сачувати ову лозинку за ову страницу.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Са овог веб-сајта
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Уреди пријаву
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Управљај лозинкама
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

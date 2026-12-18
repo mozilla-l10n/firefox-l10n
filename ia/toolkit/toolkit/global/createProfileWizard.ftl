@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Usar le dossier predefinite
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Elige le dossier del profilo
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Clicca Facite pro crear iste nove profilo.
+       *[other] Clicca Finir pro crear iste nove profilo.
+    }
+create-profile-name-empty = Un nomine de profilo vacue non es permittite.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Le character “{ $character }” non es permittite in un nomine de profilo. Per favor elige un altere nomine.
+create-profile-name-exists = Un profilo con iste nomine existe jam. Per favor elige un altere nomine.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Creation del profilo fallite
+create-profile-creation-failed-message = Le profilo non poteva esser create. Probabilemente le dossier seligite non es scribibile.

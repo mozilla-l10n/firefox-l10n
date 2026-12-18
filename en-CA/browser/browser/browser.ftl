@@ -62,6 +62,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Share…
     .accesskey = h
+
+##
+
 urlbar-identity-button =
     .aria-label = View site information
 
@@ -775,6 +778,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsored
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Ask
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1368,6 +1376,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Zoom in
     .tooltiptext = Zoom in
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Show your bookmarks ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Reload current page ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stop loading this page ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Display the progress of ongoing downloads ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Display the window in full screen ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Open a new window ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Open a new tab ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Open a new tab ({ $shortcut })
+    Press and hold to open a new container tab
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Reset zoom level ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Reset zoom level ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom in ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom out ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Toggle reader view ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Select container to open a new tab
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1500,6 +1538,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = L
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1763,6 +1804,13 @@ file-picker-crashed-open = The Windows file-dialog has crashed. No file or folde
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = The Windows file-dialog has crashed. The file will be saved to { $path }.
 file-picker-crashed-save-nowhere = The Windows file-dialog has crashed. No default folder could be found; the file will not be saved.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Show in Folder
     .accessKey = F
@@ -1858,6 +1906,9 @@ trustpanel-blocker-see-trackers-button = See trackers
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Tracking protections for { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

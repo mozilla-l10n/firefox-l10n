@@ -5,6 +5,9 @@
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = „{ -brand-shortcut-name }“ privatusis naršymas
+
+##
+
 urlbar-identity-button =
     .aria-label = Peržiūrėti svetainės informaciją
 
@@ -387,6 +390,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = Išjungti dalinimosi apsaugą šiam seansui
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -497,6 +503,27 @@ urlbar-result-action-tabtosearch-other-engine = Ieškokite „{ $engine }“ tie
 # Action text for copying to clipboard.
 urlbar-result-action-copy-to-clipboard = Kopijuoti
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 urlbar-searchmode-bookmarks4 = Adresynas
@@ -517,6 +544,9 @@ urlbar-result-action-search-bookmarks = Ieškoti adresyne
 urlbar-result-action-search-history = Ieškoti žurnale
 urlbar-result-action-search-tabs = Ieškoti kortelėse
 urlbar-result-action-search-actions = Paieškos veiksmai
+
+## Used in the menu of a urlbar result.
+
 
 ## Labels shown above groups of urlbar results
 
@@ -746,6 +776,40 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Padidinti
     .tooltiptext = Padidinti
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Rodyti jūsų adresyną ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Įkelti dabartinį tinklalapį iš naujo ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Sustabdyti šio tinklalapio įkėlimą ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Rodyti vykdomų atsiuntimų eigą ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Rodyti naršyklę visame ekrane ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Atverti naują langą ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Atverti naują kortelę ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Atverti naują kortelę ({ $shortcut })
+    Spustelėkite ir palaikykite, norėdami atverti naują konteinerinę kortelę
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Grąžinti pradinį mastelį ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Grąžinti pradinį mastelį ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Didinti ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Mažinti ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Perjungti skaitymo rodinį ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Pasirinkite naujos kortelės sudėtinį rodinį
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing = Dalis šios svetainės garsinio ar vaizdinio turinio naudoja skaitmeninių teisių apsaugos (DRM) programinę įrangą, o tai gali riboti kokius veiksmus „{ -brand-short-name }“ gali leisti jums atlikti.
@@ -832,6 +896,10 @@ menu-share-more =
 ui-tour-info-panel-close =
     .tooltiptext = Užverti
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
 
 picture-in-picture-hide-toggle =
@@ -849,6 +917,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = k
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -886,11 +957,24 @@ tabs-toolbar-list-all-tabs =
     .label = Pateikti visas korteles
     .tooltiptext = Pateikti visas korteles
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>Atverti ankstesnes korteles?</strong> Galite atkurti savo ankstesnį seansą iš „{ -brand-short-name }“ programos meniu <img data-l10n-name="icon"/>, iš žurnalo.
 restore-session-startup-suggestion-button = Parodyti instrukciją
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -916,6 +1000,14 @@ unified-extensions-button-permissions-needed =
         Priedai
         Reikia leidimų
 
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
 ## Private browsing reset button
 
 reset-pbm-panel-always-ask-checkbox =
@@ -925,6 +1017,10 @@ reset-pbm-panel-cancel-button =
     .label = Atsisakyti
     .accesskey = A
 
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = „{ -brand-short-name }“ neleido šiam tinklalapiui automatiškai būti automatiškai atsiųstam iš naujo.
@@ -932,6 +1028,9 @@ refresh-blocked-redirect-label = „{ -brand-short-name }“ neleido šiam tinkl
 refresh-blocked-allow =
     .label = Leisti
     .accesskey = L
+
+## Firefox Relay integration
+
 
 ## Add-on Pop-up Notifications
 
@@ -974,6 +1073,16 @@ popup-warning-button =
 popup-show-popup-menuitem =
     .label = Rodyti „{ $popupURI }“
 
+## File-picker crash notification ("FilePickerCrashed.sys.mjs")
+
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
+
 ## Unsigned add-ons notification
 
 unsigned-addons-disabled-message = Vienas ar daugiau įdiegtų priedų negali būti patikrintas (-i), tad buvo išjungtas (-i).
@@ -996,3 +1105,30 @@ process-hang-addon-learn-more =
 process-hang-stop-button =
     .label = Sustabdyti
     .accesskey = S
+
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+

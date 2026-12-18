@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = ᱦᱩᱲᱟᱜ ᱯᱚᱴᱚᱢ ᱵᱮᱵᱷᱟᱨ ᱢᱮ
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ᱯᱨᱚᱯᱷᱟᱤᱞ ᱯᱚᱴᱚᱢ ᱵᱟᱪᱷᱟᱣ ᱢᱮ
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ᱱᱚᱣᱟ ᱱᱟᱣᱟ ᱯᱨᱚᱯᱷᱟᱤᱞ ᱛᱮᱭᱟᱨ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱹᱢᱤ ᱥᱟᱹᱛ ᱳᱛᱟᱭ ᱢᱮ᱾
+       *[other] ᱱᱚᱣᱟ ᱱᱟᱣᱟ ᱯᱨᱚᱯᱷᱟᱤᱞ ᱛᱮᱭᱟᱨ ᱞᱟᱹᱜᱤᱫ ᱪᱟᱵᱟ ᱳᱛᱟᱭ ᱢᱮ᱾
+    }
+create-profile-name-empty = ᱢᱤᱫ ᱮᱠᱮᱱᱟᱜ ᱯᱨᱚᱯᱷᱟᱤᱞ ᱧᱩᱛᱩᱢ ᱵᱟᱝ ᱵᱟᱛᱟᱣᱟᱜ᱾
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = ᱟᱠᱷᱚᱨ ”{ $character }” ᱫᱚ ᱯᱨᱚᱯᱷᱟᱤᱞ ᱧᱩᱛᱩᱢ ᱠᱚ ᱨᱮ ᱵᱟᱝ ᱵᱟᱛᱟᱣᱟᱜ ᱟ ᱾ᱵᱷᱮᱜᱟᱨ ᱧᱩᱛᱩᱢ ᱵᱟᱪᱷᱟᱣ ᱢᱮ
+create-profile-name-exists = ᱱᱚᱣᱟ ᱧᱩᱛᱩᱢᱟᱜ ᱯᱨᱚᱯᱷᱟᱤᱞ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱢᱮᱱᱟᱜ ᱟ ᱾ᱮᱴᱟᱜᱟᱜ ᱧᱩᱛᱩᱢ ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = ᱯᱨᱚᱯᱷᱟᱤᱞ ᱛᱮᱭᱟᱨ ᱰᱤᱜᱟᱣ ᱮᱱᱟ
+create-profile-creation-failed-message = ᱯᱨᱚᱯᱷᱟᱤᱞ ᱵᱟᱝ ᱛᱮᱭᱟᱨ ᱫᱟᱲᱮᱭᱟᱜ᱾ ᱯᱟᱞᱮᱱ ᱵᱟᱪᱷᱟᱣᱟᱜ ᱯᱚᱴᱚᱢ ᱵᱟᱭ ᱚᱞ ᱫᱟᱲᱮᱭᱟᱜ᱾

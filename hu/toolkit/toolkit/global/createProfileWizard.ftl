@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Alapértelmezett mappa
     .accesskey = A
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profilmappa kiválasztása
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] A profil létrehozásához kattintson a Done gombra.
+       *[other] A profil létrehozásához kattintson a Befejezés gombra.
+    }
+create-profile-name-empty = Üres profilnév nem használható.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = A(z) „{ $character }” nem használható profilnevekben. Válasszon egy másik nevet.
+create-profile-name-exists = Ezen a néven már létezik profil. Válasszon másik nevet.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profil létrehozása meghiúsult
+create-profile-creation-failed-message = Nem lehet létrehozni a profilt. Elképzelhető, hogy a kiválasztott mappa nem írható.

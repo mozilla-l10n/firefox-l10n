@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Uzi normalan dosierujon
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Elekti profilan dosierujon
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Alklaku Preta por krei tiun ĉi novan profilon.
+       *[other] Alklaku Fini por krei ĉi tiun novan profilon.
+    }
+create-profile-name-empty = Malplena nomo de profilo ne estas permesata.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = La signo "{ $character }" ne estas permesata en nomo de profiloj. Bonvolu elekti alian nomon.
+create-profile-name-exists = Jam ekzistas profilo kiu havas ĉi tiun nomon. Bonvolu elekti alian nomon.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Malsukcesa kreado de profilo
+create-profile-creation-failed-message = La profilo ne povis esti kreita. Eble la elektita dosierujo ne estas surskribebla.

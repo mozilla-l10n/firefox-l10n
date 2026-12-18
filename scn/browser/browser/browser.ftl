@@ -4,6 +4,9 @@
 
 # This MUST match the translation of "brief-app-desc" in installer/custom.ftl
 browser-shortcut-description = Navicazzioni privata e lesta
+
+##
+
 urlbar-identity-button =
     .aria-label = Talìa nfurmazzioni dû situ
 
@@ -226,6 +229,12 @@ browser-import-button2 =
 
 popup-all-windows-shared = Tutti i finestri visìbbili sunnu pi cullabburazziuni.
 
+## WebRTC window or screen share tab switch warning
+
+
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -295,6 +304,27 @@ urlbar-result-action-before-tabtosearch-web = Ammacca Tab pi riscèdiri cu { $en
 #  (e.g. Google).
 urlbar-result-action-tabtosearch-web = Riscedi cu { $engine } direttu dâ barra dû nnirizzu
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -315,6 +345,12 @@ urlbar-searchmode-popup-one-off-header = Sta vota riscedi cu:
 
 urlbar-result-action-search-bookmarks = Riscedi nnê nzingalibbra
 
+## Used in the menu of a urlbar result.
+
+
+## Labels shown above groups of urlbar results
+
+
 ## Reader View toolbar buttons
 
 # This should match menu-view-enter-readerview in menubar.ftl
@@ -323,6 +359,11 @@ reader-view-enter-button =
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
     .aria-label = Chiuji mudalità littura
+
+## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
+
 
 ## Full Screen and Pointer Lock UI
 
@@ -404,6 +445,9 @@ bookmarks-toolbar-placeholder-button =
 library-bookmarks-menu =
     .label = Nzingalibbra
 
+## Repair text encoding toolbar button
+
+
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
 
@@ -474,6 +518,39 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Cchiù granni
     .tooltiptext = Cchiù granni
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Talìa i to nzingalibbra ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Scàrrica a pàggina currenti arrè ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stagghia scarricamentu di sta pàggina ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Mustra u prugressu dî scarricamenti ’n cursu ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Grapi na finestra nova ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Grapi na scheda nova ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Grapi na scheda nova ({ $shortcut })
+    Teni ammaccatu pi gràpiri na scheda di cuntinituri nova
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Risetta u liveḍḍu dâ grannizza ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Cchiù granni ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Cchiù nicu ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Cancia mudalità liggiuta ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
+## EME notification panel
+
+
 ## Notification bars for media playback issues
 
 eme-notifications-drm-content-disabled-button =
@@ -522,10 +599,17 @@ keyword-uri-fixup-go-to-button =
     .label = Se, mannami nne { $hostName }
     .accesskey = S
 
+## Password save/update panel
+
+
 ##
 
 ui-tour-info-panel-close =
     .tooltiptext = Chiuji
+
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
 
 ##
 
@@ -533,7 +617,14 @@ picture-in-picture-hide-toggle =
     .label = Ammuccia buttuni dâ mmàggini-nnâ-mmàggini
     .accesskey = A
 
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -571,6 +662,25 @@ tabs-toolbar-list-all-tabs =
     .label = Lista di tutti i schedi
     .tooltiptext = Lista di tutti i schedi
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
+## Infobar shown at startup to suggest session-restore
+
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+
+## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
+
+
 ## Unified extensions (toolbar) button
 
 unified-extensions-button =
@@ -604,12 +714,22 @@ unified-extensions-button-blocklisted =
         Stinneri
         Certi stinneri sunnu sdisabbilitati
 
+## Private browsing reset button
+
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
+
 ## Autorefresh blocker
 
 refresh-blocked-redirect-label = { -brand-short-name } bluccau sta pàggina di purtàriti ’n autumàticu a n’autra pàggina.
 refresh-blocked-allow =
     .label = Pirmetti
     .accesskey = P
+
+## Firefox Relay integration
+
 
 ## Add-on Pop-up Notifications
 
@@ -635,6 +755,16 @@ popup-warning-button =
 popup-show-popup-menuitem =
     .label = Mustra “{ $popupURI }”
 
+## File-picker crash notification ("FilePickerCrashed.sys.mjs")
+
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
+
 ## Unsigned add-ons notification
 
 unsigned-addons-disabled-message = Unu o cchiù assai dî juncitini nzitati nun pòttiru èssiri virificati e foru disabbilitati.
@@ -646,3 +776,30 @@ unsigned-addons-disabled-learn-more =
 
 process-hang-addon-learn-more =
     .value = Cchiù nfurmazzioni
+
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+

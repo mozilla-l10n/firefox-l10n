@@ -40,3 +40,23 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Imprea sa cartella predefinida
     .accesskey = p
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Sèbera sa cartella de su profilu
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Incarca Fatu pro creare su profilu nou.
+       *[other] Incarca Acabba pro creare su profilu nou.
+    }
+create-profile-name-empty = Is nòmines de profilu non podent èssere bòidos.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Su caràtere “{ $character }” no est permìtidu pro is nòmines de is profilos. Sèbera·nde unu diferente.
+create-profile-name-exists = Esistet giai unu profilu cun custu nòmine. Sèbera·nde un'àteru.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Faddina in sa creatzione de su profilu

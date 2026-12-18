@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Даведацца больш
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Гэта злучэнне неабароненае. Уведзеныя тут лагіны могуць быць перахопленыя.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Ужыць надзейна згенераваны пароль
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } захавае гэты пароль для гэтага сайта.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = З гэтага сайта
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Змяніць лагін
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Кіраваць паролямі
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

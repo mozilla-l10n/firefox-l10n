@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = 使用默认文件夹
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = 选择配置文件夹
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] 单击“完成”以创建此新配置文件。
+       *[other] 单击“完成”创建新的配置文件。
+    }
+create-profile-name-empty = 配置文件名不能为空。
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = 配置文件名中不能使用“{ $character }”字符。请选择其他名称。
+create-profile-name-exists = 此名称的配置文件已经存在。请选择其他名称。
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = 配置文件创建失败
+create-profile-creation-failed-message = 无法创建配置文件。可能是选择的文件夹不可写入。

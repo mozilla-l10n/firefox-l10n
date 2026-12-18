@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Ñongatuha ijypykuéva jeporu
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Mba’ete ñongatuha jeporavo
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Ejopy Opámava emoheñói hag̃ua ko mba’ete pyahu.
+       *[other] Ejopy pe votõ Mbopaha emoheñói hag̃ua mba’ete pyahu.
+    }
+create-profile-name-empty = Noñemoneĩmo’ãi mba’ete réra nandi.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Pe “{ $character }” rehegua noñemoneĩri mba’ete rérape. Eiporavo ambue téra.
+create-profile-name-exists = Oĩmavoi peteĩ mba’ete ko térape. Ikatúpiko, eiporavo ambue téra.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Ojavy mba’ete ñemoheñói
+create-profile-creation-failed-message = Ndaikatúi emoheñói mba’ete pyahu. Ha’ete pe ñongatuha emoha’eñóva ha’e moñe’ẽrã añoguánte.

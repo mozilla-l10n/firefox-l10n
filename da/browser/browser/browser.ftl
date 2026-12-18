@@ -62,6 +62,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Del…
     .accesskey = D
+
+##
+
 urlbar-identity-button =
     .aria-label = Vis information om websted
 
@@ -773,6 +776,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponsoreret
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Spørg
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1359,6 +1367,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Zoom ind
     .tooltiptext = Zoom ind
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Vis dine bogmærker ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Genindlæs nuværende side ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Stop indlæsningen af denne side ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Vis fremgang for den aktuelle filhentning ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Vis vinduet i fuld skærm ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Åbn et nyt vindue ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Åbn et nyt faneblad ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Åbn et nyt faneblad  ({ $shortcut })
+    Tryk og hold for at åbne et nyt kontekst-faneblad
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Nulstil zoom-niveau ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Nulstil zoom-niveau ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoom ind ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoom ud ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Slå læsevisning til/fra ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Vælg kontekst for at åbne et nyt faneblad
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1491,6 +1529,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = v
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1755,6 +1796,13 @@ file-picker-crashed-open = Fildialogboksen i Windows er gået ned. Der kunne ikk
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Fildialogboksen i Windows er gået ned. Filen vil blive gemt i { $path }.
 file-picker-crashed-save-nowhere = Fildialogboksen i Windows er gået ned. Der blev ikke fundet nogen standardmappe; filen vil ikke blive gemt.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Vis i mappe
     .accessKey = F
@@ -1850,6 +1898,9 @@ trustpanel-blocker-see-trackers-button = Vis sporings-mekanismer
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Sporingsbeskyttelse for { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

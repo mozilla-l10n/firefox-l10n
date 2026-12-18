@@ -71,15 +71,7 @@ should-restart-ok = Restartuj { -brand-short-name } odmah
 cancel-no-restart-button = Otkaži
 restart-later = Restartuj kasnije
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -123,6 +115,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontroliše kako se { -brand-short-name } povezuje na internet.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> kontroliše ovu postavku.
 
 ## Preferences UI Search Results
 
@@ -413,6 +409,18 @@ update-in-progress-ok-button = &Odbaci
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Nastavi
 
+## About Firefox
+
+
+## Firefox updates
+
+
+## Firefox support
+
+
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Saznajte više
@@ -468,6 +476,12 @@ browsing-cfr-features =
 browsing-group =
     .label = Surfanje
 
+## Accessibility page
+
+
+## General Section - Proxy
+
+
 ## Home Section
 
 home-new-windows-tabs-header = Novi prozori i tabovi
@@ -516,6 +530,9 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Ekstenzija ({ $extension })
 
+## Custom Homepage subpage
+
+
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = { -firefox-home-brand-name } sadržaj
@@ -527,6 +544,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Web stranice koje sačuvate ili posjetite
 home-prefs-shortcuts-by-option-sponsored =
     .label = Sponzorisane prečice
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Preporučene priče
 home-prefs-recommended-by-description-generic = Izuzetan sadržaj koji je kurirala porodica { -brand-product-name }
@@ -616,6 +636,9 @@ search-engine-group =
 search-default-engine =
     .aria-label = Glavni pretraživač
 
+## Containers Section
+
+
 ## Account and sync
 
 sync-group-label =
@@ -666,6 +689,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } nije potvrđen.
 sync-signedin-login-failure = Prijavite se za ponovno povezivanje { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -846,6 +874,9 @@ forms-windows-sso-learn-more-link = Saznajte više
 forms-windows-sso-desc = Upravljajte računima u postavkama uređaja
 windows-passkey-settings-label = Upravljajte pristupnim ključevima u sistemskim postavkama
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -863,6 +894,9 @@ autofill-creditcard-os-dialog-message =
        *[other] { -brand-short-name } pokušava promijeniti postavke za načine plaćanja. Upotrijebite prijavu na svom uređaju da ovo dozvolite.
     }
 autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
+
+## Privacy section - Autofill
+
 
 ## Privacy Section - History
 
@@ -1006,6 +1040,9 @@ content-blocking-fingerprinters = Sakupljači digitalnih otisaka
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Poznati i sumnjivi sakupljači digitalnih otisaka
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Totalna zaštita kolačića sadrži kolačiće za web stranicu na kojoj se nalazite, tako da ih programi za praćenje ne mogu koristiti da vas prate između web stranica.
 content-blocking-etp-standard-tcp-rollout-learn-more = Saznajte više
@@ -1069,6 +1106,19 @@ permissions-microphone2 =
     .label = Mikrofon
 permissions-notification2 =
     .label = Obavještenja
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -1205,7 +1255,32 @@ preferences-doh-manage-exceptions =
     .label = Upravljaj izuzecima…
     .accesskey = x
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Desktop
 downloads-folder-name = Preuzimanja
+
+## Appearance page
+
+
+## AI controls page
+
+
+## Privacy and security status card
+
+
+## Enhanced Tracking Protection (ETP) status section
+
+
+## Warnings section
+
+
+## Referrals Section
+

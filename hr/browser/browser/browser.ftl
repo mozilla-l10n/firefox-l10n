@@ -54,6 +54,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Dijeli…
     .accesskey = D
+
+##
+
 urlbar-identity-button =
     .aria-label = Prikaži informacije o stranici
 
@@ -577,6 +580,9 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = Deaktiviraj zaštitu dijeljenja za ovu sesiju
 
+## WebSerial "select a port" popup
+
+
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -754,6 +760,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorirano
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Pitaj
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1353,6 +1364,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Uvećaj
     .tooltiptext = Uvećaj
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Prikaži tvoje zabilješke ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Ponovo učitaj trenutačnu stranicu ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Zaustavi učitavanje stranice ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Prikaži napredak aktivnih preuzimanja ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Prikaži prozor u cjeloekranskom prikazu ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Otvori novi prozor ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Otvori novu karticu ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Otvori novu karticu ({ $shortcut })
+    Pritisni i drži pritisnutim za otvaranje nove kontejnerske kartice
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Resetiraj zumiranje ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Resetiraj zumiranje ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Uvećaj ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Umanji ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Uključivanje prikaza čitača ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Odaberi kontejner za otvaranje nove kartice
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1486,6 +1527,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = l
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1750,6 +1794,13 @@ file-picker-crashed-open = Windows dijaloški okvir za odabir datoteke se sruši
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Windows dijaloški okvir za odabir datoteke se srušio. Datoteka će biti spremljena u { $path }.
 file-picker-crashed-save-nowhere = Windows dijaloški okvir za odabir datoteke se srušio. Standardna mapa za spremanje nije pronađena. Datoteka neće biti spremljena.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Prikaži u mapi
     .accessKey = m
@@ -1842,6 +1893,9 @@ trustpanel-blocker-see-trackers-button = Pogledaj programe za praćenje
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Zaštite od praćenja za { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

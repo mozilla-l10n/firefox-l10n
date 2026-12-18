@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Daha fazla bilgi al
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Bu bağlantı güvenli değil. Buraya yazdığınız hesap bilgileri ele geçirilebilir.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Güvenli bir parola oluştur
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } bu siteye ait bu parolayı kaydedecek.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Bu web sitesinden
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Hesabı düzenle
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Parolaları yönet
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = ប្រើ​ថត​លំនាំ​ដើម
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ជ្រើស​ថត​ទម្រង់
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ចុច ធ្វើរួច ដើម្បី​បង្កើត​ទម្រង់​ថ្មី​នេះ​ ។
+       *[other] ចុច បញ្ចប់ ដើម្បី​បង្កើត​ទម្រង់​ថ្មី​នេះ ។
+    }
+create-profile-name-empty = ឈ្មោះ​ទម្រង់​ទទេ​មិន​ត្រូវ​បាន​អនុញ្ញាត ។
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = តួអក្សរ "{ $character }" មិន​ត្រូវ​បាន​អនុញ្ញាត​នៅ​ក្នុង​ឈ្មោះ​ទម្រង់​ទេ ។ សូម​ជ្រើស​ឈ្មោះ​ផ្សេងទៀត ។
+create-profile-name-exists = មាន​ទម្រង់​ដែល​មាន​ឈ្មោះ​នេះ​រួចហើយ ។ សូម​ជ្រើស​ឈ្មោះ​ផ្សេងទៀត ។
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = បាន​បរាជ័យ​ក្នុង​ការ​បង្កើត​ទម្រង់
+create-profile-creation-failed-message = មិន​អាច​បង្កើត​ទម្រង់​បាន​ឡើយ ។ ប្រហែលជា ថត​ដែល​បាន​ជ្រើស​មិន​អាច​សរសេរ​បាន ។

@@ -29,3 +29,9 @@ primary-password-prompt-message = Cuir a-steach am prìomh fhacal-faire agad.
 password-manager-no-username-placeholder = Gun ainm-cleachdaiche
 password-manager-confirm-password-change = Dearbh atharrachadh an fhacail-fhaire
 password-manager-select-username = Tagh an login a thèid ùrachadh:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })

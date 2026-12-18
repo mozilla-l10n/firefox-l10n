@@ -28,3 +28,9 @@ password-manager-update-password-button-deny =
 password-manager-no-username-placeholder = Garra nombre d'usuario
 password-manager-confirm-password-change = Confirmar o cambeo de clau
 password-manager-select-username = Trigar qué login esviellar:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })

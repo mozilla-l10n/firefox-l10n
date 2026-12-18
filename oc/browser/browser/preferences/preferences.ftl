@@ -69,15 +69,7 @@ should-restart-ok = Reaviar { -brand-short-name } ara
 cancel-no-restart-button = Anullar
 restart-later = Reaviar mai tard
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -121,6 +113,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> contraròtla lo biais { -brand-short-name } de se connectar a Internet.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> contraròtla aqueste paramètre.
 
 ## Preferences UI Search Results
 
@@ -393,6 +389,18 @@ update-in-progress-ok-button = &Ignorar
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Contunhar
 
+## About Firefox
+
+
+## Firefox updates
+
+
+## Firefox support
+
+
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Ne saber mai
@@ -445,6 +453,12 @@ browsing-cfr-features =
 browsing-group =
     .label = Navegacion
 
+## Accessibility page
+
+
+## General Section - Proxy
+
+
 ## Home Section
 
 home-new-windows-tabs-header = Novèlas fenèstras e novèls onglets
@@ -495,6 +509,9 @@ home-homepage-new-tabs =
 home-prefs-homepage-extension-option =
     .label = Extension ({ $extension })
 
+## Custom Homepage subpage
+
+
 ## Home Section - Firefox Home Content Customization
 
 home-prefs-content-header2 = Contengut de la { -firefox-home-brand-name }
@@ -506,6 +523,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Los sites qu’enregistratz o consultatz
 home-prefs-shortcuts-by-option-sponsored =
     .label = Acorchis pairinejats
+
+## Home Section - Firefox Home Content Customization
+
 
 ##
 
@@ -633,6 +653,11 @@ sync-manage-account2 =
 
 sync-signedin-unverified = { $email } es pas verificat.
 sync-signedin-login-failure = Vos cal reconnectar { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -806,6 +831,9 @@ forms-windows-sso-learn-more-link = Ne saber mai
 forms-windows-sso-desc = Gerissètz los compte als paramètres de vòstre periferic
 windows-passkey-settings-label = Gerir las claus d’accès als paramètres sistèma
 
+## Privacy Panel Settings
+
+
 ## OS Authentication dialog
 
 # This message can be seen by trying to add a Primary Password.
@@ -957,6 +985,9 @@ content-blocking-fingerprinters = Generadors d’emprentas numericas
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Generadors d’emprentas numericas coneguts e suspèctes
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = La proteccion totala contra los cookies los reten al site ont vos trobatz, doncas los traçadors los pòdon pas utilizar per vos pistar de site en site.
 content-blocking-etp-standard-tcp-rollout-learn-more = Ne saber mai
@@ -1024,6 +1055,19 @@ permissions-data-section =
     .heading = Autorizacions e donadas
 pane-permissions-data-title2 = Autorizacions e donadas
     .title = Autorizacions e donadas
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -1124,10 +1168,26 @@ preferences-doh-manage-exceptions =
     .label = Gerir las excepcions…
     .accesskey = x
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Burèu
 downloads-folder-name = Telecargaments
+
+## Appearance page
+
+
+## AI controls page
+
+
+## Privacy and security status card
+
 
 ## Enhanced Tracking Protection (ETP) status section
 
@@ -1135,3 +1195,9 @@ preferences-etp-customize-button =
     .label = Personalizar la proteccion contra lo seguiment
 preferences-etp-customize-header =
     .heading = Personalizar la proteccion contra lo seguiment
+
+## Warnings section
+
+
+## Referrals Section
+

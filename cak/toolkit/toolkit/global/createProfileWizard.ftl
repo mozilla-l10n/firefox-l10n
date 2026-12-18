@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Tokisäx ri yakwuj ri ruk'amon wi pe
     .accesskey = o
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Ticha' rucholb'al ruwäch b'i'aj
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Tapitz'a' pa ruwi ri K'ison richin ninuk' re k'ak'a' ruwäch b'i'aj.
+       *[other] Tapitz'a' pa Tik'is richin ninuk' ri k'ak'a' ruwäch b'i'aj.
+    }
+create-profile-name-empty = Man nik'ulutäj ta jun rub'i' ruwäch b'i'aj we majun rupam.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Ri tz'ib' "{ $character }" man e okel ta pa kib'i' ruwäch b'i'aj. Tacha' jun chik b'i'aj.
+create-profile-name-exists = K'o chik jun ruwäch b'i'aj, ke re' rub'i'. Tacha' jun chik.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Runuk'ik ri ruwäch b'i'aj, ri man xtikïr ta
+create-profile-creation-failed-message = Man tikirel ta richin xnuk' re ruwäch b'i'aj re'. Rik'in jub'a' man kiya'on ta q'ij chawe richin yatz'ib'an pa ri cha'on cholb'äl.

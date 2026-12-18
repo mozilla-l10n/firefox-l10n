@@ -35,3 +35,9 @@ primary-password-prompt-message = Εισαγάγετε τον κύριο κωδ�
 password-manager-no-username-placeholder = Χωρίς όνομα χρήστη
 password-manager-confirm-password-change = Επιβεβαίωση αλλαγής κωδικού
 password-manager-select-username = Επιλέξτε τα στοιχεία σύνδεσης προς ενημέρωση:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })

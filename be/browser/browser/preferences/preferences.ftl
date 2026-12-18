@@ -107,15 +107,7 @@ should-restart-ok = Перазапусціць { -brand-short-name } зараз
 cancel-no-restart-button = Скасаваць
 restart-later = Перазапусціць пазней
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -163,6 +155,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> кантралюе спосаб злучэння { -brand-short-name } з Інтэрнэтам.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> кіруе гэтым параметрам.
 
 ## Preferences UI Search Results
 
@@ -772,6 +768,9 @@ browsing-cfr-features =
     .accesskey = а
 browsing-group =
     .label = Агляданне
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Даступнасць
 preferences-default-zoom-select =
@@ -886,6 +885,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Пашырэнне ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Уласная хатняя старонка
 home-custom-homepage-subpage =
     .heading = Уласная хатняя старонка
@@ -901,6 +903,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Сайты, якія вы захоўваеце або наведваеце
 home-prefs-shortcuts-by-option-sponsored =
     .label = Спонсарскія цэтлікі
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Рэкамендаваныя гісторыі
 home-prefs-recommended-by-description-generic = Выключнае змесціва, курыраванае сям'ёй { -brand-product-name }
@@ -1166,6 +1171,11 @@ sync-signedin-login-failure = Увайдіце, калі ласка, каб пе
 sync-signedin-login-failure2 =
     .description = Увайдзіце зноў, каб перападлучыцца і пачаць сінхранізаваць свае дадзеныя.
     .label = Вы выйшлі з { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1435,6 +1445,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Падрабязней
 forms-windows-sso-desc = Кіраванне ўліковымі запісамі ў наладах прылады
 windows-passkey-settings-label = Кіраваць ключамі доступу ў наладах сістэмы
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = Атрымайце дапамогу ў ахове сваёй сеціўнай інфармацыі ў { -brand-short-name }.
     .label = Налады панэлі прыватнасці
@@ -1795,6 +1808,9 @@ content-blocking-fingerprinters = Збіральнікі лічбавых адб
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Вядомыя і падазраваныя збіральнікі лічбавых адбіткаў
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Поўная ахова кукаў абмяжоўвае кукі сайтам, на якім вы знаходзіцеся, таму трэкеры не могуць скарыстаць іх для сачэння за вамі ад сайта к сайту.
 content-blocking-etp-standard-tcp-rollout-learn-more = Падрабязней
@@ -1986,6 +2002,13 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Дазволіць
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2225,6 +2248,10 @@ preferences-doh-custom-provider-label =
     .aria-label = Увядзіце URL-адрас уласнага правайдара
 preferences-doh-header2 =
     .heading = DNS праз HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 

@@ -67,6 +67,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Dźělić…
     .accesskey = D
+
+##
+
 urlbar-identity-button =
     .aria-label = Sydłowe informacije wobhladać
 
@@ -782,6 +785,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Sponserowany
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Prašeć so
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1387,6 +1395,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Powjetšić
     .tooltiptext = Powjetšić
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Waše zapołožki ({ $shortcut }) pokazać
+dynamic-shortcut-tooltip-reload = Aktualnu stronu ({ $shortcut }) znowa začitać
+dynamic-shortcut-tooltip-stop = Čitanje tuteje strony ({ $shortcut }) zastajić
+dynamic-shortcut-tooltip-downloads = Postup běžnych sćehnjenjow ({ $shortcut }) zwobraznić
+dynamic-shortcut-tooltip-fullscreen = Wokno na połnej wobrazowce zwobraznić ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Nowe wokno wočinić ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Nowy rajtark ({ $shortcut }) wočinić
+dynamic-shortcut-tooltip-new-tab-container =
+    Wočińće nowy rajtark ({ $shortcut })
+    Tłóčće a dźeržće, zo byšće nowy kontejnerowy rajtark wočinił
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Skalowanski schodźenk ({ $shortcut }) wróćo stajić
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Skalowanski schodźenk ({ $shortcut }) wróćo stajić
+dynamic-shortcut-tooltip-zoom-in = Powjetšić ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Pomjeńšić ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Čitanski napohlad přepinać ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Wubjerće kontejner, zo byšće nowy rajtark wočinił
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1521,6 +1559,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = l
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1798,6 +1839,13 @@ file-picker-crashed-open = Datajowy dialog Windows je spadnył. Dataja abo rjado
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Datajowy dialog Windows je spadnył. Dataja budźe so do { $path } składować.
 file-picker-crashed-save-nowhere = Datajowy dialog Windows je spadnył. Standardny rjadowak njeda so namakać; dataja njebudźe so składować.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = W rjadowaku pokazać
     .accessKey = r
@@ -1893,6 +1941,9 @@ trustpanel-blocker-see-trackers-button = Přesćěhowaki pokazać
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Slědowanski škit za { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

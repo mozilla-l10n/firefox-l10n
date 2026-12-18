@@ -29,3 +29,47 @@ profile-manager-use-selected =
     .label = Eiporu mba’ete poravopyre ejerure’ỹre ñepyrũha
     .accesskey = s
 profile-has-selectable-profiles-title = Ndaikatúi embogue mba’ete ojuajúva ambue mba’eteita ndive.
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Mba’ete: ‘{ $name }’ - Tape: ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Mba’ete jeporavo
+profile-selection-no-profile-selected-message = Eiporavo peteĩ mba’ete eñepyrũ hag̃ua { -brand-short-name }-pe, térã emoheñói peteĩ ipyahúva.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Mba’ete mboherajey
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Emboherajey mba’ete “{ $name }”:
+profile-selection-invalid-name-title = Mba’ete oiko’ỹva réra
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Noñemoneĩmo’ãi mba’ete “{ $name }” réra.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Mba’ete mboguete
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Peteĩ mba’ete ñemboguete oipe’áta mba’ete jeporukuaáva rysýigui ha ndaikatumo’ãi oñembojevyjey.
+    Ikatu avei eiporavo emboguete hag̃ua marandurenda mba’ete mba’ekuaarã, oikehápe iñembohekopyahu, mboajepyre ha ambue mba’ekuaarã poruhára rehegua. Ko poravopyrã omboguetéta ñongatuha “{ $path }” ha ndaikatumo’ãi oñembojevyjey.
+    Emboguesetépa marandurenda mba’ete mba’ekuaarã rehegua?
+profile-selection-delete-files-button = Marandurenda mboguete
+profile-selection-dont-delete-files-button = Ani remboguete marandurenda
+profile-selection-deletion-failed-title = Ojavy ñemboguete
+profile-selection-deletion-failed-message = Ndaikatúi emboguete ne mba’ete, ikatu rupi ojeporuhína.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = Moambuepy ñongatu’ỹva
+profile-selection-flush-failed-message = Peteĩ jejavy eha’ãrõ’ỹva rupi noñeñongatúi ne moambuepy.
+profile-selection-flush-failed-restart-button = Emoñepyrũjey { -brand-short-name }
+profile-selection-flush-failed-exit-button = Ñesẽ

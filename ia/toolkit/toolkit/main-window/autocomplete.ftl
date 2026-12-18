@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Leger plus
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Iste connexion non es secur. Credentiales inserite hic pote esser compromittite.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Usar un contrasigno secur
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } salvara iste contrasigno pro iste sito web.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Ab iste sito web
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Modificar credentiales
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Gerer contrasignos
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

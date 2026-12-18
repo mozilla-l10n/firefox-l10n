@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Folosește dosarul implicit
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Alege dosarul profilului
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Clic pe Terminat pentru a crea acest profil nou.
+       *[other] Clic pe Încheiere pentru a crea acest profil nou.
+    }
+create-profile-name-empty = Nu este permis ca numele profilului să fie gol.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Caracterul „{ $character }” nu este permis în numele de profiluri. Te rugăm să alegi un nume diferit.
+create-profile-name-exists = Există deja un profil cu acest nume. Te rugăm să alegi un nume diferit.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Crearea profilulului a eșuat
+create-profile-creation-failed-message = Profilul nu a putut fi creat. Probabil că dosarul ales nu este cu drepturi de scriere.

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Nota sjálfgefna möppu
     .accesskey = N
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Veldu möppu fyrir notanda
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Smelltu á Ljúka til að búa til notanda.
+       *[other] Smelltu á Ljúka til að búa til notanda.
+    }
+create-profile-name-empty = Ekki er leyfilegt að hafa tómt nafn á notanda.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Stafurinn “{ $character }” er ekki leyfilegur í nafni á notanda. Veldu annað nafn.
+create-profile-name-exists = Þegar er til notandi með þessu nafni. Veldu annað nafn.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Ekki hægt að búa til notanda
+create-profile-creation-failed-message = Ekki var hægt að búa til notanda. Líklega er ekki hægt að skrifa í valda möppu.

@@ -65,6 +65,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Поделиться…
     .accesskey = р
+
+##
+
 urlbar-identity-button =
     .aria-label = Просмотреть информацию о сайте
 
@@ -779,6 +782,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature } °{ $unit }</st
 urlbar-result-weather-provider-sponsored = { $provider } · На правах рекламы
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Спросить
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1378,6 +1386,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = Увеличить
     .tooltiptext = Увеличить
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = Показать ваши закладки ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Обновить текущую страницу ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Остановить загрузку страницы ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = Показать ход текущих загрузок ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Открыть окно в полноэкранном режиме ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Открыть новое окно ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = Открыть новую вкладку ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Открыть новую вкладку ({ $shortcut })
+    Нажмите и удерживайте, чтобы открыть новую вкладку в контейнере
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Сбросить масштаб ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Сбросить масштаб ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Увеличить ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Уменьшить ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Включить/отключить вид для чтения ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = Выберите контейнер, чтобы открыть новую вкладку
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1511,6 +1549,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = л
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1784,6 +1825,13 @@ file-picker-crashed-open = Произошло падение диалогово�
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Произошло падение диалогового окна «Файл» Windows. Файл будет сохранён в { $path }.
 file-picker-crashed-save-nowhere = Произошло падение диалогового окна «Файл» Windows. Папка по умолчанию не найдена; файл не будет сохранён.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Показать в папке
     .accessKey = А
@@ -1879,6 +1927,9 @@ trustpanel-blocker-see-trackers-button = Просмотреть трекеры
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Защита от отслеживания на { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

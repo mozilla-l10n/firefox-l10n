@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = U စံဖိုဒါအဖြစ်သုံး
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = ဖိုင်တွဲ ကိုယ်ရေးမှတ်တမ်းကို ရွေးပါ
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] ဒီကိုယ်ရေးမှတ်တမ်း အသစ်ကို ဖန်တီးဖို့ ပြီးသွားပြီ ကို နှိုပ်ပါ။
+       *[other] ဒီကိုယ်ရေးမှတ်တမ်း အသစ်ကို ဖန်တီးဖို့ ပြီးပြီ ကို နှိုပ်ပါ။
+    }
+create-profile-name-empty = ဗလာ ကိုယ်ရေးမှတ်တမ်း အမည်တခုကို ခွင့်မပြုဘူး။
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = အက္ခရာ "{ $character }" ကို ကိုယ်ရေးမှတ်တမ်း အမည်များမှာ ခွင့်မပြုဘူး။ ခြားနားတဲ့ အမည်တခုကို ရွေးပါ။
+create-profile-name-exists = ဒီအမည်နဲ့ ကိုယ်ရေးမှတ်တမ်း တခု တည်ရှိနေပြီ။ တခြားအမည်ကို ရွေးချယ်ပါ။
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = ကိုယ်ရေးမှတ်တမ်း ဖန်တီးမှု ပျက်သွားတယ်
+create-profile-creation-failed-message = ကိုယ်ရေးမှတ်တမ်းကို ဖန်တီးလို့ မရနိုင်ဘူး။ ရွေးထားတဲ့ ဖိုင်တွဲဟာ ရေးလို့ မရနိုင်တာကြောင့် ဖြစ်နိုင်တယ်။

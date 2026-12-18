@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Истифодаи ҷузвдони пешфарз
     .accesskey = И
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Интихоби ҷузвдони профил
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Барои эҷод кардани ин профили нав, тугмаи «Тайёр»-ро зер кунед.
+       *[other] Барои эҷод кардани ин профили нав, тугмаи «Анҷом»-ро зер кунед.
+    }
+create-profile-name-empty = Профил бо номи холӣ мумкин нест.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Аломати “{ $character }” дар номгузории профилҳо иҷозат дода намешавад. Лутфан, номи дигареро интихоб намоед.
+create-profile-name-exists = Профил бо ин ном аллакай вуҷуд дорад. Лутфан, номи дигареро интихоб кунед.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Ҳангоми эҷод кардани профил хато ба миён омад
+create-profile-creation-failed-message = Профил эҷод карда намешавад. Эҳтимол, ҷузвдони интихобшуда барои навиштан иҷозат надорад.

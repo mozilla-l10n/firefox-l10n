@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Erabili karpeta lehenetsia
     .accesskey = l
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Hautatu profil-karpeta
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Egin klik 'Eginda' botoian profil berria sortzeko.
+       *[other] Egin klik 'Amaitu' botoian profil berria sortzeko.
+    }
+create-profile-name-empty = Profil-izen hutsa ez dago baimenduta.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" karakterea ez dago baimenduta profil-izenetan. Aukeratu beste izen bat.
+create-profile-name-exists = Izen hau duen profil bat badago lehendik. Aukeratu beste izen bat.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profila sortzeak huts egin du
+create-profile-creation-failed-message = Ezin da profila sortu. Ziurrenik aukeratutako karpetan ezin da idatzi.

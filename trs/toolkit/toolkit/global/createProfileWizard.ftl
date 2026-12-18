@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Garasun ñanj nū yitïnj ïn
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Ni’iāj riki ñanj nūn nej perfil
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Guru’man ra’a riña tāj Huā Yugui da’ gahuī perfil nakà nan.
+       *[other] Guru’man ra’a riña tāj Dunahuî’ da’ gahuī perfil nakà nan.
+    }
+create-profile-name-empty = Sê si ga’nin sisī nitāj ‘ngō si yugui perfil ginun.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Nuguan’ nan “{ $character }” nitāj si a’nïn da’ ginun man gahuin man perfil. Nadunā a’ngô nuguan’ gachrūnt.
+create-profile-name-exists = Ngà huā perfil gu’nàj dānanj. Gi’iaj ‘ngō sunūnj nī, gachrūnt a’ngô nuguan’an.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Huā a’nan’ sa ri perfil
+create-profile-creation-failed-message = Nu ga’ue girij perfil. Si guruhuaj nī riña carpeta naguit dan nī nu a’nïn gachrūn’ riñaj.

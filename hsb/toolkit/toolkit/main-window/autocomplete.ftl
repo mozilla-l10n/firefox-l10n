@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Dalše informacije
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Tutón zwisk wěsty njeje. Přizjewjenja, kotrež so tu zapodawaja, móhli wohrožene być.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Wěsće wutworjene hesło wužiwać
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } budźe tute hesło za tute websydło składować.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Z tutoho websydła
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Přizjewjenje wobdźěłać
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Hesła rjadować
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

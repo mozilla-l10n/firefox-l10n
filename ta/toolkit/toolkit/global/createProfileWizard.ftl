@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = இயல்பான அடைவை பயன்படுத்து
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = விவரக்குறிப்பு அடைவை தேர்வு செய்.
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] இந்த புதிய விவரக்குறிப்பை உருவாக்க முடி என்பதை கிளிக் செய்யவும்.
+       *[other] புதிய விவரக்குறிப்பை உருவாக்க முடி என்பதை க்ளிக் செய்யவும்.
+    }
+create-profile-name-empty = காலி விவரக்குறிப்பு பெயருக்கு அனுமதி இல்லை.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = எழுத்து "{ $character }" விவரக்குறிப்பு பெயரில் அனுமதிக்கப்படாது. வேறு பெயரை தேர்வு செய்யவும்.
+create-profile-name-exists = இந்த பெயரில் ஏற்கெனவே விவரக்குறிப்பு உள்ளது. வேறு பெயரை தேர்வு செய்யவும்.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = விவரக்குறிப்பை உருவாக்குவதில் தோல்வி
+create-profile-creation-failed-message = விவரக்குறிப்பை நீக்காதே.தேர்வு செய்யப்பட்ட கோப்பில் எழுத முடியாது.

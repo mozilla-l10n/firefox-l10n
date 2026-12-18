@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = استعمل المجلد المبدئي
     .accesskey = س
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = اختر مجلّد الملفّ الشّخصي
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] انقر ”تم“ لإنشاء هذا الملفّ الشّخصي الجديد.
+       *[other] انقر أنهِ لإنشاء هذا الملفّ الشّخصي الجديد.
+    }
+create-profile-name-empty = لا يسمح باسم ملفّ شخصي فارغ.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = لا يسمح بالرّمز ”{ $character }“ في أسماء الملفّات الشّخصيّة. رجاءً اختر اسما مختلفا.
+create-profile-name-exists = يوجد ملفّ شخصي بنفس الاسم. رجاءً اختر اسما آخر.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = فشل إنشاء الملفّ الشّخصي
+create-profile-creation-failed-message = تعذّر إنشاء الملفّ الشّخصي. ربّما المجلّد المختار غير قابل للكتابة.

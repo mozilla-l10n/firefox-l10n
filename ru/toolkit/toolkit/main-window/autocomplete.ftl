@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Подробнее
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Это соединение не защищено. Учётные данные, вводимые здесь, могут быть скомпрометированы.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Использовать сложный сгенерированный пароль
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } сохранит этот пароль для этого веб-сайта.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = С этого веб-сайта
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Изменить логин
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Управление паролями
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

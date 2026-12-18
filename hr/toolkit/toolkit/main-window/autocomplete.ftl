@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Saznaj više
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Veza nije sigurna. Informacije za prijavu koje unesete ovdje mogle bi biti kompromitirane.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Koristi sigurno generiranu lozinku
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } će spremiti lozinku za ovu stranicu.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Od ove stranice
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Uredi prijavu
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Upravljanje lozinkama
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
@@ -36,3 +49,12 @@ autocomplete-delete-address = Izbriši ovu adresu
 autocomplete-edit-payment-method = Uredi ovaj način plaćanja
 # Tooltip for the trash button on a payment method row.
 autocomplete-delete-payment-method = Izbriši ovaj način plaćanja
+
+## Confirmation shown before a record is removed from the autocomplete dropdown.
+## Gated by the browser.autocomplete.removeRecords.enabled pref.
+
+
+## Device sign-in prompt shown before a password is removed from the autocomplete
+## dropdown. The -win and -macosx variants are selected at runtime; other platforms
+## do not support device sign-in and fall back to the Primary Password dialog.
+

@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Usar o cartafol predeterminado
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Escoller cartafol de perfís
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Prema Feito para crear este novo perfil.
+       *[other] Prema Finalizar para crear este novo perfil.
+    }
+create-profile-name-empty = Non se admiten nomes de perfil en branco.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = O carácter "{ $character }" non se admite nos nomes de perfís. Escolla outro nome.
+create-profile-name-exists = Xa existe un perfil con este nome. Escolla un diferente.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Erro na creación do perfil
+create-profile-creation-failed-message = Non foi posíbel crear o perfil. Probabelmente o cartafol seleccionado está protexido contra escrita.

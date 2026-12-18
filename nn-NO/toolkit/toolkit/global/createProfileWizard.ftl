@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Bruk standardmappe
     .accesskey = B
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Vel profilmappe
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Trykk «Fullfør» for å opprette denne nye profilen.
+       *[other] Trykk «Fullfør» for å opprette denne profilen.
+    }
+create-profile-name-empty = Eit tomt profilnamn er ikkje tillate.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Teiknet «{ $character }» er ikkje tillate i namn på profilar. Vel eit anna namn.
+create-profile-name-exists = Ein profil med dette namnet finst allereie. Vel eit anna namn.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profiloppretting feila
+create-profile-creation-failed-message = Klarte ikkje å opprette profilen. Den valde mappa kan sannsynlegvis ikkje skrivast til.

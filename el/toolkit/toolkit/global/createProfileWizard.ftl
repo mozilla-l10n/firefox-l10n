@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Χρήση προεπιλεγμένου φακέλου
     .accesskey = ρ
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Επιλογή φακέλου προφίλ
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Κάντε κλικ στο «Τέλος» για να δημιουργήσετε το νέο προφίλ.
+       *[other] Κάντε κλικ στο «Τέλος» για να δημιουργήσετε το νέο προφίλ.
+    }
+create-profile-name-empty = Δεν επιτρέπεται ένα κενό όνομα προφίλ.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Ο χαρακτήρας «{ $character }» δεν επιτρέπεται σε ονόματα προφίλ. Επιλέξτε ένα άλλο όνομα.
+create-profile-name-exists = Υπάρχει ήδη προφίλ με αυτό το όνομα. Επιλέξτε ένα άλλο όνομα.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Αποτυχία δημιουργίας προφίλ
+create-profile-creation-failed-message = Δεν ήταν δυνατή η δημιουργία του προφίλ. Μάλλον δεν επιτρέπεται η εγγραφή στον επιλεγμένο φάκελο.

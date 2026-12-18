@@ -28,3 +28,47 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Arverañ an aelad bet diuzet hep goulenn diganin
     .accesskey = A
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Aelad: ‘{ $name }’ — Treug: ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Diuz an aelad
+profile-selection-no-profile-selected-message = Diuz un aelad evit kregiñ { -brand-short-name }, pe krouiñ un aelad nevez.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Adenvel an aelad
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Adenvel an aelad “{ $name }” da:
+profile-selection-invalid-name-title = Anv aelad didalvoudek
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = N'eo ket aotreet an anv aelad "{ $name }".
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Dilemel an aelad
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Dilemel un aelad a denno kuit an aelad diwar roll an aeladoù hegerz ha n'hallot ket dizober.
+    Dibabet e vez ivez dilemel restroù roadennoù an aelad, enno hoc'h arventennoù, testenioù pe roadennoù arveriaded kar all. Dilamet e vo an teuliad "{ $path }" gant an dibarzh-mañ ha n'hallot ket dizober.
+    Ha fellout a rafe deoc'h dilemel restroù roadennoù an aelad?
+profile-selection-delete-files-button = Dilemel ar restroù
+profile-selection-dont-delete-files-button = Na zilemel ar restroù
+profile-selection-deletion-failed-title = C'hwitet war an dilamadenn
+profile-selection-deletion-failed-message = N'haller ket dilemel an aelad dre ma c'hall bezañ war arver.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = N'eo ket enrollet ar c'hemmoù
+profile-selection-flush-failed-message = Degouezhet ez eus bet ur fazi dic'hortoz o deus miret ar c'hemmoù da vezañ enrollet.
+profile-selection-flush-failed-restart-button = Adloc'hañ { -brand-short-name }
+profile-selection-flush-failed-exit-button = Kuitaat

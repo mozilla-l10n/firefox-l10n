@@ -35,3 +35,9 @@ primary-password-prompt-message = Vui lòng nhập mật khẩu chính của b�
 password-manager-no-username-placeholder = Không có tên người dùng
 password-manager-confirm-password-change = Xác nhận thay đổi mật khẩu
 password-manager-select-username = Chọn tài khoản để cập nhật:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })

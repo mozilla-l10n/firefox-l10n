@@ -28,3 +28,40 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Imprea su profilu seberadu sena preguntare a s’aviu
     .accesskey = p
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profilu: ‘{ $name }’ — Percursu: ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Seletziona unu profilu
+profile-selection-no-profile-selected-message = Seletziona unu profilu pro aviare { -brand-short-name }, o crea·nde unu nou.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Muda su nòmine de su profilu
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Muda su nòmine de su profilu “{ $name }” comente:
+profile-selection-invalid-name-title = Su nòmine de su profilu no est vàlidu
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Su nòmine de su profilu “{ $name }” no est permìtidu.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Cantzella su profilu
+profile-selection-delete-files-button = Cantzella is archìvios
+profile-selection-dont-delete-files-button = Non cantzelles is archìvios
+profile-selection-deletion-failed-title = Faddina in sa cantzelladura
+profile-selection-deletion-failed-message = Su profilu non podet èssere cantzelladu ca forsis est in usu.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = Modìficas non sarvadas
+profile-selection-flush-failed-restart-button = Torra a aviare { -brand-short-name }
+profile-selection-flush-failed-exit-button = Essi

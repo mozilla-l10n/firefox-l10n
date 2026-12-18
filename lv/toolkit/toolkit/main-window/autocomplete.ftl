@@ -25,6 +25,19 @@ autocomplete-import-learn-more = Uzzināt vairāk
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Šis savienojums nav drošs. Šeit ievadītie pieteikšanās dati var tikt pārtverti.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Izmantot droši veidotu paroli
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } saglabās šo paroli šai vietnei.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = No šīs vietnes
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Rediģēt pieteikšanās informāciju
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Pārvaldīt paroles
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

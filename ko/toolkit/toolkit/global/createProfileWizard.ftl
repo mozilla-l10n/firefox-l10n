@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = 기본 폴더 사용
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = 프로필 폴더 선택
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] 새 프로필을 만드려면 완료를 누르세요.
+       *[other] 새 프로필 만들기를 끝내려면 완료를 선택하세요.
+    }
+create-profile-name-empty = 빈 프로필 이름은 허용되지 않습니다.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" 문자는 프로필 이름으로 사용할 수 없습니다. 다른 이름을 선택하세요.
+create-profile-name-exists = 프로필 이름이 이미 있습니다. 다른 이름을 선택하세요.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = 프로필 만들기 실패
+create-profile-creation-failed-message = 프로필을 만들 수 없습니다. 선택한 폴더가 쓰기 가능한지 확인하세요.

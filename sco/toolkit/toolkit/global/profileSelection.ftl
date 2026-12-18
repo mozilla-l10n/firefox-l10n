@@ -28,3 +28,47 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Yaise the selectit profile withoot speirin at stertup
     .accesskey = s
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Profile: ‘{ $name }’ — Path: ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Wale Profile
+profile-selection-no-profile-selected-message = Gonnae wale a profile tae stert { -brand-short-name }, or mak a new profile.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Renemme Profile
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Renemme the profile “{ $name }” tae:
+profile-selection-invalid-name-title = Profile nemme isnae suithfest
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = The profile nemme “{ $name }” isnae allooed.
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Dicht Profile
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Dichtin a profile will remuive thon profile fae the list o available profiles and cannae be unduin.
+    Ye micht wale forby tae dicht the profile data files, includin yer settins, certificates and ither yaiser-relatit data. This option will dicht the folder “{ $path }” and cannae be unduin.
+    Are ye wantin tae dicht the profile data files?
+profile-selection-delete-files-button = Dicht Files
+profile-selection-dont-delete-files-button = Dinnae Dicht Files
+profile-selection-deletion-failed-title = Dichtin Didnae Wirk
+profile-selection-deletion-failed-message = Profile couldnae be dichtit as it micht be in yaise.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = Chynges no saved
+profile-selection-flush-failed-message = An unexpectit mishanter has stapped yer chynges fae bein saved.
+profile-selection-flush-failed-restart-button = Restert { -brand-short-name }
+profile-selection-flush-failed-exit-button = Ootgang

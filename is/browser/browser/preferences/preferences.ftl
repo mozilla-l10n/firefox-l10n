@@ -91,15 +91,7 @@ should-restart-ok = Endurræsa { -brand-short-name } núna
 cancel-no-restart-button = Hætta við
 restart-later = Endurræsa seinna
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -149,6 +141,10 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> stýrir h
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> stýrir stillingum þínum fyrir DNS í gegnum HTTPS.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> stýrir þessari stillingu.
 
 ## Preferences UI Search Results
 
@@ -712,10 +708,16 @@ browsing-cfr-features =
     .accesskey = S
 browsing-group =
     .label = Leit
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Auðveldað aðgengi
 preferences-default-zoom-select =
     .aria-label = Sjálfgefinn aðdráttur
+
+## General Section - Proxy
+
 
 ## Home Section
 
@@ -779,6 +781,9 @@ home-homepage-custom-homepage-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Forritsauki ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Sérsniðin upphafssíða
 home-custom-homepage-subpage =
     .heading = Sérsniðin upphafssíða
@@ -794,6 +799,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Vefsvæði sem þú vistar eða heimsækir
 home-prefs-shortcuts-by-option-sponsored =
     .label = Kostaðar flýtileiðir
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Sögur sem mælt er með
 home-prefs-recommended-by-description-generic = Úrvalsefni sem safnað hefur verið af aðstandendum { -brand-product-name }
@@ -931,6 +939,9 @@ search-default-engine =
 search-section =
     .heading = Leita
 
+## Containers Section
+
+
 ## Account and sync
 
 sync-group-label =
@@ -1002,6 +1013,11 @@ sync-signedin-login-failure = Skráðu þig inn aftur til að tengjast aftur { $
 sync-signedin-login-failure2 =
     .description = Skráðu þig inn aftur til að tengjast aftur og hefja samstillingu gagna.
     .label = Þú hefur skráð út af { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 
 ##
 
@@ -1219,6 +1235,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Frekari upplýsingar
 forms-windows-sso-desc = Sýslaðu með reikninga í stillingum tækisins
 windows-passkey-settings-label = Sýsla með lykilorð í stillingum kerfisins
+
+## Privacy Panel Settings
+
 
 ## OS Authentication dialog
 
@@ -1455,6 +1474,9 @@ content-blocking-fingerprinters = Fingraför
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Þekkt og grunur um fingrafarasöfnun
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Allsherjar-vefkökuvörn inniheldur vefkökur á vefsvæðið sem þú ert á, þannig að rekjarar geta ekki notað þær til að fylgja þér á milli vefsvæða.
 content-blocking-etp-standard-tcp-rollout-learn-more = Frekari upplýsingar
@@ -1532,6 +1554,19 @@ pane-permissions-data-title2 = Heimildir og gögn
     .title = Heimildir og gögn
 notifications-filter =
     .placeholder = Leita á vefsvæðum
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -1691,6 +1726,13 @@ preferences-doh-radio-off =
     .description = Nota sjálfgefna DNS-leysarann þinn
     .label = Óvirkt
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+
+## Connection and software security section
+
+
 ## The following strings are used in the Download section of settings
 
 desktop-folder-name = Skjáborð
@@ -1753,3 +1795,6 @@ preferences-etp-customize-header =
 security-privacy-issue-warning-password-manager =
     .description = Lykilorðastjórar hjálpa þér að geyma sterk lykilorð fyrir reikningana þína.
     .label = Lykilorðsstjóri er óvirkur
+
+## Referrals Section
+

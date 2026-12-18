@@ -25,6 +25,19 @@ autocomplete-import-learn-more = ვრცლად
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = ამ საიტთან კავშირი დაუცველია. აქ შეყვანილი ანგარიშის მონაცემები შეიძლება მოიპარონ.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = საიმედოდ შედგენილი პაროლის გამოყენება
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } დაიმახსოვრებს ამ პაროლს მოცემული საიტისთვის.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = ამ საიტიდან
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = შესვლის მონაცემის ჩასწორება
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = პაროლების მართვა
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

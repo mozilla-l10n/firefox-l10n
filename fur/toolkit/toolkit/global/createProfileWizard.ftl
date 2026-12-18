@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Dopre cartele predeterminade
     .accesskey = D
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Sielç la cartele dal profîl
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Frache su Fat par creâ chest gnûf profîl.
+       *[other] Frache su Finìs par creâ chest gnûf profîl.
+    }
+create-profile-name-empty = Un profîl cence non nol è permetût.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Il caratar "{ $character }" nol è permetût intai nons di profîi. Sielç un non diferent.
+create-profile-name-exists = Un profîl cun chest non al esist za. Sielç par plasê un altri non.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Creazion dal profîl falide
+create-profile-creation-failed-message = Impussibil creâ il profîl. Al è probabil che no si podedi scrivi inte cartele sielzude.

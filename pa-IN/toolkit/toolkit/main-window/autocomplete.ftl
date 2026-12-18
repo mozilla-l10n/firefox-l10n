@@ -19,6 +19,19 @@ autocomplete-import-learn-more = ਹੋਰ ਜਾਣੋ
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = ਇਹ ਕਨੈਕਸ਼ਨ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੈ। ਇੱਥੇ ਦਿੱਤੇ ਲਾਗਇਨ ਚੋਰੀ ਹੋ ਸਕਦੇ ਹਨ।
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = ਸੁਰੱਖਿਅਤ ਰੂਪ ‘ਚ ਤਿਆਰ ਕੀਤਾ ਪਾਸਵਰਡ ਵਰਤੋਂ
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = ਇਸ ਵੈੱਬਸਾਈਟ ਲਈ { -brand-shorter-name } ਇਹ ਪਾਸਵਰਡ ਨੂੰ ਸੰਭਾਲੇਗਾ।
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = ਇਸ ਵੈੱਬਸਾਈਟ ਤੋਂ
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = ਲਾਗਇਨ ਨੂੰ ਸੋਧੋ
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = ਪਾਸਵਰਡਾਂ ਦਾ ਇੰਤਜ਼ਾਮ
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

@@ -101,15 +101,7 @@ should-restart-ok = Ponovno zaženi { -brand-short-name(sklon: "tozilnik") } zda
 cancel-no-restart-button = Prekliči
 restart-later = Ponovno zaženi pozneje
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -157,6 +149,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = To nastavi
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> nadzira, kako { -brand-short-name } vzpostavlja povezavo z internetom.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = To nastavitev nadzira <strong>{ $name }</strong>.
 
 ## Preferences UI Search Results
 
@@ -678,6 +674,9 @@ support-get-help =
 support-share-ideas =
     .label = Sporoči zamisli in povratne informacije
 
+## Firefox newsletter
+
+
 ## General Section - Performance
 
 performance-settings-learn-more = Več o tem
@@ -755,6 +754,9 @@ browsing-cfr-features =
     .accesskey = m
 browsing-group =
     .label = Brskanje
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = Dostopnost
 preferences-default-zoom-select =
@@ -869,6 +871,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Razširitev ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = Domača stran po meri
 home-custom-homepage-subpage =
     .heading = Domača stran po meri
@@ -884,6 +889,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = Strani, ki jih shranite ali obiščete
 home-prefs-shortcuts-by-option-sponsored =
     .label = Bližnjice oglaševalcev
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = Priporočene zgodbe
 home-prefs-recommended-by-description-generic = Izjemna vsebina, ki jo pripravlja družina { -brand-product-name }
@@ -1138,6 +1146,11 @@ sync-signedin-login-failure = Prijavite se za ponovno povezavo računa { $email 
 sync-signedin-login-failure2 =
     .description = Znova se prijavite za nadaljevanje sinhronizacije podatkov.
     .label = Odjavljeni ste iz { $email }
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1368,6 +1381,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = Več o tem
 forms-windows-sso-desc = Upravljanje računov v nastavitvah naprave
 windows-passkey-settings-label = Upravljanje ključev za dostop v sistemskih nastavitvah
+
+## Privacy Panel Settings
+
 
 ## OS Authentication dialog
 
@@ -1696,6 +1712,9 @@ content-blocking-fingerprinters = Sledilce prstnih odtisov
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Znane in morebitne sledilce prstnih odtisov
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Popolna zaščita pred piškotki zadrži piškotke na spletnem mestu, na katerem se nahajate, tako da jih sledilci ne morejo uporabiti za sledenje med različnimi spletnimi mesti.
 content-blocking-etp-standard-tcp-rollout-learn-more = Več o tem
@@ -1845,6 +1864,13 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Dovoli
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2084,6 +2110,10 @@ preferences-doh-custom-provider-label =
     .aria-label = Vnesite URL ponudnika po meri
 preferences-doh-header2 =
     .heading = DNS prek HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 

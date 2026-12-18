@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = שימוש בתיקיית בררת המחדל
     .accesskey = ה
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = בחירת תיקיית פרופיל
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] לחץ על "סיום" כדי ליצור פרופיל חדש זה.
+       *[other] לחץ על "סיום" כדי ליצור פרופיל חדש זה.
+    }
+create-profile-name-empty = שם  פרופיל ריק אינו מורשה
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = אין להשתמש בתו „{ $character }“ בשם לפרופיל. נא לבחור בשם אחר.
+create-profile-name-exists = פרופיל בשם זה כבר קיים. נא לבחור בשם אחר.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = יצירת פרופיל נכשלה
+create-profile-creation-failed-message = לא ניתן ליצור את הפרופיל. ככל הנראה לא ניתן לכתוב בתיקייה הנבחרת.

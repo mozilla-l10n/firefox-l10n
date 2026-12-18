@@ -25,6 +25,19 @@ autocomplete-import-learn-more = 详细了解
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = 此连接不安全。在此处输入的登录信息可被窃取。
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = 使用生成的安全密码
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } 将保存该网站的密码。
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = 匹配此网站
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = 编辑登录信息
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = 管理密码
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

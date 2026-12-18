@@ -35,3 +35,9 @@ primary-password-prompt-message = Лутфан, ниҳонвожаи асоси�
 password-manager-no-username-placeholder = Номи корбар нест
 password-manager-confirm-password-change = Тасдиқ кардани тағйири ниҳонвожа
 password-manager-select-username = Интихоб кунед, ки кадом воридшавӣ аз нав нигоҳ дошта мешавад:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })
