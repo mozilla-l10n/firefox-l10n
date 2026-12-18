@@ -12,6 +12,18 @@
 
 ##
 
+# Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
+# “text-orientation”, :root, and “The Principal Writing Mode”, because they are
+# technical terms.
+# Variables:
+#   $url (String) - URL of the specification section about the principal writing mode.
+layout-principal-writing-mode-propagation-warning = To nik'ut ri ch'akulal <html>, ri taq ruwäch e'okisan pe pa CSS ichinil “writing-mode”, “direction”, chuqa' “text-orientation” pa ri <html> ch'akulal, yechap el pa ri taq ruwäch eq'ijun pa ri <body> ruch'akulal, man chi rij ta ri ruwäch <html> ch'akulal. Tana'ojij nab'än runuk'ulem ri taq ichinil pa ri :root CSS pseudo-class. Richin ch'aqa' chik etamab'äl tab'etz'eta' “The Principal Writing Mode” pa { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Xchup ri ximöy k'exonïk pa jun ruk'wayöl k'exonïk ruma yalan chik k'ïy taq runuk'ulem ({ $adjustments }) rik'in jub'a' taq rukojol ({ $average } px nik'ajal, { $total } px chijun).
+layout-forced-layout-start = Ri wachib'enïk xtij ruq'ij chuwäch nitz'aqät rusamaj ri ruxaq. We ri ruxaq richin rub'anikil k'a man yesamäj ta, rik'in jub'a' nub'än chi yek'oje' taq samajib'äl pa ri rupam majun rub'anikil.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
