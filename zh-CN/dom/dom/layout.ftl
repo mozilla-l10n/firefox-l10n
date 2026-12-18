@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> 标签的 "coords" 属性未遵循 "left,top,right,bottom" 格式。
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> 标签的 "coords" 属性未遵循 "center-x,center-y,radius" 格式。
+layout-image-map-circle-negative-radius = <area shape="circle"> 标签的 "coords" 属性不能为负的半径
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> 标签的 "coords" 属性未遵循 "x1,y1,x2,y2 …" 格式。
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> 标签的 "coords" 属性缺少最后的 "y" 座标值 （正确格式为 "x1,y1,x2,y2 …"）。
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = 此网站似乎使用 scroll-linked 定位效果。这可能无法与异步平移一起使用；参见 { $url } 详细了解，也可加入我们一起讨论相关的工具和功能！
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
