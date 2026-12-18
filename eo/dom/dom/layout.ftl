@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = La atributo "coords" de la etikedo <area shape="rect"> ne estas en la formo "left,top,right,bottom".
+layout-image-map-circle-wrong-number-of-coords = La atributo "coords" de la etikedo <area shape="circle"> ne estas en la "center-x,center-y,radius" formo.
+layout-image-map-circle-negative-radius = La atributo "coords" de la etikedo <area shape="circle"> havas negativan radiuson.
+layout-image-map-poly-wrong-number-of-coords = La atributo "coords" de la etikedo <area shape="poly"> tag ne estas en la formo "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Al la atributo "coords" attribute de la etikedo <area shape="poly"> mankas la lasta "y" koordinato (la ĝusta formo estas "x1,y1,x2,y2 …").
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Tiu ĉi retejo ŝajne uzas efekton, kiu ligas pozicion kun rulumo. Tio ĉi povus ne bone funkcii kun nesinkrona rulumo; vidu { $url } por havi pli da detaloj kaj por partopreni la diskuton pri rilatitaj iloj kaj trajtoj!
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
