@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Öntanımlı dizinleri kullan
     .accesskey = d
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Şimdi dizini seçin
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Yeni kimliği oluşturmak için Tamam düğmesine basın.
+       *[other] Kimlik oluşturmayı bitirmek Bitir düğmesine basın.
+    }
+create-profile-name-empty = Boş bir kimlik ismi qullanamazsınız.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = “{ $character }” karakteri kimlik isimlerinde qullanılamaz. Lütfen farklı bir isim seçin.
+create-profile-name-exists = Aynı isimde başka bir kimlik mevcut. Lütfen başka bir isim seçin.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Kimlik oluşturma hatalı
+create-profile-creation-failed-message = Kimlik oluşturulamadı. Belkide dizine yazma yetkiniz yoktur.
