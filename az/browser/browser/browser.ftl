@@ -1326,11 +1326,15 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Əlfəcinlərimi göstər ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Hazırkı səhifəni yenilə ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Səhifəni yeniləməyi dayandır ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Davam edən endirmələrin gedişatını göstər ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Pəncərəni tam ekranda göstər ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Yeni pəncərə aç ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Yeni vərəq aç ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Yaxınlaşdırma səviyyəsini sıfırla ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Yaxınlaşdırma səviyyəsini sıfırla ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Yaxınlaşdır ({ $shortcut })
