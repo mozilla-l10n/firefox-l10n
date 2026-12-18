@@ -28,3 +28,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = শুরুর সময় জিজ্ঞেস না করে নির্বাচিত প্রোফাইল ব্যবহার করুন s
     .accesskey = s
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } রিস্টার্ট করুন
+profile-selection-flush-failed-exit-button = প্রস্থান করুন
