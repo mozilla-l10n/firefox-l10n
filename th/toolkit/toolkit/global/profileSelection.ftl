@@ -45,3 +45,5 @@ profile-has-selectable-profiles-message = หากต้องการลบ�
 
 profile-selection-flush-failed-title = ไม่ได้บันทึกการเปลี่ยนแปลง
 profile-selection-flush-failed-message = ข้อผิดพลาดที่ไม่คาดคิดได้ขัดขวางการบันทึกการเปลี่ยนแปลงของคุณ
+profile-selection-flush-failed-restart-button = เริ่มการทำงาน { -brand-short-name } ใหม่
+profile-selection-flush-failed-exit-button = ออก
