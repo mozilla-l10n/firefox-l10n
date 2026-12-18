@@ -68,7 +68,7 @@ ipprotection-summer-promo-offramp-generic-description = Pre väčšie súkromie 
 # Generic summer promo offramp message for users who cannot upgrade to Mozilla VPN due to locale and already have Firefox as their default browser
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade = Pre väčšie súkromie využite { $maxUsage } GB a až 20 ďalších lokalít, aby vás bolo pri prehliadaní webu ťažšie vysledovať
+ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade = Pre väčšie súkromie využite { $maxUsage } GB a viac ako 20 lokalít, aby vás bolo pri prehliadaní webu ťažšie vysledovať
 # Mozilla VPN subscriber summer promo offramp message
 # Message shown to current subscribers of Mozilla VPN
 # Refers to subscribers now receiving unlimited bandwidth and more locations in the Firefox built-in VPN

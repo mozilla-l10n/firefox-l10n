@@ -45,7 +45,7 @@ about-webauthn-results-general-error = Chyba!
 #  $retriesLeft (Number): number of tries left
 about-webauthn-results-pin-invalid-error =
     { $retriesLeft ->
-        [0] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.
+        [0] Chyba: Nesprávny kód PIN. Skúste to znova.
         [one] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokus.
         [few] Chyba: Nesprávny kód PIN. Skúste to znova. Zostávajú vám { $retriesLeft } pokusy.
        *[other] Chyba: Nesprávny kód PIN. Skúste to znova. Zostáva vám { $retriesLeft } pokusov.

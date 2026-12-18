@@ -1663,8 +1663,8 @@ newtab-sports-widget-view-matches =
 newtab-sports-widget-follow-teams-title =
     { $number ->
         [one] Sledujte { $number } tím
-        [few] Sledujte { $number } tímy
-       *[other] Sledujte { $number } tímov
+        [few] Sledujte až { $number } tímy
+       *[other] Sledujte až { $number } tímov
     }
 newtab-sports-widget-choose-wallpaper =
     .label = Vyberte si tapetu

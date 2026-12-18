@@ -369,8 +369,8 @@ sidebar-syncedtabs-context-duplicate-tab-group =
 sidebar-syncedtabs-context-copy-tab-group-links =
     .label =
         { $linkCount ->
-            [1] Kopírovať odkaz do skupiny
-            [one] Kopírovať odkaz do skupiny
+            [1] Kopírovať odkaz v skupine
+            [one] Kopírovať odkaz v skupine
             [few] Kopírovať { $linkCount } odkazy v skupine
            *[other] Kopírovať { $linkCount } odkazov v skupine
         }

@@ -22,7 +22,7 @@ memory-toolbar-diff-snapshots-button =
     .title = Porovnať záznamy
 memory-toolbar-import-snapshot-button =
     .title = Importovať…
-memory-toolbar-record-call-stacks = Zaznamenávať alokácie na zásobníku
+memory-toolbar-record-call-stacks = Zaznamenávať zásobníky volaní
 memory-toolbar-record-call-stacks-tooltip =
     .title = Prepne nahrávanie alokácií na zásobníku. Následné haldy snímok budú môcť označovať a zoskupovať vytvorené objekty, keď je nahrávanie alokácií na zásobníku aktívne podľa ich alokácií na zásobníku. Nahrávanie alokácií na zásobníku má výkonnostnú réžiu.
 # Label of the selector used to switch between the Tree Map, Aggregate and
@@ -34,13 +34,13 @@ memory-toolbar-view-tree-map = Mapa stromu
     .title = Vizualizácia využitia pamäte: väčšie bloky zodpovedajú za väčšie využitie pamäte
 # The Aggregate view groups objects together, for example by their type or by
 # the call stack that allocated them.
-memory-toolbar-view-census = Agregovať
+memory-toolbar-view-census = Agregované
     .title = Zobrazí súhrn obsahu haldy snímok podľa agregácie objektov do skupín
 # The Dominators view shows the dominator tree of the snapshot: an object
 # dominates another one if every path from the garbage collector roots to the
 # latter goes through the former.
 memory-toolbar-view-dominators = Dominátory
-    .title = Zobrazí strom dominátorov a povrchovo najväčšie štruktúry v halde snímok
+    .title = Zobrazí strom dominátorov a najväčšie štruktúry v halde snímok
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
 memory-toolbar-group-by = Zoskupiť podľa:
@@ -58,7 +58,7 @@ memory-toolbar-label-by = Označenie podľa:
 memory-toolbar-label-by-tooltip =
     .title = Zmení spôsob, akým sú objekty označené
 memory-label-display-type =
-    .title = Označí objekty podľa rozšírenej kategórie, do ktorej spadajú
+    .title = Označí objekty podľa všeobecnej kategórie, do ktorej spadajú
 memory-label-display-call-stack =
     .title = Označí objekty podľa zásobníka JavaScriptu nahraného, keď bol objekt pridelený
 memory-tree-map-display-type =
@@ -96,7 +96,7 @@ memory-snapshot-state-importing = Importuje sa záznam…
 memory-snapshot-state-reading = Čítanie záznamu…
 memory-snapshot-state-reading-full = Čítanie záznamu…
 memory-snapshot-state-saving-census = Ukladanie súpisu…
-memory-snapshot-state-saving-census-full = Ukladanie súpisu…
+memory-snapshot-state-saving-census-full = Generovanie súhrnnej správy…
 memory-snapshot-state-saving-tree-map = Ukladá sa mapa stromu…
 memory-snapshot-state-saving-tree-map-full = Ukladá sa mapa stromu…
 memory-snapshot-state-error = Chyba
@@ -154,7 +154,7 @@ memory-heap-field-total-bytes = Celkový počet bajtov
     .title = Počet bajtov spotrebovaných v tejto skupine, vrátane podskupín
 memory-heap-field-total-count = Celkový počet
     .title = Počet dosiahnuteľných objektov v tejto skupine, vrátane podskupín
-memory-heap-field-name = Názov
+memory-heap-field-name = Skupina
     .title = Názov tejto skupiny
 # The retained size of an object includes the objects it keeps alive.
 memory-heap-field-retained-size = Retained Size (v bajtoch)
@@ -162,7 +162,7 @@ memory-heap-field-retained-size = Retained Size (v bajtoch)
 # The shallow size of an object only includes the object itself.
 memory-heap-field-shallow-size = Shallow size (v bajtoch)
     .title = Veľkosť samotných objektov
-memory-dominator-tree-field-label = Označenie
+memory-dominator-tree-field-label = Dominátor
     .title = Označenie pre objekty v halde
 memory-individuals-field-node = Uzol
     .title = Jednotlivý uzol v zázname

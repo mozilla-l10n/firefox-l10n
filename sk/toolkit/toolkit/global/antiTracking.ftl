@@ -9,9 +9,9 @@
 #   $gracePeriodSeconds (number): Grace period window in seconds until the site purged (clearing cookies, storages and caches).
 btp-warning-tracker-classified =
     { $gracePeriodSeconds ->
-        [one] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do { $gracePeriodSeconds } sekundy, jeho stav bude vymazaný.
-        [few] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
-       *[other] Server “{ $siteHost }” bol klasifikovaný ako sledovač odchodov. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
+        [one] Server “{ $siteHost }” bol klasifikovaný ako bounce tracker. Ak neobdrží interakciu od používateľa do { $gracePeriodSeconds } sekundy, jeho stav bude vymazaný.
+        [few] Server “{ $siteHost }” bol klasifikovaný ako bounce tracker. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
+       *[other] Server “{ $siteHost }” bol klasifikovaný ako bounce tracker. Ak neobdrží interakciu od používateľa do nasledujúcich { $gracePeriodSeconds } sekúnd, jeho stav bude vymazaný.
     }
 # Message which is shown when visiting a site which Bounce Tracking Protection
 # has purged state of recently. Purging means clearing a sites data such as

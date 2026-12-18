@@ -121,7 +121,7 @@ neterror-short-desc-invalid-header-value = { $url } poslal späť hlavičku s pr
 
 neterror-short-desc-dns-not-found = Server { $hostname } nebol nájdený. Skontrolujte jeho názov a skúste znova.
 neterror-short-desc-net-timeout = Server { $hostname } má príliš dlhú odozvu.
-neterror-short-desc-malware-blocked = Stránka { $hostname } bola označená ako podvodná a na základe nastavení zabezpečenia bola zablokovaná.
+neterror-short-desc-malware-blocked = Stránka { $hostname } bola nahlásená ako útočná stránka a na základe nastavení zabezpečenia bola zablokovaná.
 neterror-short-desc-harmful-blocked = Stránka { $hostname } bola označená ako potenciálne škodlivá a na základe nastavení zabezpečenia bola zablokovaná.
 neterror-short-desc-unwanted-blocked = Stránka { $hostname } bola označená ako ponúkajúca nevyžiadaný softvér a na základe nastavení zabezpečenia bola zablokovaná.
 neterror-short-desc-deceptive-blocked = Stránka { $hostname } bola označená ako podvodná a na základe nastavení zabezpečenia bola zablokovaná.
