@@ -29,6 +29,10 @@ autocomplete-insecure-login-warning = Deze verbinding is niet beveiligd. Hier in
 
 # Fills a newly generated password into the password field.
 autocomplete-use-generated-password = Een veilig aangemaakt wachtwoord gebruiken
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } zal dit wachtwoord voor deze website bewaren.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Van deze website
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Wachtwoorden beheren
 
