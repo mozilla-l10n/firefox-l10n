@@ -38,6 +38,15 @@ layout-compositor-animation-warning-has-rendering-observer = عنصر انجام
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = اعلانیہ چھوڑ دیا گیا۔
+css-declaration-skipped = اچٹ کر اگلے اعلانیے پر ہے۔
+css-declaration-expected = اعلانیہ متوقع تھا لیکن '{ $snippet }' ملا۔
+css-unknown-property = نامعلوم خاصیت '{ $snippet }'۔
+css-value-parsing-error = خاصیت '{ $snippet }' کے لیے قدر کی نحوی جانچ کاری کرنے میں نقص۔
+css-unknown-at-rule = غیر پہچان ایٹ-رول یا ایٹ-رول '{ $snippet }' کی نحوی جانچ کاری میں نقص۔
+css-namespace-unexpected-token = @namespace میں غیرمتوقع ٹوکن: '{ $snippet }'۔
+css-keyframes-bad-name = @keyframes کے قائدہ کا متوقع شناخت کنندہ نام۔
+css-unknown-font-face-descriptor = @font-face کے قائدہ میں نامعلوم ویورنک '{ $snippet }'۔
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -46,10 +55,30 @@ layout-compositor-animation-warning-has-rendering-observer = عنصر انجام
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = ناقص انتخاب کنندہ کی وجہ سے قاعدہ سیٹ نظرانداز شدہ ہے۔
+css-selector-expected = انتخاب کنندہ متوقع ہے۔
+css-selector-dangling-combinator = بے ربط امتزاج کار۔
+css-class-selector-not-identifier = صنف انتخاب کنندہ کے لیے شناخت کنندہ متوقع تھا لیکن '{ $snippet }' ملا۔
+css-type-selector-not-type = عنصر نام یا '*' متوقع تھا لیکن '{ $snippet }' ملا۔
+css-unknown-namespace-prefix = نامعلوم نیم سپیس سابقہ '{ $snippet }'۔
+css-attribute-name-expected = نام وصف کے لیے شناخت کنندہ متوقع تھا لیکن '{ $snippet }' ملا۔
+css-attribute-name-or-namespace-expected = نام وصف یا نیم سپیس متوقع تھی لیکن '{ $snippet }' ملا۔
+css-attribute-selector-no-bar = '|' متوقع تھا لیکن '{ $snippet }' ملا۔
+css-attribute-selector-unexpected-token = صفت سلیکٹر میں غیرمتوقع ٹوکن: '{ $snippet }'۔
+css-attribute-selector-bad-value = وصف انتخاب کنندہ میں قدر کے لیے سلک یا شناخت کنندہ متوقع تھا لیکن '{ $snippet }' ملا۔
+css-pseudo-selector-bad-name = بے قاعدہ صنف یا بے قاعدہ عنصر کے لیے شناخت کنندہ متوقع تھا لیکن '{ $snippet }' ملا۔
+css-pseudo-selector-end-or-user-action = سلیکٹر یا چھدم عنصر کے بعد ایک صارف کی کارروائی چھدم کلاس کے اختتام امید ہے لیکن نہیں ملا ‘{ $snippet }’.
+css-pseudo-selector-unknown = نامعلوم بے قاعدہ صنف یا بے قاعدہ عنصر '{ $snippet }'۔
+css-pseudo-class-argument-not-identifier = بے قاعدہ صنف پیرامیٹر کے لیے شناخت کنندہ متوقع تھا لیکن '{ $snippet }' ملا۔
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = میڈیا کے فیچر کے نام متوقع مگر '{ $snippet }' ملا۔
+css-media-query-min-max-without-value = min- یا max- ساتھ میڈیا کی فیچر ایک قدر کا ہونا ضروری ہے.
+css-media-query-invalid-feature-value = میڈیا فیچر کے لیے ناجائز قدر ملا ہے۔
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = سرحد رداس 'ڈیش دار' سٹائل کے لیے بہت بڑی ہے (حد 100000 px ہے). کے طور پر ٹھوس رینڈرینگ.
+css-border-radius-too-large-dotted = سرحد رداس 'بندیدار' سٹائل کے لیے بہت بڑی ہے (حد 100000 پکسلز ہے). کے طور پر ٹھوس رینڈرینگ.
