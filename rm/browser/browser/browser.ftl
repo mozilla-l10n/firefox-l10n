@@ -1125,6 +1125,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Rechargiar la pagina actuala ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Interrumper il chargiar da questa pagina ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Mussar il progress da las telechargiadas actualas ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Mussar la fanestra en il modus da maletg entir ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Avrir ina nova fanestra ({ $shortcut })
@@ -1133,10 +1135,13 @@ dynamic-shortcut-tooltip-new-tab = Avrir in nov tab ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Avrir in nov tab ({ $shortcut })
     Smatgar e tegnair per avrir in nov tab da container
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Grondezza normala ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
 dynamic-shortcut-tooltip-zoom-reset = Grondezza normala ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Engrondir ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Empitschnir ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Activar/deactivar il modus da lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
