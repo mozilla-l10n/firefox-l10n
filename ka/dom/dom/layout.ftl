@@ -68,6 +68,8 @@ css-unknown-property = უცნობი პარამეტრი '{ $snippe
 css-value-parsing-error = შეცდომა მნიშვნელობის დამუშავებისას – ‘{ $snippet }‘.
 css-important-declaration-error = ამ ვითარებაში თვისებას ვერ მიეთითება !important.
 css-unknown-at-rule = უცნობი „at“ წესი ან შეცდომა „at“ წესში ‘{ $snippet }’.
+css-namespace-unexpected-token = მოულოდნელი საშვი @namespace-ში: '{ $snippet }'.
+css-keyframes-bad-name = @keyframes წესში, მოსალოდნელი იყოს ამოსაცნობი, სახელისთვის.
 css-import-rule-disallowed = @import წესები ჯერ არაა მართებული სტილის აწყობილ ცხრილებში.
 css-unknown-font-face-descriptor = უცნობი აღმწერი '{ $snippet }' @font-face წესში.
 
@@ -90,6 +92,15 @@ css-property-inherits-invalid = @property-inherits აღმწერი „{ $s
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = წესების ნაკრები იგნორირებულია მცდარი სელექტორის გამო.
+css-selector-expected = მოსალოდნელი იყო სელექტორი.
+css-selector-dangling-combinator = არამდგრადი კომბინატორი.
+css-class-selector-not-identifier = მოსალოდნელი იყო კლასის შემრჩევის ამოსაცნობი, მაგრამ აღმოჩნდა ‘{ $snippet }’.
+css-type-selector-not-type = მოსალოდნელი იყო ელემენტის სახელი ან '*' მაგრამ აღმოჩნდა '{ $snippet }'.
+css-unknown-namespace-prefix = სახელთა არის უცნობი პრეფიქსი '{ $snippet }'.
+css-attribute-name-expected = მოსალოდნელი იყო თვისების სახელის ამოსაცნობი, მაგრამ აღმოჩნდა '{ $snippet }'.
+css-attribute-name-or-namespace-expected = მოსალოდნელი იყო თვისების სახელი ან სახელთა არე, მაგრამ აღმოჩნდა '{ $snippet }'.
+css-attribute-selector-no-bar = მოსალოდნელი იყო '|' მაგრამ აღმოჩნდა '{ $snippet }'.
 css-attribute-selector-unexpected-token = მოულოდნელი საშვი თვისების შემრჩევში: „{ $snippet }“.
 css-attribute-selector-bad-value = მოსალოდნელი იყო მნიშვნელობის ამოსაცნობი ან სტრიქონი, თვისების შემრჩევში, მაგრამ აღმოჩნდა ‘{ $snippet }’.
 css-pseudo-selector-bad-name = მოსალოდნელი იყო ფსევდოკლასის ან ფსევდოელემენტის ამოსაცნობი, მაგრამ აღმოჩნდა ‘{ $snippet }’.
@@ -102,6 +113,7 @@ css-never-matching-host-selector = :host შემრჩევი „{ $snippet 
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = მოულოდნელი ოპერატორი მედია ფაილების ჩამონათვალში.
+css-media-query-unexpected-token = მოულოდნელი საშვი ‘{ $snippet }’ მედიაფაილების ჩამონათვალში.
 css-media-query-expected-feature-name = მოსალოდნელი მედიის კომპონენტის სახელის ნაცვლად აღმოჩნდა – ‘{ $snippet }’.
 css-media-query-min-max-without-value = მედია კომპონენტებს min- ან max- პრეფიქსებით მნიშვნელობა უნდა გააჩნდეთ.
 css-media-query-invalid-feature-value = მოიძებნა მცდარი მნიშვნელობა მედია კომპონენტისთვის.
