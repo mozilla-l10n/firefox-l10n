@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Standart qovluqdan istifadə et
     .accesskey = d
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Profil qovluğunu seçin
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Yeni profil yaradmaq üçün Oldu düyməsinə basın.
+       *[other] Profil yaratmağı sonlandırmaq üçün Bitir düyməsinə basın.
+    }
+create-profile-name-empty = Boş bir profil adından istifadə edə bilməzsiniz.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = "{ $character }" simvolu profil adlarında istifadə oluna bilməz. Lütfən fərqli bir ad seçin.
+create-profile-name-exists = Eyni adda başqa bir profil mövcuddur. Lütfən başqa bir ad seçin.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Profil yaradılmasında səhv baş verdi
+create-profile-creation-failed-message = Profil yaradıla bilmədi. Ola bilər ki, bu qovluğa yazma icazəniz yoxdur.
