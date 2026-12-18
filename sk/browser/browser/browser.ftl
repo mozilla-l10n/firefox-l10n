@@ -1400,6 +1400,9 @@ dynamic-shortcut-tooltip-fullscreen = Zobraziť okno na celú obrazovku ({ $shor
 dynamic-shortcut-tooltip-new-window = Otvorí nové okno ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Otvorí novú kartu ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    Otvoriť novú kartu ({ $shortcut })
+    Stlačte a podržte pre otvorenie novej karty v kontajneri
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Vynulovať úroveň priblíženia ({ $shortcut })
 # Tooltip of the zoom reset button in the app menu.
@@ -1411,6 +1414,7 @@ dynamic-shortcut-tooltip-reader-mode = Prepne zobrazenie Čítačka ({ $shortcut
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = Vyberte kontajner na otvorenie novej karty
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
