@@ -27,3 +27,18 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = استعمال کریں منتخب شد پروفائل بعیر پوچھے آغاز میں
     .accesskey = s
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = { -brand-short-name } دوبارہ شروع کریں
+profile-selection-flush-failed-exit-button = باہر نکلیں
