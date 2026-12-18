@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> 的「coords」屬性不是「left,top,right,bottom」格式。
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> 標籤中的「coords」屬性並不是「center-x,center-y,radius」的格式。
+layout-image-map-circle-negative-radius = <area shape="circle"> 標籤中的「coords」屬性不能有負的半徑。
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> 標籤中的「coords」屬性並不是「x1,y1,x2,y2,…」的格式。
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> 標籤中的「coords」屬性少了最後的 y 座標（正確格式是「x1,y1,x2,y2,…」）。
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = 此網站使用與滾動列連結的定位效果，可能無法與異步平移效果一同使用，請參考 { $url } 當中的詳細資訊，並與我們一起討論相關的工具與功能！
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -45,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = 由�
 layout-compositor-animation-warning-opacity-frame-inactive = 畫框並未標示為進行「opacity」動畫，無法在合成器上執行
 layout-compositor-animation-warning-has-rendering-observer = 因為元素有正在描繪中的 observer，動畫無法在合成器上執行（-moz-element 或 SVG 剪裁/遮罩）
 layout-compositor-animation-warning-has-current-color = 「background-color」動畫無法與「current-color」關鍵影格一起在合成器上運作。
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 可能的錨點及其上層元素的動畫無法在合成器上執行
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
