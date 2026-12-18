@@ -62,19 +62,62 @@ layout-compositor-animation-warning-has-current-color = 'بیک گراؤنڈ ک�
 
 css-declaration-dropped = اعلامیہ ختم کر ݙتا ڳیا۔
 css-declaration-skipped = اڳلے اعلامیہ تے چھوڑ ݙتا ڳیا۔
+css-declaration-expected = ہوکا متوقع لیکن '{ $snippet }' ملیا۔
 css-unknown-property = اݨ ڄاتی خصوصیت '{ $snippet }'۔
+css-value-parsing-error = '{ $snippet }' دی قدر کوں پارس کرݨ وِچ خرابی۔
+css-important-declaration-error = ایں خاصیت کوں ایں تناظر وچ اہمیت کائنی ݙتی ون٘ڄ سڳیندی۔
+css-unknown-at-rule = غیر تسلیم شدہ at-rule یا at-rule '{ $snippet }' کوں پارس کرݨ وِچ غلطی۔
+css-namespace-unexpected-token = @namespace دے اندر غیر متوقع ٹوکن: '{ $snippet }'۔
+css-keyframes-bad-name = @keyframes اصول دے ناں کیتے متوقع شناخت کنندہ۔
+css-import-rule-disallowed = @import دے ضابطے ہالی تائیں تعمیر شدہ سٹائل شیٹاں وِچ درست کائنی۔
+css-unknown-font-face-descriptor = @font-face اصول وِچ اݨ ڄاتا وضاحت کنندہ '{ $snippet }'۔
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property syntax ڈسکرپٹر غائب اے۔
+css-property-syntax-empty = @پراپرٹی سینٹیکس ڈسکرپٹر خالی ہِے۔
+css-property-syntax-expected-pipe = @پراپرٹی سینٹیکس ڈسکرپٹر ‘{ $snippet }’ وِچ اِیہو جیہیں اجزاء شامل ہِن جِنّھاں دے وِچالے پائپ کائنی۔
+css-property-syntax-invalid-name-start = @پراپرٹی سینٹیکس ڈسکرپٹر ‘{ $snippet }’ وِچ ہِک جُز دا ناں ہِے جہڑا ہِک غلط حرف کنوں شروع تِھین٘دا ہِے۔
+css-property-syntax-invalid-name = @پراپرٹی سینٹیکس ڈسکرپٹر ‘{ $snippet }’ وِچ ہِک جُز دے ناں وِچ ہِک غلط اکّھر ہِے۔
+css-property-syntax-unclosed-data-type-name = @پراپرٹی سینٹیکس ڈسکرپٹر ‘{ $snippet }’ وِچ ہِک غیر بند کِیتا ڳِیا ڈیٹا ٹائپ دا ناں ہِے۔
+css-property-syntax-unexpected-eof = @پراپرٹی سینٹیکس ڈسکرپٹر ‘{ $snippet }’ پورا کائنی۔
+css-property-syntax-unknown-data-type-name = @پراپرٹی سینٹیکس ڈسکرپٹر ‘{ $snippet }’ وِچ ہِک نا معلوم ڈیٹا ٹائپ دا ناں ہِے۔
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property inherits ڈسکرپٹر غائب اے۔
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property inherits ڈسکرپٹر ‘{ $snippet }’ مخصوص نحو نال میل نہیں کھاندا۔
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = خراب سلیکٹر دی وجہ توں رولسیٹ کوں نظر انداز کر ݙتا ڳیا۔
+css-selector-expected = سلیکٹر متوقع۔
+css-selector-dangling-combinator = بے ربط امتزاج کار۔
+css-class-selector-not-identifier = کلاس سلیکٹر کیتے متوقع شناخت کنندہ پر '{ $snippet }' ملیا۔
+css-type-selector-not-type = عنصر دا ناں یا '*' متوقع پر '{ $snippet }' ملیا۔
+css-unknown-namespace-prefix = اݨ ڄاتے ناں دی جاہ دا سابقہ '{ $snippet }'۔
+css-attribute-name-expected = انتساب دے ناں کیتے متوقع شناخت کنندہ پر '{ $snippet }' ملیا۔
+css-attribute-name-or-namespace-expected = انتساب دا ناں یا ناں دی جاہ تے متوقع پر '{ $snippet }' ملیا۔
+css-attribute-selector-no-bar = متوقع '|' لیکن '{ $snippet }' ملیا۔
+css-attribute-selector-unexpected-token = انتساب سلیکٹر وِچ غیر متوقع ٹوکن: '{ $snippet }'۔
+css-attribute-selector-bad-value = انتساب سلیکٹر وِچ قدر کیتے متوقع شناخت کنندہ یا سٹرنگ لیکن '{ $snippet }' ملیا۔
+css-pseudo-selector-bad-name = pseudo-class یا pseudo-element کیتے متوقع شناخت کنندہ لیکن '{ $snippet }' ملیا۔
+css-pseudo-selector-end-or-user-action = سلیکٹر دا متوقع اختتام یا سیوڈو عنصر دے بعد صارف ایکشن سیوڈو کلاس لیکن '{ $snippet }' ملیا۔
+css-pseudo-selector-unknown = اݨ ڄاتا سیوڈو کلاس یا سیوڈو عنصر '{ $snippet }'۔
+css-pseudo-class-argument-not-identifier = سیوڈو کلاس پیرامیٹر کیتے متوقع شناخت کنندہ لیکن '{ $snippet }' ملیا۔
+css-never-matching-host-selector = : '{ $snippet }' وِچ میزبان سلیکٹر خصوصیت کنوں خالی کائنی تے کݙاہیں مماثل کائنا تھیسے۔ ہتھی سڳدا ہے جو تساں استعمال کرݨ دا ارادہ رکھدے ہوو :host()؟
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = میڈیا لسٹ وِچ غیر متوقع آپریٹر۔
+css-media-query-unexpected-token = میڈیا لسٹ وِچ غیر متوقع ٹوکن '{ $snippet }'۔
+css-media-query-expected-feature-name = میڈیا فیچر دا ناں متوقع لیکن '{ $snippet }' ملیا۔
+css-media-query-min-max-without-value = کم از کم یا زیادہ توں زیادہ دے نال میڈیا دیاں خصوصیات دی قدر ہووݨی چاہیدی ہے۔
+css-media-query-invalid-feature-value = میڈیا فیچر کیتے غلط قدر ملی۔
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = بارڈر دا رداس 'ڈیشڈ' سٹائل کیتے ٻہوں وݙا ہے (حد 100000px ہے)۔ ٹھوس دے طور تے پیش کرݨ۔
+css-border-radius-too-large-dotted = بارڈر دا رداس 'ڈاٹڈ' سٹائل کیتے ٻہوں وݙا ہے (حد 100000px ہے)۔ ٹھوس دے طور تے پیش کرݨ۔
