@@ -18,6 +18,8 @@ autocomplete-insecure-login-warning = Այս կապակցումն անվտանգ
 
 ## Login autocomplete
 
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Այս կայքից
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Կառավարել գաղտնաբառերը
 
