@@ -487,3 +487,75 @@ ai-smart-form-fill-error-heading = Návrhy sa nepodarilo pridať
 ai-smart-form-fill-error-description = Niečo sa pokazilo. Ak to chcete skúsiť znova, označte pole formulára a zvoľte Vyplniť zo zdrojov.
 ai-smart-form-fill-try-again-button =
     .label = Skúsiť znova
+
+## AI Tasks
+
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Túto úlohu nebolo možné spustiť. Skontrolujte ju.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Názov úlohy
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Podrobne opíšte zmenu, ktorú chcete sledovať.
+    .label = Upozorniť ma, keď
+    .placeholder = Príklady: Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované). Recept na lasagne sa nachádza na domovskej stránke blogu.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Pridajte maximálne { $maxPages } stránku.
+            [few] Pridajte maximálne { $maxPages } stránky.
+           *[other] Pridajte maximálne { $maxPages } stránok.
+        }
+    .label = Stránky, ktoré chcete sledovať
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Frekvencia kontroly
+smartwindow-tasks-form-time-label = Čas kontroly
+smartwindow-tasks-form-day-label = Deň
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Denne
+smartwindow-tasks-form-schedule-weekly =
+    .label = Každý týždeň
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Nedeľa
+smartwindow-tasks-form-weekday-monday =
+    .label = Pondelok
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Utorok
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Streda
+smartwindow-tasks-form-weekday-thursday =
+    .label = Štvrtok
+smartwindow-tasks-form-weekday-friday =
+    .label = Piatok
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sobota
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Vytvoriť
+smartwindow-tasks-form-cancel-button = Zrušiť
+smartwindow-tasks-form-save-button = Uložiť zmeny
+smartwindow-tasks-delete-button =
+    .aria-label = Odstrániť úlohu
+smartwindow-tasks-edit-button = Upraviť
+smartwindow-tasks-pause-button = Pozastaviť
+smartwindow-tasks-resume-button = Pokračovať
+smartwindow-tasks-check-now-button =
+    .label = Skontrolovať teraz

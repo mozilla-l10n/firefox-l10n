@@ -57,6 +57,8 @@ accessibility-filter-text-label = Textové štítky
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Žiadne
 accessibility-simulation-protanopia = Protanopia (bez červenej)
 accessibility-simulation-deuteranopia = Deuteranopia (bez zelenej)
 accessibility-simulation-tritanopia = Tritanopia (bez modrej)

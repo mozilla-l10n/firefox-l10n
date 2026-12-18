@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animácie pote
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Chyba pri spracovaní CSS.
 css-declaration-dropped = Deklarácia vynechaná.
 css-declaration-skipped = Preskočené na ďalšiu deklaráciu.
 css-declaration-expected = Očakávaná deklarácia, ale bolo nájdené '{ $snippet }'.

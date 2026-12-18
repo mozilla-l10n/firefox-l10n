@@ -19,6 +19,7 @@ about-logging-copy-as-url = Kopírovať aktuálne nastavenia ako URL adresu
 about-logging-url-copied = Nastavenia protokolovania boli skopírované do schránky ako URL adresa predvoľby
 about-logging-buttons-disabled = Protokolovanie je nakonfigurované prostredníctvom premenných prostredia, dynamická konfigurácia nie je k dispozícii.
 about-logging-some-elements-disabled = Protokolovanie je nakonfigurované prostredníctvom adresy URL, niektoré možnosti konfigurácie nie sú k dispozícii.
+about-logging-log-modules-required = Vyberte predvoľbu protokolovania alebo zadajte moduly protokolovania a spustite protokolovanie.
 about-logging-info = Informácie:
 about-logging-log-modules-selection = Výber modulu pre protokolovanie
 about-logging-new-log-modules = Moduly pre nový záznam protokolovania:

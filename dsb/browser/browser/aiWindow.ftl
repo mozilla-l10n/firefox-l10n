@@ -862,6 +862,10 @@ smartwindow-tasks-history-error-timeout = Bok jo trjebał pśedłujko, aby wótg
 smartwindow-tasks-history-error-budget = { -smart-window-brand-name } jo dojśpiło swój tyźeński limit za kontrole. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } jo něnto dojśpiło swój napšašowański limit. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
 smartwindow-tasks-history-error-too-large = Jo dało pśewjele wopśimjeśa boka za pśirownanje w jadnej kontroli. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } jo wuśěžone. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } nachylu z pśewjele napšašowanjami wobchada. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } jo nachylu napšašowanjam zwisk zawoborało. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } jo blokěrowało toś to napšašowanje z pśicynow wěstoty. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
 smartwindow-tasks-history-error-canceled = Sćo zastajił toś tu kontrolu, nježli až jo se skóńcyła, togodla njejo se nic pśirownało.
 
 ## Smartbar command palette
