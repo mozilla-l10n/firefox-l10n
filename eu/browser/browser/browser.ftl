@@ -1382,13 +1382,22 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Berritu uneko orria ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Utzi orria kargatzeari ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Bistaratu abiarazitako deskargen aurrerapena ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Bistaratu leihoa pantaila osoan ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Ireki leiho berria ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Ireki fitxa berria ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Ireki fitxa berria ({ $shortcut })
     Sakatu eta mantendu edukiontzi-fitxa berri bat irekitzeko
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Berrezarri zoomaren maila ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Berrezarri zoomaren maila ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Gerturatu zooma ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Urrundu zooma ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
