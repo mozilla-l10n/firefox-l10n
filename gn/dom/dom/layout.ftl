@@ -46,6 +46,13 @@ layout-compositor-animation-warning-content-too-large-area = Pe mbovy’aha ndai
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Pe mbovy’aha ndaikatúi oku’e compositor ndive pe fotograma tuichakue ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) tuichaiterei emoñondivétaramo viewport (tuichave ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }-gui) tuichave pe tepykue guasuvéva moneĩmbyrégui ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Umi mbovy’aha ‘transform’ tetepygua ogueroikéva mba’eporu non-scaling-stroke ndoku’ekuaái compositor ndive
+layout-compositor-animation-warning-transform-svg = Umi mbovy’aha ‘transform’ mba’eporu omoambuekuaáva SVG ndive ndaikatúi oku’e compositor ndive
+layout-compositor-animation-warning-transform-frame-inactive = Pe mbovy’aha ndaikatúi oku’e compositor ndive kora ñoñemongurusúi rupi hendývaramo mbovy’apyre ‘transform’-pe g̃uarã
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Umi mbovy’aha ñemoambue ndaikatúi oku’e compositor ndive pe mba’etee ojuehéva ñemoambue ndive ndoikovéima mbojojaha imbaretéva rupi.
+layout-compositor-animation-warning-opacity-frame-inactive = Pe mbovy’aha ndaikatúi oku’e compositor ndive kora ñoñemongurusúi rupi hendývaramo mbovy’apyre ‘opacity’-pe g̃uarã
+layout-compositor-animation-warning-has-rendering-observer = Pe mbovy’aha ndaikatúi oku’e compositor ndive mba’eporu oguereko rupi rendering observers (-moz-element o SVG clipping / masking)
+layout-compositor-animation-warning-has-current-color = Umi ñemokyre’ỹ ‘tugua sa’y’ neremomba’apokuaái pe mba’eapoha kyta ñangarekoha ‘ag̃agua sa’y’.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
