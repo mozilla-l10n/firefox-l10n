@@ -192,6 +192,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Prevedi tekst poveznice na { $language }
     .accesskey = o
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Prevedi stranicu …
+    .accesskey = i
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Prevedi stranicu na { $language }
+    .accesskey = i
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Prijevod
 # Text displayed above the from-language dropdown menu.

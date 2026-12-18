@@ -58,7 +58,26 @@ migration-imported-arc-untitled-space = අවකාශය { $number }
 ## In practice, this tends to only occur on Linux when Firefox
 ## is installed as a Snap, and on macOS 27 and later.
 
+migration-no-permissions-message = මෙම උපාංගයේ ස්ථාපිත වෙනත් අතිරික්සුවල පැතිකඩ වෙත { -brand-short-name } සඳහා ප්‍රවේශය නැත.
 migration-no-permissions-instructions = වෙනත් අතිරික්සුවකින් දත්ත ආයාතයට, { -brand-short-name } වෙත එහි පැතිකඩ බහාලුමට ප්‍රවේශය ලබා දෙන්න.
+migration-no-permissions-instructions-step1 = “ඉදිරියට” තෝරන්න
+# The second step in getting permissions to read data for the selected
+# browser type. On macOS, the file picker already opens in the folder that
+# needs to be selected.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2-2 =
+    { PLATFORM() ->
+        [macos] ගොනු තෝරකයේ, “අරින්න” තෝරන්න
+       *[other] ගොනු තෝරකයේ, <code>{ $permissionsPath }</code> වෙත යාත්‍රණය කර “තෝරන්න” ඔබන්න
+    }
+# The second step in getting permissions to read data for the selected
+# browser type.
+#
+# Variables:
+#  $permissionsPath (String): the file system path that the user will need to grant read permission to.
+migration-no-permissions-instructions-step2 = ගොනු තෝරකයේ, <code>{ $permissionsPath }</code> වෙත යාත්‍රණය කර “තෝරන්න” ඔබන්න
 
 ## These strings will be displayed based on how many resources are selected to import
 
@@ -188,12 +207,17 @@ migration-wizard-progress-icon-in-progress =
 migration-wizard-progress-icon-completed =
     .aria-label = සම්පූර්ණයි
 migration-safari-password-import-header = සෆාරි වෙතින් මුරපද ආයාත කරන්න
+migration-safari-password-import-post-sequoia-step1 = ඔබගේ මැක් පරිගණකයේ <a data-l10n-name="macos-passwords-app">මුරපද යෙදුම</a> අරින්න
+migration-safari-password-import-post-sequoia-step2 = තිරය මුදුනේ වට්ටෝරුව තීරුවෙන්, ගොනුව > සියලු මුරපද ගොනුවට නිර්යාතය... තෝරන්න
 migration-safari-password-import-post-sequoia-step3 = ගොනුව සුරකින්න
+migration-safari-password-import-post-sequoia-step4 = ඔබ සුරැකි ගොනුව තෝරන්න
 migration-safari-password-import-steps-header = සෆාරි මුරපද ආයාත කිරීමට:
 migration-safari-password-import-step1 = සෆාරි හි, "සෆාරි" වට්ටෝරුව විවෘත කර අභිප්‍රේත > මුරපද වෙත යන්න
 migration-safari-password-import-step2 = <img data-l10n-name="safari-icon-3dots"/> බොත්තම තෝරා “සියළු මුරපද නිර්යාත කරන්න” තෝරන්න
 migration-safari-password-import-step3 = මුරපද ගොනුව සුරකින්න
 migration-safari-password-import-step4 = ඔබ සුරකින ලද මුරපද ගොනුව තේරීමට පහත "ගොනුව තෝරන්න" භාවිතා කරන්න
+migration-chrome-windows-password-import-header = ක්‍රෝම් වෙතින් මුරපද ආයාත කරන්නේ කෙසේද
+migration-chrome-windows-password-import-steps-header = ක්‍රෝම් හි:
 migration-manual-password-import-skip-button = මඟහරින්න
 migration-manual-password-import-select-button = ගොනුවක් තෝරන්න
 # Shown in the migration wizard after importing bookmarks from another
