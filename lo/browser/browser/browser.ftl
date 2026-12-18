@@ -984,15 +984,29 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = ສະແດງບຸກມາກຂອງທ່ານ ({ $shortcut })
 dynamic-shortcut-tooltip-reload = ໂຫລດຫນ້າປະຈຸບັນຄືນໃຫມ່ ({ $shortcut })
 dynamic-shortcut-tooltip-stop = ຢຸດການໂຫລດຫນ້ານີ້ ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = ສະແດງຄວາມຄືບໜ້າຂອງການດາວໂຫຼດຢ່າງຕໍ່ເນື່ອງ ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = ສະແດງໜ້າຈໍເຕັມຈໍ ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = ເປີດວິນໂດໃຫມ່ ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = ເປີດແທັບໃຫມ່ ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    ເປີດແຖບໃໝ່ ({ $shortcut })
+    ກົດຄ້າງໄວ້ເພື່ອເປີດແຖບບັນຈຸໃໝ່
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = ຕັ້ງຄ່າລະດັບການຫຍໍ້-ຂະຫຍາຍໃຫມ່ ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ຕັ້ງຄ່າລະດັບການຫຍໍ້-ຂະຫຍາຍໃຫມ່ ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = ຂະຫຍາຍເຂົ້າ ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ຂະຫຍາຍອອກ ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = ສະຫຼັບມຸມມອງຜູ້ອ່ານ ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
 
+dynamic-shortcut-tooltip-new-tab-always-container = ເລືອກກ່ອງບັນຈຸເພື່ອເປີດແຖບໃໝ່
 
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
