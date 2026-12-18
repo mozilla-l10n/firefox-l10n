@@ -503,11 +503,16 @@ toolbar-button-zoom-in-without-shortcut =
 
 dynamic-shortcut-tooltip-bookmarks-menu = नोंथांनि बुकमार्क ({ $shortcut }) खौ दिन्थि
 dynamic-shortcut-tooltip-downloads = दा सोलिबाय थानाय डाउनल'ड ({ $shortcut }) खौ दिन्थिफुं
+dynamic-shortcut-tooltip-fullscreen = उइन्ड'खौ आबुं स्क्रिन ({ $shortcut }) आव दिन्थिफुं
 dynamic-shortcut-tooltip-new-window = गोदान उइन्ड' ({ $shortcut }) खौ खेव
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = गोदान टेब ({ $shortcut }) खौ खेव
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = ({ $shortcut }) जुम लेभेलखौ फिन फज
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ({ $shortcut }) जुम लेभेलखौ फिन फज
+dynamic-shortcut-tooltip-zoom-in = ({ $shortcut }) खौ गेदेरै जुम खालाम
+dynamic-shortcut-tooltip-zoom-out = ({ $shortcut }) खौ फिसायै जुम खालाम
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
