@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Atributs "coords" nu <area shape="rect"> taga nav formatā "left,top,right,bottom".
+layout-image-map-circle-wrong-number-of-coords = Atributs "coords" nu <area shape="circle"> taga nav formatā "center-x,center-y,radius".
+layout-image-map-circle-negative-radius = Atributs "coords" nu <area shape="circle"> taga ir ar negativu radiusu.
+layout-image-map-poly-wrong-number-of-coords = Atributs "coords" nu <area shape="poly"> taga nav formatā "x1,y1,x2,y2 …".
+layout-image-map-poly-odd-number-of-coords = Atributam "coords" nu <area shape="poly"> taga nav pādejuos y koordinatys (pareizais formats ir "x1,y1,x2,y2 …").
 
 ##
 
