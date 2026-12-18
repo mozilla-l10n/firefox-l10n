@@ -17,6 +17,10 @@ autocomplete-insecure-login-warning = Bu bağlantı təhlükəsiz deyil. Buraya 
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Təhlükəsiz yaradılmış parolu işlət
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } bu parolu bu sayt üçün saxlayacaq.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Bu saytdan
 
