@@ -1028,6 +1028,7 @@ dynamic-shortcut-tooltip-reload = Recargar a páxina actual ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Deter a carga desta páxina ({ $shortcut })
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Restabelecer a ampliación ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Reducir ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Conmutar a vista de lectura ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
