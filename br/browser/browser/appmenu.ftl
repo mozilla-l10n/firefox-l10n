@@ -15,6 +15,7 @@ appmenuitem-banner-update-unsupported =
     .label = Ne c'haller ket hizivaat — reizhiad digenglotus
 appmenuitem-banner-update-restart =
     .label = Hizivadenn hegerz — Adloc'hañ diouzhtu
+appmenu-nova-fxa-sign-in = Kennaskañ
 appmenuitem-new-tab =
     .label = Ivinell nevez
 appmenuitem-new-window =
@@ -104,6 +105,9 @@ appmenuitem-fxa-manage-account = Merañ ar gont
 fxa-menu-sync-status-turn-on-button =
     .label = Gweredekaat
 fxa-menu-sync-status-turn-on-button-aria-label = Gweredekaat
+# Shown as a secondary label under "Sync is Off" when the user needs to sign in
+# (again) for sync to work.
+fxa-menu-sync-off-signin-description = Kennaskañ evit goubredañ
 fxa-menu-add-device =
     .label = Ouzhpennañ un trevnad
 fxa-menu-manage-devices =

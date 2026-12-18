@@ -365,7 +365,9 @@ main-context-menu-audio-email =
 main-context-menu-send-to-mobile-2 =
     .label = Kas d’ur pellgomzer hezoug
     .accesskey = K
+main-context-menu-send-to-mobile-sign-in = Kennaskit evit kas ivinelloù
 main-context-menu-send-to-mobile-device-missing2 = Ne welit ket ho trevnad?
+main-context-menu-send-to-mobile-sign-in-from-link = Kennaskit evit kas ul liamm
 
 ##
 
