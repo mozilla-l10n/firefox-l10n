@@ -58,7 +58,10 @@ layout-compositor-animation-warning-has-current-color = Animacije s „backgroun
 
 css-declaration-dropped = Deklaracija odbačena.
 css-declaration-skipped = Preskočio na iduću deklaraciju.
+css-declaration-expected = Očekuje se deklaracija, ali je pronađen '{ $snippet }'.
 css-unknown-property = Nepoznato svojstvo '{ $snippet }'.
+css-keyframes-bad-name = Očekuje se identifikator za ime @keyframes pravila.
+css-unknown-font-face-descriptor = Nepoznati opisnik '{ $snippet }' u pravilu @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -67,10 +70,28 @@ css-unknown-property = Nepoznato svojstvo '{ $snippet }'.
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Ruleset ignoriran zbog neispravnog selektora.
+css-selector-expected = Očekuje se selektor.
+css-selector-dangling-combinator = Klimav kombinator.
+css-class-selector-not-identifier = Očekuje se identifikator za selektora klase, ali je pronađen '{ $snippet }'.
+css-type-selector-not-type = Očekuje se ime elementa ili „*”, ali je pronađen „{ $snippet }”.
+css-unknown-namespace-prefix = Nepoznati prefiks imena prostora „{ $snippet }”.
+css-attribute-name-expected = Očekuje se identifikator za ime atributa, ali je pronađen „{ $snippet }”.
+css-attribute-name-or-namespace-expected = Očekuje se ime atributa ili imenskog prostora, ali je pronađen „{ $snippet }”.
+css-attribute-selector-no-bar = Očekuje se '|', ali je pronađen '{ $snippet }'.
+css-attribute-selector-unexpected-token = Neočekivani znak u selektoru atributa: '{ $snippet }'.
+css-attribute-selector-bad-value = Očekuje se identifikator ili znakovni niz za vrijednost u selektoru atributa, ali je pronađen '{ $snippet }'.
+css-pseudo-selector-bad-name = Očekuje se identifikator za pseudo-klasu ili pseudo-element, ali je pronađen '{ $snippet }'.
+css-pseudo-selector-end-or-user-action = Očekuje se kraj selektora ili korisničke pseudo-klase nakon pseudo-elementa, ali je pronađen '{ $snippet }'.
+css-pseudo-selector-unknown = Nepoznata pseudo-klasa ili pseudo-element '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Očekuje se identifikator za parametar pseudo-klase, ali je pronađen '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Očekuje se ime funkcije medija, ali je pronađen „{ $snippet }”.
+css-media-query-min-max-without-value = Mogućnosti medija s min- ili max- moraju imati vrijednost.
+css-media-query-invalid-feature-value = Pronađena je neispravna vrijednost za funkciju medija.
 
 ## CSS rendering warnings, reported in the web console.
 
