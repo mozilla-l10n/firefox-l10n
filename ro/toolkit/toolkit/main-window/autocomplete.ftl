@@ -33,6 +33,10 @@ autocomplete-use-generated-password = Folosește o parolă generată securizat
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } va salva această parolă pentru acest site web.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Din acest site web
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Editează datele de autentificare
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Gestionează parolele
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
