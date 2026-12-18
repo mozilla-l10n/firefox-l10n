@@ -42,6 +42,15 @@ layout-compositor-animation-warning-has-rendering-observer = Guurnirol waawaa si
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Jeeynal goppangal
+css-declaration-skipped = Diwde faade jeeynal dewngal heen
+css-declaration-expected = Fanndanoo ko kollital ko heɓaa ko ‘{ $snippet }’.
+css-unknown-property = Heeroraango '{ $snippet }' anndaaka.
+css-value-parsing-error = Juumre kewii e juurnitagol njaru '{ $snippet }'
+css-unknown-at-rule = Doosgal 'at' hevtinaaka walla ko juumre juurnitagol doosgal '{ $snippet } '.
+css-namespace-unexpected-token = Seede nde ɗaminaaka e ndeer @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Ɗamuya annditorde innde doosgal @keyframes.
+css-unknown-font-face-descriptor = Ciforgal ngal anndaaka ‘{ $snippet }’ nder doosgal @font-face.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -50,10 +59,32 @@ layout-compositor-animation-warning-has-rendering-observer = Guurnirol waawaa si
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Dental doosɗe paalkisaama sabu suɓo ngo feewaani.
+css-selector-expected = Ɗamuya cuɓorɗo.
+css-selector-dangling-combinator = Nawdowel beeltojum.
+css-class-selector-not-identifier = Keɓtinoowel ina fadanoo e doggol jaayɗe, kono ko '{ $snippet }' yiytaa.
+css-type-selector-not-type = Ɗamuya innde geɗel walla '*' kono ko  '{ $snippet }' feeñi.
+css-unknown-namespace-prefix = Puɗɗorgal namespace ‘{ $snippet }’ ngal anndaaka.
+css-attribute-name-expected = Keɓtinoowel ina fanndanoo e doggol jaayɗe, kono ko '{ $snippet }' yiytaa.
+css-attribute-name-or-namespace-expected = Ɗamuya innde rokkaande walla henorde kono ko  '{ $snippet }' feeñi.
+css-attribute-selector-no-bar = '|' ina fanndanoo, kono ko '{ $snippet }' yiytaa.
+css-attribute-selector-unexpected-token = Seede mbo ɗaminaaka e suɓorde heertiinde:  '{ $snippet }'.
+css-attribute-selector-bad-value = Fanndanoo ko keɓtinirgel callalal wonande njaru nder sifaa suɓorde kono heɓaa ko ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Keɓtinoowel ina fanndanoo e pseudo-class walla pseudo-element kono ko '{ $snippet }' yiytaa.
+css-pseudo-selector-end-or-user-action = Joofirde cuɓotoongel walla ɗeɓi-fedde gollal kuutoro caggal ɗeɓi-geɗel fanndanoo kono heɓaa ko ‘{ $snippet }’.
+css-pseudo-selector-unknown = Majjere annama-fedde walla annama-geɗel '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Keɓtinoowel ina fanndanoo e doggol jaayɗe, kono ko '{ $snippet }' yiytaa.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = Siynirde nde fanndanooka e doggol mejaaji.
+css-media-query-unexpected-token = Seede ‘{ $snippet }’ mo fanndanooka nder doggol tammborɗe.
+css-media-query-expected-feature-name = Fanndanoo ko innde gollirde mejaa kono heɓaa ko ‘{ $snippet }’.
+css-media-query-min-max-without-value = Fannuuji tammborɗe wondude e min- walla max- une poti waɗde njaru.
+css-media-query-invalid-feature-value = Njaru ngu moƴƴaani tawaama e fannu mejaa.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Hakkungol ŋorol ina mawniri kettol ‘dashed’ (kaaɗtudi ndii ko 100000 px). Njaltudi ko tiiɗndi.
+css-border-radius-too-large-dotted = Hakkungol ŋorol ina mawniri kettol ‘dotted’ (kaaɗtudi ndii ko 100000 px). Njaltudi ko tiiɗndi.
