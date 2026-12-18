@@ -30,6 +30,10 @@ layout-forced-layout-start = La aranĝo estis devige prezentita antaŭ ol la pa�
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
 
 # Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Ne eblas ruli la animacion en la komponisto ĉar la grando de kadro ({ NUMBER($frameArea, useGrouping: "false") }) estas tro granda, rilate al tiu de la vidrektangulo (pli granda ol { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
