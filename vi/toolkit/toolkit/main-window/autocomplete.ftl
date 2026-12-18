@@ -25,6 +25,17 @@ autocomplete-import-learn-more = Tìm hiểu thêm
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = Đây là kết nối không an toàn. Đăng nhập vào đây có thể gây tổn hại cho bạn.
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Sử dụng mật khẩu được tạo an toàn
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } sẽ lưu mật khẩu này cho trang web này.
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = Từ trang web này
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Quản lý mật khẩu
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
