@@ -41,3 +41,24 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = Lītuot nūkluseitū mapi
     .accesskey = u
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = Izavielit profila mapi
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text =
+    { PLATFORM() ->
+        [macos] Spīd Beigt, kab radeitu jaunū profilu.
+       *[other] Spīd Beigt, kab radeitu jaunū profilu.
+    }
+create-profile-name-empty = Tukšs profila nūsaukums nav atļauts.
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = Rokstzeimes "{ $character }" nav atļautys profila nūsaukumā. Lyudzu, izavielit cytu nūsaukumu.
+create-profile-name-exists = Profils ar taidu nūsaukumu jau eksistej. Lyudzu, izavielit cytu nūsaukumu.
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = Naizadeve izveiduot profilu
+create-profile-creation-failed-message = Naizadeve izveiduot profilu. Īspiejams, navar raksteit izavālātajā mapī.
