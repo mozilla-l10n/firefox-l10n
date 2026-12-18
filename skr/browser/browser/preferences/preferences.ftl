@@ -101,15 +101,7 @@ should-restart-ok = { -brand-short-name } کوں ہݨیں دوبارہ شروع 
 cancel-no-restart-button = منسوخ
 restart-later = بعد اِچ نویں سروں شروع کرو
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -157,6 +149,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> کنٹرول کریندا ہے جو { -brand-short-name } انٹرنیٹ نال کیویں جڑدا ہے۔
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> ایں ترتیب کوں کنٹرول کریندا ہے۔
 
 ## Preferences UI Search Results
 
@@ -757,6 +753,9 @@ browsing-cfr-features =
     .accesskey = f
 browsing-group =
     .label = براؤزنگ
+
+## Accessibility page
+
 preferences-accessibility-header =
     .heading = رسائی
 preferences-default-zoom-select =
@@ -871,6 +870,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = ایکسٹنشن ({ $extension })
+
+## Custom Homepage subpage
+
 home-custom-homepage-header = اپݨا ہوم پیج
 home-custom-homepage-subpage =
     .heading = کسٹم ہوم پیج
@@ -886,6 +888,9 @@ home-prefs-shortcuts-header =
 home-prefs-shortcuts-description = سائٹاں جہڑیاں تساں محفوظ کریندے یا ݙیہدے ہو
 home-prefs-shortcuts-by-option-sponsored =
     .label = سپانسر تھئے شارٹ کٹ
+
+## Home Section - Firefox Home Content Customization
+
 home-prefs-recommended-by-header-generic =
     .label = تجویزہ کردہ کہاݨیاں
 home-prefs-recommended-by-description-generic = غیر معمولی مواد { -brand-product-name }ٹَٻَّر دے ذریعے تیار کِیتا ڳِیا ہِے
@@ -1150,6 +1155,11 @@ sync-signedin-login-failure = { $email } ولدا جوڑݨ کیتے براہ م�
 sync-signedin-login-failure2 =
     .description = بیا جوڑو تے اپݨے ڈیٹے دی سنکنگ شروع کرو۔
     .label = تساں { $email } توں سائن آؤٹ ہو
+
+## Variables
+## $email (string) - Email used for Firefox account
+## $name (string) - Name used for Firefox account
+
 sync-account-signed-in =
     .label = { $email }
 sync-account-signed-in-display-name =
@@ -1395,6 +1405,9 @@ forms-windows-sso =
 forms-windows-sso-learn-more-link = ٻیا سِکھو
 forms-windows-sso-desc = اپݨے موبائل ڈیوائس وِچ اکاؤنٹس کوں منظم کرو
 windows-passkey-settings-label = سسٹم دیاں ترتیباں وِچ پاس کلیداں کوں منظم کرو
+
+## Privacy Panel Settings
+
 privacy-panel-settings-header =
     .description = { -brand-short-name } وچ آن لائن تہاݙی معلومات دی حفاظت کیلے مدد گھنو۔
     .label = رازداری پینل دیاں ترتیباں
@@ -1735,6 +1748,9 @@ content-blocking-fingerprinters = فنگر پرنٹرز
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = معلوم اَتے مشتبہ فنگر پرنٹس
+
+# The tcp-rollout strings are no longer used for the rollout but for tcp-by-default in the standard section
+
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = ٹوٹل کوکی پروٹیکشن وِچ تساں جیڑھی سائٹ تے او اوندیاں کوکیاں تے مشتمل ہے، لہذا ٹریکرز انہاں سائٹاں دے وچال تہاݙی پیروی کرݨ کیتے استعمال نہیں کر سڳدے۔
 content-blocking-etp-standard-tcp-rollout-learn-more = ٻیا سِکھو
@@ -1925,6 +1941,13 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = اجازت ݙیوو
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
 
 ## Privacy Section - Data Collection
 
@@ -2164,6 +2187,10 @@ preferences-doh-custom-provider-label =
     .aria-label = ہک کسٹم پرووائیڈر دا URL درج کرو۔
 preferences-doh-header2 =
     .heading = DNS اوور HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 
