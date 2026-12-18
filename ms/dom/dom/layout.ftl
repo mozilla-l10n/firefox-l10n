@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = atribut "coords" tag <area shape="rect"> tidak dalam format "kiri,atas,kanan,bawah".
+layout-image-map-circle-wrong-number-of-coords = atribut "coords" tag <area shape="circle"> tidak dalam format "center-x,center-y,radius".
+layout-image-map-circle-negative-radius = atribut "coords" tag <area shape="circle"> memiliki radius negatif.
+layout-image-map-poly-wrong-number-of-coords = atribut "coords" tag <area shape="poly"> tidak dalam format "x1,y1,x2,y2 ...".
+layout-image-map-poly-odd-number-of-coords = atribut "coords" tag <area shape="poly"> telah kehilangan kordinat "y" terakhir (ormat yang betul adalah "x1,y1,x2,y2   ...").
 
 ##
 
