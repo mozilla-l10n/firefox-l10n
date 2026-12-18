@@ -131,14 +131,14 @@ genai-menu-choose-chatbot =
     .label = AI 챗봇 선택
 genai-menu-ask-generic-2 =
     .label = AI 챗봇에게 물어보기
-    .accesskey = h
+    .accesskey = z
 # $provider (string) - name of the provider
 genai-menu-ask-provider-2 =
     .label = { $provider }에게 물어보기
-    .accesskey = h
+    .accesskey = z
 genai-menu-no-provider-2 =
     .label = AI 챗봇에게 물어보기
-    .accesskey = h
+    .accesskey = z
 genai-menu-ask-smart-window =
     .label = 묻기…
     .accesskey = z

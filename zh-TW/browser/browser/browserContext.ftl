@@ -252,7 +252,7 @@ main-context-menu-copy-link-simple =
     .accesskey = L
 main-context-menu-preview-link =
     .label = 預覽鏈結
-    .accesskey = r
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.
@@ -353,7 +353,7 @@ main-context-menu-image-set-image-as-background =
     .accesskey = S
 main-context-menu-image-copy-text =
     .label = 複製圖片中的文字
-    .accesskey = T
+    .accesskey = x
 main-context-menu-image-info =
     .label = 檢視圖片資訊
     .accesskey = f

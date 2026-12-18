@@ -54,7 +54,7 @@ downloads-cancel-download-2 = Stap Doonload
 
 downloads-cmd-use-system-default =
     .label = Open In System Viewer
-    .accesskey = V
+    .accesskey = I
 # We can use the same accesskey as downloads-cmd-always-open-similar-files.
 # Both should not be visible in the downloads context menu at the same time.
 downloads-cmd-always-use-system-default =

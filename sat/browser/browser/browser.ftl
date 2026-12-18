@@ -86,7 +86,7 @@ urlbar-result-menu-report-inaccurate-location3 = ᱵᱟᱝ ᱴᱷᱤᱠ ᱴᱷ�
 urlbar-result-menu-show-less-frequently3 = ᱵᱟᱨᱭᱟ ᱵᱟᱨᱭᱟ ᱠᱚᱢ ᱩᱫᱩᱜ ᱢᱮ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = ᱦᱚᱭ ᱦᱤᱥᱤᱫ ᱥᱚᱞᱦᱟ ᱟᱞᱚᱢ ᱩᱫᱩᱜᱼᱟ
-    .accesskey = n
+    .accesskey = o
 urlbar-result-menu-learn-more =
     .label = ᱰᱷᱮᱨ ᱥᱮᱬᱟᱭ ᱢᱮ
     .accesskey = L
@@ -716,7 +716,7 @@ urlbar-group-trending =
     .label = { $engine } ᱨᱮ ᱴᱨᱮᱱᱰᱤᱝᱚᱜ ᱠᱟᱱᱟ
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = ᱴᱨᱮᱱᱰᱤᱝ ᱥᱮᱸᱫᱽᱨᱟ ᱟᱞᱚᱢ ᱩᱫᱩᱜᱼᱟ
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = ᱴᱨᱮᱱᱰᱤᱝ ᱥᱮᱸᱫᱽᱨᱟ ᱟᱞᱚᱢ ᱩᱫᱩᱜᱼᱟ

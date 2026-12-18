@@ -73,13 +73,13 @@ places-sortby-name =
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
     .label = Chỉnh sửa dấu trang…
-    .accesskey = i
+    .accesskey = E
 places-edit-generic =
     .label = Chỉnh sửa…
-    .accesskey = i
+    .accesskey = E
 places-edit-folder2 =
     .label = Chỉnh sửa thư mục…
-    .accesskey = i
+    .accesskey = E
 # Variables
 #   $count (number) - Number of folders to delete
 places-delete-folder =

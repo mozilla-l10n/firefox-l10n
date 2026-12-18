@@ -383,7 +383,7 @@ menu-help-report-deceptive-site =
     .accesskey = c
 menu-help-not-deceptive =
     .label = Đây không phải là một trang lừa đảo…
-    .accesskey = d
+    .accesskey = D
 menu-report-broken-site =
     .label = Báo cáo trang web bị hỏng
 # This menu item opens the referral page, where the user can invite others to

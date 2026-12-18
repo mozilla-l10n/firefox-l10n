@@ -62,7 +62,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = डाउनलोड्स नष्ट करा
-    .accesskey = D
+    .accesskey = C
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = डाउनलोडची परवानगी द्या

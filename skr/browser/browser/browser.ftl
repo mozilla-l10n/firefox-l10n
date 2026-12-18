@@ -142,7 +142,7 @@ urlbar-result-menu-report-inaccurate-location3 = غلط مقام دی رپورٹ
 urlbar-result-menu-show-less-frequently3 = گھٹ وار وکھاؤ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = موسم دیاں تجویزاں نہ وکھاؤ
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -851,7 +851,7 @@ urlbar-result-realtime-opt-in-dismiss = فارغ کرو
 urlbar-result-realtime-opt-in-dismiss-all2 = ایہہ تجویزاں نہ ݙکھاؤ
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = مارکیٹ تجویزاں نہ ݙکھاؤ
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ایہہ تجویزاں نہ ݙکھاؤ
 # This string is shown in the result menu.
@@ -1045,7 +1045,7 @@ urlbar-group-trending =
     .label = { $engine } تے ٹرینڈنگ
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = ٹرینڈنگ ڳولاں نہ ݙکھاؤ
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = ٹرینڈنگ ڳولاں نہ ݙکھاؤ

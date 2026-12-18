@@ -65,7 +65,7 @@ appmenu-about =
 
 appmenu-help-report-deceptive-site =
     .label = Report Deceptive Site…
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = This isn’t a deceptive site…
     .accesskey = d

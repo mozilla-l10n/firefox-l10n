@@ -137,14 +137,14 @@ genai-menu-choose-chatbot =
     .label = ਕਿਸੇ AI ਚੈਟ-ਬੋਟ ਨੂੰ ਚੁਣੋ
 genai-menu-ask-generic-2 =
     .label = AI ਚੈਟ-ਬੋਟ ਨੂੰ ਪੁੱਛੋ
-    .accesskey = h
+    .accesskey = z
 # $provider (string) - name of the provider
 genai-menu-ask-provider-2 =
     .label = { $provider } ਨੂੰ ਪੁੱਛੋ
-    .accesskey = h
+    .accesskey = z
 genai-menu-no-provider-2 =
     .label = ਕਿਸੇ AI ਚੈਟ-ਬੋਟ ਨੂੰ ਪੁੱਛੋ
-    .accesskey = h
+    .accesskey = z
 genai-menu-ask-smart-window =
     .label = …ਪੁੱਛੋ
     .accesskey = z

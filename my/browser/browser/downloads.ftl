@@ -76,7 +76,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = ဆွဲယူထားသည့်ဖိုင်များကို ရှင်းလင်းပါ
-    .accesskey = D
+    .accesskey = C
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = ဆွဲချယူခွင့်ပြုပါ

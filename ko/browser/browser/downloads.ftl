@@ -67,7 +67,7 @@ downloads-cancel-download-2 = 다운로드 취소
 
 downloads-cmd-use-system-default =
     .label = 시스템 뷰어에서 열기
-    .accesskey = V
+    .accesskey = I
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = { $handler }에서 열기
@@ -132,7 +132,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = 다운로드 정리
-    .accesskey = D
+    .accesskey = C
 downloads-cmd-delete-file =
     .label = 삭제
     .accesskey = D

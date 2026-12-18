@@ -138,10 +138,10 @@ main-context-menu-open-link-new-tab =
     .accesskey = T
 main-context-menu-open-link-container-tab =
     .label = Open Link in New Container Tab
-    .accesskey = b
+    .accesskey = w
 main-context-menu-open-link-new-window =
     .label = འཆར་སྒྲོམ་གསར་བའི་ནང་དུ་སྦྲེལ་ཐག་ཁ་ཕྱེ
-    .accesskey = W
+    .accesskey = d
 main-context-menu-open-link-new-private-window =
     .label = སྒེར་གྱི་འཆར་སྒྲོམ་གསར་བའི་ནང་དུ་སྦྲེལ་ཐག་ཁ་ཕྱེ
     .accesskey = P
@@ -153,7 +153,7 @@ main-context-menu-save-link =
 
 main-context-menu-copy-email =
     .label = གློག་ཡིག་གི་གནས་འདྲ་བཤུ
-    .accesskey = A
+    .accesskey = l
 
 ## Media (video/audio) controls
 ##

@@ -128,7 +128,7 @@ appmenu-about =
 
 appmenu-help-report-deceptive-site =
     .label = Nato' ahui sitio nitaj si 'iaj sun hue'e...
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = Se sitio diga'ñu'unj huin ma maj...
     .accesskey = d

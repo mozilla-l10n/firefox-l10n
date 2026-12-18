@@ -64,7 +64,7 @@ downloads-cancel-download-2 = Չեղարկել ներբեռնումը
 
 downloads-cmd-use-system-default =
     .label = Բացել համակարգի դիտակում
-    .accesskey = V
+    .accesskey = I
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = Բացել { $handler }֊ում
@@ -129,7 +129,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = Մաքրել ներբեռնումները
-    .accesskey = D
+    .accesskey = C
 downloads-cmd-delete-file =
     .label = Ջնջել
     .accesskey = Ջ

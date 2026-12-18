@@ -383,7 +383,7 @@ menu-help-report-deceptive-site =
     .accesskey = گ
 menu-help-not-deceptive =
     .label = این یک سایت گمراه‌کننده نیست…
-    .accesskey = d
+    .accesskey = D
 menu-report-broken-site =
     .label = گزارش سایت ایراددار
 # This menu item opens the referral page, where the user can invite others to

@@ -225,7 +225,7 @@ main-context-menu-open-link-container-tab =
     .accesskey = C
 main-context-menu-open-link-new-window =
     .label = 링크를 새 창에서 열기
-    .accesskey = W
+    .accesskey = d
 main-context-menu-open-link-new-private-window =
     .label = 링크를 새 사생활 보호 창에서 열기
     .accesskey = P
@@ -252,7 +252,7 @@ main-context-menu-copy-link-simple =
     .accesskey = L
 main-context-menu-preview-link =
     .label = 링크 미리보기
-    .accesskey = r
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.
@@ -353,7 +353,7 @@ main-context-menu-image-set-image-as-background =
     .accesskey = S
 main-context-menu-image-copy-text =
     .label = 이미지에서 텍스트 복사
-    .accesskey = T
+    .accesskey = x
 main-context-menu-image-info =
     .label = 이미지 정보 보기
     .accesskey = f

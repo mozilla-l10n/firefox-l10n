@@ -59,7 +59,7 @@ downloads-cmd-remove-from-history =
     .accesskey = e
 downloads-cmd-clear-downloads =
     .label = ಇಳಿಕೆಗಳನ್ನು ಅಳಿಸು
-    .accesskey = D
+    .accesskey = C
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = ಡೌನ್‌ಲೋಡ್ ಅನುಮತಿಸು

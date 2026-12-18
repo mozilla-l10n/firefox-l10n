@@ -91,7 +91,7 @@ urlbar-result-menu-report-inaccurate-location3 = ভুল লোকেশন �
 urlbar-result-menu-show-less-frequently3 = কম ঘন ঘন দেখান
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = আবহাওয়ার পরামর্শ দেখাবেন না
-    .accesskey = n
+    .accesskey = o
 urlbar-result-menu-learn-more =
     .label = আরও জানুন
     .accesskey = L
@@ -604,7 +604,7 @@ urlbar-result-realtime-opt-in-dismiss = বাতিল
 urlbar-result-realtime-opt-in-dismiss-all2 = এই পরামর্শগুলি দেখাবেন না
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = মার্কেটের পরামর্শগুলি দেখাবেন না
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = এই পরামর্শগুলি দেখাবেন না
 # This string is shown in the result menu.

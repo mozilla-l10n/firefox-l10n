@@ -22,12 +22,12 @@ places-open-in-private-window2 =
     .accesskey = P
 places-open-in-private-window =
     .label = نئے نجی دریچے میں کھولیں
-    .accesskey = P
+    .accesskey = v
 places-empty-bookmarks-folder =
     .label = (خالی)
 places-add-bookmark =
     .label = بک مارک شامل کریں…
-    .accesskey = B
+    .accesskey = k
 places-view =
     .label = نظارہ
     .accesskey = ن
@@ -58,10 +58,10 @@ places-sortby-name =
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
     .label = بُک مارک تدوین کریں
-    .accesskey = i
+    .accesskey = E
 places-edit-generic =
     .label = تدوین کریں…
-    .accesskey = i
+    .accesskey = E
 # Variables:
 #   $count (number) - The number of pages selected for removal.
 places-delete-page =

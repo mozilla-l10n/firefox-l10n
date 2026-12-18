@@ -316,7 +316,7 @@ menu-tools-turn-on-sync2 =
     .accesskey = n
 menu-tools-sync-now =
     .label = ਹੁਣੇ ਸਿੰਕ ਕਰੋ
-    .accesskey = S
+    .accesskey = o
 menu-tools-fxa-re-auth =
     .label = …{ -brand-product-name } ਨਾਲ ਮੁੜ-ਕਨੈਕਟ ਕਰੋ
     .accesskey = R
@@ -383,7 +383,7 @@ menu-help-report-deceptive-site =
     .accesskey = D
 menu-help-not-deceptive =
     .label = ਇਹ ਭਰਮਪੂਰਨ ਸਾਈਟ ਨਹੀਂ ਹੈ…
-    .accesskey = d
+    .accesskey = D
 menu-report-broken-site =
     .label = ਖ਼ਰਾਬ ਸਾਈਟ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ
 # This menu item opens the referral page, where the user can invite others to

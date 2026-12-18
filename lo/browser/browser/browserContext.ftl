@@ -156,10 +156,10 @@ main-context-menu-open-link-new-tab =
     .accesskey = T
 main-context-menu-open-link-container-tab =
     .label = ເປີດລີ້ງໃນແທັບແຍກຂໍ້ມູນໃຫມ່
-    .accesskey = b
+    .accesskey = w
 main-context-menu-open-link-new-window =
     .label = ເປີດລີ້ງໃນວິນໂດໃຫມ່
-    .accesskey = W
+    .accesskey = d
 main-context-menu-open-link-new-private-window =
     .label = ເປີດລິ້ງໃນວິນໂດສ່ວນຕົວໃໝ່
     .accesskey = ສ
@@ -183,7 +183,7 @@ main-context-menu-copy-link-simple =
     .accesskey = L
 main-context-menu-preview-link =
     .label = ລິ້ງຕົວຢ່າງ
-    .accesskey = r
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.

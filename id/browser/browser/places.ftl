@@ -79,7 +79,7 @@ places-edit-generic =
     .accesskey = E
 places-edit-folder2 =
     .label = Edit Folder…
-    .accesskey = i
+    .accesskey = E
 # Variables
 #   $count (number) - Number of folders to delete
 places-delete-folder =

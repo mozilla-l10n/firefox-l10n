@@ -73,13 +73,13 @@ places-sortby-name =
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
     .label = 編輯書籤…
-    .accesskey = i
+    .accesskey = E
 places-edit-generic =
     .label = 編輯…
-    .accesskey = i
+    .accesskey = E
 places-edit-folder2 =
     .label = 編輯資料夾…
-    .accesskey = i
+    .accesskey = E
 # Variables
 #   $count (number) - Number of folders to delete
 places-delete-folder =

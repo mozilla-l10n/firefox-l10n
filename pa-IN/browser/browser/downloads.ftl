@@ -67,7 +67,7 @@ downloads-cancel-download-2 = ਡਾਊਨਲੋਡ ਨੂੰ ਰੱਦ ਕਰ�
 
 downloads-cmd-use-system-default =
     .label = ਸਿਸਟਮ ਦਰਸ਼ਕ ਨਾਲ ਖੋਲ੍ਹੋ
-    .accesskey = V
+    .accesskey = I
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = { $handler } ਵਿੱਚ ਖੋਲ੍ਹੋ
@@ -132,7 +132,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = ਡਾਊਨਲੋਡ ਨੂੰ ਸਾਫ਼ ਕਰੋ
-    .accesskey = D
+    .accesskey = C
 downloads-cmd-delete-file =
     .label = ਹਟਾਓ
     .accesskey = D

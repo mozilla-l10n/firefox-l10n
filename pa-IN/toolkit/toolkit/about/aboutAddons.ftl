@@ -83,7 +83,7 @@ detail-repository-value =
 detail-check-for-updates =
     .label = ਅੱਪਡੇਟ ਲਈ ਜਾਂਚ ਕਰੋ
     .tooltiptext = ਇਸ ਐਡ-ਆਨ ਲਈ ਅੱਪਡੇਟਾਂ ਦੀ ਜਾਂਚ ਕਰੋ
-    .accesskey = F
+    .accesskey = U
 detail-show-preferences =
     .label =
         { PLATFORM() ->

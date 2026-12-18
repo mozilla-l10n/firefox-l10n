@@ -246,4 +246,4 @@ menu-help-report-deceptive-site =
     .accesskey = d
 menu-help-not-deceptive =
     .label = အတုအယောင်ဝဘ်ဆိုက် မဟုတ်ပါ…
-    .accesskey = d
+    .accesskey = D

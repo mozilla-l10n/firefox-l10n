@@ -324,7 +324,7 @@ menu-tools-turn-on-sync2 =
     .accesskey = n
 menu-tools-sync-now =
     .label = 지금 동기화
-    .accesskey = S
+    .accesskey = o
 menu-tools-fxa-re-auth =
     .label = { -brand-product-name }에 다시 연결…
     .accesskey = R
@@ -391,7 +391,7 @@ menu-help-report-deceptive-site =
     .accesskey = D
 menu-help-not-deceptive =
     .label = 이 사이트는 가짜 사이트가 아닙니다…
-    .accesskey = d
+    .accesskey = D
 menu-report-broken-site =
     .label = 깨진 사이트 신고
 # This menu item opens the referral page, where the user can invite others to

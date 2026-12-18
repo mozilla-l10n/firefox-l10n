@@ -25,12 +25,12 @@ places-open-in-private-window2 =
     .accesskey = P
 places-open-in-private-window =
     .label = 새 사생활 보호 창에서 열기
-    .accesskey = P
+    .accesskey = v
 places-empty-bookmarks-folder =
     .label = (비어 있음)
 places-add-bookmark =
     .label = 북마크 추가…
-    .accesskey = B
+    .accesskey = k
 places-add-folder-contextmenu =
     .label = 폴더 추가…
     .accesskey = F
@@ -73,13 +73,13 @@ places-sortby-name =
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
     .label = 북마크 편집…
-    .accesskey = i
+    .accesskey = E
 places-edit-generic =
     .label = 편집…
-    .accesskey = i
+    .accesskey = E
 places-edit-folder2 =
     .label = 폴더 편집…
-    .accesskey = i
+    .accesskey = E
 # Variables
 #   $count (number) - Number of folders to delete
 places-delete-folder =

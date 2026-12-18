@@ -86,7 +86,7 @@ urlbar-result-menu-report-inaccurate-location3 = ລາຍງານສະຖາ�
 urlbar-result-menu-show-less-frequently3 = ສະແດງໜ້ອຍລົງເລື້ອຍໆ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = ຢ່າສະແດງຄຳແນະນຳສະພາບອາກາດ
-    .accesskey = n
+    .accesskey = o
 urlbar-result-menu-learn-more =
     .label = ຮຽນຮູ້ເພີ່ມເຕີມ
     .accesskey = L
@@ -628,7 +628,7 @@ urlbar-result-realtime-opt-in-dismiss = ຍົກເລີກ
 urlbar-result-realtime-opt-in-dismiss-all2 = ຢ່າສະແດງຄໍາແນະນໍາເຫຼົ່ານີ້
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = ຢ່າສະແດງຄໍາແນະນໍາໃນຕະຫຼາດ
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ຢ່າສະແດງຄໍາແນະນໍາເຫຼົ່ານີ້
 # This string is shown in the result menu.
@@ -741,7 +741,7 @@ urlbar-group-trending =
     .label = ກຳລັງເປັນທີ່ນິຍົມໃນ { $engine }
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = ຢ່າສະແດງການຄົ້ນຫາທີ່ມີກຳລັງມາແຮງ
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = ຢ່າສະແດງການຄົ້ນຫາທີ່ມີກຳລັງມາແຮງ

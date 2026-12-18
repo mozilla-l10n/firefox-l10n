@@ -318,7 +318,7 @@ menu-tools-turn-on-sync2 =
     .accesskey = n
 menu-tools-sync-now =
     .label = 立刻同步
-    .accesskey = S
+    .accesskey = o
 menu-tools-fxa-re-auth =
     .label = 重新連線到 { -brand-product-name }…
     .accesskey = R
@@ -385,7 +385,7 @@ menu-help-report-deceptive-site =
     .accesskey = D
 menu-help-not-deceptive =
     .label = 這不是詐騙網站…
-    .accesskey = d
+    .accesskey = D
 menu-report-broken-site =
     .label = 回報網站問題
 # This menu item opens the referral page, where the user can invite others to

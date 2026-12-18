@@ -63,7 +63,7 @@ detail-repository-value =
 detail-check-for-updates =
     .label = నవీకరణల కొరకు పరిశీలించు
     .tooltiptext = ఈ పొడిగింత కొరకు నవీకరణలను పరిశీలించు
-    .accesskey = F
+    .accesskey = U
 detail-show-preferences =
     .label =
         { PLATFORM() ->

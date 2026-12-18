@@ -21,7 +21,7 @@ places-empty-bookmarks-folder =
     .label = (रिक्त)
 places-add-bookmark =
     .label = बुकमार्क‌ जोड़ें‌…
-    .accesskey = B
+    .accesskey = k
 places-add-folder-contextmenu =
     .label = फ़ोल्डर जोड़ें…
     .accesskey = F
@@ -58,10 +58,10 @@ places-sortby-name =
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
     .label = बुकमार्क संपादित करें…
-    .accesskey = i
+    .accesskey = E
 places-edit-generic =
     .label = संपादित करें…
-    .accesskey = i
+    .accesskey = E
 # Variables:
 #   $count (number) - The number of pages selected for removal.
 places-delete-page =

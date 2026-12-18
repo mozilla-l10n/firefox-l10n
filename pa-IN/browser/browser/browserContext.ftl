@@ -225,7 +225,7 @@ main-context-menu-open-link-container-tab =
     .accesskey = C
 main-context-menu-open-link-new-window =
     .label = ਨਵੀਂ ਵਿੰਡੋ ‘ਚ ਖੋਲ੍ਹੋ
-    .accesskey = W
+    .accesskey = d
 main-context-menu-open-link-new-private-window =
     .label = ਲਿੰਕ ਨੂੰ ਨਵੀਂ ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋ ‘ਚ ਖੋਲ੍ਹੋ
     .accesskey = P
@@ -252,7 +252,7 @@ main-context-menu-copy-link-simple =
     .accesskey = L
 main-context-menu-preview-link =
     .label = ਲਿੰਕ ਦੀ ਝਲਕ
-    .accesskey = r
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.
@@ -353,7 +353,7 @@ main-context-menu-image-set-image-as-background =
     .accesskey = S
 main-context-menu-image-copy-text =
     .label = ਚਿੱਤਰ ਤੋਂ ਲਿਖਤ ਨੂੰ ਕਾਪੀ ਕਰੋ
-    .accesskey = T
+    .accesskey = x
 main-context-menu-image-info =
     .label = ਚਿੱਤਰ ਦੀ ਜਾਣਕਾਰੀ ਨੂੰ ਵੇਖੋ
     .accesskey = f

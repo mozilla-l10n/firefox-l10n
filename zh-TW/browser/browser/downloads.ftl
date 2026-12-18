@@ -67,7 +67,7 @@ downloads-cancel-download-2 = 取消下載
 
 downloads-cmd-use-system-default =
     .label = 用系統檢視器開啟
-    .accesskey = V
+    .accesskey = I
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = 用 { $handler } 開啟
@@ -132,7 +132,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = 清空下載清單
-    .accesskey = D
+    .accesskey = C
 downloads-cmd-delete-file =
     .label = 刪除
     .accesskey = D

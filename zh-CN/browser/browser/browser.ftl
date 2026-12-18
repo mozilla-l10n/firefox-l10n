@@ -137,7 +137,7 @@ urlbar-result-menu-report-inaccurate-location3 = 报告位置不准确
 urlbar-result-menu-show-less-frequently3 = 减少显示
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = 不再显示天气建议
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -830,7 +830,7 @@ urlbar-result-realtime-opt-in-dismiss = 知道了
 urlbar-result-realtime-opt-in-dismiss-all2 = 不再显示此类建议
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = 不再显示市场建议
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = 不再显示此类建议
 # This string is shown in the result menu.
@@ -882,7 +882,7 @@ urlbar-result-dates-ends-today = { $name } · 今天结束
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = 不显示航班状态建议
-    .accesskey = n
+    .accesskey = o
 urlbar-result-flight-status-status-ontime = 准点
 urlbar-result-flight-status-status-inflight = 飞行中
 urlbar-result-flight-status-status-arrived = 到达
@@ -930,7 +930,7 @@ urlbar-result-sports-game-date-with-time = { $date } { $time }
 urlbar-result-sports-status-live = 进行中
 urlbar-result-sports-status-final = 比赛结束
 urlbar-result-menu-dont-show-sports = 不显示体育建议
-    .accesskey = n
+    .accesskey = o
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1080,7 +1080,7 @@ urlbar-group-trending =
     .label = { $engine } 热门搜索
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = 不再显示热门搜索
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 不再显示热门搜索

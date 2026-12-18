@@ -315,10 +315,10 @@ appmenu-referrals2 =
     .accesskey = r
 appmenu-get-help =
     .label = Get Help
-    .accesskey = H
+    .accesskey = h
 appmenu-help-more-troubleshooting-info =
     .label = More Troubleshooting Information
-    .accesskey = T
+    .accesskey = t
 appmenu-help-share-ideas =
     .label = Share Ideas and Feedback…
     .accesskey = S
@@ -349,7 +349,7 @@ appmenu-help-report-deceptive-site =
     .accesskey = d
 appmenu-help-not-deceptive =
     .label = This isn’t a deceptive site…
-    .accesskey = D
+    .accesskey = d
 
 ## More Tools
 

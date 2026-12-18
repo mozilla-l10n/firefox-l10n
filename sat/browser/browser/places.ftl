@@ -25,12 +25,12 @@ places-open-in-private-window2 =
     .accesskey = P
 places-open-in-private-window =
     .label = ᱱᱟᱶᱟ ᱱᱤᱡᱚᱨ ᱣᱤᱱᱰᱳ ᱨᱮ ᱡᱷᱤᱡᱽ ᱢᱮ
-    .accesskey = P
+    .accesskey = v
 places-empty-bookmarks-folder =
     .label = (ᱮᱠᱷᱮᱱ)
 places-add-bookmark =
     .label = ᱯᱩᱛᱷᱤᱪᱤᱱᱦᱟᱹ ᱥᱮᱞᱮᱫ ᱢᱮ …
-    .accesskey = B
+    .accesskey = k
 places-add-folder-contextmenu =
     .label = ᱯᱚᱴᱚᱢ ᱥᱮᱞᱮᱫᱽ ᱢᱮ …
     .accesskey = F
@@ -73,13 +73,13 @@ places-sortby-name =
 # places-edit-bookmark and places-edit-generic will show one or the other and can have the same access key.
 places-edit-bookmark =
     .label = ᱯᱩᱛᱷᱤᱪᱤᱱᱦᱟᱹ ᱥᱟᱯᱲᱟᱣ ᱢᱮ …
-    .accesskey = i
+    .accesskey = E
 places-edit-generic =
     .label = ᱥᱟᱯᱲᱟᱣ …
-    .accesskey = i
+    .accesskey = E
 places-edit-folder2 =
     .label = ᱯᱚᱴᱚᱢ ᱥᱟᱯᱲᱟᱣ ᱢᱮ …
-    .accesskey = i
+    .accesskey = E
 # Variables
 #   $count (number) - Number of folders to delete
 places-delete-folder =

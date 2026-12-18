@@ -219,7 +219,7 @@ main-context-menu-copy-link-simple =
     .accesskey = ᱱ
 main-context-menu-preview-link =
     .label = ᱞᱤᱝᱠ ᱧᱮᱞᱵᱤᱲᱟᱹᱣ ᱢᱮ
-    .accesskey = r
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.

@@ -137,7 +137,7 @@ urlbar-result-menu-report-inaccurate-location3 = 부정확한 위치 신고
 urlbar-result-menu-show-less-frequently3 = 덜 자주 보기
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = 날씨 제안을 표시하지 않음
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -830,7 +830,7 @@ urlbar-result-realtime-opt-in-dismiss = 닫기
 urlbar-result-realtime-opt-in-dismiss-all2 = 이 제안을 표시하지 않음
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = 시장 제안을 표시하지 않음
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = 이 제안을 표시하지 않음
 # This string is shown in the result menu.
@@ -882,7 +882,7 @@ urlbar-result-dates-ends-today = { $name } · 오늘 종료
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = 항공편 운항 상태 제안을 표시하지 않음
-    .accesskey = n
+    .accesskey = o
 urlbar-result-flight-status-status-ontime = 정시
 urlbar-result-flight-status-status-inflight = 운항 중
 urlbar-result-flight-status-status-arrived = 도착
@@ -930,7 +930,7 @@ urlbar-result-sports-game-date-with-time = { $date } { $time }
 urlbar-result-sports-status-live = 라이브
 urlbar-result-sports-status-final = 결승
 urlbar-result-menu-dont-show-sports = 스포츠 제안을 표시하지 않음
-    .accesskey = n
+    .accesskey = o
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1080,7 +1080,7 @@ urlbar-group-trending =
     .label = { $engine } 인기
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = 인기 검색어를 표시하지 않음
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 인기 검색어를 표시하지 않음

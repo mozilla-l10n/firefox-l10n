@@ -61,7 +61,7 @@ downloads-cancel-download-2 = దింపుకోలును రద్దు�
 
 downloads-cmd-use-system-default =
     .label = వ్యవస్థ దర్శనిలో తెరువు
-    .accesskey = V
+    .accesskey = I
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = { $handler }లో తెరువు
@@ -115,7 +115,7 @@ downloads-cmd-clear-list =
     .accesskey = అ
 downloads-cmd-clear-downloads =
     .label = దింపుకోళ్ళను శుభ్రంచేయి
-    .accesskey = D
+    .accesskey = C
 downloads-cmd-delete-file =
     .label = తొలగించు
     .accesskey = D

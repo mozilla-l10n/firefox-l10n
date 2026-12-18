@@ -67,7 +67,7 @@ downloads-cancel-download-2 = Anulează descărcarea
 
 downloads-cmd-use-system-default =
     .label = Deschide în lectorul de sistem
-    .accesskey = V
+    .accesskey = i
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = Deschide în { $handler }

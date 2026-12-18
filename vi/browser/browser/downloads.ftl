@@ -67,7 +67,7 @@ downloads-cancel-download-2 = Hủy bỏ tải xuống
 
 downloads-cmd-use-system-default =
     .label = Mở trong Trình xem hệ thống
-    .accesskey = V
+    .accesskey = I
 # This version is shown when the download's mime type has a valid file handler.
 downloads-cmd-use-system-default-named =
     .label = Mở trong { $handler }

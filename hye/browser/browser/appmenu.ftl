@@ -212,7 +212,7 @@ appmenu-help-exit-troubleshoot-mode =
 
 appmenu-help-report-deceptive-site =
     .label = Զեկուցել խաբուսիկ կայքի մասին…
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = Սա խաբուսիկ կայք չէ…
     .accesskey = d

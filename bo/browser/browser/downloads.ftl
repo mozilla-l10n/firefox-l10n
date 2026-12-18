@@ -62,7 +62,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = མར་འཇུག་ཡོངས་གཙང་དག་བཟོ་བ
-    .accesskey = D
+    .accesskey = C
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = མར་འཇུག་བྱེད་དུ་འཇུག་པ

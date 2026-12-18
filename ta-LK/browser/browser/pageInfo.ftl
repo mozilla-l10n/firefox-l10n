@@ -60,7 +60,7 @@ media-save-as =
     .accesskey = A
 media-save-image-as =
     .label = இப்படி சேமி...
-    .accesskey = e
+    .accesskey = v
 
 perm-tab =
     .label = அனுமதிகள்

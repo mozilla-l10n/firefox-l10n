@@ -140,7 +140,7 @@ urlbar-result-menu-report-inaccurate-location3 = گوزارش جاگه نا دی
 urlbar-result-menu-show-less-frequently3 = دؽر و دؽر تر نشووݩ بڌه
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = پؽشنهاڌا ٱو وو هوا ن نشووݩ مڌه
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -796,7 +796,7 @@ urlbar-result-realtime-opt-in-dismiss = رڌ کردن
 urlbar-result-realtime-opt-in-dismiss-all2 = ای پؽشنهاڌا ن نشووݩ مڌه
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = پؽشنهاڌا بازار ن نشووݩ مڌه
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ای پؽشنهاڌا ن نشووݩ مڌه
 # This string is shown in the result menu.
@@ -1032,7 +1032,7 @@ urlbar-group-trending =
     .label = ترند من { $engine }
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = پیتینیڌنا ترند ن نشووݩ مڌین
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = پیتینیڌنا ترند ن نشووݩ مڌین

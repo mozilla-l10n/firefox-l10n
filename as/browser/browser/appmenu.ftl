@@ -182,7 +182,7 @@ appmenu-help-exit-troubleshoot-mode =
 
 appmenu-help-report-deceptive-site =
     .label = প্ৰবঞ্চক ছাইটৰ কথা সদৰি কৰক…
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = এইটো প্ৰবঞ্চক ছাইট নহয়…
     .accesskey = d

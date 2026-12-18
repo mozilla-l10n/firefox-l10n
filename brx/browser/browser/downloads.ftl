@@ -54,7 +54,7 @@ downloads-cmd-remove-from-history =
     .accesskey = e
 downloads-cmd-clear-downloads =
     .label = डाउनल'डफोरखौ खोमोर
-    .accesskey = D
+    .accesskey = C
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = डाउनॱलद खालामनो गनायथि होर

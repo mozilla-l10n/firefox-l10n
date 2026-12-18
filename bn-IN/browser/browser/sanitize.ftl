@@ -66,7 +66,7 @@ item-cookies =
 
 item-active-logins =
     .label = সক্রিয় প্লাগ-ইন
-    .accesskey = L
+    .accesskey = l
 
 item-cache =
     .label = ক্যাশে

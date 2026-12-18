@@ -168,7 +168,7 @@ appmenu-help-report-deceptive-site =
     .accesskey = K
 appmenu-help-not-deceptive =
     .label = Ya´a ntu kuvi iin nuu kantu´un…
-    .accesskey = D
+    .accesskey = d
 
 ## More Tools
 

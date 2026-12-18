@@ -71,7 +71,7 @@ detail-repository-value =
 detail-check-for-updates =
     .label = Nana'uì' sa Nahuin nakà doj
     .tooltiptext = Nana'uì' sa' ga'ue nahuin nakà riña komplementô nan
-    .accesskey = F
+    .accesskey = U
 detail-show-preferences =
     .label =
         { PLATFORM() ->

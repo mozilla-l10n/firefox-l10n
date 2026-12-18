@@ -203,7 +203,7 @@ appmenu-about =
     .accesskey = A
 appmenu-get-help =
     .label = ទទួលបានជំនួយ
-    .accesskey = H
+    .accesskey = h
 appmenu-help-more-troubleshooting-info =
     .label = ព័ត៌មាន​អំពី​ដំណោះស្រាយ​បញ្ហាបន្ថែម
     .accesskey = t
@@ -228,7 +228,7 @@ appmenu-help-exit-troubleshoot-mode =
 
 appmenu-help-report-deceptive-site =
     .label = រាយការណ៍​អំពី​វេបសាយ​បញ្ឆោត…
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = នេះ​មិនមែន​ជា​វេបសាយ​បញ្ឆោត​ទេ…
     .accesskey = d

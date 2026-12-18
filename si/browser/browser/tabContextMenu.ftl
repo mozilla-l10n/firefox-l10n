@@ -104,7 +104,7 @@ tab-context-close-multiple-tabs2 =
     .accesskey = M
 tab-context-close-duplicate-tabs =
     .label = අනුපිටපත් පටිති වසන්න
-    .accesskey = u
+    .accesskey = x
 # The following string is displayed on a menuitem "Close Multiple", this closes all duplicate tabs of the selected tab in the tabstrip.
 tab-context-close-duplicate-tabs-alt =
     .label = පටිති අනුපිටපත්

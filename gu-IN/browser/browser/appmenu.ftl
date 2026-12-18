@@ -69,7 +69,7 @@ appmenu-about =
 
 appmenu-help-report-deceptive-site =
     .label = ભ્રામક સાઇટની જાણ કરો ...
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = આ એક ભ્રામક સાઇટ નથી…
     .accesskey = d

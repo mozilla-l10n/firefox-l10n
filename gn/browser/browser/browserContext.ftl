@@ -222,10 +222,10 @@ main-context-menu-open-link-split-view =
     .accesskey = M
 main-context-menu-open-link-container-tab =
     .label = Juajuha tendayke pyahu ñongatuhápe jeike
-    .accesskey = b
+    .accesskey = w
 main-context-menu-open-link-new-window =
     .label = Ovetã pyahu joajuhápe jeike
-    .accesskey = W
+    .accesskey = d
 main-context-menu-open-link-new-private-window =
     .label = Ovetã ñemi pyahu joajuhápe jeike
     .accesskey = P
@@ -252,7 +252,7 @@ main-context-menu-copy-link-simple =
     .accesskey = L
 main-context-menu-preview-link =
     .label = Juajuha jehecha ypy
-    .accesskey = r
+    .accesskey = J
 # "Copy Clean Link" means that Firefox will remove things from the link you
 # copied, like items that identify you for advertising purposes, and other items
 # sites add into URLs to help them deliver a certain browsing experience.

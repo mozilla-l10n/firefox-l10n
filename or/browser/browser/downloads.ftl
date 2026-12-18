@@ -51,7 +51,7 @@ downloads-cmd-remove-from-history =
     .accesskey = e
 downloads-cmd-clear-downloads =
     .label = ଆହରଣଗୁଡ଼ିକୁ ସଫା କରନ୍ତୁ
-    .accesskey = D
+    .accesskey = C
 
 ##
 

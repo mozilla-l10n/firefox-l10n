@@ -52,7 +52,7 @@ downloads-cancel-download-2 = ডাউনল'ড বাতিল কৰক
 
 downloads-cmd-use-system-default =
     .label = ছিষ্টেম ভিউৱাৰত খোলক
-    .accesskey = V
+    .accesskey = I
 # We can use the same accesskey as downloads-cmd-always-open-similar-files.
 # Both should not be visible in the downloads context menu at the same time.
 downloads-cmd-always-use-system-default =
@@ -79,7 +79,7 @@ downloads-cmd-clear-list =
     .accesskey = a
 downloads-cmd-clear-downloads =
     .label = ডাউনল'ডসমূহ পৰিষ্কাৰ কৰক
-    .accesskey = D
+    .accesskey = C
 # This command is shown in the context menu when downloads are blocked.
 downloads-cmd-unblock =
     .label = ডাউনল'ডৰ অনুমতি দিয়ক

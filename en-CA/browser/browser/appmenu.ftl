@@ -349,7 +349,7 @@ appmenu-help-report-deceptive-site =
     .accesskey = d
 appmenu-help-not-deceptive =
     .label = This isn’t a deceptive site…
-    .accesskey = D
+    .accesskey = d
 
 ## More Tools
 

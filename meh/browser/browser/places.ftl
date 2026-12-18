@@ -66,7 +66,7 @@ places-sortby-name =
     .accesskey = r
 places-edit-generic =
     .label = Natee…
-    .accesskey = i
+    .accesskey = E
 # Managed bookmarks are created by enterprise policy and cannot be changed by the user.
 managed-bookmarks =
     .label = Tetiñu da marcadores

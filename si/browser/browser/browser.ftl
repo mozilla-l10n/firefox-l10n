@@ -587,7 +587,7 @@ urlbar-group-trending =
     .label = { $engine } හි නැඟී එන
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = නැඟී එන සෙවුම් නොපෙන්වන්න
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = නැඟී එන සෙවුම් නොපෙන්වන්න

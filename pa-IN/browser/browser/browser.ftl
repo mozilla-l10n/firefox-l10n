@@ -141,7 +141,7 @@ urlbar-result-menu-report-inaccurate-location3 = ਗਲਤ ਟਿਕਾਣੇ �
 urlbar-result-menu-show-less-frequently3 = ਘੱਟ ਵਾਰੀ ਦਿਖਾਓ
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = ਮੌਸਮੀ ਸੁਝਾਅ ਨਾ ਦਿਖਾਓ
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -852,7 +852,7 @@ urlbar-result-realtime-opt-in-dismiss = ਖ਼ਾਰਜ ਕਰੋ
 urlbar-result-realtime-opt-in-dismiss-all2 = ਇਹ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = ਮਾਰਕੀਟ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = ਇਹ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
 # This string is shown in the result menu.
@@ -916,7 +916,7 @@ urlbar-result-dates-ends-today = { $name } · ਅੱਜ ਖਤਮ ਹੋਣਾ �
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = ਫਲਾਈਟ ਦੀ ਸਥਿਤੀ ਬਾਰੇ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
-    .accesskey = n
+    .accesskey = o
 urlbar-result-flight-status-status-ontime = ਸਮੇਂ ਸਿਰ
 urlbar-result-flight-status-status-inflight = ਹਵਾ ਵਿੱਚ
 urlbar-result-flight-status-status-arrived = ਪਹੁੰਚੀ
@@ -964,7 +964,7 @@ urlbar-result-sports-game-date-with-time = { $date } ਨੂੰ { $time } ਵਜ�
 urlbar-result-sports-status-live = ਲਾਈਵ
 urlbar-result-sports-status-final = ਫਾਈਨਲ
 urlbar-result-menu-dont-show-sports = ਖੇਡਾਂ ਲਈ ਸੁਝਾਅ ਨਾ ਵੇਖਾਓ
-    .accesskey = n
+    .accesskey = o
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1114,7 +1114,7 @@ urlbar-group-trending =
     .label = { $engine } ਉੱਤੇ ਰੁਝਾਨ
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = ਖੋਜਾਂ ਦੇ ਰੁਝਾਨ ਨਾ ਦਿਖਾਓ
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = ਖੋਜਾਂ ਦੇ ਰੁਝਾਨ ਨਾ ਦਿਖਾਓ

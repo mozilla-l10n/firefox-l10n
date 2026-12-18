@@ -47,7 +47,7 @@ downloads-cmd-remove-from-history =
     .accesskey = ہ
 downloads-cmd-clear-downloads =
     .label = ڈاون لوڈ کْریو کْلیر&
-    .accesskey = D
+    .accesskey = C
 
 ##
 

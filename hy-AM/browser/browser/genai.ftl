@@ -128,14 +128,14 @@ genai-menu-choose-chatbot =
     .label = Ընտրեք ԱԲ չաթ բոտ
 genai-menu-ask-generic-2 =
     .label = Հարցնել ԱԲ չաթ բոտին
-    .accesskey = h
+    .accesskey = z
 # $provider (string) - name of the provider
 genai-menu-ask-provider-2 =
     .label = Հարցնել { $provider }-ին
-    .accesskey = h
+    .accesskey = z
 genai-menu-no-provider-2 =
     .label = Հարցնել ԱԲ չաթբոտին
-    .accesskey = h
+    .accesskey = z
 genai-menu-ask-smart-window =
     .label = Հարցնել…
     .accesskey = z

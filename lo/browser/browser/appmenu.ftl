@@ -232,7 +232,7 @@ appmenu-help-exit-troubleshoot-mode =
 
 appmenu-help-report-deceptive-site =
     .label = ລາຍງາຍເວັບໄຊທ໌ປອມແປງ…
-    .accesskey = D
+    .accesskey = d
 appmenu-help-not-deceptive =
     .label = ນີ້ບໍ່ແມ່ນເວັບໄຊທ໌ປອມແປງ…
     .accesskey = ປ
