@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animacije pote
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Zmylk při analyzowanju CSS.
 css-declaration-dropped = Deklaracija wuwostajena.
 css-declaration-skipped = K přichodnej deklaraciji skočene.
 css-declaration-expected = Deklaracija wočakowana, ale '{ $snippet }' namakany.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Njewočakowany token znutřka @namespace: '{ $s
 css-keyframes-bad-name = Identifikator za mjeno prawidła @keyframes wočakowany.
 css-import-rule-disallowed = Prawidła @import hišće w spłodźenych stilowych předłohach płaćiwe njejsu.
 css-unknown-font-face-descriptor = Njeznaty deskriptor '{ $snippet }' w prawidle @font-face.
+css-unknown-view-transition-descriptor = Njeznaty deskriptor '{ $snippet }' w prawidle @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

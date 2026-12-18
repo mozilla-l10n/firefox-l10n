@@ -802,6 +802,7 @@ smartbar-command-tasks-header = Nadawki
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
 smartbar-command-watch-keywords = wobkedźbować
+smartbar-command-watch-description = Dajće sej informować, hdyž so strony měnjeja
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Wjace nadawkowych typow bórze přińdźe
