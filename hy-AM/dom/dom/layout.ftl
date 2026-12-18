@@ -9,6 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = <area shape="rect"> շաղկապի «coords» հատկանիշը «ձախ,վեր,աջ,վար» ձեվին չի համապատասխանում:
+layout-image-map-circle-wrong-number-of-coords = <area shape="circle"> շաղկապի «coords» հատկանիշը "center-x,center-y,radius" տեսքի չէ:
+layout-image-map-circle-negative-radius = <area shape="circle"> շաղկապի «coords» հատկանիշի արժեքը բացասական շառավիղ է:
+layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> շաղկապի «coords» հատկանիշը «x1,y1,x2,y2 ...» տեսքի չէ:
+layout-image-map-poly-odd-number-of-coords = <area shape="poly"> շաղկապի «coords» հատկանիշին պակասում է վերջին «y» կորդինատը (ճիշտ տեսքն այսպիսին է՝. «x1,y1,x2,y2 ...»):
 
 ##
 
@@ -43,6 +48,7 @@ layout-compositor-animation-warning-transform-frame-inactive = Շարժապատ�
 layout-compositor-animation-warning-transform-blocked-by-important-rules = Փոխակերպիչի շարժապատկերը չի կարող գործադրվել գրաշարի վրա, որովհետև փոխակերպիչի հետ կապված հատկությունները գերադասվում են կարևոր կանոններով
 layout-compositor-animation-warning-opacity-frame-inactive = Շարժապատկերը չի կարող գործադրվել գրաշարի վրա, որովհետև շրջանակը գործուն չի նշվել «անթափանցիկ» շարժապատկերի համար
 layout-compositor-animation-warning-has-rendering-observer = Շարժապատկերում չի կարող գործադրվել գրաշարի վրա, քանի որ տարրն ունի դիտորդներ (-moz-element or SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = «background-color»-ի անիմացիաները չեն կարող աշխատեցվել կոմպոզիտորի վրա «current-color» առանցքային շրջանակով։
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
