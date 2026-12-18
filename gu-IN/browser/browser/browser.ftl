@@ -473,6 +473,7 @@ dynamic-shortcut-tooltip-bookmarks-menu = તમારાં બુમાર્�
 dynamic-shortcut-tooltip-reload = હાલનાં પૃષ્ઠનો ({ $shortcut }) ફરીથી લોડ કરો
 dynamic-shortcut-tooltip-stop = આ પૃષ્ઠ લોડ કરવાનું રોકો ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = ચાલતા ડાઉનલોડ ({ $shortcut }) ની પ્રગતિને દર્શાવો
+dynamic-shortcut-tooltip-fullscreen = સંપૂર્ણ સ્ક્રીન ({ $shortcut }) માં વિન્ડોને દર્શાવો
 dynamic-shortcut-tooltip-new-window = નવી વિન્ડોને ખોલો ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = નવી ટૅબને ખોલો ({ $shortcut })
