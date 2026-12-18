@@ -741,6 +741,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = i-Reload ang pahinang ito ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Ihinto ang paglo-load ng pahinang ito ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Ipakita ang pagsulong sa mga kasalukuyang download ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Magbukas ng bagong window ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
@@ -748,6 +750,8 @@ dynamic-shortcut-tooltip-new-tab = Magbukas ng bagong tab ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Magbukas ng bagong tab ({ $shortcut })
     Pindutin nang ilang segundo para magbukas ng bagong container tab
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = I-reset ang zoom level ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
