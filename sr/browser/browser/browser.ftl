@@ -1297,6 +1297,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Поново учитај тренутну страницу ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Заустави учитавање ове странице ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Прикажи напредак тренутних преузимања ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Прикажи прозор у режиму целог екрана ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Отвори нови прозор ({ $shortcut })
@@ -1305,6 +1307,8 @@ dynamic-shortcut-tooltip-new-tab = Отвори нов језичак ({ $shortc
 dynamic-shortcut-tooltip-new-tab-container =
     Отвори нови језичак ({ $shortcut })
     Притисните и задржите да бисте отворили нови језичак у контејнеру
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Врати оригиналну величину ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Умањи ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = Укључи/искључи приказ читача ({ $shortcut })
 
