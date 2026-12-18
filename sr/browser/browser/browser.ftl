@@ -1305,6 +1305,8 @@ dynamic-shortcut-tooltip-new-tab = Отвори нов језичак ({ $shortc
 dynamic-shortcut-tooltip-new-tab-container =
     Отвори нови језичак ({ $shortcut })
     Притисните и задржите да бисте отворили нови језичак у контејнеру
+dynamic-shortcut-tooltip-zoom-out = Умањи ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Укључи/искључи приказ читача ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
