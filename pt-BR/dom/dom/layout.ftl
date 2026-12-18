@@ -9,9 +9,17 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = O atributo “coords” do tag <area shape="rect"> não está no formato “left,top,right,bottom”.
+layout-image-map-circle-wrong-number-of-coords = O atributo “coords” do tag <area shape="circle"> não está no formato “center-x,center-y,radius”.
+layout-image-map-circle-negative-radius = O atributo “coords” do tag <area shape="circle"> tem raio negativo.
+layout-image-map-poly-wrong-number-of-coords = O atributo “coords” attribute do tag <area shape="poly"> não está no formato “x1,y1,x2,y2 …”.
+layout-image-map-poly-odd-number-of-coords = O atributo “coords” do tag <area shape="poly"> não tem a última coordenada “y” (o formato correto é “x1,y1,x2,y2 …”).
 
 ##
 
+# Variables:
+#   $url (String) - URL of a page with more information about scroll-linked effects.
+layout-scroll-linked-effect-found = Este site parece usar um efeito de posicionamento scroll-linked. Isso pode não funcionar bem com panning assíncrono. Consulte mais detalhes em { $url } e participe da discussão sobre ferramentas e recursos relacionados!
 # Variables:
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
