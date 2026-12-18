@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = נ
 profile-has-selectable-profiles-title = לא ניתן למחוק פרופיל המקושר לפרופילים אחרים
 profile-has-selectable-profiles-message = כדי למחוק את פרופיל זה, יש לפתוח אותו ולבחור באפשרות ״ניהול פרופילים״ ממקטע הפרופילים בתפריט של { -brand-short-name }. לאחר מחיקת כל פרופיל נוסף שיצרת כאן, יהיה ניתן לחזור אל about:profiles ולמחוק פרופיל זה.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = הפעלת { -brand-short-name } מחדש
+profile-selection-flush-failed-exit-button = יציאה
