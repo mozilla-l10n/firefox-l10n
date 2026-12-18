@@ -9,6 +9,10 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Atribut „coords“ prvku <area shape="rect"> není v požadovaném formátu „left,top,right,bottom“.
+layout-image-map-circle-wrong-number-of-coords = Atribut „coords“ prvku <area shape="circle"> není v požadovaném formátu „center-x,center-y,radius“.
+layout-image-map-circle-negative-radius = Atribut „coords“ prvku <area shape="circle"> má záporný poloměr.
+layout-image-map-poly-wrong-number-of-coords = Atribut „coords“ prvku <area shape="poly"> není v požadovaném formátu „x1,y1,x2,y2“.
 layout-image-map-poly-odd-number-of-coords = Atribut „coords“ prvku <area shape="poly"> postrádá poslední „y“ souřadnici. Správný formát je „x1,y1,x2,y2“.
 
 ##
