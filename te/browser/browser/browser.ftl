@@ -791,11 +791,15 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = ప్రస్తుత పేజీని రీలోడ్ చెయ్యి ({ $shortcut })
+dynamic-shortcut-tooltip-stop = ఈ పేజీని లోడు చెయ్యడం ఆపివేయి ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = అవుతున్న దింపుకోళ్ళ ప్రగతిని చూపించు ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = విండోని నిండుతెరలో చూపించు ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = ఒక కొత్త విండోని తెరువు ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = ఒక కొత్త ట్యాబుని తెరువు ({ $shortcut })
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = జూమ్ స్థాయిని పునరుద్ధరించు ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
