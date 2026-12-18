@@ -27,7 +27,7 @@ graph-week-summary-private-window = Sledovacie prvky zablokované aplikáciou { 
 protection-report-webpage-title = Nástenka ochrany súkromia
 protection-report-page-content-title = Nástenka ochrany súkromia
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
-protection-report-page-summary = { -brand-short-name } chráni vaše súkromie počas prehliadania. Toto je prehľad ochranných nástrojov, s ktorými máte kontrolu nad svojou online bezpečnosťou.
+protection-report-page-summary = { -brand-short-name } dokáže chrániť vaše súkromie počas prehliadania. Toto je prehľad ochranných nástrojov, s ktorými máte kontrolu nad svojou online bezpečnosťou.
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
 protection-report-page-summary-default = { -brand-short-name } chráni vaše súkromie počas prehliadania. Toto je prehľad ochranných nástrojov, s ktorými máte kontrolu nad svojou online bezpečnosťou.
 protection-report-settings-link = Spravovať nastavenie súkromia a bezpečnosti

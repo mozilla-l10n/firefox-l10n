@@ -68,7 +68,7 @@ more-from-moz-firefox-mobile-email-link = Poslať odkaz na stiahnutie e‑mailom
 ## .label (title) and .description for a moz-fieldset inside a moz-card.
 
 more-from-moz-mozilla-monitor-card =
-    .description = Vďaka bezplatnému skenovaniu zistite, či boli vaše osobné údaje súčasťou úniku údajov.
+    .description = Vďaka bezplatnému skenovaniu zistite, kde boli vaše osobné údaje zverejnené online.
     .label = { -mozmonitor-brand-name }
 more-from-moz-mozilla-vpn-card =
     .description = Získajte dodatočnú ochranu pre všetky aplikácie – nielen pre váš prehliadač. Chráňte svoje údaje na verejných sieťach Wi‑Fi a nezabezpečených sieťach.
@@ -80,7 +80,7 @@ more-from-moz-mdn-card =
     .description = Naučte sa vývoj webových stránok s bezplatnými a komplexnými sprievodcami a referenciami.
     .label = { -mdn-brand-name }
 more-from-moz-thunderbird-card =
-    .description = Získajte prístup ku všetkým svojim e‑mailom, kalendárom a kontaktom v jednej rýchlej aplikácii. Filtrujte a usporiadajte ich tak, ako chcete.
+    .description = Získajte prístup ku všetkým svojim e‑mailom, kalendárom a kontaktom v jednej rýchlej aplikácii.
     .label = { -thunderbird-brand-name }
 more-from-moz-firefox-enterprise-card =
     .description = Správa prehliadačov pre regulované a na zabezpečenie citlivé organizácie.

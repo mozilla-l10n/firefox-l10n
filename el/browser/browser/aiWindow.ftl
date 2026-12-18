@@ -550,11 +550,52 @@ smartwindow-tasks-pause-button = Παύση
 smartwindow-tasks-resume-button = Συνέχιση
 smartwindow-tasks-check-now-button =
     .label = Έλεγχος τώρα
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Δημιουργία…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Επανάληψη
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Δημιουργία εργασίας
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Υποχρεωτικό
 
 ## Page Content - Strings displayed on the task alerts page
 
+smartwindow-tasks-page-title = Εργασίες
+smartwindow-tasks-page-create-button = Δημιουργία εργασίας
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } από { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Εμφάνιση { $count } ακόμη
+       *[other] Εμφάνιση { $count } ακόμη
+    }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Εμφάνιση λιγότερων
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Εισαγάγετε ένα όνομα για αυτήν την εργασία.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Εισαγάγετε ένα έγκυρο URL.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -571,4 +612,11 @@ smartwindow-tasks-status-paused = Σε παύση
 
 ## Alert deletion confirmation
 
+smartwindow-tasks-delete-dialog-title = Διαγραφή εργασίας;
 smartwindow-tasks-delete-dialog-confirm-button = Διαγραφή
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Εργασίες

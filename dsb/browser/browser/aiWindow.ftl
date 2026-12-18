@@ -873,6 +873,10 @@ smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } jo
 smartwindow-tasks-history-error-auth = { -smart-window-brand-name } se pomina, až se pla { -mozilla-account-brand-name } pśizjawjaśo, togodla njejo se nic pśirownało. Gaž se pśizjawjaśo, dejała pśiduca kontrola funkcioněrowaś.
 smartwindow-tasks-history-error-content-extraction = Toś ten bok njedajo se cytaś – jo se snaź pśesunuł abo wulašował. Kontrolěrujśo adresu, kótaraž jo se składła za toś ten nadawk.
 smartwindow-tasks-history-error-canceled = Sćo zastajił toś tu kontrolu, nježli až jo se skóńcyła, togodla njejo se nic pśirownało.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } jo se zacynił, mjaztym až toś ta kontrola běžy, togodla njejo se nic pśirownało. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } njejo mógło słužbu dojśpiś, kótaraž boki cyta. Njejo se nic pśirownało. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } njejo mógło instrukcije za toś tu kontrolu zacytaś, togodla njejo se nic pśirownało. Toś ten nadawk buźo to za pśiducy planowany cas znowego wopytaś.
+smartwindow-tasks-history-error-unknown = Pla nas njejo něco se raźiło a toś ta kontrola njejo se wuwjadła. Nic njejo se pśirownało.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

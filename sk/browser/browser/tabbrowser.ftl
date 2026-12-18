@@ -538,7 +538,7 @@ tabbrowser-tab-label-tab-split-view-left = { $label }, Rozdelené zobrazenie vľ
 # "right" corresponds to the visual position. Translate literally; do not swap for RTL languages.
 # Variables:
 #   $label (String): the text label of the tab visible in the tab strip
-tabbrowser-tab-label-tab-split-view-right = { $label }, Rozdeliť zobrazenie vpravo
+tabbrowser-tab-label-tab-split-view-right = { $label }, Rozdelené zobrazenie vpravo
 
 ## Manage Split View (icon in the address bar & three-dot menu in the footer)
 

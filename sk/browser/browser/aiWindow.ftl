@@ -429,6 +429,14 @@ ai-smart-form-fill-autocomplete-open-tabs = Otvorte stránky súvisiace s týmto
 ai-smart-form-fill-close-review-button =
     .label = Zavrieť
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } zdroj
+        [few] { $count } zdroje
+       *[other] { $count } zdrojov
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -440,12 +448,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Upraviť zdroje
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Úprava zdrojov
+ai-smart-form-fill-saved-addresses-heading = Uložené adresy
 ai-smart-form-fill-suggested-tabs-heading = Navrhované karty
 ai-smart-form-fill-other-tabs-heading = Ostatné karty
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Prepnúť výber karty “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Prepnúť výber uloženej adresy “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Zrušiť
 ai-smart-form-fill-accept-tab-select-button =
@@ -487,6 +500,20 @@ ai-smart-form-fill-error-heading = Návrhy sa nepodarilo pridať
 ai-smart-form-fill-error-description = Niečo sa pokazilo. Ak to chcete skúsiť znova, označte pole formulára a zvoľte Vyplniť zo zdrojov.
 ai-smart-form-fill-try-again-button =
     .label = Skúsiť znova
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Úlohy
+    .tooltiptext = Úlohy
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Úlohy
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Nové zhody
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Nedávne
+smartwindow-tasks-panel-empty-title = Venujte menej času kontrole
 
 ## AI Tasks
 
@@ -559,3 +586,18 @@ smartwindow-tasks-pause-button = Pozastaviť
 smartwindow-tasks-resume-button = Pokračovať
 smartwindow-tasks-check-now-button =
     .label = Skontrolovať teraz
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Znova
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Nová úloha
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Povinné pole
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Úlohy
+smartwindow-tasks-page-create-button = Vytvoriť úlohu

@@ -64,7 +64,7 @@ protections-panel-not-found-label = Nič nebolo zistené
 
 ## Smartblock strings
 
-protections-panel-smartblock-desc-label = { -brand-short-name } na tejto stránke blokuje sledovanie obsahu, pokiaľ to nepovolíte.
+protections-panel-smartblock-desc-label = { -brand-short-name } na tejto stránke blokuje sledovací obsah, pokiaľ to nepovolíte.
 # Variables
 #  $trackername (String): the name of the tracker that is currently being blocked.
 protections-panel-smartblock-blocking-toggle =

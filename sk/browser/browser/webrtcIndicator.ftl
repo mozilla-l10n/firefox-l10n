@@ -170,7 +170,7 @@ webrtc-allow-share-screen-and-audio-capture-unsafe-delegation = Chcete povoliť 
 
 ##
 
-webrtc-share-screen-warning = Obrazovku zdieľajte len so stránkami, ktorým veríte. Zdieľanie môže umožniť klamlivým stránkam sledovať vaše prehliadanie a ukradnúť vaše osobné údaje.
+webrtc-share-screen-warning = Obrazovku zdieľajte len so stránkami, ktorým veríte. Zdieľanie môže umožniť klamlivým stránkam prehliadať web vo vašom mene a ukradnúť vaše osobné údaje.
 webrtc-share-browser-warning = { -brand-short-name } zdieľajte len so stránkami, ktorým veríte. Zdieľanie môže umožniť klamlivým stránkam sledovať vaše prehliadanie a ukradnúť vaše osobné údaje.
 webrtc-pick-window-or-screen = Vybrať okno alebo obrazovku
 webrtc-share-entire-screen = Celá obrazovka

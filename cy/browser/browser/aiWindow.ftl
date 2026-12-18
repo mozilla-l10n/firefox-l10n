@@ -435,6 +435,17 @@ ai-smart-form-fill-autocomplete-open-tabs = Agorwch dudalennau sy'n gysylltiedig
 ai-smart-form-fill-close-review-button =
     .label = Cau
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } ffynhonnell
+        [zero] { $count } ffynhonnell
+        [two] { $count } ffynhonnell
+        [few] { $count } ffynhonnell
+        [many] { $count } ffynhonnell
+       *[other] { $count } ffynhonnell
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -449,12 +460,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Golygu ffynonellau
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Golygu'r ffynonellau
+ai-smart-form-fill-saved-addresses-heading = Cyfeiriadau wedi'u cadw
 ai-smart-form-fill-suggested-tabs-heading = Tabiau sy'n cael eu hawgrymu
 ai-smart-form-fill-other-tabs-heading = Tabiau eraill
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Toglo'r dewis tab ar gyfer “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Toglo'r dewis cyfeiriad sydd wedi'i gadw ar gyfer "{ $address }"
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Diddymu
 ai-smart-form-fill-accept-tab-select-button =
@@ -499,3 +515,14 @@ ai-smart-form-fill-error-heading = Heb ychwanegu awgrymiadau
 ai-smart-form-fill-error-description = Aeth rhywbeth o'i le. I geisio eto, dewiswch faes ffurflen a dewiswch Llanw o ffynonellau.
 ai-smart-form-fill-try-again-button =
     .label = Ceisio eto
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tasgau
+    .tooltiptext = Tasgau
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tasgau
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Cydweddiadau newydd

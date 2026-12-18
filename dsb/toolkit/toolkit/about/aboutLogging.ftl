@@ -19,6 +19,7 @@ about-logging-copy-as-url = Aktualne nastajenja ako URL kopěrowaś
 about-logging-url-copied = Pśizjawjeńske nastajenja su se kopěrowali do mjazywótkłada ako pśednastajony URL.
 about-logging-buttons-disabled = Protokolěrowanje jo pśez wariable wokoliny konfigurěrowane, dynamiska konfiguracija njejo k dispoziciji.
 about-logging-some-elements-disabled = Protokolěrowanje jo pśez URL konfigurěrowane, někotare konfiguraciske nastajenja njejsu k dispoziciji
+about-logging-log-modules-required = Wubjeŕśo pśednastajenje za protokolěrowanje abo zapódajśo protokolowe module, aby protokolěrowanje zachopił.
 about-logging-info = Info:
 about-logging-log-modules-selection = Wuběrk protokolowych modulow
 about-logging-new-log-modules = Nowe protokolowe module:
