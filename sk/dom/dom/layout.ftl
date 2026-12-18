@@ -9,6 +9,7 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
+layout-image-map-rect-bounds-error = Atribút "coords" príkazu <area shape="rect"> nie je vo formáte "left,top,right,bottom".
 
 ##
 
