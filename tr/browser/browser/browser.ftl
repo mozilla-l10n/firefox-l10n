@@ -1383,6 +1383,8 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-reload = Geçerli sayfayı tazele ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Sayfayı yüklemeyi durdur ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Devam eden indirme işlemlerinin durumunu göster ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Pencereyi tam ekran olarak göster ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Yeni bir pencere aç ({ $shortcut })
