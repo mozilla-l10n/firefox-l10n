@@ -28,3 +28,47 @@ profile-manager-work-offline =
 profile-manager-use-selected =
     .label = Usar o perfil seleccionado sen preguntar ao inicio
     .accesskey = s
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = Perfil: '{ $name }' - Ruta: '{ $path }'
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = Seleccionar perfil
+profile-selection-no-profile-selected-message = Seleccione un perfil para iniciar { -brand-short-name } ou cree un novo perfil.
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = Renomear perfil
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = Renomear o perfil "{ $name }" como:
+profile-selection-invalid-name-title = Nome de perfil non válido
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = Non está permitido o nome de perfil "{ $name }".
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = Eliminar perfil
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    Se elimina un perfil non estará dispoñíbel na lista e non será posíbel desfacer esta acción.
+    Tamén pode eliminar os ficheiros de datos do perfil, inclusive a súa configuración, certificados e máis datos relacionados co usuario. Isto eliminará o cartafol «{ $path }» e non é posíbel desfacer a acción.
+    Quere eliminar os ficheiros de datos do perfil?
+profile-selection-delete-files-button = Eliminar ficheiros
+profile-selection-dont-delete-files-button = Non eliminar ficheiros
+profile-selection-deletion-failed-title = Produciuse un fallo na eliminación
+profile-selection-deletion-failed-message = Non foi posíbel eliminar o perfil porque quizais estea en uso.
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = Non se gardaron os cambios
+profile-selection-flush-failed-message = Un erro inesperado impediu gardar os seus cambios.
+profile-selection-flush-failed-restart-button = Reiniciar o { -brand-short-name }
+profile-selection-flush-failed-exit-button = Saír
