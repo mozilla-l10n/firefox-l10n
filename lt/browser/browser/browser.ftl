@@ -799,6 +799,7 @@ dynamic-shortcut-tooltip-urlbar-zoom-reset = Grąžinti pradinį mastelį ({ $sh
 dynamic-shortcut-tooltip-zoom-reset = Grąžinti pradinį mastelį ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-in = Didinti ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Mažinti ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Perjungti skaitymo rodinį ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
