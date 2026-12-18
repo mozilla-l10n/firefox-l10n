@@ -33,6 +33,8 @@ autocomplete-use-generated-password = שימוש בססמה אקראית מאו�
 autocomplete-generated-password-will-be-saved = ‏{ -brand-shorter-name } ישמור ססמה זו עבור אתר זה.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = מאתר זה
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = עריכת כניסה
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = ניהול ססמאות
 
