@@ -733,13 +733,6 @@ smartwindow-tasks-chat-default-name = Gwylio Tudalen
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = Byddaf yn gwirio { $monitorName } yn ddyddiol am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
-# Task confirmation shown in chat after the user creates a task to watch a page.
-# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
-# the page address; keep it and the element (with its name) unchanged.
-# Variables:
-#   $monitorName (string) - The name of the page or target being watched
-#   $time (date) - The scheduled check time, on the scheduled day of the week
-smartwindow-tasks-chat-watching-weekly = Byddaf yn gwirio { $monitorName } yn ddyddiol am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
