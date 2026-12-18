@@ -29,6 +29,15 @@ layout-image-map-poly-odd-number-of-coords = На атрибутот "coords" н
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = Декларацијата е откажана.
+css-declaration-skipped = Скок до следната декларација.
+css-declaration-expected = Се очекува декларација, но пронајдено е '{ $snippet }'.
+css-unknown-property = Непознато својство '{ $snippet }'.
+css-value-parsing-error = Грешка во парсирањето на вредноста за '{ $snippet }'.
+css-unknown-at-rule = Непознато at-rule или грешка при неговото интерпретирање '{ $snippet }'.
+css-namespace-unexpected-token = Неочекуван токен во @namespace: '{ $snippet }'.
+css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
+css-unknown-font-face-descriptor = Непознат опишувач '{ $snippet }' во @font-face правилото.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -37,10 +46,27 @@ layout-image-map-poly-odd-number-of-coords = На атрибутот "coords" н
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-ruleset-ignored-bad-selector = Множеството правила е игнорирано поради лош избирач.
+css-selector-expected = Се очекува избирач.
+css-selector-dangling-combinator = Висечки комбинатор.
+css-class-selector-not-identifier = Се очекува идентификатор за класа, но најдено е '{ $snippet }'.
+css-type-selector-not-type = Се очекува име на елемент или '*' но најдено е '{ $snippet }'.
+css-unknown-namespace-prefix = Непознат префикс за namespace '{ $snippet }'.
+css-attribute-name-expected = Се очекува идентификатор за име на атрибутот, но најдено е '{ $snippet }'.
+css-attribute-name-or-namespace-expected = Се очекува име на атрибут или namespace, но најдено е '{ $snippet }'.
+css-attribute-selector-no-bar = Се очекува '|' но најдено е '{ $snippet }'.
+css-attribute-selector-unexpected-token = Неочекуван токен во атрибутниот избирач: '{ $snippet }'.
+css-attribute-selector-bad-value = Се очекува идентификатор или стринг за вредност во атрибутниот избирач, но најдено е '{ $snippet }'.
+css-pseudo-selector-bad-name = Се очекува идентификатор за псевдо-класа или псевдо-елемент, но најдено е '{ $snippet }'.
+css-pseudo-selector-unknown = Непозната псевдо-класа или псевдо-елемент '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = Се очекува идентификатор за параметар во псевдо-класата, но најдено е '{ $snippet }'.
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-expected-feature-name = Се очекува име на media својство, но најдено е '{ $snippet }'.
+css-media-query-min-max-without-value = Media својства со min- или max- мора да имаат вредност.
+css-media-query-invalid-feature-value = Најдена невалидна вредност за media својство.
 
 ## CSS rendering warnings, reported in the web console.
 
