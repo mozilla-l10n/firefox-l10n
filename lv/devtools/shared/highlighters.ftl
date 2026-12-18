@@ -60,28 +60,28 @@ eyedropper-color-copied = nokopēts
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
 
-accessibility-infobar-contrast-label = Kontrasts:
+accessibility-infobar-contrast-label = Pretstats:
 # Used when the criteria used to evaluate the contrast ratio is the one for
 # large text.
-accessibility-infobar-contrast-label-large-text = Kontrasts (liels teksts):
+accessibility-infobar-contrast-label-large-text = Pretstats (liels teksts):
 # Displayed instead of the contrast ratio when it can’t be calculated.
 accessibility-infobar-contrast-error = Nevar aprēķināt
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
-accessibility-infobar-text-label-issue-area = Izmantojiet atribūtu “alt”, lai etiķetētu “area” elementus, kuriem ir atribūts “href”.
-accessibility-infobar-text-label-issue-dialog = Dialogiem jābūt etiķetētiem.
-accessibility-infobar-text-label-issue-document-title = Dokumentiem jābūt ar nosaukumu.
-accessibility-infobar-text-label-issue-embed = Iegultais saturs ir jāetiķetē.
-accessibility-infobar-text-label-issue-figure = Attēli ar neobligātiem parakstiem ir jāetiķetē.
-accessibility-infobar-text-label-issue-fieldset = “fieldset” elementiem jābūt etiķetētam.
-accessibility-infobar-text-label-issue-fieldset-legend = Izmantojiet elementu “legend”, lai etiķetētu “fieldset”.
-accessibility-infobar-text-label-issue-form = Veidlapas elementiem jābūt etiķetētiem.
-accessibility-infobar-text-label-issue-form-visible = Veidlapas elementiem jābūt ar redzamu teksta etiķeti.
-accessibility-infobar-text-label-issue-frame = “frame” elementiem jābūt etiķetētiem.
-accessibility-infobar-text-label-issue-glyph = Izmantojiet atribūtu “alt”, lai etiķetētu “mglyph” elementus.
-accessibility-infobar-text-label-issue-heading = Virsrakstiem jābūt etiķetētiem.
+accessibility-infobar-text-label-issue-area = Jāizmanto īpašība “alt”, lai pievienotu iezīmi “area” elementiem, kam ir īpašība “href”.
+accessibility-infobar-text-label-issue-dialog = Dialoglogiem jābūt ar iezīmēm.
+accessibility-infobar-text-label-issue-document-title = Dokumentiem ir jābūt nosaukumam.
+accessibility-infobar-text-label-issue-embed = Iegultam saturam ir jābūt ar iezīmi.
+accessibility-infobar-text-label-issue-figure = Attēliem ar izvēles parakstiem ir jābūt ar iezīmi.
+accessibility-infobar-text-label-issue-fieldset = “fieldset” elementiem ir jābūt iezīmei.
+accessibility-infobar-text-label-issue-fieldset-legend = Jāizmanto elements “legend”, lai “fieldset” pievienotu iezīmi.
+accessibility-infobar-text-label-issue-form = Veidlapas elementiem jābūt ar iezīmi.
+accessibility-infobar-text-label-issue-form-visible = Veidlapas elementiem jābūt ar redzamu teksta iezīmi.
+accessibility-infobar-text-label-issue-frame = “frame” elementiem ir jābūt iezīmei.
+accessibility-infobar-text-label-issue-glyph = Jāizmanto īpašība “alt”, lai “mglyph” elementiem pievienotu iezīmi.
+accessibility-infobar-text-label-issue-heading = Virsrakstiem ir jābūt iezīmei.
 accessibility-infobar-text-label-issue-heading-content = Virsrakstos ir jābūt redzamam teksta saturam.
 accessibility-infobar-text-label-issue-iframe = Izmantojiet atribūtu “title”, lai aprakstītu “iframe” saturu.
 accessibility-infobar-text-label-issue-image = Saturam ar attēliem ir jābūt etiķetētam.

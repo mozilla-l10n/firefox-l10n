@@ -202,6 +202,12 @@ about-logins-confirm-remove-all-dialog-title2 =
         [one] සියලු මුරපද { $count } ඉවත් කරන්නද?
        *[other] සියලු මුරපද { $count } ඉවත් කරන්නද?
     }
+# Title for modal to confirm the removal of all saved passwords when user IS SYNCED
+about-logins-confirm-remove-all-sync-dialog-title2 =
+    { $count ->
+        [one] සියලුම උපාංග වලින් මුරපද { $count } ඉවත් කරන්නද?
+       *[other] සියලුම උපාංග වලින් මුරපද { $count } ඉවත් කරන්නද?
+    }
 # Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
 about-logins-confirm-delete-all-sync-dialog-title =
     { $count ->
