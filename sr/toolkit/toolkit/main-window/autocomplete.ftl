@@ -33,6 +33,8 @@ autocomplete-use-generated-password = Користите безбедно нап
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } ће сачувати ову лозинку за ову страницу.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Са овог веб-сајта
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Уреди пријаву
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Управљај лозинкама
 
