@@ -1112,13 +1112,23 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
+dynamic-shortcut-tooltip-bookmarks-menu = Diskouez ho sinedoù ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Adkargañ ar bajenn vremanel ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Paouez da gargañ ar bajenn-mañ ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Gwelout araokadenn ar pellgargadurioù war erounit ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Diskouez ar prenestr war ar skramm a-bezh ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Digeriñ ur prenestr nevez.({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Digeriñ un ivinell nevez ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Digeriñ un ivinenn nevez ({ $shortcut })
     Dalc'hit pouezet evit digeriñ un ivinenn nevez
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Adderaouekaat al live zoum ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Adderaouekaat al live zoum ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Zoum brasaat ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Zoum bihanaat ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
