@@ -30,3 +30,18 @@ profile-manager-use-selected =
     .accesskey = D
 profile-has-selectable-profiles-title = Nie można usunąć profilu, który jest powiązany z innymi profilami
 profile-has-selectable-profiles-message = Aby usunąć ten profil, otwórz go i wybierz „Zarządzaj profilami” w sekcji profili menu { -brand-short-name(case: "gen") }. Po usunięciu wszelkich dodatkowych profili utworzonych w tym miejscu można wrócić do strony about:profiles i usunąć ten profil.
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+
+## Prompts displayed when renaming a profile.
+
+
+## Prompts displayed when deleting a profile.
+
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-restart-button = Uruchom program { -brand-short-name } ponownie
+profile-selection-flush-failed-exit-button = Zakończ
