@@ -6,6 +6,11 @@ about-studies-page-title = Araştırmalar
 about-studies-status-enabled = Bu nedir? { -brand-short-name } zaman zaman araştırmalar yükleyip çalıştırabilir.
 about-studies-status-disabled = Bu liste, daha önce katıldığınız araştırmaların listesidir. Yeni araştırmalar çalıştırılmayacaktır.
 about-studies-learn-more = Daha fazla bilgi al
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Ayarları değiştir
+       *[other] Tercihleri değiştir
+    }
 about-studies-list-no-studies = Herhangi bir araştırmaya katılmadınız.
 # Title above a list of active studies
 about-studies-list-active-title = Etkin araştırmalar

@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Otomatik doldurma önerilerini almak
 ai-smart-form-fill-close-review-button =
     .label = Kapat
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } kaynak
+       *[other] { $count } kaynak
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -444,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Diğer sekmeler
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = “{ $tabTitle }” sekmesinin seçimini değiştir
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = “{ $address }” için kayıtlı adres seçimini aç/kapat
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Vazgeç
 ai-smart-form-fill-accept-tab-select-button =
@@ -498,9 +509,12 @@ smartwindow-tasks-panel-new-matches = Yeni eşleşmeler
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = En son
 smartwindow-tasks-panel-empty-title = Kontrole daha az zaman ayırın
+smartwindow-tasks-panel-empty-description = Seçtiğiniz sayfalarda takip etmek istediğiniz değişikliği açıklayın. { -smart-window-brand-name(form: "uppercase-singular") } bu değişikliği tespit ettiğinde sizi bilgilendirir.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Bu sayfayı izle
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Eşleşti
 smartwindow-tasks-panel-result-no-match = Eşleşme bulunamadı
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Kontrol edilemedi
@@ -582,6 +596,14 @@ smartwindow-tasks-form-pages =
     .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Kontrol sıklığı
 smartwindow-tasks-form-time-label = Kontrol zamanı
+smartwindow-tasks-form-day-label = Gün
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Her gün
+smartwindow-tasks-form-schedule-weekly =
+    .label = Her hafta
 
 ## Day labels for dropdown list for weekly scheduling
 
@@ -615,6 +637,9 @@ smartwindow-tasks-check-now-button =
 # Button in the create form. Pressing it fills in the task name and the
 # "Notify me when" field with a suggestion, replacing what is there.
 smartwindow-tasks-form-suggest-button = Benim yerime yaz
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Oluşturuluyor…
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Yeniden dene
@@ -622,11 +647,20 @@ smartwindow-tasks-form-suggest-retry-button = Yeniden dene
 ## Dialog Headers - Titles for task alert dialogs
 
 smartwindow-tasks-form-title = Görev oluştur
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Gerekli
 
 ## Page Content - Strings displayed on the task alerts page
 
 smartwindow-tasks-page-title = Görevler
 smartwindow-tasks-page-create-button = Görev oluştur
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name(form: "uppercase-singular") } görevleri bölgenizde kullanılamıyor
+smartwindow-tasks-page-blocked-title = Yapay zekâ kontrolleri { -smart-window-brand-name } görevlerini engelliyor
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Etkin
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Duraklatıldı
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group
@@ -637,6 +671,14 @@ smartwindow-tasks-page-group-count-of-limit = { $count } / { $limit }
 # Variables:
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] { $count } görev daha göster
+       *[other] { $count } görev daha göster
+    }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Daha az göster
 
@@ -648,15 +690,31 @@ smartwindow-tasks-form-error-name-required = Bu göreve bir ad verin.
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Geçerli bir adres girin.
 smartwindow-tasks-form-error-duplicate-url = Bu adres daha önce eklenmiş.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Öneri yazılamadı. Yeniden deneyin.
 
 ## Accessibility - ARIA labels and accessibility text
 
+smartwindow-tasks-show-details =
+    .aria-label = Görevin ayrıntılarını göster
 smartwindow-tasks-form-add-page =
     .aria-label = Sayfa ekle
 
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Sonuç
+smartwindow-tasks-details-pages = İzlenecek sayfalar
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Etkin
+smartwindow-tasks-status-paused = Duraklatıldı
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = İşlem iptal edildi. Yardımcı olabileceğim başka bir şey var mı?
 
 ## Alert deletion confirmation
 
@@ -667,13 +725,21 @@ smartwindow-tasks-delete-dialog-confirm-button = Sil
 
 smartwindow-tasks-last-result-no-match = Eşleşme bulunamadı
     .title = Eşleşme bulunamadı
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Kontrol edilemedi
+    .title = Kontrol edilemedi
 
 ## Used in the history table as a simple status badge
 
 smartwindow-tasks-history-no-match = Eşleşme bulunamadı
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Kontrol edilemedi
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Görevler
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Yakında başka görev türleri de geliyor
