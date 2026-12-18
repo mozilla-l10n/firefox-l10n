@@ -61,18 +61,52 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animations of 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+css-declaration-dropped = დეკლარაცია გამოიტოვა.
+css-declaration-skipped = გადასვლა შემდეგ დეკლარაციაზე.
+css-declaration-expected = მოსალოდნელი იყო დეკლარაცია მაგრამ აღმოჩნდა '{ $snippet }'.
+css-unknown-property = უცნობი პარამეტრი '{ $snippet }'.
+css-value-parsing-error = შეცდომა მნიშვნელობის დამუშავებისას – ‘{ $snippet }‘.
+css-important-declaration-error = ამ ვითარებაში თვისებას ვერ მიეთითება !important.
+css-unknown-at-rule = უცნობი „at“ წესი ან შეცდომა „at“ წესში ‘{ $snippet }’.
+css-import-rule-disallowed = @import წესები ჯერ არაა მართებული სტილის აწყობილ ცხრილებში.
+css-unknown-font-face-descriptor = უცნობი აღმწერი '{ $snippet }' @font-face წესში.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
 
+css-property-syntax-missing = @property სინტაქსის აღმწერი აკლია.
+css-property-syntax-empty = @property სინტაქსის აღმწერი ცარიელია.
+css-property-syntax-expected-pipe = @property სინტაქსის აღმწერი „{ $snippet }“ შეიცავს შემადგენლებს შვეული ხაზით გამოყოფის გარეშე.
+css-property-syntax-invalid-name-start = @property სინტაქსის აღმწერი „{ $snippet }“ შეიცავს შემადგენლის სახელს, რომელიც არასწორი სიმბოლოთი იწყება.
+css-property-syntax-invalid-name = @property სინტაქსის აღმწერი „{ $snippet }“ შეიცავს შემადგენლის სახელს არასწორი სიმბოლოთი.
+css-property-syntax-unclosed-data-type-name = @property სინტაქსის აღმწერი „{ $snippet }“ შეიცავს დაუხურავი სახის მონაცემის დასახელებას.
+css-property-syntax-unexpected-eof = @property სინტაქსის აღმწერი „{ $snippet }“ არასრულია.
+css-property-syntax-unknown-data-type-name = @property სინტაქსის აღმწერი „{ $snippet }“ დაუდგენელი სახის მონაცემის დასახელებას.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = @property-inherits აღმწერი აკლია.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = @property-inherits აღმწერი „{ $snippet }“ არ შეესაბამება განსაზღვრულ სინტაქსს.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
+css-attribute-selector-unexpected-token = მოულოდნელი საშვი თვისების შემრჩევში: „{ $snippet }“.
+css-attribute-selector-bad-value = მოსალოდნელი იყო მნიშვნელობის ამოსაცნობი ან სტრიქონი, თვისების შემრჩევში, მაგრამ აღმოჩნდა ‘{ $snippet }’.
+css-pseudo-selector-bad-name = მოსალოდნელი იყო ფსევდოკლასის ან ფსევდოელემენტის ამოსაცნობი, მაგრამ აღმოჩნდა ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = ფსევდოელემენტის შემდგომ, უნდა ყოფილიყო ან სელექტორის დასასრული, ან მომხმარებელის ქმედებაზე დამოკიდებული ფსევდოკლასი, მის ნაცვლად კი არის '{ $snippet }'.
+css-pseudo-selector-unknown = ფსევდოკლასი ან ფსევდოელემენტი '{ $snippet }'.
+css-pseudo-class-argument-not-identifier = მოსალოდნელი pseudo-class პარამეტრის ნაცვლად მოიძებნა '{ $snippet }'.
+css-never-matching-host-selector = :host შემრჩევი „{ $snippet }“ არაა თვისებების არმქონე და არასდროს მოერგება. ხომ არ გსურდათ, გამოგეყენებინათ :host()?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
+css-media-query-unexpected-operator = მოულოდნელი ოპერატორი მედია ფაილების ჩამონათვალში.
+css-media-query-expected-feature-name = მოსალოდნელი მედიის კომპონენტის სახელის ნაცვლად აღმოჩნდა – ‘{ $snippet }’.
+css-media-query-min-max-without-value = მედია კომპონენტებს min- ან max- პრეფიქსებით მნიშვნელობა უნდა გააჩნდეთ.
+css-media-query-invalid-feature-value = მოიძებნა მცდარი მნიშვნელობა მედია კომპონენტისთვის.
 
 ## CSS rendering warnings, reported in the web console.
 
+css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
+css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
