@@ -644,3 +644,25 @@ smartwindow-tasks-details-schedule-weekly-saturday = ਹਫ਼ਤੇਵਾਰ ਸ਼�
 
 smartwindow-tasks-status-active = ਸਰਗਰਮ
 smartwindow-tasks-status-paused = ਵਿਰਾਮ ਹੈ
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = ਇਸ ਟਾਸਕ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?
+smartwindow-tasks-delete-dialog-confirm-button = ਹਟਾਓ
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = ਮੇਲ
+    .title = ਮੇਲ
+smartwindow-tasks-last-result-no-match = ਕੋਈ ਮੇਲ ਨਹੀਂ
+    .title = ਕੋਈ ਮੇਲ ਨਹੀਂ
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ
+    .title = ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = ਮੇਲ
+smartwindow-tasks-history-no-match = ਕੋਈ ਮੇਲ ਨਹੀਂ
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ
