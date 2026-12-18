@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Impos
 layout-compositor-animation-warning-opacity-frame-inactive = Le animation non pote esser exequite sur le compositor perque le photogramma non ha essite activate pro le animation ‘opacity’
 layout-compositor-animation-warning-has-rendering-observer = Le animation non pote esser exequite sur le compositor perque le elemento observatores del render (-moz-element o SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Le animationes de ‘background-color’ non pote esser executate sur le compositor con le quadro-clave ‘current-color’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Le animationes de un potential ancora e su ancestres non pote esser exequite sur le compositor
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
