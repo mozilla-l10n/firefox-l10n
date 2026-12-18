@@ -815,6 +815,13 @@ smartwindow-tasks-chat-default-name = Bok wobglědowaś
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = Kontrolěrujom { $monitorName } kuždy źeń w { DATETIME($time, hour: "numeric", minute: "2-digit") }. Dajom wam powěsć, gaž wopśimjeśe namakajom, kótarež wašomu nadawkoju wótpowědujo. Móžośo se toś ten nadawk kuždy cas w <a data-l10n-name="tasks">about:smartwindowtasks</a> woglědaś abo wobźěłaś.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Kontrolěrujom { $monitorName } kuždy tyźeń na slědujucem wšednem dnju: { DATETIME($time, weekday: "long") } w { DATETIME($time, hour: "numeric", minute: "2-digit") }. Dajom wam powěsć, gaž wopśimjeśe namakajom, kótarež wašomu nadawkoju wótpowědujo. Móžośo se toś ten nadawk kuždy cas w <a data-l10n-name="tasks">about:smartwindowtasks</a> woglědaś abo wobźěłaś.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
@@ -827,6 +834,7 @@ smartwindow-tasks-chat-history-no-match = Pśeglědane, njewótpowědujo wašomu
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Toś ten nadawk lašowaś?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } wěcej njebuźo toś te boki wobglědowaś. Aby wobglědowanje nachylu zastajił, pawzěrujśo město togo.
 smartwindow-tasks-delete-dialog-confirm-button = Lašowaś
 
 ## Used in the header to show the last check result
