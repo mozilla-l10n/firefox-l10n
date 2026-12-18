@@ -71,6 +71,11 @@ certificate-viewer-timestamp = Tidsstempel
 certificate-viewer-value = Verdi
 certificate-viewer-version = Versjon
 certificate-viewer-business-category = Virksomhetskategori
+certificate-viewer-street-address = Gateadresse
+certificate-viewer-postal-code = Postnummer
+certificate-viewer-user-id = Bruker-ID
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Tittel
 certificate-viewer-subject-name = Utstedt til navn
 certificate-viewer-issuer-name = Utstederens navn
 certificate-viewer-validity = Gyldighet

@@ -366,6 +366,7 @@ sandbox-proc-type-content = innhold
 sandbox-proc-type-file = filinnhold
 sandbox-proc-type-media-plugin = programtillegg for medier
 sandbox-proc-type-data-decoder = datadekoder
+sandbox-proc-type-utility = verktøy
 startup-cache-title = Oppstartshurtiglager
 startup-cache-disk-cache-path = Sti for diskhurtiglager
 startup-cache-ignore-disk-cache = Ignorer diskhurtiglager
