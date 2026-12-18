@@ -1018,6 +1018,7 @@ dynamic-shortcut-tooltip-new-tab-container =
 # Tooltip of the zoom level button in the address bar.
 dynamic-shortcut-tooltip-urlbar-zoom-reset = Titz'olïx pa rupalem tzub'al ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = Tich'utinisäx tzub'al ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = Tijalalöx rutz'etoj sik'inel ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
