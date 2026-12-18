@@ -27,8 +27,14 @@ autocomplete-insecure-login-warning = Бұл байланыс қауіпсіз �
 
 ## Login autocomplete
 
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = Қауіпсіз генерацияланған парольді қолдану
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = { -brand-shorter-name } бұл парольді бұл веб-сайты үшін сақтайды
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Бұл веб-сайттан
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = Парольдерді басқару
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
