@@ -783,13 +783,22 @@ toolbar-button-zoom-in-without-shortcut =
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
 dynamic-shortcut-tooltip-bookmarks-menu = Rodyti jūsų adresyną ({ $shortcut })
+dynamic-shortcut-tooltip-reload = Įkelti dabartinį tinklalapį iš naujo ({ $shortcut })
+dynamic-shortcut-tooltip-stop = Sustabdyti šio tinklalapio įkėlimą ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Rodyti vykdomų atsiuntimų eigą ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = Rodyti naršyklę visame ekrane ({ $shortcut })
 dynamic-shortcut-tooltip-new-window = Atverti naują langą ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Atverti naują kortelę ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =
     Atverti naują kortelę ({ $shortcut })
     Spustelėkite ir palaikykite, norėdami atverti naują konteinerinę kortelę
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = Grąžinti pradinį mastelį ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = Grąžinti pradinį mastelį ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = Didinti ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = Mažinti ({ $shortcut })
 
 ## Tooltip of the new tab button when containers are enabled and clicking the
 ## button always opens the container menu.
