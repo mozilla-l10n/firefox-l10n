@@ -125,6 +125,15 @@ ipprotection-holiday-promo-primary-button = Åpen VPN
 ipprotection-holiday-promo-secondary-button = Ignorer
 ipprotection-holiday-promo-title-1 = Få ubegrenset VPN frem til 31. januar
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Ubegrenset VPN-data slutter 31. januar
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Er du på offentlig Wi-Fi eller handler du? Bruk VPN for å holde nettlesingen din privat. Månedsgrensen din på { $maxUsage } GB returnerer 1. februar.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -150,6 +159,12 @@ site-rules-status-heading = Din regel
 site-rules-description-exclusion = VPN er av for dette nettstedet
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN er på for dette nettstedet
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN er på for andre nettsteder
+    .aria-label = VPN er på for andre nettsteder
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN er av for andre nettsteder
+    .aria-label = VPN er av for andre nettsteder
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -245,6 +260,8 @@ ipprotection-connection-status-generic-error-try-again = Prøv igjen senere.
 ipprotection-connection-status-network-error-title-1 = Sjekk internettilkoblingen din
     .aria-label = Sjekk internettilkoblingen din
 ipprotection-connection-status-network-error-description = Koble til internett, og prøv deretter å slå på VPN.
+ipprotection-connection-status-blocked-error-title-2 = Kunne ikke koble til VPN
+    .aria-label = Kunne ikke koble til VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN er ikke tilgjengelig
     .aria-label = VPN er ikke tilgjengelig
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox

@@ -39,6 +39,7 @@ policy-ClearOnShutdown = Fjern nettleserdata når { -brand-short-name } lukkes.
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Aktiver CNSA 2.0 ML-KEM-1024-nøkkelavtalen for TLS.
+policy-CompressionDictionaryTransportEnabled = Aktiver eller deaktiver ordbøker for HTTP-komprimering.
 policy-ContentAnalysis = Aktiver eller deaktiver tilkobling til forhindre-tap-av-data-agenten.
 policy-Cookies = Tillat eller nekt nettsteder å lagre infokapsler.
 # Containers in this context is referring to container tabs in Firefox.
@@ -90,6 +91,9 @@ policy-EnableTrackingProtection = Aktiver eller deaktiver innholdsblokkering med
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktiver eller deaktiver Encrypted Media Extension med mulighet til å låse valget.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Slå av advarsler basert på filetternavn for spesifikke filtyper på domener.
+policy-ExtensionInstallAllowlist = Utvidelses-ID-er som er unntatt fra blokkering av alle utvidelser med «*» i blokkeringslisten for installasjon av utvidelser.
+policy-ExtensionInstallBlocklist = Utvidelses-ID-er som ikke kan installeres. Bruk «*» for å blokkere alle utvidelser.
+policy-ExtensionInstallForcelist = Utvidelses-ID-er som installeres automatisk og ikke kan deaktiveres eller fjernes.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

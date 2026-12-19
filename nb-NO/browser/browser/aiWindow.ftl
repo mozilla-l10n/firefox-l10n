@@ -835,3 +835,17 @@ smartwindow-tasks-history-error-timeout = Siden tok for lang tid å svare. Denne
 smartwindow-tasks-history-error-budget = { -smart-window-brand-name } har nådd den ukentlige grensen for antall sjekker. Denne oppgaven vil prøve igjen ved neste planlagte tidspunkt.
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } har foreløpig nådd grensen for antall forespørsler. Oppgaven prøver på nytt ved neste planlagte kontroll.
 smartwindow-tasks-history-error-too-large = Det var for mye sideinnhold til å sammenligne i én kontroll. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } har nådd kapasitetsgrensen. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } behandler for øyeblikket for mange forespørsler. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } blokkerte midlertidig forespørsler fra tilkoblingen din. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blokkerte denne forespørselen av sikkerhetsgrunner. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } kunne ikke behandle denne forespørselen. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } har nådd bruksgrensen. Oppgaven prøver på nytt ved neste planlagte kontroll.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } krever at du logger inn på din { -mozilla-account-brand-name(capitalization: "sentence") }, så ingenting ble sammenlignet. Når du har logget inn, bør neste kontroll fungere.
+smartwindow-tasks-history-error-content-extraction = Denne siden kunne ikke leses — den kan ha blitt flyttet eller slettet. Sjekk adressen som er lagret i denne oppgaven.
+smartwindow-tasks-history-error-canceled = Du stoppet denne kontrollen før den var ferdig, så ingenting ble sammenlignet.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } ble lukket mens denne kontrollen pågikk, så ingenting ble sammenlignet. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } kunne ikke få kontakt med tjenesten som leser nettsider. Ingenting ble sammenlignet. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } kunne ikke laste inn instruksjonene for denne kontrollen, så ingenting ble sammenlignet. Oppgaven prøver på nytt ved neste planlagte kontroll.

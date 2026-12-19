@@ -587,6 +587,26 @@ onboarding-minimal-tabs-description =
     .aria-description = Et nettleservindu som viser faner som små ikoner langs siden av skjermen, i en minimert sidestolpe.
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = AI er alltid ditt valg
+onboarding-refresh-ai-killswitch-use-label = Bruk AI-funksjoner i { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-body = Innebygde oversettelser, hjelp med å organisere faner og mer.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Innebygde oversettelser, hjelp med å organisere faner og mer.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Innebygde oversettelser, hjelp med å organisere faner og mer.
+onboarding-refresh-ai-killswitch-block-label = Blokker { -brand-short-name } AI-funksjoner
+onboarding-refresh-ai-killswitch-block-body = Skjuler AI-funksjoner og sprettoppvinduer som markedsfører dem.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Skjuler AI-funksjoner og sprettoppvinduer som markedsfører dem.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Skjuler AI-funksjoner og sprettoppvinduer som markedsfører dem.
+onboarding-refresh-ai-killswitch-block-notice = AI-kontroller påvirker ikke Googles søkeresultater eller AI-funksjoner på nettsteder du besøker.
+onboarding-refresh-ai-killswitch-block-notice-link = Få flere detaljer
+onboarding-refresh-primary-button-save-start = Lagre og begynn å surfe
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Velg en modell for å drive AI i sidestolpen
+onboarding-refresh-dont-use-model-choice = Ikke bruk AI i { -brand-short-name }-sidestolpen
 
 ## Smart window switcher callout
 
