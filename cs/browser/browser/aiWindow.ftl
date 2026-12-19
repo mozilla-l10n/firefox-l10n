@@ -531,6 +531,7 @@ smartwindow-tasks-panel-title = Úkoly
 smartwindow-tasks-panel-new-matches = Nové shody
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Nedávné
+smartwindow-tasks-panel-empty-title = Věnujte méně času kontrole
 smartwindow-tasks-panel-empty-description = Popište změnu, kterou chcete na vybraných stránkách sledovat. { -smart-window-brand-name } vás upozorní, jakmile ji zaznamená.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =

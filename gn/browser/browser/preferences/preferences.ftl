@@ -278,6 +278,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Emyandy memete
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = ¿Embogue mbyatyha { $name }?
 containers-delete-alert-ok-button = Mboguete
 containers-remove-alert-title = ¿Eipe’a ko guerekoha?
 # Variables:
@@ -1235,6 +1239,10 @@ sync-engine-passwords =
     .label = Ñe’ẽñemi
     .tooltiptext = Ñe’ẽñemi eñongatupyre
     .accesskey = P
+sync-engine-settings2 =
+    .label = Ñemboheko
+    .tooltiptext = { -brand-short-name } ñemboheko, tekotevẽ vove
+    .accesskey = s
 sync-engine-addresses =
     .label = Kundaharape
     .tooltiptext = Pareha Papapy reñongatuva’ekue (mohendahápe g̃uarãnte)
