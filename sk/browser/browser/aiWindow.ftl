@@ -514,9 +514,75 @@ smartwindow-tasks-panel-new-matches = Nové zhody
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Nedávne
 smartwindow-tasks-panel-empty-title = Venujte menej času kontrole
+smartwindow-tasks-panel-empty-description = Opíšte zmeny, ktor0 chcete sledovať na vybraných stránkach. { -smart-window-brand-name } vás upozorní, keď ju zaznamená.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Sledovať túto stránku
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Zhoda
+smartwindow-tasks-panel-result-no-match = Žiadna zhoda
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Kontrola zlyhala
+smartwindow-tasks-panel-create = Vytvoriť úlohu
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Vytvoriť úlohu
+    .title = Dosiahli ste limit aktívnych úloh. Pozastavte alebo odstráňte jednu a pridajte ďalšiu.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Nová úloha
+smartwindow-tasks-panel-manage = Spravovať úlohy
 
 ## AI Tasks
 
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Našla sa zhoda
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [one] { -smart-window-brand-name } našlo zhodu na stránke, ktorú sledujete.
+        [few] { -smart-window-brand-name } našlo zhodu na stránkach, ktoré sledujete.
+       *[other] { -smart-window-brand-name } našlo zhodu na stránkach, ktoré sledujete.
+    }
+smartwindow-tasks-notification-snooze = Pripomenúť neskôr
+smartwindow-tasks-notification-dismiss = Zavrieť
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Stránka { $site } sa teraz sleduje. Keď sa nájde zhoda, dostanete takéto upozornenie.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Práve sledujete { $site } a { $extraCount } ďalšiu stránku. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
+        [few] Práve sledujete { $site } a { $extraCount } ďalších stránok. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
+       *[other] Práve sledujete { $site } a { $extraCount } ďalších stránok. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Táto úloha bola automaticky pozastavená po { $days } dni bez zhody. Môžete ju kedykoľvek obnoviť.
+        [few] Táto úloha bola automaticky pozastavená po { $days } dňoch bez zhody. Môžete ju kedykoľvek obnoviť.
+       *[other] Táto úloha bola automaticky pozastavená po { $days } dňoch bez zhody. Môžete ju kedykoľvek obnoviť.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Táto úloha bola automaticky pozastavená po { $days } dni. Môžete ju kedykoľvek obnoviť.
+        [few] Táto úloha bola automaticky pozastavená po { $days } dňoch. Môžete ju kedykoľvek obnoviť.
+       *[other] Táto úloha bola automaticky pozastavená po { $days } dňoch. Môžete ju kedykoľvek obnoviť.
+    }
+smartwindow-tasks-notification-resume = Obnoviť
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
 # notification title, so the body does not repeat it.
@@ -586,6 +652,9 @@ smartwindow-tasks-pause-button = Pozastaviť
 smartwindow-tasks-resume-button = Pokračovať
 smartwindow-tasks-check-now-button =
     .label = Skontrolovať teraz
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Navrhnúť text
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = Vytváram…
@@ -604,6 +673,9 @@ smartwindow-tasks-form-required-note = * Povinné pole
 
 smartwindow-tasks-page-title = Úlohy
 smartwindow-tasks-page-create-button = Vytvoriť úlohu
+smartwindow-tasks-page-description = { -smart-window-brand-name } môže sledovať ceny a obsah na vybraných stránkach. Keď nájde zhodu, upozorní vás.
+smartwindow-tasks-page-unavailable-title = Úlohy v { -smart-window-brand-name(case: "loc", plural-form: "true") } nie sú vo vašom regióne k dispozícii
+smartwindow-tasks-page-unavailable-message = Ďalšie informácie <a data-l10n-name="smart-window-link">o { -smart-window-brand-name(case: "loc", plural-form: "true") }</a>.
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group

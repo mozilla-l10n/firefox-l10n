@@ -610,6 +610,22 @@ smartwindow-tasks-form-error-condition-required = Ehai upe ehapykuehoséva.
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Ehai peteĩ URL oikóva.
 smartwindow-tasks-form-error-duplicate-url = Ko URL oñembojuajúma.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Embojuaju kuatiarogue ehapykueho hag̃ua.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Ndojehaikuaái ñemoñe’ẽ. Eha’ãjey ag̃ave.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Ehechauka mba’emimi tembiaporãrã
+smartwindow-tasks-form-add-page =
+    .aria-label = Embojuaju kuatiarogue
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Apopyre
+smartwindow-tasks-details-pages = Kuatiarogue ehapykueho hag̃ua
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
