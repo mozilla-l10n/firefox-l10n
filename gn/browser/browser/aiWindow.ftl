@@ -574,6 +574,42 @@ smartwindow-tasks-form-required-note = * Tekotevẽva
 smartwindow-tasks-page-title = Tembiaporã
 smartwindow-tasks-page-create-button = Emoheñói tembiaporã
 smartwindow-tasks-page-unavailable-title = Tembiaporãita { -smart-window-brand-name } ndojeporukuaái emegápe
+smartwindow-tasks-page-empty-title = Ehapykueho ehayhúva
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Myandy
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Mombytapyre
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } { $limit } rehegua
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Ehechaukave { $count }
+       *[other] Ehechaukave { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Ehechauka’ive
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Ehai téra ko tembiaporãme g̃uarã.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Ehai upe ehapykuehoséva.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Ehai peteĩ URL oikóva.
+smartwindow-tasks-form-error-duplicate-url = Ko URL oñembojuajúma.
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
