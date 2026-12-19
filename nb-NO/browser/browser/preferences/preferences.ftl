@@ -152,6 +152,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrollerer hvordan { -brand-short-name } kobler til internett.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> styrer innstillingene dine for DNS-over-HTTPS.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -2180,6 +2183,9 @@ preferences-doh-fallback-label =
     .label = Varsle meg alltid hvis sikker DNS ikke er tilgjengelig
 preferences-doh-status-item-off =
     .message = DNS-over-HTTPS er av
+preferences-doh-off-reason-user = Du valgte «Av» nedenfor.
+preferences-doh-off-reason-manual = En innstilling i about:config overstyrer den automatiske innstillingen.
+preferences-doh-off-reason-pending = { -brand-short-name } sjekker fortsatt nettverket ditt.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2213,6 +2219,18 @@ preferences-doh-custom-provider-label =
     .aria-label = Skriv inn en tilpasset leverandør-URL
 preferences-doh-header2 =
     .heading = DNS-over-HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Nettverket ditt krever at Google SafeSearch brukes.
+preferences-doh-heuristic-youtube = Nettverket ditt krever at «Begrenset innhold-modus» brukes på YouTube.
+preferences-doh-heuristic-zscaler-canary = Nettverket ditt bruker Zscaler Shift.
+preferences-doh-heuristic-canary = Nettverket ditt ba { -brand-short-name } om ikke å bruke DNS-over-HTTPS.
+preferences-doh-heuristic-browser-parent = Foreldrekontroll er på.
+preferences-doh-heuristic-policy = { -brand-short-name } administreres av organisasjonen din.
+preferences-doh-heuristic-vpn = En VPN er i bruk.
+preferences-doh-heuristic-proxy = En proxy er i bruk.
 
 ## Connection and software security section
 
