@@ -4,6 +4,8 @@
 
 # Access Connector is an Enterprise feature name and must not be translated.
 -enterprise-feature-access-connector = Access Connector
+# Lockdown Mode is an Enterprise feature name and must not be translated.
+-enterprise-feature-lockdown-mode = Lockdown Mode
 # Shown in the About dialog on enterprise builds.
 aboutdialog-managed-notice = Il browser è gestito dalla propria organizzazione.
 # Shown in the About dialog on enterprise nightly builds.
@@ -148,6 +150,9 @@ lockdown-mode-button =
     .tooltiptext = Visualizzazione con restrizioni
 lockdown-mode-popup-header = Visualizzazione con restrizioni applicate
 lockdown-mode-popup-message = Questa pagina viene visualizzata con ulteriori misure di sicurezza imposte dalla tua organizzazione; alcune funzionalità potrebbero essere limitate per diminuire i rischi legati alla sicurezza
+lockdown-mode-details-label = Protezioni della modalità { -enterprise-feature-lockdown-mode }
+lockdown-mode-details-header =
+    .title = Protezioni della modalità { -enterprise-feature-lockdown-mode }
 access-connector-button =
     .aria-label = { -enterprise-feature-access-connector } attivo
     .tooltiptext = { -enterprise-feature-access-connector } attivo
@@ -187,3 +192,13 @@ preonboarding-enterprise-title = Benvenuti in { -brand-short-name }
 # Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
 # about sending data to Mozilla, since data collection is managed by the organization.
 preonboarding-enterprise-subtitle = Continuando, accetti le condizioni di utilizzo di { -brand-product-name } e la nostra Informativa sulla privacy. Contatta l’amministratore per maggiori informazioni sulle politiche di gestione dei dati della tua organizzazione.
+
+## Descriptions of the site protections applied by the organization. Each is
+## shown beneath the name of the enterprise policy that enables it
+## (HttpsOnly, DisableServiceWorkers, Container, DisableJit), which is not
+## localized.
+
+lockdown-mode-protection-https-only = Carica il sito esclusivamente tramite HTTPS; le pagine non sicure non vengono caricate.
+lockdown-mode-protection-disable-service-workers = Impedisce le attività in background, come le notifiche push e l’uso offline.
+lockdown-mode-protection-container = Isola i cookie e gli accessi di questo sito da quelli delle altre schede.
+lockdown-mode-protection-disable-jit = Disattiva le ottimizzazioni delle prestazioni di JavaScript; i siti complessi potrebbero funzionare più lentamente.
