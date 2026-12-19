@@ -50,3 +50,18 @@ add-engine-name = Anv ar c'heflusker enklask
 ## The following strings are used as error messages.
 
 add-engine-no-name = Ouzhpennit un anv mar plij.
+
+## The following strings are used as labels for the dialog's buttons.
+
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+add-engine-dialog2 =
+    .buttonlabelaccept = Ouzhpennañ ul lusker
+    .buttonlabelextra1 = Kempleshoc’h
+    .buttonaccesskeyaccept = A
+# buttonlabelextra1 is the label of a button to open the advanced section
+# of the dialog.
+edit-engine-dialog =
+    .buttonlabelaccept = Enrollañ al lusker
+    .buttonlabelextra1 = Kempleshoc’h
+    .buttonaccesskeyaccept = E

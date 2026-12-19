@@ -515,13 +515,13 @@ smartwindow-tasks-panel-empty-watch =
     .label = Bevaka den här sidan
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = Träff
-smartwindow-tasks-panel-result-no-match = Ingen matchning
+smartwindow-tasks-panel-result-no-match = Inga träffar
 # Shown when the most recent check failed, so there is no match to report.
-smartwindow-tasks-panel-result-could-not-check = Det gick inte att kontrollera
+smartwindow-tasks-panel-result-could-not-check = Kontrollen misslyckades
 smartwindow-tasks-panel-create = Skapa uppgift
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
-smartwindow-tasks-panel-create-at-limit = Skapa uppgift
+smartwindow-tasks-panel-create-at-limit = Skapa ny uppgift
     .title = Du har nått gränsen för aktiva uppgifter. Pausa eller ta bort en för att lägga till en annan.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Skapa en uppgift
@@ -537,9 +537,8 @@ smartwindow-tasks-notification-match-title = Matchning hittades
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] { -smart-window-brand-name } hittade en matchning på en sida du bevakar.
-        [one] { -smart-window-brand-name } hittade en matchning på sidor du tittar på.
-       *[other] { -smart-window-brand-name } hittade en matchning på sidor du tittar på.
+        [1] { -smart-window-brand-name } hittade en matchning på en sida som du bevakar.
+       *[other] { -smart-window-brand-name } hittade en matchning på sidor som du bevakar.
     }
 smartwindow-tasks-notification-snooze = Snooze
 smartwindow-tasks-notification-dismiss = Ignorera

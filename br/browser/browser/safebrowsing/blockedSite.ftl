@@ -32,6 +32,12 @@ safeb-blocked-harmful-page-error-desc-override = Danevellet eo bet <span data-l1
 safeb-blocked-harmful-page-error-desc-no-override = Dinoet eo bet <span data-l10n-name='sitename'>{ $sitename }</span> evel <a data-l10n-name='error_desc_link'>ul lec'hienn gant un arload a c'hall bezañ arvarus</a>.
 safeb-blocked-harmful-page-learn-more = Deskit hiroc'h a-zivout gwarez { -brand-short-name } a-enep d'an higennañ hag an drougveziantoù war <a data-l10n-name='firefox_support'>support.mozilla.org</a>.
 
+## Variables:
+##  $addonName (string) - the name of the harmful add-on
+##  $sitename (string) - Domain name for the blocked page
+
+safeb-blocked-addon-page-error-desc3-override = <strong>Petra a c’hallit ober?</strong>
+
 ## Alert shown when reporting a site as not deceptive fails
 
 safeb-report-false-deceptive-error-title = N'eo ket ul lec'hienn touellus

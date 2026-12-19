@@ -36,6 +36,10 @@ url-classifier-cache-prefix = Rakger
 url-classifier-cache-ncache-expiry = Diamzeradur krubuilh leiel
 url-classifier-cache-fullhash = Roud klok
 url-classifier-cache-pcache-expiry = Diamzeradur krubuilh muiel
+# Overall verdict shown when the probe could not run because of an error.
+# Variables:
+#   $code (string) - XPCOM error name (e.g. "NS_ERROR_MALFORMED_URI") for the failure that produced this verdict.
+url-classifier-content-classifier-verdict-error-with-code = Fazi ({ $code })
 url-classifier-debug-title = Diveugañ
 url-classifier-debug-module-btn = Gweredekaat ar molladoù kerzhlevr
 url-classifier-debug-file-btn = Arventennañ ur restr kerzhlevr

@@ -1452,6 +1452,7 @@ process-hang-stop-button =
 
 ## The urlbar trust icon & panel
 
+trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
 trustpanel-clear-cookies-subview-button-clear = Skarzhañ
 trustpanel-clear-cookies-subview-button-cancel = Nullañ
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn

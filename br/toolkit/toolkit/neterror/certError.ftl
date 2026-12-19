@@ -64,6 +64,9 @@ cert-error-details-cert-chain-label = Chadenn testeni:
 csp-xfo-blocked-long-desc = Evit gwareziñ ho surentez, { $hostname } na aotreo ket { -brand-short-name } da ziskouez ar bajenn ma vez ul lec’hienn all enkorfet enni. Evit gwelout ar bajenn-mañ ho peus ezhomm da zigeriñ anezhi en ur prenestr nevez.
 fp-certerror-return-to-previous-page-recommended-button-2 = Distreiñ (Erbedet)
     .accesskey = D
+# Variables:
+#   $error (string) - NSS error code string that specifies type of cert error. e.g. unknown issuer, invalid cert, etc.
+fp-cert-error-code = Kod fazi: { $error }
 
 ## Messages used for certificate error titles
 
@@ -103,3 +106,18 @@ networkProtocolError-title = Fazi komenad rouedad
 nssBadCert-title = Diwallit: gallout a ra bezañ un arvar diogelroez
 nssBadCert-sts-title = N'eo ket kennasket: kudenn diogelroez posupl
 certerror-mitm-title = Ur meziant a vir { -brand-short-name } da gennaskañ ent diogel d’al lec’hienn-mañ
+
+## Felt Privacy V1 Strings
+
+fp-certerror-body-title = Bezit war evezh, un dra bennak zo a-dreuz.
+fp-certerror-why-site-dangerous = Petra a seblant bezañ arvarus gant al lec’hienn-mañ?
+fp-certerror-what-can-you-do = Petra a c’hallit ober?
+fp-certerror-advanced-title = Kempleshoc’h…
+fp-certerror-advanced-button = Kempleshoc’h…
+fp-certerror-hide-advanced-button = Kuzhat
+
+## Variables:
+##   $hostname (String) - Hostname of the website to which the user was trying to connect.
+
+fp-certerror-override-exception-button-2 = Kenderc’hel war-zu { $hostname } (arvarus)
+    .accesskey = K

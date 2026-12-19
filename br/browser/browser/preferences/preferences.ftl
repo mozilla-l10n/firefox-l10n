@@ -417,6 +417,9 @@ browsing-group =
     .label = Furchal
 preferences-accessibility-header =
     .heading = Haezadusted
+preferences-fonts-advanced-settings =
+    .label = Arventennoù kempleshoc’h
+    .accesskey = A
 
 ## Home Section
 
@@ -1086,6 +1089,13 @@ preferences-doh-select-resolver = Dibab ur pourchaser:
 preferences-doh-manage-exceptions =
     .label = Merañ an nemedennoù…
     .accesskey = x
+preferences-doh-advanced-button =
+    .label = Arventennoù kempleshoc’h
+
+## Connection and software security section
+
+preferences-connection-link-button =
+    .label = Arventennoù kempleshoc’h
 
 ## The following strings are used in the Download section of settings
 
@@ -1098,6 +1108,11 @@ preferences-ai-controls-sidebar-chatbot-control =
     .label = Chatbot er varrenn-gostez
 preferences-ai-controls-block-confirmation-cancel =
     .label = Nullañ
+
+## Enhanced Tracking Protection (ETP) status section
+
+preferences-etp-status-advanced-button =
+    .label = Arventennoù kempleshoc’h
 
 ## Referrals Section
 

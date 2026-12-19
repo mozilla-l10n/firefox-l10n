@@ -12,11 +12,12 @@ neterror-blocked-by-policy-page-title = Pajenn stanket
 neterror-captive-portal-page-title = Kennaskañ d'ar rouedad
 neterror-dns-not-found-title = Dafariad ebet kavet
 neterror-malformed-uri-page-title = URL didalvoudek
+general-body-title = Bezit war evezh, un dra bennak zo a-dreuz.
 problem-with-this-site-title = War a-seblant ez eus ur gudenn gant al lec’hienn-mañ
 
 ## Error page actions
 
-neterror-advanced-button = Kempleshoc'h…
+neterror-advanced-button = Kempleshoc’h…
 neterror-copy-to-clipboard-button = Eilañ an destenn er golver
 neterror-learn-more-link = Gouzout hiroc'h…
 neterror-open-portal-login-page-button = Digeriñ ar bajenn gennaskañ d'ar rouedad
@@ -39,6 +40,8 @@ neterror-search-cta-search-button =
     .label = Klask
     .tooltiptext = Digeriñ a ra disoc’hoù ar c’hlask en un ivinell nevez
     .accesskey = C
+# $error (String) - The error code, for example "dnsNotFound".
+neterror-search-cta-error-code = Kod fazi: { $error }
 
 ##
 
@@ -106,6 +109,7 @@ neterror-dns-not-found-hint-header = <strong>M’ho peus skrivet ar chomlec’h 
 neterror-dns-not-found-hint-try-again = Klask en-dro diwezhatoc'h
 neterror-dns-not-found-hint-check-network = Gweredekait hag-eñ oc’h kennasket mat ouzh ar rouedad
 neterror-dns-not-found-hint-firewall = Gweredekait en deus { -brand-short-name } an aotre da vont war ar web (kennasket e c’hallfec’h bezañ, met a-dreñv ur maltouter)
+neterror-dns-not-found-offline-hint-header = <strong>Petra a c’hallit ober?</strong>
 
 ## TRR-only specific messages
 ## Variables:
@@ -168,7 +172,7 @@ neterror-network-protocol-error-intro = N’haller ket diskouez ar pajennoù a g
 neterror-network-protocol-error-contact-website = Kit e darempred gant perc’henned al lec’hienn evit o zitouriñ eus ar gudenn-mañ.
 certerror-expired-cert-second-para = Moarvat eo diamzeret testeni al lec'hienn, ar pezh a vir { -brand-short-name } da gennaskañ en un doare diogel. Ma weladennit al lec'hienn e c'hallfe tagerien laerez titouroù evel ho kerioù-tremen, ho chomlec'hioù postel pe munudoù ho kartenn gred.
 certerror-expired-cert-sts-second-para = Moarvat eo diamzeret testeni al lec'hienn, ar pezh a vir { -brand-short-name } da gennaskañ en un doare diogel.
-certerror-what-can-you-do-about-it-title = Petra a c'hallit ober?
+certerror-what-can-you-do-about-it-title = Petra a c’hallit ober?
 certerror-unknown-issuer-what-can-you-do-about-it-website = Liammet eo ar gudenn gant al lec'hienn sur-mat, ha n'eus netra e c'hallfec'h ober evit dont a-benn anezhi.
 certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = Ma 'z oc'h war ur genrouedad kenlabourus pe e rit gant ur meziant enepviruz, gellout a rit mont e darempred gant ar skipailhoù skoazell evit kaout sikour. Gellout a rit reiñ da anavezout ar gudenn d'ar merour ivez.
 # Variables:
@@ -188,6 +192,10 @@ certerror-mitm-what-can-you-do-about-it-attack-sts = Ma n'anavezit ket <b>{ $mit
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> a zo gantañ ur politikerezh surentez anvet HTTP Strict Transport Security (HSTS), ar pezh a dalvez { -brand-short-name } a c'hall kennaskañ outañ en un doare sur. N'hallit ket ouzhpennañ un nemedenn ebet evit gweladenniñ al lec'hienn-mañ.
+# Variables:
+#   $responsestatus (string) - HTTP response status code (e.g., 500).
+#   $responsestatustext (string) - HTTP response status text (e.g., "Internal Server Error").
+neterror-response-status-code = Kod fazi: { $responsestatus } { $responsestatustext }
 
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.

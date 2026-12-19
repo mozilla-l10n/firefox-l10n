@@ -16,6 +16,8 @@ about-logging-stop-logging = Paouez da skrivañ er c'herzhlevr
 about-logging-info = Titouroù:
 about-logging-no-log-modules = Hini ebet
 about-logging-no-log-file = Hini ebet
+about-logging-menu =
+    .title = Dibarzhioù kempleshoc’h
 
 ## Logging presets
 
