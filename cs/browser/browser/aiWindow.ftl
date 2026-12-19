@@ -736,12 +736,37 @@ smartwindow-tasks-details-schedule-daily = Kontroluje se každý den v { DATETIM
 smartwindow-tasks-details-schedule-weekly-sunday = Kontroluje se každou neděli v { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Kontroluje se každý týden v pondělí v { DATETIME($time, timeStyle: "short") }
 
+## Status chip shown on a task
+
+smartwindow-tasks-status-paused = Pozastaveno
+
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sledování stránky
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Smazat
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Shoda
+    .title = Shoda
+smartwindow-tasks-last-result-no-match = Žádná shoda
+    .title = Žádná shoda
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Kontrola se nezdařila
+    .title = Kontrola se nezdařila
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Shoda
+smartwindow-tasks-history-no-match = Žádná shoda
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Kontrola se nezdařila
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

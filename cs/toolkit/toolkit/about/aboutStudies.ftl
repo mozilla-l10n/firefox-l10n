@@ -6,6 +6,11 @@ about-studies-page-title = Studie
 about-studies-status-enabled = { -brand-short-name } může čas od času instalovat a spouštět studie.
 about-studies-status-disabled = Toto je seznam studií, kterých jste se zúčastnili. Žádné další studie spuštěny nebudou.
 about-studies-learn-more = Zjistit více
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Upravit nastavení
+       *[other] Upravit předvolby
+    }
 about-studies-list-no-studies = Nezúčastnili jste se žádné studie.
 # Title above a list of active studies
 about-studies-list-active-title = Aktivní studie

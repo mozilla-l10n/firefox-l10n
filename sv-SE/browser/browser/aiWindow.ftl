@@ -772,7 +772,9 @@ smartwindow-tasks-chat-setup = Låt oss skapa en uppgift för att bevaka den hä
 #   $command (String) - The watch command as the user types it, including the
 #     leading "/". It's the first keyword from smartbar-command-watch-keywords,
 #     e.g. "/watch".
-smartwindow-tasks-chat-page-not-watchable = Jag kan inte bevaka den här sidan — fungerar på vanliga webbsidor, inte { -brand-short-name }s egna skärmar.<br/> Öppna sidan du vill markera och skriv { $command } där.
+smartwindow-tasks-chat-page-not-watchable =
+    Jag kan inte bevaka den här sidan — bevakning fungerar på vanliga webbsidor, inte på { -brand-short-name }:s egna sidor.<br/>
+    Öppna sidan du vill bevaka och skriv { $command } där.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Bevaka sida
@@ -782,33 +784,33 @@ smartwindow-tasks-chat-default-name = Bevaka sida
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
-smartwindow-tasks-chat-watching-daily = Jag kontrollerar { $monitorName } dagligen på { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jag meddelar dig när jag hittar innehåll som matchar din uppgift. Visa eller redigera den här uppgiften när som helst på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+smartwindow-tasks-chat-watching-daily = Jag kontrollerar { $monitorName } varje dag kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jag meddelar dig när jag hittar innehåll som motsvarar din uppgift. Du kan när som helst visa eller redigera uppgiften på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Task confirmation shown in chat after the user creates a task to watch a page.
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
 # the page address; keep it and the element (with its name) unchanged.
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time, on the scheduled day of the week
-smartwindow-tasks-chat-watching-weekly = Jag kontrollerar { $monitorName } varje vecka den { DATETIME($time, weekday: "long") } kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jag meddelar dig när jag hittar innehåll som matchar din uppgift. Visa eller redigera den här uppgiften när som helst på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+smartwindow-tasks-chat-watching-weekly = Jag kontrollerar { $monitorName } varje { DATETIME($time, weekday: "long") } kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jag meddelar dig när jag hittar innehåll som motsvarar din uppgift. Du kan när som helst visa eller redigera uppgiften på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
-smartwindow-tasks-chat-deleted = Jag har slutat titta på { $monitorName } och tagit bort den här uppgiften.
+smartwindow-tasks-chat-deleted = Jag bevakar inte längre { $monitorName } och har tagit bort uppgiften.
 # Shown in place of the card when the user cancels creating a task from the chat.
-smartwindow-tasks-chat-canceled = Avbruten. Finns det något annat jag kan hjälpa dig med?
+smartwindow-tasks-chat-canceled = Avbruten. Kan jag hjälpa dig med något annat?
 # Change-history row on a monitor card in chat when the check did not meet the task.
-smartwindow-tasks-chat-history-no-match = Markerad, uppfyllde inte din uppgift. Kontrollera igen senare.
+smartwindow-tasks-chat-history-no-match = Kontrollerad, men uppfyllde inte villkoren för din uppgift. Kontrollera igen senare.
 
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Ta bort den här uppgiften?
-smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } kommer inte att titta på dessa sidor längre. Om du vill sluta titta tillfälligt, pausa istället.
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } kommer inte längre att bevaka de här sidorna. Om du bara vill avbryta bevakningen tillfälligt kan du pausa den i stället.
 smartwindow-tasks-delete-dialog-confirm-button = Ta bort
 
 ## Used in the header to show the last check result
 
-smartwindow-tasks-last-result-match = Matcha
-    .title = Matcha
+smartwindow-tasks-last-result-match = Matchning
+    .title = Matchning
 smartwindow-tasks-last-result-no-match = Ingen matchning
     .title = Ingen matchning
 # Shown when the most recent check failed, so there is no match to report.
@@ -817,7 +819,7 @@ smartwindow-tasks-last-result-could-not-check = Det gick inte att kontrollera
 
 ## Used in the history table as a simple status badge
 
-smartwindow-tasks-history-match = Matcha
+smartwindow-tasks-history-match = Matchning
 smartwindow-tasks-history-no-match = Ingen matchning
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Det gick inte att kontrollera
@@ -825,26 +827,26 @@ smartwindow-tasks-history-could-not-check = Det gick inte att kontrollera
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
-smartwindow-tasks-history-error-network = { -smart-window-brand-name } kunde inte ansluta till den här sidan, så ingenting jämfördes. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-timeout = Det tog för lång tid att svara på sidan. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-budget = { -smart-window-brand-name } har nått sin gräns för veckokontroller. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } har nått sin gräns för begäran för tillfället. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-too-large = Det var för mycket sidinnehåll för att jämföras i en kontroll. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } är slut. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } hanterar tillfälligt för många förfrågningar. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } blockerade tillfälligt förfrågningar från din anslutning. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blockerade denna begäran av säkerhetsskäl. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-request = { -smart-window-brand-name } kunde inte behandla den här förfrågan. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } har nått sin användningsgräns. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } kunde inte ansluta till sidan, så ingen jämförelse gjordes. Uppgiften försöker igen vid nästa schemalagda körning.
+smartwindow-tasks-history-error-timeout = Sidan tog för lång tid på sig att svara. Uppgiften försöker igen vid nästa schemalagda tidpunkt.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } har nått veckans gräns för kontroller. Uppgiften försöker igen vid nästa schemalagda tidpunkt.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } har tillfälligt nått gränsen för antalet förfrågningar. Uppgiften försöker igen vid nästa schemalagda körning.
+smartwindow-tasks-history-error-too-large = Sidan innehöll för mycket material för att kunna jämföras i en enda kontroll. Uppgiften försöker igen vid nästa schemalagda körning.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } har nått kapacitetstaket. Uppgiften försöker igen vid nästa schemalagda tidpunkt.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } har tillfälligt för många förfrågningar att hantera. Uppgiften försöker igen vid nästa schemalagda tidpunkt.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } blockerade tillfälligt förfrågningar från din anslutning. Uppgiften försöker igen nästa gång den är schemalagd.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blockerade begäran av säkerhetsskäl. Uppgiften försöker igen vid nästa schemalagda tidpunkt.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } kunde inte behandla begäran. Uppgiften försöker igen vid nästa schemalagda tillfälle.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } har nått sin användningsgräns. Uppgiften försöker igen nästa gång den är schemalagd.
 # The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
-smartwindow-tasks-history-error-auth = { -smart-window-brand-name } kräver att du loggar in på din { -mozilla-account-brand-name(capitalization: "sentence") }, så ingenting jämfördes. När du har loggat in bör nästa kontroll fungera.
-smartwindow-tasks-history-error-content-extraction = Den här sidan kunde inte läsas — den kan ha flyttats eller tagits bort. Kontrollera adressen som sparats för den här uppgiften.
-smartwindow-tasks-history-error-canceled = Du avbröt den här kontrollen innan den slutade, så ingenting jämfördes.
-smartwindow-tasks-history-error-interrupted = { -brand-short-name } stängdes medan denna kontroll pågick, så ingenting jämfördes. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-model = { -smart-window-brand-name } kunde inte nå tjänsten som läser sidor. Ingenting jämfördes. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } kunde inte ladda instruktionerna för denna kontroll, så ingenting jämfördes. Den här uppgiften kommer att försöka igen vid nästa schemalagda tidpunkt.
-smartwindow-tasks-history-error-unknown = Något gick fel från vår sida och den här kontrollen kördes inte. Ingenting jämfördes.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } behöver att du loggar in på ditt { -mozilla-account-brand-name(capitalization: "sentence") }, så ingen jämförelse kunde göras. När du har loggat in bör nästa kontroll fungera.
+smartwindow-tasks-history-error-content-extraction = Det gick inte att läsa sidan — den kan ha flyttats eller tagits bort. Kontrollera adressen som har sparats för uppgiften.
+smartwindow-tasks-history-error-canceled = Du avbröt kontrollen innan den var klar, så ingen jämförelse gjordes.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } stängdes medan kontrollen pågick, så ingen jämförelse kunde göras. Uppgiften försöker igen nästa gång den är schemalagd.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } kunde inte ansluta till tjänsten som läser webbsidor. Därför gjordes ingen jämförelse. Uppgiften försöker igen vid nästa schemalagda körning.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } kunde inte läsa in instruktionerna för den här kontrollen, så ingen jämförelse gjordes. Uppgiften försöker igen nästa gång den är schemalagd.
+smartwindow-tasks-history-error-unknown = Ett fel uppstod hos oss, så kontrollen kunde inte köras. Ingen jämförelse gjordes.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
@@ -857,8 +859,8 @@ smartbar-command-tasks-header = Uppgifter
 # no leading "/". The first keyword is shown in the command palette. The
 # English keyword "watch" always works in addition to these, and it's fine to
 # include it, for example in English locales.
-smartbar-command-watch-keywords = titta
-smartbar-command-watch-description = Bli meddelad när sidor ändras
+smartbar-command-watch-keywords = bevaka
+smartbar-command-watch-description = Få aviseringar när sidor ändras
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
-smartbar-command-coming-soon = Fler typer av uppgifter kommer snart
+smartbar-command-coming-soon = Fler typer av uppgifter lanseras snart
