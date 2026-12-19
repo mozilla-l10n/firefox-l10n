@@ -57,6 +57,16 @@ mr1-onboarding-theme-label-dark = Ypytũ
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = Apopyréma
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = Mokyre’ỹ mombyta
+onboarding-animations-play-button =
+    .label = Mokyre’ỹ mongu’e
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.
@@ -565,6 +575,7 @@ onboarding-refresh-tab-layout-minimal = Jeporu’ive
 onboarding-refresh-ai-killswitch-title = IA ndete eiporavóta
 onboarding-refresh-ai-killswitch-use-label = Eiporu IA rembiapoite { -brand-short-name } rehegua
 onboarding-refresh-ai-killswitch-block-notice-link = Mba’emimive
+onboarding-refresh-primary-button-save-start = Eñongatu ha eikundaháma
 
 ## Smart window switcher callout
 
@@ -627,6 +638,7 @@ welcome-back-onboarding-card-tilebutton-label = Eha’ã jey
 
 hnt-card-import-primary-button = Egueru mba’ekuaarã
 hnt-card-default-primary-button = Embojuruja juajuha { -brand-short-name } ndive
+hnt-card-pin-header = Embojuruja { -brand-short-name } peteĩ jekutúpe
 hnt-card-mobile-header = Ereko ñemo’ã jehe’apyre ne pumbyrýpe
 hnt-card-mobile-body = Emboguejy { -brand-product-name } pumbyrýpe ha nderekoñemíta eimehápe.
 hnt-card-mobile-primary-button2 = Ereko { -brand-product-name } ne pumbyrýpe

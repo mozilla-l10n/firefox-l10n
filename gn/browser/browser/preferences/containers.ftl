@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Embojuaju ñanduti rogue
+containers-site-window-edit =
+    .title = Embosako’i ñanduti rogue
 containers-site-label =
     .label = Ñanduti regue
     .placeholder = example.com

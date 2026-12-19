@@ -514,7 +514,7 @@ smartwindow-tasks-panel-new-matches = Nové zhody
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Nedávne
 smartwindow-tasks-panel-empty-title = Venujte menej času kontrole
-smartwindow-tasks-panel-empty-description = Opíšte zmeny, ktor0 chcete sledovať na vybraných stránkach. { -smart-window-brand-name } vás upozorní, keď ju zaznamená.
+smartwindow-tasks-panel-empty-description = Opíšte zmeny, ktoré chcete sledovať na vybraných stránkach. { -smart-window-brand-name } vás upozorní, keď ju zaznamená.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Sledovať túto stránku
@@ -560,7 +560,7 @@ smartwindow-tasks-notification-created-single-body = Stránka { $site } sa teraz
 smartwindow-tasks-notification-created-body =
     { $extraCount ->
         [one] Práve sledujete { $site } a { $extraCount } ďalšiu stránku. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
-        [few] Práve sledujete { $site } a { $extraCount } ďalších stránok. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
+        [few] Práve sledujete { $site } a { $extraCount } ďalšie stránky. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
        *[other] Práve sledujete { $site } a { $extraCount } ďalších stránok. Dostanete upozornenie, ako je toto, keď sa nájde zhoda.
     }
 # Desktop notification shown when a monitor pauses itself, either because it
@@ -717,6 +717,19 @@ smartwindow-tasks-form-error-invalid-url = Zadajte platnú adresu URL.
 smartwindow-tasks-form-error-duplicate-url = Táto adresa URL už bola pridaná.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú chcete sledovať.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Môžete si pozrieť maximálne { $maxUrls } stránku. Ak chcete pridať ďalšiu, odstráňte ju.
+        [few] Môžete si pozrieť maximálne { $maxUrls } stránky. Ak chcete pridať ďalšiu, jednu odstráňte.
+       *[other] Môžete si pozrieť maximálne { $maxUrls } stránok. Ak chcete pridať ďalšiu, jednu odstráňte.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Dosiahli ste maximálny počet aktívnych úloh. Ak chcete pridať alebo obnoviť inú, jednu z nich pozastavte alebo odstráňte.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Návrh sa nepodarilo vytvoriť. Skúste to znova.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -754,6 +767,48 @@ smartwindow-tasks-status-paused = Pozastavená
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Máte { $count } aktívnu úlohu sledovania, čo je aktuálny limit. Ak chcete vytvoriť novú úlohu, prejdite na <a data-l10n-name="tasks">about:smartwindowtasks</a> a odstráňte úlohu, ktorú už nepotrebujete.
+        [few] Máte { $count } aktívne úlohy sledovania, čo je aktuálny limit. Ak chcete vytvoriť novú úlohu, prejdite na <a data-l10n-name="tasks">about:smartwindowtasks</a> a odstráňte niektorú úlohu, ktorú už nepotrebujete.
+       *[other] Máte { $count } aktívnych úloh sledovania, čo je aktuálny limit. Ak chcete vytvoriť novú úlohu, prejdite na <a data-l10n-name="tasks">about:smartwindowtasks</a> a odstráňte niektorú úlohu, ktorú už nepotrebujete.
+    }
+smartwindow-tasks-chat-setup = Vytvorme úlohu na sledovanie tejto stránky. Čím podrobnejšie opíšete, čo hľadáte, tým lepšie.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Túto stránku nemôžem sledovať – sledovanie funguje na bežných webových stránkach, nie na vlastných obrazovkách prehliadača { -brand-short-name }.<br/>
+    Otvorte stránku, ktorú chcete kontrolovať, a zadajte na nej príkaz { $command }.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Sledovanie stránky
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Každý deň o { DATETIME($time, hour: "numeric", minute: "2-digit") } skontrolujem { $monitorName }. Keď nájdem obsah zodpovedajúci vašej úlohe, upozorním vás. Úlohu si môžete kedykoľvek zobraziť alebo upraviť na stránke <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Stránku { $monitorName } budem kontrolovať raz za týždeň ({ DATETIME($time, weekday: "long") }) o { DATETIME($time, hour: "numeric", minute: "2-digit") }. Keď nájdem obsah zodpovedajúci vašej úlohe, upozorním vás. Úlohu si môžete kedykoľvek zobraziť alebo upraviť na stránke <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Sledovanie { $monitorName } bolo zastavené a táto úloha bola odstránená.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Zrušené. Potrebujete pomôcť ešte s niečím?
 # Change-history row on a monitor card in chat when the check did not meet the task.
