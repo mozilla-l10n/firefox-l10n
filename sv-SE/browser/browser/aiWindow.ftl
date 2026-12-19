@@ -699,37 +699,37 @@ smartwindow-tasks-page-group-show-less = Visa mindre
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Fyll i ett namn på uppgiften.
 # Shown under the "Notify me when" field when it is left empty on submit
-smartwindow-tasks-form-error-condition-required = Ange vad du vill titta efter.
+smartwindow-tasks-form-error-condition-required = Ange vad du vill bevaka.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
-smartwindow-tasks-form-error-invalid-url = Ange en giltig URL.
-smartwindow-tasks-form-error-duplicate-url = Denna URL har redan lagts till.
+smartwindow-tasks-form-error-invalid-url = Ange en giltig webbadress.
+smartwindow-tasks-form-error-duplicate-url = URL:en har redan lagts till.
 # Shown under the page field when submitting with no pages added
-smartwindow-tasks-form-error-no-pages = Lägg till minst en sida att bevaka.
+smartwindow-tasks-form-error-no-pages = Lägg till minst en sida som ska bevakas.
 # Variables:
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls =
     { $maxUrls ->
-        [one] Du kan titta på upp till { $maxUrls } sida. Ta bort det för att lägga till en annan.
-       *[other] Du kan titta på upp till { $maxUrls } sidor. Ta bort en för att lägga till en annan.
+        [one] Du kan bevaka upp till { $maxUrls } sida. Ta bort den för att lägga till en annan.
+       *[other] Du kan bevaka upp till { $maxUrls } sidor. Ta bort en sida för att lägga till en ny.
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.
-smartwindow-tasks-error-active-limit = Du har nått gränsen för aktiva uppgifter. Pausa eller ta bort en för att lägga till eller återuppta en annan.
+smartwindow-tasks-error-active-limit = Du har nått maxgränsen för aktiva uppgifter. Pausa eller ta bort en uppgift för att kunna lägga till eller återuppta en annan.
 # Shown next to the "Write it for me" button when no suggestion could be written
-smartwindow-tasks-form-error-suggestion-failed = Det gick inte att skriva ett förslag. Försök igen.
+smartwindow-tasks-form-error-suggestion-failed = Kunde inte skriva ett förslag. Försök igen.
 
 ## Accessibility - ARIA labels and accessibility text
 
 smartwindow-tasks-show-details =
-    .aria-label = Visa uppgiftsdetaljer
+    .aria-label = Visa information om uppgiften
 smartwindow-tasks-form-add-page =
     .aria-label = Lägg till sida
 
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultat
-smartwindow-tasks-details-history-description = Resultatet visar vad { -smart-window-brand-name } som hittade vid tidpunkten för varje kontroll. Öppna sidan för att bekräfta.
+smartwindow-tasks-details-history-description = Resultaten visar vad { -smart-window-brand-name } hittade vid varje kontrolltillfälle. Öppna sidan för att bekräfta.
 smartwindow-tasks-details-pages = Sidor att bevaka
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Meddela mig när
@@ -738,14 +738,14 @@ smartwindow-tasks-details-condition = Meddela mig när
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
-smartwindow-tasks-details-schedule-daily = Kontrollera daglig vid { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-sunday = Kontrollera varje vecka på söndag för { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-monday = Kontrollera varje vecka på måndag kl. { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-tuesday = Kontrollera varje vecka på tisdag klockan { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-wednesday = Kontrollera varje vecka på onsdag för { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-thursday = Kontrollera varje vecka på torsdag för { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-friday = Kontrollera varje vecka på fredag för { DATETIME($time, timeStyle: "short") }
-smartwindow-tasks-details-schedule-weekly-saturday = Kontrollera varje vecka på lördag för { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-daily = Kontrollera dagligen vid { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Kontrollera varje söndag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Kontrollera varje måndag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Kontrollera varje tisdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Kontrollera varje onsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Kontrollera varje torsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Kontrollera varje fredag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Kontrollera varje lördag kl. { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 

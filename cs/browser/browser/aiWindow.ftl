@@ -736,6 +736,13 @@ smartwindow-tasks-details-schedule-daily = Kontroluje se každý den v { DATETIM
 smartwindow-tasks-details-schedule-weekly-sunday = Kontroluje se každou neděli v { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Kontroluje se každý týden v pondělí v { DATETIME($time, timeStyle: "short") }
 
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Sledování stránky
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
