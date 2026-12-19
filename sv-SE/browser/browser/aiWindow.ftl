@@ -564,7 +564,7 @@ smartwindow-tasks-notification-created-body =
 smartwindow-tasks-notification-expired-no-match-body =
     { $days ->
         [one] Den här uppgiften pausades automatiskt efter { $days } dag utan en matchning. Du kan återuppta den när som helst.
-       *[other] Den här uppgiften pausades automatiskt efter { $days } dagar utan en match. Du kan återuppta den när som helst.
+       *[other] Den här uppgiften pausades automatiskt efter { $days } dagar utan en matchning. Du kan återuppta den när som helst.
     }
 # Variables:
 #   $days (Number) - Number of days the monitor has been running
@@ -577,13 +577,13 @@ smartwindow-tasks-notification-resume = Återuppta
 # Desktop notification shown when a task's check could not run at all, for
 # example because the page could not be loaded. The task's name is the
 # notification title, so the body does not repeat it.
-smartwindow-tasks-notification-error-body = Den här uppgiften kunde inte köras. Vänligen kontrollera.
+smartwindow-tasks-notification-error-body = Det gick inte att köra uppgiften. Kontrollera den.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-name =
-    .label = Uppgiftsnamn
+    .label = Namn på uppgiften
 # The line breaks in .placeholder are kept on display. Keep "Examples:" and
 # each example on its own line. Adapt the examples to your locale: use a
 # local currency and price, and products or dishes that are familiar to users
@@ -591,7 +591,7 @@ smartwindow-tasks-form-name =
 smartwindow-tasks-form-condition =
     .description = Beskriv i detalj förändringen du vill bevaka.
     .label = Meddela mig när
-    .placeholder = Exempel: Nya JBL Tune 670NC hörlurar för under $50 (ej renoverade). Recept för lasagne visas på bloggens hem.
+    .placeholder = Exempel: Nya JBL Tune 670NC hörlurar för under $50 (ej renoverade). Recept för lasagne visas på bloggens hemsida.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
@@ -602,8 +602,8 @@ smartwindow-tasks-form-pages =
         }
     .label = Sidor att bevaka
     .placeholder = https://www.example.com
-smartwindow-tasks-form-frequency-label = Hur ofta ska man kontrollera
-smartwindow-tasks-form-time-label = Dags att kontrollera
+smartwindow-tasks-form-frequency-label = Kontrollintervall
+smartwindow-tasks-form-time-label = Kontrolltid
 smartwindow-tasks-form-day-label = Dag
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -644,7 +644,7 @@ smartwindow-tasks-check-now-button =
     .label = Kontrollera nu
 # Button in the create form. Pressing it fills in the task name and the
 # "Notify me when" field with a suggestion, replacing what is there.
-smartwindow-tasks-form-suggest-button = Skriv det åt mig
+smartwindow-tasks-form-suggest-button = Föreslå en formulering
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = Genererar…
@@ -664,11 +664,11 @@ smartwindow-tasks-form-required-note = * Krävs
 smartwindow-tasks-page-title = Uppgifter
 smartwindow-tasks-page-create-button = Skapa uppgift
 smartwindow-tasks-page-description = { -smart-window-brand-name } kan bevaka priser och innehåll på sidor du väljer. Du får ett meddelande när den hittar en matchning.
-smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name } uppgifter är inte tillgängliga i din region
+smartwindow-tasks-page-unavailable-title = Uppgifter i { -smart-window-brand-name } är inte tillgängliga i din region
 smartwindow-tasks-page-unavailable-message = Läs mer <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
-smartwindow-tasks-page-blocked-title = { -smart-window-brand-name } uppgifter är blockerade i AI-kontroller
+smartwindow-tasks-page-blocked-title = Uppgifter i { -smart-window-brand-name } blockeras av AI-kontroller
 smartwindow-tasks-page-empty-description = Skapa en uppgift för att spåra priser eller innehåll på sidor du väljer. Du får ett meddelande när { -smart-window-brand-name } hittar en matchning.
-smartwindow-tasks-page-empty-title = Håll koll på vad som är viktigt
+smartwindow-tasks-page-empty-title = Bevaka det som är viktigt
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiv
 # Heading for the group of paused tasks on the Tasks page.
@@ -697,7 +697,7 @@ smartwindow-tasks-page-group-show-less = Visa mindre
 ## Error Messages - Validation and error messages for task alert creation
 
 # Shown under the task name field when it is left empty on submit
-smartwindow-tasks-form-error-name-required = Ange ett namn för uppgiften.
+smartwindow-tasks-form-error-name-required = Fyll i ett namn på uppgiften.
 # Shown under the "Notify me when" field when it is left empty on submit
 smartwindow-tasks-form-error-condition-required = Ange vad du vill titta efter.
 # Shown under the page field for input that isn't a web address. A missing
