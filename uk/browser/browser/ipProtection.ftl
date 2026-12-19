@@ -120,8 +120,19 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Відхи�
 
 ## Holiday Promotion Callout
 
+ipprotection-holiday-promo-description = Захистіть приватність вебперегляду за допомогою вбудованої VPN і ускладніть відстеження ваших дій.
 ipprotection-holiday-promo-primary-button = Відкрити VPN
 ipprotection-holiday-promo-secondary-button = Відхилити
+ipprotection-holiday-promo-title-1 = Отримайте безлімітну VPN до 31 січня
+
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Безлімітна VPN діє до 31 січня
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Користуєтесь загальнодоступною мережею Wi-Fi або купуєте онлайн? Використовуйте VPN, щоб захистити свою приватність під час вебперегляду. Ваш місячний ліміт { $maxUsage } ГБ відновиться 1 лютого.
 
 ## Panel
 
@@ -130,6 +141,7 @@ unauthenticated-vpn-title = Спробуйте вбудовану VPN від { -
 unauthenticated-hide-location-message-3 = <a data-l10n-name="learn-more-vpn">Приховайте своє розташування</a> під час перегляду вебсторінок у { -brand-product-name }.
 unauthenticated-private-location-message = Допомагає <a data-l10n-name="learn-more-vpn">зберегти приватність вашого розташування</a> у { -brand-product-name }.
 unauthenticated-choose-location-message-1 = Виберіть одне з кількох розташувань або дозвольте { -brand-product-name } вибрати найшвидше.
+unauthenticated-site-rules-message = Керуйте сайтами, які мають використовувати VPN, а які – ні.
 unauthenticated-get-started = Розпочати
 unauthenticated-terms-of-service-privacy-notice = Продовжуючи, ви погоджуєтеся з <a data-l10n-name="vpn-terms-of-service">Умовами надання послуг</a> і <a data-l10n-name="vpn-privacy-notice">Положенням про приватність</a>.
 site-exclusion-toggle-enabled-1 =
@@ -139,6 +151,17 @@ site-exclusion-toggle-disabled-1 =
     .aria-label = VPN вимкнено для цього сайту
     .label = Використовувати VPN для цього сайту
 site-exclusion-toggle-description = Сайт не працює? Спробуйте вимкнути VPN.
+# Manages rules for VPN to turn on or off automatically for certain websites
+site-rules-manage-rules-link-text = Керування правилами VPN
+# Heading for user defined rules on VPN usage for particular websites
+site-rules-status-heading = Ваше правило
+# Used in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-description-exclusion = VPN вимкнено для цього сайту
+# Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-description-inclusion = VPN увімкнено для цього сайту
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN увімкнено для інших сайтів
+    .aria-label = VPN увімкнено для інших сайтів
 ipprotection-settings-link =
     .label = Налаштування
 
