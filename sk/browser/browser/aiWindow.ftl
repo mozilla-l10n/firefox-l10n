@@ -676,6 +676,13 @@ smartwindow-tasks-page-create-button = Vytvoriť úlohu
 smartwindow-tasks-page-description = { -smart-window-brand-name } môže sledovať ceny a obsah na vybraných stránkach. Keď nájde zhodu, upozorní vás.
 smartwindow-tasks-page-unavailable-title = Úlohy v { -smart-window-brand-name(case: "loc", plural-form: "true") } nie sú vo vašom regióne k dispozícii
 smartwindow-tasks-page-unavailable-message = Ďalšie informácie <a data-l10n-name="smart-window-link">o { -smart-window-brand-name(case: "loc", plural-form: "true") }</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name(plural-form: "true") } sú blokované v nastaveniach prehliadača, v časti Umelá inteligencia
+smartwindow-tasks-page-empty-description = Vytvorte úlohu a sledujte ceny alebo obsah na vybraných stránkach. Keď { -smart-window-brand-name } nájde zhodu, upozorní vás.
+smartwindow-tasks-page-empty-title = Majte prehľad o tom, čo je dôležité
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktívne
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pozastavené
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group
@@ -686,15 +693,48 @@ smartwindow-tasks-page-group-count-of-limit = { $count } z { $limit }
 # Variables:
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Zobraziť { $count } ďalšiu položku
+        [few] Zobraziť { $count } ďalšie položky
+       *[other] Zobraziť { $count } ďalších položiek
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Zobraziť menej
 
 ## Error Messages - Validation and error messages for task alert creation
 
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Zadajte názov tejto úlohy.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Zadajte, čo chcete sledovať.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Zadajte platnú adresu URL.
 smartwindow-tasks-form-error-duplicate-url = Táto adresa URL už bola pridaná.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú chcete sledovať.
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Kontroluje sa každý deň o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Kontroluje sa každý týždeň v nedeľu o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Kontroluje sa každý týždeň v pondelok o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Kontroluje sa každý týždeň v utorok o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Kontroluje sa každý týždeň v stredu o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Kontroluje sa každý týždeň vo štvrtok o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Kontroluje sa každý týždeň v piatok o { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Kontroluje sa každý týždeň v sobotu o { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktívna
+smartwindow-tasks-status-paused = Pozastavená
 
 ## Alert deletion confirmation
 

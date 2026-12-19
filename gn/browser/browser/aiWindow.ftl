@@ -626,6 +626,16 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Apopyre
 smartwindow-tasks-details-pages = Kuatiarogue ehapykueho hag̃ua
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Chemomarandu ág̃a
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Ehecha ára ha ára { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Ehecha arapokõindýpe oikóva arateĩ jave { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Ehecha arapokõindýpe oikóva arakõi jave { DATETIME($time, timeStyle: "short") }
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
