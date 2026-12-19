@@ -579,6 +579,10 @@ onboarding-refresh-ai-killswitch-use-label = Përdorni veçori IA të { -brand-s
 onboarding-refresh-ai-killswitch-block-notice-link = Merrni më tepër hollësi
 onboarding-refresh-primary-button-save-start = Ruajeni dhe filloni shfletimin
 
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = Mos përdor IA në anështyllë { -brand-short-name }-i
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = Kaloni kurdo nga Dritare Klasike në të Mençur dhe anasjelltas.

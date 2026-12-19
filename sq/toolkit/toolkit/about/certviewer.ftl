@@ -69,6 +69,10 @@ certificate-viewer-timestamp = Vulë kohore
 certificate-viewer-value = Vlerë
 certificate-viewer-version = Version
 certificate-viewer-business-category = Kategori Biznesi
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Emër Drejtorie
 certificate-viewer-subject-name = Emër Subjekti
 certificate-viewer-issuer-name = Emër Lëshuesi
 certificate-viewer-validity = Vlefshmëri

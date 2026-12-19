@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Shtoni Sajt
+containers-site-window-edit =
+    .title = Përpunoni Sajtin
 containers-site-label =
     .label = Sajt
     .placeholder = example.com
 containers-site-container-label =
     .label = Kontejner
+containers-site-include-subdomains =
+    .description = Shembull: blog.mozilla.org
+    .label = Përfshi nënpërkatësi
 containers-site-dialog =
     .buttonlabelaccept = Ruaje
     .buttonaccesskeyaccept = R

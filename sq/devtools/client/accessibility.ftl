@@ -57,6 +57,8 @@ accessibility-filter-text-label = Etiketa Teksti
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Asnjë
 accessibility-simulation-protanopia = Protanopia (pa të kuqe)
 accessibility-simulation-deuteranopia = Deuteranopia (pa të gjelbër)
 accessibility-simulation-tritanopia = Tritanopia (pa blu)

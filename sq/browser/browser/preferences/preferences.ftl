@@ -288,6 +288,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Mbaji të aktivizuara
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Të fshihet kontejneri { $name }?
 containers-delete-alert-ok-button = Fshije
 containers-remove-alert-title = Të Hiqet Ky Kontejner?
 # Variables:
@@ -2160,6 +2164,9 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Përdorni ftilluesin tuaj parazgjedhje DNS.
     .label = Off
+preferences-doh-advanced-button-off =
+    .description = DNS mbi HTTPS është i çaktivizuar.
+    .label = Rregullime të mëtejshme
 preferences-doh-advanced-button =
     .label = Rregullime të mëtejshme
 preferences-doh-advanced-section =
@@ -2181,6 +2188,9 @@ preferences-doh-fallback-label =
     .label = Sinjalizomë përherë, nëse s’ka DNS të siguruar
 preferences-doh-status-item-off =
     .message = DNS përmes HTTPS-je është e çaktivizuar
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS përmes HTTPS-je është e çaktivizuar
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2214,6 +2224,13 @@ preferences-doh-custom-provider-label =
     .aria-label = Jepni një URL shërbimi të përshtatur
 preferences-doh-header2 =
     .heading = DNS përmes HTTPS-je
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-policy = { -brand-short-name } administrohet nga enti juaj.
+preferences-doh-heuristic-vpn = Ka në përdorim një VPN.
+preferences-doh-heuristic-proxy = Ka në përdorim një ndërmjetës.
 
 ## Connection and software security section
 

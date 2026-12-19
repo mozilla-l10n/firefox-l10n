@@ -22,6 +22,8 @@ experimental-features-group-productivity =
     .label = Prodhimtari
 experimental-features-group-newtab-widgets =
     .label = Widget-e në { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Privatësi
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Zgjidhni një sfond vetjak, ose ngjyrë për Skedë të Re

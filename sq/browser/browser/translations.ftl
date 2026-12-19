@@ -192,6 +192,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Përkthe Tekst Lidhjeje në { $language }
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Përktheni Faqe…
+    .accesskey = k
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Përktheje Faqen në { $language }
+    .accesskey = F
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Përkthim
 # Text displayed above the from-language dropdown menu.

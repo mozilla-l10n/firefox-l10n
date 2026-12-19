@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = S’mund të lexohen dhe ndryshohen të dhëna në këtë sajt
 origin-controls-state-quarantined = Jo i lejuar nga { -vendor-short-name } në këtë sajt
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = S’lejohet nga enti juaj në këtë sajt
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = S’lejohet nga { -vendor-short-name } në këtë sajt
 origin-controls-state-always-on = Mund të lexohen dhe ndryshohen përherë të dhëna në këtë sajt
 origin-controls-state-when-clicked = Lypset leje për lexim dhe ndryshim të dhënash
 origin-controls-state-hover-run-visit-only = Kryeje vetëm për këtë vizitë

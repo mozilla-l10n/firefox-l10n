@@ -146,3 +146,11 @@ a11y-android-role-superscript = mbivijëzim
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = shkallë titujsh { $level }
 a11y-android-state-required = i domosdoshëm
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Urdhër
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Mundësi
