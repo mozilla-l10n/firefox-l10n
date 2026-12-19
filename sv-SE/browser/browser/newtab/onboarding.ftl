@@ -63,7 +63,7 @@ onboarding-theme-primary-button-label = Klar
 ## animations with static images.
 
 onboarding-animations-pause-button =
-    .label = Pausa animationer
+    .label = Pausa animeringar
 onboarding-animations-play-button =
     .label = Spela animationer
 

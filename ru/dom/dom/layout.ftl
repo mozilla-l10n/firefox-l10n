@@ -26,3 +26,74 @@ layout-scroll-linked-effect-found = Похоже, что этот сайт ис�
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
 layout-principal-writing-mode-propagation-warning = При отрисовке элемента <html> используемые значения CSS-свойств «writing-mode», «direction» и «text-orientation» берутся из вычисленных значений элемента <body>, а не из собственных значений элемента <html>. Рекомендуется задать эти свойства для CSS-псевдокласса :root. Подробнее см. раздел «The Principal Writing Mode» по адресу { $url }
+# Variables:
+#   $adjustments (Number) - Number of consecutive adjustments.
+#   $average (Number) - Average distance adjusted, in CSS pixels.
+#   $total (Number) - Total distance adjusted, in CSS pixels.
+layout-scroll-anchoring-disabled-in-container = Привязка прокрутки в прокручиваемом контейнере отключена из-за слишком большого числа последовательных корректировок ({ $adjustments }) при слишком малом общем смещении (в среднем { $average } пикс., всего { $total } пикс.).
+layout-forced-layout-start = Макет был принудительно применён перед полной загрузкой страницы. Если таблицы стилей ещё не загружены, то это может спровоцировать отображение нестилизованного содержимого.
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+# Variables:
+#   $frameArea (Number) - Area of the frame, in pixels.
+#   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
+layout-compositor-animation-warning-content-too-large-area = Анимация не может выполняться в компоновщике, поскольку площадь фрейма ({ NUMBER($frameArea, useGrouping: "false") }) слишком велика относительно области просмотра (превышает { NUMBER($limitArea, useGrouping: "false") })
+# Variables:
+#   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
+#   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
+#   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
+layout-compositor-animation-warning-content-too-large = Анимация не может выполняться в композиторе, поскольку размер фрейма ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) слишком велик относительно области просмотра (превышает ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) либо превышает максимально допустимый размер ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-non-scaling-stroke = Анимация «transform» для контента, содержащего элементы без обводки в масштабе, не может быть запущена в композитном слое
+layout-compositor-animation-warning-transform-svg = Анимации «transform» на элементах с SVG-трансформациями не могут быть запущены в композитном слое
+layout-compositor-animation-warning-transform-frame-inactive = Анимация не может быть запущена в композитном слое, так как фрейм не был отмечен как активный для «transform»-анимации
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Transform-анимации не могут быть запущены в композитном слое, так как transform-свойства переопределены !important-правилами
+layout-compositor-animation-warning-opacity-frame-inactive = Анимация не может быть запущена в композитном слое, так как фрейм не был отмечен как активный для «opacity»-анимации
+layout-compositor-animation-warning-has-rendering-observer = Анимация не может быть запущена в композитном слое, так как элемент имеет наблюдателей рендеринга (-moz-element или SVG clipping/masking)
+layout-compositor-animation-warning-has-current-color = Анимации «background-color» не могут быть запущены в композитном слое, если в правилах keyframe используется «current-color».
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Анимации потенциального якоря и их предков не могут быть запущены в композитном слое
+
+## CSS parser errors, reported in the web console.
+## A single error can combine up to three of these messages, separated by spaces, e.g.
+## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
+## $snippet is the CSS source text where the error was found, as written in the
+## stylesheet, e.g. “color: invalid;”.
+
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Ошибка при парсинге CSS.
+css-declaration-dropped = Объявление отброшено.
+css-declaration-skipped = Пропущено до следующего объявления.
+css-declaration-expected = Ожидалось объявление, однако обнаружено «{ $snippet }».
+css-unknown-property = Свойство «{ $snippet }» не распознано.
+css-value-parsing-error = Ошибка при разборе значения «{ $snippet }».
+css-important-declaration-error = Свойство не может быть объявлено как !important в этом контексте.
+css-unknown-at-rule = Неизвестное at-правило или ошибка при разборе at-правила «{ $snippet }».
+css-namespace-unexpected-token = Недопустимый элемент в @namespace: «{ $snippet }».
+css-keyframes-bad-name = Ожидался идентификатор для имени правила @keyframes.
+css-import-rule-disallowed = Правила @import ещё не действуют в созданных таблицах стилей.
+css-unknown-font-face-descriptor = В правиле @font-face обнаружен неизвестный дескриптор «{ $snippet }».
+css-unknown-view-transition-descriptor = В правиле @view-transition обнаружен неизвестный дескриптор «{ $snippet }».
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+css-property-syntax-missing = Дескриптор синтаксиса @property отсутствует.
+css-property-syntax-empty = Дескриптор синтаксиса @property пуст.
+css-property-syntax-expected-pipe = Дескриптор syntax правила @property «{ $snippet }» содержит компоненты, между которыми отсутствует вертикальная черта.
+css-property-syntax-invalid-name-start = Дескриптор syntax правила @property «{ $snippet }» содержит имя компонента, которое начинается с недопустимого символа.
+css-property-syntax-invalid-name = Дескриптор syntax правила @property «{ $snippet }» содержит имя компонента с недопустимым символом.
+css-property-syntax-unclosed-data-type-name = Дескриптор syntax правила @property «{ $snippet }» содержит незакрытое имя типа данных.
+css-property-syntax-unexpected-eof = Дескриптор syntax правила @property «{ $snippet }» не завершён.
+css-property-syntax-unknown-data-type-name = Дескриптор syntax правила @property «{ $snippet }» содержит неизвестное имя типа данных.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Наследуемый дескриптор @property отсутствует.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Дескриптор inherits «{ $snippet }» правила @property не соответствует заданному синтаксису.
+
+## CSS parser errors in selectors.
+## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
+
+css-ruleset-ignored-bad-selector = Набор правил проигнорирован из-за плохого селектора.
+css-selector-expected = Ожидается селектор.

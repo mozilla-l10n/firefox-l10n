@@ -8,7 +8,7 @@ about-studies-status-disabled = Det här är en lista över studier som du har d
 about-studies-learn-more = Läs mer
 about-studies-update-preferences-button-label =
     { PLATFORM() ->
-        [windows] Uppdateringsinställningar
+        [windows] Uppdatera inställningar
        *[other] Uppdatera inställningar
     }
 about-studies-list-no-studies = Du har inte deltagit i några studier.
