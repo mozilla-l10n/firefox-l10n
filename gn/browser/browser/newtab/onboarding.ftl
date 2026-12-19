@@ -577,6 +577,10 @@ onboarding-refresh-ai-killswitch-use-label = Eiporu IA rembiapoite { -brand-shor
 onboarding-refresh-ai-killswitch-block-notice-link = Mba’emimive
 onboarding-refresh-primary-button-save-start = Eñongatu ha eikundaháma
 
+## Model choice screen
+
+onboarding-refresh-dont-use-model-choice = Ani eiporu IA { -brand-short-name } renda yképe
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = Emoambue ovetãita ha’evéva ha oĩva apytépe ejapose vove.
