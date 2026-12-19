@@ -454,7 +454,7 @@ ai-smart-form-fill-tab-select-toggle =
 # Variables:
 #   $address (string) - Name and street of the saved address
 ai-smart-form-fill-address-select-toggle =
-    .aria-label = Växla sparat adressval för “{ $address }”
+    .aria-label = Växla val av den sparade adressen ”{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Avbryt
 ai-smart-form-fill-accept-tab-select-button =
@@ -508,13 +508,13 @@ smartwindow-tasks-panel-title = Uppgifter
 smartwindow-tasks-panel-new-matches = Nya matchningar
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Senaste
-smartwindow-tasks-panel-empty-title = Lägg mindre tid på att kontrollera
-smartwindow-tasks-panel-empty-description = Beskriv en förändring att bevaka på sidor du väljer. { -smart-window-brand-name } meddelar dig när den hittar den.
+smartwindow-tasks-panel-empty-title = Slipp lägga tid på att kontrollera
+smartwindow-tasks-panel-empty-description = Beskriv en ändring som ska bevakas på de sidor du väljer. { -smart-window-brand-name } meddelar dig när ändringen upptäcks.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Bevaka den här sidan
 # Shown when the task's condition was met on its last check
-smartwindow-tasks-panel-result-match = Matcha
+smartwindow-tasks-panel-result-match = Träff
 smartwindow-tasks-panel-result-no-match = Ingen matchning
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Det gick inte att kontrollera
