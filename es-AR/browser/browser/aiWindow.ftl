@@ -493,6 +493,7 @@ smartwindow-tasks-panel-title = Tareas
 smartwindow-tasks-panel-new-matches = Nuevas coincidencias
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Reciente
+smartwindow-tasks-panel-empty-description = Describa un cambio a seguir en las páginas elegidas. { -smart-window-brand-name } notificará cuando lo encuentre.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Seguir esta página
@@ -797,6 +798,7 @@ smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name 
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } bloqueó este pedido por razones de seguridad. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-request = { -smart-window-brand-name } no pudo procesar este pedido. Esta tarea volverá a intentarlo  en el próximo horario programado.
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } alcanzó su límite de uso. Esta tarea volverá a intentarlo en el próximo horario programado.
+smartwindow-tasks-history-error-content-extraction = Esta página no se pudo leer — puede haberse movido o borrado. Verifique la dirección guardada en esta tarea.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
