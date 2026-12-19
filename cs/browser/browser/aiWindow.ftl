@@ -602,6 +602,91 @@ smartwindow-tasks-notification-error-body = Úlohu se nepodařilo spustit. Zkont
 
 smartwindow-tasks-form-name =
     .label = Název úkolu
+smartwindow-tasks-form-day-label = Den
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Denně
+smartwindow-tasks-form-schedule-weekly =
+    .label = Týdně
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Neděle
+smartwindow-tasks-form-weekday-monday =
+    .label = Pondělí
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Úterý
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Středa
+smartwindow-tasks-form-weekday-thursday =
+    .label = Čtvrtek
+smartwindow-tasks-form-weekday-friday =
+    .label = Pátek
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sobota
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Vytvořit
+smartwindow-tasks-form-cancel-button = Zrušit
+smartwindow-tasks-form-save-button = Uložit změny
+smartwindow-tasks-delete-button =
+    .aria-label = Smazat úkol
+smartwindow-tasks-edit-button = Upravit
+smartwindow-tasks-pause-button = Pozastavit
+smartwindow-tasks-resume-button = Pokračovat
+smartwindow-tasks-check-now-button =
+    .label = Zkontrolovat
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Navrhnout text
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Probíhá vytváření…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Opakovat
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Vytvoření úkolu
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Vyžadováno
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Úkoly
+smartwindow-tasks-page-create-button = Vytvořit úkol
+smartwindow-tasks-page-empty-title = Mějte přehled o tom, co je důležité
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktivní
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pozastaveno
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } z { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Zobrazit { $count } další
+        [few] Zobrazit { $count } další
+       *[other] Zobrazit { $count } dalších
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Zobrazit méně
 
 ## Error Messages - Validation and error messages for task alert creation
 
@@ -639,3 +724,28 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Výsledek
+smartwindow-tasks-details-pages = Sledované stránky
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Upozornit mě, když
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Kontroluje se každý den v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Kontroluje se každou neděli v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Kontroluje se každý týden v pondělí v { DATETIME($time, timeStyle: "short") }
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Úkoly
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = sledovat
+smartbar-command-watch-description = Upozornit na změny stránek

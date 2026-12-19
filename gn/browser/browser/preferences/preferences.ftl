@@ -1930,6 +1930,9 @@ notifications-empty-message =
 # closed.
 notifications-option-always =
     .label = Tapiaite
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = { -brand-short-name } ijuruja vove
 notifications-option-never =
     .label = Araka’eve
 # The website can send notifications. Used when notifications cannot be
@@ -1946,6 +1949,7 @@ notifications-option-allow =
 
 notifications-announce-always = { $site } oñemboheko Tapiaguávarõ
 notifications-announce-allow = { $site } oñemboheko Moneĩguávarõ
+notifications-announce-when-open = { $site } oñemboheko { -brand-short-name } ijurujarõguáicha
 notifications-announce-never = { $site } oñemboheko Araka’eveguávarõ
 notifications-announce-removed = { $site } mboguepyre
 
