@@ -504,9 +504,14 @@ smartwindow-tasks-panel-title = Tarefas
 smartwindow-tasks-panel-new-matches = Novas correspondências
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recentes
+smartwindow-tasks-panel-empty-title = Ocupar menos tempo verificando
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Monitorar esta página
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Correspondência
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Não foi possível verificar
 smartwindow-tasks-panel-create = Criar tarefa
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
@@ -530,3 +535,65 @@ smartwindow-tasks-notification-match-body =
        *[other] { -smart-window-brand-name } encontrou uma correspondência em páginas que você está monitorando.
     }
 smartwindow-tasks-notification-dismiss = Descartar
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nome da tarefa
+smartwindow-tasks-form-frequency-label = Frequência de verificação
+smartwindow-tasks-form-day-label = Dia
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Diariamente
+smartwindow-tasks-form-schedule-weekly =
+    .label = Semanalmente
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Domingo
+smartwindow-tasks-form-weekday-monday =
+    .label = Segunda-feira
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Terça-feira
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Quarta-feira
+smartwindow-tasks-form-weekday-thursday =
+    .label = Quinta-feira
+smartwindow-tasks-form-weekday-friday =
+    .label = Sexta-feira
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sábado
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Criar
+smartwindow-tasks-form-cancel-button = Cancelar
+smartwindow-tasks-form-save-button = Salvar alterações
+smartwindow-tasks-delete-button =
+    .aria-label = Excluir tarefa
+smartwindow-tasks-edit-button = Editar
+smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-check-now-button =
+    .label = Verificar agora
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Gerando…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Tentar novamente
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Criar uma tarefa
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Obrigatório
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tarefas
+smartwindow-tasks-page-create-button = Criar tarefa
