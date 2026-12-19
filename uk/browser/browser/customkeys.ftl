@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Цю комбінацію клавіш уже пр
 customkeys-reset-all-confirm = Ви дійсно хочете скинути всі комбінації клавіш до типових значень?
 customkeys-file-duplicate-tab = Дублювати вкладку
 customkeys-file-copy-tab-url = Копіювати URL-адресу вкладки
+customkeys-file-unload-tab = Вивантажити вкладку
 customkeys-file-focus-search = Фокус на панелі пошуку
 customkeys-history-reopen-tab = Відновити останню закриту вкладку
 customkeys-history-reopen-window = Відкрити останнє закрите вікно
