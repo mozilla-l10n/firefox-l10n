@@ -849,3 +849,21 @@ smartwindow-tasks-history-error-canceled = Du stoppet denne kontrollen før den 
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } ble lukket mens denne kontrollen pågikk, så ingenting ble sammenlignet. Oppgaven prøver på nytt ved neste planlagte kontroll.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name } kunne ikke få kontakt med tjenesten som leser nettsider. Ingenting ble sammenlignet. Oppgaven prøver på nytt ved neste planlagte kontroll.
 smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } kunne ikke laste inn instruksjonene for denne kontrollen, så ingenting ble sammenlignet. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-unknown = Noe gikk galt hos oss, og denne kontrollen ble ikke utført. Ingenting ble sammenlignet.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Oppgaver
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = følg med
+smartbar-command-watch-description = Få varsler når sider endres
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Flere typer oppgaver kommer snart
