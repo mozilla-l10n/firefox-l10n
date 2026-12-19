@@ -55,6 +55,8 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” on MathML el
 dom-compat-hack-ckeditor4 = Altered iframe load event timing for compatibility with CKEditor 4’s browser detection
 dom-compat-hack-gwt-rich-text-area = Altered iframe load event timing for compatibility with GWT RichTextArea’s browser detection
 dom-compat-hack-old-ze = Altered iframe load event timing for compatibility with an old version of the ZE rich text editor
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = Added application/x-moz-file to DataTransfer.types for compatibility with Synology File Station’s browser detection
 
 ## Testing-only messages. There's no need to translate them.
 

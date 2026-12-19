@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktivitet
 experimental-features-group-newtab-widgets =
     .label = Widgeter for { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Personvern
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Velg en tilpasset bakgrunn eller farge for Ny fane
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Se en enklere sprettoppmeny
 experimental-features-resource-monitor =
     .label = Ressursovervåking
 experimental-features-resource-monitor-description = Se estimert minne- og CPU-bruk for åpne faner rett i sidestolpen, og fjern faner du ikke bruker for å frigjøre ressurser. <a data-l10n-name="connect">Del tilbakemeldinger</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Angi «Kopier ren lenke» som standardvalg for kopiering
+experimental-features-copy-clean-link-description = Fjern automatisk unødvendige elementer og sporere fra lenkene dine når du kopierer dem, ved å gjøre «Kopier ren lenke» til standardvalget for kopiering.

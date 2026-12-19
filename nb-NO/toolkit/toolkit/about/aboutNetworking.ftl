@@ -51,6 +51,22 @@ about-networking-ssl-tokens-partition-key = Partisjonsnøkkel
 about-networking-ssl-tokens-tokens-column = Symboler
 about-networking-ssl-tokens-expires = Utløper
 about-networking-ssl-tokens-certificate = Sertifikat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } symbol
+       *[other] { $count } symboler
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B lagret
+    .title = Symboler: { $tokenLength } B.
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% spart)
+    .title = Symboler: { $tokenLength } B. Kodet: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -66,6 +82,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = Utløpt
     .title = Utløpt
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } B
+    .title = Symbol: { $tokenLength } B.
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -111,9 +131,14 @@ about-networking-networkid = Nettverks-ID
 about-networking-networkid-id = Nettverks-ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Denne siden har flyttet til <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Vis utløpte symboler
+about-networking-ssl-tokens-expand-tokens =
+    .label = Utvid alle symboler
 
 ## Headers of the per-row table listing each token.
 
+about-networking-ssl-tokens-token-column = Symbol
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Protokoll

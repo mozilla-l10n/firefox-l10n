@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Les mer
 ##
 
 neterror-pref-reset = Det ser ut til at nettverkets sikkerhetsinnstillinger kan være årsak til dette. Vil du tilbakestille til standardinnstillinger?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } kan ikke laste inn denne adressen.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Prøv å endre URL-en til 
 fp-neterror-coop-coep-why-did-this-happen-body = Noen ganger setter nettsteder opp beskyttelser for seg selv mot uønskede interaksjoner med andre nettsteder.
 fp-learn-more-about-https-connections = Les om HTTPS-tilkoblinger
 fp-neterror-vpn-error-title = Kunne ikke koble til VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Prøv å koble til på nytt. Når VPN-en ikke er tilkoblet, kan { $hostname } se plasseringen din.
 fp-neterror-vpn-error-description = Prøv igjen om noen minutter.
 fp-neterror-vpn-error-continue-button = Fortsett uten VPN
     .accesskey = F

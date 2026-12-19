@@ -2037,6 +2037,9 @@ notifications-option-allow =
 
 notifications-announce-always = { $site } satt til «Alltid»
 notifications-announce-allow = { $site } satt til «Tillat»
+notifications-announce-when-open = { $site } satt til «Når { -brand-short-name } er åpen»
+notifications-announce-never = { $site } satt til «Aldri»
+notifications-announce-removed = { $site } fjernet
 
 ## Privacy Section - Data Collection
 
@@ -2222,6 +2225,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Bruk standard DNS-oppslagstjeneste.
     .label = Av
+preferences-doh-advanced-button-on =
+    .description = DNS-over-HTTPS er på.
+    .label = Avanserte innstillinger
+preferences-doh-advanced-button-off =
+    .description = DNS-over-HTTPS er av.
+    .label = Avanserte innstillinger
 preferences-doh-advanced-button =
     .label = Avanserte innstillinger
 preferences-doh-advanced-section =
@@ -2243,6 +2252,13 @@ preferences-doh-fallback-label =
     .label = Varsle meg alltid hvis sikker DNS ikke er tilgjengelig
 preferences-doh-status-item-off =
     .message = DNS-over-HTTPS er av
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS-over-HTTPS er av
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatisk DNS-over-HTTPS er ikke tilgjengelig i { $region } ennå.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } kunne ikke fastslå regionen din.
 preferences-doh-off-reason-user = Du valgte «Av» nedenfor.
 preferences-doh-off-reason-manual = En innstilling i about:config overstyrer den automatiske innstillingen.
 preferences-doh-off-reason-pending = { -brand-short-name } sjekker fortsatt nettverket ditt.
