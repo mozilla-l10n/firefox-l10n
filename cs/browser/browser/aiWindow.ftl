@@ -749,3 +749,6 @@ smartbar-command-tasks-header = Úkoly
 # include it, for example in English locales.
 smartbar-command-watch-keywords = sledovat
 smartbar-command-watch-description = Upozornit na změny stránek
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Brzy přibudou další typy úkolů

@@ -66,6 +66,9 @@ site-permissions-name-popup-only = Otevírat vyskakovací okna
 site-permissions-name-popup-and-framebusting = Vyskakovací okna a přesměrování třetích stran
 site-permissions-name-framebusting-only = Přesměrování třetích stran
 site-permissions-name-geo = Přistupovat k údajům o vaší poloze
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Číst obsah schránky
 site-permissions-name-localhost = Přistupovat k tomuto zařízení
 site-permissions-name-local-network = Přistupovat k zařízením místní sítě
 site-permissions-name-xr = Používat zařízení pro virtuální realitu

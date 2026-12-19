@@ -100,6 +100,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Zavřít okno
     .accesskey = v
+menu-file-close-all-windows =
+    .label = Zavřít všechna okna
 menu-file-save-page =
     .label = Uložit stránku jako…
     .accesskey = U
@@ -152,6 +154,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Najít
+menu-edit-find-next =
+    .label = Najít další
+menu-edit-find-previous =
+    .label = Najít předchozí
 menu-edit-use-selection-for-find =
     .label = Použít označený text na vyhledávání
 

@@ -300,3 +300,10 @@
                *[nom] Chytré okno
             }
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Účet Mozilla
+       *[title] Účet Mozilla
+    }
