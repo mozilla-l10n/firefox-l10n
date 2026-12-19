@@ -655,3 +655,12 @@ smartwindow-tasks-details-schedule-weekly-monday = Verificar toda segunda-feira 
 smartwindow-tasks-details-schedule-weekly-tuesday = Verificar toda terça-feira às { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-wednesday = Verificar toda quarta-feira às { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-thursday = Verificar toda quinta-feira às { DATETIME($time, timeStyle: "short") }
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tarefas
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Mais tipos de tarefas chegarão em breve

@@ -288,6 +288,11 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Manter ativado
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Excluir contêiner { $name }?
+containers-delete-alert-ok-button = Excluir
 containers-remove-alert-title = Remover este contêiner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1072,6 +1077,14 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Adicionar site
     .accesskey = s
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Editar { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Excluir { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1938,6 +1951,18 @@ notifications-list-header-state = Permitir notificações
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Sites
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Notificações de { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Remover { $site }
+    .title = Remover
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1967,6 +1992,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Sempre
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Enquanto o { -brand-short-name } estiver aberto
 notifications-option-never =
     .label = Nunca
 # The website can send notifications. Used when notifications cannot be
@@ -1974,6 +2002,14 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Permitir
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-when-open = { $site } configurado para enquanto o { -brand-short-name } estiver aberto
 
 ## Privacy Section - Data Collection
 
