@@ -1877,6 +1877,21 @@ newtab-nova-customization-callout-message = Eksploroni tema dhe sfonde të çel�
 newtab-nova-customization-callout-primary-button =
     .label = Zgjidhni pamjen tuaj
 
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Sfonde të rinj për stinë të ëmbël
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Sfonde të rinj sjellin një stërkalë vere
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Eksploroni sfonde
+
 ## Strings for the Clock widget
 
 # Context menu item: toggle the clock card off.
