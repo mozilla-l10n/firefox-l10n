@@ -291,6 +291,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Behold aktivert
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Fjerne beholderen { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } vil lukke fanen som er åpen i denne beholderen, og slette beholderens infokapsler og nettstedsdata. Du blir logget ut av nettstedene du brukte der.
+       *[other] { -brand-short-name } vil lukke de { $tabCount } fanene som er åpne i denne beholderen, og slette beholderens infokapsler og nettstedsdata. Du blir logget ut av nettstedene du brukte der.
+    }
+containers-delete-alert-msg = { -brand-short-name } vil slette infokapsler og nettstedsdata fra denne beholderen. Du blir logget ut av nettstedene du brukte der.
+containers-delete-alert-ok-button = Fjern
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Nettleserhistorikken fra denne beholderen beholdes utenfor beholderne med mindre du velger å slette den.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Slett også nettleserhistorikken fra denne beholderen ({ $pageCount } side)
+       *[other] Slett også nettleserhistorikken fra denne beholderen ({ $pageCount } sider)
+    }
 containers-remove-alert-title = Fjern denne beholderen?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1075,6 +1100,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Legg til nettsted
     .accesskey = L
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Inkludert underdomener
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Rediger { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Slett { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1941,6 +1977,18 @@ notifications-list-header-state = Tillat varsler
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Nettsteder
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Varsler for { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Fjern { $site }
+    .title = Fjern
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1970,6 +2018,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Alltid
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Når { -brand-short-name } er åpen
 notifications-option-never =
     .label = Aldri
 # The website can send notifications. Used when notifications cannot be
@@ -1977,6 +2028,15 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Tillat
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } satt til «Alltid»
+notifications-announce-allow = { $site } satt til «Tillat»
 
 ## Privacy Section - Data Collection
 

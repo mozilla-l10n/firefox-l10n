@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Trekk ned for å vise historikk
            *[other] Høyreklikk eller trekk ned for å vise historikk
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kopier utvalg
+    .accesskey = K
 
 ## Back
 
@@ -411,6 +417,13 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = Legg til søkemotor
     .accesskey = s
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = Slå opp «{ $text }»
 # Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
 main-context-menu-turn-on-actions-menu =
     .label = Slå på handlinger-menyen
