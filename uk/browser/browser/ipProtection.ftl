@@ -162,6 +162,15 @@ site-rules-description-inclusion = VPN увімкнено для цього са
 # Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
 site-rules-status-on-elsewhere = VPN увімкнено для інших сайтів
     .aria-label = VPN увімкнено для інших сайтів
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN вимкнено для інших сайтів
+    .aria-label = VPN вимкнено для інших сайтів
+# Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
+# Variables
+#   $website (string) - The host of the current website (e.g. "example.com")
+site-rules-inclusion-prompt =
+    .heading = Завжди вмикати VPN для { $website }?
+    .message = Можна оновити правила будь-коли в налаштуваннях.
 ipprotection-settings-link =
     .label = Налаштування
 
@@ -172,6 +181,8 @@ ipprotection-button-turn-vpn-off = Вимкнути VPN
 # Button to turn off the VPN when the VPN panel is open while viewing
 # a page from an excluded site.
 ipprotection-button-turn-vpn-off-excluded-site = Вимкнути VPN всюди
+# Button to turn on the VPN
+ipprotection-button-turn-vpn-on-1 = Увімкнути
 # Button to turn on the VPN
 ipprotection-button-turn-vpn-on = Увімкнути VPN
 # Button while VPN is connecting
@@ -184,6 +195,15 @@ ipprotection-connection-status-excluded-1 = VPN вимкнено для цьог
     .aria-label = VPN вимкнено для цього сайту
 ipprotection-connection-status-connecting-1 = VPN під'єднується…
     .aria-label = VPN під'єднується…
+# Button to turn off the VPN
+ipprotection-button-turn-vpn-off-1 = Вимкнути
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = Необмежена пропускна здатність до { DATETIME($endDate, day: "numeric", month: "long") }
+ipprotection-unlimited-bandwidth-upgraded = Необмежена пропускна здатність
 
 ## Location controls
 
@@ -200,6 +220,11 @@ ipprotection-locations-subview =
 ipprotection-locations-subview-description = Вибрати інше розташування для перегляду.
 ipprotecion-locations-subview-recommended-label = Рекомендовано
 ipprotection-locations-subview-recommended-description = Знаходить найшвидше розташування
+# Label shown next to a VPN location that the user cannot select.
+# The aria-label is for accessibility, and should communicate that the
+# location is unavailable and the button is disabled.
+ipprotection-locations-unavailable-label-1 = Недоступно
+    .aria-label = Недоступно, вимкнено
 # Label shown next to a VPN location that the user cannot select.
 ipprotection-locations-unavailable-label = Недоступно
 ipprotection-locations-subview-promo =
