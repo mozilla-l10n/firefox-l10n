@@ -27,13 +27,16 @@ ipprotection-feature-introduction-title = Представляємо VPN, теп
 ipprotection-feature-introduction-title-1 = Спробуйте вбудовану VPN від { -brand-product-name }
 ipprotection-feature-introduction-link-text-2 = Скористайтеся нашою новою <a data-l10n-name="learn-more-vpn">вбудованою VPN</a>, щоб приховати своє розташування і захистити свої дані.
 ipprotection-feature-introduction-title-privacy = Додайте ще один рівень приватності
+ipprotection-feature-introduction-title-privacy-1 = Забезпечте додатковий рівень приватності за допомогою вбудованої VPN
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">Вбудована VPN від { -brand-product-name }</a> допомагає захистити вас під час вебперегляду. Виберіть одне з кількох розташувань, щоб забезпечити вдосконалену приватність.
 ipprotection-feature-introduction-link-text-privacy-3 = Отримайте <a data-l10n-name="learn-more-vpn">додаткову приватність,</a> вибравши одне з багатьох розташувань, щоб приховати свої дані.
+ipprotection-feature-introduction-description-inclusions = Допоможіть приховати своє розташування для <a data-l10n-name="learn-more-vpn">додаткової приватності</a> під час вебперегляду. Увімкніть або вимкніть VPN для певних сайтів.
 ipprotection-feature-introduction-text-summer-promo-1 = Увімкніть цю функцію, щоб покращити приватність під час вебперегляду. <a data-l10n-name="summer-promo-link">Отримайте необмежену пропускну здатність</a> та більше розташувань для перегляду. Пропозиція діє до 31 серпня.
 ipprotection-feature-introduction-title-summer-promo = Плануєте подорож? Візьміть приватність із собою.
 ipprotection-feature-introduction-description-summer-promo = Отримайте більше можливостей із вбудованою VPN від { -brand-product-name }: більше розташувань, необмежена пропускна здатність. Пропозиція діє до 31 серпня.
 ipprotection-feature-introduction-link-text-private-browsing-2 = Скористайтеся нашою новою <a data-l10n-name="learn-more-vpn">вбудованою VPN</a>, щоб приховати своє розташування і захистити свої дані, навіть в режимі приватного перегляду.
 ipprotection-feature-introduction-description-private-browsing = Переглядайте вебсторінки з додатковим захистом, приховуючи своє розташування, навіть у режимі приватного перегляду.
+ipprotection-feature-introduction-description-private-browsing-3 = Допоможіть приховати своє розташування під час вебперегляду. Налаштуйте правила, щоб вмикати VPN, коли вам потрібна <a data-l10n-name="learn-more-vpn">додаткова приватність</a> або зміна розташування, і вимикати, коли додатковий захист не потрібен.
 ipprotection-feature-introduction-title-captive-portal = Користуєтеся публічною мережею Wi-Fi? Спробуйте вбудовану VPN від { -brand-product-name }.
 ipprotection-feature-introduction-description-captive-portal = Переглядайте вебсторінки з додатковим захистом, приховуючи своє розташування, навіть у публічних мережах Wi-Fi.
 # Used for discovery callouts for both captive portal login and private browsing
@@ -51,8 +54,34 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = Відкрити VPN
 ipprotection-feature-introduction-button-get-started = Розпочати
 
+## Callout shown when the user opens a private browsing window
+
+ipprotection-feature-introduction-title-private-browsing = Забезпечте максимальну приватність за допомогою VPN, вбудованої у { -brand-product-name }
+
 ## Summer promo offramp callout buttons
 
+# Generic summer promo offramp message
+ipprotection-summer-promo-offramp-generic-title = Ліміти вбудованої VPN буде скинуто 1 вересня
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-summer-promo-offramp-generic-description = Використовуйте { $maxUsage } ГБ і 6 розташувань для додаткової приватності та ускладнення відстеження вашого вебперегляду.
+# Generic summer promo offramp message for users who cannot upgrade to Mozilla VPN due to locale and already have Firefox as their default browser
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-summer-promo-offramp-generic-description-default-browser-users-no-upgrade = Використовуйте { $maxUsage } ГБ і понад 20 розташувань для додаткової приватності та ускладнення відстеження вашого вебперегляду.
+# Mozilla VPN subscriber summer promo offramp message
+# Message shown to current subscribers of Mozilla VPN
+# Refers to subscribers now receiving unlimited bandwidth and more locations in the Firefox built-in VPN
+ipprotection-summer-promo-offramp-subscriber-title = Ваша вбудована VPN стала ще кращою
+ipprotection-summer-promo-offramp-subscriber-description = Тепер, як абонент { -mozilla-vpn-brand-name }, ви отримуєте необмежену пропускну здатність та більше розташувань.
+# Default browser incentive summer promo offramp message
+# "Make Firefox your go-to browser" refers to setting Firefox to default.
+# This appears in a promo message with a button labeled "Set to default"
+ipprotection-summer-promo-offramp-default-browser-incentive-title = Збережіть свої додаткові розташування вбудованої VPN
+ipprotection-summer-promo-offramp-default-browser-incentive-description = Зробіть { -brand-product-name } своїм основним браузером і після 31 серпня отримайте доступ до понад 20 додаткових місць для вебперегляду.
+# Mozilla VPN upsell summer promo offramp message
+# "Level up" refers to enhancing VPN functionality from the Firefox built-in VPN
+ipprotection-summer-promo-offramp-subscription-upsell-title = Підвищте рівень з { -mozilla-vpn-brand-name }
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Відкрити VPN
 ipprotection-summer-promo-offramp-get-subscription-button = Отримати { -mozilla-vpn-brand-name }
 ipprotection-summer-promo-offramp-dismiss-secondary-button = Відхилити

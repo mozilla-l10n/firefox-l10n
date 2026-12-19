@@ -683,6 +683,87 @@ smartwindow-tasks-delete-button =
 smartwindow-tasks-edit-button = Golygu
 smartwindow-tasks-pause-button = Oedi
 smartwindow-tasks-resume-button = Ailgychwyn
+smartwindow-tasks-check-now-button =
+    .label = Gwirio nawr
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Ei ysgrifennu i mi
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Yn cynhyrchu…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Ceisio eto
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Creu tasg
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Angenrheidiol
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tasgau
+smartwindow-tasks-page-create-button = Creu tasg
+smartwindow-tasks-page-description = Mae { -smart-window-brand-name } yn gallu gwylio prisiau a chynnwys ar dudalennau o'ch dewis. Byddwch yn cael gwybod pan fydd yn dod o hyd i gyfatebiaeth.
+smartwindow-tasks-page-unavailable-title = Dyw tasgau { -smart-window-brand-name } ddim ar gael yn eich ardal chi
+smartwindow-tasks-page-unavailable-message = Dysgwch ragor <a data-l10n-name="smart-window-link">am { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Mae tasgau { -smart-window-brand-name } yn cael eu rhwystro yn eich rheolyddion AI
+smartwindow-tasks-page-empty-description = Crëwch dasg i olrhain prisiau neu gynnwys ar dudalennau o'ch dewis. Byddwch yn cael gwybod pan fydd { -smart-window-brand-name } yn dod o hyd i gyfatebiaeth.
+smartwindow-tasks-page-empty-title = Gwyliwch beth sy'n bwysig
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Gweithredol
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Wedi'i oedi
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } o { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Dangos { $count } arall
+        [zero] Dangos { $count } eraill
+        [two] Dangos { $count } arall
+        [few] Dangos { $count } arall
+        [many] Dangos { $count } arall
+       *[other] Dangos { $count } arall
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Dangos llai
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Rhowch enw i'r dasg hon.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Rhowch yr hyn hoffech chi wylio amdano.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Rhowch URL dilys.
+smartwindow-tasks-form-error-duplicate-url = Mae'r URL hwn eisoes wedi'i ychwanegu.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Ychwanegwch o leiaf un dudalen i'w gwylio.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Gallwch wylio hyd at { $maxUrls } dudalen. Dilëwch y dudalen i ychwanegu un arall.
+        [zero] Gallwch wylio hyd at { $maxUrls } tudalennau.  Dilëwch dudalen i ychwanegu un arall.
+        [two] Gallwch wylio hyd at { $maxUrls } dudalen. Dilëwch dudalen i ychwanegu un arall.
+        [few] Gallwch wylio hyd at { $maxUrls } tudalen. Dilëwch dudalen i ychwanegu un arall.
+        [many] Gallwch wylio hyd at { $maxUrls } thudalen Dilëwch dudalen i ychwanegu un arall.
+       *[other] Gallwch wylio hyd at { $maxUrls } tudalen. Dilëwch dudalen i ychwanegu un arall.
+    }
 
 ## Schedule shown on a task's details
 ## Variables:
