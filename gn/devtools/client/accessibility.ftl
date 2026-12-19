@@ -57,6 +57,8 @@ accessibility-filter-text-label = Moñe’ẽrã reramoĩ
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Avave
 accessibility-simulation-protanopia = Protanopia (pytã’ỹre)
 accessibility-simulation-deuteranopia = Deuteranopia (ovy’ũ’ỹre)
 accessibility-simulation-tritanopia = Tritanopia (ovy’ỹre)

@@ -2204,6 +2204,9 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = Ñanduti oiporuva’erã Google SafeSearch.
+preferences-doh-heuristic-youtube = Ñanduti oiporuva’erã YouTube ayvu hekochi’ĩva.
+preferences-doh-heuristic-zscaler-canary = Ñanduti oiporu Zscaler Shift.
 preferences-doh-heuristic-vpn = Peteĩ VPN ojeporuhína.
 preferences-doh-heuristic-proxy = Peteĩ proxy ojeporuhína.
 
