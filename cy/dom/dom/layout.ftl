@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Does dim modd 
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Gwall wrth ddosrannu CSS.
 css-declaration-dropped = Datganiad wedi ei hepgor.
 css-declaration-skipped = Neidio i'r datganiad nesaf.
 css-declaration-expected = Disgwyl cyhoeddiad ond canfod ‘{ $snippet }’.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Tocyn annisgwyl o fewn @namespace: ‘{ $snippe
 css-keyframes-bad-name = Dynodwr disgwyliedig @rheolau keyframes.
 css-import-rule-disallowed = Nid yw rheolau @import yn ddilys eto mewn taflenni arddull wedi'u hadeiladu.
 css-unknown-font-face-descriptor = Disgrifiad anhysbys ‘{ $snippet }’ yn @font-face rule.
+css-unknown-view-transition-descriptor = Disgrifydd anhysbys ‘{ $snippet }’ yn rheol @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

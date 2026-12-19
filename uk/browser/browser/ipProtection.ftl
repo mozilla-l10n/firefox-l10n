@@ -82,7 +82,9 @@ ipprotection-summer-promo-offramp-default-browser-incentive-description = Зро
 # Mozilla VPN upsell summer promo offramp message
 # "Level up" refers to enhancing VPN functionality from the Firefox built-in VPN
 ipprotection-summer-promo-offramp-subscription-upsell-title = Підвищте рівень з { -mozilla-vpn-brand-name }
+ipprotection-summer-promo-offramp-subscription-upsell-description = Збережіть необмежену пропускну здатність після 31 серпня із 300 розташуваннями на 5 пристроях, щоб ускладнити відстеження вашого вебперегляду.
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Відкрити VPN
+ipprotection-summer-promo-offramp-set-to-default-primary-button = Встановити типовим
 ipprotection-summer-promo-offramp-get-subscription-button = Отримати { -mozilla-vpn-brand-name }
 ipprotection-summer-promo-offramp-dismiss-secondary-button = Відхилити
 

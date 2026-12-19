@@ -764,11 +764,37 @@ smartwindow-tasks-form-error-max-urls =
         [many] Gallwch wylio hyd at { $maxUrls } thudalen Dilëwch dudalen i ychwanegu un arall.
        *[other] Gallwch wylio hyd at { $maxUrls } tudalen. Dilëwch dudalen i ychwanegu un arall.
     }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Rydych chi wedi cyrraedd terfyn y tasgau gweithredol. Gallwch oedi neu ddileu un i ychwanegu un neu ailddechrau un arall.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Methu ysgrifennu awgrym. Ceisiwch eto.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Dangos manylion tasg
+smartwindow-tasks-form-add-page =
+    .aria-label = Ychwanegu tudalen
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Canlyniad
+smartwindow-tasks-details-history-description = Mae'r canlyniadau'n dangos beth wnaeth { -smart-window-brand-name } ei ddarganfod yn sgil pob gwiriad. Agorwch y dudalen i gadarnhau.
+smartwindow-tasks-details-pages = Tudalennau i'w gwylio
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Rhowch wybod i mi pryd
 
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
 
+smartwindow-tasks-details-schedule-daily = Gwirio'n ddyddiol am { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Gwirio'n wythnosol ar ddydd Sul am { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Gwirio'n wythnosol ar ddydd Llun am { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Gwirio'n wythnosol ddydd Mawrth am { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Gwirio'n wythnosol ddydd Mercher am { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Gwirio'n wythnosol ar ddydd Iau am { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-friday = Gwirio'n wythnosol ar ddydd Gwener am { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-saturday = Gwirio'n wythnosol ar ddydd Sadwrn am { DATETIME($time, timeStyle: "short") }
 
@@ -814,6 +840,13 @@ smartwindow-tasks-chat-default-name = Gwylio Tudalen
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = Byddaf yn gwirio { $monitorName } yn ddyddiol am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Byddaf yn gwirio { $monitorName } yn wythnosol ar { DATETIME($time, dayday: "long") } am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Yna byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched

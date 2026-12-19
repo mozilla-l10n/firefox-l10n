@@ -57,6 +57,16 @@ mr1-onboarding-theme-label-dark = Mørkt
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = Ferdig
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = Sett animasjonar på pause
+onboarding-animations-play-button =
+    .label = Spel av animasjonar
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.
@@ -575,6 +585,8 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Eit nettlesarvindauge som viser faner som små ikon langs sida av skjermen, i ein minimert sidestolpe.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = KI er alltid ditt val
 onboarding-refresh-ai-killswitch-use-label = Bruk { -brand-short-name } KI-funksjonar
 onboarding-refresh-ai-killswitch-block-notice-link = Få meir informasjon
 onboarding-refresh-primary-button-save-start = Lagre og begynn å surfe

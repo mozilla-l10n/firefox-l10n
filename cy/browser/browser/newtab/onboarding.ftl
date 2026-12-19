@@ -64,6 +64,8 @@ onboarding-theme-primary-button-label = Gorffen
 
 onboarding-animations-pause-button =
     .label = Oedi animeiddiadau
+onboarding-animations-play-button =
+    .label = Chwarae animeiddiadau
 
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation

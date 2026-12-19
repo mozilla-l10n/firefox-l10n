@@ -451,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Andre faner
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Aktiver/deaktiver faneval for «{ $tabTitle }»
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Slå av eller på val av den lagra adressa «{ $address }»
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Avbryt
 ai-smart-form-fill-accept-tab-select-button =
@@ -514,6 +518,8 @@ smartwindow-tasks-panel-result-no-match = Ingen treff
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Klarte ikkje å sjekke
 smartwindow-tasks-panel-create = Opprett oppgåve
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Opprett ei oppgåve
 smartwindow-tasks-panel-manage = Handsam oppgåver
 
 ## AI Tasks
@@ -572,12 +578,16 @@ smartwindow-tasks-check-now-button =
 # Button in the create form. Pressing it fills in the task name and the
 # "Notify me when" field with a suggestion, replacing what is there.
 smartwindow-tasks-form-suggest-button = Skriv det for meg
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Genererer…
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Prøv igjen
 
 ## Dialog Headers - Titles for task alert dialogs
 
+smartwindow-tasks-form-title = Opprett ei oppgåve
 # Note shown at the bottom of the create form indicating required fields
 # The asterisk (*) marks form fields that must be filled in.
 smartwindow-tasks-form-required-note = * Påkravd
@@ -585,6 +595,7 @@ smartwindow-tasks-form-required-note = * Påkravd
 ## Page Content - Strings displayed on the task alerts page
 
 smartwindow-tasks-page-title = Oppgåver
+smartwindow-tasks-page-create-button = Opprett oppgåve
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiv
 # Heading for the group of paused tasks on the Tasks page.
@@ -610,10 +621,35 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultat
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Varsle meg når
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Sjekk dagleg kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Sjekk kvar veke på søndag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Sjekk kvar veke på måndag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Sjekk kvar veke på tysdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Sjekk kvar veke på onsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Sjekk kvar veke på torsdag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Sjekk kvar veke på fredag kl. { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Sjekk kvar veke på laurdag kl. { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktiv
+smartwindow-tasks-status-paused = Sett på pause
 
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Slette denne oppgåva?
+
+## Used in the history table as a simple status badge
+
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Klarte ikkje å sjekke
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

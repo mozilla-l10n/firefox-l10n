@@ -57,6 +57,8 @@ accessibility-filter-text-label = Labeli Testun
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Dim
 accessibility-simulation-protanopia = Protanopia (dim coch)
 accessibility-simulation-deuteranopia = Deuteranopia (dim gwyrdd)
 accessibility-simulation-tritanopia = Tritanopia (dim glas)

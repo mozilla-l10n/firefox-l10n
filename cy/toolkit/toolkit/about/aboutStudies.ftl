@@ -6,6 +6,11 @@ about-studies-page-title = Astudiaethau
 about-studies-status-enabled = Beth yw hyn? Gall { -brand-short-name } osod a rhedeg astudiaethau o bryd i'w gilydd.
 about-studies-status-disabled = Dyma restr o astudiaethau rydych wedi cymryd rhan ynddynt. Ni fydd unrhyw astudiaethau newydd yn rhedeg.
 about-studies-learn-more = Darllen rhagor
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Diweddaru Gosodiadau
+       *[other] Diweddaru Dewisiadau
+    }
 about-studies-list-no-studies = Nid ydych wedi cymryd rhan mewn unrhyw astudiaeth.
 # Title above a list of active studies
 about-studies-list-active-title = Astudiaethau byw

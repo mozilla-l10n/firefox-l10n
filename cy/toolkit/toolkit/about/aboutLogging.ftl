@@ -19,6 +19,7 @@ about-logging-copy-as-url = Copïo'r gosodiadau cyfredol fel URL
 about-logging-url-copied = Gosodiadau logio wedi'u copïo i'r clipfwrdd fel URL rhagosodedig
 about-logging-buttons-disabled = Mae'r cofnodi wedi'i ffurfweddu trwy newidynnau amgylcheddol, nid yw ffurfweddu deinamig ar gael.
 about-logging-some-elements-disabled = Mae'r cofnodi wedi'i ffurfweddu trwy URL, nid oes rhai dewisiadau ffurfweddu ar gael
+about-logging-log-modules-required = Dewiswch ragosodiad logio neu nodwch fodiwlau logio i ddechrau logio.
 about-logging-info = Gwybodaeth:
 about-logging-log-modules-selection = Dewisiadau modiwlau cofnodi
 about-logging-new-log-modules = Modiwlau cofnodi newydd:

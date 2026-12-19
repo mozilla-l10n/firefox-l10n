@@ -61,6 +61,15 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Copïo Data { $method }
     .accesskey = D
+network-request-list-copy-data-as-text =
+    .label = Copïo fel testun
+    .accesskey = t
+network-request-list-copy-data-as-b64 =
+    .label = Copïo fel Base64
+    .accesskey = B
+network-request-list-copy-data-as-hex =
+    .label = Copïo fel HEX
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
