@@ -597,3 +597,61 @@ smartwindow-tasks-form-required-note = * Obrigatório
 
 smartwindow-tasks-page-title = Tarefas
 smartwindow-tasks-page-create-button = Criar tarefa
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } de { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Mostrar mais { $count }
+       *[other] Mostrar mais { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mostrar menos
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Digite um nome para esta tarefa.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Digite o que você quer monitorar.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Insira uma URL válida.
+smartwindow-tasks-form-error-duplicate-url = Esta URL já foi adicionada.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Adicione pelo menos uma página para monitorar.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Não foi possível gerar uma sugestão. Tente novamente.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Mostrar detalhes da tarefa
+smartwindow-tasks-form-add-page =
+    .aria-label = Adicionar página
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultado
+smartwindow-tasks-details-pages = Páginas a monitorar
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Verificar diariamente às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Verificar semanalmente aos domingos às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Verificar toda segunda-feira às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Verificar toda terça-feira às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Verificar toda quarta-feira às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Verificar toda quinta-feira às { DATETIME($time, timeStyle: "short") }
