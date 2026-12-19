@@ -103,10 +103,18 @@ ipprotection-location-selection-callout-secondary-button = Відхилити
 
 ## VPN for Android promo callout
 
+ipprotection-android-promo-callout-title = Використовуйте вбудовану VPN на Android
+ipprotection-android-promo-callout-description = Скануйте QR-код, щоб отримати { -brand-product-name } для Android та ввімкнути вбудовану VPN для кращої приватності. Незабаром на iOS.
 ipprotection-android-promo-callout-primary-button = Зрозуміло
 
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 
+# Here 'browse on' means continue browsing
+ipprotection-site-inclusions-callout-title-existing-users = Налаштуйте правила вбудованої VPN і переглядайте вебсторінки, як зазвичай
+ipprotection-site-inclusions-callout-title-lapsed-users = Спробуйте вбудовану VPN – відтепер можна використовувати на окремих сайтах
+ipprotection-site-inclusions-callout-description-1 = Вмикайте VPN, коли вам потрібна додаткова приватність або зміна розташування, або вимикайте, коли це не потрібно.
+ipprotection-site-inclusions-callout-description-lapsed-users = Налаштуйте правила, щоб вмикати VPN, коли вам потрібна додаткова приватність або зміна розташування, і вимикати, коли додатковий захист не потрібен.
+ipprotection-site-inclusions-callout-primary-button = Налаштувати правила
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Не зараз
 ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Відхилити
 
