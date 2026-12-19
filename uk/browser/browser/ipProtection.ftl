@@ -231,6 +231,17 @@ ipprotection-locations-subview-promo =
     .heading = Покращте захист за допомогою { -mozilla-vpn-brand-name }
     .message = Вибирайте серед понад 300 розташувань і захищайте всі програми на 5 пристроях.
 ipprotection-locations-subview-promo-button = Отримати { -mozilla-vpn-brand-name }
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Більше розташувань. Кращий захист.
+    .message =
+        { $count ->
+            [one] Зробіть { -brand-short-name } своїм типовим браузером та отримайте ще { $count } розташування. Ваші посилання відкриваються тут, де вбудовано VPN.
+            [few] Зробіть { -brand-short-name } своїм типовим браузером та отримайте ще { $count } розташування. Ваші посилання відкриваються тут, де вбудовано VPN.
+           *[many] Зробіть { -brand-short-name } своїм типовим браузером та отримайте ще { $count } розташувань. Ваші посилання відкриваються тут, де вбудовано VPN.
+        }
+ipprotection-locations-subview-set-default-promo-button = Відкривати посилання за допомогою { -brand-short-name }
 
 ## VPN paused state
 
@@ -250,8 +261,12 @@ ipprotection-connection-status-generic-error-try-again = Повторіть сп
 ipprotection-connection-status-network-error-title-1 = Перевірте своє з'єднання з інтернетом
     .aria-label = Перевірте своє з'єднання з інтернетом
 ipprotection-connection-status-network-error-description = Під'єднайтеся до інтернету, а потім спробуйте ввімкнути VPN.
+ipprotection-connection-status-blocked-error-title-2 = Не вдалося під'єднатися до VPN
+    .aria-label = Не вдалося під'єднатися до VPN
 ipprotection-connection-status-blocked-error-title-1 = VPN недоступна
     .aria-label = VPN недоступна
+# "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
+ipprotection-connection-status-blocked-error-description-1 = Місцеві закони обмежують можливості використання VPN. <a data-l10n-name="learn-more-link">Докладніше</a>
 ipprotection-connection-status-blocked-error-description = Місцеве законодавство забороняє нам надавати послуги VPN у цьому регіоні. <a data-l10n-name="learn-more-link">Докладніше</a>
 # Variables
 #   $usageLeft (string) - The amount of data a user has left in a month (in GB)
@@ -265,15 +280,32 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Наближається ваш ліміт VPN
     .message = У вас залишилося { $usageLeft } МБ з { $maxUsage } ГБ цього місяця.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] У вас є { $additionalLocationsCount } додаткове розташування VPN
+            [few] У вас є { $additionalLocationsCount } додаткові розташування VPN
+           *[many] У вас є { $additionalLocationsCount } додаткових розташувань VPN
+        }
+    .message = Дякуємо, що зробили { -brand-short-name } типовим браузером. Ми додали для вас більше розташувань.
 ipprotection-message-continuous-onboarding-intro = Увімкніть VPN, щоб приховати своє розташування і додати ще один рівень шифрування під час користування інтернетом.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Налаштуйте автоматичне ввімкнення VPN</a> під час відкриття { -brand-short-name } для додаткового рівня захисту.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } запам'ятає, на яких вебсайтах ви використовували VPN. Це можна будь-коли змінити в <a data-l10n-name="setting-link">налаштуваннях</a>.
 confirmation-hint-ipprotection-navigated-to-excluded-site = VPN вимкнено для цього сайту
+confirmation-hint-ipprotection-navigated-to-included-site = VPN увімкнено для цього сайту
 ipprotection-open-button = Відкрити { -brand-product-name }
 ipprotection-come-back-title = Поверніться, щоб спробувати вбудовану VPN
 ipprotection-message-body-hide-location = Приховуйте своє розташування під час вебперегляду в { -brand-product-name } для більшої приватності й контролю.
 ipprotection-connection-status-generic-error-title-1 = Не вдалося під'єднатися до VPN
     .aria-label = Не вдалося під'єднатися до VPN
+ipprotection-connection-status-try-again-button = Спробувати знову
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Вимкнути VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = З'єднання…
+    .aria-label = З'єднання…
 
 ## IP Protection bandwidth callouts
 
