@@ -355,6 +355,16 @@ sidebar-opentabs-window-header =
     .heading = Janela { $winID }
 sidebar-bookmarks-title = Favoritos
 
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = Grupo sem nome
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Duplicar neste dispositivo
+
 ## Context for closing synced tabs when hovering over the items
 
 # Context for hovering over the close tab button that will

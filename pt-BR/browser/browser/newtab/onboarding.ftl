@@ -64,6 +64,8 @@ onboarding-theme-primary-button-label = Pronto
 
 onboarding-animations-pause-button =
     .label = Pausar animações
+onboarding-animations-play-button =
+    .label = Reproduzir animações
 
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation

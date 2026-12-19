@@ -2010,6 +2010,7 @@ notifications-option-allow =
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
 notifications-announce-when-open = { $site } configurado para enquanto o { -brand-short-name } estiver aberto
+notifications-announce-removed = { $site } removido
 
 ## Privacy Section - Data Collection
 
@@ -2195,6 +2196,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Usar seu resolvedor padrão de DNS.
     .label = Desativado
+preferences-doh-advanced-button-on =
+    .description = DNS sobre HTTPS está ativado.
+    .label = Configurações avançadas
+preferences-doh-advanced-button-off =
+    .description = DNS sobre HTTPS está desativado.
+    .label = Configurações avançadas
 preferences-doh-advanced-button =
     .label = Configurações avançadas
 preferences-doh-advanced-section =
@@ -2216,6 +2223,15 @@ preferences-doh-fallback-label =
     .label = Sempre me avisar se DNS seguro não estiver disponível
 preferences-doh-status-item-off =
     .message = DNS sobre HTTPS está desativado
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS sobre HTTPS está desativado
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS sobre HTTPS automático ainda não está disponível em { $region }.
+preferences-doh-off-reason-region-unknown = O { -brand-short-name } não conseguiu determinar sua região.
+preferences-doh-off-reason-manual = Uma preferência em about:config substitui a configuração automática.
+preferences-doh-off-reason-pending = O { -brand-short-name } ainda está verificando sua rede.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2249,6 +2265,18 @@ preferences-doh-custom-provider-label =
     .aria-label = Insira uma URL de provedor personalizado
 preferences-doh-header2 =
     .heading = DNS sobre HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = Sua rede impõe o uso do Google SafeSearch.
+preferences-doh-heuristic-youtube = Sua rede impõe o modo restrito do YouTube.
+preferences-doh-heuristic-zscaler-canary = Sua rede usa Zscaler Shift.
+preferences-doh-heuristic-canary = Sua rede pediu ao { -brand-short-name } para não usar DNS sobre HTTPS.
+preferences-doh-heuristic-browser-parent = O controle dos pais está ativado.
+preferences-doh-heuristic-policy = O { -brand-short-name } é gerenciado por sua organização.
+preferences-doh-heuristic-vpn = Uma VPN está em uso.
+preferences-doh-heuristic-proxy = Um proxy está em uso.
 
 ## Connection and software security section
 
