@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Balizko aingur
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Errorea CSSa analizatzean.
 css-declaration-dropped = Deklarazioa albo batera utzita.
 css-declaration-skipped = Hurrengo deklaraziora salto egin da.
 css-declaration-expected = Deklarazioa espero zen baina '{ $snippet }' aurkitu da.
@@ -71,7 +73,8 @@ css-unknown-at-rule = at-erregela ezezaguna edo errorea '{ $snippet }' at-errege
 css-namespace-unexpected-token = Ustekabeko tokena @namespace barruan: '{ $snippet }'.
 css-keyframes-bad-name = Identifikadorea espero zen @keyframes erregelaren izenerako.
 css-import-rule-disallowed = @import  arauak ez dira oraindik baliozkoak eraikitako estilo orrietan
-css-unknown-font-face-descriptor = '{ $snippet }' deskriptore ezezaguna @font-face arauean.
+css-unknown-font-face-descriptor = '{ $snippet }' deskriptore ezezaguna @font-face arauan.
+css-unknown-view-transition-descriptor = '{ $snippet }' deskriptore ezezaguna @view-transition arauan.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

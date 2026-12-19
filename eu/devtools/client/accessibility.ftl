@@ -57,6 +57,8 @@ accessibility-filter-text-label = Testu-etiketak
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Bat ere ez
 accessibility-simulation-protanopia = Protanopia (gorririk ez)
 accessibility-simulation-deuteranopia = Deuteranopia (berderik ez)
 accessibility-simulation-tritanopia = Tritanopia (urdinik ez)

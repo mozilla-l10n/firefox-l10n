@@ -144,6 +144,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Bilatu
+menu-edit-find-next =
+    .label = Bilatu hurrengoa
+menu-edit-find-previous =
+    .label = Bilatu aurrekoa
 menu-edit-use-selection-for-find =
     .label = Erabili hautapena bilaketarako
 

@@ -6,6 +6,11 @@ about-studies-page-title = Esperimentuak
 about-studies-status-enabled = Zer da hau? Noizean behin esperimentuak instala eta exekuta litzake { -brand-short-name }(e)k.
 about-studies-status-disabled = Parte hartu duzun esperimentuen zerrenda da hau. Ez da ikerketa berririk exekutatuko.
 about-studies-learn-more = Argibide gehiago
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Eguneraketen ezarpenak
+       *[other] Eguneraketen hobespenak
+    }
 about-studies-list-no-studies = Ez duzu inongo esperimentutan parte hartu.
 # Title above a list of active studies
 about-studies-list-active-title = Esperimentu aktiboak
