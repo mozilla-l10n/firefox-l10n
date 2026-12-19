@@ -833,3 +833,5 @@ smartwindow-tasks-history-could-not-check = Kunne ikke sjekke
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } kunne ikke koble til denne siden, så ingenting ble sammenlignet. Denne oppgaven vil prøve på nytt ved neste planlagte tidspunkt.
 smartwindow-tasks-history-error-timeout = Siden tok for lang tid å svare. Denne oppgaven vil prøve på nytt ved neste planlagte tidspunkt.
 smartwindow-tasks-history-error-budget = { -smart-window-brand-name } har nådd den ukentlige grensen for antall sjekker. Denne oppgaven vil prøve igjen ved neste planlagte tidspunkt.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } har foreløpig nådd grensen for antall forespørsler. Oppgaven prøver på nytt ved neste planlagte kontroll.
+smartwindow-tasks-history-error-too-large = Det var for mye sideinnhold til å sammenligne i én kontroll. Oppgaven prøver på nytt ved neste planlagte kontroll.
