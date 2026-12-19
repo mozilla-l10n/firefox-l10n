@@ -97,3 +97,31 @@ css-property-inherits-invalid = Дескриптор inherits «{ $snippet }» �
 
 css-ruleset-ignored-bad-selector = Набор правил проигнорирован из-за плохого селектора.
 css-selector-expected = Ожидается селектор.
+css-selector-dangling-combinator = Комбинатор без следующего селектора.
+css-class-selector-not-identifier = В селекторе класса ожидался идентификатор, однако обнаружено «{ $snippet }».
+css-type-selector-not-type = Ожидалось имя элемента или «*», однако обнаружено «{ $snippet }».
+css-unknown-namespace-prefix = Нераспознанный префикс пространства имён «{ $snippet }».
+css-attribute-name-expected = В качестве имени атрибута ожидался идентификатор, но обнаружено «{ $snippet }».
+css-attribute-name-or-namespace-expected = Ожидалось имя атрибута или пространство имён, однако обнаружено «{ $snippet }».
+css-attribute-selector-no-bar = Ожидался символ «|», но обнаружено «{ $snippet }».
+css-attribute-selector-unexpected-token = Недопустимый токен в селекторе атрибута: «{ $snippet }».
+css-attribute-selector-bad-value = В качестве значения в селекторе атрибута ожидались идентификатор или строка, однако обнаружено «{ $snippet }».
+css-pseudo-selector-bad-name = Ожидался идентификатор псевдокласса или псевдоэлемента, однако обнаружено «{ $snippet }».
+css-pseudo-selector-end-or-user-action = После псевдоэлемента ожидался конец селектора или псевдокласс действия пользователя, однако обнаружено «{ $snippet }».
+css-pseudo-selector-unknown = Неизвестный псевдокласс или псевдоэлемент «{ $snippet }».
+css-pseudo-class-argument-not-identifier = В качестве параметра псевдокласса ожидался идентификатор, однако обнаружено «{ $snippet }».
+css-never-matching-host-selector = Селектор :host в «{ $snippet }» содержит дополнительные условия и никогда не сработает. Возможно, вы хотели использовать :host()?
+
+## CSS parser errors in media queries.
+## $snippet is the CSS source text of the media rule.
+
+css-media-query-unexpected-operator = Неожиданный оператор в списке медиа.
+css-media-query-unexpected-token = Неожиданный токен «{ $snippet }» в списке медиа.
+css-media-query-expected-feature-name = Ожидалось название медиавыражения, но обнаружено «{ $snippet }».
+css-media-query-min-max-without-value = Медиа-функции с min- или max- должны иметь значение.
+css-media-query-invalid-feature-value = Найдено неверное значение медиа-функции.
+
+## CSS rendering warnings, reported in the web console.
+
+css-border-radius-too-large-dashed = Радиус скругления слишком велик для стиля «dashed» (предел равен 100000 пикселям). Визуализирую как сплошной.
+css-border-radius-too-large-dotted = Радиус скругления слишком велик для стиля «dotted» (предел равен 100000 пикселям). Визуализирую как сплошной.
