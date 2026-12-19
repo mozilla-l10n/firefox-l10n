@@ -227,6 +227,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .aria-description = { $tabGroupName } — Fanegruppe
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Gjeldende vindu
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } — Skjult fanegruppe
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Gjeldende vindu
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Gjeldende vindu
@@ -447,6 +451,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = Les mer
 tab-note-panel-add-note-new-badge =
     .label = Ny
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = Denne fanen deles
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:
