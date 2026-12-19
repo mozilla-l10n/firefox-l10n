@@ -476,6 +476,9 @@ smartwindow-tasks-panel-new-matches = Juehegua pyahu
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Angete
 smartwindow-tasks-panel-empty-title = Sa’ive aravo eiporu ehechajey hag̃ua
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Ehapykueho ko kuatiarogue
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = Juehegua
 smartwindow-tasks-panel-result-no-match = Ojuehegua’ỹva
