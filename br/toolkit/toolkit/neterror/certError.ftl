@@ -109,6 +109,7 @@ certerror-mitm-title = Ur meziant a vir { -brand-short-name } da gennaskañ ent 
 
 ## Felt Privacy V1 Strings
 
+fp-certerror-page-title = Diwallit: Arvar diogelroez
 fp-certerror-body-title = Bezit war evezh, un dra bennak zo a-dreuz.
 fp-certerror-why-site-dangerous = Petra a seblant bezañ arvarus gant al lec’hienn-mañ?
 fp-certerror-what-can-you-do = Petra a c’hallit ober?
