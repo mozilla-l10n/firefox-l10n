@@ -71,6 +71,8 @@ certificate-viewer-timestamp = ٹائم سٹیمپ
 certificate-viewer-value = قدر
 certificate-viewer-version = ورشن
 certificate-viewer-business-category = کاروباری ونکی
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = عنوان
 certificate-viewer-subject-name = موضوع دا ناں
 certificate-viewer-issuer-name = جاری کنندہ دا ناں
 certificate-viewer-validity = درستگی

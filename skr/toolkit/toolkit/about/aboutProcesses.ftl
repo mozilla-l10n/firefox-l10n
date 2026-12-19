@@ -174,6 +174,12 @@ about-processes-cpu-fully-idle = idle
     .title = کل CPU وقت: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: a tab is currently idle.
 about-processes-tab-cpu-fully-idle = بیکار
+# A tab’s share of total CPU capacity across all cores, shown to two decimal places.
+# Variables:
+#    $percent (Number) Always >= 0, and never above 1.
+about-processes-tab-cpu2 = { NUMBER($percent, maximumFractionDigits: 2, minimumFractionDigits: 2, style: "percent") }
+# Special case: a positive tab-view CPU share below its two-decimal display precision.
+about-processes-tab-cpu-almost-idle2 = < 0.01%
 
 ## Displaying Memory (total and delta)
 ## Variables:
@@ -191,6 +197,8 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
     .title = ارتقاء: { $deltaSign }{ NUMBER($delta, maximumFractionDigits: 0) }{ $deltaUnit }
 # Special case: no change.
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
+# A tab’s memory of a gigabyte or more, shown to one decimal place.
+about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
 
 ## Duration units
 

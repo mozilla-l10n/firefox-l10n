@@ -57,6 +57,8 @@ accessibility-filter-text-label = متن دا لیبل
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = کوئی وی کائنی
 accessibility-simulation-protanopia = پروٹانوپیا (سرخ کائنی)
 accessibility-simulation-deuteranopia = Deuteranopia (کوئی ساوا کائنی)
 accessibility-simulation-tritanopia = Tritanopia (کوئی نیلا کائنی)

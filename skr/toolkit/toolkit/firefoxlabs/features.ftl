@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = پیداواریت
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name } تے ویجٹس
+experimental-features-group-privacy =
+    .label = رازداری
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = نواں ٹیب کیتے والپیپر یا رنگ چنو
@@ -95,3 +97,6 @@ experimental-features-tab-notes-description = ٹیب نوٹس ہک تجربات�
 experimental-features-tab-context-menu =
     .label = سادہ ٹیب مینیو
 experimental-features-tab-context-menu-description = جڈاں تساں ہک ٹیب تے سڄے کلک کرو تاں ہک سادہ سیاق مینیو ݙیکھو۔ ایہ عام کماں کوں لبھݨا سوکھا بݨاوݨ کیتے ڈیزائن کیتا ڳیا ہے۔ <a data-l10n-name="connect">رائے ݙیو</a>
+# Resource Monitor
+experimental-features-resource-monitor =
+    .label = ریسورس مانیٹر

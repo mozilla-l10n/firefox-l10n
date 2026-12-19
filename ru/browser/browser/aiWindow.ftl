@@ -799,6 +799,13 @@ smartwindow-tasks-chat-default-name = Отслеживание страницы
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = Я буду проверять { $monitorName } каждый день в { DATETIME($time, hour: "numeric", minute: "2-digit") }. Я сообщу вам, когда нахожу контент, подходящий под вашу задачу. Просмотреть или изменить эту задачу в любое время на странице <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Я буду проверять { $monitorName } каждую неделю в { DATETIME($time, weekday: "long") } в { DATETIME($time, hour: "numeric", minute: "2-digit") }. Если я найду контент, соответствующий вашему заданию, то уведомлю вас. Просмотреть или изменить это задание можно в любое время на странице <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched

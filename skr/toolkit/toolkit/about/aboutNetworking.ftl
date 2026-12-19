@@ -132,6 +132,9 @@ about-networking-ssl-tokens-cert-size = { $size }  بی
 ## messages that follow it.
 
 about-networking-ssl-tokens-summary-tokens-term = ٹوکنز
+# $used (Number) - Cache size currently in use, in kilobytes
+# $capacity (Number) - Total cache capacity, in kilobytes
+about-networking-ssl-tokens-summary-capacity-used = { $used } / { $capacity } KB
 
 ## Link is intended as "network link"
 
