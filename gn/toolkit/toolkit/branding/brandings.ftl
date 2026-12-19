@@ -60,3 +60,10 @@
         [true] Ovetãita ha’evéva
        *[false] Ovetã ha’evéva
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla mba’ete
+       *[title] Mozilla mba’ete
+    }

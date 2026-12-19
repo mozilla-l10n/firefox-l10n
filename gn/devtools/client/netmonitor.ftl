@@ -57,6 +57,12 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = Emonguatiapa mba’ekuaarã { $method } guive
     .accesskey = D
+network-request-list-copy-data-as-text =
+    .label = Emonguatia moñe’ẽrãrõ
+    .accesskey = T
+network-request-list-copy-data-as-b64 =
+    .label = Emonguatia Base64-rõ
+    .accesskey = B
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
