@@ -649,7 +649,7 @@ smartwindow-tasks-delete-button =
     .aria-label = Odstrániť úlohu
 smartwindow-tasks-edit-button = Upraviť
 smartwindow-tasks-pause-button = Pozastaviť
-smartwindow-tasks-resume-button = Pokračovať
+smartwindow-tasks-resume-button = Obnoviť
 smartwindow-tasks-check-now-button =
     .label = Skontrolovať teraz
 # Button in the create form. Pressing it fills in the task name and the
@@ -718,6 +718,21 @@ smartwindow-tasks-form-error-duplicate-url = Táto adresa URL už bola pridaná.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú chcete sledovať.
 
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Zobraziť detaily úlohy
+smartwindow-tasks-form-add-page =
+    .aria-label = Pridať stránku
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Výsledok
+smartwindow-tasks-details-history-description = Výsledky zachytávajú, čo { -smart-window-brand-name } zistilo pri jednotlivých kontrolách. Overte ich otvorením stránky.
+smartwindow-tasks-details-pages = Sledované stránky
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Upozorniť ma, keď
+
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
@@ -736,17 +751,59 @@ smartwindow-tasks-details-schedule-weekly-saturday = Kontroluje sa každý týž
 smartwindow-tasks-status-active = Aktívna
 smartwindow-tasks-status-paused = Pozastavená
 
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Zrušené. Potrebujete pomôcť ešte s niečím?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Skontrolované, podmienky úlohy neboli splnené. Skontrolujte znova neskôr.
+
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Chcete odstrániť túto úlohu?
 smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } už nebude tieto stránky sledovať. Ak chcete sledovanie prerušiť len dočasne, radšej ho pozastavte.
 smartwindow-tasks-delete-dialog-confirm-button = Odstrániť
 
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Zhoda
+    .title = Zhoda
+smartwindow-tasks-last-result-no-match = Žiadna zhoda
+    .title = Žiadna zhoda
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Kontrola zlyhala
+    .title = Kontrola zlyhala
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Zhoda
+smartwindow-tasks-history-no-match = Žiadna zhoda
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Kontrola zlyhala
+
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name(case: "dat") } sa nepodarilo pripojiť k tejto stránke, preto sa nič neporovnalo. Úloha sa o to pokúsi znova v najbližšom naplánovanom čase.
 smartwindow-tasks-history-error-timeout = Stránka neodpovedala včas. Úloha sa o to pokúsi znova v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } vyčerpalo týždenný limit kontrol. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } momentálne vyčerpalo limit požiadaviek. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-too-large = Obsah stránky bol príliš rozsiahly na porovnanie v rámci jednej kontroly. Úloha sa o to pokúsi znova v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } je momentálne vyťažené. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } je dočasne preťažené množstvom požiadaviek. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } dočasne zablokovalo požiadavky z vášho pripojenia. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } túto požiadavku z bezpečnostných dôvodov zablokovalo. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } nemohlo spracovať túto požiadavku. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } vyčerpalo limit používania. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } vyžaduje prihlásenie do vášho { -mozilla-account-brand-name(capitalization: "sentence", case: "gen") }, preto sa nič neporovnalo. Po prihlásení by už ďalšia kontrola mala prebehnúť úspešne.
+smartwindow-tasks-history-error-content-extraction = Stránku sa nepodarilo načítať — mohla byť presunutá alebo odstránená. Skontrolujte adresu uloženú v tejto úlohe.
+smartwindow-tasks-history-error-canceled = Kontrolu ste zrušili pred dokončením, takže sa nič neporovnalo.
+smartwindow-tasks-history-error-interrupted = Prehliadač { -brand-short-name } bol počas tejto kontroly zatvorený, takže sa nič neporovnalo. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name(case: "dat") } sa nepodarilo pripojiť k službe, ktorá načítava stránky. Nič sa neporovnalo. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } nemohlo načítať pokyny na túto kontrolu, preto sa nič neporovnalo. Táto úloha sa zopakuje v najbližšom naplánovanom čase.
 smartwindow-tasks-history-error-unknown = Na našej strane sa vyskytla chyba, preto sa táto kontrola nespustila. Nič sa neporovnalo.
 
 ## Smartbar command palette
@@ -754,6 +811,14 @@ smartwindow-tasks-history-error-unknown = Na našej strane sa vyskytla chyba, pr
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Úlohy
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = sledovať,sledovat
+smartbar-command-watch-description = Upozorniť na zmeny stránok
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Ďalšie typy úloh pribudnú už čoskoro

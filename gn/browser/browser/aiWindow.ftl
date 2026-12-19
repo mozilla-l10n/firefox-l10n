@@ -636,10 +636,23 @@ smartwindow-tasks-details-condition = Chemomarandu ág̃a
 smartwindow-tasks-details-schedule-daily = Ehecha ára ha ára { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-sunday = Ehecha arapokõindýpe oikóva arateĩ jave { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Ehecha arapokõindýpe oikóva arakõi jave { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Ehecha arapokõindýpe oikóva araapy jave { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Ehecha arapokõindýpe oikóva ararundy jave { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Ehecha arapokõindýpe oikóva arapo jave { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Ehecha arapokõindýpe oikóva arapoteĩ jave { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Ehecha arapokõindýpe oikóva arapokõi ave { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Myandy
+smartwindow-tasks-status-paused = Mombytapyre
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Kuatiarogue jehapykueho
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Jehejapyre. ¿Oĩpa mba’e ikatuha roipytyvõ?
 

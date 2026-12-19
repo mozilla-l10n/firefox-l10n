@@ -88,6 +88,7 @@ genai-more-actions-copy =
     .label = Monguatia
 genai-more-actions-manage-settings =
     .label = Eñangareko ñembohekóre
+genai-selection-callout-title = Embosa’y moñe’ẽrã eiporavo hag̃ua peteĩ mba’e
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = Eporandu { $provider }-pe
