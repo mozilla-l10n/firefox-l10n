@@ -504,8 +504,29 @@ smartwindow-tasks-panel-title = Tarefas
 smartwindow-tasks-panel-new-matches = Novas correspondências
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recentes
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Monitorar esta página
 smartwindow-tasks-panel-create = Criar tarefa
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
 smartwindow-tasks-panel-create-at-limit = Criar tarefa
     .title = Você atingiu o limite de tarefas ativas. Interrompa ou exclua uma para adicionar outra.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Criar uma tarefa
+smartwindow-tasks-panel-manage = Gerenciar tarefas
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Correspondência encontrada
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } encontrou uma correspondência em uma página que você está monitorando.
+       *[other] { -smart-window-brand-name } encontrou uma correspondência em páginas que você está monitorando.
+    }
+smartwindow-tasks-notification-dismiss = Descartar
