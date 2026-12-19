@@ -247,6 +247,8 @@ ipprotection-connection-status-generic-error-try-again = Ju lutemi, riprovoni m�
 ipprotection-connection-status-network-error-title-1 = Kontrolloni lidhjen tuaj internet
     .aria-label = Kontrolloni lidhjen tuaj internet
 ipprotection-connection-status-network-error-description = Lidhuni në internet, mandej provoni të hapni VPN-në.
+ipprotection-connection-status-blocked-error-title-2 = S’u lidh dot me VPN-në
+    .aria-label = S’u lidh dot me VPN-në
 ipprotection-connection-status-blocked-error-title-1 = VPN-ja s’është e përdorshme
     .aria-label = VPN-ja s’është e përdorshme
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -284,6 +286,11 @@ ipprotection-message-body-hide-location = Fshihni vendndodhjen tuaj kur shfleton
 ipprotection-connection-status-generic-error-title-1 = S’u lidh dot me VPN-në
     .aria-label = S’u lidh dot me VPN-në
 ipprotection-connection-status-try-again-button = Riprovoni
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Çaktivizoje VPN-në
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Po lidhet…
+    .aria-label = Po lidhet…
 
 ## IP Protection bandwidth callouts
 

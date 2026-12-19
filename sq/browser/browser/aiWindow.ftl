@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Që të merrni sugjerime vetëplotë
 ai-smart-form-fill-close-review-button =
     .label = Mbylle
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } burim
+       *[other] { $count } burime
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Përpunoni burime
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Përpunoni burime
+ai-smart-form-fill-saved-addresses-heading = Adresa të ruajtura
 ai-smart-form-fill-suggested-tabs-heading = Skeda të sugjeruara
 ai-smart-form-fill-other-tabs-heading = Skeda të tjera
 ai-smart-form-fill-cancel-tab-select-button =
@@ -479,3 +487,121 @@ ai-smart-form-fill-error-heading = Sugjerimet s’u shtuan
 ai-smart-form-fill-error-description = Diç shkoi ters. Që të riprovohet, përzgjidhni një fushë formulari dhe zgjidhni “Plotësoje nga burime”.
 ai-smart-form-fill-try-again-button =
     .label = Riprovoni
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Punë
+    .tooltiptext = Punë
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Punë
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Përkime të reja
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Së fundi
+smartwindow-tasks-panel-manage = Administroni Punë
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = U gjet përkim
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } gjeti një përkim në një faqe që e vëzhgoni.
+       *[other] { -smart-window-brand-name } gjeti një përkim në faqe që i vëzhgoni.
+    }
+smartwindow-tasks-notification-dismiss = Hidhe tej
+smartwindow-tasks-notification-resume = Rimerre
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Emër pune
+smartwindow-tasks-form-day-label = Ditë
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Përditë
+smartwindow-tasks-form-schedule-weekly =
+    .label = Një herë në javë
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = E diel
+smartwindow-tasks-form-weekday-monday =
+    .label = E hënë
+smartwindow-tasks-form-weekday-tuesday =
+    .label = E martë
+smartwindow-tasks-form-weekday-wednesday =
+    .label = E mërkurë
+smartwindow-tasks-form-weekday-thursday =
+    .label = E enjte
+smartwindow-tasks-form-weekday-friday =
+    .label = E premte
+smartwindow-tasks-form-weekday-saturday =
+    .label = E shtunë
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Krijoje
+smartwindow-tasks-form-cancel-button = Anuloje
+smartwindow-tasks-form-save-button = Ruaji ndryshimet
+smartwindow-tasks-delete-button =
+    .aria-label = Fshije punën
+smartwindow-tasks-edit-button = Përpunoni
+smartwindow-tasks-pause-button = Ndalesë
+
+## Page Content - Strings displayed on the task alerts page
+
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Shfaq më pak
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Jepni një emër për këtë punë.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Jepni një URL të vlefshme.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Shtoni faqe
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Përfundim
+smartwindow-tasks-details-pages = Faqe për t’u vëzhguar
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Njoftomë kur
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktive
+smartwindow-tasks-status-paused = E ndalur
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Të fshihet kjo punë?
+smartwindow-tasks-delete-dialog-confirm-button = Fshije
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Përkim
+    .title = Përkim
+smartwindow-tasks-last-result-no-match = S’ka përkim
+    .title = S’ka përkim
