@@ -136,6 +136,12 @@ menu-edit-bidi-switch-text-direction =
     .label = متن دا رخ بدالو
     .accesskey = w
 
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-find-submenu =
+    .label = لبھو
+
 ## View Menu
 
 menu-view =

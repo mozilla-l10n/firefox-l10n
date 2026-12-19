@@ -371,8 +371,55 @@ aiwindow-starter-dismiss =
     .aria-label = { $text } کوں ہٹاؤ
     .title = { $text } کوں ہٹاؤ
 
+## Single-page onboarding
+
+smartwindow-onboarding-model-auto = آٹو
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = سفارش تھئے ہوئے
+
 ## Smart Form Fill
 ## Generates values for form fields from tabs and saved addresses.
 
+ai-smart-form-fill-autocomplete-loading = لوڈ تھیندا پئے
 ai-smart-form-fill-close-review-button =
     .label = بند کرو
+ai-smart-form-fill-cancel-review-button =
+    .label = منسوخ
+
+## AI Tasks Toolbar Panel
+
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = حالیہ
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-day-label = ݙینہ
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = روزانہ
+smartwindow-tasks-form-schedule-weekly =
+    .label = ہفتہ وار
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = ایتوار
+smartwindow-tasks-form-weekday-thursday =
+    .label = خمیس
+smartwindow-tasks-form-weekday-saturday =
+    .label = چھݨچھݨ
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = بݨاؤ
+smartwindow-tasks-form-cancel-button = منسوخ
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = ولا کوشش کرو
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = مٹاؤ

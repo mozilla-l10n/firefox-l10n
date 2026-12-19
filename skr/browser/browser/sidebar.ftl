@@ -164,6 +164,9 @@ sidebar-history-context-menu-bookmark-page =
     .label = صفحہ بک مارک کرو…
 sidebar-history-context-menu-delete-pages =
     .label = تاریخ وچوں صفحے مٹاؤ
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete =
+    .label = مٹاؤ
 sidebar-history-context-menu-delete-page-3 =
     .label = تاریخ وچوں صفحہ مٹاؤ
     .accesskey = D
@@ -172,6 +175,10 @@ sidebar-history-context-menu-bookmark-page2 =
     .accesskey = B
 sidebar-history-context-menu-delete-pages2 =
     .label = تاریخ وچوں صفحے مٹاؤ
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = مٹاؤ
     .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
@@ -347,6 +354,12 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = ونڈو { $winID }
 sidebar-bookmarks-title = بک مارکس
+
+## Labels for the synced tabs panel
+
+# Label for a tab group from another device that has no name.
+sidebar-syncedtabs-tab-group-unnamed =
+    .label = بے نام گروپ
 
 ## Context for closing synced tabs when hovering over the items
 
