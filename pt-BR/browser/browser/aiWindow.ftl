@@ -778,6 +778,20 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Monitoramento de página
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Verificarei { $monitorName } diariamente às { DATETIME($time, hour: "numeric", minute: "2-digit") }. Aviso quando encontrar conteúdo que corresponda à tarefa. Veja ou edite esta tarefa quando quiser em <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Verificarei { $monitorName } semanalmente, { DATETIME($time, weekday: "long") } às { DATETIME($time, hour: "numeric", minute: "2-digit") }. Aviso quando encontrar conteúdo que corresponda à tarefa. Veja ou edite esta tarefa quando quiser em <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
