@@ -2241,6 +2241,7 @@ preferences-doh-status-item-off-reasons =
     .heading = HTTPS üzerinden DNS kapalı
 preferences-doh-off-reason-region-unknown = { -brand-short-name } bulunduğunuz bölgeyi belirleyemedi.
 preferences-doh-off-reason-user = Aşağıdan “Kapalı” seçeneğini seçtiniz.
+preferences-doh-off-reason-manual = about:config içindeki bir tercih otomatik ayarı geçersiz kılıyor.
 preferences-doh-off-reason-pending = { -brand-short-name } ağınızı kontrol etmeye devam ediyor.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.

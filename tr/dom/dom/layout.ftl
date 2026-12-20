@@ -60,6 +60,8 @@ layout-compositor-animation-warning-has-current-color = ‘background-color’ a
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = CSS işlenirken hata oluştu.
 css-declaration-dropped = Deklarasyon görmezden gelindi.
 css-declaration-skipped = Sonraki deklarasyona atlandı.
 css-declaration-expected = Deklarasyon bekleniyordu ama ‘{ $snippet }’ bulundu.
@@ -71,6 +73,7 @@ css-namespace-unexpected-token = @namespace içinde beklenmeyen jeton: ‘{ $sni
 css-keyframes-bad-name = @keyframes kuralının adı için beklenen tanımlayıcı.
 css-import-rule-disallowed = @import kuralları “constructed” stil sayfalarında henüz geçerli değildir.
 css-unknown-font-face-descriptor = @font-face kuralında bilinmeyen ‘{ $snippet }’ tanımlayıcısı.
+css-unknown-view-transition-descriptor = @view-transition kuralında bilinmeyen ‘{ $snippet }’ tanımlayıcısı.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
