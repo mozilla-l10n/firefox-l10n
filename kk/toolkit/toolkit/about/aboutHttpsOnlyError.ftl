@@ -3,15 +3,15 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 about-httpsonly-title-alert = Тек-HTTPS режимінің ескертуі
-about-httpsonly-title-site-not-available = Қауіпсіз сайт қолжетімді емес
+about-httpsonly-title-site-not-available = Сайттың қауіпсіз нұсқасы қолжетімсіз
 # Variables:
 #   $websiteUrl (String) - Url of the website that failed to load. Example: www.example.com
-about-httpsonly-explanation-unavailable2 = Сіз жақсартылған қауіпсіздік үшін тек-HTTPS режимін іске қосқансыз, бірақ, <em>{ $websiteUrl }</em> адресінің HTTPS нұсқасы қолжетімсіз.
+about-httpsonly-explanation-unavailable2 = Қауіпсіздікті арттыру үшін тек HTTPS режимін іске қосқансыз. <em>{ $websiteUrl }</em> сайтының HTTPS нұсқасы қолжетімсіз.
 about-httpsonly-explanation-question = Бұған не себеп болуы мүмкін?
-about-httpsonly-explanation-nosupport = Бұл веб-сайт HTTPS қолдамайтын сияқты.
-about-httpsonly-explanation-risk = Сонымен қатар, шабуылшы да араласуы мүмкн. Веб-сайттқа кіруді шешсеңіз, парольдер, эл. пошта немесе несие карта мәліметтері сияқты сезімтал ақпаратты енгізбеуіңіз керек.
-about-httpsonly-explanation-continue = Жалғастыратын болсаңыз, бұл сайт үшін тек-HTTPS режимі уақытша сөндірілетін болады.
-about-httpsonly-explanation-iframe = Аралас мазмұнды блоктауға байланысты бұл фреймді жүктеуге қолмен рұқсат беру мүмкін емес.
+about-httpsonly-explanation-nosupport = Веб-сайт HTTPS хаттамасын қолдамауы әбден мүмкін.
+about-httpsonly-explanation-risk = Бұған шабуылшының әрекеті де себеп болуы мүмкін. Веб-сайтқа кіруді ұйғарсаңыз, пароль, электрондық пошта адресі немесе несие картасының деректері сияқты құпия ақпаратты енгізбеңіз.
+about-httpsonly-explanation-continue = Жалғастырсаңыз, осы сайт үшін тек HTTPS режимі уақытша сөндіріледі.
+about-httpsonly-explanation-iframe = Аралас мазмұн бұғатталғандықтан, бұл фреймді жүктеуге қолмен рұқсат беру мүмкін емес.
 about-httpsonly-button-continue-to-site = HTTP сайтына өту
 about-httpsonly-button-go-back = Артқа оралу
 about-httpsonly-link-learn-more = Көбірек білу…
@@ -20,6 +20,6 @@ about-httpsonly-link-learn-more = Көбірек білу…
 ## Variables:
 ##   $websiteUrl (String) - Url of the website that can be securely loaded with these alternatives. Example: example.com
 
-about-httpsonly-suggestion-box-header = Мүмкін болатын балама
-about-httpsonly-suggestion-box-www-text = <em>www.{ $websiteUrl }</em> сайтының қауіпсіз нұсқасы бар. Сіз бұл бетті <em>{ $websiteUrl }</em> орнына қолдана аласыз.
+about-httpsonly-suggestion-box-header = Мүмкін балама
+about-httpsonly-suggestion-box-www-text = <em>www.{ $websiteUrl }</em> сайтының қауіпсіз нұсқасы бар. Осы қауіпсіз бетке <em>{ $websiteUrl }</em> орнына кіре аласыз.
 about-httpsonly-suggestion-box-www-button = www.{ $websiteUrl } сайтына өту

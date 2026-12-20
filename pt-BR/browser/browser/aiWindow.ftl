@@ -451,6 +451,10 @@ ai-smart-form-fill-other-tabs-heading = Outras abas
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Inverter seleção da aba “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Alternar seleção de endereço salvo de “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancelar
 ai-smart-form-fill-accept-tab-select-button =
@@ -510,6 +514,7 @@ smartwindow-tasks-panel-empty-watch =
     .label = Monitorar esta página
 # Shown when the task's condition was met on its last check
 smartwindow-tasks-panel-result-match = Correspondência
+smartwindow-tasks-panel-result-no-match = Nenhuma correspondência
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Não foi possível verificar
 smartwindow-tasks-panel-create = Criar tarefa
@@ -535,6 +540,20 @@ smartwindow-tasks-notification-match-body =
        *[other] { -smart-window-brand-name } encontrou uma correspondência em páginas que você está monitorando.
     }
 smartwindow-tasks-notification-dismiss = Descartar
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Agora monitorando { $site }. Você receberá uma notificação como esta quando houver uma correspondência.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Agora monitorando { $site } e { $extraCount } outra página. Você receberá uma notificação como esta quando houver uma correspondência.
+       *[other] Agora monitorando { $site } e outras { $extraCount } páginas. Você receberá uma notificação como esta quando houver uma correspondência.
+    }
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.

@@ -13,7 +13,7 @@ about-networking-dns-trr-mode = DoH режимі
 about-networking-dns-suffix = DNS жұрнағы
 about-networking-websockets = WebSockets
 about-networking-alt-svc = Alt-Svc
-about-networking-alt-svc-origin = Шыққан жері
+about-networking-alt-svc-origin = Шығу тегі
 about-networking-alt-svc-alternate = Балама
 about-networking-alt-svc-alpn = ALPN
 about-networking-alt-svc-validated = Расталған
@@ -29,8 +29,8 @@ about-networking-ssl-tokens-summary-count =
 # $count (Number) - Number of cached tokens that have already expired
 about-networking-ssl-tokens-summary-expired =
     { $count ->
-        [one] ({ $count } мерзімі өткен)
-       *[other] ({ $count } мерзімі өткен)
+        [one] ({ $count } токеннің мерзімі өткен)
+       *[other] ({ $count } токеннің мерзімі өткен)
     }
 # $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
@@ -46,10 +46,10 @@ about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } КБ ({
 # $totalBytes (Number) - Uncompressed size of all stored copies, in bytes
 # $distinct (Number) - Number of unique certificates across all tokens
 # $distinctBytes (Number) - Uncompressed size of the unique certificates, in bytes
-about-networking-ssl-tokens-summary-certs = Сақталған сертификаттар: { $references } ({ $totalBytes } Б), әр түрлі: { $distinct } ({ $distinctBytes } Б)
-about-networking-ssl-tokens-partition-key = Бөлім кілті
+about-networking-ssl-tokens-summary-certs = Сақталған сертификаттар: { $references } ({ $totalBytes } Б), бірегей сертификаттар: { $distinct } ({ $distinctBytes } Б)
+about-networking-ssl-tokens-partition-key = Бөлу кілті
 about-networking-ssl-tokens-tokens-column = Токендер
-about-networking-ssl-tokens-expires = Мерзімі аяқталады
+about-networking-ssl-tokens-expires = Мерзімі аяқталатын уақыт
 about-networking-ssl-tokens-certificate = Сертификат
 # $count (Number) - Number of unexpired tokens sharing this row's host and certificate
 about-networking-ssl-tokens-unexpired-count =
@@ -70,11 +70,11 @@ about-networking-ssl-tokens-token-list =
        *[other] { $count } токен
     }
 about-networking-ssl-tokens-restored =
-    .alt = Сақтау құрылғыдан қалпына келтірілді
-    .title = Сақтау құрылғыдан қалпына келтірілді
+    .alt = Сақтау орнынан қалпына келтірілді
+    .title = Сақтау орнынан қалпына келтірілді
 about-networking-ssl-tokens-new =
-    .alt = Бұл сессияда жаңа
-    .title = Бұл сессияда жаңа
+    .alt = Осы сеанста қосылған
+    .title = Осы сеанста қосылған
 about-networking-ssl-tokens-expired =
     .alt = Мерзімі аяқталған
     .title = Мерзімі аяқталған
@@ -84,29 +84,29 @@ about-networking-ssl-tokens-expired =
 about-networking-ssl-tokens-compression-details =
     .title = Токендер: { $tokenLength } Б. Кодталған: { $decompressedLength } → { $compressedLength } Б.
 about-networking-ssl-tokens-ev-status = EV сертификаты
-about-networking-ssl-tokens-ct-status = Сертификаттың ашықтығы мәртебесі
+about-networking-ssl-tokens-ct-status = Сертификат ашықтығының күйі
 about-networking-ssl-tokens-overridable-error = Қайта анықталатын қате санаты
-about-networking-ssl-tokens-built-in-root = Кірістірілген түбірлік
+about-networking-ssl-tokens-built-in-root = Кірістірілген түбірлік сертификат
 # $count (Number) - Number of certs in the succeeded cert chain
-about-networking-ssl-tokens-cert-chain = Сертификат тізбегі ({ $count })
+about-networking-ssl-tokens-cert-chain = Сертификаттар тізбегі ({ $count })
 # $count (Number) - Number of certs seen during the TLS handshake
-about-networking-ssl-tokens-handshake-certs = Қол алысу сертификаттары ({ $count })
+about-networking-ssl-tokens-handshake-certs = Қосылым орнату сертификаттары ({ $count })
 about-networking-refresh = Жаңарту
-about-networking-auto-refresh = Әр 3 секунд сайын жаңарту
+about-networking-auto-refresh = Әр 3 секунд сайын автоматты жаңарту
 about-networking-hostname = Хост аты
 about-networking-port = Порт
 about-networking-http-version = HTTP нұсқасы
 about-networking-ssl = SSL
 about-networking-active = Белсенді
-about-networking-idle = Іссіз
+about-networking-idle = Бос
 about-networking-host = Хост
 about-networking-type = Түрі
 about-networking-sent = Жіберілген
 about-networking-received = Алынған
-about-networking-family = Отбасы
+about-networking-family = Адрестер тобы
 about-networking-trr = TRR
 about-networking-addresses = Адрестер
-about-networking-expires = Мерзімі бітеді (секунд)
+about-networking-expires = Мерзімі аяқталғанға дейін (секунд)
 about-networking-originAttributesSuffix = Оқшаулау кілті
 about-networking-flags = Қосымша жалаушалар
 about-networking-messages-sent = Жіберілген хабарламалар
@@ -114,19 +114,19 @@ about-networking-messages-received = Алынған хабарламалар
 about-networking-bytes-sent = Жіберілген байттар
 about-networking-bytes-received = Алынған байттар
 about-networking-logging = Журналдау
-about-networking-dns-lookup = DNS іздеуі
-about-networking-dns-lookup-button = Шешу
+about-networking-dns-lookup = DNS сұранымы
+about-networking-dns-lookup-button = IP адресін анықтау
 about-networking-dns-domain = Домен:
 about-networking-dns-lookup-table-column = IP адрестері
 about-networking-dns-https-rrs-lookup-table-column = HTTPS RRs
 about-networking-networkid = Желі идентификаторы
 about-networking-networkid-id = Желі идентификаторы
 # Note: do not translate about:logging, as it is a URL.
-about-networking-moved-about-logging = Бұл бет <a data-l10n-name="about-logging-url">about:logging</a> ішіне жылжытылды.
+about-networking-moved-about-logging = Бұл бет <a data-l10n-name="about-logging-url">about:logging</a> адресіне көшірілді.
 about-networking-ssl-tokens-show-expired =
     .label = Мерзімі өткен токендерді көрсету
 about-networking-ssl-tokens-expand-tokens =
-    .label = Барлық токендерді жазық қылу
+    .label = Барлық токеннің мәліметтерін жаю
 
 ## Headers of the per-row table listing each token.
 
@@ -138,7 +138,7 @@ about-networking-ssl-tokens-protocol-column = Хаттама
 about-networking-ssl-tokens-compression-column = Сығу
 # Shown in the Protocol column for a token whose connection negotiated no
 # application protocol (ALPN)
-about-networking-ssl-tokens-protocol-none = Ешнәрсе
+about-networking-ssl-tokens-protocol-none = Жоқ
 # Shown in the Protocol column for a token whose application protocol (ALPN)
 # couldn't be read
 about-networking-ssl-tokens-protocol-unknown = Белгісіз
@@ -148,12 +148,12 @@ about-networking-ssl-tokens-protocol-not-decoded = Декодталмаған
 ## Table of the certificates stored for the TLS tokens, each once.
 
 about-networking-ssl-tokens-certs-heading = Сертификаттар
-about-networking-ssl-tokens-cert-subject = Тақырып
-about-networking-ssl-tokens-cert-issuer = Шығарушы
+about-networking-ssl-tokens-cert-subject = Сертификат иесі
+about-networking-ssl-tokens-cert-issuer = Сертификатты берген тарап
 # Header of the column with the end of each certificate's validity period
-about-networking-ssl-tokens-cert-not-after = Кейін емес
+about-networking-ssl-tokens-cert-not-after = Жарамдылық мерзімінің соңы
 # Header of the column with the number of times tokens use each certificate
-about-networking-ssl-tokens-cert-references = Сілтемелер
+about-networking-ssl-tokens-cert-references = Қолданылу саны
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Өлшемі
 # $size (Number) - Cache space taken by the certificate, in bytes
@@ -168,12 +168,12 @@ about-networking-ssl-tokens-summary-compression-term = Сығылған
 # $compressedLength (Number) - Total compressed size in bytes across all tokens
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } Б
 # $saved (Number) - Percentage of space saved by compression
-about-networking-ssl-tokens-summary-compression-saved = { $saved }% сақталды
+about-networking-ssl-tokens-summary-compression-saved = { $saved }% үнемделді
 about-networking-ssl-tokens-summary-certs-term = Сертификаттар
 # Each certificate is stored once, however many tokens use it.
 # $count (Number) - Number of stored certificates
 # $bytes (Number) - Cache space taken by the stored certificates, in bytes
-about-networking-ssl-tokens-summary-certs-stored = { $count } сақталды ({ $bytes } Б)
+about-networking-ssl-tokens-summary-certs-stored = { $count } сертификат сақталған ({ $bytes } Б)
 # $references (Number) - Number of times tokens use a stored certificate
 about-networking-ssl-tokens-summary-certs-references =
     { $references ->
@@ -204,7 +204,7 @@ about-networking-ssl-tokens-capacity-other = Басқа токендер: { $cou
 about-networking-ssl-tokens-capacity-certs = Сертификаттар: { $count } @ { $size } КБ
 # $count (Number) - Number of expired tokens
 # $size (Number) - Cache space taken by expired tokens, in kilobytes
-about-networking-ssl-tokens-capacity-expired = Мерзімі бітті: { $count } @ { $size } КБ
+about-networking-ssl-tokens-capacity-expired = Мерзімі аяқталған: { $count } @ { $size } КБ
 # Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
 # $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
 # $count (Number) - Number of unexpired tokens of that protocol
@@ -233,5 +233,5 @@ about-networking-ssl-tokens-capacity-expired-details =
 
 ## Link is intended as "network link"
 
-about-networking-networkid-is-up = Байланыс орнатылды
-about-networking-networkid-status-known = Байланыс қалып-күйі белгісіз
+about-networking-networkid-is-up = Желі қосулы
+about-networking-networkid-status-known = Желі күйі белгілі

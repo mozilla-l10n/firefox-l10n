@@ -7,8 +7,8 @@ label-enable = Іске қосу
 label-interventions = Араласулар
 # Variables:
 #   $bug (string) - Bug number
-label-more-information = Көбірек ақпарат: Ақаулық { $bug }
-text-disabled-in-about-config = Бұл мүмкіндік about:config ішінде сөндірілген
+label-more-information = Толық ақпарат: № { $bug }
+text-disabled-in-about-config = Бұл мүмкіндік about:config бетінде сөндірілген
 text-no-interventions = Ешқандай араласу қолданылмайды
 text-page-title = Веб үйлесімділігі
 

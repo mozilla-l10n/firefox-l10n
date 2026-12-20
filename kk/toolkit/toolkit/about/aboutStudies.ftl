@@ -3,8 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 about-studies-page-title = Зерттеулер
-about-studies-status-enabled = Бұл не? { -brand-short-name } кейде зерттеулерді орнатып, орындай алады.
-about-studies-status-disabled = Бұл - сіз қатысқан зерттеулер тізімі. Жаңа зерттеулер орындалмайды.
+about-studies-status-enabled = Бұл не? { -brand-short-name } браузері ара-тұра зерттеулерді орнатып, іске қосуы мүмкін.
+about-studies-status-disabled = Мұнда сіз қатысқан зерттеулер көрсетілген. Жаңа зерттеулер жүргізілмейді.
 about-studies-learn-more = Көбірек білу
 about-studies-list-no-studies = Сіз бірде-бір зерттеуге қатысқан жоқсыз.
 # Title above a list of active studies
@@ -19,4 +19,4 @@ about-studies-study-remove-button-label = Өшіру
 # { $preferenceName } is the name of a preference (such as "stream.improvesearch.topSiteSearchShortcuts"),
 # and { $preferenceValue } is the value of that preference. Both values will be formatted differently
 # than the surrounding text.
-about-studies-preference-study-description = Бұл зерттеу { $preferenceName } мәнін { $preferenceValue } етіп орнатады.
+about-studies-preference-study-description = Бұл зерттеу { $preferenceName } баптауының мәнін { $preferenceValue } етіп орнатады.

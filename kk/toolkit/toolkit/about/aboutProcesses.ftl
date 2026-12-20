@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 # Page title
-about-processes-title = Үрдістер басқарушысы
+about-processes-title = Процестер менеджері
 # The Actions column
 about-processes-column-action =
     .title = Әрекеттер
@@ -11,13 +11,13 @@ about-processes-column-action =
 ## Search
 
 about-processes-shutdown-process =
-    .title = Беттерді жадыдан түсіріп, үрдісті өлтіру
+    .title = Беттерді жадтан босатып, процесті мәжбүрлеп аяқтау
 about-processes-kill-process =
-    .title = Үрдісті өлтіру
+    .title = Процесті мәжбүрлеп аяқтау
 about-processes-shutdown-tab =
     .title = Бетті жабу
 about-processes-unload-tab =
-    .title = Бетті жадыдан босату
+    .title = Бетті жадтан босату
 about-processes-reload-tab =
     .title = Бетті қайта жүктеу
 about-processes-select-all-tabs =
@@ -25,7 +25,7 @@ about-processes-select-all-tabs =
 # A site is the set of open tabs on one domain, e.g. example.com and its
 # subdomains.
 about-processes-expand-site =
-    .title = Бұл сайттың беттерін жазық қылу
+    .title = Бұл сайттың беттерін жаю
 # See about-processes-expand-site for what a site is.
 about-processes-collapse-site =
     .title = Бұл сайттың беттерін жию
@@ -33,15 +33,15 @@ about-processes-collapse-site =
 # Variables:
 #   $site (String) The site’s name, e.g. example.com.
 about-processes-unload-site =
-    .title = { $site } сайты беттерін жадыдан босату
+    .title = { $site } сайтының беттерін жадтан босату
 # Variables:
 #   $site (String) The site’s name, e.g. example.com.
 about-processes-reload-site =
-    .title = { $site } сайты беттерін қайта жүктеу
+    .title = { $site } сайтының беттерін қайта жүктеу
 about-processes-expand-all-sites =
-    .title = Барлығын жазық қылу
+    .title = Барлығын жаю
 about-processes-collapse-all-sites =
-    .title = Барлығын бүктеу
+    .title = Барлығын жию
 # Profiler icons
 # Variables:
 #    $duration (Number) The time in seconds during which the profiler will be running.
@@ -49,7 +49,7 @@ about-processes-collapse-all-sites =
 about-processes-profile-process =
     .title =
         { $duration ->
-           *[other] Бұл үрдістің барлық ағындарын { $duration } секунд бойы профильдеу
+           *[other] Бұл процестің барлық ағындарын { $duration } секунд бойы профильдеу
         }
 # Search field above the tab list, filtering tabs by title or site. The
 # placeholder is shown inside the empty field.
@@ -59,45 +59,45 @@ about-processes-search-tabs =
 # Shown in place of the tab list when a search matches no open tabs.
 # Variables:
 #   $query (String) The search text the user typed, unmodified.
-about-processes-search-no-results = «{ $query }» сәйкес келетін беттер табылмады
+about-processes-search-no-results = «{ $query }» сұранымына сәйкес келетін беттер табылмады
 
 ## Column headers
 
 about-processes-column-name = Аты
-about-processes-column-memory-resident = Жады
+about-processes-column-memory-resident = Жад
 about-processes-column-cpu-total = Процессор
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab2 = Процессор
-    .title = Барлық ядролардағы жалпы CPU сыйымдылығының пайызы. Бірге жұмыс істейтін беттер шамамен үлесті көрсетеді.
+    .title = Барлық ядро бойынша процессордың жалпы қуатынан пайдаланылған үлес. Бірге жұмыс істейтін беттер үшін шамамен есептелген үлес көрсетіледі.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
-about-processes-column-memory-resident-tab2 = Жедел жады
-    .title = Бірге жұмыс істейтін беттер олардың жадының шамамен үлесін көрсетеді.
+about-processes-column-memory-resident-tab2 = Жедел жад
+    .title = Бірге жұмыс істейтін беттер үшін шамамен есептелген жад үлесі көрсетіледі.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = Процессор
-    .title = Барлық ядролардағы жалпы процессор сыйымдылығының пайызы
+    .title = Барлық ядро бойынша процессордың жалпы қуатынан пайдаланылған үлес
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
-about-processes-column-memory-resident-tab = RAM жады
+about-processes-column-memory-resident-tab = Жедел жад
 
 ## Process names
 ## Variables:
 ##    $pid (String) The process id of this process, assigned by the OS.
 
 about-processes-browser-process = { -brand-short-name } ({ $pid })
-about-processes-web-process = Ортақ веб-процессі ({ $pid })
+about-processes-web-process = Ортақ веб-процесс ({ $pid })
 about-processes-file-process = Файлдар ({ $pid })
 about-processes-extension-process = Кеңейтулер ({ $pid })
-about-processes-privilegedabout-process = About беттері ({ $pid })
+about-processes-privilegedabout-process = about беттері ({ $pid })
 about-processes-plugin-process = Плагиндер ({ $pid })
 about-processes-privilegedmozilla-process = { -vendor-short-name } сайттары ({ $pid })
 about-processes-gmp-plugin-process = Gecko медиа плагиндері ({ $pid })
 about-processes-gpu-process = GPU ({ $pid })
 about-processes-vr-process = VR ({ $pid })
-about-processes-rdd-process = Деректер декодтаушы ({ $pid })
+about-processes-rdd-process = Деректер декодері ({ $pid })
 about-processes-socket-process = Желі ({ $pid })
-about-processes-fork-server-process = Форк-сервері ({ $pid })
-about-processes-preallocated-process = Алдын-ала бөлінген ({ $pid })
+about-processes-fork-server-process = Процесс тармақтау сервері ({ $pid })
+about-processes-preallocated-process = Алдын ала бөлінген ({ $pid })
 about-processes-utility-process = Утилита ({ $pid })
-about-processes-inference-process = Шығыс ({ $pid })
+about-processes-inference-process = ЖИ моделінің есептеуі ({ $pid })
 # Unknown process names
 # Variables:
 #    $pid (String) The process id of this process, assigned by the OS.
@@ -109,7 +109,7 @@ about-processes-unknown-process = Басқа: { $type } ({ $pid })
 about-processes-web-isolated-property-private = жеке
 about-processes-web-isolated-property-serviceworker = serviceworker
 about-processes-web-isolated-property-jit-disabled = JIT сөндірілген
-about-processes-web-isolated-property-with-coop-coep = доменаралық оқшауланды
+about-processes-web-isolated-property-with-coop-coep = Басқа веб-көздерден оқшауланған
 
 ## Isolated process names
 ## Variables:
@@ -150,12 +150,12 @@ about-processes-inactive-threads =
 #   $name (String) The name assigned to the thread.
 #   $tid (String) The thread id of this thread, assigned by the OS.
 about-processes-thread-name-and-id = { $name }
-    .title = Ағын id: { $tid }
+    .title = Ағын идентификаторы: { $tid }
 # Tab
 # Variables:
 #   $name (String) The name of the tab (typically the title of the page, might be the url while the page is loading).
 about-processes-tab-name = Бет: { $name }
-about-processes-preloaded-tab = Алдын-ала жүктелген жаңа бет
+about-processes-preloaded-tab = Алдын ала жүктелген жаңа бет
 # Tab count shown in the groupby=tab view's totals bar.
 # Variables:
 #   $count (Number) The number of open tabs currently listed. Always ≥ 0.
@@ -186,7 +186,7 @@ about-processes-bulk-cancel-selection =
 # Bulk-action bar button: unloads every selected tab's content without
 # closing the tabs (see about-processes-unload-tab for the per-row version).
 about-processes-bulk-unload-tabs =
-    .label = Жадыдан түсіру
+    .label = Жадтан босату
 # Bulk-action bar button: reloads every selected tab.
 about-processes-bulk-reload-tabs =
     .label = Қайта жүктеу
@@ -206,16 +206,16 @@ about-processes-frame-name-many = Ішкі фреймдер ({ $number }): { $sh
 ## Utility process actor names
 
 about-processes-utility-actor-unknown = Белгісіз қатысушы
-about-processes-utility-actor-audio-decoder-generic = Әмбебап аудиодекодері
+about-processes-utility-actor-audio-decoder-generic = Әмбебап аудио декодері
 about-processes-utility-actor-audio-decoder-applemedia = Apple Media аудиодекодері
 about-processes-utility-actor-audio-decoder-wmf = Windows Media Framework аудио декодері
 about-processes-utility-actor-mf-media-engine = Windows Media Foundation Media Engine CDM
 # "Oracle" refers to an internal Firefox process and should be kept in English
 about-processes-utility-actor-js-oracle = JavaScript Oracle
 about-processes-utility-actor-windows-utils = Windows утилиталары
-about-processes-utility-actor-windows-file-dialog = Windows файл сұхбаты
+about-processes-utility-actor-windows-file-dialog = Windows жүйесінің файл таңдау сұхбат терезесі
 about-processes-utility-actor-pkcs11-module = Қауіпсіздік модулінің көмекшісі
-about-processes-utility-actor-hw-inference = Құрылғылық жеделдетілген шығыс
+about-processes-utility-actor-hw-inference = Аппараттық жеделдетуі бар ЖИ моделінің есептеуі
 
 ## Displaying CPU (percentage and total)
 ## Variables:
@@ -228,18 +228,18 @@ about-processes-utility-actor-hw-inference = Құрылғылық жеделде
 
 # Common case.
 about-processes-cpu = { NUMBER($percent, maximumSignificantDigits: 2, style: "percent") }
-    .title = Толық процессор уақыты: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
+    .title = Процессордың жалпы уақыты: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: data is not available yet.
-about-processes-cpu-user-and-kernel-not-ready = (өлшеу)
+about-processes-cpu-user-and-kernel-not-ready = (өлшенуде)
 # Special case: process or thread is almost idle (using less than 0.1% of a CPU core).
 # This case only occurs on Windows where the precision of the CPU times is low.
 about-processes-cpu-almost-idle = < 0.1%
-    .title = Толық процессор уақыты: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
+    .title = Процессордың жалпы уақыты: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: process or thread is currently idle.
 about-processes-cpu-fully-idle = бос
-    .title = Толық процессор уақыты: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
+    .title = Процессордың жалпы уақыты: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: a tab is currently idle.
-about-processes-tab-cpu-fully-idle = іссіз
+about-processes-tab-cpu-fully-idle = бос
 # A tab’s share of total CPU capacity across all cores, shown to two decimal places.
 # Variables:
 #    $percent (Number) Always >= 0, and never above 1.
@@ -260,13 +260,13 @@ about-processes-tab-cpu-almost-idle2 = < 0.01%
 
 # Common case.
 about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
-    .title = Бөлінген: { $deltaSign }{ NUMBER($delta, maximumFractionDigits: 0) }{ $deltaUnit }
+    .title = Өзгеріс: { $deltaSign }{ NUMBER($delta, maximumFractionDigits: 0) }{ $deltaUnit }
 # Special case: no change.
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
 # Tooltip for a CPU or memory figure that is an estimated share of a process.
-about-processes-tab-estimate-tooltip = Шамамен. Бірге орналасқан беттерді тек топ ретінде өлшеуге болады, сондықтан бұл көрсеткіш шамамен алынған.
+about-processes-tab-estimate-tooltip = Шамамен алынған мән. Бірге жұмыс істейтін беттердің көрсеткішін тек топ бойынша өлшеуге болады.
 # As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .aria-label = Шамамен { about-processes-tab-cpu2 }

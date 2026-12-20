@@ -2,16 +2,16 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-about-reader-loading = Жүктеу…
-about-reader-load-error = Парақтан мақаланы жүктеу сәтсіз
+about-reader-loading = Жүктелуде…
+about-reader-load-error = Беттегі мақаланы жүктеу сәтсіз аяқталды
 about-reader-color-light-theme = Ашық түсті
     .title = Ашық түсті тема
 about-reader-color-dark-theme = Күңгірт түсті
     .title = Күңгірт түсті тема
 about-reader-color-sepia-theme = Сепия
     .title = Сепия темасы
-about-reader-color-auto-theme = Автоматты түрде
-    .title = Автоматты түрде тема
+about-reader-color-auto-theme = Автоматты
+    .title = Автоматты тема
 about-reader-color-gray-theme = Сұр түсті
     .title = Сұр түсті тема
 about-reader-color-contrast-theme = Контрастты
@@ -33,51 +33,51 @@ about-reader-font-type-monospace = Ені біркелкі
 ## Reader View toolbar buttons
 
 about-reader-toolbar-close = Оқу режимін жабу
-about-reader-toolbar-text-layout-controls = Мәтін және жайма
+about-reader-toolbar-text-layout-controls = Мәтін және орналасу
 about-reader-toolbar-theme-controls = Тема
 about-reader-toolbar-savetopocket = { -pocket-brand-name } ішіне сақтау
 
 ## Reader View colors menu
 
 about-reader-colors-menu-header = Тема
-about-reader-fxtheme-tab = Үнсіз келісім бойынша
-about-reader-customtheme-tab = Таңдауыңызша
+about-reader-fxtheme-tab = Әдепкі
+about-reader-customtheme-tab = Теңшелетін
 
 ## These are used as labels for the custom theme color pickers.
 ## The .title element is used to make the editing functionality
 ## clear and give context for screen reader users.
 
-about-reader-reset-button = Бастапқы түріне қайтару
+about-reader-reset-button = Әдепкі мәндерді қалпына келтіру
 about-reader-custom-colors-foreground2 =
     .label = Мәтін
-    .title = Түсті түзету
+    .title = Түсті өзгерту
 about-reader-custom-colors-background2 =
     .label = Фон
-    .title = Түсті түзету
+    .title = Түсті өзгерту
 about-reader-custom-colors-unvisited-links2 =
     .label = Ашылмаған сілтемелер
-    .title = Түсті түзету
+    .title = Түсті өзгерту
 about-reader-custom-colors-visited-links2 =
     .label = Ашылған сілтемелер
-    .title = Түсті түзету
+    .title = Түсті өзгерту
 about-reader-custom-colors-selection-highlight2 =
-    .label = Дауыстап оқуға арналған ерекшелегіш
-    .title = Түсті түзету
+    .label = Дауыстап оқылған мәтінді ерекшелеу
+    .title = Түсті өзгерту
 
 ## Reader View text and layout menu
 
 about-reader-text-header = Мәтін
 about-reader-text-size-label = Мәтін өлшемі
 about-reader-font-type-selector-label = Қаріп
-about-reader-font-weight-selector-label = Қаріп өлшемі
-about-reader-font-weight-light = Ашық түсті
+about-reader-font-weight-selector-label = Қаріп қалыңдығы
+about-reader-font-weight-light = Жіңішке
 about-reader-font-weight-regular = Қалыпты
-about-reader-font-weight-bold = Жуан
-about-reader-layout-header = Жайма
+about-reader-font-weight-bold = Қалың
+about-reader-layout-header = Орналасу
 about-reader-slider-label-spacing-standard = Қалыпты
 about-reader-slider-label-spacing-wide = Кең
 about-reader-content-width-label =
-    .label = Құраманың ені
+    .label = Мазмұн ені
 about-reader-line-spacing-label =
     .label = Жол аралығы
 about-reader-advanced-layout-header = Кеңейтілген
@@ -89,8 +89,8 @@ about-reader-text-alignment-label = Мәтінді туралау
 about-reader-text-alignment-left =
     .title = Мәтінді солға туралау
 about-reader-text-alignment-center =
-    .title = Мәтінді ортасымен туралау
+    .title = Мәтінді ортаға туралау
 about-reader-text-alignment-right =
     .title = Мәтінді оңға туралау
 about-reader-text-alignment-justify =
-    .title = Мәтінді енімен туралау
+    .title = Мәтінді екі жақ шеті бойынша туралау

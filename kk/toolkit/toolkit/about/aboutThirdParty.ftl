@@ -2,69 +2,64 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-third-party-page-title = Үшінші жақты модуль ақпараты
-third-party-section-title = { -brand-short-name } ішіндегі үшінші жақты модульдер тізімі
+third-party-page-title = Үшінші тарап модульдері туралы ақпарат
+third-party-section-title = { -brand-short-name } браузеріндегі үшінші тарап модульдер тізімі
 third-party-intro =
-    Бұл бетте сіздің { -brand-short-name } ішіне енгізілген үшінші тарап модульдері
-    көрсетіледі. Microsoft немесе { -vendor-short-name } қол қоймаған кез келген
-    модуль үшінші жақты модуль болып саналады.
-third-party-message-empty = Үшінші жақты модульдер табылмады.
-third-party-message-no-duration = Жазылған жоқ
+    Бұл бетте { -brand-short-name } браузеріне енгізілген үшінші тарап модульдері көрсетіледі. Microsoft немесе { -vendor-short-name } қол қоймаған кез келген
+    модуль үшінші тарап модулі болып саналады.
+third-party-message-empty = Үшінші тарап модульдері анықталмады.
+third-party-message-no-duration = Жазылмаған
 third-party-detail-version = Файл нұсқасы
 third-party-detail-vendor = Өндіруші ақпараты
-third-party-detail-occurrences = Көшірмелер
-    .title = Бұл модуль неше рет жүктелген.
+third-party-detail-occurrences = Жүктелу саны
+    .title = Модульдің жүктелген рет саны.
 third-party-detail-duration = Орт. бұғаттау уақыты (мс)
     .title = Бұл модуль қолданбаны қанша уақытқа бұғаттаған.
 third-party-detail-app = Қолданба
 third-party-detail-publisher = Жариялаушы
 third-party-th-process = Процесс
 third-party-th-duration = Жүктелу ұзақтығы (мс)
-third-party-th-status = Қалып-күйі
+third-party-th-status = Күйі
 third-party-tag-ime = IME
-    .title = Бұл модуль түрі сіз үшінші жақты IME қолданған кезде жүктеледі.
-third-party-tag-shellex = Қоршам кеңейтуі
-    .title = Бұл модуль түрі сіз файлды таңдаудың жүйелік сұхбат терезесін ашқан кезде жүктеледі.
+    .title = Бұл модуль түрі үшінші тараптың IME өңдегішін қолданғанда жүктеледі.
+third-party-tag-shellex = Жүйелік қабықша кеңейтуі
+    .title = Бұл модуль түрі файл таңдау үшін жүйелік сұхбат терезесін ашқанда жүктеледі.
 third-party-tag-background = Фон режимі
     .title = Бұл модуль қолданбаны бұғаттамады, өйткені ол фонда жүктелген.
 third-party-icon-unsigned =
     .alt = Бұл модульге қол қойылмаған
     .title = Бұл модульге қол қойылмаған
 third-party-icon-warning =
-    .alt = { -brand-short-name } бұл модуль коды салдарынан құлап түсті
-    .title = { -brand-short-name } бұл модуль коды салдарынан құлап түсті
+    .alt = Бұл модульдің коды орындалғанда { -brand-short-name } браузерінің жұмысы күтпеген жерден тоқтады
+    .title = Бұл модульдің коды орындалғанда { -brand-short-name } браузерінің жұмысы күтпеген жерден тоқтады
 third-party-status-loaded = Жүктелген
 third-party-status-blocked = Бұғатталған
 third-party-status-redirected = Қайта бағдарланған
-third-party-button-copy-to-clipboard = Өнделмеген мәліметтерді алмасу буферіне көшіріп алу
+third-party-button-copy-to-clipboard = Өңделмеген деректерді алмасу буферіне көшіру
 third-party-loading-data =
     .alt = Жүйе ақпараты жүктелуде…
     .title = Жүйе ақпараты жүктелуде…
 third-party-button-reload = Жүйе ақпаратымен қайта жүктеу
     .title = Жүйе ақпаратымен қайта жүктеу
 third-party-button-open =
-    .title = Файл орналасуын ашу…
-third-party-button-to-block-module = Бұл модульді блоктау
-    .aria-label = Бұл модульді блоктау
-    .title = Бұл модульді блоктау
-third-party-button-to-unblock-module = Бұл модульді блоктауын шешу
-    .aria-label = Ағымдағы уақытта блокталған. Блоктауын шешу үшін шертіңіз.
-    .title = Ағымдағы уақытта блокталған. Блоктауын шешу үшін шертіңіз.
-third-party-button-to-unblock-module-disabled = Бұл модульдің блоктауын шешу (блоктізім қазір сөндірулі тұр)
-    .aria-label =
-        Ағымдағы уақытта блокталған, бірақ, { -brand-short-name } осы реттегі іске қосылуы үшін
-        блоктізім сөндірулі болып тұр. Блоктауын шешу үшін шертіңіз.
-    .title =
-        Ағымдағы уақытта блокталған, бірақ, { -brand-short-name } осы реттегі іске қосылуы үшін
-        блоктізім сөндірулі болып тұр. Блоктауын шешу үшін шертіңіз.
+    .title = Файл орналасқан буманы ашу…
+third-party-button-to-block-module = Бұл модульді бұғаттау
+    .aria-label = Бұл модульді бұғаттау
+    .title = Бұл модульді бұғаттау
+third-party-button-to-unblock-module = Бұл модульді бұғаттан шығару
+    .aria-label = Модуль қазір бұғатталған. Бұғаттан шығару үшін шертіңіз.
+    .title = Модуль қазір бұғатталған. Бұғаттан шығару үшін шертіңіз.
+third-party-button-to-unblock-module-disabled = Бұл модульді бұғаттан шығару (бұғаттау тізімі қазір сөндірулі)
+    .aria-label = Модуль бұғатталған деп белгіленген. { -brand-short-name } браузерінің осы сеансында бұғаттау тізімі сөндірулі. Бұғаттан шығару үшін шертіңіз.
+    .title = Модуль бұғатталған деп белгіленген. { -brand-short-name } браузерінің осы сеансында бұғаттау тізімі сөндірулі. Бұғаттан шығару үшін шертіңіз.
 third-party-button-expand =
     .title = Көбірек ақпаратты көрсету
 third-party-button-collapse =
     .title = Көбірек ақпаратты жасыру
-third-party-blocking-requires-restart = Үшінші тарап модулін блоктау үшін { -brand-short-name } қайта іске қосылуы керек.
-third-party-should-restart-title = { -brand-short-name } қайта қосу
-third-party-restart-now = Қазір қайта қосу
+third-party-blocking-requires-restart = Үшінші тарап модулін бұғаттау үшін { -brand-short-name } браузері қайта іске қосылуы керек.
+third-party-should-restart-title = { -brand-short-name } браузерін қайта іске қосу
+third-party-restart-now = Қазір қайта іске қосу
 third-party-restart-later = Кейінірек қайта іске қосу
 third-party-blocked-by-builtin =
-    .alt = { -brand-short-name } өнімімен бұғатталған
-    .title = { -brand-short-name } өнімімен бұғатталған
+    .alt = { -brand-short-name } браузері бұғаттаған
+    .title = { -brand-short-name } браузері бұғаттаған

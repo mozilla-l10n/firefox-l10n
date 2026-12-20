@@ -5,7 +5,7 @@
 # The title of the about:translations page.
 about-translations-title = { -brand-short-name } аудармалары
 # The brief description of the Translations functionality on the page.
-about-translations-description = Жекелігіңізді құрметтейтін лезде аудармалар.
+about-translations-description = Жекелігіңізді қорғайтын жылдам аударма.
 about-translations-learn-more-link = Көбірек білу
 # This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
 about-translations-split-view-close-button =
@@ -16,18 +16,18 @@ about-translations-unsupported-info-message-2 =
     .message = Басқа құрылғыға ауысып көріңіз.
 # An info message displayed when translations are disabled and locked by enterprise policy.
 about-translations-policy-disabled-info-message =
-    .heading = Аудармалар сіздің ұйымыңыз үшін қолжетімді емес
-    .message = Бұл - сіздің әкімшіңіз орнатқан саясат.
+    .heading = Аударма мүмкіндігі ұйымыңыз үшін қолжетімсіз
+    .message = Бұл саясатты әкімшіңіз орнатқан.
 # An info message displayed when translations are disabled but can still be unblocked.
 about-translations-feature-blocked-info-message =
-    .heading = Мәтінді аудару үшін осы мүмкіндіктің блоктауын шешіңіз
-    .message = Осы функцияны бұғаттау үшін ЖИ басқару элементтерін жаңартқан көрінесіз. Оны пайдалануды бастау үшін кез келген уақытта бұғаттан шығара аласыз.
-about-translations-feature-blocked-unblock-button = Блоктан шығару
+    .heading = Мәтінді аудару үшін осы мүмкіндікті бұғаттан шығарыңыз
+    .message = Бұл мүмкіндікті ЖИ баптауларында бұғаттаған сияқтысыз. Оны пайдалануды бастау үшін кез келген уақытта бұғаттан шығара аласыз.
+about-translations-feature-blocked-unblock-button = Бұғаттан шығару
 # An error message displayed when the language list fails to load.
 about-translations-language-load-error-message-2 =
-    .heading = Тілдерді жүктеу мүмкін емес
-    .message = Байланысты тексеріп, қайталап көріңіз.
-about-translations-language-load-error-button = Қайтадан көру
+    .heading = Тілдерді жүктеу мүмкін болмады
+    .message = Интернет қосылымын тексеріп, қайталап көріңіз.
+about-translations-language-load-error-button = Қайталап көру
 # An error message displayed when a translation request fails.
 about-translations-translation-error-heading = Аударма кезінде мәселе туындады
 about-translations-translation-error-subtext = Қайталап көріңіз.
@@ -40,7 +40,7 @@ about-translations-detected-language-unsupported-heading-unknown-2 = Кешір�
 about-translations-detected-language-unsupported-subtext = Басқа тілді таңдаңыз.
 # Placeholder text shown in the source-language text area when the user has not typed any text.
 about-translations-input-placeholder =
-    .placeholder = Аударылатын мәтінді қосу
+    .placeholder = Аударылатын мәтінді енгізу
 # Text displayed on the source-language selector when no explicit option is selected
 # and no language has been identified from the content of the source-language text area.
 about-translations-detect-default-label =
@@ -66,11 +66,11 @@ about-translations-copy-button-copied =
 about-translations-select-label =
     .label = Тілді таңдау
 # A message displayed in the target-language output area while waiting for the translation to complete.
-about-translations-translating-message = Аударуда…
+about-translations-translating-message = Аударылуда…
 # The title attribute for the swap languages button, which swaps the selected
 # source and target languages, reversing the direction of translation.
 about-translations-swap-languages =
     .title = Тілдерді ауыстыру
 # The title attribute for the button that clears the source text area.
 about-translations-clear-button =
-    .title = Бастапқы мәтінді тазалау
+    .title = Бастапқы мәтінді тазарту

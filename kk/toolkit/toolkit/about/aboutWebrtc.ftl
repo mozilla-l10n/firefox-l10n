@@ -7,31 +7,31 @@
 ### for WebRTC calls. See https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API.
 
 # The text "WebRTC" is a proper noun and should not be translated.
-about-webrtc-document-title = WebRTC ішкі құрылысы
+about-webrtc-document-title = WebRTC ішкі ақпараты
 # "about:webrtc" is a internal browser URL and should not be
 # translated. This string is used as a title for a file save dialog box.
-about-webrtc-save-page-dialog-title = about:webrtc қалайша сақтау
+about-webrtc-save-page-dialog-title = about:webrtc бетін басқаша сақтау
 
 ## These labels are for a disclosure which contains the information for closed PeerConnection sections
 
-about-webrtc-closed-peerconnection-disclosure-show-msg = Жабылған PeerConnections көрсету
-about-webrtc-closed-peerconnection-disclosure-hide-msg = Жабылған PeerConnections жасыру
+about-webrtc-closed-peerconnection-disclosure-show-msg = Жабылған PeerConnection қосылымдарын көрсету
+about-webrtc-closed-peerconnection-disclosure-hide-msg = Жабылған PeerConnection қосылымдарын жасыру
 
 ## AEC is an abbreviation for Acoustic Echo Cancellation.
 
-about-webrtc-aec-logging-msg-label = AEC логтауы
-about-webrtc-aec-logging-off-state-label = AEC логтауын іске қосу
-about-webrtc-aec-logging-on-state-label = AEC логтауын тоқтату
-about-webrtc-aec-logging-toggled-on-state-msg = AEC логтауы белсенді (абонентпен бірнеше минут бойы сөйлесіп, жазуды тоқтатыңыз)
-about-webrtc-aec-logging-unavailable-sandbox = MOZ_DISABLE_CONTENT_SANDBOX=1 қоршам айнымалысы AEC журналдарын экспорттау үшін керек. Бұл айнымалыны тек мүмкін болатын тәуекелдерді түсінсеңіз ғана орнатыңыз.
+about-webrtc-aec-logging-msg-label = AEC журналдауы
+about-webrtc-aec-logging-off-state-label = AEC журналдауын бастау
+about-webrtc-aec-logging-on-state-label = AEC журналдауын тоқтату
+about-webrtc-aec-logging-toggled-on-state-msg = AEC журналдауы қосулы (сөйлесіп отырған адаммен бірнеше минут сөйлесіп, жазуды тоқтатыңыз)
+about-webrtc-aec-logging-unavailable-sandbox = AEC журналдарын экспорттау үшін MOZ_DISABLE_CONTENT_SANDBOX=1 орта айнымалысы қажет. Бұл айнымалыны ықтимал қауіптерді түсінсеңіз ғана орнатыңыз.
 # Variables:
 #  $path (String) - The path to which the aec log file is saved.
-about-webrtc-aec-logging-toggled-off-state-msg = Жиналған лог файлдарының орналасқан жері: { $path }
+about-webrtc-aec-logging-toggled-off-state-msg = Жазылған журнал файлдарының орны: { $path }
 
 ##
 
 # The autorefresh checkbox causes a stats section to autorefresh its content when checked
-about-webrtc-auto-refresh-label = Автожаңарту
+about-webrtc-auto-refresh-label = Автоматты жаңарту
 # A button which forces a refresh of displayed statistics
 about-webrtc-force-refresh-button = Жаңарту
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
@@ -48,13 +48,13 @@ about-webrtc-data-channels-closed-label = Жабылған деректер ар
 
 about-webrtc-sdp-heading = SDP
 about-webrtc-local-sdp-heading = Жергілікті SDP
-about-webrtc-local-sdp-heading-offer = Жергілікті SDP (Ұсыну)
+about-webrtc-local-sdp-heading-offer = Жергілікті SDP (ұсыныс)
 about-webrtc-local-sdp-heading-answer = Жергілікті SDP (Жауап)
 about-webrtc-remote-sdp-heading = Қашықтағы SDP
-about-webrtc-remote-sdp-heading-offer = Қашықтағы SDP (Ұсыну)
+about-webrtc-remote-sdp-heading-offer = Қашықтағы SDP (ұсыныс)
 about-webrtc-remote-sdp-heading-answer = Қашықтағы SDP (Жауап)
 about-webrtc-sdp-history-heading = SDP тарихы
-about-webrtc-sdp-parsing-errors-heading = SDP талдау қателері
+about-webrtc-sdp-parsing-errors-heading = SDP-ні талдау қателері
 
 ##
 
@@ -66,14 +66,14 @@ about-webrtc-rtp-stats-heading = RTP статистикасы
 ## "ICE" is an abbreviation for Interactive Connectivity Establishment, which
 ## is an IETF protocol, and should not normally be translated.
 
-about-webrtc-ice-state = ICE қалып-күйі
+about-webrtc-ice-state = ICE күйі
 # "Stats" is an abbreviation for Statistics.
 about-webrtc-ice-stats-heading = ICE статистикасы
-about-webrtc-ice-restart-count-label = ICE қайта қосылулары:
-about-webrtc-ice-rollback-count-label = ICE әрекеттерін болдырмаулар:
+about-webrtc-ice-restart-count-label = ICE қайта іске қосылған рет саны:
+about-webrtc-ice-rollback-count-label = ICE өзгерісі кері қайтарылған рет саны:
 about-webrtc-ice-pair-bytes-sent = Жіберілген байттар:
 about-webrtc-ice-pair-bytes-received = Алынған байттар:
-about-webrtc-ice-component-id = Құрама анықтағышы
+about-webrtc-ice-component-id = Компонент идентификаторы
 
 ## These adjectives are used to label a line of statistics collected for a peer
 ## connection. The data represents either the local or remote end of the
@@ -86,25 +86,25 @@ about-webrtc-type-remote = Қашықтағы
 
 # This adjective is used to label a table column. Cells in this column contain
 # the localized javascript string representation of "true" or are left blank.
-about-webrtc-nominated = Ұсынған
+about-webrtc-nominated = Ұсынылған
 # This adjective is used to label a table column. Cells in this column contain
 # the localized javascript string representation of "true" or are left blank.
 # This represents an attribute of an ICE candidate.
 about-webrtc-selected = Таңдалған
-about-webrtc-save-page-label = Парақты сақтау
-about-webrtc-enable-logging-label = WebRTC журналының алдын ала баптауын іске қосу
+about-webrtc-save-page-label = Бетті сақтау
+about-webrtc-enable-logging-label = WebRTC журналдауының алдын ала орнатылған баптауларын қосу
 about-webrtc-peerconnections-section-heading = RTCPeerConnection статистикасы
 about-webrtc-peerconnections-section-show-msg = RTCPeerConnection статистикасын көрсету
 about-webrtc-peerconnections-section-hide-msg = RTCPeerConnection статистикасын жасыру
 about-webrtc-stats-clear = Тарихты тазарту
-about-webrtc-log-heading = Байланыстар логы
-about-webrtc-log-clear = Логты тазарту
-about-webrtc-log-section-show-msg = Логты көрсету
-    .title = Бұл санатты жазық қылу үшін шертіңіз
-about-webrtc-log-section-hide-msg = Логты жасыру
-    .title = Бұл санатты жинау үшін шертіңіз
-about-webrtc-copy-report-button = Есептемені көшіру
-about-webrtc-copy-report-history-button = Есептемелер тарихын көшіру
+about-webrtc-log-heading = Қосылымдар журналы
+about-webrtc-log-clear = Журналды тазарту
+about-webrtc-log-section-show-msg = Журналды көрсету
+    .title = Бұл бөлімді жаю үшін шертіңіз
+about-webrtc-log-section-hide-msg = Журналды жасыру
+    .title = Бұл бөлімді жию үшін шертіңіз
+about-webrtc-copy-report-button = Есепті көшіру
+about-webrtc-copy-report-history-button = Есептер тарихын көшіру
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -132,35 +132,35 @@ about-webrtc-raw-candidates-heading = Барлық өңделмеген канд
 about-webrtc-raw-local-candidate = Өңделмеген жергілікті кандидат
 about-webrtc-raw-remote-candidate = Өңделмеген қашықтағы кандидат
 about-webrtc-raw-cand-section-show-msg = Өңделмеген кандидаттарды көрсету
-    .title = Бұл санатты жазық қылу үшін шертіңіз
+    .title = Бұл бөлімді жаю үшін шертіңіз
 about-webrtc-raw-cand-section-hide-msg = Өңделмеген кандидаттарды жасыру
-    .title = Бұл санатты жинау үшін шертіңіз
-about-webrtc-priority = Приоритет
-about-webrtc-fold-default-show-msg = Ақпаратын көрсету
-    .title = Бұл санатты жазық қылу үшін шертіңіз
-about-webrtc-fold-default-hide-msg = Ақпаратын жасыру
-    .title = Бұл санатты жинау үшін шертіңіз
-about-webrtc-dropped-frames-label = Тасталған фреймдер:
+    .title = Бұл бөлімді жию үшін шертіңіз
+about-webrtc-priority = Басымдық
+about-webrtc-fold-default-show-msg = Толық ақпаратты көрсету
+    .title = Бұл бөлімді жаю үшін шертіңіз
+about-webrtc-fold-default-hide-msg = Толық ақпаратты жасыру
+    .title = Бұл бөлімді жию үшін шертіңіз
+about-webrtc-dropped-frames-label = Тасталған кадрлар:
 about-webrtc-discarded-packets-label = Тасталған дестелер:
 about-webrtc-decoder-label = Декодер
-about-webrtc-encoder-label = Кодер
+about-webrtc-encoder-label = Кодтағыш
 about-webrtc-show-tab-label = Бетті көрсету
 about-webrtc-current-framerate-label = Кадр жиілігі
 about-webrtc-width-px = Ені (px)
 about-webrtc-height-px = Биіктігі (px)
-about-webrtc-consecutive-frames = Сыбайлас кадрлар
+about-webrtc-consecutive-frames = Қатар келген кадрлар
 about-webrtc-time-elapsed = Өткен уақыт (сек)
 about-webrtc-estimated-framerate = Болжамды кадрлар жиілігі
 about-webrtc-rotation-degrees = Бұру (градус)
-about-webrtc-first-frame-timestamp = Бірінші кадр қабылдаудың уақыт белгісі
-about-webrtc-last-frame-timestamp = Соңғы кадр қабылдаудың уақыт белгісі
+about-webrtc-first-frame-timestamp = Бірінші кадрдың қабылданған уақыт белгісі
+about-webrtc-last-frame-timestamp = Соңғы кадрдың қабылданған уақыт белгісі
 
 ## SSRCs are identifiers that represent endpoints in an RTP stream
 
 # This is an SSRC on the local side of the connection that is receiving RTP
-about-webrtc-local-receive-ssrc = Жергілікті қабылдау SSRC
+about-webrtc-local-receive-ssrc = Жергілікті қабылдаушының SSRC мәні
 # This is an SSRC on the remote side of the connection that is sending RTP
-about-webrtc-remote-send-ssrc = Қашықтан жіберу SSRC
+about-webrtc-remote-send-ssrc = Қашықтағы жіберушінің SSRC мәні
 
 ## These are displayed on the button that shows or hides the
 ## PeerConnection configuration disclosure
@@ -172,31 +172,31 @@ about-webrtc-pc-configuration-hide-msg = Баптауларды жасыру
 
 # An option whose value will not be displayed but instead noted as having been
 # provided
-about-webrtc-configuration-element-provided = Ұсынылған
+about-webrtc-configuration-element-provided = Берілген
 # An option whose value will not be displayed but instead noted as having not
 # been provided
-about-webrtc-configuration-element-not-provided = Ұсынылмаған
+about-webrtc-configuration-element-not-provided = Берілмеген
 # The options set by the user in about:config that could impact a WebRTC call
-about-webrtc-user-modified-configuration-heading = Пайдаланушы өзгерткен WebRTC конфигурациясы
+about-webrtc-user-modified-configuration-heading = Пайдаланушы өзгерткен WebRTC баптаулары
 
 ## These are displayed on the button that shows or hides the
 ## user modified configuration disclosure
 
-about-webrtc-user-modified-configuration-show-msg = Пайдаланушы өзгерткен конфигурацияны көрсету
-about-webrtc-user-modified-configuration-hide-msg = Пайдаланушы өзгерткен конфигурацияны жасыру
+about-webrtc-user-modified-configuration-show-msg = Пайдаланушы өзгерткен баптауларды көрсету
+about-webrtc-user-modified-configuration-hide-msg = Пайдаланушы өзгерткен баптауларды жасыру
 
 ##
 
 # Section header for estimated bandwidths of WebRTC media flows
-about-webrtc-bandwidth-stats-heading = Болжалды өткізу қабілеттілігі
+about-webrtc-bandwidth-stats-heading = Шамамен алынған өткізу қабілеті
 # The ID of the MediaStreamTrack
 about-webrtc-track-identifier = Трек идентификаторы
 # The estimated bandwidth available for sending WebRTC media in bytes per second
-about-webrtc-send-bandwidth-bytes-sec = Жіберудің өткізу қабілеттілігі (байт/сек)
+about-webrtc-send-bandwidth-bytes-sec = Жіберудің өткізу қабілеті (байт/сек)
 # The estimated bandwidth available for receiving WebRTC media in bytes per second
-about-webrtc-receive-bandwidth-bytes-sec = Қабылдаудың өткізу қабілеттілігі (байт/сек)
+about-webrtc-receive-bandwidth-bytes-sec = Қабылдаудың өткізу қабілеті (байт/сек)
 # Maximum number of bytes per second that will be padding zeros at the ends of packets
-about-webrtc-max-padding-bytes-sec = Максималды толтырғыш (байт/сек)
+about-webrtc-max-padding-bytes-sec = Толтырудың ең жоғары жылдамдығы (байт/сек)
 # The amount of time inserted between packets to keep them spaced out
 about-webrtc-pacer-delay-ms = Пакеттер арасындағы кідіріс (мс)
 # The amount of time it takes for a packet to travel from the local machine to the remote machine,
@@ -206,12 +206,12 @@ about-webrtc-round-trip-time-ms = RTT (мс)
 # see https://developer.mozilla.org/en-US/docs/Web/API/MediaStreamTrack.
 # Variables:
 #   $track-identifier (String) - The unique identifier for the MediaStreamTrack.
-about-webrtc-frame-stats-heading = Видео фрейм статистикасы - MediaStreamTrack ID: { $track-identifier }
+about-webrtc-frame-stats-heading = Видео кадрларының статистикасы — MediaStreamTrack ID: { $track-identifier }
 # This path is used for saving the about:webrtc page so it can be attached to
 # bug reports.
 # Variables:
 #  $path (String) - The path to which the file is saved.
-about-webrtc-save-page-complete-msg = Бет сақталған жері: { $path }
+about-webrtc-save-page-complete-msg = Бет сақталған жол: { $path }
 # This is the total number of frames encoded or decoded over an RTP stream.
 # Variables:
 #  $frames (Number) - The number of frames encoded or decoded.
@@ -257,7 +257,7 @@ about-webrtc-jitter-label = Джиттер { $jitter }
 # ICE candidates arriving after the remote answer arrives are considered trickled
 # (an attribute of an ICE candidate). These are highlighted in the ICE stats
 # table with light blue background.
-about-webrtc-trickle-caption-msg = Еніп кеткен кандидаттар (жауаптан кейін келген) көк түсімен ерекшеленген
+about-webrtc-trickle-caption-msg = Жауаптан кейін келген ICE кандидаттары көк түспен ерекшеленген
 
 ## "SDP" is an abbreviation for Session Description Protocol, an IETF standard.
 ## See http://wikipedia.org/wiki/Session_Description_Protocol
@@ -265,11 +265,11 @@ about-webrtc-trickle-caption-msg = Еніп кеткен кандидаттар 
 # This is used as a header for local SDP.
 # Variables:
 #  $timestamp (Number) - The Unix Epoch time at which the SDP was set.
-about-webrtc-sdp-set-at-timestamp-local = Жергілікті SDP шамасын { NUMBER($timestamp, useGrouping: "false") } уақыт белгісінде онату
+about-webrtc-sdp-set-at-timestamp-local = Жергілікті SDP орнатылған уақыт: { NUMBER($timestamp, useGrouping: "false") }
 # This is used as a header for remote SDP.
 # Variables:
 #  $timestamp (Number) - The Unix Epoch time at which the SDP was set.
-about-webrtc-sdp-set-at-timestamp-remote = Қашықтағы SDP шамасын { NUMBER($timestamp, useGrouping: "false") } уақыт белгісінде онату
+about-webrtc-sdp-set-at-timestamp-remote = Қашықтағы SDP орнатылған уақыт: { NUMBER($timestamp, useGrouping: "false") }
 # This is used as a header for an SDP section contained in two columns allowing for side-by-side comparisons.
 # Variables:
 #  $timestamp (Number) - The Unix Epoch time at which the SDP was set.
