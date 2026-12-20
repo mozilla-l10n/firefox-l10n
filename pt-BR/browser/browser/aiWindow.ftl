@@ -775,6 +775,9 @@ smartwindow-tasks-chat-setup = Vamos criar uma tarefa para monitorar esta págin
 smartwindow-tasks-chat-page-not-watchable =
     Não consigo monitorar esta página. O monitoramento funciona em páginas comuns da web, não nas telas do próprio { -brand-short-name }.<br/>
     Abra a página que você quer monitorar e digite { $command } nela.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Monitoramento de página
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
