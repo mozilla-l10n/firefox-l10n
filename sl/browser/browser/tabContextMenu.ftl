@@ -34,20 +34,42 @@ duplicate-tabs2 =
 close-tabs-to-the-start =
     .label = Zapri zavihke na levi
     .accesskey = l
+# The following string is displayed on a menuitem ("Close Multiple") that closes the tabs from the start of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
+# In left-to-right languages this should use "Left" and in right-to-left languages this should use "Right".
+close-tabs-to-the-start-alt =
+    .label = Zavihke na levi
+    .accesskey = l
 close-tabs-to-the-start-vertical =
     .label = Zapri zavihke nad izbranim
+    .accesskey = n
+# The following string is displayed on a menuitem ("Close Multiple") in vertical layout that closes the tabs from the currently targeted tab to the top of the tabstrip.
+close-tabs-to-the-start-vertical-alt =
+    .label = Zavihke nad tem
     .accesskey = n
 # The following string is displayed on a menuitem that will close the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
 # In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
 close-tabs-to-the-end =
     .label = Zapri zavihke na desni
     .accesskey = i
+# The following string is displayed on a menuitem ("Close Multiple") that closes the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
+# In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
+close-tabs-to-the-end-alt =
+    .label = Zavihke na desni
+    .accesskey = d
 close-tabs-to-the-end-vertical =
     .label = Zapri zavihke pod izbranim
+    .accesskey = p
+# The following string is displayed on a menuitem ("Close Multiple") in vertical layout that closes the tabs from the currently targeted tab to the bottom of the tabstrip.
+close-tabs-to-the-end-vertical-alt =
+    .label = Zavihke pod tem
     .accesskey = p
 close-other-tabs =
     .label = Zapri ostale zavihke
     .accesskey = t
+# The following string is displayed on a menuitem ("Close Multiple"), this closes all tabs in the tabstrip except for the selected tab.
+close-other-tabs-alt =
+    .label = Vse ostale
+    .accesskey = o
 reload-tabs =
     .label = Ponovno naloži zavihke
     .accesskey = n
@@ -91,9 +113,16 @@ tab-context-open-in-container =
 move-to-start =
     .label = Premakni na začetek
     .accesskey = č
+# Context menu sub-item that appears as an option for "Move to" for moving tab to start of the tab strip.
+move-to-start-alt =
+    .label = Začetek
+    .accesskey = Z
 move-to-end =
     .label = Premakni na konec
     .accesskey = k
+move-to-end-alt =
+    .label = Konec
+    .accesskey = K
 move-to-new-window =
     .label = Premakni v novo okno
     .accesskey = o
