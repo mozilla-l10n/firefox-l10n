@@ -272,7 +272,11 @@ about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
     .title = { about-processes-tab-estimate-tooltip }
 # As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
 about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
-    .aria-label = Estimado e{ about-processes-total-memory-size-no-change }
+    .aria-label = Estimado { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = Estimado { about-processes-tab-memory-gb }
     .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units

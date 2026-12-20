@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produtividade
 experimental-features-group-newtab-widgets =
     .label = Widgets no { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Privacidade
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Escolha uma cor ou fundo de tela personalizado para a página de nova aba
@@ -99,3 +101,7 @@ experimental-features-tab-context-menu-description = Ter um menu de contexto mai
 experimental-features-resource-monitor =
     .label = Monitor de recursos
 experimental-features-resource-monitor-description = Veja uma estimativa do uso de memória e CPU das abas abertas, diretamente na barra lateral, e descarregue as que não estiver usando para liberar recursos. <a data-l10n-name="connect">Compartilhe sua opinião</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Definir ‘Copiar link limpo’ como opção de cópia padrão
+experimental-features-copy-clean-link-description = Remover automaticamente elementos desnecessários e rastreadores de links ao copiar, tornando o recurso de copiar link limpo a opção padrão de cópia.

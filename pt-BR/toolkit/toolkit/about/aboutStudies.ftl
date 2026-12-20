@@ -6,6 +6,11 @@ about-studies-page-title = Estudos
 about-studies-status-enabled = O que é isso? O { -brand-short-name } pode instalar e executar estudos de vez em quando.
 about-studies-status-disabled = Esta é uma lista de estudos em que você participou. Nenhum novo estudo acontecerá.
 about-studies-learn-more = Saiba mais
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Alterar configurações
+       *[other] Alterar preferências
+    }
 about-studies-list-no-studies = Você não participou de nenhum estudo.
 # Title above a list of active studies
 about-studies-list-active-title = Estudos ativos
