@@ -66,6 +66,9 @@ site-permissions-name-popup-only = Адкрываць выплыўныя вок�
 site-permissions-name-popup-and-framebusting = Выплыўныя вокны і староннія перанакіраванні
 site-permissions-name-framebusting-only = Староннія перанакіраванні
 site-permissions-name-geo = Даведвацца пра ваша месцазнаходжанне
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Чытаць буфер абмену
 site-permissions-name-localhost = Доступ да гэтай прылады
 site-permissions-name-local-network = Доступ да прылад лакальнай сеткі
 site-permissions-name-xr = Доступ да прылад віртуальнай рэальнасці
