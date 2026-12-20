@@ -6,17 +6,17 @@
 webconsole-commands-usage-block =
     :block URL_STRING
     
-    Желілік сұранымдарды бұғаттауды бастау
+    Желілік сұрауларды бұғаттауды бастау
     
-      Ол тек бір URLSTRING аргументін қабылдайды, ол URL адресінің ішінде бұл тырнақшасыз жол болатын барлық сұранымдарды бұғаттау үшін қолданылатын болады.
-      Бұны бұғаттауды тоқтату үшін :unblock немесе Желілік бақылаушының сұранымдарды бұғаттау бүйір панелін қолданыңыз.
+      Команда бір ғана URL_STRING аргументін қабылдайды. Тырнақшасыз берілген осы мәтін URL адресінде кездесетін барлық сұрау бұғатталады.
+      Бұғаттауды тоқтату үшін :unblock командасын немесе Желі бақылаушысындағы сұрауларды бұғаттау бүйір панелін қолданыңыз.
 # Usage string for :unblock command
 webconsole-commands-usage-unblock =
     :unblock URL_STRING
     
-    Желілік сұранымдарды бұғаттауды тоқтату
+    Желілік сұрауларды бұғаттауды тоқтату
     
-      Ол тек бір аргументті қабылдайды, ол алдында :block үшін берілген жолдың дәл өзі болуы тиіс.
+      Команда бір ғана аргумент қабылдайды. Ол :block командасына бұрын берілген мәтінмен дәл сәйкес келуі керек.
 
 ## Messages displayed as the result of Web Console commands.
 
@@ -27,28 +27,28 @@ webconsole-commands-copy-value-to-clipboard = Мәтін жолы алмасу �
 # function name and should not be translated.
 # Variables:
 #   $error (String) - The original error message.
-webconsole-commands-copy-error = `copy` командасы сәтсіз аяқталды, объектті мәтін жолына айналдыру мүмкін емес: { $error }
+webconsole-commands-copy-error = `copy` командасы сәтсіз аяқталды. Объектіні мәтін жолына айналдыру мүмкін емес: { $error }
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.
-webconsole-commands-blocked-url = Құрамында "{ $url }" бар URL адрестеріне сұранымдар енді бұғатталатын болады
+webconsole-commands-blocked-url = URL адресінде «{ $url }» мәтіні кездесетін сұраулар енді бұғатталады
 # Displayed when the :unblock command is successful.
 # Variables:
 #   $url (String) - The URL filter.
-webconsole-commands-unblocked-url = "{ $url }" бұғаттайтын сүзгі өшірілді
+webconsole-commands-unblocked-url = «{ $url }» бұғаттау сүзгісі алып тасталды
 # Displayed when no filter is passed to the :block or :unblock commands.
 webconsole-commands-block-arg-missing = Сүзгі көрсетілмеген
 
 ## Messages displayed when the :trace command starts or stops the JavaScript
 ## Tracer.
 
-webconsole-commands-start-tracing-to-web-console = Веб консоліне бақылау басталды
-webconsole-commands-start-tracing-to-debugger-sidebar = Жөндеушінің бүйір панеліне трассерлеу басталды
-webconsole-commands-start-tracing-to-stdout = Стандартты шығысқа бақылау басталды
-webconsole-commands-start-tracing-to-profiler = Профильдеушіге бақылау басталды. Бақылаулар профильдеушіде тоқталған кезде көрсетіледі.
-webconsole-commands-stop-tracing = Бақылау тоқтатылды
+webconsole-commands-start-tracing-to-web-console = Орындалу ізін Веб консоліне жазу басталды
+webconsole-commands-start-tracing-to-debugger-sidebar = Орындалу ізін Жөндеушінің бүйір панеліне жазу басталды
+webconsole-commands-start-tracing-to-stdout = Орындалу ізін stdout стандартты шығысына жазу басталды
+webconsole-commands-start-tracing-to-profiler = Орындалу ізін Профильдеушіге жазу басталды. Жазу тоқтаған кезде іздер Профильдеушіде көрсетіледі.
+webconsole-commands-stop-tracing = Орындалу ізін жазу тоқтады
 # Displayed when the tracer stops for a reason other than the user request,
 # for example reaching the max-depth option, or an infinite loop.
 # Variables:
 #   $reason (String) - The reason why tracing stopped.
-webconsole-commands-stop-tracing-with-reason = Бақылау тоқтатылды (себебі: { $reason })
+webconsole-commands-stop-tracing-with-reason = Орындалу ізін жазу тоқтады (себебі: { $reason })

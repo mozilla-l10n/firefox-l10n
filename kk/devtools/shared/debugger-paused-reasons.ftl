@@ -15,56 +15,56 @@
 
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused due to a `debugger` statement in the code
-whypaused-debugger-statement = Жөндеуші жариялануына аялдатылған
+whypaused-debugger-statement = debugger нұсқауында аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on a breakpoint
-whypaused-breakpoint = Үзілу нүктесіне аялдатылған
+whypaused-breakpoint = Тоқтату нүктесінде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on an event breakpoint.
-whypaused-event-breakpoint = Оқиғаның үзу нүктесінде аялдатылған
+whypaused-event-breakpoint = Оқиғаның тоқтату нүктесінде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on an exception
-whypaused-exception = Ережеден тыс оқиғаға аялдатылған
+whypaused-exception = Ерекше жағдай туындағанда аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on a DOM mutation breakpoint
-whypaused-mutation-breakpoint = DOM өзгеруінде аялдатылған
+whypaused-mutation-breakpoint = DOM өзгергенде аялдатылды
 # The text that is displayed to describe an added node which triggers a subtree
 # modification
-whypaused-mutation-breakpoint-added = Қосылған:
+whypaused-mutation-breakpoint-added = Қосылды:
 # The text that is displayed to describe a removed node which triggers a subtree
 # modification
-whypaused-mutation-breakpoint-removed = Өшірілген:
+whypaused-mutation-breakpoint-removed = Алып тасталды:
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused at a JS execution
-whypaused-interrupted = Орындалғанда аялдатылған
+whypaused-interrupted = Орындау кезінде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused while stepping in or out of the stack
-whypaused-resume-limit = Қадамдап өту кезінде аялдатылған
+whypaused-resume-limit = Қадамдап орындау кезінде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on a dom event
-whypaused-pause-on-dom-events = Оқиғалар тыңдаушысына аялдатылған
+whypaused-pause-on-dom-events = Оқиға тыңдаушысында аялдатылды
 # The text that is displayed in an info block when evaluating a conditional
 # breakpoint throws an error
-whypaused-breakpoint-condition-thrown = Шартты үзу нүктесінің қатесі
+whypaused-breakpoint-condition-thrown = Шартты тоқтату нүктесін тексеру кезінде қате шықты
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on an xml http request
-whypaused-xhr = XMLHttpRequest кезде аялдатылған
+whypaused-xhr = XMLHttpRequest кезінде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on a promise rejection
-whypaused-promise-rejection = promise rejection салдарынан аялдатылды
+whypaused-promise-rejection = Promise қабылданбаған кезде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused at a watchpoint on an object property
-whypaused-get-watchpoint = Қасиетті оқу кезінде аялдатылған
+whypaused-get-watchpoint = Қасиетті оқу кезінде аялдатылды
 # The text that is displayed in an info block explaining how the debugger is
 # currently paused at a watchpoint on an object property
-whypaused-set-watchpoint = Қасиетті жазу кезінде аялдатылған
+whypaused-set-watchpoint = Қасиетке мән жазу кезінде аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on an assert
-whypaused-assert = Жариялауда аялдатылған
+whypaused-assert = Тексеру шарты орындалмағанда аялдатылды
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on a debugger statement
-whypaused-debug-command = Жөндеуші функциясына аялдатылған
+whypaused-debug-command = Жөнделіп жатқан функцияда аялдатылды
 # The text that is displayed in a info block saying that the debugger is currently paused
 # without other precision. This is also used in the overlay we show in the page when
 # the page is paused.
-whypaused-other = Жөндеуші аялдатылған
+whypaused-other = Жөндеуші аялдатылды

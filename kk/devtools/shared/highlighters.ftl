@@ -37,11 +37,11 @@ flextype-dual = Flex контейнері/элементі
 # Variables
 # $action (string) - Will either be remote-node-picker-notice-action-desktop or
 #                    remote-node-picker-notice-action-touch
-remote-node-picker-notice = DevTools тораптарды таңдау құралы іске қосылған. { $action }
+remote-node-picker-notice = Әзірлеуші құралдарының түйін таңдау құралы қосылды. { $action }
 # Text displayed in `remote-node-picker-notice`, when the remote page is on desktop
-remote-node-picker-notice-action-desktop = Элементті Бақылаушыда таңдау үшін оған шертіңіз
+remote-node-picker-notice-action-desktop = Элементті Инспекторда таңдау үшін оны шертіңіз
 # Text displayed in `remote-node-picker-notice`, when the remote page is on Android
-remote-node-picker-notice-action-touch = Элементті Бақылаушыда таңдау үшін оны басыңыз
+remote-node-picker-notice-action-touch = Элементті Инспекторда таңдау үшін оны түртіңіз
 # The text displayed in the button that is in the notice in the content page when the user
 # clicks on the "Pick an element from the page" in about:devtools-toolbox inspector panel,
 # when debugging a remote page.
@@ -49,13 +49,13 @@ remote-node-picker-notice-hide-button = Жасыру
 # The text displayed in a toolbox notification message which is only displayed
 # if prefers-reduced-motion is enabled (via OS-level settings or by using the
 # ui.prefersReducedMotion=1 preference).
-simple-highlighters-message = prefers-reduced-motion опциясы іске қосулы кезінде, түстердің жыпылықтауын болдырмау үшін құралдар панелінде қарапайымдау маркерлерін іске қосуға болады.
+simple-highlighters-message = prefers-reduced-motion қосулы болса, түстердің жыпылықтауын болдырмау үшін баптаулар панелінен қарапайым ерекшелеуді қосуға болады.
 # Text displayed in a button inside the "simple-highlighters-message" toolbox
 # notification. "Settings" here refers to the DevTools settings panel.
-simple-highlighters-settings-button = Баптаулары ашу
+simple-highlighters-settings-button = Баптауларды ашу
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
-eyedropper-color-copied = көшірілген
+eyedropper-color-copied = көшірілді
 
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
@@ -70,30 +70,30 @@ accessibility-infobar-contrast-error = Есептеу мүмкін емес
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
-accessibility-infobar-text-label-issue-area = "href" атрибуты бар "area" элементтерін белгілеу үшін, "alt" атрибутын қолданыңыз.
-accessibility-infobar-text-label-issue-dialog = Dialog элементтерінде балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-document-title = Құжаттарда title атрибуты болуы тиіс.
-accessibility-infobar-text-label-issue-embed = Ендірілген мазмұнының балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-figure = Міндетті емес caption атрибуты бар Figure элементтерінде балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-fieldset = "fieldset" элементтерінде балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-fieldset-legend = "fieldset" элементін белгілеу үшін, "legend" элементін қолданыңыз.
-accessibility-infobar-text-label-issue-form = Форма элементтерінде балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-form-visible = Форма элементтерінде көрінетін мәтіндік белгісі бар болуы тиіс.
-accessibility-infobar-text-label-issue-frame = "frame" элементтерінде балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-glyph = "mglyph" элементтерін белгілеу үшін, "alt" атрибутын қолданыңыз.
-accessibility-infobar-text-label-issue-heading = Тақырыптамалардың балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-heading-content = Тақырыптамаларда көрінетін мәтіндік белгісі бар болуы тиіс.
-accessibility-infobar-text-label-issue-iframe = "iframe" мазмұнын сипаттау үшін, "title" атрибутын қолданыңыз.
-accessibility-infobar-text-label-issue-image = Суреттері бар мазмұнының балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-interactive = Интерактивті элементтерінің балама мәтіні болуы тиіс.
-accessibility-infobar-text-label-issue-optgroup-label = "optgroup" элементін белгілеу үшін, "label" элементін қолданыңыз.
-accessibility-infobar-text-label-issue-toolbar = Бірден көп құралдар панелі бар болса, олардың балама мәтіні болуы тиіс.
+accessibility-infobar-text-label-issue-area = «href» атрибуты бар «area» элементіне атау беру үшін «alt» атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-dialog = Сұхбат терезелерінің атауы болуы керек.
+accessibility-infobar-text-label-issue-document-title = Құжатта «title» элементі болуы керек.
+accessibility-infobar-text-label-issue-embed = Ендірілген мазмұнның атауы болуы керек.
+accessibility-infobar-text-label-issue-figure = Түсіндірме жазуы міндетті емес иллюстрациялардың атауы болғаны жөн.
+accessibility-infobar-text-label-issue-fieldset = «fieldset» элементінің атауы болуы керек.
+accessibility-infobar-text-label-issue-fieldset-legend = «fieldset» элементіне атау беру үшін «legend» элементін қолданыңыз.
+accessibility-infobar-text-label-issue-form = Форма элементтерінің атауы болуы керек.
+accessibility-infobar-text-label-issue-form-visible = Форма элементтерінде көрінетін мәтіндік белгі болғаны жөн.
+accessibility-infobar-text-label-issue-frame = «frame» элементінің атауы болуы керек.
+accessibility-infobar-text-label-issue-glyph = «mglyph» элементіне атау беру үшін «alt» атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-heading = Тақырыптардың атауы болуы керек.
+accessibility-infobar-text-label-issue-heading-content = Тақырыптардың көрінетін мәтіні болғаны жөн.
+accessibility-infobar-text-label-issue-iframe = «iframe» мазмұнын сипаттау үшін «title» атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-image = Суреттері бар мазмұнның атауы болуы керек.
+accessibility-infobar-text-label-issue-interactive = Интерактивті элементтердің атауы болуы керек.
+accessibility-infobar-text-label-issue-optgroup-label = «optgroup» элементіне атау беру үшін «label» атрибутын қолданыңыз.
+accessibility-infobar-text-label-issue-toolbar = Құралдар панелі бірнешеу болса, әр панельдің атауы болуы керек.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 
-accessibility-infobar-keyboard-issue-semantics = Фокус ала алатын элементтердің интерактивті семантикасы бар болуы тиіс.
-accessibility-infobar-keyboard-issue-tabindex = Нөлден жоғары "tabindex" атрибутын қолданбаңыз.
-accessibility-infobar-keyboard-issue-action = Интерактивті элементтерді пернетақтаның көмегімен іске қосу мүмкіндігі болуы тиіс.
-accessibility-infobar-keyboard-issue-focusable = Интерактивті элементтер фокус ала алатындай болуы тиіс.
-accessibility-infobar-keyboard-issue-focus-visible = Фокус ала алатын элементтің фокусталған стильдері жоқ болуы мүмкін.
-accessibility-infobar-keyboard-issue-mouse-only = Шертілетін элементтер фокус ала алатындай болуы тиіс және интерактивті семантикасы бар болуы тиіс.
+accessibility-infobar-keyboard-issue-semantics = Фокус қабылдайтын элементтердің интерактивті семантикасы болғаны жөн.
+accessibility-infobar-keyboard-issue-tabindex = «tabindex» атрибутына нөлден үлкен мән бермеңіз.
+accessibility-infobar-keyboard-issue-action = Интерактивті элементтерді пернетақтамен іске қосуға болатындай етіңіз.
+accessibility-infobar-keyboard-issue-focusable = Интерактивті элементтер фокус қабылдай алуы керек.
+accessibility-infobar-keyboard-issue-focus-visible = Фокус қабылдайтын элементке фокусты көрсететін стиль берілмеген болуы мүмкін.
+accessibility-infobar-keyboard-issue-mouse-only = Шертуге болатын элементтер фокус қабылдай алуы керек. Олардың интерактивті семантикасы болғаны жөн.

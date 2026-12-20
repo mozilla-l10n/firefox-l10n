@@ -17,13 +17,13 @@
 
 # Used when the pref is set to "everything": the Browser Console logs
 # messages from all processes, not just the parent process.
-browserconsole-multiprocess-title = Көппроцесстік браузер консолі
+browserconsole-multiprocess-title = Көп процесті браузер консолі
 # Used when the pref is set to "parent-process".
-browserconsole-parent-process-title = Аталық процесінің Браузер консолі
+browserconsole-parent-process-title = Аталық процестің браузер консолі
 
 ##
 
-webconsole-console-api-disabled = Веб консольдің логтау API-і (console.log, console.info, console.warn, console.error) бұл парақта скриптпен өшірілген.
+webconsole-console-api-disabled = Осы беттегі скрипт Веб консолінің журналға жазу API интерфейсін (console.log, console.info, console.warn, console.error) өшірген.
 # Indicator displayed before the URL of a request made with XMLHttpRequest.
 webconsole-xhr-indicator = XHR
 # Link displayed after some messages (e.g. security related messages), pointing
@@ -55,17 +55,17 @@ webconsole-time-end = { $name }: { $duration }мс - таймер аяқталд
 webconsole-console-cleared = Консоль тазартылды.
 # Displayed when console.clear() is ignored because the “Persist Logs” setting
 # is enabled. “Persist Logs” should match webconsole-settings-persistent-logs.label.
-webconsole-console-clear-prevented = console.clear() әрекеті "Үздіксіз журналдар" баптауы салдарынан орындалмады
+webconsole-console-clear-prevented = «Журналдарды сақтау» баптауы қосулы болғандықтан, console.clear() орындалмады
 # Displayed for console.count() calls without a label.
 webconsole-no-counter-label = <белгі жоқ>
 # Displayed when console.countReset() is called with a counter that doesn’t exist.
-webconsole-counter-doesnt-exist = "{ $name }" санағышы жоқ болып тұр.
+webconsole-counter-doesnt-exist = «{ $name }» санағышы жоқ.
 # Displayed for console.group() calls without a label.
 webconsole-no-group-label = <топ белгісі жоқ>
-webconsole-max-timers-exceeded = Бұл парақтағы таймерлер саны максималды рұқсат етілген санынан асып кетті.
-webconsole-timer-already-exists = "{ $name }" таймері бар болып тұр.
-webconsole-timer-doesnt-exist = "{ $name }" таймері жоқ болып тұр.
-webconsole-timer-js-error = Таймер атын өңдеу сәтсіз аяқталды.
+webconsole-max-timers-exceeded = Бұл беттегі таймерлер саны рұқсат етілген шектен асты.
+webconsole-timer-already-exists = «{ $name }» таймері бұрыннан бар.
+webconsole-timer-doesnt-exist = «{ $name }» таймері жоқ.
+webconsole-timer-js-error = Таймер атауын өңдеу сәтсіз аяқталды.
 
 ##
 
@@ -91,10 +91,10 @@ webconsole-warning-group-message-count =
 
 # Text that the user needs to type to allow pasting. Avoid characters that
 # can’t be typed with a keyboard.
-webconsole-selfxss-ok-string = кірістіруді рұқсат ету
+webconsole-selfxss-ok-string = кірістіруге рұқсат беру
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Зиянкестік туралы ескерту: Өзіңіз түсінбейтін нәрсені кірістіру кезінде абай болыңыз. Ол нәтижесінде шабуылшылар сіздің тіркелу жазбасын немесе компьютеріңізді басқаруға өз қолдарын жеткізуі мүмкін. Кірістіруді рұқсат ету үшін төменде "{ $okString }" теріңіз (enter басу керек емес).
+webconsole-selfxss-message = Алаяқтық туралы ескерту: мағынасын түсінбейтін мәтінді кірістіргенде абай болыңыз. Шабуылдаушылар осы арқылы жеке басыңызды иемденуі немесе компьютеріңізді басқара алуы мүмкін. Кірістіруге рұқсат беру үшін төменге «{ $okString }» деп теріңіз (Enter пернесін басудың қажеті жоқ).
 
 ##
 
@@ -102,12 +102,12 @@ webconsole-selfxss-message = Зиянкестік туралы ескерту: �
 # isn’t pretty printed, and original variable mapping is disabled.
 # `Show original variables` should match the checkbox label in the Scopes panel
 # of the debugger.
-webconsole-evaluation-notification-no-original-variable-mapping = Жөндегіште бастапқы айнымалылар атауларын сәйкестеу мүмкіндігі сөндірілген. Бағалау нәтижелері дәл болмауы мүмкін. Әске қосу үшін жөндегіш аумақтары тақтасындағы "Бастапқы айнымалыларды көрсету" белгішесін басыңыз.
+webconsole-evaluation-notification-no-original-variable-mapping = Жөндеушіде айнымалылардың бастапқы атауларын сәйкестендіру өшірілген. Есептеу нәтижелері дәл болмауы мүмкін. Бұл мүмкіндікті қосу үшін Жөндеушінің көріну аймақтары панеліндегі «Бастапқы айнымалыларды көрсету» жалаушасын белгілеңіз.
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
-webconsole-message-toggle-details = Хабарлама ақпаратын көрсету не жасыру.
+webconsole-message-toggle-details = Хабарлама мәліметтерін көрсету немесе жасыру.
 # Tooltip of the arrow used to expand or collapse a group of messages.
-webconsole-group-toggle = Топты көрсету/жасыру
+webconsole-group-toggle = Топты көрсету немесе жасыру.
 
 ## Column headers of the table displayed by console.table().
 
@@ -121,13 +121,13 @@ webconsole-table-value = Мәндер
 webconsole-level-error = Қате
 webconsole-level-warn = Ескерту
 webconsole-level-info = Ақпарат
-webconsole-level-log = Лог
+webconsole-level-log = Журнал
 webconsole-level-debug = Жөндеу
 # Used for function calls logged by the JavaScript Tracer.
-webconsole-level-jstracer = Функция шақыруы
-webconsole-logpoint-title = Жөндеушіден журналдау нүктелері
-webconsole-blocked-request = Блокталған
-webconsole-disabled-icon-title = Бұл хабарлама енді белсенді емес, хабарлама туралы мәліметтер қолжетімді емес
+webconsole-level-jstracer = Функцияны шақыру
+webconsole-logpoint-title = Жөндеушінің журналға жазу нүктелері
+webconsole-blocked-request = Бұғатталған
+webconsole-disabled-icon-title = Хабарлама енді белсенді емес. Оның мәліметтері қолжетімсіз
 webconsole-command-title = Есептелген код
 webconsole-result-title = Есептеу нәтижесі
 
@@ -148,37 +148,37 @@ webconsole-clear-alternative-key-macos = Cmd+K
 
 # Displayed for network messages.
 webconsole-menu-copy-url =
-    .label = Сілтемені көшіру
+    .label = Сілтеме адресін көшіру
     .accesskey = ш
 webconsole-menu-open-url =
     .label = Сілтемені жаңа бетте ашу
     .accesskey = б
 webconsole-menu-open-in-network-panel =
-    .label = Желілік панельде ашу
+    .label = Желі панелінде ашу
     .accesskey = ж
 webconsole-menu-resend-network-request =
-    .label = Сұранымды қайта жіберу
-    .accesskey = н
+    .label = Сұрауды қайта жіберу
+    .accesskey = ж
 # Displayed for DOM nodes.
 webconsole-menu-open-node-in-inspector =
-    .label = Бақылаушыда көрсету
+    .label = Инспекторда көрсету
     .accesskey = с
 # Creates a global variable pointing to the logged object.
 webconsole-menu-store-as-global-var =
-    .label = Глобалды айнымалы ретінде сақтау
+    .label = Жалпы айнымалы ретінде сақтау
     .accesskey = с
 # Copies the content of the message, or the user selection if there’s one.
 webconsole-menu-copy-message =
-    .label = Хабарламаны көшіріп алу
+    .label = Хабарламаны көшіру
     .accesskey = к
 webconsole-menu-copy-object =
-    .label = Объектті көшіріп алу
+    .label = Объектіні көшіру
     .accesskey = о
 webconsole-menu-open-in-sidebar =
-    .label = Объектті бүйір панелінде зерттеу
-    .accesskey = V
+    .label = Объектіні бүйір панелінде тексеру
+    .accesskey = т
 webconsole-menu-copy-all-messages =
-    .label = Барлық хабарламаларды көшіріп алу
+    .label = Барлық хабарламаларды көшіру
     .accesskey = м
 webconsole-menu-save-all-messages-file =
     .label = Барлық хабарламаларды файлға сақтау
@@ -188,39 +188,39 @@ webconsole-menu-save-all-messages-file =
 
 # Variables:
 #   $shortcut (String) - Keyboard shortcut to clear the output.
-webconsole-clear-button-tooltip = Веб-консоль шығысын тазарту ({ $shortcut })
-webconsole-filter-input-placeholder = Сүзгі нәтижесі
+webconsole-clear-button-tooltip = Веб консолінің шығысын тазарту ({ $shortcut })
+webconsole-filter-input-placeholder = Шығысты сүзгілеу
 # Displayed in the filter input when some messages are hidden by the text filter.
 # Variables:
 #   $count (Number) - Number of hidden messages.
 webconsole-filtered-messages-by-text =
     { $count ->
-        [one] { $count } жасырын
-       *[other] { $count } жасырын
+        [one] { $count } хабарлама жасырылды
+       *[other] { $count } хабарлама жасырылды
     }
 # Variables:
 #   $count (Number) - Number of hidden messages.
 webconsole-filtered-messages-by-text-tooltip =
     { $count ->
-        [one] { $count } нәрсе мәтіндік сүзгімен жасырылған
-       *[other] { $count } нәрсе мәтіндік сүзгімен жасырылған
+        [one] { $count } хабарламаны мәтіндік сүзгі жасырды
+       *[other] { $count } хабарламаны мәтіндік сүзгі жасырды
     }
-webconsole-close-split-console-button-tooltip = Бөлек консольді жабу (Esc)
+webconsole-close-split-console-button-tooltip = Бөлінген консольді жабу (Esc)
 
 ## Filter buttons, used to show or hide each category of messages.
 
 webconsole-filter-button-errors = Қателер
 webconsole-filter-button-warnings = Ескертулер
-webconsole-filter-button-logs = Логтар
+webconsole-filter-button-logs = Журналдар
 webconsole-filter-button-info = Ақпарат
 webconsole-filter-button-debug = Жөндеу
 webconsole-filter-button-css = CSS
 # Tooltip of the CSS button when the filter is not enabled.
-webconsole-filter-button-css-inactive-tooltip = Қателерге тексеру мақсатында стильдер кестелері қайта талданатын болады. Javascript салдарынан өзгерілген стильдер кестелері қателерін қарау үшін бетті жаңартыңыз.
+webconsole-filter-button-css-inactive-tooltip = Қателерді тексеру үшін стильдер кестелері қайта талданады. JavaScript өзгерткен стильдер кестелеріндегі қателерді де көру үшін бетті қайта жүктеңіз.
 # Requests made with XMLHttpRequest or fetch().
 webconsole-filter-button-xhr = XHR
 # All network requests, e.g. for images or scripts.
-webconsole-filter-button-requests = Сұранымдар
+webconsole-filter-button-requests = Сұраулар
 # Only displayed in the Browser Console and the Browser Toolbox console, to
 # show or hide messages emitted by the browser itself (its privileged “chrome”
 # code), as opposed to web content.
@@ -228,7 +228,7 @@ webconsole-filter-button-chrome = Браузер
 webconsole-filter-button-chrome-tooltip = Браузердің өзі шығаратын хабарламаларды көрсету
 # Only displayed in the Browser Console and the Browser Toolbox console, to
 # show or hide messages emitted by web content (websites).
-webconsole-filter-button-content = Мазмұны
+webconsole-filter-button-content = Мазмұн
 webconsole-filter-button-content-tooltip = Веб-мазмұн шығарған хабарламаларды көрсету
 
 ## Console Settings menu.
@@ -236,23 +236,23 @@ webconsole-filter-button-content-tooltip = Веб-мазмұн шығарған 
 webconsole-settings-button-tooltip = Консоль баптаулары
 webconsole-settings-timestamps =
     .label = Уақыт белгілерін көрсету
-    .title = Егер осы баптауды іске қоссаңыз, командалар және веб консолі шығысында уақыт мәндері болады
+    .title = Бұл баптауды қоссаңыз, Веб консолінде командалар мен олардың шығысы уақыт белгісімен көрсетіледі
 webconsole-settings-warning-groups =
     .label = Ұқсас хабарламаларды топтау
-    .title = Іске қосылған кезде, ұқсас хабарламалар топтарға жиналатын болады
+    .title = Бұл баптау қосулы кезде ұқсас хабарламалар топтастырылады
 webconsole-settings-autocomplete =
-    .label = Автотолықтыруды іске қосу
-    .title = Егер сіз бұл баптауды іске қоссаңыз, енгізілетін мәтін оны терген кезде-ақ ұсынылатын болады
+    .label = Автоматты толықтыруды қосу
+    .title = Бұл баптауды қоссаңыз, теру кезінде енгізу өрісінде ұсыныстар көрсетіледі
 webconsole-settings-persistent-logs =
-    .label = Үздіксіз журналдар
-    .title = Егер сіз бұл баптауды іске қоссаңыз, сіз әр рет жаңа бетке өткен кезде шығыс нәтижелері тазартылмайтын болады
+    .label = Журналдарды сақтау
+    .title = Бұл баптау қосулы болса, жаңа бетке өткенде консоль шығысы сақталады
 webconsole-settings-instant-evaluation =
-    .label = Жедел бағалау
-    .title = Егер сіз бұл баптауды іске қоссаңыз, енгізілетін мәтін оны терген кезде-ақ бағаланатын болады
+    .label = Бірден есептеу
+    .title = Бұл баптауды қоссаңыз, өрнек теру кезінде бірден есептеледі
 # Only displayed in the Browser Console and the Browser Toolbox console.
 browserconsole-settings-network-monitoring =
-    .label = Желіні бақылауды іске қосу
-    .title = Желі сұрауларын тыңдауды бастау үшін осыны іске қосыңыз
+    .label = Желіні бақылауды қосу
+    .title = Желілік сұрауларды тыңдауды бастау үшін осы баптауды қосыңыз
 
 ##
 
@@ -261,24 +261,24 @@ browserconsole-settings-network-monitoring =
 #   $url (String) - The new URL.
 webconsole-navigated = { $url } адресіне өтті
 # Displayed when the inspected page is reloaded from DevTools.
-webconsole-reloaded = Қайта жүктелген
+webconsole-reloaded = Қайта жүктелді
 webconsole-close-sidebar-button-tooltip = Бүйір панелін жабу
 
 ## Reverse search UI, used to search the command history.
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut for the action.
 
-webconsole-reverse-search-input-placeholder = Тарих ішінен іздеу
+webconsole-reverse-search-input-placeholder = Тарихтан іздеу
 webconsole-reverse-search-close-button-tooltip = Жабу ({ $shortcut })
 # Variables:
 #   $index (Number) - Index of the displayed result.
 #   $total (Number) - Total number of results.
 webconsole-reverse-search-results =
     { $total ->
-        [one] 1 нәтиже
+        [one] { $total } нәтиже
        *[other] { $index }/{ $total } нәтиже
     }
-webconsole-reverse-search-no-result = Нәтижелер жоқ
+webconsole-reverse-search-no-result = Нәтиже жоқ
 webconsole-reverse-search-previous-button-tooltip = Алдыңғы нәтиже ({ $shortcut })
 webconsole-reverse-search-next-button-tooltip = Келесі нәтиже ({ $shortcut })
 
@@ -288,7 +288,7 @@ webconsole-reverse-search-next-button-tooltip = Келесі нәтиже ({ $sh
 
 # Variables:
 #   $getterName (String) - Name of the getter.
-webconsole-confirm-dialog-getter-label = Қасиеттерін тізімін алу үшін <span data-l10n-name="getter-name">{ $getterName }</span> getter шақыру керек пе?
+webconsole-confirm-dialog-getter-label = Қасиеттер тізімін алу үшін <span data-l10n-name="getter-name">{ $getterName }</span> геттерін шақыру керек пе?
 # Variables:
 #   $shortcut (String) - Keyboard shortcut for the action.
 webconsole-confirm-dialog-getter-invoke-button = Шақыру ({ $shortcut })
@@ -301,13 +301,13 @@ webconsole-confirm-dialog-getter-close-button-tooltip = Жабу ({ $shortcut })
 # Label for the list of HTML elements matching the selector of a CSS warning.
 # Variables:
 #   $selector (String) - The CSS selector.
-webconsole-css-warning-elements = Таңдаушыға сай элементтер: { $selector }
+webconsole-css-warning-elements = Селекторға сәйкес элементтер: { $selector }
 
 ## Displayed when the console fails to render a message.
 
 # Variables:
 #   $url (String) - URL to file a bug about the error.
-webconsole-message-render-error = [ӘЗІРЛЕУШІ ҚҰРАЛДАРЫ ҚАТЕСІ] Кешірім сұраймыз, хабарламаны көрсете алмадық. Бұл орын алмауы керек еді - сипаттамасындағы метадеректерін қосып, { $url } адресіне ақаулық хабарламасын жіберіңіз.
+webconsole-message-render-error = [ӘЗІРЛЕУШІ ҚҰРАЛДАРЫНЫҢ ҚАТЕСІ] Хабарламаны көрсету мүмкін болмады. Қате туралы { $url } адресі арқылы хабарлаңыз. Сипаттамаға хабарламаның метадеректерін қосыңыз.
 webconsole-message-render-error-copy-button = Хабарламаның метадеректерін алмасу буферіне көшіру
 
 ## Toolbar of the multi-line editor mode (devtools.webconsole.input.editor).
@@ -315,26 +315,26 @@ webconsole-message-render-error-copy-button = Хабарламаның мета�
 ##   $shortcut (String) - Keyboard shortcut for the action.
 
 webconsole-editor-toolbar-execute-button-label = Орындау
-webconsole-editor-toolbar-execute-button-tooltip = Өрнекті орындау ({ $shortcut }). Бұл шығысты тазартпайды.
-webconsole-editor-toolbar-pretty-print-button-tooltip = Өрнекті әдемілету
+webconsole-editor-toolbar-execute-button-tooltip = Өрнекті орындау ({ $shortcut }). Енгізілген өрнек сақталады.
+webconsole-editor-toolbar-pretty-print-button-tooltip = Өрнекті оқуға ыңғайлы етіп пішімдеу
 webconsole-editor-toolbar-prev-expression-button-tooltip = Алдыңғы өрнек
 webconsole-editor-toolbar-next-expression-button-tooltip = Келесі өрнек
 # The reverse search mimics the bash-like reverse search of command history,
 # searching commands from the last item backwards.
-webconsole-editor-toolbar-open-reverse-search-tooltip = Консоль тарихынан іздеуді ашу ({ $shortcut })
-webconsole-editor-toolbar-close-reverse-search-tooltip = Консоль тарихынан іздеуді жабу ({ $shortcut })
-webconsole-editor-toolbar-close-button-tooltip = Жолма-жол режиміне оралу ({ $shortcut })
+webconsole-editor-toolbar-open-reverse-search-tooltip = Консоль тарихынан кері іздеуді ашу ({ $shortcut })
+webconsole-editor-toolbar-close-reverse-search-tooltip = Консоль тарихынан кері іздеуді жабу ({ $shortcut })
+webconsole-editor-toolbar-close-button-tooltip = Бір жолды режимге оралу ({ $shortcut })
 
 ## Console input.
 
 # Tooltip of the button that switches to the multi-line editor mode.
 # Variables:
 #   $shortcut (String) - Keyboard shortcut for the action.
-webconsole-input-open-editor-button-tooltip = Көпжолды режимі түзеткішіне ауысу ({ $shortcut })
+webconsole-input-open-editor-button-tooltip = Редактордың көп жолды режиміне ауысу ({ $shortcut })
 # Displayed the first time the multi-line editor mode is used, until dismissed.
 # Variables:
 #   $runShortcut (String) - Shortcut to run the expression (e.g. Ctrl+Enter).
-webconsole-input-editor-onboarding = Кодты жаңа көпжолды түзеткішпен жылдамырақ жөнелтіңіз. Жаңа жолдарды қосу үшін <span data-l10n-name="enter-key">{ webconsole-enter-key }</span>, ал жөнелту үшін <span data-l10n-name="run-shortcut">{ $runShortcut }</span> қолданыңыз.
+webconsole-input-editor-onboarding = Жаңа көп жолды редакторда кодты тезірек өзгертіп, тексеруге болады. Жаңа жол қосу үшін <span data-l10n-name="enter-key">{ webconsole-enter-key }</span>, ал кодты орындау үшін <span data-l10n-name="run-shortcut">{ $runShortcut }</span> пернелерін басыңыз.
 webconsole-input-editor-onboarding-dismiss = Түсіндім!
 # Name of the Enter key, used in the editor onboarding and in the tooltip of
 # the “Run” button.
@@ -345,8 +345,8 @@ webconsole-input-open-javascript-file = JavaScript файлын ашу
 webconsole-input-open-javascript-file-filter = JavaScript файлдары
 # Name used for the main thread of execution of the page in the evaluation
 # context selector.
-webconsole-input-selector-top = Біріншілік
-webconsole-input-selector-tooltip = Бағалау контекстті таңдаңыз
+webconsole-input-selector-top = Негізгі ағын
+webconsole-input-selector-tooltip = Есептеу контекстін таңдау
 
 ## Labels of groups of similar warnings.
 
