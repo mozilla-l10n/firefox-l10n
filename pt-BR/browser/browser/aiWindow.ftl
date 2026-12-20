@@ -589,8 +589,22 @@ smartwindow-tasks-form-name =
 smartwindow-tasks-form-condition =
     .description = Descreva em detalhes a mudança que você quer monitorar.
     .label = Notificar quando
-    .placeholder = Exemplos: novos fones de ouvido JBL Tune 670NC por menos de $500. Receita de lasanha aparece na página inicial do blog.
+    .placeholder =
+        Exemplos:
+        Fones de ouvido JBL Tune 670NC novos por menos de $500.
+        Receita de lasanha aparecer na página inicial do blog.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Adicionar até { $maxPages } página.
+           *[other] Adicionar até { $maxPages } páginas.
+        }
+    .label = Páginas a monitorar
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Frequência de verificação
+smartwindow-tasks-form-time-label = Quando verificar
 smartwindow-tasks-form-day-label = Dia
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -628,6 +642,9 @@ smartwindow-tasks-edit-button = Editar
 smartwindow-tasks-pause-button = Pausar
 smartwindow-tasks-check-now-button =
     .label = Verificar agora
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Escrever para mim
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = Gerando…
@@ -646,6 +663,8 @@ smartwindow-tasks-form-required-note = * Obrigatório
 
 smartwindow-tasks-page-title = Tarefas
 smartwindow-tasks-page-create-button = Criar tarefa
+smartwindow-tasks-page-description = { -smart-window-brand-name } pode monitorar preços e o conteúdo em páginas que você escolher. Você recebe uma notificação quando uma correspondência é encontrada.
+smartwindow-tasks-page-unavailable-title = Tarefas de { -smart-window-brand-name } não estão disponíveis em sua região
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group
