@@ -846,7 +846,7 @@ smartwindow-tasks-chat-watching-daily = Byddaf yn gwirio { $monitorName } yn ddy
 # Variables:
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time, on the scheduled day of the week
-smartwindow-tasks-chat-watching-weekly = Byddaf yn gwirio { $monitorName } yn wythnosol ar { DATETIME($time, dayday: "long") } am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Yna byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+smartwindow-tasks-chat-watching-weekly = Byddaf yn gwirio { $monitorName } yn wythnosol ar { DATETIME($time, weekday: "long") } am { DATETIME($time, hour: "numeric", minute: "2-digit") }. Yna byddaf yn eich hysbysu pan fyddaf yn dod o hyd i gynnwys sy'n cyfateb i'ch tasg. Gallwch weld neu olygu'r dasg hon unrhyw bryd yn <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
