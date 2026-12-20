@@ -665,6 +665,8 @@ smartwindow-tasks-page-title = Tarefas
 smartwindow-tasks-page-create-button = Criar tarefa
 smartwindow-tasks-page-description = { -smart-window-brand-name } pode monitorar preços e o conteúdo em páginas que você escolher. Você recebe uma notificação quando uma correspondência é encontrada.
 smartwindow-tasks-page-unavailable-title = Tarefas de { -smart-window-brand-name } não estão disponíveis em sua região
+smartwindow-tasks-page-unavailable-message = Mais informações <a data-l10n-name="smart-window-link">sobre { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Tarefas de { -smart-window-brand-name } estão bloqueadas nos controles de inteligência artificial
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group
