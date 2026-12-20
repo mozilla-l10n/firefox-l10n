@@ -3,5 +3,5 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 moz-button-more-options =
-    .title = Көбірек опциялар
-    .aria-label = Көбірек опциялар
+    .aria-label = Қосымша опциялар
+    .title = Қосымша опциялар

@@ -13,19 +13,19 @@ user-context-work =
     .label = Жұмыс
     .accesskey = м
 user-context-banking =
-    .label = Банкинг
+    .label = Банк қызметтері
     .accesskey = Б
 user-context-shopping =
-    .label = Шоппинг
-    .accesskey = Ш
+    .label = Сауда
+    .accesskey = С
 user-context-personal2 =
     .label = Жеке
 user-context-work2 =
     .label = Жұмыс
 user-context-banking2 =
-    .label = Банкинг
+    .label = Банк қызметтері
 user-context-shopping2 =
-    .label = Шоппинг
+    .label = Сауда
 
 ##
 
@@ -62,7 +62,7 @@ user-context-color-red =
 user-context-color-pink =
     .label = Қызғылт
 user-context-color-purple =
-    .label = Қызыл көк
+    .label = Қою күлгін
 user-context-color-violet =
     .label = Күлгін
 user-context-color-gray =
@@ -72,7 +72,7 @@ user-context-color-gray =
 ## creation/edit dialog.
 
 user-context-icon-fingerprint =
-    .label = Баспасы
+    .label = Саусақ ізі
 user-context-icon-briefcase =
     .label = Портфель
 # String represents a money sign but currently uses a dollar sign
@@ -90,11 +90,11 @@ user-context-icon-food =
 user-context-icon-fruit =
     .label = Жеміс
 user-context-icon-pet =
-    .label = Жануар
+    .label = Үй жануары
 user-context-icon-tree =
     .label = Ағаш
 user-context-icon-chill =
-    .label = Салқындату
+    .label = Тынығу
 user-context-icon-circle =
     .label = Нүкте
 user-context-icon-fence =

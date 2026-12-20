@@ -352,7 +352,7 @@ loaded-lib-versions = Қолданыстағы нұсқасы
 has-seccomp-bpf = Seccomp-BPF (Жүйелік шақыруларды сүзгілеу)
 has-seccomp-tsync = Seccomp ағындарын синхрондау
 has-user-namespaces = Пайдаланушының аттар кеңістіктері
-has-privileged-user-namespaces = Артықшылықтары бар процестердің пайдаланушы аттар кеңістіктері
+has-privileged-user-namespaces = Арнайы құқықтары бар процестерге арналған пайдаланушы аттар кеңістіктері
 # Variables
 # $status (string) - Boolean value of hasUserNamespaces (should only be false when support-user-namespaces-unavailable is used)
 support-user-namespaces-unavailable = { $status } — Бұл мүмкіндікке жүйеңіз рұқсат бермейді. Бұл { -brand-short-name } браузерінің қауіпсіздік мүмкіндіктерін шектеуі мүмкін.

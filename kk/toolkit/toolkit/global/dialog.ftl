@@ -28,5 +28,5 @@ dialog-button-dont-save =
     .label = Сақтамау
     .accesskey = м
 dialog-button-revert =
-    .label = Қайтару
+    .label = Кері қайтару
     .accesskey = т

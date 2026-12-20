@@ -7,35 +7,35 @@
 
 # The macos string is preceded by the operating system (macOS) with "Firefox is trying to ",
 # and has a period added to its end. Make sure to test in your locale.
-autofill-use-payment-method-os-prompt-macos = сақталған төлем әдісі ақпаратын қолдану
-autofill-use-payment-method-os-prompt-windows = { -brand-short-name } сақталған төлем әдісі ақпаратын қолданғысы келеді. Бұл Windows тіркелгісіне қол жеткізу рұқсатын төменде растаңыз.
-autofill-use-payment-method-os-prompt-other = { -brand-short-name } сақталған төлем әдісі ақпаратын қолданғысы келеді.
+autofill-use-payment-method-os-prompt-macos = сақталған төлем әдісінің деректерін пайдалану
+autofill-use-payment-method-os-prompt-windows = { -brand-short-name } қолданбасы сақталған төлем әдісінің деректерін пайдаланбақ. Осы Windows тіркелгісіне қол жеткізу құқығыңызды төменде растаңыз.
+autofill-use-payment-method-os-prompt-other = { -brand-short-name } қолданбасы сақталған төлем әдісінің деректерін пайдаланбақ.
 # In macOS, this string is preceded by the operating system with "Firefox is trying to ",
 # and has a period added to its end. Make sure to test in your locale.
-autofill-edit-payment-method-os-prompt-macos = сақталған төлем әдісі ақпаратын көрсету
-autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } сақталған төлем әдісі ақпаратын көрсеткісі келеді. Бұл Windows тіркелгісіне қол жеткізу рұқсатын төменде растаңыз.
-autofill-edit-payment-method-os-prompt-other = { -brand-short-name } сақталған төлем әдісі ақпаратын көрсеткісі келеді.
+autofill-edit-payment-method-os-prompt-macos = сақталған төлем әдісінің деректерін көрсету
+autofill-edit-payment-method-os-prompt-windows = { -brand-short-name } қолданбасы сақталған төлем әдісінің деректерін көрсетпек. Осы Windows тіркелгісіне қол жеткізу құқығыңызды төменде растаңыз.
+autofill-edit-payment-method-os-prompt-other = { -brand-short-name } қолданбасы сақталған төлем әдісінің деректерін көрсетпек.
 # In macOS, this string is preceded by the operating system with "Firefox is trying to ",
 # and has a period added to its end. Make sure to test in your locale.
-autofill-delete-payment-method-os-prompt-macos = сақталған төлем әдісі ақпаратын өшіру
-autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } сақталған төлем әдісі ақпаратын өшіргісі келеді. Бұл Windows тіркелгісіне қол жеткізу рұқсатын төменде растаңыз.
-autofill-delete-payment-method-os-prompt-other = { -brand-short-name } сақталған төлем әдісі ақпаратын өшіргісі келеді.
+autofill-delete-payment-method-os-prompt-macos = сақталған төлем әдісінің деректерін өшіру
+autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } қолданбасы сақталған төлем әдісінің деректерін өшірмек. Осы Windows тіркелгісіне қол жеткізу құқығыңызды төменде растаңыз.
+autofill-delete-payment-method-os-prompt-other = { -brand-short-name } қолданбасы сақталған төлем әдісінің деректерін өшірмек.
 # The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button-2 =
-    .tooltiptext = Формаларды автотолтыру опциялары
+    .tooltiptext = Формаларды автотолтыру баптаулары
 # The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
-    .title = Формаларды автотолтыру опциялары
+    .title = Формаларды автотолтыру баптаулары
 # The link leads users to Form Autofill browser preferences.
-autofill-options-link = Формаларды автотолтыру опциялары
+autofill-options-link = Формаларды автотолтыру баптаулары
 
 ##
 
 # If Sync is enabled and credit card sync is available,
 # this checkbox is displayed on the doorhanger shown when saving credit card.
-credit-card-doorhanger-credit-cards-sync-checkbox = Барлық сақталған карталарды барлық құрылғыларымда синхрондау
+credit-card-doorhanger-credit-cards-sync-checkbox = Сақталған карталарымның бәрін құрылғыларым арасында синхрондау
 credit-card-save-doorhanger-header = Бұл картаны қауіпсіз сақтау керек пе?
-credit-card-save-doorhanger-description = { -brand-short-name } картаңыздың нөмірін шифрлейді. Қауіпсіздік кодыңыз сақталмайтын болады.
+credit-card-save-doorhanger-description = { -brand-short-name } қолданбасы картаңыздың нөмірін шифрлейді. Қауіпсіздік кодыңыз сақталмайды.
 credit-card-capture-save-button =
     .label = Сақтау
     .accessKey = С
@@ -54,10 +54,10 @@ credit-card-capture-save-new-button =
     .label = Жаңа карта ретінде сақтау
     .accessKey = к
 credit-card-capture-update-button =
-    .label = Бар болып тұрған картан жаңарту
+    .label = Сақталған картаны жаңарту
     .accessKey = ж
 # Label for the button in the dropdown menu used to clear the populated form.
-autofill-clear-form-label = Автотолтыру формасын тазарту
+autofill-clear-form-label = Автотолтырылған форманы тазарту
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-addresses-label = Адрестерді басқару
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
@@ -109,7 +109,7 @@ credit-card-update-saved-payment-method-doorhanger-header = Сақталған �
 # Saves the submitted details as a new payment method instead of updating
 # the saved one.
 credit-card-capture-save-as-new-payment-method-button =
-    .label = Жаңа ретінде сақтау
+    .label = Жаңа төлем әдісі ретінде сақтау
     .accessKey = с
 
 ## Used on the doorhanger when a saved card is submitted with a new or changed
@@ -123,10 +123,10 @@ credit-card-save-payment-method-doorhanger-header = Бұл төлем әдісі
 # Also used on the doorhanger when a saved card is submitted with a new or
 # changed security code.
 # “Checkout” refers to the payment stage on websites.
-credit-card-save-payment-method-doorhanger-description = Төлемді жылдамырақ жасау үшін { -brand-short-name } төлем деректеріңізді шифрлейді және оларды автотолтырады.
+credit-card-save-payment-method-doorhanger-description = Төлемді жылдам жасауға көмектесу үшін { -brand-short-name } қолданбасы төлем деректеріңізді шифрлеп, оларды формаға автоматты түрде енгізеді.
 credit-card-capture-dismiss-button =
-    .label = Елемеу
-    .accessKey = Е
+    .label = Жабу
+    .accessKey = б
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =
@@ -153,4 +153,4 @@ autofill-category-tel = телефон
 autofill-category-email = эл. пошта
 # This string is used in drop down suggestion when users try to autofill credit
 # card on an insecure website (without https).
-autofill-insecure-field-warning-description = { -brand-short-name } қауіпсіз емес сайтты анықтады. Формаларды автотолтыру уақытша сөндірілген.
+autofill-insecure-field-warning-description = { -brand-short-name } қолданбасы қауіпсіз емес сайтты анықтады. Формаларды автотолтыру уақытша сөндірілді.

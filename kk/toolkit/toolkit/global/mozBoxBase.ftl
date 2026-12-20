@@ -6,11 +6,11 @@ moz-box-link-anchor =
     .title = Жаңа бетте ашылады
 moz-box-link-opens-in-new-tab = Жаңа бетте ашылады
 moz-box-item-reorder-handle =
-    .aria-label = Элементті Ctrl+Shift+ArrowUp немесе Ctrl+Shift+ArrowDown пернелерін пайдаланып қайта реттеу
+    .aria-label = Элементтің орнын Ctrl+Shift+ArrowUp немесе Ctrl+Shift+ArrowDown пернелер тіркесімімен өзгерту
 # Variables:
 #   $item (string) - The label of the moz-box-item being reordered.
 moz-box-item-reorder-handle-named =
-    .aria-label = { $item } элементті Ctrl+Shift+ArrowUp немесе Ctrl+Shift+ArrowDown пернелерін пайдаланып қайта реттеу
+    .aria-label = «{ $item }» элементінің орнын Ctrl+Shift+ArrowUp немесе Ctrl+Shift+ArrowDown пернелер тіркесімімен өзгерту
 
 ## Screen reader announcements made after an item in a reorderable list is moved.
 ## Variables:

@@ -9,12 +9,9 @@
 #   $fileCount (Number): The number of remaining files.
 input-file-and-more-files =
     { $fileCount ->
-        [one] және тағы біреу
-       *[other] және тағы { $fileCount }
+        [one] және тағы бір файл
+       *[other] және тағы { $fileCount } файл
     }
 form-post-secure-to-insecure-warning-title = Қауіпсіздік ескертуі
-form-post-secure-to-insecure-warning-message =
-    Сіз бұл парақта енгізген барлық ақпарат қауіпсіз емес байланыс арқылы жіберілетін болады, және оны үшінші жақтар оқи алады.
-    
-    Бұл ақпаратты жіберуді шынымен қалайсыз ба?
+form-post-secure-to-insecure-warning-message = Бұл бетте енгізген ақпаратыңыз қауіпсіз емес қосылым арқылы жіберіледі. Оны үшінші тарап оқи алуы мүмкін. Бұл ақпаратты жібергіңіз келе ме?
 form-post-secure-to-insecure-warning-continue = Жалғастыру

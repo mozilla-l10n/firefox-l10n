@@ -24,15 +24,15 @@ narrate-skip-next =
 # Header for the read aloud menu.
 narrate-header = Дауыстап оқу
 narrate-rate-input =
-    .aria-label = -100 бен 100 аралығындағы дыбыстау жылдамдығын таңдаңыз, мұнда 0 — бастапқы жылдамдық.
-    .title = Жылдамдығы
+    .aria-label = Дауыстап оқу жылдамдығын -100 бен 100 аралығында таңдаңыз. Әдепкі жылдамдық — 0.
+    .title = Жылдамдық
 narrate-rate-slow =
-    .title = Дыбыстауды баяулату
+    .title = Дауыстап оқуды баяулату
 narrate-rate-fast =
-    .title = Дыбыстауды жылдамдату
+    .title = Дауыстап оқуды жылдамдату
 narrate-voice-header = Дауыс
 # Default voice is determined by the language of the document.
-narrate-voice-default = Бастапқы
+narrate-voice-default = Әдепкі
 # Label for a voice in the voice selector, e.g. "David (English)".
 # Variables:
 #   $name (String) - The name of the voice. On Linux, where voice names are often unlocalized language names, this is the localized language name instead.

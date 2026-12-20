@@ -5,6 +5,6 @@
 app-picker-browse-button =
     .buttonlabelextra2 = Қарап шығу…
 app-picker-send-msg =
-    .value = Осы файлды жіберу:
+    .value = Бұл нысанды мына қолданбаға жіберу:
 app-picker-no-app-found =
-    .value = Файлдың осы түріне сәйкес бағдарлама жоқ.
+    .value = Бұл файл түріне арналған қолданбалар табылмады.

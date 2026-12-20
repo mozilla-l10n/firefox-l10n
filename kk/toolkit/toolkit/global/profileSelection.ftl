@@ -3,9 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 profile-selection-window =
-    .title = { -brand-short-name } - пайдаланушы профилін таңдау
+    .title = { -brand-short-name } — пайдаланушы профилін таңдау
 profile-selection-button-accept =
-    .label = { -brand-short-name } іске қосу
+    .label = { -brand-short-name } қолданбасын іске қосу
 profile-selection-button-cancel =
     .label = Шығу
 profile-selection-new-button =
@@ -17,19 +17,19 @@ profile-selection-rename-button =
 profile-selection-delete-button =
     .label = Өшіру…
     .accesskey = ш
-profile-selection-conflict-message = { -brand-product-name } басқа нұсқасы профильдерге өзгерістер жасады. Көбірек өзгерістерді жасау алдында, { -brand-short-name } қайта іске қосу керек.
+profile-selection-conflict-message = { -brand-product-name } қолданбасының басқа данасы профильдерді өзгертті. Өзгеріс енгізуді жалғастырмас бұрын { -brand-short-name } қолданбасын қайта іске қосу керек.
 
 ## Messages used in the profile manager
 
-profile-manager-description = { -brand-short-name } сіздің баптаулар, бетбелгілер туралы және т.б. ақпаратты жеке профиліңізде сақтайды.
+profile-manager-description = { -brand-short-name } қолданбасы баптауларыңыз бен басқа деректеріңізді профиліңізде сақтайды.
 profile-manager-work-offline =
     .label = Дербес жұмыс істеу
     .accesskey = Д
 profile-manager-use-selected =
-    .label = Іске қосылған кезде, сұрамай-ақ, таңдалған профильді қолдану
+    .label = Іске қосылғанда сұрамай, таңдалған профильді қолдану
     .accesskey = о
 profile-has-selectable-profiles-title = Басқа профильдермен байланыстырылған профильді өшіру мүмкін емес
-profile-has-selectable-profiles-message = Бұл профильді өшіру үшін оны ашып, { -brand-short-name } мәзірінің профильдер бөлімінен «Профильдерді басқару» тармағын таңдаңыз. Осы жерде өзіңіз жасаған барлық қосымша профильдерді өшіргеннен кейін, about:profiles бетіне қайта оралып, осы профильді өшіре аласыз.
+profile-has-selectable-profiles-message = Бұл профильді өшіру үшін оны ашып, { -brand-short-name } қолданбасы мәзірінің профильдер бөлімінен «Профильдерді басқару» тармағын таңдаңыз. Осы жерде өзіңіз жасаған барлық қосымша профильдерді өшіргеннен кейін, about:profiles бетіне қайта оралып, осы профильді өшіре аласыз.
 # Tooltip displayed when hovering a profile in the list.
 # Variables:
 #   $name (String) - Name of the profile.

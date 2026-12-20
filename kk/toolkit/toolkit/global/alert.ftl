@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 alert-close =
-    .tooltiptext = Бұл хабарламаны жабу
+    .tooltiptext = Бұл хабарландыруды жабу
 alert-settings-title =
     .tooltiptext = Баптаулар
 
@@ -12,4 +12,4 @@ alert-settings-title =
 notification-default-dismiss = Елемеу
 # Item in the "..." menu of a Windows notification. Opens the notification
 # settings of the browser, to tell it apart from the Windows settings item.
-notification-settings-with-brand = { -brand-short-name } хабарландыру параметрлері
+notification-settings-with-brand = { -brand-short-name } хабарландыруларының баптаулары

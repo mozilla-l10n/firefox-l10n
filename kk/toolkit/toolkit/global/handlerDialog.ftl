@@ -10,27 +10,27 @@
 ##  $appName (string) - Name of the application that will be opened.
 ##  $extension (string) - Name of extension that initiated the request
 
-permission-dialog-description = Бұл сайтқа { $scheme } сілтемесін ашуды рұқсат ету керек пе?
-permission-dialog-description-file = Бұл файлға { $scheme } сілтемесін ашуды рұқсат ету керек пе?
-permission-dialog-description-host = { $host } үшін { $scheme } сілтемесін ашуды рұқсат ету керек пе?
-permission-dialog-description-extension = { $extension } кеңейтуіне { $scheme } сілтемесін ашуға рұқсат ету керек пе?
-permission-dialog-description-app = Бұл сайтқа { $scheme } сілтемесін { $appName } көмегімен ашуды рұқсат ету керек пе?
-permission-dialog-description-host-app = { $host } үшін { $scheme } сілтемесін { $appName } көмегімен ашуды рұқсат ету керек пе?
-permission-dialog-description-file-app = Бұл файлға { $scheme } сілтемесін { $appName } көмегімен ашуды рұқсат ету керек пе?
-permission-dialog-description-extension-app = { $extension } кеңейтуіне { $appName } арқылы { $scheme } сілтемесін ашуға рұқсат ету керек пе?
+permission-dialog-description = Бұл сайтқа { $scheme } сілтемесін ашуға рұқсат беру керек пе?
+permission-dialog-description-file = Бұл файлға { $scheme } сілтемесін ашуға рұқсат беру керек пе?
+permission-dialog-description-host = { $host } сайтына { $scheme } сілтемесін ашуға рұқсат беру керек пе?
+permission-dialog-description-extension = { $extension } кеңейтуіне { $scheme } сілтемесін ашуға рұқсат беру керек пе?
+permission-dialog-description-app = Бұл сайтқа { $scheme } сілтемесін { $appName } арқылы ашуға рұқсат беру керек пе?
+permission-dialog-description-host-app = { $host } сайтына { $scheme } сілтемесін { $appName } арқылы ашуға рұқсат беру керек пе?
+permission-dialog-description-file-app = Бұл файлға { $scheme } сілтемесін { $appName } арқылы ашуға рұқсат беру керек пе?
+permission-dialog-description-extension-app = { $extension } кеңейтуіне { $appName } арқылы { $scheme } сілтемесін ашуға рұқсат беру керек пе?
 permission-dialog-description-system-app = { $scheme } сілтемесін { $appName } арқылы ашу керек пе?
 permission-dialog-description-system-noapp = { $scheme } сілтемесін ашу керек пе?
 # Header on a permission prompt, asking the user if they should allow the website to continue.
 wallet-custom-scheme-warning-heading =
-    .heading = Бұл сайтқа сандық әмияныңызды ашуға рұқсат бересіз бе?
+    .heading = Бұл сайтқа цифрлық әмияныңызды ашуға рұқсат беру керек пе?
 # Warning given to the user that the current page is trying to open their digital wallet app
-wallet-custom-scheme-warning-host-app = <strong>{ $scheme }</strong> сілтемесін ашу <strong>{ $host }</strong> сайтына <strong>{ $appName }</strong> арқылы нақты жеке басыңызды растауды сұрауға мүмкіндік береді. Тек осы сайтқа сенсеңіз ғана жалғастырыңыз.
+wallet-custom-scheme-warning-host-app = <strong>{ $scheme }</strong> сілтемесін ашу <strong>{ $host }</strong> сайтына <strong>{ $appName }</strong> арқылы жеке басыңызды анықтайтын деректерді сұрауға мүмкіндік береді. Осы сайтқа сенсеңіз ғана жалғастырыңыз.
 # Warning given to the user that the current page is trying to open their digital wallet app
-wallet-custom-scheme-warning-app = <strong>{ $scheme }</strong> сілтемесін ашу бұл сайтқа <strong>{ $appName }</strong> арқылы нақты жеке басыңызды растауды сұрауға мүмкіндік береді. Тек осы сайтқа сенсеңіз ғана жалғастырыңыз.
+wallet-custom-scheme-warning-app = <strong>{ $scheme }</strong> сілтемесін ашу бұл сайтқа <strong>{ $appName }</strong> арқылы жеке басыңызды анықтайтын деректерді сұрауға мүмкіндік береді. Осы сайтқа сенсеңіз ғана жалғастырыңыз.
 # Warning given to the user that the current page is trying to open their digital wallet app
-wallet-custom-scheme-warning-host = <strong>{ $scheme }</strong> сілтемесін ашу <strong>{ $host }</strong> сайтына цифрлық әмияныңыз арқылы нақты жеке басыңызды растауды сұрауға мүмкіндік береді. Тек осы сайтқа сенсеңіз ғана жалғастырыңыз.
+wallet-custom-scheme-warning-host = <strong>{ $scheme }</strong> сілтемесін ашу <strong>{ $host }</strong> сайтына цифрлық әмияныңыздан жеке басыңызды анықтайтын деректерді сұрауға мүмкіндік береді. Осы сайтқа сенсеңіз ғана жалғастырыңыз.
 # Warning given to the user that the current page is trying to open their digital wallet app
-wallet-custom-scheme-warning = <strong>{ $scheme }</strong> сілтемесін ашу бұл сайтқа цифрлық әмияныңыз арқылы нақты жеке басыңызды растауды сұрауға мүмкіндік береді. Тек осы сайтқа сенсеңіз ғана жалғастырыңыз.
+wallet-custom-scheme-warning = <strong>{ $scheme }</strong> сілтемесін ашу бұл сайтқа цифрлық әмияныңыздан жеке басыңызды анықтайтын деректерді сұрауға мүмкіндік береді. Осы сайтқа сенсеңіз ғана жалғастырыңыз.
 
 ## Please keep the emphasis around the hostname and scheme (ie the
 ## `<strong>` HTML tags). Please also keep the hostname as close to the start
@@ -39,9 +39,9 @@ wallet-custom-scheme-warning = <strong>{ $scheme }</strong> сілтемесін
 ##  $host (string) - The hostname that is initiating the request
 ##  $scheme (string) - The type of link that's being opened.
 
-permission-dialog-remember = <strong>{ $host }</strong> үшін <strong>{ $scheme }</strong> сілтемелерін ашуды әрқашан рұқсат ету
-permission-dialog-remember-file = Бұл файлға <strong>{ $scheme }</strong> сілтемелерін ашуды әрқашан рұқсат ету
-permission-dialog-remember-extension = Бұл кеңейтуге <strong>{ $scheme }</strong> сілтемелерін ашуға әрқашан рұқсат ету
+permission-dialog-remember = <strong>{ $host }</strong> сайтына <strong>{ $scheme }</strong> сілтемелерін ашуға әрқашан рұқсат беру
+permission-dialog-remember-file = Бұл файлға <strong>{ $scheme }</strong> сілтемелерін ашуға әрқашан рұқсат беру
+permission-dialog-remember-extension = Бұл кеңейтуге <strong>{ $scheme }</strong> сілтемелерін ашуға әрқашан рұқсат беру
 
 ##
 
@@ -51,7 +51,7 @@ permission-dialog-btn-open-link =
 permission-dialog-btn-choose-app =
     .label = Қолданбаны таңдау
     .accessKey = д
-permission-dialog-unset-description = Қолданбаны таңдауыңыз керек.
+permission-dialog-unset-description = Қолданба таңдау керек.
 permission-dialog-set-change-app-link = Басқа қолданбаны таңдау.
 
 ## Chooser dialog
@@ -59,8 +59,8 @@ permission-dialog-set-change-app-link = Басқа қолданбаны таңд
 ##  $scheme (string) - The type of link that's being opened.
 
 chooser-window =
-    .title = Қолданбаны таңдау
     .style = min-width: 26em; min-height: 26em;
+    .title = Қолданбаны таңдау
 chooser-dialog =
     .buttonlabelaccept = Сілтемені ашу
     .buttonaccesskeyaccept = ш
@@ -69,10 +69,10 @@ chooser-dialog-description = { $scheme } сілтемесін ашу үшін қ
 chooser-dialog-remember = <strong>{ $scheme }</strong> сілтемелерін ашу үшін бұл қолданбаны әрқашан қолдану
 chooser-dialog-remember-extra =
     { PLATFORM() ->
-        [windows] Бұны { -brand-short-name } баптауларынан өзгертуге болады.
-       *[other] Бұны { -brand-short-name } баптауларынан өзгертуге болады.
+        [windows] Мұны { -brand-short-name } қолданбасының баптауларынан өзгертуге болады.
+       *[other] Мұны { -brand-short-name } қолданбасының баптауларынан өзгертуге болады.
     }
-choose-other-app-description = Бағдарламаны таңдау
+choose-other-app-description = Басқа қолданбаны таңдау
 choose-app-btn =
     .label = Таңдау…
     .accessKey = Т
@@ -85,16 +85,16 @@ choose-dialog-privatebrowsing-disabled = Жекелік шолу терезел�
 ## web mail service (or the OS default app) should handle email links.
 
 mailto-handler-picker-window =
-    .title = Эл. пошта қолданбаңызды таңдаңыз
     .style = min-width: 26em; min-height: 26em;
-mailto-handler-picker-subtitle = Эл. пошта сілтемелері үшін пайдаланғыңыз келетін қолданбаны таңдаңыз. Мұны кейінірек "Параметрлер" бөлімінде өзгерте аласыз.
+    .title = Электрондық пошта қолданбасын таңдау
+mailto-handler-picker-subtitle = Электрондық пошта сілтемелерін ашатын қолданбаны таңдаңыз. Мұны кейін «Баптаулар» бөлімінде өзгерте аласыз.
 # Checkbox letting the user keep being prompted with this picker each time they
 # click an email link, instead of remembering the chosen handler.
-mailto-handler-picker-always-ask = Мен эл. пошта сілтемесін басқан кезде әрқашан сұрау
+mailto-handler-picker-always-ask = Электрондық пошта сілтемесін шерткен сайын сұрау
 # Confirms the picker: sets the selected app as the handler for email links.
 mailto-handler-picker-set-default =
-    .label = Үнсіз келісім ретінде орнату
-    .accesskey = с
+    .label = Әдепкі ретінде орнату
+    .accesskey = о
 # Dismisses the picker without choosing an email app for now.
 mailto-handler-picker-not-now =
     .label = Қазір емес

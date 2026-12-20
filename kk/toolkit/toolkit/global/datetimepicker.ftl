@@ -11,16 +11,16 @@
 ## and a time selection dialog for HTML's <input type="datetime-local">
 
 datetime-picker-label =
-    .aria-label = Күн және уақытты таңдау
+    .aria-label = Күн мен уақытты таңдау
 
 ## These labels are used by screenreaders and other assistive technology
 ## to indicate the purpose of a date picker calendar and a month-year selection
 ## spinner dialogs for HTML's default <input type="date">
 
 date-picker-label =
-    .aria-label = Күнді таңдаңыз
+    .aria-label = Күнді таңдау
 date-spinner-label =
-    .aria-label = Ай мен жылды таңдаңыз
+    .aria-label = Ай мен жылды таңдау
 
 ## Text of the clear button
 
@@ -101,6 +101,6 @@ time-spinner-millisecond-previous =
 time-spinner-millisecond-next =
     .aria-label = Келесі миллисекунд
 time-spinner-day-period-previous =
-    .aria-label = Күннің алдыңғы кезеңі
+    .aria-label = Тәуліктің алдыңғы кезеңі
 time-spinner-day-period-next =
-    .aria-label = Күннің келесі кезеңі
+    .aria-label = Тәуліктің келесі кезеңі
