@@ -43,7 +43,7 @@ ipprotection-holiday-promo-primary-button = Digeriñ ar VPN
 unauthenticated-vpn-title = Esaeit ar VPN enframmet eus { -brand-product-name }
 unauthenticated-private-location-message = Sikour a ra da <a data-l10n-name="learn-more-vpn">zerc’hel ho lec’hiadur prevez</a> e { -brand-product-name }.
 unauthenticated-get-started = Kregiñ ganti
-unauthenticated-terms-of-service-privacy-notice = Ma kendalc’hit ec’h asantit d’an <a data-l10n-name="terms">divizoù implij</a> ha d’an <a data-l10n-name="privacy">evezhiadennoù a-fet buhez prevez</a>.
+unauthenticated-terms-of-service-privacy-notice = Ma kendalc’hit ec’h asantit d’an <a data-l10n-name="vpn-terms-of-service">divizoù implij</a> ha d’an <a data-l10n-name="vpn-privacy-notice">evezhiadennoù a-fet buhez prevez</a>.
 
 ## Status card
 
