@@ -364,6 +364,16 @@ sidebar-syncedtabs-tab-group-unnamed =
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
     .label = Дубляваць на гэтай прыладзе
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Капіяваць спасылку ў групе
+            [one] Капіяваць { $linkCount } спасылку ў групе
+            [few] Капіяваць { $linkCount } спасылкі ў групе
+           *[many] Капіяваць { $linkCount } спасылак у групе
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:
