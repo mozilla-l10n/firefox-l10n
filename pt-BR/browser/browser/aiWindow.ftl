@@ -667,6 +667,12 @@ smartwindow-tasks-page-description = { -smart-window-brand-name } pode monitorar
 smartwindow-tasks-page-unavailable-title = Tarefas de { -smart-window-brand-name } não estão disponíveis em sua região
 smartwindow-tasks-page-unavailable-message = Mais informações <a data-l10n-name="smart-window-link">sobre { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = Tarefas de { -smart-window-brand-name } estão bloqueadas nos controles de inteligência artificial
+smartwindow-tasks-page-empty-description = Crie uma tarefa para acompanhar preços ou conteúdo nas páginas que você escolher. Você recebe uma notificação quando { -smart-window-brand-name } encontra uma correspondência.
+smartwindow-tasks-page-empty-title = Monitore o que importa
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Ativo
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Pausado
 # Shown next to a group heading.
 # Variables:
 #   $count (number) - The number of tasks in the group
@@ -700,6 +706,16 @@ smartwindow-tasks-form-error-invalid-url = Insira uma URL válida.
 smartwindow-tasks-form-error-duplicate-url = Esta URL já foi adicionada.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Adicione pelo menos uma página para monitorar.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Você pode monitorar até { $maxUrls } página. Exclua para adicionar outra.
+       *[other] Você pode monitorar até { $maxUrls } páginas. Exclua uma para adicionar outra.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Você atingiu o limite de tarefas ativas. Pause ou exclua uma para adicionar ou retomar outra.
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Não foi possível gerar uma sugestão. Tente novamente.
 
@@ -713,6 +729,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultado
+smartwindow-tasks-details-history-description = Os resultados mostram o que { -smart-window-brand-name } encontrou no momento de cada verificação. Abra a página para confirmar.
 smartwindow-tasks-details-pages = Páginas a monitorar
 
 ## Schedule shown on a task's details
