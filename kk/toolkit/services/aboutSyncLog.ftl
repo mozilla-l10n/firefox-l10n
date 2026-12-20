@@ -2,10 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-about-sync-log-title = Синхронизация журналдары
+about-sync-log-title = Синхрондау журналдары
 about-sync-log-page-header =
-    .description = Синхрондау арқылы жазылған диагностикалық журналдар.
-    .heading = Синхронизация журналдары
+    .description = Синхрондау кезінде жазылатын диагностикалық журналдар.
+    .heading = Синхрондау журналдары
 
 ## Filter controls
 
@@ -14,13 +14,13 @@ about-sync-log-filter-type =
 about-sync-log-filter-type-all =
     .label = Барлығы
 about-sync-log-filter-type-success =
-    .label = Сәтті
+    .label = Сәтті аяқталған
 about-sync-log-filter-type-error =
     .label = Қате
 about-sync-log-filter-date =
     .aria-label = Күні
 about-sync-log-filter-date-all =
-    .label = Барлық уақытта
+    .label = Бүкіл кезең
 about-sync-log-filter-date-today =
     .label = Бүгін
 about-sync-log-filter-date-7days =
@@ -36,9 +36,9 @@ about-sync-log-search-input =
 about-sync-log-refresh-button =
     .label = Жаңарту
 about-sync-log-download-button =
-    .label = Көрінетін журналдарды жүктеп алу (.zip)
+    .label = Тізімдегі журналдарды жүктеп алу (.zip)
 about-sync-log-clear-button =
-    .label = Журналдарды тазалау
+    .label = Журналдарды тазарту
 
 ## Log list
 
@@ -70,16 +70,16 @@ about-sync-log-empty-filtered = Ағымдағы сүзгілерге сәйке
 about-sync-log-view-error = Бұл журнал файлын оқу мүмкін болмады.
 # Opens the raw log file in a new browser tab.
 about-sync-log-open-raw =
-    .label = Шикі түрде ашу
+    .label = Журналды бастапқы пішімінде ашу
 
 ## Clear logs confirmation
 
-about-sync-log-clear-confirm-title = Синхрондау журналдарын тазалау керек пе?
+about-sync-log-clear-confirm-title = Синхрондау журналдарын тазарту керек пе?
 # Variables:
 #   $count (Number) - Number of logs that will be deleted.
 about-sync-log-clear-confirm-message =
     { $count ->
-        [one] Бұл { $count } көрінетін журнал файлын толығымен өшіреді.
-       *[other] Бұл { $count } көрінетін журнал файлын толығымен өшіреді.
+        [one] Тізімде көрсетілген { $count } журнал файлы біржола өшіріледі.
+       *[other] Тізімде көрсетілген { $count } журнал файлы біржола өшіріледі.
     }
 about-sync-log-clear-confirm-accept = Өшіру

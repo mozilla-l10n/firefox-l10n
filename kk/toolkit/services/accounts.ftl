@@ -5,4 +5,4 @@
 # Variables:
 #   $user (String): the user name (e.g. "Ed")
 #   $system (String): the operating system (e.g. "Android")
-account-client-name = { $user } қолданатын { -brand-short-name }, қайда: { $system }
+account-client-name = { $user } пайдаланушысының { -brand-short-name } қолданбасы ({ $system })
