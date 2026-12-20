@@ -199,7 +199,6 @@ monitor-resolve-breaches-link = Stouvañ fuadennoù roadennoù
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Heulierien Media kevredadel
     .aria-label =
         { $count ->
             [one] { $count } heulier media kevredadel ({ $percentage }%)
@@ -208,8 +207,8 @@ bar-tooltip-social =
             [many] { $count } heulier media kevredadel ({ $percentage }%)
            *[other] { $count } heulier media kevredadel ({ $percentage }%)
         }
+    .title = Heulierien Media kevredadel
 bar-tooltip-cookie =
-    .title = Toupinoù heuliañ etre lec'hiennoù
     .aria-label =
         { $count ->
             [one] { $count } toupin heuliañ etre lec'hiennoù ({ $percentage }%)
@@ -218,8 +217,8 @@ bar-tooltip-cookie =
             [many] { $count } toupin heuliañ etre lec'hiennoù ({ $percentage }%)
            *[other] { $count } toupin heuliañ etre lec'hiennoù ({ $percentage }%)
         }
+    .title = Toupinoù heuliañ etre lec'hiennoù
 bar-tooltip-tracker =
-    .title = Endalc'had heuliañ
     .aria-label =
         { $count ->
             [one] { $count } endalc'had heuliañ ({ $percentage }%)
@@ -228,8 +227,8 @@ bar-tooltip-tracker =
             [many] { $count } endalc'had heuliañ ({ $percentage }%)
            *[other] { $count } endalc'had heuliañ ({ $percentage }%)
         }
+    .title = Endalc'had heuliañ
 bar-tooltip-fingerprinter =
-    .title = Dinoerien roudoù niverel
     .aria-label =
         { $count ->
             [one] { $count } dinoer roudoù niverel ({ $percentage }%)
@@ -238,8 +237,8 @@ bar-tooltip-fingerprinter =
             [many] { $count } dinoer roudoù niverel ({ $percentage }%)
            *[other] { $count } dinoer roudoù niverel ({ $percentage }%)
         }
+    .title = Dinoerien roudoù niverel
 bar-tooltip-cryptominer =
-    .title = Kriptogleuzerien
     .aria-label =
         { $count ->
             [one] { $count } kriptogleuzer ({ $percentage }%)
@@ -248,3 +247,10 @@ bar-tooltip-cryptominer =
             [many] { $count } kriptogleuzer ({ $percentage }%)
            *[other] { $count } kriptogleuzer ({ $percentage }%)
         }
+    .title = Kriptogleuzerien
+
+## VPN promo card and banner
+
+protections-get-vpn-link = Staliañ { -mozilla-vpn-brand-name }
+protections-vpn-title-subscribed = VPN: koumanantet
+protections-vpn-banner-link = Staliañ { -mozilla-vpn-brand-name }

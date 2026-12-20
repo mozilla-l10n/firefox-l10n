@@ -40,5 +40,7 @@ more-from-moz-new-products-button = Gwelout ar produioù nevez
 ## Product card strings for the config-based path. Each entry provides both
 ## .label (title) and .description for a moz-fieldset inside a moz-card.
 
+more-from-moz-mozilla-vpn-box-link =
+    .label = Staliañ { -mozilla-vpn-brand-name }
 more-from-moz-new-products-box-link =
     .label = Gwelout ar produioù nevez

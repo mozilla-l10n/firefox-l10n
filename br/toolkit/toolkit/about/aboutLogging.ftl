@@ -25,6 +25,7 @@ about-logging-preset-networking-cookie-label = Toupinoù
 about-logging-preset-networking-websocket-label = WebSockets
 about-logging-preset-networking-http3-label = HTTP/3
 about-logging-preset-webrtc-label = WebRTC
+about-logging-preset-vpn-label = VPN
 about-logging-preset-webgpu-label = WebGPU
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows

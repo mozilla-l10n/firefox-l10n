@@ -1463,6 +1463,12 @@ trustpanel-blocker-see-all = Gwelet pep tra
 
 trustpanel-report-broken-site-button = Danevelliñ ul lec’hienn torret
 
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-vpn = VPN enframmet
+
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
 reduced-protection-infobar-never-show-button = Na ziskouez din en-dro

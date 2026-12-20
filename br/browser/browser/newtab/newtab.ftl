@@ -92,6 +92,9 @@ home-prefs-support-firefox-header-srd =
 ## has a body plus a matched "-cta" button label.
 
 newtab-privacy-message-promo-signin-1-cta = Kennaskañ
+newtab-privacy-message-promo-vpn-1-cta = Digeriñ ar VPN
+newtab-privacy-message-promo-vpn-2-cta = Digeriñ ar VPN
+newtab-privacy-message-promo-vpn-3-cta = Digeriñ ar VPN
 
 ## Strings for the Travel widget
 

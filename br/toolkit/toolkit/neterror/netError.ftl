@@ -200,5 +200,8 @@ neterror-response-status-code = Kod fazi: { $responsestatus } { $responsestatust
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
+fp-neterror-vpn-error-title = Ne c’haller ket kennaskañ ouzh ar VPN
 fp-neterror-vpn-error-description = Klaskit en-dro en un nebeut munutennoù.
+fp-neterror-vpn-error-continue-button = Kenderc’hel hep VPN
+    .accesskey = K
 fp-neterror-denied-port-access = Emañ ar chomlec'h oc'h arverañ ur porzh hag a zo arveret dre voaz evit palioù all eget ar merdeiñ war internet. Dilezet eo bet ar goulenn gant { -brand-short-name } evit ho kwarez.

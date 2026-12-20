@@ -3,13 +3,50 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Toolbar button tooltip reflects VPN state
+
+ipprotection-button =
+    .label = VPN
+    .tooltiptext = VPN
+
+##
+
+ipprotection-help-button =
+    .tooltiptext = Digeriñ pajenn skoazell ar VPN
+ipprotection-title = VPN
+
 ## Buttons used for all feature introduction callouts
 
+ipprotection-feature-introduction-title-1 = Esaeit ar VPN enframmet eus { -brand-product-name }
+ipprotection-feature-introduction-button-secondary-remove = Lemel ar VPN diouzh ar varrenn ostilhoù
+ipprotection-feature-introduction-button-secondary-remove-1 =
+    .label = Lemel ar VPN diouzh ar varrenn ostilhoù
+ipprotection-feature-introduction-button-open-vpn = Digeriñ ar VPN
 ipprotection-feature-introduction-button-get-started = Kregiñ ganti
+
+## Summer promo offramp callout buttons
+
+ipprotection-summer-promo-offramp-open-vpn-primary-button = Digeriñ ar VPN
+ipprotection-summer-promo-offramp-get-subscription-button = Staliañ { -mozilla-vpn-brand-name }
+
+## Site settings callout
+
+ipprotection-site-settings-callout-title = Dibabit pelec’h ec’h implijit ar VPN
+
+## Holiday Promotion Callout
+
+ipprotection-holiday-promo-primary-button = Digeriñ ar VPN
 
 ## Panel
 
+# Also used for the callout shown in private browsing
+unauthenticated-vpn-title = Esaeit ar VPN enframmet eus { -brand-product-name }
 unauthenticated-get-started = Kregiñ ganti
+
+## Status card
+
+ipprotection-connection-status-connecting-1 = Emañ ar VPN o kennaskañ…
+    .aria-label = Emañ ar VPN o kennaskañ…
 
 ## Location controls
 
@@ -18,22 +55,38 @@ unauthenticated-get-started = Kregiñ ganti
 ipprotection-recommended-location-button = Lec’hiadur: Erbedet
 ipprotection-recommended-location-badge = NEVEZ
 ipprotecion-locations-subview-recommended-label = Erbedet
+ipprotection-locations-subview-promo-button = Staliañ { -mozilla-vpn-brand-name }
+
+## VPN paused state
+
+upgrade-vpn-button = Esaeit { -mozilla-vpn-brand-name }
+ipprotection-connection-status-paused-title-2 = Ehanet eo ar VPN
+    .aria-label = Ehanet eo ar VPN
 
 ## Messages and errors
 
 ipprotection-connection-status-generic-error-description = Klaskit en-dro en un nebeut munutennoù.
 ipprotection-connection-status-generic-error-try-again = Klaskit en-dro diwezhatoc’h.
+ipprotection-connection-status-blocked-error-title-2 = Ne c’haller ket kennaskañ ouzh ar VPN
+    .aria-label = Ne c’haller ket kennaskañ ouzh ar VPN
+ipprotection-connection-status-generic-error-title-1 = Ne c’haller ket kennaskañ ouzh ar VPN
+    .aria-label = Ne c’haller ket kennaskañ ouzh ar VPN
 ipprotection-connection-status-try-again-button = Klask en-dro
 
 ## IP Protection Settings
 
 ip-protection-not-opted-in-button = Kregiñ ganti
+ip-protection-site-rules-header-1 =
+    .heading = Merañ reolennoù ar VPN
 
 ## IP Protection dialogs
 
 ip-protection-edit-site-rule-dialog =
     .buttonlabelaccept = Enrollañ
     .buttonaccesskeyaccept = E
+# VPN status refers to a state of 'always on' or 'always off' applied to a site
+ip-protection-site-rule-status-field =
+    .label = Statud ar VPN
 ip-protection-delete-site-rule-cancel =
     .label = Nullañ
 ip-protection-delete-site-rule-retry =
@@ -41,5 +94,8 @@ ip-protection-delete-site-rule-retry =
 
 ## IP Protection alerts
 
+vpn-paused-alert-title = VPN ehanet
 vpn-error-page-new-session = Kregiñ gant un estez nevez
+vpn-paused-alert-continue-wo-vpn-button = Kenderc’hel hep VPN
+vpn-error-alert-title = Ne ya ket en-dro ar VPN evit poent.
 vpn-error-alert-body = Klaskit en-dro diwezhatoc’h.
