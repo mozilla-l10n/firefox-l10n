@@ -15,8 +15,8 @@ download-utils-short-seconds =
 # Short form for minutes
 download-utils-short-minutes =
     { $timeValue ->
-        [one] м
-       *[other] м
+        [one] мин
+       *[other] мин
     }
 # Short form for hours
 download-utils-short-hours =
@@ -27,8 +27,8 @@ download-utils-short-hours =
 # Short form for days
 download-utils-short-days =
     { $timeValue ->
-        [one] к
-       *[other] к
+        [one] күн
+       *[other] күн
     }
 
 ##
@@ -40,14 +40,14 @@ download-utils-short-days =
 #   $transfer (string) - Transfer progress.
 #   $rate (string) - Rate number.
 #   $unit (string) - Rate unit.
-download-utils-status = { $timeLeft } — { $transfer } ({ $rate } { $unit }/сек)
+download-utils-status = { $timeLeft } — { $transfer } ({ $rate } { $unit }/с)
 # If download speed is a JavaScript Infinity value, this phrase is used
 # — is the "em dash" (long dash)
 # example: 4 minutes left — 1.1 of 11.1 GB (Really fast)
 # Variables:
 #   $timeLeft (string) - Time left.
 #   $transfer (string) - Transfer progress.
-download-utils-status-infinite-rate = { $timeLeft } — { $transfer } (Шынымен жылдам)
+download-utils-status-infinite-rate = { $timeLeft } — { $transfer } (Өте жылдам)
 # — is the "em dash" (long dash)
 # example: 4 minutes left — 1.1 of 11.1 GB
 # Variables:
@@ -63,14 +63,14 @@ download-utils-gigabyte = ГБ
 #   $progress (string) - Progress number.
 #   $total (string) - Total number.
 #   $totalUnits (string) - Total unit.
-download-utils-transfer-same-units = { $progress } бар, барлығы { $total } { $totalUnits }
+download-utils-transfer-same-units = { $progress } / { $total } { $totalUnits }
 # example: 11.1 MB of 3.3 GB
 # Variables:
 #   $progress (string) - Progress number.
 #   $progressUnits (string) - Progress unit.
 #   $total (string) - Total number.
 #   $totalUnits (string) - Total unit.
-download-utils-transfer-diff-units = { $progress } { $progressUnits } бар, барлығы { $total } { $totalUnits }
+download-utils-transfer-diff-units = { $progress } { $progressUnits } / { $total } { $totalUnits }
 # example: 111 KB
 # Variables:
 #   $progress (string) - Progress number.
@@ -80,7 +80,7 @@ download-utils-transfer-no-total = { $progress } { $progressUnits }
 # Variables:
 #   $time (string) - Time number.
 #   $unit (string) - Time unit.
-download-utils-time-pair = { $time }{ $unit }
+download-utils-time-pair = { $time } { $unit }
 # examples: 1m left; 11h left
 # Variables:
 #   $time (string) - Time left, including a unit
@@ -91,6 +91,6 @@ download-utils-time-left-single = { $time } қалды
 #   $time2 (string) - Smaller measure of time left, including a unit
 download-utils-time-left-double = { $time1 } { $time2 } қалды
 download-utils-time-few-seconds = Бірнеше секунд қалды
-download-utils-time-unknown = Қалған уақыты белгісіз
+download-utils-time-unknown = Қалған уақыт белгісіз
 # Displayed time for files finished yesterday
 download-utils-yesterday = Кеше

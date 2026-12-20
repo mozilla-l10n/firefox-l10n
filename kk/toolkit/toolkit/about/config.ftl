@@ -6,17 +6,17 @@
 ## These strings appear on the warning you see when first visiting about:config.
 
 about-config-intro-warning-title = Абайлап жалғастырыңыз
-about-config-intro-warning-text = Кеңейтілген баптауларды өзгерту { -brand-short-name } өнімділік немесе қауіпсіздігіне әсерін тигізуі мүмкін.
-about-config-intro-warning-checkbox = Осы параметрлерді өзгерту кезінде ескертіңіз
+about-config-intro-warning-text = Кеңейтілген баптауларды өзгерту { -brand-short-name } браузерінің өнімділігіне немесе қауіпсіздігіне әсер етуі мүмкін.
+about-config-intro-warning-checkbox = Бұл баптауларға қол жеткізуге әрекет жасағанда маған ескерту
 about-config-intro-warning-button = Тәуекелді қабылдап, жалғастыру
 
 ##
 
 # This is shown on the page before searching but after the warning is accepted.
-about-config-caution-text = Бұл баптауларды өзгерту { -brand-short-name } өнімділік немесе қауіпсіздігіне әсерін тигізуі мүмкін.
+about-config-caution-text = Бұл баптауларды өзгерту { -brand-short-name } браузерінің өнімділігіне немесе қауіпсіздігіне әсер етуі мүмкін.
 about-config-page-title = Кеңейтілген баптаулар
 about-config-search-input1 =
-    .placeholder = Баптау атынан іздеу
+    .placeholder = Баптау аты бойынша іздеу
 about-config-show-all = Барлығын көрсету
 about-config-show-only-modified = Тек өзгертілген баптауларды көрсету
 about-config-pref-add-button =
@@ -28,7 +28,7 @@ about-config-pref-edit-button =
 about-config-pref-save-button =
     .title = Сақтау
 about-config-pref-reset-button =
-    .title = Тастау
+    .title = Әдепкі мәніне қайтару
 about-config-pref-delete-button =
     .title = Өшіру
 
@@ -46,6 +46,6 @@ about-config-pref-add-type-string = Жол
 ##   $value (String): The full value of the preference.
 
 about-config-pref-accessible-value-default =
-    .aria-label = { $value } (бастапқы)
+    .aria-label = { $value } (әдепкі)
 about-config-pref-accessible-value-custom =
-    .aria-label = { $value } (таңдауыңызша)
+    .aria-label = { $value } (өзгертілген)

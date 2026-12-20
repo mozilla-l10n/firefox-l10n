@@ -4,5 +4,5 @@
 
 pdf-features-notification =
     .aria-label = Ескерту
-    .heading = { -brand-short-name } ішінде PDF файлдарымен жұмыс енді оңайырақ болды.
-pdf-features-notification-message = Бөліп жіберу, біріктіру және т.б. <a data-l10n-name="features-link">PDF мүмкіндіктерін көру</a>
+    .heading = { -brand-short-name } браузерінде PDF файлдарымен жұмыс істеу оңайырақ болды.
+pdf-features-notification-message = Файлдарды бөліңіз, біріктіріңіз және басқа құралдарды пайдаланыңыз. <a data-l10n-name="features-link">PDF мүмкіндіктерін көру</a>

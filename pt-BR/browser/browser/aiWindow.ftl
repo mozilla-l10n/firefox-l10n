@@ -554,12 +554,42 @@ smartwindow-tasks-notification-created-body =
         [one] Agora monitorando { $site } e { $extraCount } outra página. Você receberá uma notificação como esta quando houver uma correspondência.
        *[other] Agora monitorando { $site } e outras { $extraCount } páginas. Você receberá uma notificação como esta quando houver uma correspondência.
     }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Esta tarefa foi pausada automaticamente após { $days } dia sem encontrar correspondências. Você pode retomar quando quiser.
+       *[other] Esta tarefa foi pausada automaticamente após { $days } dias sem encontrar correspondências. Você pode retomar quando quiser.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Esta tarefa foi pausada automaticamente após { $days } dia. Você pode retomar quando quiser.
+       *[other] Esta tarefa foi pausada automaticamente após { $days } dias. Você pode retomar quando quiser.
+    }
+smartwindow-tasks-notification-resume = Retomar
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Não foi possível executar esta tarefa. Verifique.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-name =
     .label = Nome da tarefa
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Descreva em detalhes a mudança que você quer monitorar.
+    .label = Notificar quando
+    .placeholder = Exemplos: novos fones de ouvido JBL Tune 670NC por menos de $500. Receita de lasanha aparece na página inicial do blog.
 smartwindow-tasks-form-frequency-label = Frequência de verificação
 smartwindow-tasks-form-day-label = Dia
 

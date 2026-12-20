@@ -46,7 +46,7 @@
 -firefox-suggest-brand-name = Firefox Suggest
 # ”Home" can be localized, “Firefox” must be treated as a brand
 # and kept in English.
--firefox-home-brand-name = Firefox үй парағы
+-firefox-home-brand-name = Firefox басты беті
 # View" can be localized, “Firefox” must be treated as a brand
 # and kept in English.
 -firefoxview-brand-name = Firefox View

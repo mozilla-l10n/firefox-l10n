@@ -9,13 +9,13 @@ download-ui-confirm-title = Барлық жүктемелерден бас та�
 
 download-ui-confirm-quit-cancel-downloads =
     { $downloadsCount ->
-        [1] Шығатын болсаңыз, бір жүктелу аяқталмайды. Шынымен шығу керек пе?
-       *[other] Шығатын болсаңыз, бірнеше ({ $downloadsCount }) жүктелу аяқталмайды. Шынымен шығу керек пе?
+        [1] Қазір шықсаңыз, 1 жүктемеден бас тартылады. Шығу керек пе?
+       *[other] Қазір шықсаңыз, { $downloadsCount } жүктемеден бас тартылады. Шығу керек пе?
     }
 download-ui-confirm-quit-cancel-downloads-mac =
     { $downloadsCount ->
-        [1] Шығатын болсаңыз, бір жүктелу аяқталмайды. Шынымен шығу керек пе?
-       *[other] Шығатын болсаңыз, бірнеше ({ $downloadsCount }) жүктелу аяқталмайды. Шынымен шығу керек пе?
+        [1] Қолданбадан қазір шықсаңыз, 1 жүктемеден бас тартылады. Шығу керек пе?
+       *[other] Қолданбадан қазір шықсаңыз, { $downloadsCount } жүктемеден бас тартылады. Шығу керек пе?
     }
 download-ui-dont-quit-button =
     { PLATFORM() ->
@@ -24,57 +24,57 @@ download-ui-dont-quit-button =
     }
 download-ui-confirm-offline-cancel-downloads =
     { $downloadsCount ->
-        [1] Дербес жұмыс істеу режиміне өту кезінде бір жүктелу аяқталмай қалады. Шынымен осыны қалайсыз ба?
-       *[other] Дербес жұмыс істеу режиміне өту кезінде бірнеше ({ $downloadsCount }) жүктелу аяқталмай қалады. Шынымен осыны қалайсыз ба?
+        [1] Дербес жұмыс істеу режиміне қазір өтсеңіз, 1 жүктемеден бас тартылады. Бұл режимге өту керек пе?
+       *[other] Дербес жұмыс істеу режиміне қазір өтсеңіз, { $downloadsCount } жүктемеден бас тартылады. Бұл режимге өту керек пе?
     }
-download-ui-dont-go-offline-button = Байланысты үзбеу
+download-ui-dont-go-offline-button = Желіде қалу
 download-ui-confirm-leave-private-browsing-windows-cancel-downloads =
     { $downloadsCount ->
-        [1] Егер қазір барлық жекелік шолу терезелерін жапсаңыз, 1 жүктемеден бас тартылады. Жекелік шолу режимінен шығуды шынымен қалайсыз ба?
-       *[other] Егер қазір барлық жекелік шолу терезелерін жапсаңыз, { $downloadsCount } жүктемеден бас тартылады. Жекелік шолу режимінен шығуды шынымен қалайсыз ба?
+        [1] Қазір барлық жекелік шолу терезелерін жапсаңыз, 1 жүктемеден бас тартылады. Жекелік шолу режимінен шығу керек пе?
+       *[other] Қазір барлық жекелік шолу терезелерін жапсаңыз, { $downloadsCount } жүктемеден бас тартылады. Жекелік шолу режимінен шығу керек пе?
     }
 download-ui-dont-leave-private-browsing-button = Жекелік шолу режимінде қалу
 download-ui-cancel-downloads-ok =
     { $downloadsCount ->
-        [1] Бір жүктелуді болдырмау
-       *[other] Бірнеше ({ $downloadsCount }) жүктелуді болдырмау
+        [1] 1 жүктемеден бас тарту
+       *[other] { $downloadsCount } жүктемеден бас тарту
     }
 download-ui-confirm-cancel-button = Бас тарту
 download-ui-confirm-quit-title =
     { PLATFORM() ->
         [windows]
             { $downloadsCount ->
-                [1] 1 жүктеуді тоқтатып, { -brand-short-name } жұмысын аяқтау керек пе?
-               *[other] { $downloadsCount } жүктеуді тоқтатып, { -brand-short-name } жұмысын аяқтау керек пе?
+                [1] 1 жүктемені тоқтатып, { -brand-short-name } қолданбасының жұмысын аяқтау керек пе?
+               *[other] { $downloadsCount } жүктемені тоқтатып, { -brand-short-name } қолданбасының жұмысын аяқтау керек пе?
             }
        *[other]
             { $downloadsCount ->
-                [1] 1 жүктеуді тоқтатып, { -brand-short-name } ішінен шығу керек пе?
-               *[other] { $downloadsCount } жүктеуді тоқтатып, { -brand-short-name } ішінен шығу керек пе?
+                [1] 1 жүктемені тоқтатып, { -brand-short-name } қолданбасынан шығу керек пе?
+               *[other] { $downloadsCount } жүктемені тоқтатып, { -brand-short-name } қолданбасынан шығу керек пе?
             }
     }
-download-ui-confirm-quit-message = { -brand-short-name } қайта ашылған кезде жүктеулерді жалғастыруға тырысады, бірақ орындалу барысы жоғалуы мүмкін.
+download-ui-confirm-quit-message = { -brand-short-name } қолданбасы қайта ашылғанда, жүктемелерді жалғастыруға тырысады. Жүктеп алынған бөліктер сақталмауы мүмкін.
 download-ui-confirm-quit-button =
     { PLATFORM() ->
-        [windows] { -brand-short-name } жұмысын аяқтау
-       *[other] { -brand-short-name } жұмысын аяқтау
+        [windows] { -brand-short-name } қолданбасының жұмысын аяқтау
+       *[other] { -brand-short-name } қолданбасынан шығу
     }
 download-ui-confirm-offline-title =
     { $downloadsCount ->
-        [1] 1 жүктемені тоқтатып, желіден тыс режимге өту керек пе?
-       *[other] { $downloadsCount } жүктемені тоқтатып, желіден тыс режимге өту керек пе?
+        [1] 1 жүктемені тоқтатып, дербес жұмыс істеу режиміне өту керек пе?
+       *[other] { $downloadsCount } жүктемені тоқтатып, дербес жұмыс істеу режиміне өту керек пе?
     }
-download-ui-confirm-offline-message = { -brand-short-name } сіз желіге қайта қосылған кезде жүктеулерді жалғастыруға тырысады, бірақ орындалу барысы жоғалуы мүмкін.
-download-ui-confirm-offline-button = Желіден тыс режиміне өту
+download-ui-confirm-offline-message = Желіге қайта қосылғанда, { -brand-short-name } қолданбасы жүктемелерді жалғастыруға тырысады. Жүктеп алынған бөліктер сақталмауы мүмкін.
+download-ui-confirm-offline-button = Дербес жұмыс істеу режиміне өту
 download-ui-confirm-private-browsing-title =
     { $downloadsCount ->
-        [1] 1 жүктемені тоқтатып, бұл Жекелік режимі терезесін жабу керек пе?
-       *[other] { $downloadsCount } жүктемені тоқтатып, бұл Жекелік режимі терезесін жабу керек пе?
+        [1] 1 жүктемені тоқтатып, осы жекелік шолу терезесін жабу керек пе?
+       *[other] { $downloadsCount } жүктемені тоқтатып, осы жекелік шолу терезесін жабу керек пе?
     }
 download-ui-confirm-private-browsing-message =
     { $downloadsCount ->
-        [1] Бұл жүктеуді жалғастыра алмайтын боласыз.
-       *[other] Бұл жүктеулерді жалғастыра алмайтын боласыз.
+        [1] Бұл жүктемені кейін жалғастыру мүмкін болмайды.
+       *[other] Бұл жүктемелерді кейін жалғастыру мүмкін болмайды.
     }
 download-ui-confirm-private-browsing-button = Терезені жабу
 
@@ -83,4 +83,4 @@ download-ui-confirm-private-browsing-button = Терезені жабу
 download-ui-file-executable-security-warning-title = Орындалатын файлды ашу керек пе?
 # Variables:
 #   $executable (String): The executable file to be opened.
-download-ui-file-executable-security-warning = "{ $executable }" орындалатын файл болып табылады. Орындалатын файлдардың ішінде вирустар немесе басқа арамдық мақсаттарымен жасалған зиянды код болуы мүмкін. Осы файлды ашқанда мұқият болыңыз. "{ $executable }" файлын орындау керек пе?
+download-ui-file-executable-security-warning = «{ $executable }» — орындалатын файл. Орындалатын файлдарда компьютеріңізге зиян келтіруі мүмкін вирустар немесе басқа зиянды код болуы ықтимал. Мұндай файлды ашқанда абай болыңыз. «{ $executable }» файлын іске қосу керек пе?
