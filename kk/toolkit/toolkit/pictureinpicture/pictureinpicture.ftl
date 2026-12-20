@@ -14,31 +14,31 @@ pictureinpicture-player-title = Суреттегі сурет
 
 pictureinpicture-pause-btn =
     .aria-label = Аялдату
-    .tooltip = Аялдату (бос аралық пернесі)
+    .tooltip = Аялдату (бос орын пернесі)
 pictureinpicture-play-btn =
     .aria-label = Ойнату
-    .tooltip = Ойнату (бос аралық пернесі)
+    .tooltip = Ойнату (бос орын пернесі)
 pictureinpicture-mute-btn =
     .aria-label = Дыбысын сөндіру
     .tooltip = Дыбысын сөндіру ({ $shortcut })
 pictureinpicture-unmute-btn =
-    .aria-label = Даусын қосу
-    .tooltip = Даусын қосу ({ $shortcut })
+    .aria-label = Дыбысын қосу
+    .tooltip = Дыбысын қосу ({ $shortcut })
 pictureinpicture-unpip-btn =
-    .aria-label = Қайта бетке жіберу
-    .tooltip = Қайта бетке
+    .aria-label = Видеоны бетке қайтару
+    .tooltip = Бетке қайтару
 pictureinpicture-close-btn =
     .aria-label = Жабу
     .tooltip = Жабу ({ $shortcut })
 pictureinpicture-subtitles-btn =
-    .aria-label = Субтитрлар
-    .tooltip = Субтитрлар
+    .aria-label = Субтитрлер
+    .tooltip = Субтитрлер
 pictureinpicture-fullscreen-btn2 =
     .aria-label = Толық экран
-    .tooltip = Толық экран (қос шерту немесе { $shortcut })
+    .tooltip = Толық экран (екі рет шерту немесе { $shortcut })
 pictureinpicture-exit-fullscreen-btn2 =
     .aria-label = Толық экраннан шығу
-    .tooltip = Толық экраннан шығу (қос шерту немесе { $shortcut })
+    .tooltip = Толық экраннан шығу (екі рет шерту немесе { $shortcut })
 
 ##
 
@@ -66,10 +66,10 @@ pictureinpicture-playback-rate-btn =
 # This string is never displayed on the window. Is intended to be announced by
 # a screen reader whenever a user opens the subtitles settings panel
 # after selecting the subtitles button.
-pictureinpicture-subtitles-panel-accessible = Субтитрар баптаулары
+pictureinpicture-subtitles-panel-accessible = Субтитр баптаулары
 pictureinpicture-subtitles-toggle =
-    .label = Субтитрлар
-pictureinpicture-subtitles-label = Субтитрлар
+    .label = Субтитрлер
+pictureinpicture-subtitles-label = Субтитрлер
 # This string is never displayed on the window. Is intended to be announced by
 # a screen reader whenever a user opens the playback speed settings panel
 # after selecting the playback speed button.
@@ -91,12 +91,12 @@ pictureinpicture-playback-rate-preset = { NUMBER($rate, minimumFractionDigits: 1
 pictureinpicture-font-size-group =
     .label = Қаріп өлшемі
 pictureinpicture-font-size-small-radio =
-    .label = Кішкентай
+    .label = Кіші
 pictureinpicture-font-size-medium-radio =
     .label = Орташа
 pictureinpicture-font-size-large-radio =
     .label = Үлкен
 pictureinpicture-font-size-label = Қаріп өлшемі
-pictureinpicture-font-size-small = Кішкентай
+pictureinpicture-font-size-small = Кіші
 pictureinpicture-font-size-medium = Орташа
 pictureinpicture-font-size-large = Үлкен

@@ -298,7 +298,13 @@ appmenuitem-report-broken-site =
 appmenuitem-sign-in-account = Kennaskit ouzh ho kont
 appmenuitem-monitor-title = { -monitor-brand-short-name }
 appmenuitem-relay-title = { -relay-brand-short-name }
+# Shown in place of appmenuitem-relay-title2 when the user has signed up for Relay.
+appmenuitem-relay-title-signed-in = Gwelout an aliasoù chomlec’h postel
 appmenuitem-relay-description = Kuzhit ho chomlec’h postel hag ho niverenn bellgomz gwirion
+appmenuitem-services-relay-description = Digeriñ taolenn-vourzh an aliasoù chomlec’h postel
+appmenuitem-vpn-title2 = Kuzhit ho lec’hiadur gant { -mozilla-vpn-brand-name }
+# Shown in place of appmenuitem-vpn-title2 when the user has signed up for VPN.
+appmenuitem-vpn-title-signed-in1 = Pellgargañ { -mozilla-vpn-brand-name }
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
 
 ## Profiles panel

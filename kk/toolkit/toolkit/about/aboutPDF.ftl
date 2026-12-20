@@ -16,7 +16,7 @@ about-pdf-dropzone-error-generic = Файлды жүктеп салу сәтсі
 about-pdf-browse-files =
     .label = Файлдарды таңдау
 # Title of the system file picker opened by the “Browse files” button.
-about-pdf-file-picker-title = PDF ашу
+about-pdf-file-picker-title = PDF файлын ашу
 about-pdf-promo =
     .heading = { -brand-short-name } браузерін негізгі PDF өңдегішіңіз етіп орнатыңыз
     .message = PDF файлдарын { -brand-short-name } браузерінде ашып, негізгі әрекеттерді бір жерден орындаңыз: мәтінді белгілеңіз, қол қойыңыз, файлдарды біріктіріңіз және түсініктемелер қосыңыз.

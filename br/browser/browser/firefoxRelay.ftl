@@ -27,7 +27,7 @@ firefox-relay-use-mask-title = Ober gant aliasoù chomlec’h postel { -relay-br
 # This is followed, on a new line, by firefox-relay-opt-in-subtitle-b
 firefox-relay-opt-in-title-b = Tapit un alias digoust evit ho chomlec’h postel
 firefox-relay-opt-in-confirmation-enable-button =
-    .label = Ober gant alias ar chomlec’h postel
+    .label = Ober gant an alias chomlec’h postel
     .accesskey = O
 firefox-relay-opt-in-confirmation-disable =
     .label = Na ziskouez din an dra-se en-dro
@@ -48,6 +48,7 @@ firefox-relay-and-fxa-popup-notification-header-with-domain = Tapit un alias dig
 
 ## The "with-domain-and-value-prop" variation of the Relay offer popup
 
+firefox-relay-and-fxa-popup-notification-second-sentence-with-domain-and-value-prop = Krouit ho kont pe kennaskit ouzh ho kont da gentañ evit implijout un alias chomlec’h postel.
 firefox-relay-and-fxa-opt-in-confirmation-enable-button-with-domain-and-value-prop =
     .label = War-lerc’h
     .accesskey = W

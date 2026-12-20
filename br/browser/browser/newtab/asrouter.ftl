@@ -268,9 +268,22 @@ multi-cta-fox-doodle-title = Donemat en-dro
 multi-cta-fox-doodle-set-default-checkbox = Lakaat { -brand-short-name } da verdeer dre ziouer
 multi-cta-fox-doodle-start-browsing-primary-button-label = Kregiñ gant ar merdeiñ
 
+## Windows 10 EoS Sync messages group 1 toast notification
+
+windows-10-eos-sync-toast-primary-label = Kregiñ ganti
+
+## Windows 10 EoS sync messages group 2 feature callouts
+
+windows-10-eos-sync-callout-get-started-button = Kregiñ ganti
+
 ## Windows 10 EoS Sync messages group 2 toast notification
 
 windows-10-eos-feature-toast-whats-new-button = Gwelout ar pezh a zo nevez
+
+## Firefox Relay 50 Masks Announcement
+
+# "on us" in this context means "for free" or "at no cost"
+relay-50-masks-announcement-title = 50 alias chomlec’h postel digoust
 
 ## Nova Early Access Infobar
 

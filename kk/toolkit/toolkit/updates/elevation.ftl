@@ -4,17 +4,17 @@
 # This is temporary until bug 1521632 is fixed
 
 elevation-update-wizard =
-    .title = Бағдарламалық қамтаманы жаңарту
+    .title = Бағдарламаны жаңарту
 elevation-details-link-label =
-    .value = Көбірек білу
-elevation-error-manual = Сіз { -brand-short-name } келесі сілтемеден өтіп, соңғы нұсқасын жүктеу арқылы қолмен жаңарта аласыз:
+    .value = Толық ақпарат
+elevation-error-manual = { -brand-short-name } қолданбасын қолмен жаңарту үшін мына сілтемеге өтіп, соңғы нұсқасын жүктеп алыңыз:
 elevation-finished-page = Жаңарту орнатуға дайын
-elevation-finished-background-page = { -brand-short-name } үшін қауіпсіздік пен тұрақтылық жаңартуы жүктелді, және ол орнатылуға дайын.
+elevation-finished-background-page = { -brand-short-name } қолданбасының қауіпсіздігі мен тұрақтылығын жақсартатын жаңарту жүктеп алынды және орнатуға дайын.
 elevation-finished-background = Жаңарту:
-elevation-more-elevated = Бұл жаңарту әкімшілік құқықтарды талап етеді. Бұл жаңарту { -brand-short-name } келесі рет іске қосылған кезде орнатылатын болады. Сіз { -brand-short-name } қазір қайта қосуды, қайта қосуды кейінге қалдырып, жұмысты жалғастыруды немесе бұл жаңартудан бас тартуды қалай аласыз.
-sandbox-missing-unprivileged-namespaces = { -brand-short-name } өнімінің кейбір қауіпсіздік мүмкіндіктері ағымдағы операциялық жүйеде азырақ қорғауды ұсынуы мүмкін.
+elevation-more-elevated = Бұл жаңартуды орнату үшін әкімші құқықтары қажет. Жаңарту { -brand-short-name } қолданбасы келесі рет іске қосылғанда орнатылады. { -brand-short-name } қолданбасын қазір қайта іске қоса аласыз, жұмысты жалғастырып кейін қайта іске қоса аласыз немесе бұл жаңартудан бас тарта аласыз.
+sandbox-missing-unprivileged-namespaces = Қазіргі операциялық жүйеңізде { -brand-short-name } браузерінің кейбір қауіпсіздік мүмкіндіктері төменірек қорғаныс деңгейін қамтамасыз етуі мүмкін.
 sandbox-unprivileged-namespaces-dismiss-button =
-    .label = Келесіде көрсетпеу
-    .accesskey = д
+    .label = Қайта көрсетпеу
+    .accesskey = к
 sandbox-unprivileged-namespaces-howtofix = Бұл мәселені қалай шешуге болады
-sandbox-content-disabled-warning = Қауіпсіздік құмсалғышы сөндірілген. Конфигурацияңызға қолдау көрсетілмейді және ол қауіпсіз емес.
+sandbox-content-disabled-warning = Қауіпсіздік құмсалғышы сөндірілген. Бұл баптау қолдау көрсетілетін баптауларға жатпайды және қорғаныс деңгейін төмендетеді.

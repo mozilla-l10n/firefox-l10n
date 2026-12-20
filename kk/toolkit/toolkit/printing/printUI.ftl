@@ -2,9 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-printui-title = Баспаға шығару
+printui-title = Басып шығару
 # Dialog title to prompt the user for a filename to save print to PDF.
-printui-save-to-pdf-title = Қалайша сақтау
+printui-save-to-pdf-title = Басқаша сақтау
 # Variables
 # $sheetCount (integer) - Number of paper sheets
 printui-sheets-count =
@@ -15,15 +15,15 @@ printui-page-range-all = Барлығы
 printui-page-range-current = Ағымдағы
 printui-page-range-odd = Тақ
 printui-page-range-even = Жұп
-printui-page-range-custom = Таңдауыңызша
-printui-page-range-label = Парақтар
+printui-page-range-custom = Теңшелетін
+printui-page-range-label = Беттер
 printui-page-range-picker =
-    .aria-label = Парақтар ауқымын таңдау
+    .aria-label = Беттер ауқымын таңдау
 printui-page-custom-range-input =
-    .aria-label = Таңдауыңызша парақтар ауқымын енгізу
-    .placeholder = мыс. 2-6, 9, 12-16
+    .aria-label = Басып шығарылатын беттер ауқымын енгізу
+    .placeholder = мысалы, 2-6, 9, 12-16
 # Section title for the number of copies to print
-printui-copies-label = Көшірмелер
+printui-copies-label = Көшірмелер саны
 printui-orientation = Бағыт
 printui-orientation-control =
     .aria-label = Бағыт
@@ -36,27 +36,27 @@ printui-portrait-2 =
 printui-landscape = Жатық
 printui-portrait = Тік
 # Section title for the printer or destination device to target
-printui-destination-label = Мақсаты
+printui-destination-label = Басып шығару орны
 printui-destination-pdf-label = PDF ретінде сақтау
-printui-more-settings = Көбірек баптаулар
+printui-more-settings = Қосымша баптаулар
 printui-less-settings = Азырақ баптаулар
 printui-paper-size-label = Қағаз өлшемі
 # Section title (noun) for the print scaling options
 printui-scale = Масштаб
-printui-scale-fit-to-page-width = Парақтың енімен
+printui-scale-fit-to-page-width = Бет еніне сыйдыру
 # Label for input control where user can set the scale percentage
 printui-scale-pcent = Масштаб
 # Section title (noun) for the two-sided print options
-printui-two-sided-printing = Екі жақты баспа
+printui-two-sided-printing = Екі жақты басып шығару
 printui-two-sided-printing-off = Сөндірулі
 # Flip the sheet as if it were bound along its long edge.
-printui-two-sided-printing-long-edge = Ұзын жақтан аудару
+printui-two-sided-printing-long-edge = Ұзын жиегімен аудару
 # Flip the sheet as if it were bound along its short edge.
-printui-two-sided-printing-short-edge = Қысқа жақтан аудару
+printui-two-sided-printing-short-edge = Қысқа жиегімен аудару
 # Section title for miscellaneous print options
-printui-options = Опциялар
-printui-headers-footers-checkbox = Үстіңгі және астыңғы тақырыптамаларды баспаға шығару
-printui-backgrounds-checkbox = Фондарды баспаға шығару
+printui-options = Баптаулар
+printui-headers-footers-checkbox = Жоғарғы және төменгі колонтитулдарды басып шығару
+printui-backgrounds-checkbox = Фондарды басып шығару
 
 ## The "Format" section, select a version of the website to print. Radio
 ## options to select between the original page, selected text only, or a version
@@ -67,21 +67,21 @@ printui-source-label = Пішімі
 # Option for printing the original page.
 printui-source-radio = Түпнұсқа
 # Option for printing just the content a user selected prior to printing.
-printui-selection-radio = Таңдалған
+printui-selection-radio = Таңдалған бөлік
 # Option for "simplifying" the page by printing the Reader View version.
-printui-simplify-page-radio = Жеңілдетілген
+printui-simplify-page-radio = Ықшамдалған
 
 ##
 
 printui-color-mode-label = Түс режимі
 printui-color-mode-color = Түс
-printui-color-mode-bw = Қара және ақ
-printui-margins = Шеттер
-printui-margins-default = Бастапқы
-printui-margins-min = Минималды
+printui-color-mode-bw = Ақ-қара
+printui-margins = Шет өрістері
+printui-margins-default = Әдепкі
+printui-margins-min = Ең аз
 printui-margins-none = Жоқ
-printui-margins-custom-inches = Таңдауыңызша (дюйм)
-printui-margins-custom-mm = Таңдауыңызша (мм)
+printui-margins-custom-inches = Теңшелетін (дюйм)
+printui-margins-custom-mm = Теңшелетін (мм)
 printui-margins-custom-top = Жоғарғы
 printui-margins-custom-top-inches = Жоғарғы (дюйм)
 printui-margins-custom-top-mm = Жоғарғы (мм)
@@ -94,21 +94,21 @@ printui-margins-custom-left-mm = Сол жақ (мм)
 printui-margins-custom-right = Оң жақ
 printui-margins-custom-right-inches = Оң жақ (дюйм)
 printui-margins-custom-right-mm = Оң жақ (мм)
-printui-system-dialog-link = Жүйелік сұхбатын қолданып, баспаға шығару…
-printui-primary-button = Баспаға шығару
+printui-system-dialog-link = Жүйелік сұхбат терезесі арқылы басып шығару…
+printui-primary-button = Басып шығару
 printui-primary-button-save = Сақтау
 printui-cancel-button = Бас тарту
 printui-close-button = Жабу
-printui-loading = Алдын ала қарауды дайындау
+printui-loading = Алдын ала көрініс дайындалуда
 # Reported by screen readers and other accessibility tools to indicate that
 # the print preview has focus.
 printui-preview-label =
-    .aria-label = Алдын-ала қарау
-printui-pages-per-sheet = Беттегі парақтар саны
+    .aria-label = Басып шығаруды алдын ала қарау
+printui-pages-per-sheet = Бір парақтағы беттер саны
 # This is shown next to the Print button with an indefinite loading spinner
 # when the user prints a page and it is being sent to the printer.
-printui-print-progress-indicator = Баспаға шығару…
-printui-print-progress-indicator-saving = Сақтау…
+printui-print-progress-indicator = Басып шығарылуда…
+printui-print-progress-indicator-saving = Сақталуда…
 
 ## Paper sizes that may be supported by the Save to PDF destination:
 
@@ -130,8 +130,8 @@ printui-paper-tabloid = Tabloid
 
 printui-error-invalid-scale = Масштаб 10 мен 200 арасындағы сан болуы керек.
 printui-error-invalid-margin = Таңдалған қағаз өлшемі үшін жарамды шет өрісін енгізіңіз.
-printui-error-invalid-copies = Көшірмелер 1 мен 10000 арасындағы сан болуы керек.
+printui-error-invalid-copies = Көшірмелер саны 1 мен 10000 аралығында болуы керек.
 # Variables
 # $numPages (integer) - Number of pages
-printui-error-invalid-range = Ауқым 1 мен { $numPages } арасындағы сан болуы керек.
-printui-error-invalid-start-overflow = "Бастап" бет нөмірі "дейін" бет нөмірінен кіші болуы тиіс.
+printui-error-invalid-range = Бет нөмірлері 1 мен { $numPages } аралығында болуы керек.
+printui-error-invalid-start-overflow = Бастапқы беттің нөмірі соңғы беттің нөмірінен кіші болуы керек.

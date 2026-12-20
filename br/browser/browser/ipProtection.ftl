@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Buttons used for all feature introduction callouts
+
+ipprotection-feature-introduction-button-get-started = Kregiñ ganti
+
+## Panel
+
+unauthenticated-get-started = Kregiñ ganti
+
 ## Location controls
 
 # The button displays the selected VPN location.
@@ -16,6 +24,10 @@ ipprotecion-locations-subview-recommended-label = Erbedet
 ipprotection-connection-status-generic-error-description = Klaskit en-dro en un nebeut munutennoù.
 ipprotection-connection-status-generic-error-try-again = Klaskit en-dro diwezhatoc’h.
 ipprotection-connection-status-try-again-button = Klask en-dro
+
+## IP Protection Settings
+
+ip-protection-not-opted-in-button = Kregiñ ganti
 
 ## IP Protection dialogs
 

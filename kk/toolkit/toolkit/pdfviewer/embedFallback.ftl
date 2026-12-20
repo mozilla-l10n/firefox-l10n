@@ -9,4 +9,4 @@
 ### their PDF handling settings.
 
 pdfjs-embed-fallback-message = Бұл PDF файлын мұнда көрсету мүмкін емес.
-pdfjs-embed-fallback-open-button = PDF ашу
+pdfjs-embed-fallback-open-button = PDF файлын ашу
