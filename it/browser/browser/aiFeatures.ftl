@@ -7,6 +7,25 @@ smart-window-block-title = Bloccare la funzionalità { -smart-window-brand-name(
 smart-window-block-description-both = Le chat e le memorie delle { -smart-window-brand-name } verranno eliminate.
 smart-window-block-description-chats = Le chat delle { -smart-window-brand-name } verranno eliminate.
 smart-window-block-description-memories = Le memorie delle { -smart-window-brand-name } verranno eliminate.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Crea widget da aggiungere alla pagina iniziale o alla barra laterale. Per proteggere la tua privacy, Mozilla non può accedere ai tuoi widget.
+    .label = Widget personalizzati
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Widget personalizzati
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Widget personalizzati
 ai-window-features-group =
     .description = Fai domande, confronta pagine e ricevi suggerimenti personalizzati con l’assistente integrato.
     .label = { -smart-window-brand-name(form: "uppercase-singular") }

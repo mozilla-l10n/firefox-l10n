@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Controlla direttamente nell
 experimental-features-copy-clean-link =
     .label = Imposta “Copia link pulito” come opzione di copia predefinita
 experimental-features-copy-clean-link-description = Rimuove automaticamente elementi superflui ed elementi traccianti dai link quando li copi, impostando “Copia link pulito” come modalità di copia predefinita.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widget personalizzati
+experimental-features-custom-widgets-description = Crea widget per la pagina iniziale o la barra laterale semplicemente descrivendo ciò che desideri, ad esempio un tracker delle abitudini o un contatore di parole. Per proteggere la tua privacy, Mozilla non può accedere ai tuoi widget.<br/><a data-l10n-name="learn-more">Ulteriori informazioni</a><br/><a data-l10n-name="connect">Condividi il tuo feedback</a>
