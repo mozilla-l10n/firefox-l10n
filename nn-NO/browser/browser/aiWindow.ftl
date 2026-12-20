@@ -518,6 +518,10 @@ smartwindow-tasks-panel-result-no-match = Ingen treff
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Klarte ikkje å sjekke
 smartwindow-tasks-panel-create = Opprett oppgåve
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Opprett oppgåve
+    .title = Du har nådd grensa for talet på aktive oppgåver. Set ei oppgåve på pause eller slett henne for å leggje til ei ny.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Opprett ei oppgåve
 smartwindow-tasks-panel-manage = Handsam oppgåver
@@ -596,6 +600,7 @@ smartwindow-tasks-form-required-note = * Påkravd
 
 smartwindow-tasks-page-title = Oppgåver
 smartwindow-tasks-page-create-button = Opprett oppgåve
+smartwindow-tasks-page-empty-title = Følg med på det som er viktig
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiv
 # Heading for the group of paused tasks on the Tasks page.
@@ -610,8 +615,24 @@ smartwindow-tasks-page-group-count-of-limit = { $count } av { $limit }
 # Variables:
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Vis { $count } til
+       *[other] Vis { $count } til
+    }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Vis mindre
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Skriv inn eit namn for denne oppgåva.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Skriv inn ein gyldig URL.
 
 ## Accessibility - ARIA labels and accessibility text
 
