@@ -3,35 +3,35 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 styleeditor-new-button =
-    .tooltiptext = Құжат үшін жаңа стильдер тізімін жасау мен іске асыру
+    .tooltiptext = Жаңа стильдер кестесін жасап, құжатқа қосу
     .accesskey = Ж
 styleeditor-import-button =
-    .tooltiptext = Құжат үшін бар болып тұрған стильдер тізімін импорттау мен іске асыру
+    .tooltiptext = Бар стильдер кестесін импорттап, құжатқа қосу
     .accesskey = И
 styleeditor-filter-input =
-    .placeholder = Стиль кестелерін сүзгілеу
+    .placeholder = Стильдер кестелерін сүзгілеу
 styleeditor-visibility-toggle =
-    .tooltiptext = Стильдер тізімінің көрінуін іске қосу не өшіру
+    .tooltiptext = Стильдер кестесін көрсету немесе жасыру
     .accesskey = С
 styleeditor-visibility-toggle-system =
-    .tooltiptext = Жүйелік стильдер кестелерін сөндіру мүмкін емес
+    .tooltiptext = Жүйелік стильдер кестелерін өшіру мүмкін емес
 styleeditor-save-button = Сақтау
-    .tooltiptext = Бұл стильдер тізмін файлға сақтау
+    .tooltiptext = Осы стильдер кестесін файлға сақтау
     .accesskey = С
 styleeditor-options-button =
-    .tooltiptext = Стильдер түзетуші баптаулары
-styleeditor-at-rules = At-ережелері
-styleeditor-no-stylesheet = Бұл парақта стильдер тізімі жоқ.
-styleeditor-no-stylesheet-tip = Мүмкін, келесіні қыласыз: <a data-l10n-name="append-new-stylesheet">жаңа стильдер тізімін іске асыру</a>?
+    .tooltiptext = Стильдер түзеткішінің баптаулары
+styleeditor-at-rules = @ ережелері
+styleeditor-no-stylesheet = Бұл бетте стильдер кестесі жоқ.
+styleeditor-no-stylesheet-tip = <a data-l10n-name="append-new-stylesheet">Жаңа стильдер кестесін қосқыңыз</a> келе ме?
 styleeditor-open-link-new-tab =
     .label = Сілтемені жаңа бетте ашу
 styleeditor-copy-url =
-    .label = Сілтемесін көшіріп алу
+    .label = URL адресін көшіру
 styleeditor-find =
     .label = Іздеу
     .accesskey = з
 styleeditor-find-again =
-    .label = Қайта табу
+    .label = Қайта іздеу
     .accesskey = а
 styleeditor-go-to-line =
     .label = Жолға өту…
@@ -48,11 +48,11 @@ styleeditor-stylesheet-rule-count =
     }
 # Title for the pretty print button in the editor footer.
 styleeditor-pretty-print-button =
-    .title = Стильдер кестесін әдемілеп шығару
+    .title = Стильдер кестесін оқуға ыңғайлы етіп пішімдеу
 # Title for the pretty print button in the editor footer, when it's disabled
 styleeditor-pretty-print-button-disabled =
-    .title = Тек CSS файлдарын әдемілеп шығаруға болады
+    .title = Тек CSS файлдарын оқуға ыңғайлы етіп пішімдеуге болады
 # Title for the pretty print button in the editor footer, when it's disabled because
 # the stylesheet is read-only
 styleeditor-pretty-print-button-disabled-read-only =
-    .title = Тек оқуға арналған стиль кестесін әдемі басып шығару мүмкін емес.
+    .title = Тек оқуға арналған стильдер кестесін қайта пішімдеу мүмкін емес.

@@ -9,17 +9,17 @@
 
 perftools-intro-title = Профильдеуші баптаулары
 perftools-intro-description =
-    Жазу profiler.firefox.com жаңа бетте ашады. Барлық деректер
-    жергілікті сақталады, бірақ сіз олармен бөлісу үшін оларды жүктеп жіберуді таңдай аласыз.
+    Жазба profiler.firefox.com сайтында жаңа бетте ашылады. Барлық дерек
+    жергілікті сақталады. Бөліскіңіз келсе, жазбаны серверге жүктей аласыз.
 
 ## All of the headings for the various sections.
 
 perftools-heading-settings = Толық баптаулар
 perftools-heading-buffer = Буфер баптаулары
 perftools-heading-features = Мүмкіндіктер
-perftools-heading-features-default = Мүмкіндіктер (бастапқыда іске қосылғаны ұсынылады)
-perftools-heading-features-disabled = Сөндірілген мүмкіндіктер
-perftools-heading-features-experimental = Сынамалы
+perftools-heading-features-default = Мүмкіндіктер (әдепкіде қосулы болғаны жөн)
+perftools-heading-features-disabled = Өшірілген мүмкіндіктер
+perftools-heading-features-experimental = Эксперименттік мүмкіндіктер
 perftools-heading-threads = Ағындар
 perftools-heading-threads-jvm = JVM ағындары
 perftools-heading-local-build = Жергілікті жинақ
@@ -27,12 +27,12 @@ perftools-heading-local-build = Жергілікті жинақ
 ##
 
 perftools-description-intro =
-    Жазу <a>profiler.firefox.com</a> жаңа бетте ашады. Барлық деректер
-    жергілікті сақталады, бірақ сіз олармен бөлісу үшін оларды жүктеп жіберуді таңдай аласыз.
+    Жазба <a>profiler.firefox.com</a> сайтында жаңа бетте ашылады. Барлық дерек
+    жергілікті сақталады. Бөліскіңіз келсе, жазбаны серверге жүктей аласыз.
 perftools-description-local-build =
-    Егер сіз бұл машинада өзіңіз құрастырған жинақты профильдейтін
-    болсаңыз, оның objdir бумасын төмендегі тізімге қосыңыз,
-    нәтижесінде ол бумадан да таңбалар ақпараты ізделетін болады.
+    Осы компьютерде өзіңіз құрастырған жинақты профильдесеңіз, оның objdir
+    бумасын төмендегі тізімге қосыңыз. Профильдеуші символдар туралы
+    ақпаратты сол бумадан іздей алады.
 perftools-pick-local-build-directory = Құрастыру бумасын таңдау
 
 ## The controls for the interval at which the profiler samples the code.
@@ -84,7 +84,7 @@ perftools-memory-unit-yib2 = { NUMBER($num, maximumFractionDigits: 2) } ЙиБ
 
 # The size of the memory buffer used to store things in the profiler.
 perftools-range-entries-label = Буфер өлшемі:
-perftools-custom-threads-label = Таңдауыңызша ағындарды атаулары бойынша қосу:
+perftools-custom-threads-label = Қосымша ағындарды атауы бойынша қосу:
 perftools-devtools-interval-label = Аралық:
 perftools-devtools-threads-label = Ағындар:
 perftools-devtools-settings-label = Баптаулар
@@ -92,109 +92,109 @@ perftools-devtools-settings-label = Баптаулар
 ## Various statuses that affect the current state of profiling, not typically displayed.
 
 perftools-status-recording-stopped-by-another-tool = Жазбаны басқа құрал тоқтатты.
-perftools-status-restart-required = Бұл мүмкіндікті іске қосу үшін браузер қайта іске қосылуы керек.
+perftools-status-restart-required = Бұл мүмкіндікті қосу үшін браузерді қайта іске қосу керек.
 
 ## These are shown briefly when the user is waiting for the profiler to respond.
 
-perftools-request-to-stop-profiler = Жазуды тоқтату
+perftools-request-to-stop-profiler = Жазу тоқтатылуда
 perftools-request-to-get-profile-and-stop-profiler = Профиль түсірілуде
 
 ##
 
 perftools-button-start-recording = Жазуды бастау
-perftools-button-capture-recording = Жазуды түсіру
-perftools-button-cancel-recording = Жазуды болдырмау
-perftools-button-save-settings = Баптауларды сақтап, оралу
-perftools-button-restart = Қайта қосу
+perftools-button-capture-recording = Жазбаны түсіру
+perftools-button-cancel-recording = Жазудан бас тарту
+perftools-button-save-settings = Баптауларды сақтап, артқа қайту
+perftools-button-restart = Қайта іске қосу
 perftools-button-add-directory = Буманы қосу
-perftools-button-remove-directory = Таңдалғанды өшіру
+perftools-button-remove-directory = Таңдалған буманы алып тастау
 perftools-button-edit-settings = Баптауларды түзету…
 
 ## More actions menu
 
 perftools-menu-more-actions-button =
-    .title = Көбірек әрекеттер
-perftools-menu-more-actions-restart-with-profiling = { -brand-shorter-name } бағдарламасын іске қосылуды профильдеу мүмкіндігімен қайта іске қосу
+    .title = Қосымша әрекеттер
+perftools-menu-more-actions-restart-with-profiling = { -brand-shorter-name } браузерін іске қосылу профилін жазатындай етіп қайта іске қосу
 perftools-menu-more-actions-copy-for-startup = Іске қосылуды профильдеуге арналған орта айнымалыларын көшіру
 perftools-menu-more-actions-copy-for-perf-tests = Өнімділік сынақтары үшін параметрлерді көшіру
 
 ## These messages are descriptions of the threads that can be enabled for the profiler.
 
 perftools-thread-gecko-main =
-    .title = Аталық үрдіс те, мазмұн үрдісі де үшін басты үрдістер
+    .title = Аталық процесс пен мазмұн процестерінің негізгі ағындары
 perftools-thread-compositor =
-    .title = Парақтағы әр түрлі салынған элементтерді біріктіреді
+    .title = Бетте сызылған әртүрлі элементтерді біріктіреді
 perftools-thread-dom-worker =
-    .title = Бұл web worker және service worker-ді де өңдейді
+    .title = Web Worker және Service Worker процестерін өңдейтін ағын
 perftools-thread-renderer =
-    .title = WebRender іске қосылған кезде, бұл ағын OpenGL шақыруларын орындайды
+    .title = WebRender қосылғанда, OpenGL шақыруларын орындайтын ағын
 perftools-thread-render-backend =
     .title = WebRender RenderBackend ағыны
 perftools-thread-timer =
-    .title = Ағынды өңдеу таймерлері (setTimeout, setInterval, nsITimer)
+    .title = Таймерлерді өңдейтін ағын (setTimeout, setInterval, nsITimer)
 perftools-thread-style-thread =
-    .title = Стильдерді есептеу бірнеше ағын арасында бөлінген
+    .title = Стильдерді есептеу жұмысы бірнеше ағынға бөлінеді
 pref-thread-stream-trans =
-    .title = Желілік ағындық транспорты
+    .title = Желілік ағындарды тасымалдау
 perftools-thread-socket-thread =
-    .title = Желілік код кез келген бұғаттаушы сокет шақыруларын орындайтын ағын
+    .title = Желілік кодтың бұғаттайтын сокет шақырулары орындалатын ағын
 perftools-thread-jxl-img-decode =
     .title = JPEG XL суретін декодтау ағындары
 perftools-thread-img-decoder =
     .title = Суреттерді декодтау ағындары
 perftools-thread-dns-resolver =
-    .title = DNS шешуі бұл ағында орын алады
+    .title = DNS атаулары осы ағында анықталады
 perftools-thread-task-controller =
-    .title = TaskController ағындар пулының ағындары
+    .title = TaskController пулындағы ағындар
 perftools-thread-jvm-gecko =
     .title = Негізгі Gecko JVM ағыны
 perftools-thread-jvm-nimbus =
-    .title = Nimbus SDK тәжірибелері үшін негізгі ағындар
+    .title = Nimbus эксперименттерінің SDK жинағындағы негізгі ағындар
 perftools-thread-jvm-default-dispatcher =
-    .title = Kotlin қосалқы программалар кітапханасы үшін үнсіз келісім бойынша диспетчері
+    .title = Kotlin корутиналар кітапханасының әдепкі диспетчері
 perftools-thread-jvm-glean =
-    .title = Glean SDK телеметриясы үшін негізгі ағындар
+    .title = Glean телеметрия SDK жинағындағы негізгі ағындар
 perftools-thread-jvm-arch-disk-io =
-    .title = Kotlin қосалқы программалар кітапханасы үшін енгізу-шығару диспетчері
+    .title = Kotlin корутиналар кітапханасының енгізу-шығару диспетчері
 perftools-thread-jvm-pool =
-    .title = Аты жоқ ағын пулында жасалған ағындар
+    .title = Атауы жоқ ағындар пулында жасалған ағындар
 
 ##
 
-perftools-record-all-registered-threads = Жоғарыдағы таңдауды елемей, барлық тіркелген ағындарды жазу
+perftools-record-all-registered-threads = Жоғарыдағы таңдауды елемей, тіркелген барлық ағынды жазу
 perftools-tools-threads-input-label =
-    .title = Бұл ағын атаулары - профильдеушіде ағындар профильдеуін іске қосу үшін қолданылатын үтірлермен ажыратылған тізім. Бұл атау қосылатын ағын атауымен жартылай сәйкестік де бола алады. Ол бос аралықтарға сезімтал.
+    .title = Профильдейтін ағындардың атауларын үтірмен бөліп енгізіңіз. Атаудың бір бөлігін көрсету жеткілікті. Сәйкестікті тексергенде бос орындар да ескеріледі.
 
 ## Onboarding UI labels. These labels are displayed in the new performance panel UI, when
 ## devtools.performance.new-panel-onboarding preference is true.
 
-perftools-onboarding-message = <b>Жаңа</b>: { -profiler-brand-name } енді әзірлеуші құралдарына ендірілген. Бұл мүмкіндігі көп жаңа құрал туралы <a>көбірек біліңіз</a>.
+perftools-onboarding-message = <b>Жаңа</b>: { -profiler-brand-name } енді әзірлеуші құралдарының құрамында. Бұл жаңа құрал туралы <a>көбірек біліңіз</a>.
 perftools-onboarding-close-button =
     .aria-label = Қарсы алу хабарламасын жабу
 
 ## Profiler presets
 
 perftools-presets-web-developer-label = Веб-әзірлеуші
-perftools-presets-web-developer-description = Веб-қолданбалардың көбін жөндеуге арналған, қосымша шығындары аз баптаулар жиынтығы.
+perftools-presets-web-developer-description = Көптеген веб-қолданбаны жөндеуге ұсынылатын пресет. Қосымша жүктемесі аз.
 perftools-presets-firefox-label = { -brand-shorter-name }
-perftools-presets-firefox-description = { -brand-shorter-name } профильдеу үшін ұсынылатын баптаулар жиынтығы.
+perftools-presets-firefox-description = { -brand-shorter-name } браузерін профильдеуге ұсынылатын пресет.
 perftools-presets-benchmark-label = Өнімділікті тексеру
-perftools-presets-benchmark-description = Speedometer сияқты бенчмарктерде { -brand-shorter-name } өнімділігін аз үстеме шығынмен зерттеуге арналған алдын ала орнату.
+perftools-presets-benchmark-description = Speedometer сияқты өнімділік сынақтарында { -brand-shorter-name } браузерінің өнімділігін зерттеуге арналған пресет. Қосымша жүктемесі аз.
 perftools-presets-graphics-label = Графика
-perftools-presets-graphics-description = { -brand-shorter-name } ішінде графика ақаулықтарын зерттеуге арналған баптаулар жиынтығы.
+perftools-presets-graphics-description = { -brand-shorter-name } браузеріндегі графика ақауларын зерттеуге арналған пресет.
 perftools-presets-media-label = Медиа
-perftools-presets-media-description2 = { -brand-shorter-name } ішінде аудио және видео ақаулықтарын зерттеуге арналған баптаулар жиынтығы.
+perftools-presets-media-description2 = { -brand-shorter-name } браузеріндегі аудио мен видео ақауларын зерттеуге арналған пресет.
 perftools-presets-ml-label = Машиналық оқыту
-perftools-presets-ml-description2 = { -brand-shorter-name } ішінде машиналық оқыту ақаулықтарын зерттеуге арналған баптаулар жиынтығы.
+perftools-presets-ml-description2 = { -brand-shorter-name } браузеріндегі машиналық оқыту ақауларын зерттеуге арналған пресет.
 perftools-presets-networking-label = Желі
-perftools-presets-networking-description = { -brand-shorter-name } ішінде желі ақаулықтарын зерттеуге арналған баптаулар жиынтығы.
-perftools-presets-networking-with-logs-label = Желілік алмасу және журналдар
-perftools-presets-networking-with-logs-description = Желілік журналдарды қоса алғанда, { -brand-shorter-name } ішіндегі желілік қателерді зерттеуге арналған алдын ала орнату. Бұл журналдарда сіз кірген URL адрестері сияқты сезімтал ақпарат болуы мүмкін.
+perftools-presets-networking-description = { -brand-shorter-name } браузеріндегі желі ақауларын зерттеуге арналған пресет.
+perftools-presets-networking-with-logs-label = Желі және журналдар
+perftools-presets-networking-with-logs-description = { -brand-shorter-name } браузеріндегі желі ақауларын зерттеуге арналған пресет. Желі журналдары да жазылады. Журналдарда кірген сайттарыңыздың URL адрестері сияқты құпия ақпарат болуы мүмкін.
 # "Power" is used in the sense of energy (electricity used by the computer).
-perftools-presets-power-label = Эл. қорегі
-perftools-presets-power-description = { -brand-shorter-name } ішінде эл. қорегін қолдану ақаулықтарын зерттеуге арналған баптаулар жиынтығы, қосымша жүктемесі аз.
+perftools-presets-power-label = Қуат тұтыну
+perftools-presets-power-description = { -brand-shorter-name } браузерінің қуат тұтынуына қатысты ақауларды зерттеуге арналған пресет. Қосымша жүктемесі аз.
 perftools-presets-debug-label = Жөндеу
-perftools-presets-debug-description = { -brand-shorter-name } ішінде жөндеуге арналған алдын ала жасалған баптау. Жоғары шығынды, өнімділік жұмысы үшін емес, браузер әрекетін түсіну үшін пайдаланыңыз.
+perftools-presets-debug-description = { -brand-shorter-name } браузерін жөндеуге арналған пресет. Қосымша жүктемесі көп. Оны браузердің жұмысын түсіну үшін қолданыңыз. Өнімділікті өлшеуге қолданбаңыз.
 perftools-presets-web-compat-label = Веб-үйлесімділік
-perftools-presets-web-compat-description = Өнімділікті қадағалаудың орнына веб-сайттардағы веб-үйлесімділік мәселелерін түзету үшін ұсынылған алдын ала орнату.
-perftools-presets-custom-label = Таңдауыңызша
+perftools-presets-web-compat-description = Веб-сайттардағы үйлесімділік мәселелерін зерттеуге ұсынылатын пресет. Өнімділікті бақылау үшін басқа пресетті қолданыңыз.
+perftools-presets-custom-label = Теңшелетін

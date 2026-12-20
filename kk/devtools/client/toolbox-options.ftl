@@ -9,70 +9,70 @@
 ## Default Developer Tools section
 
 # The heading
-options-select-default-tools-label = Үнсіз келісім бойынша әзірлеуші құралдары
+options-select-default-tools-label = Әдепкі әзірлеуші құралдары
 # The label for the explanation of the * marker on a tool which is currently not supported
 # for the target of the toolbox.
-options-tool-not-supported-label = * Ағымдағы құралдар панелінің мақсаты үшін қолдауы жоқ
+options-tool-not-supported-label = * Саймандар жинағында тексеріліп жатқан объект бұл құралды қолдамайды
 # The label for the heading of group of checkboxes corresponding to the developer tools
 # added by add-ons. This heading is hidden when there is no developer tool installed by add-ons.
-options-select-additional-tools-label = Қосымшалармен орнатылған әзірлеуші құралдары
+options-select-additional-tools-label = Қосымшалар орнатқан әзірлеуші құралдары
 # The label for the heading of group of checkboxes corresponding to the default developer
 # tool buttons.
-options-select-enabled-toolbox-buttons-label = Қолжетімді құралдар панелі батырмалары
+options-select-enabled-toolbox-buttons-label = Саймандар жинағының қолжетімді батырмалары
 # The label for the heading of the radiobox corresponding to the theme
 options-select-dev-tools-theme-label = Темалар
 
 ## Inspector section
 
 # The heading
-options-context-inspector = Бақылаушы
+options-context-inspector = Инспектор
 # The label for the checkbox option to show user agent styles
 options-show-user-agent-styles-label = Браузер стильдерін көрсету
 options-show-user-agent-styles-tooltip =
-    .title = Бұны іске қосу нәтижесінде браузер жүктеген үнсіз келісім стильдері көрсетілетін болады.
+    .title = Бұл баптауды қоссаңыз, браузер жүктейтін әдепкі стильдер көрсетіледі.
 # The label for the checkbox option to show all anonymous content
 options-show-user-agent-shadow-dom-label = Браузердің көлеңкелі DOM-ын көрсету
 options-show-user-agent-shadow-dom-tooltip =
-    .title = Бұл мүмкіндікті қосу браузер басқаратын көлеңкелі DOM элементтерін көрсетеді.
+    .title = Бұл баптауды қоссаңыз, браузер басқаратын көлеңкелі DOM элементтері көрсетіледі.
 # The label for the checkbox option to enable collapse attributes
 options-collapse-attrs-label = DOM атрибуттарын қысқарту
 options-collapse-attrs-tooltip =
-    .title = Бақылаушыда ұзын атрибуттарды қысқарту
+    .title = Инспекторда ұзын атрибуттарды қысқарту
 # The label for the checkbox option to enable the display of comments in the Inspector
 options-show-comments-label = Түсіндірмелерді көрсету
 options-show-comments-tooltip =
     .title = Инспекторда түсіндірме түйіндерін көрсету
 # The label for the checkbox option to enable the "drag to update" feature
-options-inspector-draggable-properties-label = Өлшем мәндерін түзету үшін басыңыз және сүйреңіз
+options-inspector-draggable-properties-label = Өлшем мәндерін шертіп сүйреу арқылы түзету
 options-inspector-draggable-properties-tooltip =
-    .title = Бақылаушы ережелері көрінісінде өлшем мәндерін өзгерту үшін, шертіп, тартыңыз.
+    .title = Өлшем мәнін өзгерту үшін Инспектордың ережелер көрінісінде оны шертіп, сүйреңіз.
 # The label for the checkbox option to enable simplified highlighting on page elements
 # within the inspector for users who enabled prefers-reduced-motion = reduce
-options-inspector-simplified-highlighters-label = prefers-reduced-motion опциясымен қарапайымдау маркерлерді қолдану
+options-inspector-simplified-highlighters-label = prefers-reduced-motion үшін қарапайым ерекшелеуді қолдану
 options-inspector-simplified-highlighters-tooltip =
-    .title = prefers-reduced-motion опциясы іске қосулы кезінде қарапайымдау маркерлерді іске қосады. Жыпылықтау әсерлерін болдырмау үшін түспен ерекшеленген элементтердің айналасында толтырылған тіктөртбұрыштардың орнына сызықтар салады.
+    .title = prefers-reduced-motion қосулы кезде элементтер қарапайым тәсілмен ерекшеленеді. Жыпылықтау әсерін болдырмау үшін элементтерді бояудың орнына жиектерін сызықпен көрсетеді.
 # The label for the checkbox option to make the Enter key move the focus to the next input
 # when editing a property name or value in the Inspector rules view
-options-inspector-rules-focus-next-on-enter-label = <kbd>Enter</kbd> арқылы келесі енгізу өрісіне фокусты орнату
+options-inspector-rules-focus-next-on-enter-label = <kbd>Enter</kbd> пернесімен келесі өріске өту
 options-inspector-rules-focus-next-on-enter-tooltip =
-    .title = Іске қосылған кезде селекторды, қасиет атауын немесе мәнді түзету кезінде Enter пернесін басу фокусты келесі енгізуге жылжытады.
+    .title = Бұл баптау қосулы болса, селекторды, қасиет атауын немесе мәнін түзеткенде Enter пернесі фокусты келесі өріске ауыстырады.
 
 ## "Default Color Unit" options for the Inspector
 
-options-default-color-unit-label = Негізгі түс бірлігі
-options-default-color-unit-authored = As Authored
+options-default-color-unit-label = Әдепкі түс пішімі
+options-default-color-unit-authored = Кодта жазылғандай
 options-default-color-unit-hex = Он алтылық
 options-default-color-unit-hsl = HSL(A)
 options-default-color-unit-rgb = RGB(A)
 options-default-color-unit-hwb = HWB
-options-default-color-unit-name = Түстер аттары
+options-default-color-unit-name = Түс атаулары
 
 ## Web Console section
 
 # The heading
 options-webconsole-label = Веб консолі
 # The label for the checkbox that toggle whether the Split console is enabled
-options-webconsole-split-console-label = Бөлінген консольді іске қосу
+options-webconsole-split-console-label = Бөлінген консольді қосу
 options-webconsole-split-console-tooltip =
     .title = Бөлінген консольді Esc пернесімен ашу
 
@@ -81,142 +81,142 @@ options-webconsole-split-console-tooltip =
 # The heading
 options-netmonitor-label = Желі бақылаушысы
 # The label for the input defining the limit of stored request and response body size
-options-netmonitor-body-limit-label = Сұрау мен жауаптың негізгі мәтінінің максималды өлшемі (шектеусіз болуы үшін 0 орнатыңыз):
+options-netmonitor-body-limit-label = Сұрау мен жауап денесінің ең үлкен өлшемі (шектеусіз ету үшін 0 мәнін енгізіңіз):
 options-netmonitor-body-limit-tooltip =
-    .title = Көрсетілген өлшемнен асатын сұрау немесе жауаптың негізгі мәтіндері Желі бақылаушысында көрсетілгенде немесе жүктеп алынғанда қысқартылады. Шектеуді алып тастау үшін 0 мәнін орнатыңыз.
+    .title = Сұрау не жауап денесі көрсетілген өлшемнен асса, Желі бақылаушысы оны көрсету немесе жүктеп алу кезінде қысқартады. Шектеуді алып тастау үшін 0 мәнін енгізіңіз.
 # Text shown in the input when there is no limitation (instead of showing "0")
 options-netmonitor-body-limit-unlimited-label = Шектеусіз
 options-netmonitor-body-limit-button =
-    .title = Сұрау/жауаптың негізгі мәтінінің максималды өлшемін түзету.
+    .title = Сұрау мен жауап денесінің ең үлкен өлшемін өзгерту.
 options-netmonitor-body-limit-restore-default =
-    .title = Сұрау/жауаптың негізгі мәтінінің максималды өлшемі үшін бастапқы мәнді қалпына келтіру.
+    .title = Сұрау мен жауап денесінің ең үлкен өлшемін әдепкі мәніне қайтару.
 options-netmonitor-body-limit-set =
-    .title = Ағымдағы кіріс мәнін сұрау/жауаптың негізгі мәтінінің максималды өлшемі ретінде орнату.
+    .title = Өріске енгізілген мәнді сұрау мен жауап денесінің ең үлкен өлшемі ретінде орнату.
 
 ## Experimental section
 
 # The heading
-options-experimental-label = Эксперименталды мүмкіндіктер
+options-experimental-label = Эксперименттік мүмкіндіктер
 # The label for the checkbox that toggles showing stylesheets in the debugger
-options-stylesheets-in-the-debugger-label = Жөндеушіде стиль кестелерін көрсету
+options-stylesheets-in-the-debugger-label = Жөндеушіде стильдер кестелерін көрсету
 options-stylesheets-in-the-debugger-tooltip =
-    .title = Жөндеушіде стиль кестелерін тізіп шығару және қарау
+    .title = Жөндеушіде стильдер кестелерінің тізімін көрсету және оларды қарау
 # The message shown for settings that indicates that the attached setting requires the
 # toolbox to be reopened to take effect.
-options-reopen-toolbox-message = (құралдар панелін қайта ашуды қажет етеді)
+options-reopen-toolbox-message = (саймандар жинағын қайта ашу керек)
 
 ## Style Editor section
 
 # The heading
 options-styleeditor-label = Стильдер түзеткіші
 # The label for the checkbox that toggles autocompletion of css in the Style Editor
-options-stylesheet-autocompletion-label = CSS автотолтыруы
+options-stylesheet-autocompletion-label = CSS-ті автоматты толықтыру
 options-stylesheet-autocompletion-tooltip =
-    .title = Стильдер түзеткіште CSS қасиеттерді, мәндерді және таңдаушыларды енгізген кезде, оларды автотолтыру
+    .title = Стильдер түзеткішінде теру кезінде CSS қасиеттерін, мәндері мен селекторларын автоматты толықтыру
 
 ## Screenshot section
 
 # The heading
-options-screenshot-label = Скриншот мінез-құлығы
+options-screenshot-label = Скриншот баптаулары
 # Label for the checkbox that toggles screenshot to clipboard feature
-options-screenshot-clipboard-only-label = Тек алмасу буферіне скриншотты жасау
+options-screenshot-clipboard-only-label = Скриншотты тек алмасу буферіне көшіру
 options-screenshot-clipboard-tooltip2 =
-    .title = Скриншотты тікелей алмасу буферіне сақтайды
+    .title = Скриншотты тікелей алмасу буферіне көшіреді
 # Label for the checkbox that toggles the camera shutter audio for screenshot tool
-options-screenshot-audio-label = Камера түсіргішінің дыбысын ойнату
+options-screenshot-audio-label = Камера ысырмасының дыбысын ойнату
 options-screenshot-audio-tooltip =
-    .title = Скриншотты түсіру кезінде камера түсіру дыбысын іске қосады
+    .title = Скриншот түсірілгенде камера ысырмасының дыбысы ойнатылады
 
 ## Editor section
 
 # The heading
-options-sourceeditor-label = Түзетуші баптаулары
+options-sourceeditor-label = Редактор баптаулары
 options-sourceeditor-detectindentation-tooltip =
-    .title = Бастапқы код құрамасына негізделіп, шегінуді анықтау
-options-sourceeditor-detectindentation-label = Шегінуді анықтау
+    .title = Шегініс өлшемін бастапқы кодқа қарап анықтау
+options-sourceeditor-detectindentation-label = Шегіністі анықтау
 options-sourceeditor-autoclosebrackets-tooltip =
-    .title = Жабатын жақшаларды автокірістіру
-options-sourceeditor-autoclosebrackets-label = Жақшаларды автожабу
+    .title = Жабатын жақшаларды автоматты түрде кірістіру
+options-sourceeditor-autoclosebrackets-label = Жақшаларды автоматты түрде жабу
 options-sourceeditor-expandtab-tooltip =
-    .title = Табуляция орнына бос аралық таңбасын қолдану
-options-sourceeditor-expandtab-label = Шегіністі бос аралықтармен жасау
-options-sourceeditor-tabsize-label = Табуляция өлшемі
-options-sourceeditor-keybinding-label = Пернетақта байланыстары
-options-sourceeditor-keybinding-default-label = Бастапқы
+    .title = Табуляция таңбасының орнына бос орындарды қолдану
+options-sourceeditor-expandtab-label = Шегіністі бос орындармен жасау
+options-sourceeditor-tabsize-label = Табуляция ені
+options-sourceeditor-keybinding-label = Пернетақта жарлықтары
+options-sourceeditor-keybinding-default-label = Әдепкі
 
 ## Local Mode section
 
 # The heading
 options-local-mode-label = Жергілікті режим
-options-local-mode-only-work-locally = Жергілікті режим тек жергілікті түрде жұмыс істейді және қашықтағы контексттерді жөндеу кезінде сөндіріледі
-options-local-mode-behavior = Жергілікті режим ешбір сыртқы тәуелділіксіз https URL арқылы жергілікті файлдарды жүктеуге мүмкіндік береді. URL адрестерін тек әзірлеуші құралдары ашылған беттерден жүктеуге болады.
-options-local-mode-domain-label = Пайдаланушылық домен:
+options-local-mode-only-work-locally = Жергілікті режим осы компьютерде ғана жұмыс істейді. Қашықтағы контексттерді жөндеу кезінде ол өшіріледі
+options-local-mode-behavior = Жергілікті режим жергілікті файлдарды сыртқы ресурстарға тәуелсіз HTTPS URL адрестері арқылы жүктеуге мүмкіндік береді. Бұл адрестер тек әзірлеуші құралдары ашық беттерде жүктеледі.
+options-local-mode-domain-label = Теңшелетін домен:
 options-local-mode-origin-input =
-    .placeholder = Жергілікті сәйкестендірудің бастау нүктесі
+    .placeholder = Жергілікті сәйкестіктің бастау нүктесі
 # Errors shown when the origin input has an error
-options-local-mode-origin-conflict = Бұл бастау нүктесі басқа бар сәйкестендірумен қайшылық тудырады
+options-local-mode-origin-conflict = Бұл бастау нүктесі бұрыннан бар басқа сәйкестікпен қайшы келеді
 options-local-mode-origin-invalid = Бұл бастау нүктесі жарамсыз
 options-local-mode-folder-label = Жергілікті бума:
-options-local-mode-choose-folder = Шолу…
-    .title = Осы сәйкестендіруге қызмет көрсету үшін жергілікті буманы таңдаңыз
+options-local-mode-choose-folder = Буманы таңдау…
+    .title = Осы сәйкестікке арналған жергілікті буманы таңдаңыз
 # Dialog's title when picking a folder for a mapping
 # Variables:
 #   $url (String): The url for the mapping being configured
-options-local-mode-choose-folder-picker-title = { $url } үшін жергілікті режим бумасын таңдаңыз
+options-local-mode-choose-folder-picker-title = Жергілікті режимде { $url } адресіне сәйкес буманы таңдаңыз
 # Error shown when the folder is invalid
 # (can easily be triggered when using about:config and changing underlying mappings prefs)
 options-local-mode-folder-invalid = Бұл бума жоқ немесе жарамсыз.
 options-local-mode-toggle =
-    .title = Осы жергілікті сәйкестендіруді іске қосу/сөндіру
-options-local-mode-toggle-enable = Іске қосу
-options-local-mode-toggle-disable = Сөндіру
+    .title = Осы жергілікті сәйкестікті қосу немесе өшіру
+options-local-mode-toggle-enable = Қосу
+options-local-mode-toggle-disable = Өшіру
 options-local-mode-navigate-to =
-    .title = Осы сәйкестендіру URL адресіне өту
+    .title = Осы сәйкестіктің URL адресіне өту
 # Dialog message prompted when clicking on the Delete button
 # Variables:
 #   $mappingOrigin (String): The origin for the mapping
-options-local-mode-confirm-deletion = «{ $mappingOrigin }» сәйкестендіруін өшіру керек пе?
-options-local-mode-new-mapping = Жаңа жергілікті сәйкестендіруді қосу
+options-local-mode-confirm-deletion = «{ $mappingOrigin }» сәйкестігін алып тастау керек пе?
+options-local-mode-new-mapping = Жаңа жергілікті сәйкестік қосу
 
 ## Advanced section
 
 # The heading (this item is also used in perftools.ftl)
 options-context-advanced-settings = Кеңейтілген баптаулар
 # The label for the checkbox that toggles the HTTP cache on or off
-options-disable-http-cache-label = HTTP кэшін сөндіру (құралдар панелі ашық кезде)
+options-disable-http-cache-label = HTTP кэшін өшіру (саймандар жинағы ашық кезде)
 options-disable-http-cache-tooltip =
-    .title = Бұл опцияны іске қосу HTTP кэшін барлық құралдар панелі ашық беттері үшін сөндіреді. Бұл опция Service Workers үшін іске аспайды.
+    .title = Бұл баптау саймандар жинағы ашық барлық бетте HTTP кэшін өшіреді. Баптау Service Worker процестеріне әсер етпейді.
 # The label for checkbox that toggles JavaScript on or off
-options-disable-javascript-label-2 = JavaScript сөндіру
+options-disable-javascript-label-2 = JavaScript-ті өшіру
 options-disable-javascript-tooltip =
-    .title = Бұл баптауды іске қосу нәтижесінде ағымдағы бетте JavaScript сөндіріледі. Егер бет немесе құралдар панелі жабылса, бұл баптау ұмытылады.
+    .title = Бұл баптау ағымдағы бетте JavaScript-ті өшіреді. Бет немесе саймандар жинағы жабылғанда баптау қалпына келтіріледі.
 # The label for checkbox that toggles chrome debugging, i.e. the devtools.chrome.enabled preference
-options-enable-chrome-label = Браузердің chrome және қосымшаларды жөндеу құралдар панельдерін іске қосу
+options-enable-chrome-label = Браузер интерфейсі мен қосымшаларды жөндеу саймандар жинақтарын қосу
 options-enable-chrome-tooltip =
-    .title = Бұл баптауды іске қосу (Құралдар > Веб-әзірлеуші > Браузердің құралдар панелі) нәтижесінде сіз браузер контекстінде түрлі әзірлеуші құралдарын қолдана алатын боласыз, және қосымшаларды Қосымшалар Басқарушысынан жөндей алатын боласыз.
+    .title = Бұл баптауды қоссаңыз, браузер контекстінде әзірлеуші құралдарын «Құралдар > Веб-әзірлеуші > Браузердің саймандар жинағы» арқылы қолдана аласыз. Қосымшаларды олардың басқару панелінен жөндеуге болады.
 # The label for checkbox that toggles remote debugging, i.e. the devtools.debugger.remote-enabled preference
-options-enable-remote-label = Қашықтан жөндеуді іске қосу
+options-enable-remote-label = Қашықтан жөндеуді қосу
 options-enable-remote-tooltip2 =
-    .title = Бұл параметрді іске қосу осы браузер экземплярын қашықтан жөндеуге мүмкіндік береді
+    .title = Бұл баптауды қоссаңыз, браузердің осы данасын қашықтан жөндей аласыз
 # The label for checkbox that enables F12 as a shortcut to open DevTools
-options-enable-f12-label = DevTools ашу немесе жабу үшін F12 пернесін пайдаланыңыз
+options-enable-f12-label = Әзірлеуші құралдарын F12 пернесімен ашу немесе жабу
 options-enable-f12-tooltip =
-    .title = Бұл опцияны іске қосу DevTools құралдар жинағын ашу немесе жабу үшін F12 пернесін байланыстырады
+    .title = Бұл баптау қосулы болса, F12 пернесі әзірлеуші саймандарының жинағын ашады немесе жабады
 # The label for checkbox that toggles custom formatters for objects
-options-enable-custom-formatters-label = Арнаулы пішімдеушілерді іске қосу
+options-enable-custom-formatters-label = Теңшелетін пішімдеушілерді қосу
 options-enable-custom-formatters-tooltip =
-    .title = Бұл опцияны іске қосу сайттарға DOM объектілері үшін өзіндік пішімдеушілерді анықтауға мүмкіндік береді
+    .title = Бұл баптау сайттарға DOM объектілері үшін өз пішімдеушілерін анықтауға мүмкіндік береді
 # The label for checkbox that toggles the service workers testing over HTTP on or off.
-options-enable-service-workers-http-label = HTTP арқылы жасайтын қызметтік жұмыс үрдістерін іске қосу (құралдар панелі ашық болған кезде)
+options-enable-service-workers-http-label = Service Worker процестерін HTTP арқылы қосу (саймандар жинағы ашық кезде)
 options-enable-service-workers-http-tooltip =
-    .title = Бұл баптауды іске қосу нәтижесінде құралдар панелі ашық тұрған барлық беттер үшін HTTP service workers іске қосылады.
+    .title = Бұл баптау саймандар жинағы ашық барлық бетте Service Worker процестеріне HTTP арқылы жұмыс істеуге мүмкіндік береді.
 # The label for the checkbox that toggles source maps in all tools.
-options-source-maps-label = Бастапқы код карталарын іске қосу
+options-source-maps-label = Бастапқы код карталарын қосу
 options-source-maps-tooltip =
-    .title = Бұл опцияны іске қоссаңыз, бастапқы код құралдарда сәйкестелген болады.
+    .title = Бұл баптауды қоссаңыз, құралдарда жасалған код бастапқы кодпен сәйкестендіріледі.
 # The message shown for settings that trigger page reload and will only apply to the current session
 # This appears underneath the applicable options (e.g. options-disable-javascript-label-2).
-options-context-triggers-page-refresh-temporary = (тек ағымдағы сессия, бетті қайта жүктейді)
+options-context-triggers-page-refresh-temporary = (осы сеансқа ғана қолданылады, бетті қайта жүктейді)
 # The message shown for settings that trigger page reload
 # This appears underneath the applicable options (e.g. options-show-user-agent-shadow-dom-label).
 options-context-triggers-page-refresh-persists = (бетті қайта жүктейді)
@@ -226,7 +226,7 @@ options-context-triggers-page-refresh-persists = (бетті қайта жүкт
 #   $toolLabel (String): The name of the tool not being supported
 options-tool-not-supported-marker = { $toolLabel } *
 # Used as a label for auto theme
-options-auto-theme-label = Автоматты түрде
+options-auto-theme-label = Автоматты
 # This is the text that appears in the settings panel for panel that will be removed in future releases.
 # This entire text is treated as a link to an MDN page.
 options-deprecation-notice = Ескірген. Көбірек білу…
