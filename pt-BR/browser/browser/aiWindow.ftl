@@ -731,6 +731,8 @@ smartwindow-tasks-form-add-page =
 smartwindow-tasks-details-history = Resultado
 smartwindow-tasks-details-history-description = Os resultados mostram o que { -smart-window-brand-name } encontrou no momento de cada verificação. Abra a página para confirmar.
 smartwindow-tasks-details-pages = Páginas a monitorar
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Me notificar quando
 
 ## Schedule shown on a task's details
 ## Variables:
@@ -742,6 +744,37 @@ smartwindow-tasks-details-schedule-weekly-monday = Verificar toda segunda-feira 
 smartwindow-tasks-details-schedule-weekly-tuesday = Verificar toda terça-feira às { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-wednesday = Verificar toda quarta-feira às { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-thursday = Verificar toda quinta-feira às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Verificar toda sexta-feira às { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Verificar todo sábado às { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Ativa
+smartwindow-tasks-status-paused = Pausada
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Você tem { $count } tarefa de monitoração ativa, que é o limite atual. Para criar uma nova tarefa, acesse <a data-l10n-name="tasks">about:smartwindowtasks</a> e exclua uma que você não precisa mais.
+       *[other] Você tem { $count } tarefas de monitoração ativas, que é o limite atual. Para criar uma nova tarefa, acesse <a data-l10n-name="tasks">about:smartwindowtasks</a> e exclua uma que você não precisa mais.
+    }
+smartwindow-tasks-chat-setup = Vamos criar uma tarefa para monitorar esta página. Quanto mais detalhes você incluir sobre o que procura, melhor.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Não consigo monitorar esta página. O monitoramento funciona em páginas comuns da web, não nas telas do próprio { -brand-short-name }.<br/>
+    Abra a página que você quer monitorar e digite { $command } nela.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
