@@ -149,7 +149,7 @@ neterror-http-empty-response = Веб-сайт адресін дұрыс тер�
 # Variables:
 #   $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-http-empty-response-description = { $hostname } бос бетті қайтарды.
-neterror-captive-portal = Интернетке қатынау үшін бұл желіге кіруіңіз керек.
+neterror-captive-portal = Интернетке қол жеткізу үшін бұл желіге кіруіңіз керек.
 # Variables:
 # $hostAndPath (String) - a suggested site (e.g. "www.example.com") that the user may have meant instead.
 neterror-dns-not-found-with-suggestion = <a data-l10n-name="website">{ $hostAndPath }</a> сайтына өтуді қалағансыз ба?
@@ -200,7 +200,7 @@ neterror-file-not-found-moved = Файлдың аты ауысқан, ол өш�
 #   $path (String) - Path of the local file that could not be found.
 neterror-file-not-found-intro = { -brand-short-name } <strong>{ $path }</strong> адресіндегі файлды таба алмады. Ол жоқ немесе жол дұрыс емес.
 neterror-file-not-found-what-can-you-do = Егер адресті қолмен терген болсаңыз, файл атауында немесе жолында бас әріптермен жазу қателерін немесе басқа да қателерге тексеріңіз. Егер сіз сақталған бетбелгі немесе сілтеме арқылы өткен болсаңыз, файл сақталғаннан кейін жылжытылған, атауы өзгертілген немесе өшірілген болуы мүмкін. Оны файл басқарушысы немесе жуырдағы іздеуді пайдаланып табуға тырысыңыз.
-neterror-access-denied = Ол өшірілген, жылжытылған немесе файл рұқсаттары қатынауға жол бермеуі мүмкін.
+neterror-access-denied = Файл өшірілген, басқа жерге көшірілген немесе файл рұқсаттары оған қол жеткізуге кедергі келтіруі мүмкін.
 neterror-unknown-protocol = Бұл адресті ашу үшін сізге қосымша бағдарламаларды орнату керек мүмкін.
 neterror-redirect-loop = Бұл мәселе анда-санда cookies файлдарын қабылдау сөндірілген кезде болуы мүмкін.
 neterror-unknown-socket-type-client-config = Бұл сіздің клиентіңіздің баптауларындағы қатеге байланысты болуы мүмкін.
@@ -210,7 +210,7 @@ neterror-not-cached-try-again = Құжатты веб сайттан қайта 
 neterror-net-offline = Мәзірде “Дербес жұмыс істеу” жалаушасын алып тастап, қайталап көріңіз.
 neterror-proxy-resolve-failure-settings = Прокси баптауларын олардың дұрыстығына тексеріңіз.
 neterror-proxy-resolve-failure-connection = Компьютеріңіз белсенді желіге қосулы тұрғанына көз жеткізіңіз.
-neterror-proxy-resolve-failure-firewall = Егер компьютеріңіз желілік экран не файрволмен қорғалған болса, { -brand-short-name } үшін Интернетке қатынау рұқсаты бар-жоғын тексеріңіз.
+neterror-proxy-resolve-failure-firewall = Компьютеріңіз немесе желіңіз желіаралық экранмен не проксимен қорғалған болса, { -brand-short-name } браузеріне вебке қол жеткізуге рұқсат бар-жоғын тексеріңіз.
 neterror-proxy-connect-failure-settings = Прокси баптауларын дұрыс болуына тексеріңіз.
 neterror-proxy-connect-failure-contact-admin = Прокси жұмыс істеуіне көз жеткізу үшін желі әкімшіңізбен хабарласыңыз.
 neterror-content-encoding-error = Веб сайт иелеріне осы мәселе жөнінде хабарлаңыз.
@@ -267,7 +267,7 @@ certerror-mitm-what-can-you-do-about-it-corporate = Егер сіз кәсіпо
 certerror-mitm-what-can-you-do-about-it-attack = Егер сізге <b>{ $mitm }</b> бейтаныс болса, онда бұл шабуыл болуы мүмкін, сайтқа өтуді жалғастырмауыңыз жөн болады.
 # Variables:
 # $mitm (String) - The name of the software intercepting communications between you and the website (or “man in the middle”)
-certerror-mitm-what-can-you-do-about-it-attack-sts = Егер сізге <b>{ $mitm }</b> бейтаныс болса, онда бұл шабуыл болуы мүмкін, сайтқа қатынай алмайсыз.
+certerror-mitm-what-can-you-do-about-it-attack-sts = Егер сізге <b>{ $mitm }</b> бейтаныс болса, онда бұл шабуыл болуы мүмкін, сайтқа қол жеткізе алмайсыз.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> сайтының HTTP Strict Transport Security (HSTS) деп аталатын қауіпсіздік саясаты бар, бұл дегеніміз, { -brand-short-name } оған тек қауіпсіз түрде байланыса алады. Бұл веб-сайт үшін ережеден тыс жағдайды қоса алмайсыз.

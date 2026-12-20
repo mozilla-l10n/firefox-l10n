@@ -64,8 +64,8 @@ detail-private-browsing-label = Жекелік шолу режиміндегі �
 detail-private-disallowed-label = Жекелік шолу терезелерінде рұқсат етілмеген
 detail-private-disallowed-description2 = Бұл кеңейту жекелік шолу режимінде жасамайды. <a data-l10n-name="learn-more">Көбірек білу</a>
 # Some special add-ons are privileged, run in private windows automatically, and this permission can't be revoked
-detail-private-required-label = Жекелік терезелеріне қатынау рұқсатын талап етеді
-detail-private-required-description2 = Бұл кеңейтудің жекелік шолу режимінде сіздің желідегі белсенділігіңізге қатынау рұқсаты бар. <a data-l10n-name="learn-more">Көбірек білу</a>
+detail-private-required-label = Жекелік шолу терезелеріне қол жеткізу рұқсатын талап етеді
+detail-private-required-description2 = Бұл кеңейту жекелік шолу режимінде желідегі белсенділігіңіз туралы ақпаратқа қол жеткізе алады. <a data-l10n-name="learn-more">Көбірек білу</a>
 detail-private-browsing-on =
     .label = Рұқсат ету
     .tooltiptext = Жекелік шолу режимінде іске қосу

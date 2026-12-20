@@ -5,12 +5,12 @@
 
 ## Web Console API (in GeckoViewConsole.sys.mjs)
 
-console-stacktrace-anonymous-function = <анонимды>
+console-stacktrace-anonymous-function = <атаусыз>
 # Variables:
 #   $filename (String): Source file name
 #   $functionName (String): JavaScript function name
 #   $lineNumber (String): The line number of the stacktrace call
-console-stacktrace = { $filename } ішінен стек трейсі, { $functionName } функциясы, жол { $lineNumber }.
+console-stacktrace = Стек ізі: { $filename } файлы, { $functionName } функциясы, { $lineNumber }-жол.
 # Variables:
 #   $name (String): user-defined name for the timer
 console-timer-start = { $name }: таймер іске қосылды

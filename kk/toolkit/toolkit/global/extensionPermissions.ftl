@@ -13,25 +13,25 @@ webext-perms-description-clipboardRead = Алмасу буферінен дер�
 webext-perms-description-clipboardWrite = Деректерді алмасу буферіне енгізу
 webext-perms-description-declarativeNetRequest = Кез келген беттегі мазмұнды блоктау
 webext-perms-description-declarativeNetRequestFeedback = Шолу тарихыңызды оқу
-webext-perms-description-devtools = Ашық беттердегі деректеріңізге қатынау үшін әзірлеуші құралдарын кеңейту
+webext-perms-description-devtools = Ашық беттердегі деректеріңізге қол жеткізу үшін әзірлеуші құралдарын кеңейту
 webext-perms-description-downloads = Файлдарды жүктеп алу және браузердің жүктеп алулар тарихын түзету
 webext-perms-description-downloads-open = Сіздің компьютеріңізге жүктеліп алынған файлдарды ашу
 webext-perms-description-find = Барлық ашық беттердің мәтінін оқу
-webext-perms-description-geolocation = Орналасуыңызға қатынау
-webext-perms-description-history = Шолу тарихына қатынау
+webext-perms-description-geolocation = Орналасуыңызға қол жеткізу
+webext-perms-description-history = Шолу тарихына қол жеткізу
 webext-perms-description-management = Кеңейтулер қолданылуын бақылау және темаларды басқару
 webext-perms-description-nativeMessaging = { -brand-short-name } қолданбасынан басқа қолданбалармен хабарламалармен алмасу
 webext-perms-description-notifications = Сіз үшін хабарламаларды көрсету
 webext-perms-description-pkcs11 = Криптографиялық аутентификация қызметтерін ұсынады
 webext-perms-description-privacy = Жекелік баптауларды оқу және өзгерту
 webext-perms-description-proxy = Браузердің прокси баптауларын басқару
-webext-perms-description-sessions = Жуырда жабылған беттерге қатынау
-webext-perms-description-tabs = Браузер беттеріне қатынау
+webext-perms-description-sessions = Жуырда жабылған беттерге қол жеткізу
+webext-perms-description-tabs = Браузер беттеріне қол жеткізу
 webext-perms-description-tabHide = Браузер беттерін жасыру және көрсету
-webext-perms-description-topSites = Шолу тарихына қатынау
+webext-perms-description-topSites = Шолу тарихына қол жеткізу
 webext-perms-description-trialML = Құрылғыңызға ЖИ модельдерін жүктеп алыңыз және орындаңыз
 webext-perms-description-userScripts = Тексерілмеген үшінші тарап скрипттеріне деректеріңізге қол жеткізуге рұқсат беру
-webext-perms-description-webNavigation = Навигация кезіндегі браузер белсенділігіне қатынау
+webext-perms-description-webNavigation = Навигация кезіндегі браузер белсенділігіне қол жеткізу
 
 ## The userScripts permission includes an additional explanation that is
 ## displayed prominently near the usual permission description.

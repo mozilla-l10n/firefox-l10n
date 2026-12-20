@@ -173,7 +173,7 @@ deniedPortAccess-title = Бұл портқа тыйым салынған
 dnsNotFound-title = Кешіріңіз, бұл сайтты таба алмадық.
 internet-connection-offline-title = Интернет байланысыңызда мәселе бар сияқты.
 fileNotFound-title = Файл табылмады
-fileAccessDenied-title = Файлға қатынау құқығы жоқ
+fileAccessDenied-title = Файлға қол жеткізуге рұқсат берілмеді
 generic-title = Қате.
 captivePortal-title = Желіге кіру
 # "Hmm" is a sound made when considering or puzzling over something.

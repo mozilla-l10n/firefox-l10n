@@ -59,18 +59,18 @@ webext-perms-optional-perms-allow =
 webext-perms-optional-perms-deny =
     .label = Тыйым салу
     .accesskey = Т
-webext-perms-host-description-all-urls = Барлық вебсайттар үшін деректеріңізге қатынау
+webext-perms-host-description-all-urls = Барлық вебсайттар үшін деректеріңізге қол жеткізу
 webext-perms-host-description-file-urls = Компьютеріңіздегі жергілікті файлдарға қол жеткізу
 # Variables:
 #   $domain (String): will be replaced by the DNS domain for which a webextension is requesting access (e.g., mozilla.org)
-webext-perms-host-description-wildcard = { $domain } доменіндегі сайттар үшін деректеріңізге қатынау
+webext-perms-host-description-wildcard = { $domain } доменіндегі сайттар үшін деректеріңізге қол жеткізу
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., www.mozilla.org)
-webext-perms-host-description-one-site = { $domain } үшін деректеріңізге қатынау
+webext-perms-host-description-one-site = { $domain } үшін деректеріңізге қол жеткізу
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., mozilla.org),
 #     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
-webext-perms-host-description-one-domain = { $domain } домендеріндегі сайттар үшін деректеріңізге қатынау
+webext-perms-host-description-one-domain = { $domain } домендеріндегі сайттар үшін деректеріңізге қол жеткізу
 # Permission string used for webextensions requesting access to 2 or more domains (and so $domainCount is expected to always
 # be >= 2, for webextensions requesting access to only one domain the `webext-perms-host-description-one-domain` string is
 # used instead).
@@ -79,8 +79,8 @@ webext-perms-host-description-one-domain = { $domain } домендерінде�
 #     (the list of domains will follow this string).
 webext-perms-host-description-multiple-domains =
     { $domainCount ->
-        [one] { $domainCount } домендегі сайттар үшін деректеріңізге қатынау
-       *[other] { $domainCount } домендегі сайттар үшін деректеріңізге қатынау
+        [one] { $domainCount } домендегі сайттар үшін деректеріңізге қол жеткізу
+       *[other] { $domainCount } домендегі сайттар үшін деректеріңізге қол жеткізу
     }
 # Title of the file picker opened when an extension saves a page as PDF.
 webext-save-as-pdf-dialog-title = Қалайша сақтау
@@ -115,8 +115,8 @@ webext-perms-optional-text-with-data-collection-only = { $extension } қосым
 ## Variables:
 ##   $hostname (String): the hostname of the site the add-on is being installed from.
 
-webext-site-perms-header-with-gated-perms-midi = Бұл қосымша { $hostname } үшін MIDI құрылғыларыңызға қатынауға рұқсат береді.
-webext-site-perms-header-with-gated-perms-midi-sysex = Бұл қосымша { $hostname } үшін MIDI құрылғыларыңызға (SysEx қолдауымен) қатынауға рұқсат береді.
+webext-site-perms-header-with-gated-perms-midi = Бұл қосымша { $hostname } үшін MIDI құрылғыларыңызға қол жеткізуге рұқсат береді.
+webext-site-perms-header-with-gated-perms-midi-sysex = Бұл қосымша { $hostname } үшін MIDI құрылғыларыңызға (SysEx қолдауымен) қол жеткізуге рұқсат береді.
 webext-site-perms-header-with-gated-perms-serial = Бұл қосымша { $hostname } үшін тізбекті порттарға қол жеткізуді рұқсат етеді.
 
 ##
@@ -146,8 +146,8 @@ webext-site-perms-header-unsigned-with-perms = { $extension } қосу кере�
 
 ## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
-webext-site-perms-midi = MIDI құрылғыларына қатынау
-webext-site-perms-midi-sysex = SysEx қолдауы бар MIDI құрылғыларына қатынау
+webext-site-perms-midi = MIDI құрылғыларына қол жеткізу
+webext-site-perms-midi-sysex = SysEx қолдауы бар MIDI құрылғыларына қол жеткізу
 webext-site-perms-serial = Тізбекті құрылғыларға қол жеткізу
 
 ## Confirmation dialog shown when an extension requests to uninstall itself.
