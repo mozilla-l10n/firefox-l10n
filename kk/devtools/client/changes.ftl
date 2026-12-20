@@ -10,13 +10,13 @@
 ## Displayed when no changes have been made yet.
 
 changes-no-changes = Өзгерістер табылмады.
-changes-no-changes-description = Бақылаушыдағы CSS өзгерістері осында көрсетілетін болады.
+changes-no-changes-description = Инспекторда CSS-ке енгізілген өзгерістер осында көрсетіледі.
 
 ##
 
 # Displayed in place of a stylesheet file name, above changes made to an
 # inline stylesheet (<style> element).
-changes-inline-stylesheet-label = Жолма-жол
+changes-inline-stylesheet-label = Кірістірілген
 # Displayed in place of a stylesheet file name, above changes made to the
 # style attribute of an element.
 changes-element-style-label = Элемент
@@ -24,22 +24,22 @@ changes-element-style-label = Элемент
 # Lowercase intentional.
 changes-iframe-label = iframe
 changes-copy-all-changes-button = Барлық өзгерістерді көшіру
-changes-copy-all-changes-button-title = Барлық CSS өзгерістер тізімін алмасу буферіне көшіріп алу.
-changes-copy-rule-button = Ережені көшіріп алу
-changes-copy-rule-button-title = Бұл CSS ережесінің мазмұнын алмасу буферіне көшіріп алу.
+changes-copy-all-changes-button-title = Барлық CSS өзгерістерінің тізімін алмасу буферіне көшіру.
+changes-copy-rule-button = Ережені көшіру
+changes-copy-rule-button-title = Бұл CSS ережесінің мазмұнын алмасу буферіне көшіру.
 
 ## Changes panel context menu
 
 changes-context-menu-copy =
-    .label = Көшіріп алу
+    .label = Көшіру
     .accesskey = к
 # Copies the complete contents of the CSS rule.
 changes-context-menu-copy-rule2 =
-    .label = Ережені көшіріп алу
+    .label = Ережені көшіру
     .accesskey = Е
 # Copies the single CSS declaration that was right-clicked.
 changes-context-menu-copy-declaration2 =
-    .label = Декларациясын көшіріп алу
+    .label = Декларацияны көшіру
     .accesskey = Д
 changes-context-menu-select-all =
     .label = Барлығын таңдау

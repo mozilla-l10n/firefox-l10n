@@ -10,11 +10,11 @@
 # A title text for the spectrum dragger panel in the color picker tooltip.
 colorpicker-tooltip-spectrum-dragger-title = Спектр
 # A title text for the eyedropper in the color picker tooltip.
-colorpicker-tooltip-eyedropper-title = Беттегі түсті таңдау
+colorpicker-tooltip-eyedropper-title = Беттен түс таңдау
 # A title text for the closest color name shown in the color picker tooltip, used together with the actual color.
 # Variables:
 #   $colorName (String): the color name the current color is closest to.
-colorpicker-tooltip-color-name-title = Жақын элементі: { $colorName }
+colorpicker-tooltip-color-name-title = Ең жақын түс: { $colorName }
 # A title text for the hue slider in the color picker tooltip.
 colorpicker-tooltip-hue-slider-title = Реңі
 # A title text for the alpha slider in the color picker tooltip.
@@ -31,7 +31,7 @@ colorpicker-tooltip-contrast-label = Контраст:
 colorpicker-tooltip-contrast-label-large-text = Контраст { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = үлкен мәтін
-    .title = Мәтін 14 пункт және жуан немесе үлкенірек, немесе 18 пункт немесе үлкенірек.
+    .title = Қалың мәтіннің өлшемі кемінде 14 пункт немесе кез келген мәтіннің өлшемі кемінде 18 пункт.
 # Displayed instead of the contrast ratio when it can’t be calculated, because
 # the text color is transparent.
 colorpicker-tooltip-contrast-error = Есептеу мүмкін емес
@@ -44,6 +44,6 @@ colorpicker-tooltip-contrast-learn-more = Көбірек білу
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
-colorpicker-tooltip-contrast-aa = Қолжетерлілік мәтіні үшін WCAG AA стандарттарына сай келеді. Фон бойынша есептелген: { $backgroundColor }
-colorpicker-tooltip-contrast-aaa = Қолжетерлілік мәтіні үшін WCAG AAA стандарттарына сай келеді. Фон бойынша есептелген: { $backgroundColor }
-colorpicker-tooltip-contrast-fail = Қолжетімді мәтіннің WCAG стандарттарына сай емес. Фон бойынша есептелген: { $backgroundColor }
+colorpicker-tooltip-contrast-aa = Мәтіннің қолжетімділігіне қойылатын WCAG AA талаптарына сай келеді. Есептеуде пайдаланылған фон түсі: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Мәтіннің қолжетімділігіне қойылатын WCAG AAA талаптарына сай келеді. Есептеуде пайдаланылған фон түсі: { $backgroundColor }
+colorpicker-tooltip-contrast-fail = Мәтіннің қолжетімділігіне қойылатын WCAG талаптарына сай келмейді. Есептеуде пайдаланылған фон түсі: { $backgroundColor }

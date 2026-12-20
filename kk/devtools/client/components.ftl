@@ -17,8 +17,8 @@ frame-unknown-source = (белгісіз)
 ## Variables:
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
-frame-view-source-in-debugger = Бастапқы кодтарын жөндеушіде қарау → { $url }
-frame-view-source-in-style-editor = Бастапқы кодтарын Стильдер түзеткішінде қарау → { $url }
+frame-view-source-in-debugger = Бастапқы кодты Жөндеушіден қарау → { $url }
+frame-view-source-in-style-editor = Бастапқы кодты Стильдер түзеткішінен қарау → { $url }
 
 ## Notification box, displayed at the top of some panels.
 
@@ -29,29 +29,29 @@ notification-box-close-button-tooltip = Хабарламаны жабу
 
 # Variables:
 #   $panel (String): The name of the panel that crashed, e.g. “Inspector”.
-app-error-boundary-description = { $panel } панелі құлап түсті.
+app-error-boundary-description = { $panel } панелінің жұмысы тоқтап қалды.
 # Label of the button opening Bugzilla to report the crash.
-app-error-boundary-file-bug-button = Ақаулық туралы есепті жіберу
+app-error-boundary-file-bug-button = Ақау туралы хабарлау
 # Instructions displayed below the description of the crash.
-app-error-boundary-reload-panel-info = Бұл қатені тазарту үшін құралдар панелін жауып, қайта ашыңыз.
+app-error-boundary-reload-panel-info = Бұл қатені жою үшін саймандар жинағын жауып, қайта ашыңыз.
 
 ## Tooltips of the buttons used to toggle search options, displayed in the
 ## search input of the Debugger and the Network Monitor.
 
-search-modifier-regexp = Тұрақты өрнекті пайдалаяну
+search-modifier-regexp = Тұрақты өрнекті пайдалану
 search-modifier-case-sensitive = Регистрді ескеру
-search-modifier-whole-word = Толық сөзді сәйкестеу
+search-modifier-whole-word = Тек толық сөздерді іздеу
 
 ## Filter box, used in several panels.
 
 # Tooltip of the button used to clear the filter box. It’s only displayed when
 # the input is not empty.
-search-box-clear-button-title = Сүзгі кірісін тазарту
+search-box-clear-button-title = Сүзгі өрісін тазарту
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
-tree-node-collapse-button-title = Бүктеу
-tree-node-expand-button-title = Жазық қылу
+tree-node-collapse-button-title = Жию
+tree-node-expand-button-title = Жаю
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
@@ -62,8 +62,8 @@ tree-node-expand-button-title = Жазық қылу
 #   $total (Number): The total number of results.
 source-search-selected-result =
     { $total ->
-        [one] { $current } нәтиже ({ $total } ішінен)
-       *[other] { $current } нәтиже ({ $total } ішінен)
+        [one] { $current }-нәтиже, барлығы { $total } нәтиже
+       *[other] { $current }-нәтиже, барлығы { $total } нәтиже
     }
 # Summary of the search results, when none of them is selected. Also used in
 # the project search of the Debugger.
@@ -82,7 +82,7 @@ source-search-previous-result = Алдыңғы нәтиже
 # Tooltip of the button used to close the search bar.
 source-search-close = Іздеуді жабу
 # Placeholder of the search input.
-source-search-placeholder = Файлдан табу…
+source-search-placeholder = Файлдан іздеу…
 # Keyboard shortcut used to search within the file currently open in the
 # editor. Modifier names (CmdOrCtrl) must not be translated.
 source-search-key = CmdOrCtrl+F

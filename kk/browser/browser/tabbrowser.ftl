@@ -150,7 +150,7 @@ tabbrowser-confirm-open-multiple-tabs-checkbox = { -brand-short-name } брау�
 
 tabbrowser-confirm-caretbrowsing-title = Белсенді курсор
 tabbrowser-confirm-caretbrowsing-message = F7 пернесі белсенді курсор режимін қосады немесе сөндіреді. Бұл режимде веб-бетте жылжымалы курсор пайда болады, сол арқылы мәтінді пернетақтамен таңдай аласыз. Режимді қосу керек пе?
-tabbrowser-confirm-caretbrowsing-checkbox = Бұл диалог терезесін қайта көрсетпеу.
+tabbrowser-confirm-caretbrowsing-checkbox = Бұл сұхбат терезесін қайта көрсетпеу.
 
 ## Confirmation dialog for closing all duplicate tabs
 

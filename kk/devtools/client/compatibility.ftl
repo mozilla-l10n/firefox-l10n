@@ -11,12 +11,12 @@ compatibility-all-elements-header = Барлық мәселелер
 ## Message used as labels for the type of issue
 
 compatibility-issue-deprecated = (ескірген)
-compatibility-issue-experimental = (тәжірибелік)
+compatibility-issue-experimental = (эксперименттік)
 compatibility-issue-prefixneeded = (префикс қажет)
-compatibility-issue-deprecated-experimental = (ескірген, тәжірибелік)
+compatibility-issue-deprecated-experimental = (ескірген, эксперименттік)
 compatibility-issue-deprecated-prefixneeded = (ескірген, префикс қажет)
-compatibility-issue-experimental-prefixneeded = (тәжірибелік, префикс қажет)
-compatibility-issue-deprecated-experimental-prefixneeded = (ескірген, тәжірибелік, префикс қажет)
+compatibility-issue-experimental-prefixneeded = (эксперименттік, префикс қажет)
+compatibility-issue-deprecated-experimental-prefixneeded = (ескірген, эксперименттік, префикс қажет)
 
 ## Messages used as labels and titles for buttons in the footer
 
@@ -36,8 +36,8 @@ compatibility-target-browsers-header = Мақсатты браузерлер
 #   $number (Number) - The number of nodes where the issue occurred
 compatibility-issue-occurrences =
     { $number ->
-        [one] { $number } кездесу
-       *[other] { $number } кездесу
+        [one] { $number } түйін
+       *[other] { $number } түйін
     }
 compatibility-no-issues-found = Үйлесімділік мәселелері табылмады.
 compatibility-close-settings-button =
@@ -48,5 +48,5 @@ compatibility-close-settings-button =
 #   $browsers (String) - A line-separated list of browser information (e.g. Firefox 98\nChrome 99).
 compatibility-issue-browsers-list =
     .title =
-        Келесідегі үйлесімділік мәселелері:
+        Мына браузерлерде үйлесімділік мәселелері бар:
         { $browsers }

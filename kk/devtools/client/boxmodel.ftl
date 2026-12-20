@@ -10,7 +10,7 @@
 boxmodel-title = Блоктық модель
 # Tooltip for the button that allows users to edit the position of an element
 # in the page.
-boxmodel-geometry-button-title = Орналасуды түзету
+boxmodel-geometry-button-title = Орналасуын түзету
 # Header of the expandable list of properties displayed below the box model.
 boxmodel-properties-label = Блоктық модель қасиеттері
 
@@ -26,7 +26,7 @@ boxmodel-properties-show-label = Көрсету
 # in front of the DOM node that is its offset parent.
 boxmodel-offset-parent = шегініс
 # Tooltip for the boxmodel-offset-parent label.
-boxmodel-offset-parent-title = Таңдалған элементтің шегініс аталық элементі
+boxmodel-offset-parent-title = Таңдалған элементтің ығысуы есептелетін аталық элемент
 # Dimensions of the selected element, e.g. 100×200.
 # Variables:
 #   $width (String): The width of the selected element.
@@ -40,13 +40,13 @@ boxmodel-dimensions = { $width }×{ $height }
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 # Example: Size: Width 100, height 200
-boxmodel-size-label = Өлшемі: Ені { $width }, биіктігі { $height }
+boxmodel-size-label = Өлшемі: ені { $width }, биіктігі { $height }
 # Variables:
 #   $width (String): The width of the selected element.
 #   $height (String): The height of the selected element.
 #   $position (String): The value of the CSS position property, e.g. static.
 # Example: Dimensions: Width 100, height 200, position static
-boxmodel-info-label = Өлшемдері: Ені { $width }, биіктігі { $height }, орны { $position }
+boxmodel-info-label = Өлшемдері: ені { $width }, биіктігі { $height }, орны { $position }
 # Label of each value of the box model that can be clicked for editing.
 # Variables:
 #   $property (String): The CSS property, e.g. margin-left.

@@ -12,23 +12,23 @@
 ### best documentation on web development on the web.
 
 # Header for the list of Service Workers displayed in the application panel for the current page.
-serviceworker-list-header = Service Workers
+serviceworker-list-header = Service Worker процестері
 # Text displayed next to the list of Service Workers to encourage users to check out
 # about:debugging to see all registered Service Workers.
-serviceworker-list-aboutdebugging = Басқа доменнен Service Worker-лер үшін <a>about:debugging</a> ашыңыз
+serviceworker-list-aboutdebugging = Басқа домендердің Service Worker процестерін көру үшін <a>about:debugging</a> бетін ашыңыз
 # Text for the button to unregister a Service Worker. Displayed for active Service Workers.
-serviceworker-worker-unregister = Тіркеуден босату
+serviceworker-worker-unregister = Тіркеуден шығару
 # Alt text for the image icon displayed inside a debug link for a service worker.
 serviceworker-worker-inspect-icon =
-    .alt = Бақылау
+    .alt = Тексеру
 # Text for the start link displayed for a registered but not running Service Worker.
 # Clicking on the link will attempt to start the service worker.
-serviceworker-worker-start3 = Бастау
+serviceworker-worker-start3 = Іске қосу
 # Text displayed for the updated time of the service worker. The <time> element will
 # display the last update time of the service worker script.
 # Variables:
 #   $date (date) - Update date
-serviceworker-worker-updated = Жаңартылған <time>{ DATETIME($date, day: "numeric", hour: "numeric", minute: "numeric", month: "long", second: "numeric", year: "numeric") }</time>
+serviceworker-worker-updated = Жаңартылған уақыты: <time>{ DATETIME($date, day: "numeric", hour: "numeric", minute: "numeric", month: "long", second: "numeric", year: "numeric") }</time>
 
 ## Service Worker status strings: all serviceworker-worker-status-* strings are also
 ## defined in aboutdebugging.properties and should be synchronized with them.
@@ -37,47 +37,47 @@ serviceworker-worker-updated = Жаңартылған <time>{ DATETIME($date, da
 # be debugged and stopped.
 serviceworker-worker-status-running = Орындалуда
 # Service Worker status. A stopped service worker is registered but not currently active.
-serviceworker-worker-status-stopped = Тоқтатылған
+serviceworker-worker-status-stopped = Тоқтатылды
 # Text displayed when no service workers are visible for the current page.
-serviceworker-empty-intro2 = Service workers табылмады
+serviceworker-empty-intro2 = Service Worker процестері табылмады
 # Link will open https://developer.mozilla.org/docs/Web/API/Service_Worker_API/Using_Service_Workers
 serviceworker-empty-intro-link = Көбірек білу
 # Text displayed when there are no Service Workers to display for the current page,
 # introducing hints to debug Service Worker issues.
 # <a> and <span> are links that will open the webconsole and the debugger, respectively.
-serviceworker-empty-suggestions2 = Егер ағымдағы бетте service worker болуы керек болса, сіз <a>Консоль</a> ішінен қателерді іздей аласыз немесе service worker тіркеуінен <span>Жөндеуші</span> ішінен қадамдап өте аласыз.
+serviceworker-empty-suggestions2 = Ағымдағы бетте Service Worker процесі болуы керек болса, <a>Консоль</a> панелінен қателерді іздеуге немесе <span>Жөндеуші</span> панелінде оның тіркелуін қадамдап тексеруге болады.
 # Suggestion to go to about:debugging in order to see Service Workers for all domains.
 # Link will open about:debugging in a new tab.
-serviceworker-empty-suggestions-aboutdebugging2 = Басқа домендерден service workers қарау
+serviceworker-empty-suggestions-aboutdebugging2 = Басқа домендердің Service Worker процестерін қарау
 # Header for the Manifest page when we have an actual manifest
 manifest-view-header = Қолданба манифесті
 # Header for the Manifest page when there's no manifest to inspect
 manifest-empty-intro2 = Веб-қолданба манифесті табылған жоқ
 # The link will open https://developer.mozilla.org/en-US/docs/Web/Manifest
-manifest-empty-intro-link = Манифестті қалай қосуға болатыны туралы біліңіз
+manifest-empty-intro-link = Манифестті қосу жолын біліңіз
 # Header for the Errors and Warnings section of Manifest inspection displayed in the application panel.
 manifest-item-warnings = Қателер мен ескертулер
 # Header for the Identity section of Manifest inspection displayed in the application panel.
-manifest-item-identity = Жеке мәліметтер
+manifest-item-identity = Сәйкестендіру деректері
 # Header for the Presentation section of Manifest inspection displayed in the application panel.
-manifest-item-presentation = Презентация
+manifest-item-presentation = Көрінісі
 # Header for the Icon section of Manifest inspection displayed in the application panel.
 manifest-item-icons = Таңбашалар
 # Text displayed while we are loading the manifest file
-manifest-loading = Манифестті жүктеу…
+manifest-loading = Манифест жүктелуде…
 # Text displayed when the manifest has been successfully loaded
-manifest-loaded-ok = Манифестті жүктелді.
+manifest-loaded-ok = Манифест жүктелді.
 # Text displayed as a caption when there has been an error while trying to
 # load the manifest
-manifest-loaded-error = Манифестті жүктеу кезінде қате орын алды:
+manifest-loaded-error = Манифестті жүктеу кезінде қате шықты:
 # Text displayed as an error when there has been a Firefox DevTools error while
 # trying to load the manifest
-manifest-loaded-devtools-error = Firefox DevTools қатесі
+manifest-loaded-devtools-error = Firefox әзірлеуші құралдарының қатесі
 # Text displayed when the page has no manifest available
-manifest-non-existing = Бақылау үшін манифест табылмады.
+manifest-non-existing = Тексеруге болатын манифест табылмады.
 # Text displayed when the page has a manifest embedded in a Data URL and
 # thus we cannot link to it.
-manifest-json-link-data-url = Манифест Data URL ішіне ендірілген.
+manifest-json-link-data-url = Манифест Data URL адресіне ендірілген.
 # Text displayed at manifest icons to label their purpose, as declared
 # in the manifest.
 # Variables:
@@ -93,7 +93,7 @@ manifest-icon-img =
 #   $sizes (string) - User-dependent string that has been parsed as a
 #                     space-separated list of `<width>x<height>` sizes or
 #                     the keyword `any`.
-manifest-icon-img-title = Өлшемдері бар таңбаша: { $sizes }
+manifest-icon-img-title = Таңбаша өлшемдері: { $sizes }
 # Text displayed as the title attribute for <img> tags showing the icons in the
 # manifest, in case there's no icon size specified by the user
 manifest-icon-img-title-no-sizes = Өлшемі көрсетілмеген таңбаша
@@ -102,16 +102,16 @@ sidebar-item-manifest = Манифест
     .alt = Манифест таңбашасы
     .title = Манифест
 # Sidebar navigation item for Service Workers sidebar item section
-sidebar-item-service-workers = Service Workers
-    .alt = Service Workers таңбашасы
-    .title = Service Workers
+sidebar-item-service-workers = Service Worker процестері
+    .alt = Service Worker процестерінің таңбашасы
+    .title = Service Worker процестері
 # Sidebar navigation item for Session History sidebar item section
-sidebar-item-session-history = Сессия тарихы
-    .alt = Сессия тарихы таңбашасы
-    .title = Сессия тарихы
+sidebar-item-session-history = Сеанс тарихы
+    .alt = Сеанс тарихы таңбашасы
+    .title = Сеанс тарихы
 # Entry in the Session History diagram
 session-history-entry-info-button-title =
-    .title = Сессия тарихының деректерін көрсету
+    .title = Сеанс тарихының деректерін көрсету
 # Title (tooltip) for the clickable Session History diagram column headers, which
 # navigate the inspected page to that entry in its session history.
 # Variables:
@@ -120,7 +120,7 @@ session-history-navigate-button-title = Сеанс тарихындағы { $ind
 # Header for the Session History page when session history diagrams are unavailable
 session-history-unavailable = Сеанс тарихының диаграммасы қолжетімді емес
 # Text displayed for when the target does not support showing session history diagrams
-session-history-target-unsupported = Мақсатты объект сеанс тарихының диаграммаларын көрсетуді қолдамайды
+session-history-target-unsupported = Тексеріліп жатқан объектіде сеанс тарихының диаграммасын көрсетуге қолдау көрсетілмейді
 # Text for the ALT and TITLE attributes of the warning icon
 icon-warning =
     .alt = Ескерту таңбашасы

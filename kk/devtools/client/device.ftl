@@ -10,7 +10,7 @@
 device-type-phones = Телефондар
 device-type-tablets = Планшеттер
 device-type-laptops = Ноутбуктер
-device-type-televisions = Теледидар
+device-type-televisions = Теледидарлар
 device-type-consoles = Ойын консольдері
 device-type-watches = Сағаттар
-device-type-custom = Таңдауыңызша
+device-type-custom = Теңшелетін
