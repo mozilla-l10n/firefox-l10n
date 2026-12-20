@@ -641,6 +641,7 @@ smartwindow-tasks-delete-button =
     .aria-label = Excluir tarefa
 smartwindow-tasks-edit-button = Editar
 smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-resume-button = Retomar
 smartwindow-tasks-check-now-button =
     .label = Verificar agora
 # Button in the create form. Pressing it fills in the task name and the
@@ -829,6 +830,12 @@ smartwindow-tasks-history-could-not-check = Não foi possível verificar
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } não conseguiu se conectar a esta página, por isso nenhuma comparação foi feita. A tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-timeout = A página demorou demais para responder. A tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } atingiu o limite semanal de verificações. Esta tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } atingiu o limite de solicitações no momento. Esta tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-too-large = O conteúdo da página era grande demais para ser comparado em uma única verificação. A tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } atingiu a capacidade máxima. Esta tarefa será executada novamente no próximo horário agendado.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } está temporariamente lidando com requisições demais. Esta tarefa tentará novamente no próximo horário agendado.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
