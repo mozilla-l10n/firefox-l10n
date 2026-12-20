@@ -34,6 +34,8 @@ home-custom-homepage-bookmarks-button =
 
 ## Firefox Home content
 
+home-prefs-content-header =
+    .label = { -firefox-home-brand-name }
 home-prefs-search-header2 =
     .label = Klask
 home-prefs-firefox-logo-header =

@@ -42,5 +42,7 @@ more-from-moz-new-products-button = Gwelout ar produioù nevez
 
 more-from-moz-mozilla-vpn-box-link =
     .label = Staliañ { -mozilla-vpn-brand-name }
+more-from-moz-firefox-enterprise-box-link =
+    .label = Gouzout muioc’h diwar-benn { -firefox-enterprise-brand-name }
 more-from-moz-new-products-box-link =
     .label = Gwelout ar produioù nevez

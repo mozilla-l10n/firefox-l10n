@@ -9,3 +9,9 @@ experimental-features-media-jxl =
 # JS JIT Warp project
 experimental-features-js-warp =
     .label = JavaScript JIT: Warp
+
+## New Tab Productivity Widgets
+
+# Lists Widget
+experimental-features-newtab-widget-lists =
+    .label = Rolloù war { -firefox-home-brand-name }
