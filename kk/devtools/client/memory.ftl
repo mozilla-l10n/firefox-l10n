@@ -183,3 +183,24 @@ memory-tree-item-root = (түбір)
 
 memory-shortest-paths-header = Түйінді жадыда ұстап тұрған жолдар (қоқыс жинағыш түбірлерінен)
 memory-shortest-paths-select-node = Түйінді жадыда ұстап тұрған жолдарды көру үшін оны таңдаңыз
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } элемент
+       *[other] { NUMBER($count, useGrouping: "false") } элемент
+    }
+
+## Sizes displayed in a block of the tree map.
+## Variables:
+##   $size (Number) - Size in the given unit, rounded down.
+
+memory-tree-map-size-b = { NUMBER($size, useGrouping: "false") } Б
+memory-tree-map-size-kib = { NUMBER($size, useGrouping: "false") } КиБ
+memory-tree-map-size-mib = { NUMBER($size, useGrouping: "false") } МиБ
+memory-tree-map-size-gib = { NUMBER($size, useGrouping: "false") } ГиБ

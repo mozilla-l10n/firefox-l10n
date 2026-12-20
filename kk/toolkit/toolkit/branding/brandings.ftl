@@ -60,3 +60,10 @@
         [true] Ақылды терезелер
        *[false] Ақылды терезе
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla тіркелгісі
+       *[title] Mozilla тіркелгісі
+    }

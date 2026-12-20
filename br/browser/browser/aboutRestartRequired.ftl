@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 restart-required-title = Adloc’hañ dleet
+restart-required-heading2 = Digarezit ac’hanomp, ret eo da { -brand-short-name } adloc’hañ
 restart-required-why-now-question = Perak bremañ?
 restart-required-more-details-heading = Muioc’h a munudoù
 restart-button-label2 = Adloc’hañ

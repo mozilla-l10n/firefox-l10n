@@ -394,6 +394,9 @@ shortcuts-heading = Merañ berradennoù an askouezhioù
 default-heading-search-label = Kavout muioc'h a askouezhioù
 addons-heading-search-input =
     .placeholder = Klask war addons.mozilla.org
+addons-heading-search-button =
+    .aria-label = Klask war addons.mozilla.org
+    .title = Klask war addons.mozilla.org
 addon-page-options-button =
     .title = Ostilhoù evit an holl askouezhioù
 

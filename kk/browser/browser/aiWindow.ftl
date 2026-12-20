@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Автотолтыру ұсыныс�
 ai-smart-form-fill-close-review-button =
     .label = Жабу
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } дереккөз
+       *[other] { $count } дереккөз
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,12 +444,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Дереккөздерді түзету
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Дереккөздерді түзету
+ai-smart-form-fill-saved-addresses-heading = Сақталған адрестер
 ai-smart-form-fill-suggested-tabs-heading = Ұсынылған беттер
 ai-smart-form-fill-other-tabs-heading = Басқа беттер
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = «{ $tabTitle }» бетін таңдау немесе таңдаудан алып тастау
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = «{ $address }» сақталған адресін таңдау күйін ауыстыру
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Бас тарту
 ai-smart-form-fill-accept-tab-select-button =
@@ -483,3 +495,375 @@ ai-smart-form-fill-error-heading = Ұсыныстар қосылмады
 ai-smart-form-fill-error-description = Қате орын алды. Қайталап көру үшін форманың бір өрісін таңдап, «Дереккөздерден толтыру» әрекетін таңдаңыз.
 ai-smart-form-fill-try-again-button =
     .label = Қайталап көру
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Тапсырмалар
+    .tooltiptext = Тапсырмалар
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Тапсырмалар
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Жаңа сәйкестіктер
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Соңғы тапсырмалар
+smartwindow-tasks-panel-empty-title = Тексеруге аз уақыт жұмсаңыз
+smartwindow-tasks-panel-empty-description = Таңдаған беттерден қандай өзгерісті бақылау керегін сипаттаңыз. { -smart-window-brand-name } сол өзгерісті тапқанда хабарлайды.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Осы бетті бақылау
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Сәйкестік табылды
+smartwindow-tasks-panel-result-no-match = Сәйкестік табылмады
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Тексеру мүмкін болмады
+smartwindow-tasks-panel-create = Тапсырма жасау
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Тапсырма жасау
+    .title = Белсенді тапсырмалар шегіне жеттіңіз. Жаңа тапсырма қосу үшін біреуін кідіртіңіз немесе өшіріңіз.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Тапсырма жасау
+smartwindow-tasks-panel-manage = Тапсырмаларды басқару
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Сәйкестік табылды
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } сіз бақылап отырған беттен сәйкестік тапты.
+       *[other] { -smart-window-brand-name } сіз бақылап отырған беттерден сәйкестік тапты.
+    }
+smartwindow-tasks-notification-snooze = Кейінірек еске салу
+smartwindow-tasks-notification-dismiss = Жабу
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = { $site } сайты бақылана бастады. Сәйкестік табылғанда осындай хабарландыру аласыз.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] { $site } сайты және тағы { $extraCount } бет бақылана бастады. Сәйкестік табылғанда осындай хабарландыру аласыз.
+       *[other] { $site } сайты және тағы { $extraCount } бет бақылана бастады. Сәйкестік табылғанда осындай хабарландыру аласыз.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] { $days } күн ішінде сәйкестік табылмағандықтан, тапсырма автоматты түрде кідіртілді. Оны кез келген уақытта жалғастыра аласыз.
+       *[other] { $days } күн ішінде сәйкестік табылмағандықтан, тапсырма автоматты түрде кідіртілді. Оны кез келген уақытта жалғастыра аласыз.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] { $days } күннен кейін тапсырма автоматты түрде кідіртілді. Оны кез келген уақытта жалғастыра аласыз.
+       *[other] { $days } күннен кейін тапсырма автоматты түрде кідіртілді. Оны кез келген уақытта жалғастыра аласыз.
+    }
+smartwindow-tasks-notification-resume = Жалғастыру
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Тапсырманы орындау мүмкін болмады. Оны тексеріңіз.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Тапсырма атауы
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Қандай өзгерісті бақылағыңыз келетінін толық сипаттаңыз.
+    .label = Хабарлау шарты
+    .placeholder =
+        Мысалдар:
+        Жаңа JBL Tune 670NC құлаққабы 25 000 теңгеден арзан сатылса (қалпына келтірілгені жарамайды).
+        Блогтың басты бетінде бауырсақ рецепті жарияланса.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Ең көбі { $maxPages } бет қосыңыз.
+           *[other] Ең көбі { $maxPages } бет қосыңыз.
+        }
+    .label = Бақыланатын беттер
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Тексеру жиілігі
+smartwindow-tasks-form-time-label = Тексеру уақыты
+smartwindow-tasks-form-day-label = Күн
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Күн сайын
+smartwindow-tasks-form-schedule-weekly =
+    .label = Апта сайын
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Жексенбі
+smartwindow-tasks-form-weekday-monday =
+    .label = Дүйсенбі
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Сейсенбі
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Сәрсенбі
+smartwindow-tasks-form-weekday-thursday =
+    .label = Бейсенбі
+smartwindow-tasks-form-weekday-friday =
+    .label = Жұма
+smartwindow-tasks-form-weekday-saturday =
+    .label = Сенбі
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Жасау
+smartwindow-tasks-form-cancel-button = Бас тарту
+smartwindow-tasks-form-save-button = Өзгерістерді сақтау
+smartwindow-tasks-delete-button =
+    .aria-label = Тапсырманы өшіру
+smartwindow-tasks-edit-button = Түзету
+smartwindow-tasks-pause-button = Кідірту
+smartwindow-tasks-resume-button = Жалғастыру
+smartwindow-tasks-check-now-button =
+    .label = Қазір тексеру
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Менің орныма жазу
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Жазылуда…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Қайта көру
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Тапсырма жасау
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Міндетті өріс
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Тапсырмалар
+smartwindow-tasks-page-create-button = Тапсырма жасау
+smartwindow-tasks-page-description = { -smart-window-brand-name } таңдаған беттеріңіздегі бағалар мен мазмұнды бақылай алады. Сәйкестік табылғанда хабарландыру аласыз.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name } тапсырмалары аймағыңызда қолжетімсіз
+smartwindow-tasks-page-unavailable-message = <a data-l10n-name="smart-window-link">{ -smart-window-brand-name } туралы толығырақ білу</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name } тапсырмалары ЖИ басқару элементтерінде бұғатталған
+smartwindow-tasks-page-empty-description = Таңдаған беттеріңіздегі бағаларды немесе мазмұнды бақылау үшін тапсырма жасаңыз. { -smart-window-brand-name } сәйкестік тапқанда хабарландыру аласыз.
+smartwindow-tasks-page-empty-title = Өзіңізге маңызды өзгерістерді бақылаңыз
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Белсенді тапсырмалар
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Кідіртілген тапсырмалар
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $limit } ішінен { $count }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Тағы { $count } тапсырманы көрсету
+       *[other] Тағы { $count } тапсырманы көрсету
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Азырақ көрсету
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Осы тапсырманың атауын енгізіңіз.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Қандай өзгерісті бақылағыңыз келетінін жазыңыз.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Жарамды URL адресін енгізіңіз.
+smartwindow-tasks-form-error-duplicate-url = Бұл URL адресі бұрын қосылған.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Бақылау үшін кемінде бір бет қосыңыз.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Ең көбі { $maxUrls } бетті бақылай аласыз. Басқа бет қосу үшін осы бетті өшіріңіз.
+       *[other] Ең көбі { $maxUrls } бетті бақылай аласыз. Басқа бет қосу үшін біреуін өшіріңіз.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Белсенді тапсырмалар шегіне жеттіңіз. Басқа тапсырманы қосу немесе жалғастыру үшін біреуін кідіртіңіз немесе өшіріңіз.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Ұсыныс жазу мүмкін болмады. Қайта көріңіз.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Тапсырма мәліметтерін көрсету
+smartwindow-tasks-form-add-page =
+    .aria-label = Бетті қосу
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Нәтиже
+smartwindow-tasks-details-history-description = Нәтижелерде { -smart-window-brand-name } әр тексеру кезінде не тапқаны көрсетіледі. Растау үшін бетті ашыңыз.
+smartwindow-tasks-details-pages = Бақыланатын беттер
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Хабарлау шарты
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Күн сайын { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-sunday = Апта сайын жексенбіде { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-monday = Апта сайын дүйсенбіде { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-tuesday = Апта сайын сейсенбіде { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-wednesday = Апта сайын сәрсенбіде { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-thursday = Апта сайын бейсенбіде { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-friday = Апта сайын жұмада { DATETIME($time, timeStyle: "short") } уақытында тексеру
+smartwindow-tasks-details-schedule-weekly-saturday = Апта сайын сенбіде { DATETIME($time, timeStyle: "short") } уақытында тексеру
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Белсенді
+smartwindow-tasks-status-paused = Кідіртілген
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] { $count } белсенді бақылау тапсырмаңыз бар. Бұл — қазіргі шек. Жаңа тапсырма жасау үшін <a data-l10n-name="tasks">about:smartwindowtasks</a> бетін ашып, қажетсіз тапсырманы өшіріңіз.
+       *[other] { $count } белсенді бақылау тапсырмаңыз бар. Бұл — қазіргі шек. Жаңа тапсырма жасау үшін <a data-l10n-name="tasks">about:smartwindowtasks</a> бетін ашып, қажетсіз тапсырманы өшіріңіз.
+    }
+smartwindow-tasks-chat-setup = Осы бетті бақылайтын тапсырма жасайық. Не іздеп отырғаныңызды барынша егжей-тегжейлі сипаттаңыз.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Бұл бетті бақылай алмаймын. Бақылау тек кәдімгі веб-беттерде жұмыс істейді. { -brand-short-name } браузерінің ішкі беттерін бақылау мүмкін емес.<br/>
+    Тексергіңіз келетін бетті ашып, сол жерде { $command } командасын енгізіңіз.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Бетті бақылау
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = «{ $monitorName }» бетін күн сайын { DATETIME($time, hour: "numeric", minute: "2-digit") } уақытында тексеремін. Тапсырмаңызға сай мазмұн тапсам, хабарлаймын. Тапсырманы <a data-l10n-name="tasks">about:smartwindowtasks</a> бетінен кез келген уақытта қарап, түзете аласыз.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = «{ $monitorName }» бетін апта сайын тексеремін. Тексеру күні — { DATETIME($time, weekday: "long") }, уақыты — { DATETIME($time, hour: "numeric", minute: "2-digit") }. Тапсырмаңызға сай мазмұн тапсам, хабарлаймын. Тапсырманы <a data-l10n-name="tasks">about:smartwindowtasks</a> бетінен кез келген уақытта қарап, түзете аласыз.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = «{ $monitorName }» бетін бақылауды тоқтатып, тапсырманы өшірдім.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Бас тартылды. Тағы қандай көмек керек?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Бетті тексердім, бірақ шартқа сай өзгеріс таппадым. Кейінірек қайта тексеріңіз.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Осы тапсырманы өшіру керек пе?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } бұл беттерді әрі қарай бақыламайды. Бақылауды уақытша тоқтату үшін тапсырманы кідіртіңіз.
+smartwindow-tasks-delete-dialog-confirm-button = Өшіру
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Сәйкестік табылды
+    .title = Сәйкестік табылды
+smartwindow-tasks-last-result-no-match = Сәйкестік табылмады
+    .title = Сәйкестік табылмады
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Тексеру мүмкін болмады
+    .title = Тексеру мүмкін болмады
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Сәйкестік табылды
+smartwindow-tasks-history-no-match = Сәйкестік табылмады
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Тексеру мүмкін болмады
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } бұл бетке қосыла алмағандықтан, ештеңе салыстырылмады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-timeout = Бет тым ұзақ жауап бермеді. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } апталық тексеру шегіне жетті. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } әзірге сұранымдар шегіне жетті. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-too-large = Беттегі мазмұн тым көп болғандықтан, оны бір тексеруде салыстыру мүмкін болмады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } қазір қосымша тапсырма орындай алмайды. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } қазір тым көп сұраным өңдеп жатыр. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } желілік қосылымыңыздан келген сұранымдарды уақытша бұғаттады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } қауіпсіздік мақсатында бұл сұранымды бұғаттады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } бұл сұранымды өңдей алмады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } пайдалану шегіне жетті. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } жұмыс істеуі үшін { -mozilla-account-brand-name(capitalization: "sentence") } тіркелгіңізге кіру керек. Ештеңе салыстырылмады. Кіргеннен кейін келесі тексеру орындалуы тиіс.
+smartwindow-tasks-history-error-content-extraction = Бұл бетті оқу мүмкін болмады. Ол көшірілген немесе өшірілген болуы мүмкін. Осы тапсырмада сақталған адресті тексеріңіз.
+smartwindow-tasks-history-error-canceled = Тексеру аяқталмай тұрып, оны тоқтаттыңыз, сондықтан ештеңе салыстырылмады.
+smartwindow-tasks-history-error-interrupted = Тексеру жүріп жатқанда { -brand-short-name } браузері жабылды, сондықтан ештеңе салыстырылмады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } беттерді оқитын қызметке қосыла алмады. Ештеңе салыстырылмады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } тексеру нұсқауларын жүктей алмағандықтан, ештеңе салыстырылмады. Тапсырма келесі жоспарланған уақытта қайта орындалады.
+smartwindow-tasks-history-error-unknown = Біздің тарапымызда мәселе туындап, тексеру орындалмады. Ештеңе салыстырылмады.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Тапсырмалар
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = бақылау
+smartbar-command-watch-description = Беттер өзгергенде хабарландыру алу
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Жақында басқа тапсырма түрлері қосылады

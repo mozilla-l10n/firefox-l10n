@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Бұл перне «{ $conflict }» әрекеті
 customkeys-reset-all-confirm = Барлық перне тіркесімдерін бастапқы күйге келтіру керек пе?
 customkeys-file-duplicate-tab = Беттің көшірмесін жасау
 customkeys-file-copy-tab-url = Беттің URL адресін көшіру
+customkeys-file-unload-tab = Бетті жадтан босату
 customkeys-file-focus-search = Енгізу фокусын іздеу жолағына ауыстыру
 customkeys-history-reopen-tab = Соңғы жабылған бетті қайта ашу
 customkeys-history-reopen-window = Соңғы жабылған терезені қайта ашу

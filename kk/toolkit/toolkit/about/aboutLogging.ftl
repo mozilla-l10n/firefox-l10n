@@ -19,6 +19,7 @@ about-logging-copy-as-url = Ағымдағы баптауларды URL реті
 about-logging-url-copied = Журналдау баптаулары алмасу буферіне алдын ала орнатылған баптаулардың URL адресі ретінде көшірілді.
 about-logging-buttons-disabled = Журналдау орта айнымалылары арқылы бапталған. Баптауларды жұмыс кезінде өзгерту мүмкін емес.
 about-logging-some-elements-disabled = Журналдау URL арқылы бапталған. Кейбір баптаулар қолжетімсіз
+about-logging-log-modules-required = Журнал жүргізуді бастау үшін дайын баптаулар жиынын таңдаңыз немесе журнал модульдерін енгізіңіз.
 about-logging-info = Ақпарат:
 about-logging-log-modules-selection = Журнал модульдерін таңдау
 about-logging-new-log-modules = Жаңа журнал модульдері:

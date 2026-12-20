@@ -55,6 +55,8 @@ dom-deprecated-mathml-math-variant = MathML элементтеріндегі «m
 dom-compat-hack-ckeditor4 = CKEditor 4 браузерді анықтау механизмімен үйлесімді болуы үшін iframe элементінің load оқиғасының уақыты өзгертілді
 dom-compat-hack-gwt-rich-text-area = GWT RichTextArea браузерді анықтау механизмімен үйлесімді болуы үшін iframe элементінің load оқиғасының уақыты өзгертілді
 dom-compat-hack-old-ze = ZE кеңейтілген мәтін редакторының ескі нұсқасымен үйлесімді болуы үшін iframe элементінің load оқиғасының уақыты өзгертілді
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = Synology File Station браузерді дұрыс анықтауы үшін DataTransfer.types тізіміне application/x-moz-file қосылды
 
 ## Testing-only messages. There's no need to translate them.
 

@@ -30,11 +30,16 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Веб-сайтты қосу
+containers-site-window-edit =
+    .title = Веб-сайтты түзету
 containers-site-label =
     .label = Веб-сайт
     .placeholder = example.com
 containers-site-container-label =
     .label = Контейнер
+containers-site-include-subdomains =
+    .description = Мысалы: blog.mozilla.org
+    .label = Ішкі домендерді қосу
 containers-site-dialog =
     .buttonlabelaccept = Сақтау
     .buttonaccesskeyaccept = с

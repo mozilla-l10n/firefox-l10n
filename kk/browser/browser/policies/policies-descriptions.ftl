@@ -91,6 +91,9 @@ policy-EnableTrackingProtection = Мазмұнды бұғаттауды қосу
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Шифрленген мультимедиа кеңейтулерін қосу немесе сөндіру. Қажет болса, бұл баптауды өзгертуге тыйым салу.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Көрсетілген домендерде белгілі бір файл кеңейтімдеріне қатысты жүктеп алу ескертулерін сөндіру.
+policy-ExtensionInstallAllowlist = Орнатуға тыйым салынған кеңейтулер тізіміндегі «*» таңбасымен қойылған жаппай тыйым қолданылмайтын кеңейтулердің ID-лері.
+policy-ExtensionInstallBlocklist = Орнатуға тыйым салынған кеңейтулердің ID-лері. Барлық кеңейтулерді бұғаттау үшін «*» таңбасын қолданыңыз.
+policy-ExtensionInstallForcelist = Автоматты түрде орнатылатын және сөндіруге не өшіруге болмайтын кеңейтулердің ID-лері.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

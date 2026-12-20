@@ -9,21 +9,21 @@
 network-menu-summary-tooltip-perf =
     .title = Өнімділік анализін бастау
 network-menu-summary-tooltip-domcontentloaded =
-    .title = "DOMContentLoaded" оқиғасы орын алған уақыты
+    .title = «DOMContentLoaded» оқиғасы орын алған уақыт
 network-menu-summary-tooltip-load =
-    .title = "load" оқиғасы орын алған уақыты
+    .title = «load» оқиғасы орын алған уақыт
 # This label is displayed in the network table footer providing the
 # number of requests
 # Variables:
 #   $requestCount (Number): The total number of requests.
 network-menu-summary-requests-count =
     { $requestCount ->
-        [0] Сұранымдар жоқ
-        [one] Бір сұраным
-       *[other] { $requestCount } сұраным
+        [0] Сұраулар жоқ
+        [one] { $requestCount } сұрау
+       *[other] { $requestCount } сұрау
     }
 network-menu-summary-tooltip-requests-count =
-    .title = Сұранымдар саны
+    .title = Сұраулар саны
 # This label is displayed in the network table footer providing the
 # transferred size.
 # Variables:
@@ -31,65 +31,74 @@ network-menu-summary-tooltip-requests-count =
 #   $formattedTransferredSize (String): The formatted transferred size.
 network-menu-summary-transferred = { $formattedContentSize } / { $formattedTransferredSize } тасымалданған
 network-menu-summary-tooltip-transferred =
-    .title = Барлық сұранымдарының өлшемі/тасымалданған өлшемі
+    .title = Барлық сұраудың мазмұн өлшемі / тасымалданған дерек өлшемі
 # This label is displayed in the network table footer providing the
 # transfer time.
 # Variables:
 #   $formattedTime (String): The formatted transfer time.
-network-menu-summary-finish = Аяқталу: { $formattedTime }
+network-menu-summary-finish = Аяқталуы: { $formattedTime }
 network-menu-summary-tooltip-finish =
-    .title = Барлық сұранымдарды жүктеуге кеткен жалпы уақыты
+    .title = Барлық сұрауды жүктеуге кеткен жалпы уақыт
 
 ## Context menu of a request in the request list of the DevTools Network Panel.
 ## Copy Value opens a submenu of the Copy items.
 
 network-request-list-copy-value =
-    .label = Мәнін көшіріп алу
+    .label = Мәнді көшіру
     .accesskey = к
 network-request-list-copy-url =
-    .label = Сілтемесін көшіріп алу
-    .accesskey = т
+    .label = URL адресін көшіру
+    .accesskey = а
 network-request-list-copy-url-params =
-    .label = Сілтемен баптауларын көшіріп алу
+    .label = URL параметрлерін көшіру
     .accesskey = п
 # Variables:
 #   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
 network-request-list-copy-request-data =
-    .label = { $method } деректерін көшіріп алу
+    .label = { $method } деректерін көшіру
     .accesskey = д
+network-request-list-copy-data-as-text =
+    .label = Мәтін ретінде көшіру
+    .accesskey = м
+network-request-list-copy-data-as-b64 =
+    .label = Base64 ретінде көшіру
+    .accesskey = B
+network-request-list-copy-data-as-hex =
+    .label = HEX ретінде көшіру
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
-    .label = cURL ретінде көшіріп алу
-    .accesskey = и
+    .label = cURL ретінде көшіру
+    .accesskey = C
 # Shown on Windows instead of network-request-list-copy-as-curl, together with
 # network-request-list-copy-as-curl-posix.
 network-request-list-copy-as-curl-windows =
-    .label = cURL ретінде көшіріп алу (Windows)
+    .label = cURL ретінде көшіру (Windows)
     .accesskey = C
 network-request-list-copy-as-curl-posix =
-    .label = cURL ретінде көшіріп алу (POSIX)
+    .label = cURL ретінде көшіру (POSIX)
     .accesskey = P
 network-request-list-copy-as-powershell =
     .label = PowerShell ретінде көшіру
     .accesskey = S
 network-request-list-copy-as-fetch =
-    .label = Fetch ретінде көшіріп алу
+    .label = Fetch ретінде көшіру
     .accesskey = F
 network-request-list-copy-request-headers =
-    .label = Сұраным тақырыптамаларын көшіріп алу
+    .label = Сұрау тақырыптамаларын көшіру
     .accesskey = п
 network-request-list-copy-response-headers =
-    .label = Жауап тақырыптамаларын көшіріп алу
+    .label = Жауап тақырыптамаларын көшіру
     .accesskey = а
 network-request-list-copy-response =
-    .label = Жауабын көшіріп алу
-    .accesskey = б
+    .label = Жауапты көшіру
+    .accesskey = ж
 network-request-list-copy-image-as-data-uri =
-    .label = Суретті Data URI ретінде көшіріп алу
+    .label = Суретті Data URI ретінде көшіру
     .accesskey = е
 network-request-list-copy-all-as-har =
-    .label = Барлығын HAR ретінде көшіріп алу
+    .label = Барлығын HAR ретінде көшіру
     .accesskey = ш
 network-request-list-save-as-har =
     .label = HAR ретінде сақтау
@@ -98,38 +107,38 @@ network-request-list-save-all-as-har =
     .label = Барлығын HAR ретінде сақтау
     .accesskey = с
 network-request-list-save-response-as =
-    .label = Жауапты қалайша сақтау
+    .label = Жауапты басқаша сақтау
     .accesskey = с
 # Resends the request immediately.
 network-request-list-resend =
-    .label = Қайтадан жіберу
-    .accesskey = н
+    .label = Қайта жіберу
+    .accesskey = ж
 # Opens a form to edit and resend the request.
 network-request-list-edit-and-resend =
-    .label = Түзету және қайта жіберу
+    .label = Түзетіп, қайта жіберу
     .accesskey = е
 # Blocks any requests matching the URL of the request. Only one of Block URL
 # and Unblock URL is shown.
 network-request-list-block-url =
-    .label = URL бұғаттау
+    .label = URL адресін бұғаттау
     .accesskey = U
 network-request-list-unblock-url =
-    .label = URL бұғаттауын алып тастау
+    .label = URL адресін бұғаттан шығару
     .accesskey = U
 network-request-list-set-override =
-    .label = Желіні қайта анықтауды орнату
-    .accesskey = O
+    .label = Желілік жауапты жергілікті файлмен алмастыру
+    .accesskey = а
 network-request-list-remove-override =
-    .label = Желінің қайта анықталуын өшіру
-    .accesskey = O
+    .label = Желілік жауапты алмастыруды тоқтату
+    .accesskey = а
 network-request-list-open-in-new-tab =
     .label = Жаңа бетте ашу
     .accesskey = т
 network-request-list-open-in-debugger =
-    .label = Жөндеуіште ашу
+    .label = Жөндеушіде ашу
     .accesskey = д
 network-request-list-open-in-style-editor =
-    .label = Стильдер түзеткішісінде ашу
+    .label = Стильдер түзеткішінде ашу
     .accesskey = с
 network-request-list-start-performance-analysis =
     .label = Өнімділік анализін бастау…
@@ -142,5 +151,5 @@ network-request-list-use-as-fetch-in-console =
 ## when the HTTP request or response bodies are not included in the exported
 ## data.
 
-network-har-request-bodies-not-included = Жауаптар денелері қосылмаған.
-network-har-response-bodies-not-included = Жауаптар денелері қосылмаған.
+network-har-request-bodies-not-included = Сұраулардың денелері қосылмаған.
+network-har-response-bodies-not-included = Жауаптардың денелері қосылмаған.

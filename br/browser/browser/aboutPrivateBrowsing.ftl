@@ -81,6 +81,7 @@ about-private-browsing-nova-info-header = Ne vo ket enrollet ho roll istor merde
 
 ## Strings for the Private Window basics spotlight
 
+about-private-browsing-spotlight-basics-title = Ar pep retañ diwar-benn ar prenestroù prevez
 # This is a section header in the Private Window basics spotlight dialog,
 # introducing information about what users should know about Private Windows.
 about-private-browsing-spotlight-basics-what-to-know = Petra a zleer gouzout

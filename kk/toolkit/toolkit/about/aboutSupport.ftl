@@ -366,6 +366,7 @@ sandbox-proc-type-content = мазмұн
 sandbox-proc-type-file = файл мазмұны
 sandbox-proc-type-media-plugin = медиа плагині
 sandbox-proc-type-data-decoder = деректер декодері
+sandbox-proc-type-utility = көмекші процесс
 startup-cache-title = Іске қосу кэші
 startup-cache-disk-cache-path = Диск кэшінің жолы
 startup-cache-ignore-disk-cache = Диск кэшін елемеу

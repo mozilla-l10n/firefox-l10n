@@ -6,6 +6,11 @@ about-studies-page-title = Зерттеулер
 about-studies-status-enabled = Бұл не? { -brand-short-name } браузері ара-тұра зерттеулерді орнатып, іске қосуы мүмкін.
 about-studies-status-disabled = Мұнда сіз қатысқан зерттеулер көрсетілген. Жаңа зерттеулер жүргізілмейді.
 about-studies-learn-more = Көбірек білу
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Баптауларды жаңарту
+       *[other] Баптауларды жаңарту
+    }
 about-studies-list-no-studies = Сіз бірде-бір зерттеуге қатысқан жоқсыз.
 # Title above a list of active studies
 about-studies-list-active-title = Белсенді зерттеулер

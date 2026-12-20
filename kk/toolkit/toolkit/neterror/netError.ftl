@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Көбірек білу
 ##
 
 neterror-pref-reset = Мәселе желінің қауіпсіздік баптауларынан болуы мүмкін. Әдепкі баптауларды қалпына келтіргіңіз келе ме?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } браузері бұл адресті жүктей алмайды.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS

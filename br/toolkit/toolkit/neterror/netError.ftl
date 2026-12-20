@@ -67,7 +67,7 @@ neterror-short-desc-denied-port-access = Ar chomlec'h-mañ a ra gant ur porzh ro
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
-neterror-short-desc-file-not-found = { -brand-short-name } n'eo ket evit kavout ar restr e { $url }.
+neterror-short-desc-file-not-found = Ne c’haller ket kavout ar restr { $url }. Gwiriit he lec’hiadur ha klaskit en-dro.
 neterror-short-desc-file-access-denied = N'haller ket lenn ar restr e { $url }.
 neterror-short-desc-corrupted-content = Un dagadenn komenad rouedad a zo bet gant al lec'hienn e { $url } ha n'hall ket bezañ ratreet.
 
@@ -75,7 +75,7 @@ neterror-short-desc-corrupted-content = Un dagadenn komenad rouedad a zo bet gan
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
-neterror-short-desc-dns-not-found = { -brand-short-name } n'eo ket evit kavout an dafariad e { $hostname }.
+neterror-short-desc-dns-not-found = Ne c’haller ket kavout { $hostname }. Gwiriit an anv ha klaskit en-dro.
 neterror-short-desc-net-timeout = Re hir eo an dafariad e { $hostname } evit respont.
 neterror-short-desc-malware-blocked = Marilhet eo bet al lec'hienn e { $hostname } evel ul lec'hienn dagus ha skoilhet eo bet hervez ho kwellvezioù a-fet diogelroez.
 neterror-short-desc-harmful-blocked = Danevellet eo bet al lec'hienn e { $hostname } evel ul lec'hienn a c'hell bezañ arvarus ha stanket eo bet hervez ho dibaboù diogelroez.
@@ -86,7 +86,6 @@ neterror-short-desc-deceptive-blocked = Marilhet eo bet ar bajenn-mañ e { $host
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-neterror-short-desc-connection-failure = N'hall ket { -brand-short-name } sevel ur c'hennask ouzh an dafariad e { $hostAndPort }.
 neterror-short-desc-net-interrupt = Troc'het eo bet ar c'hennask ouzh { $hostAndPort } e-pad ma oa ar bajennad o vezañ karget.
 
 ## Short descriptions of page load errors

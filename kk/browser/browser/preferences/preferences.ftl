@@ -1100,6 +1100,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Веб-сайтты қосу
     .accesskey = В
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Ішкі домендерімен бірге
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = { $site } сайтын түзету
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = { $site } сайтын өшіру
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1965,6 +1976,18 @@ notifications-list-header-state = Хабарландыруларға рұқса�
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Веб-сайттар
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } сайтының хабарландырулары
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } сайтын өшіру
+    .title = Өшіру
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1994,6 +2017,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Әрқашан
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = { -brand-short-name } браузері ашық кезде
 notifications-option-never =
     .label = Ешқашан
 # The website can send notifications. Used when notifications cannot be
@@ -2001,6 +2027,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Рұқсат ету
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } сайтының хабарландыру баптауы «Әрқашан» мәніне өзгертілді
+notifications-announce-allow = { $site } сайтының хабарландыру баптауы «Рұқсат ету» мәніне өзгертілді
+notifications-announce-when-open = { $site } сайтының хабарландыру баптауы «{ -brand-short-name } браузері ашық кезде» мәніне өзгертілді
+notifications-announce-never = { $site } сайтының хабарландыру баптауы «Ешқашан» мәніне өзгертілді
+notifications-announce-removed = { $site } сайты тізімнен өшірілді
 
 ## Privacy Section - Data Collection
 

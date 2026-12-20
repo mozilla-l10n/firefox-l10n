@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Ықтимал
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = CSS талдау кезінде қате шықты.
 css-declaration-dropped = Жоғалған хабарлама.
 css-declaration-skipped = Пропущено до следующего объявления.
 css-declaration-expected = Хабарлама күтілген, бірақ «{ $snippet }» табылған.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Күтпеген таңба @namespace ішін
 css-keyframes-bad-name = @keyframes ережесінің аты үшін идентификатор күтілген.
 css-import-rule-disallowed = @import ережелері жасалған стильдер кестелерінде әлі жарамды емес.
 css-unknown-font-face-descriptor = @font-face ережесіндегі '{ $snippet }' дескрипторы бейтаныс.
+css-unknown-view-transition-descriptor = @view-transition ережесіндегі «{ $snippet }» дескрипторы белгісіз.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
