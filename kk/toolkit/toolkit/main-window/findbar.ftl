@@ -6,40 +6,40 @@
 ### This file contains the entities needed to use the Find Bar.
 
 findbar-next =
-    .tooltiptext = Осы сөздердің мәтіннен келесі табылуын іздеу
+    .tooltiptext = Ізделген мәтіннің келесі сәйкестігін табу
 findbar-previous =
-    .tooltiptext = Осы сөздердің мәтіннен алдыңғы табылуын іздеу
+    .tooltiptext = Ізделген мәтіннің алдыңғы сәйкестігін табу
 findbar-find-button-close =
-    .tooltiptext = Іздеу панелін жабу
+    .tooltiptext = Мәтінді табу жолағын жабу
 findbar-highlight-all2 =
     .label = Барлығын түспен ерекшелеу
+    .tooltiptext = Ізделген мәтіннің барлық сәйкестігін түспен ерекшелеу
     .accesskey =
         { PLATFORM() ->
             [macos] л
            *[other] а
         }
-    .tooltiptext = Сөз тіркесінің барлық кездесулерін түспен ерекшелеу
 findbar-case-sensitive =
     .label = Регистрді ескеру
-    .accesskey = и
     .tooltiptext = Регистрді ескеріп іздеу
+    .accesskey = и
 findbar-match-diacritics =
     .label = Диакритиканы ескеру
-    .accesskey = и
-    .tooltiptext = Акценті бар әріптер және олардың базалық әріптер арасындағы айырмашылықты ескеріп іздеу (мысалы, "resume" сөзі ізделген кезде, "résumé" табылмайды)
+    .tooltiptext = Диакритикалық белгілерді ескеріп іздеу. Белгісі бар әріп пен сол әріптің белгісі жоқ нұсқасы бөлек саналады. Мысалы, «resume» деп іздесеңіз, «résumé» табылмайды.
+    .accesskey = Д
 findbar-entire-word =
-    .label = Сөздер толығымен
-    .accesskey = т
+    .label = Тек толық сөздер
     .tooltiptext = Тек толық сөздерді іздеу
-findbar-not-found = Сөз(дер) табылмады
-findbar-wrapped-to-top = Парақтың соңына жеттік, басынан бастап жалғастырамыз
-findbar-wrapped-to-bottom = Парақтың басына жеттік, соңынан бастап жалғастырамыз
+    .accesskey = т
+findbar-not-found = Ізделген мәтін табылмады
+findbar-wrapped-to-top = Беттің соңына жетті. Іздеу басынан жалғасты
+findbar-wrapped-to-bottom = Беттің басына жетті. Іздеу соңынан жалғасты
 findbar-normal-find =
     .placeholder = Беттен табу
 findbar-fast-find =
     .placeholder = Жылдам табу
 findbar-fast-find-links =
-    .placeholder = Жылдам табу (тек сілтемелер ғана):
+    .placeholder = Жылдам табу (тек сілтемелер)
 findbar-case-sensitive-status =
     .value = (Регистрді ескеру)
 findbar-match-diacritics-status =
@@ -52,8 +52,8 @@ findbar-entire-word-status =
 findbar-found-matches =
     .value =
         { $total ->
-            [one] { $current } сәйкестік, барлығы { $total }
-           *[other] { $current } сәйкестік, барлығы { $total }
+            [one] { $current }-сәйкестік, барлығы { $total }
+           *[other] { $current }-сәйкестік, барлығы { $total }
         }
 # Variables:
 #   $limit (Number): Total count of matches allowed before counting stops

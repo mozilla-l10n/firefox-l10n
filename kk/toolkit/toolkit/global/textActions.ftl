@@ -18,7 +18,7 @@ text-action-cut =
 text-action-cut-shortcut =
     .key = X
 text-action-copy =
-    .label = Көшіріп алу
+    .label = Көшіру
     .accesskey = К
 text-action-copy-shortcut =
     .key = C
@@ -43,12 +43,12 @@ text-action-reveal-password =
     .label = Парольді көрсету
     .accesskey = т
 text-action-select-all =
-    .label = Барлығын ерекшелеу
-    .accesskey = е
+    .label = Барлығын таңдау
+    .accesskey = л
 text-action-select-all-shortcut =
     .key = A
 text-action-spell-no-suggestions =
-    .label = Ұсыныстар табылмады
+    .label = Емле бойынша ұсыныстар жоқ
 text-action-spell-add-to-dictionary =
     .label = Сөздікке қосу
     .accesskey = з
@@ -67,46 +67,46 @@ text-action-spell-dictionaries =
 text-action-search-text-box-clear =
     .title = Тазарту
 text-action-highlight-selection-2 =
-    .label = Таңдалғанды ерекшелеу
+    .label = Таңдалған мәтінді ерекшелеу
     .accesskey = Т
 # This adds a comment to selected text within the PDF viewer.
 text-action-comment-selection-2 =
-    .label = Таңдауға түсініктеме қосу
-    .accesskey = Т
+    .label = Таңдалған мәтінге түсініктеме қосу
+    .accesskey = м
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight-2 =
-    .label = Сілтемені Ерекшеленген ішіне көшіру
+    .label = Ерекшеленген мәтінге сілтемені көшіру
     .accesskey = С
 # This combines "Copy Link to Highlight" with "Copy Clean Link", ie.
 # it creates a link with a text fragment to the current selection
 # and it strips trackers etc.
 text-action-copy-clean-link-to-highlight-2 =
-    .label = Тазаланған сілтемені Ерекшеленген ішіне көшіру
-    .accesskey = Т
+    .label = Ерекшеленген мәтінге таза сілтемені көшіру
+    .accesskey = з
 # If the page has been loaded with a text fragment and text is
 # visibly highlighted, this removes any highlighted sections on the page.
 text-action-remove-highlight-2 =
-    .label = Ерекшеленгенді өшіру
+    .label = Мәтіннің ерекшеленуін өшіру
     .accesskey = Е
 text-action-highlight-selection =
-    .label = Таңдалғанды ерекшелеу
+    .label = Таңдалған мәтінді ерекшелеу
 # This adds a comment to selected text within the PDF viewer.
 text-action-comment-selection-1 =
-    .label = Таңдауға түсініктеме қосу
+    .label = Таңдалған мәтінге түсініктеме қосу
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =
-    .label = Сілтемені Ерекшеленген ішіне көшіру
+    .label = Ерекшеленген мәтінге сілтемені көшіру
 # This combines "Copy Link to Highlight" with "Copy Clean Link", ie.
 # it creates a link with a text fragment to the current selection
 # and it strips trackers etc.
 text-action-copy-clean-link-to-highlight =
-    .label = Тазаланған сілтемені Ерекшеленген ішіне көшіру
+    .label = Ерекшеленген мәтінге таза сілтемені көшіру
 # If the page has been loaded with a text fragment and text is
 # visibly highlighted, this removes any highlighted sections on the page.
 text-action-remove-highlight =
-    .label = Ерекшеленгенді өшіру
+    .label = Мәтіннің ерекшеленуін өшіру
 profile-window-menu-edit =
     .label = Түзету
     .accesskey = е

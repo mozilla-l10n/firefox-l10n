@@ -18,8 +18,8 @@ wizard-linux-button-next =
     .label = Келесі
     .accesskey = К
 wizard-win-button-next =
-    .label = Әрі қарай >
-    .accesskey = р
+    .label = Келесі >
+    .accesskey = К
 wizard-macos-button-finish =
     .label = Дайын
 wizard-linux-button-finish =
@@ -37,7 +37,7 @@ wizard-win-button-cancel =
 ## Variables:
 ##   $title (String) - The title of the wizard window.
 
-wizard-default-first-title = { $title } өніміне қош келдіңіз
-wizard-default-last-title = { $title } жұмысының аяқталуы
-wizard-macos-default-first-title = Басы
-wizard-macos-default-last-title = Аяқталуы
+wizard-default-first-title = { $title } — қош келдіңіз!
+wizard-default-last-title = { $title } — аяқтау
+wizard-macos-default-first-title = Кіріспе
+wizard-macos-default-last-title = Қорытынды

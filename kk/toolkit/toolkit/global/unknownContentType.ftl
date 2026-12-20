@@ -3,24 +3,24 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 unknowncontenttype-handleinternally =
-    .label = { -brand-short-name } көмегімен ашу
-    .accesskey = е
+    .label = { -brand-short-name } қолданбасында ашу
+    .accesskey = ш
 unknowncontenttype-settingschange =
     .value =
         { PLATFORM() ->
-            [windows] Параметрлер { -brand-short-name } баптауларында өзгертіледі.
-           *[other] Параметрлер { -brand-short-name } баптауларында өзгертіледі.
+            [windows] Мұны { -brand-short-name } қолданбасының баптауларында өзгертуге болады.
+           *[other] Мұны { -brand-short-name } қолданбасының баптауларында өзгертуге болады.
         }
-unknowncontenttype-intro = Сіз ашуға таңдаған:
-unknowncontenttype-which-is = қайсысы:
-unknowncontenttype-from = қайдан:
-unknowncontenttype-prompt = Осы файлды сақтауды қалайсыз ба?
-unknowncontenttype-action-question = { -brand-short-name } бұл файлды қалай өңдеу керек?
+unknowncontenttype-intro = Ашуға таңдалған файл:
+unknowncontenttype-which-is = Файл түрі:
+unknowncontenttype-from = Дереккөзі:
+unknowncontenttype-prompt = Бұл файлды сақтағыңыз келе ме?
+unknowncontenttype-action-question = { -brand-short-name } қолданбасы бұл файлмен не істеуі керек?
 unknowncontenttype-open-with =
-    .label = Көмегімен ашу
+    .label = Мына қолданбамен ашу
     .accesskey = ш
 unknowncontenttype-other =
-    .label = Таңдау…
+    .label = Басқа қолданба…
 unknowncontenttype-choose-handler =
     .label =
         { PLATFORM() ->
@@ -39,5 +39,5 @@ unknowncontenttype-save-file =
 unknowncontenttype-accept-save-file =
     .label = Файлды сақтау
 unknowncontenttype-remember-choice =
-    .label = Файлдардың осы түрі үшін автоматты түрде осыны орындау.
+    .label = Осы түрдегі файлдарға бұл әрекетті бұдан былай автоматты түрде қолдану.
     .accesskey = а

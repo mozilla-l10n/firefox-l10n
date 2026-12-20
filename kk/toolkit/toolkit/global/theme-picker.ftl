@@ -14,7 +14,7 @@ theme-picker-mode =
 theme-picker-themes =
     .aria-label = Темалар
 theme-picker-use-linux-theme =
-    .label = Linux жүйелік темасын пайдалану
+    .label = Linux жүйесінің темасын пайдалану
 
 ## Theme labels
 ## These are short, evocative names for color themes in Firefox. Each name
@@ -26,10 +26,10 @@ theme-picker-use-linux-theme =
 # Name for a neutral gray-purple theme. Conveys a standard, default look. Not a
 # color word; translate the sense of "standard."
 theme-picker-default =
-    .label = Бастапқы
+    .label = Әдепкі
 # Name for a warm yellow-gold theme. Refers to the color of sunlight.
 theme-picker-sun =
-    .label = Күннің көзі
+    .label = Күн
 # Name for a warm orange theme. Refers to a small burst of fire.
 theme-picker-spark =
     .label = Ұшқын
@@ -38,7 +38,7 @@ theme-picker-flame =
     .label = Жалын
 # Name for a bright pink theme. Refers to a burst of light or fire.
 theme-picker-flare =
-    .label = От
+    .label = Жарқыл
 # Name for a soft purple theme. Refers to the lavender flower.
 theme-picker-lavender =
     .label = Лаванда
@@ -71,10 +71,10 @@ theme-picker-smoke =
 # Name for a neutral gray-purple theme. Conveys a standard, default look. Not a
 # color word; translate the sense of "standard."
 theme-picker-default-aria-label =
-    .aria-label = Бастапқы
+    .aria-label = Әдепкі
 # Name for a warm yellow-gold theme. Refers to the color of sunlight.
 theme-picker-sun-aria-label =
-    .aria-label = Күннің көзі
+    .aria-label = Күн
 # Name for a warm orange theme. Refers to a small burst of fire.
 theme-picker-spark-aria-label =
     .aria-label = Ұшқын
@@ -83,7 +83,7 @@ theme-picker-flame-aria-label =
     .aria-label = Жалын
 # Name for a bright pink theme. Refers to a burst of light or fire.
 theme-picker-flare-aria-label =
-    .aria-label = От
+    .aria-label = Жарқыл
 # Name for a soft purple theme. Refers to the lavender flower.
 theme-picker-lavender-aria-label =
     .aria-label = Лаванда

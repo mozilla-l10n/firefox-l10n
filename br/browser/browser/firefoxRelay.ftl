@@ -22,6 +22,7 @@ firefox-relay-opt-in-title-1 = Gwarezit ho chomlec’h postel:
 # This is preceded by firefox-relay-opt-in-title-1 (on a different line), which
 # ends with a colon. You might need to adapt the capitalization of this string.
 firefox-relay-opt-in-subtitle-1 = Ober gant aliasoù chomlec’h postel { -relay-brand-name }
+firefox-relay-use-mask-title-1 = Grit gant un alias chomlec’h postel
 firefox-relay-use-mask-title = Ober gant aliasoù chomlec’h postel { -relay-brand-name }
 # This is followed, on a new line, by firefox-relay-opt-in-subtitle-b
 firefox-relay-opt-in-title-b = Tapit un alias digoust evit ho chomlec’h postel

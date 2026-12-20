@@ -7,7 +7,7 @@
 
 # Variables
 #   $host (String) - Hostname for which the password is saved for.
-password-manager-save-password-message = { $host } үшін парольді сақтау керек пе?
+password-manager-save-password-message = { $host } сайтының паролін сақтау керек пе?
 password-manager-save-password-button-deny =
     .label = Қазір емес
     .accesskey = м
@@ -19,7 +19,7 @@ password-manager-save-password-button-never =
     .accesskey = е
 # Variables
 #   $host (String) - Hostname for which the password is updated for.
-password-manager-update-password-message = { $host } үшін парольді жаңарту керек пе?
+password-manager-update-password-message = { $host } сайтының паролін жаңарту керек пе?
 password-manager-update-password-button-delete =
     .label = Сақталған парольді өшіру
     .accesskey = ш
@@ -33,8 +33,8 @@ password-manager-update-password-button-deny =
 primary-password-prompt-message = Басты пароліңізді енгізіңіз.
 # This is displayed in place of the username when it is missing.
 password-manager-no-username-placeholder = Пайдаланушы аты жоқ
-password-manager-confirm-password-change = Парольді ауыстыруды растау
-password-manager-select-username = Жаңарту үшін логинді таңдаңыз:
+password-manager-confirm-password-change = Парольді өзгертуді растау
+password-manager-select-username = Жаңартылатын кіру деректерін таңдаңыз:
 # Shown in the autocomplete popup and context menu for a login without a
 # username, or whose username is shared by several logins.
 # Variables:

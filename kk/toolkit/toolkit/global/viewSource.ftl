@@ -7,15 +7,15 @@
 
 view-source-go-to-line-title = Жолға өту
 view-source-go-to-line-text = Жол нөмірін енгізіңіз
-view-source-invalid-input-title = Қате енгізу
-view-source-invalid-input-text = Енгізілген жол нөмірі қате
-view-source-out-of-range-title = Жол табылмаған
-view-source-out-of-range-text = Көрсетілген бол табылмаған
+view-source-invalid-input-title = Жарамсыз мән
+view-source-invalid-input-text = Енгізілген жол нөмірі жарамсыз.
+view-source-out-of-range-title = Жол табылмады
+view-source-out-of-range-text = Көрсетілген жол табылмады.
 
 ##
 
 # Title of the page displayed when viewing the source of a selection.
-view-source-selection-title = Ерекшеленген фрагментінің DOM коды
+view-source-selection-title = Таңдалған бөліктің DOM коды
 
 ## Context menu items, only visible when viewing the source of a page
 
@@ -24,7 +24,7 @@ view-source-context-go-to-line =
     .accesskey = л
 view-source-context-wrap-long-lines-2 =
     .label = Ұзын жолдарды тасымалдау
-    .accesskey = Ұ
+    .accesskey = т
 view-source-context-highlight-syntax-2 =
-    .label = Синтаксисті түспен ерекшелеу
+    .label = Синтаксисті ерекшелеу
     .accesskey = С
