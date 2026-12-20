@@ -51,6 +51,22 @@ about-networking-ssl-tokens-partition-key = Chave de partição
 about-networking-ssl-tokens-tokens-column = Tokens
 about-networking-ssl-tokens-expires = Validade
 about-networking-ssl-tokens-certificate = Certificado
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } token
+       *[other] { $count } tokens
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B armazenado
+    .title = Tokens: { $tokenLength } B.
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $decompressedLength (Number) - Total size in bytes of this row's tokens before compression
+# $compressedLength (Number) - Total size in bytes of this row's tokens after compression
+# $saved (Number) - Percentage of space saved by compression
+about-networking-ssl-tokens-tokens-size = { $compressedLength } B ({ $saved }% salvo)
+    .title = Tokens: { $tokenLength } B. Codificado: { $decompressedLength } → { $compressedLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->
@@ -66,6 +82,10 @@ about-networking-ssl-tokens-new =
 about-networking-ssl-tokens-expired =
     .alt = Expirado
     .title = Expirado
+# $tokenLength (Number) - Size in bytes of the raw TLS resumption token
+# $payloadLength (Number) - Size in bytes of the token as stored, without its certificates
+about-networking-ssl-tokens-stored-size = { $payloadLength } B
+    .title = Token: { $tokenLength } B.
 # $tokenLength (Number) - Total size in bytes of the raw TLS resumption token(s)
 # $decompressedLength (Number) - Total size in bytes before compression
 # $compressedLength (Number) - Total size in bytes after compression
@@ -111,6 +131,49 @@ about-networking-networkid = ID da rede
 about-networking-networkid-id = ID da rede
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Esta página foi movida para <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Mostrar tokens expirados
+about-networking-ssl-tokens-expand-tokens =
+    .label = Expandir todos os tokens
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Token
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protocolo
+# Header of the column with the size of each token as stored
+about-networking-ssl-tokens-stored-column = Armazenado
+# Header of the column with the space saved by compressing each token
+about-networking-ssl-tokens-compression-column = Compressão
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Nenhum
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Desconhecido
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Não decodificado
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+about-networking-ssl-tokens-certs-heading = Certificados
+about-networking-ssl-tokens-cert-subject = Assunto
+about-networking-ssl-tokens-cert-issuer = Emissor
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Não após
+# Header of the column with the number of times tokens use each certificate
+about-networking-ssl-tokens-cert-references = Referências
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Tamanho
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Tokens
+about-networking-ssl-tokens-summary-stored-term = Armazenado
 
 ## Link is intended as "network link"
 

@@ -67,6 +67,9 @@ about-processes-search-no-results = Nenhuma aba corresponde a “{ $query }”
 about-processes-column-name = Nome
 about-processes-column-memory-resident = Memória
 about-processes-column-cpu-total = CPU
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Abas que são executadas juntas mostram uma estimativa de compartilhamento de memória.
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % da capacidade total da CPU em todos os núcleos
@@ -261,6 +264,16 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = Estimativa. Abas executadas em conjunto só podem ser medidas como um grupo, portanto este valor é aproximado.
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = Estimado { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = Estimado e{ about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 
