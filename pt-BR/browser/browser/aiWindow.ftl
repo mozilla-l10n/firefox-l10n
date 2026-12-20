@@ -836,6 +836,15 @@ smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } atingi
 smartwindow-tasks-history-error-too-large = O conteúdo da página era grande demais para ser comparado em uma única verificação. A tarefa tentará novamente no próximo horário agendado.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } atingiu a capacidade máxima. Esta tarefa será executada novamente no próximo horário agendado.
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } está temporariamente lidando com requisições demais. Esta tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } bloqueou temporariamente as requisições da sua conexão. Esta tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } bloqueou esta requisição por motivos de segurança. A tarefa será executada novamente no próximo horário agendado.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } não conseguiu processar esta requisição. A tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } atingiu o limite de uso. Esta tarefa será executada novamente no próximo horário agendado.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } precisa que você entre na sua { -mozilla-account-brand-name(capitalization: "sentence") }, por isso, nada foi comparado. Após entrar na conta, a próxima verificação deverá funcionar.
+smartwindow-tasks-history-error-content-extraction = Não foi possível ler esta página, talvez ela tenha sido movida ou excluída. Verifique o endereço salvo nesta tarefa.
+smartwindow-tasks-history-error-canceled = Você interrompeu esta verificação antes dela terminar, por isso nada foi comparado.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
