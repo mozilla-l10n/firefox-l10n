@@ -7,39 +7,39 @@
 
 xslt-parse-failure = XSLT стильдер кестесін талдау қатесі.
 xpath-parse-failure = XPath өрнегін талдау қатесі.
-xslt-execution-failure = XSLT түрлендіу қатесі.
-xpath-unknown-function = Қате XSLT/XPath функциясы.
-xslt-bad-recursion = XSLT стильдер кестесі ішінде (мүмкін) рекурсия бар.
-xslt-bad-value = XSLT 1.0 үшін атрибуттың қате мәні.
-xslt-nodeset-expected = XPath өрнегі NodeSet түрдегі жауапты қайтару керек.
-xslt-aborted = XSLT түрлендіруін <xsl:message> үзген.
-xslt-network-error = XSLT стильдер кестесін жүктеу кезінде қате кетті:
-xslt-wrong-mime-type = XSLT стильдер кестесінде XML MIME түрі көрсетілмеген:
-xslt-load-recursion = XSLT стильдер кестесінде тура немесе басқаша жолмен өзі бар:
-xpath-bad-argument-count = XPath функциясы қате аргументтер саныме шақырылды.
-xpath-bad-extension-function = XPath кеңейтуінің белгісіз функциясы шақырылды.
-xpath-paren-expected = XPath талдау қатесі: ')' күтілген:
-xpath-invalid-axis = XPath талдау қатесі, қате ось:
-xpath-no-node-type-test = XPath талдау қатесі, аты немесе тораптар күтілген:
-xpath-bracket-expected = XPath талдау қатесі: ']' күтілген:
-xpath-invalid-var-name = XPath талдау қатесі: айнымалының аты қате:
+xslt-execution-failure = XSLT түрлендіруі сәтсіз аяқталды.
+xpath-unknown-function = Жарамсыз XSLT/XPath функциясы.
+xslt-bad-recursion = XSLT стильдер кестесінде рекурсия болуы мүмкін.
+xslt-bad-value = Атрибут мәніне XSLT 1.0 нұсқасында рұқсат жоқ.
+xslt-nodeset-expected = XPath өрнегінен NodeSet түріндегі нәтиже күтілді.
+xslt-aborted = XSLT түрлендіруін <xsl:message> тоқтатты.
+xslt-network-error = XSLT стильдер кестесін жүктеу кезінде желі қатесі шықты:
+xslt-wrong-mime-type = XSLT стильдер кестесінің MIME түрі XML түріне жатпайды:
+xslt-load-recursion = XSLT стильдер кестесі өзін тікелей немесе жанама түрде импорттайды не қамтиды:
+xpath-bad-argument-count = XPath функциясына аргументтердің қате саны берілді.
+xpath-bad-extension-function = Белгісіз XPath кеңейту функциясы шақырылды.
+xpath-paren-expected = XPath талдау қатесі: «)» күтілді:
+xpath-invalid-axis = XPath талдау қатесі: жарамсыз ось:
+xpath-no-node-type-test = XPath талдау қатесі: атау немесе түйін түрін тексеру өрнегі күтілді:
+xpath-bracket-expected = XPath талдау қатесі: «]» күтілді:
+xpath-invalid-var-name = XPath талдау қатесі: айнымалының атауы жарамсыз:
 xpath-unexpected-end = XPath талдау қатесі: өрнектің күтпеген соңы:
-xpath-operator-expected = XPath талдау қатесі: оператор күтілген:
-xpath-unclosed-literal = XPath талдау қатесі: жабылмаған литерал:
-xpath-bad-colon = XPath талдау қатесі: ':' күтілмеген:
-xpath-bad-bang = XPath талдау қатесі: терістеу үшін '!' емес, not() қолдану керек:
-xpath-illegal-char = XPath талдау қатесі: қате белгі табылды:
-xpath-binary-expected = XPath талдау қатесі, бинарлы оператор күтілген:
-xslt-load-blocked-error = XSLT стильдер кестесін жүктеу қауіпсіздік мақсатында тоқтатылды.
-xpath-invalid-expression-evaluated = Қате өрнекті есептеу.
-xpath-unbalanced-curly-brace = Фигуралық жақшалардың тең емес саны.
-xslt-bad-node-name = Қате QName элементін жасау.
-xslt-var-already-set = Айнымалыны жариялау сол шаблон ішінде жариялануымен басылады.
-xslt-call-to-key-not-allowed = Кілттік функцияны шақыру рұқсат етілмеген.
+xpath-operator-expected = XPath талдау қатесі: оператор күтілді:
+xpath-unclosed-literal = XPath талдау қатесі: литерал жабылмаған:
+xpath-bad-colon = XPath талдау қатесі: күтпеген «:» таңбасы:
+xpath-bad-bang = XPath талдау қатесі: күтпеген «!» таңбасы. Терістеу үшін not() қолданылады:
+xpath-illegal-char = XPath талдау қатесі: жарамсыз таңба табылды:
+xpath-binary-expected = XPath талдау қатесі: бинарлық оператор күтілді:
+xslt-load-blocked-error = XSLT стильдер кестесін жүктеу қауіпсіздік мақсатында бұғатталды.
+xpath-invalid-expression-evaluated = Жарамсыз өрнек есептелуде.
+xpath-unbalanced-curly-brace = Фигуралық жақшалар жұпталмаған.
+xslt-bad-node-name = Жарамсыз QName атауы бар элемент жасалуда.
+xslt-var-already-set = Айнымалының байланысы сол үлгідегі бұрынғы айнымалы байланысын көлеңкелейді.
+xslt-call-to-key-not-allowed = key функциясын шақыруға рұқсат жоқ.
 # Other failures, not found in the previous ones.
 # Variables:
 #   $errorCode (String) - The error code (formatted in hexadecimal)
-xslt-unknown-error = Белгісіз қате орын алды ({ $errorCode })
+xslt-unknown-error = Белгісіз қате шықты ({ $errorCode })
 
 ## Messages for the XML error page.
 ##
@@ -47,5 +47,5 @@ xslt-unknown-error = Белгісіз қате орын алды ({ $errorCode }
 ##   $error (string) - the specific XSLT or XPath error (a translated string
 ##   from the previous section)
 
-xslt-loading-error = Стильдер кестесін жүктеу қатесі: { $error }
-xslt-transform-error = XSLT түрлендіру қатесі: { $error }
+xslt-loading-error = Стильдер кестесін жүктеу кезінде қате шықты: { $error }
+xslt-transform-error = XSLT түрлендіру кезінде қате шықты: { $error }

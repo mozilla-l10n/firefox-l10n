@@ -5,60 +5,60 @@
 
 ## Messages reported to the Web Console by DOM code.
 
-dom-get-element-by-id-empty-param = Бос жол getElementById() тәсілінің аргументі бола алмайды.
-dom-document-write-ignored = Асинхронды жүктелген сыртқы скриптен document.write() шақыруын елемеу.
+dom-get-element-by-id-empty-param = getElementById() әдісіне бос жол берілді.
+dom-document-write-ignored = Асинхронды жүктелген сыртқы скрипттің document.write() шақыруы еленбеді.
 # Variables:
 #   $url (String) - URL of a page with more information about speculative parsing.
-dom-parser-speculation-failed = document.write() көмегімен жазылған теңгерілмеген ағаш желіден келген мәліметті қайта талдауды мәжбүрлетіп тұр. Көбірек білу үшін { $url }
+dom-parser-speculation-failed = document.write() теңгерімсіз ағаш жазғандықтан, желіден алынған деректер қайта талданды. Толығырақ: { $url }
 # Do not translate "EditContext.updateCharacterBounds()" and "characterboundsupdate".
 # Variables:
 #   $url (String) - URL of the documentation page for EditContext.updateCharacterBounds().
-dom-edit-context-character-bounds-warning = EditContext.updateCharacterBounds() функциясы characterboundsupdate оқиға тыңдаушысында синхронды түрде шақырылмады. IME интерфейсі кейбір пайдаланушылар үшін күтпеген жерден ауысып кетуі мүмкін. Қосымша ақпарат: { $url }
+dom-edit-context-character-bounds-warning = EditContext.updateCharacterBounds() әдісі characterboundsupdate оқиғасын тыңдаушыда синхронды түрде шақырылмады. Кейбір пайдаланушыларда IME интерфейсі күтпеген жерден орын ауыстыруы мүмкін. Толығырақ: { $url }
 # Do not translate "entryTypes".
 # Variables:
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.
-dom-performance-observer-unsupported-entry-types = Қолдауы жоқ entryTypes елемеу: { $entryTypes }.
+dom-performance-observer-unsupported-entry-types = Мына entryTypes түрлеріне қолдау көрсетілмейді, сондықтан олар еленбейді: { $entryTypes }.
 # Do not translate "entryTypes".
-dom-performance-observer-no-valid-entry-types = Жарамды entryTypes жоқ: тіркеуден бас тарту.
+dom-performance-observer-no-valid-entry-types = Жарамды entryTypes мәндері болмағандықтан, тіркеу тоқтатылды.
 # Variables:
 #   $tagName (String) - Tag name of the element that starts the loop.
 #   $id (String) - ID of the element.
-dom-svg-reference-loop = <{ $tagName }> SVG файлында (идентификаторы "{ $id }") сілтемелер циклденген.
+dom-svg-reference-loop = SVG құжатындағы <{ $tagName }> элементінің (ID-і «{ $id }») сілтемелері цикл құрайды.
 # Variables:
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
-dom-svg-reference-chain-length-exceeded = <{ $tagName }> SVG тым үлкен сілтемелер тізбегі тайдырылды, элемент идентификаторы "{ $id }" болды.
+dom-svg-reference-chain-length-exceeded = SVG құжатындағы <{ $tagName }> элементінің сілтемелер тізбегі тым ұзын болғандықтан, оны қадағалау «{ $id }» идентификаторы бар элементте тоқтатылды.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
 ##   $url (String) - The URL of the connection.
 
-dom-connection-failure = { $url } адресімен байланысу кезінде байланыс үзілді.
-dom-connection-interrupted = { $url } адресімен байланыс күтпегенде үзілген. Кейбір мәлімет тасымалданбаған болуы мүмкін.
+dom-connection-failure = { $url } адресіне қосылу әрекеті қабылданбады.
+dom-connection-interrupted = { $url } адресіне қосылым күтпеген жерден үзілді. Деректердің бір бөлігі тасымалданған болуы мүмкін.
 
 ## Messages reported when a request for fullscreen is denied, or when
 ## fullscreen is exited.
 
-dom-fullscreen-denied-disabled = Толық экранға сұраным блокталды, өйткені пайдаланушы баптауларында Fullscreen API-і сөндірілген.
+dom-fullscreen-denied-disabled = Толық экран режиміне өту сұрауы қабылданбады, себебі Fullscreen API пайдаланушы баптауларында өшірілген.
 # Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
 dom-fullscreen-denied-pip = Толық экран режиміне өту сұрауы қабылданбады, себебі бұл элемент «Суреттегі сурет» құжат терезесінде орналасқан.
-dom-fullscreen-denied-hidden = Толық экранға сұраным блокталды, өйткені құжат енді көрінбейді.
+dom-fullscreen-denied-hidden = Толық экран режиміне өту сұрауы қабылданбады, себебі құжат енді көрінбейді.
 # Do not translate "<dialog>".
-dom-fullscreen-denied-html-dialog = Толық экранға сұраным блокталды, өйткені сұраған элемент <dialog> элементі болып тұр.
+dom-fullscreen-denied-html-dialog = Толық экран режиміне өту сұрауы қабылданбады, себебі сұрау жіберген элемент — <dialog> элементі.
 # Do not translate "iframe" and "allowfullscreen".
-dom-fullscreen-denied-container-not-allowed = Толық экранға сұраным блокталды, өйткені құжат элементтерінің кем дегенде біреуі iframe емес немесе оның "allowfullscreen" атрибуты жоқ.
+dom-fullscreen-denied-container-not-allowed = Толық экран режиміне өту сұрауы қабылданбады, себебі құжатты қамтитын элементтердің кемінде бірі iframe емес немесе онда «allowfullscreen» атрибуты жоқ.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-not-input-driven = Толық экранға сұраным блокталды, өйткені Element.mozRequestFullScreen() пайдаланушы жасаған оқиға талдаушысы ішінен емес шақырылған.
+dom-fullscreen-denied-not-input-driven = Толық экран режиміне өту сұрауы қабылданбады, себебі Element.requestFullscreen() пайдаланушы әрекетінен туындаған, қысқа уақыт жұмыс істейтін оқиға өңдегішінің ішінен шақырылмаған.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-mouse-event-only-left-button = Толық экранға сұраным блокталды, өйткені Element.requestFullscreen() сол жақ тышқан батырмасы жасамаған тышқан оқиғаларын өңдеушісімен шақырылған.
+dom-fullscreen-denied-mouse-event-only-left-button = Толық экран режиміне өту сұрауы қабылданбады, себебі Element.requestFullscreen() тінтуірдің сол жақ батырмасымен басталмаған оқиғаның өңдегішінен шақырылды.
 # Do not translate "<svg>", "<math>", and "HTML".
-dom-fullscreen-denied-not-html-svg-or-mathml = Толық экранға сұраным блокталды, өйткені сұраған элемент <svg>, <math> емес, немесе HTML элементі емес.
-dom-fullscreen-denied-not-in-document = Толық экранға сұраным блокталды, өйткені сұраған элемент құжатта енді жоқ.
-dom-fullscreen-denied-moved-document = Толық экранға сұраным блокталды, өйткені сұраған элемент құжатты қозғалтты.
-dom-fullscreen-denied-lost-window = Толық экранға сұраным блокталды, өйткені бізде енді терезе жоқ.
-dom-fullscreen-denied-popover-open = Толық экранға сұраным блокталды, өйткені элемент қалқымалы терезе ретінде ашылған болып тұр.
-dom-fullscreen-denied-subdocument-fullscreen = Толық экранға сұраным блокталды, өйткені толық экранды сұрайтын құжаттың ішкі құжаттарының бірі толық экранда болып тұр.
-dom-fullscreen-denied-not-focused-tab = Толық экранға сұраным блокталды, өйткені сұраған элемент ағымдағы фокустағы бетте емес.
-dom-fullscreen-denied-permissions-policy = Толық экран режиміне сұрау рұқсаттар саясатының директиваларына байланысты қабылданбады.
-dom-fullscreen-exit-window-focus = Толық экраннан шықтық, өйткені терезе фокусты алды.
-dom-fullscreen-element-removed = Толық экраннан шықтық, өйткені толық экранды сұрайтын элемент құжаттан өшірілді.
+dom-fullscreen-denied-not-html-svg-or-mathml = Толық экран режиміне өту сұрауы қабылданбады, себебі сұрау жіберген элемент <svg>, <math> және HTML элементтерінің ешқайсысына жатпайды.
+dom-fullscreen-denied-not-in-document = Толық экран режиміне өту сұрауы қабылданбады, себебі сұрау жіберген элемент өз құжатында енді жоқ.
+dom-fullscreen-denied-moved-document = Толық экран режиміне өту сұрауы қабылданбады, себебі сұрау жіберген элемент басқа құжатқа көшірілген.
+dom-fullscreen-denied-lost-window = Толық экран режиміне өту сұрауы қабылданбады, себебі терезе енді жоқ.
+dom-fullscreen-denied-popover-open = Толық экран режиміне өту сұрауы қабылданбады, себебі элемент қалқымалы терезе ретінде ашылып тұр.
+dom-fullscreen-denied-subdocument-fullscreen = Толық экран режиміне өту сұрауы қабылданбады, себебі құжаттың ішкі құжаттарының бірі толық экран режимінде ашылып тұр.
+dom-fullscreen-denied-not-focused-tab = Толық экран режиміне өту сұрауы қабылданбады, себебі сұрау жіберген элемент фокустағы бетте орналаспаған.
+dom-fullscreen-denied-permissions-policy = Рұқсаттар саясатының директиваларына байланысты толық экран режиміне өту сұрауы қабылданбады.
+dom-fullscreen-exit-window-focus = Терезе фокус алғандықтан, толық экран режимі жабылды.
+dom-fullscreen-element-removed = Толық экранда көрсетілген элемент құжаттан алынып тасталғандықтан, толық экран режимі жабылды.

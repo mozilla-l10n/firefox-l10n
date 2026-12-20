@@ -10,13 +10,13 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
-security-check-load-uri-error = Қауіпсіздік қатесі: { $source } құрамасы { $target } жүктей не сілтей алмайды.
-security-check-same-origin-error = Қауіпсіздік қатесі: { $source } құрамасы { $target } мәліметтерін жүктей алмайды.
-security-external-data-error = Қауіпсіздік қатесі: { $source } жеріндегі құрама { $target } жүктеуді талап еткен, бірақ, сурет ретінде жүктелген кезде сыртқы деректерді жүктеу мүмкін емес.
+security-check-load-uri-error = Қауіпсіздік қатесі: { $source } адресіндегі мазмұнға { $target } адресін жүктеуге немесе оған сілтеме жасауға рұқсат жоқ.
+security-check-same-origin-error = Қауіпсіздік қатесі: { $source } адресіндегі мазмұнға { $target } адресінен дерек жүктеуге рұқсат жоқ.
+security-external-data-error = Қауіпсіздік қатесі: { $source } адресіндегі мазмұн { $target } адресін жүктеуге тырысты. Сурет ретінде пайдаланылғанда, мазмұнға сыртқы деректерді жүктеуге рұқсат жоқ.
 
 ## Variables:
 ##   $className (String) - Name of the class of the object.
 ##   $origin (String) - Origin of the content that attempted to create the wrapper.
 
-security-create-wrapper-denied = { $className } класты объект үшін қоршам жасауға рұқсат жоқ
-security-create-wrapper-denied-for-origin = <{ $origin }> үшін класы { $className } болатын объектке қоршам жасауға рұқсат етілмеді
+security-create-wrapper-denied = { $className } класының объектісіне қаптама жасауға рұқсат жоқ
+security-create-wrapper-denied-for-origin = <{ $origin }> үшін { $className } класының объектісіне қаптама жасауға рұқсат берілмеді

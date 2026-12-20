@@ -11,21 +11,21 @@
 ## NUMBER() or DATETIME().
 
 dom-form-validation-value-missing = Бұл өрісті толтырыңыз.
-dom-form-validation-checkbox-missing = Жалғастырам десеңіз, бұл жалаушаны орнатыңыз.
-dom-form-validation-radio-missing = Бұл баптаулардың біреуін таңдаңыз.
+dom-form-validation-checkbox-missing = Жалғастыру үшін осы құсбелгіні қойыңыз.
+dom-form-validation-radio-missing = Осы нұсқалардың бірін таңдаңыз.
 dom-form-validation-file-missing = Файлды таңдаңыз.
-dom-form-validation-select-missing = Тізімнен бір нәрсені таңдаңыз.
+dom-form-validation-select-missing = Тізімнен элемент таңдаңыз.
 dom-form-validation-invalid-email = Эл. пошта адресін енгізіңіз.
-dom-form-validation-invalid-url = Сілтемені енгізіңіз.
-dom-form-validation-invalid-date = Дұрыс күнді енгізіңіз.
-dom-form-validation-invalid-time = Дұрыс уақытты еңгізіңіз.
+dom-form-validation-invalid-url = URL адресін енгізіңіз.
+dom-form-validation-invalid-date = Жарамды күнді енгізіңіз.
+dom-form-validation-invalid-time = Жарамды уақытты енгізіңіз.
 dom-form-validation-invalid-date-time = Жарамды күн мен уақытты енгізіңіз.
 dom-form-validation-invalid-month = Жарамды айды енгізіңіз.
-dom-form-validation-invalid-week = Жарамды апта енгізіңіз.
-dom-form-validation-pattern-mismatch = Керек пішімнен ауытқымаңыз.
+dom-form-validation-invalid-week = Жарамды аптаны енгізіңіз.
+dom-form-validation-pattern-mismatch = Сұралған пішімге сай мән енгізіңіз.
 # Variables:
 #   $title (String) - The value of the title attribute of the field, possibly truncated.
-dom-form-validation-pattern-mismatch-with-title = Керек пішімнен ауытқымаңыз: { $title }.
+dom-form-validation-pattern-mismatch-with-title = Мәнді мына пішімге сай енгізіңіз: { $title }.
 # Variables:
 #   $maximum (String) - The maximum value allowed in the field, a number.
 dom-form-validation-number-range-overflow = { $maximum } шамасынан үлкен емес мәнді таңдаңыз.
@@ -41,11 +41,11 @@ dom-form-validation-date-time-range-underflow = { $minimum } шамасынан 
 # Variables:
 #   $lowValue (String) - The nearest valid value below the entered one. It can be a number, a date or a time.
 #   $highValue (String) - The nearest valid value above the entered one. It can be a number, a date or a time.
-dom-form-validation-step-mismatch = Жарамды мәнді таңдаңыз. Екі ең жақын жарамды мәндер { $lowValue } және { $highValue } болып тұр.
+dom-form-validation-step-mismatch = Жарамды мәнді таңдаңыз. Ең жақын жарамды мәндер — { $lowValue } және { $highValue }.
 # Used instead of dom-form-validation-step-mismatch when there is only one nearest valid value.
 # Variables:
 #   $value (String) - The nearest valid value. It can be a number, a date or a time.
-dom-form-validation-step-mismatch-one-value = Жарамды мәнді таңдаңыз. Екі ең жақын жарамды мәні { $value } болып тұр.
+dom-form-validation-step-mismatch-one-value = Жарамды мәнді таңдаңыз. Ең жақын жарамды мән — { $value }.
 # Variables:
 #   $minimum (String) - The earliest time allowed in the field.
 #   $maximum (String) - The latest time allowed in the field.
@@ -57,8 +57,8 @@ dom-form-validation-bad-input-number = Санды енгізіңіз.
 #   $textLength (String) - Number of characters currently in the field, as digits.
 dom-form-validation-text-too-long =
     { $maxLength ->
-        [one] Бұл мәтінді { $maxLengthText } таңбаға дейін немесе одан азырақ қысқартыңыз (ағымдағы ұзындығы: { $textLength }).
-       *[other] Бұл мәтінді { $maxLengthText } таңбаға дейін немесе одан азырақ қысқартыңыз (ағымдағы ұзындығы: { $textLength }).
+        [one] Мәтінді { $maxLengthText } таңбаға дейін қысқартыңыз (қазір { $textLength } таңба бар).
+       *[other] Мәтінді { $maxLengthText } таңбаға дейін қысқартыңыз (қазір { $textLength } таңба бар).
     }
 # Variables:
 #   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
@@ -66,6 +66,6 @@ dom-form-validation-text-too-long =
 #   $textLength (String) - Number of characters currently in the field, as digits.
 dom-form-validation-text-too-short =
     { $minLength ->
-        [one] Кемінде { $minLengthText } таңбаны пайдаланыңыз (ағымдағы ұзындығы: { $textLength }).
-       *[other] Кемінде { $minLengthText } таңбаны пайдаланыңыз (ағымдағы ұзындығы: { $textLength }).
+        [one] Кемінде { $minLengthText } таңба енгізіңіз (қазір { $textLength } таңба бар).
+       *[other] Кемінде { $minLengthText } таңба енгізіңіз (қазір { $textLength } таңба бар).
     }
