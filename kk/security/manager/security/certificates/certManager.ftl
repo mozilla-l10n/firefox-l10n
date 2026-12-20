@@ -7,52 +7,52 @@ certmgr-title =
 certmgr-tab-mine =
     .label = Сертификаттарыңыз
 certmgr-tab-remembered =
-    .label = Аутентификация шешімдері
+    .label = Аутентификация туралы шешімдер
 certmgr-tab-people =
     .label = Адамдар
 certmgr-tab-servers =
     .label = Серверлер
 certmgr-tab-ca =
     .label = Сертификаттау орталықтары
-certmgr-mine = Сізде келесі ұйымдардан алынған сізді анықтайтын сертификаттар бар
-certmgr-remembered = Бұл сертификаттар сізді веб-сайттарға идентификациялау үшін қолданылады.
-certmgr-people = Сізде келесі адамдарды анықтайтын сертификаттар файлы бар
-certmgr-server = Бұл жазбалар сервер сертификатының қателері үшін ережеден тыс жағдайларды анықтайды
-certmgr-ca = Сізде келесі сертификаттарды растаушыларды анықтайтын сертификаттар файлы бар
+certmgr-mine = Мына ұйымдар сіздің кім екеніңізді растайтын сертификаттар берген
+certmgr-remembered = Бұл сертификаттар веб-сайттарға сіздің кім екеніңізді растау үшін қолданылады
+certmgr-people = Мына адамдардың кім екенін растайтын сертификаттар сақталған
+certmgr-server = Бұл жазбалар сервер сертификатының қателеріне жасалған ерекшеліктерді көрсетеді
+certmgr-ca = Мына сертификаттау орталықтарын растайтын сертификаттар сақталған
 certmgr-edit-ca-cert2 =
-    .title = CA сертификатына сену баптауларын түзету
     .style = min-width: 48em;
-certmgr-edit-cert-edit-trust = Сену баптауларын түзету:
+    .title = Сертификаттау орталығының сертификатына сенім баптауларын өзгерту
+certmgr-edit-cert-edit-trust = Сенім баптауларын өзгерту:
 certmgr-edit-cert-trust-ssl =
-    .label = Осы сертификат веб-сайттарды анықтай алады.
+    .label = Бұл сертификат веб-сайттардың түпнұсқалығын растай алады.
 certmgr-edit-cert-trust-email =
-    .label = Осы сертификат электронды пошта пайдаланушыларын анықтай алады.
+    .label = Бұл сертификат электрондық пошта пайдаланушыларының кім екенін растай алады.
 certmgr-delete-cert2 =
-    .title = Сертификатты өшіру
     .style = min-width: 48em; min-height: 24em;
+    .title = Сертификатты өшіру
 certmgr-cert-host =
     .label = Хост
 certmgr-cert-name =
     .label = Сертификат аты
 certmgr-cert-server =
-    .label = Сервері
+    .label = Сервер
 certmgr-token-name =
     .label = Қауіпсіздік құрылғысы
 certmgr-begins-label =
     .label = Басталу уақыты
 certmgr-expires-label =
-    .label = Мерзімі
+    .label = Аяқталу уақыты
 certmgr-email =
-    .label = Электронды пошта адресі
+    .label = Электрондық пошта адресі
 certmgr-serial =
-    .label = Сериялық нөмірі
+    .label = Сериялық нөмір
 certmgr-fingerprint-sha-256 =
-    .label = SHA-256 баспасы
+    .label = SHA-256 ізі
 certmgr-view =
     .label = Қарап шығу…
     .accesskey = ш
 certmgr-edit =
-    .label = Сенімді түзету…
+    .label = Сенім баптауларын өзгерту…
     .accesskey = е
 certmgr-export =
     .label = Экспорттау…
@@ -61,26 +61,26 @@ certmgr-delete =
     .label = Өшіру…
     .accesskey = ш
 certmgr-delete-builtin =
-    .label = Өшіру не сенбеу…
+    .label = Өшіру немесе сенімді қайтарып алу…
     .accesskey = ш
 certmgr-backup =
-    .label = Көшірмесін сақтау…
-    .accesskey = м
+    .label = Сақтық көшірмесін жасау…
+    .accesskey = ж
 certmgr-backup-all =
-    .label = Барлығының көшірмелерін сақтау…
+    .label = Барлығының сақтық көшірмесін жасау…
     .accesskey = Б
 certmgr-restore =
     .label = Импорттау…
     .accesskey = м
 certmgr-add-exception =
-    .label = Ерекше ережені қосу…
+    .label = Ерекшелік қосу…
     .accesskey = р
 exception-mgr =
-    .title = Қауіпсіздік ерекше ережені қосу
+    .title = Қауіпсіздік ерекшелігін қосу
 exception-mgr-extra-button =
-    .label = Қауіпсіздік ерекше ережені растау
+    .label = Қауіпсіздік ерекшелігін растау
     .accesskey = р
-exception-mgr-supplemental-warning = Шын банктар, дүкендер, және басқа да сайттар сізден осыны сұрамайды.
+exception-mgr-supplemental-warning = Заңды банктер, дүкендер және басқа жалпыға қолжетімді сайттар сізден мұны сұрамайды.
 exception-mgr-cert-location-url =
     .value = Адресі:
 exception-mgr-cert-location-download =
@@ -90,58 +90,58 @@ exception-mgr-cert-status-view-cert =
     .label = Қарау…
     .accesskey = р
 exception-mgr-permanent =
-    .label = Осы ерекше ережені сақтау
-    .accesskey = ж
+    .label = Бұл ерекшелікті тұрақты сақтау
+    .accesskey = т
 pk11-bad-password = Енгізілген пароль қате.
-pkcs12-decode-err = Файлды декодалау мүмкін емес.  Бұл файл PKCS #12 пішімінде емес, немесе зақымдалған, немесе енгізілген пароль дұрыс емес.
-pkcs12-unknown-err-restore = PKCS #12 қалпына келтіру файлынан қайтару белгісіз себептермен мүмкін емес.
-pkcs12-unknown-err-backup = PKCS #12 қалпына келтіру файлын жасау белгісіз себептермен мүмкін емес.
-pkcs12-unknown-err = PKCS #12 операциясы белгісіз себептерден сәтсіз аяқталды.
-pkcs12-info-no-smartcard-backup = Смарт-карта сияқты қауіпсіздік құрылғысынан сертификаттарды қалпына келтіру мүмкін емес.
-pkcs12-dup-data = Сертификат пен жеке кілт қауіпсіздік құрылғысында бар болып тұр.
+pkcs12-decode-err = Файлды декодтау мүмкін болмады. Файл PKCS #12 пішімінде болмауы, зақымдалған болуы немесе енгізілген пароль қате болуы мүмкін.
+pkcs12-unknown-err-restore = Белгісіз себептермен PKCS #12 файлынан қалпына келтіру мүмкін болмады.
+pkcs12-unknown-err-backup = Белгісіз себептермен PKCS #12 сақтық көшірме файлын жасау мүмкін болмады.
+pkcs12-unknown-err = PKCS #12 әрекеті белгісіз себептермен сәтсіз аяқталды.
+pkcs12-info-no-smartcard-backup = Смарт-карта сияқты аппараттық қауіпсіздік құрылғысынан сертификаттардың сақтық көшірмесін жасау мүмкін емес.
+pkcs12-dup-data = Сертификат пен жабық кілт қауіпсіздік құрылғысында бұрыннан бар.
 
 ## PKCS#12 file dialogs
 
-choose-p12-backup-file-dialog = Көшірме нұсқасы бар файлдың аты
+choose-p12-backup-file-dialog = Сақтық көшірме файлының аты
 file-browse-pkcs12-spec = PKCS12 файлдары
-choose-p12-restore-file-dialog = Импорттау үшін сертификат файлы
+choose-p12-restore-file-dialog = Импортталатын сертификат файлы
 
 ## Import certificate(s) file dialog
 
-file-browse-certificate-spec = Сертификаттар файлдары
-import-ca-certs-prompt = Импорт үшін сертификаттау орталығының сертификаты бар файлды таңдаңыз.
-import-email-cert-prompt = Импорт үшін электронды пошта сертификаты бар файлды таңдаңыз.
+file-browse-certificate-spec = Сертификат файлдары
+import-ca-certs-prompt = Импортталатын сертификаттау орталығының сертификаттары бар файлды таңдаңыз
+import-email-cert-prompt = Импортталатын электрондық пошта сертификаты бар файлды таңдаңыз
 
 ## For editing certificates trust
 
 # Variables:
 #   $certName: the name of certificate
-edit-trust-ca = "{ $certName }" сертификатын сертификаттау орталығы ұсынады.
+edit-trust-ca = «{ $certName }» сертификаты сертификаттау орталығына тиесілі.
 
 ## For Deleting Certificates
 
 delete-user-cert-title =
     .title = Жеке сертификаттарды өшіру
-delete-user-cert-confirm = Осы сертификаттарды өшіруді шынымен қалайсыз ба?
-delete-user-cert-impact = Егер сіз өзініздің сертификаттарыңызды өнірсеңіз, одан әрі оларды өзінізді анықтау үшін қолдана алмайсыз.
+delete-user-cert-confirm = Бұл сертификаттарды өшіргіңіз келе ме?
+delete-user-cert-impact = Жеке сертификатыңызды өшірсеңіз, оны кім екеніңізді растау үшін енді қолдана алмайсыз.
 delete-ssl-override-title =
-    .title = Сервер сертификаты үшін ережеден тыс жағдайларды өшіру
-delete-ssl-override-confirm = Сервер сертификаты үшін бұл ережеден тыс жағдайды өшіруді қалайсыз ба?
-delete-ssl-override-impact = Сервер үшін ерекше ереже өшірсеңіз, одан әрі осы сервердің шындылығын анықтау қайта қосылады.
+    .title = Сервер сертификатының ерекшелігін өшіру
+delete-ssl-override-confirm = Бұл сервер сертификатының ерекшелігін өшіргіңіз келе ме?
+delete-ssl-override-impact = Сервер ерекшелігін өшірсеңіз, бұл сервердің әдеттегі қауіпсіздік тексерістері қалпына келеді және серверден жарамды сертификат талап етіледі.
 delete-ca-cert-title =
-    .title = CA сертификаттарын өшіру не сенбеу
-delete-ca-cert-confirm = Сіз бұл CA сертификаттарын өшіруді сұрадыңыз. Құрамындағы сертификаттар үшін бұл дегеніміз - барлық сенімдердің өшірілуі. Өшіру не сенбеуді орындауды шынымен қалайсыз ба?
-delete-ca-cert-impact = Егер сіз шығарушы (CA) сертификатын өшірсеңіз не оған сенбесеңіз, бұл қолданба ол CA шығарған ешбір сертификатқа енді сенбейтін болады.
+    .title = Сертификаттау орталықтарының сертификаттарын өшіру немесе оларға деген сенімді қайтарып алу
+delete-ca-cert-confirm = Сіз сертификаттау орталықтарының бұл сертификаттарын өшіруді сұрадыңыз. Кірістірілген сертификаттарға берілген барлық сенім қайтарып алынады. Мұның әсері оларды өшірумен бірдей. Сертификаттарды өшіргіңіз немесе оларға деген сенімді қайтарып алғыңыз келе ме?
+delete-ca-cert-impact = Сертификаттау орталығының сертификатын өшірсеңіз немесе оған деген сенімді қайтарып алсаңыз, бұл қолданба сол орталық берген ешбір сертификатқа енді сенбейді.
 delete-email-cert-title =
-    .title = Электронды пошта сертификаттарын өшіру
-delete-email-cert-confirm = Осы электронды пошта пайдаланушының сертификатын өшіруді шынымен қалайсыз ба?
-delete-email-cert-impact = Егер сіз электронды пошта пайдаланушының сертификатын өшірсеңіз, одан әрі ол пайдаланушыдан келген поштаны оқи алмайсыз.
+    .title = Электрондық пошта сертификаттарын өшіру
+delete-email-cert-confirm = Бұл адамдардың электрондық пошта сертификаттарын өшіргіңіз келе ме?
+delete-email-cert-impact = Біреудің электрондық пошта сертификатын өшірсеңіз, ол адамға шифрленген электрондық хаттарды енді жібере алмайсыз.
 # Used for semi-uniquely representing a cert.
 #
 # Variables:
 #   $serialNumber : the serial number of the cert in AA:BB:CC hex format.
 cert-with-serial =
-    .value = Сериялық нөмірі бар сертификат: { $serialNumber }
+    .value = Сертификаттың сериялық нөмірі: { $serialNumber }
 # Used to indicate that the user chose not to send a client authentication certificate to a server that requested one in a TLS handshake.
 send-no-client-certificate = Клиент сертификатын жібермеу
 # Used when no cert is stored for an override
@@ -156,27 +156,27 @@ temporary-override = Уақытша
 
 ## Add Security Exception dialog
 
-add-exception-branded-warning = Сіз қазір { -brand-short-name } бұл сайтты қалай анықтайтынын баптауларын өзгерткіңіз келеді.
-add-exception-invalid-header = Бұл сайт өз-өзін қате ақпаратпен анықтағысы келеді.
-add-exception-domain-mismatch-short = Қате сайт
-add-exception-domain-mismatch-long = Бұл сертификат басқа сайттың сертификаты, яғни, біреу ол сайттың жалған нұсқасын жасағанын білдіруі мүмкін.
+add-exception-branded-warning = { -brand-short-name } бұл сайттың түпнұсқалығын тексергенде ерекшелік қолданатын болады.
+add-exception-invalid-header = Бұл сайт өз түпнұсқалығын жарамсыз ақпаратпен растауға тырысып жатыр.
+add-exception-domain-mismatch-short = Сертификат басқа сайттікі
+add-exception-domain-mismatch-long = Сертификат басқа сайтқа тиесілі. Бұл біреудің өзін осы сайт ретінде көрсетуге тырысып жатқанын білдіруі мүмкін.
 add-exception-expired-short = Ақпарат ескірген
-add-exception-expired-long = Бұл сертификат ағымдағы уақытта жарамсыз. Ол ұрланған не жоғалған болуы мүмкін, және біреу ол сайттың жалған нұсқасын жасау үшін қолданылуы мүмкін.
-add-exception-unverified-or-bad-signature-short = Белгісіз сертификаттау орталығы
-add-exception-unverified-or-bad-signature-long = Бұл сертификат сенімсіз, өйткені ол сенімді авторизация орталығымен қауіпсіз қолтаңбаны қолданып расталған жоқ.
+add-exception-expired-long = Сертификат қазір жарамсыз. Ол ұрланған немесе жоғалған болуы мүмкін. Біреу оны өзін осы сайт ретінде көрсету үшін қолдануы мүмкін.
+add-exception-unverified-or-bad-signature-short = Түпнұсқалығы белгісіз
+add-exception-unverified-or-bad-signature-long = Сертификатқа сенім жоқ, себебі оны сенімді сертификаттау орталығы қауіпсіз қолтаңбамен бергені расталмады.
 add-exception-valid-short = Жарамды сертификат
-add-exception-valid-long = Сайт дұрыс, расталған идентификацияны ұсынып тұр.  Ерекше ережені қосу керек емес.
-add-exception-checking-short = Ақпаратты тексеру жүруде
-add-exception-checking-long = Сайтты анықтап көру…
+add-exception-valid-long = Бұл сайт түпнұсқалығын растайтын жарамды ақпарат ұсынды. Ерекшелік қосудың қажеті жоқ.
+add-exception-checking-short = Ақпарат тексеріліп жатыр
+add-exception-checking-long = Сайттың түпнұсқалығы тексеріліп жатыр…
 add-exception-no-cert-short = Қолжетімді ақпарат жоқ
-add-exception-no-cert-long = Берілген сайт үшін идентификация күйін алу мүмкін емес.
+add-exception-no-cert-long = Бұл сайттың түпнұсқалығын тексеру нәтижесін алу мүмкін болмады.
 
 ## Certificate export "Save as" and error dialogs
 
-save-cert-as = Серификатты файлға сақтау
+save-cert-as = Сертификатты файлға сақтау
 cert-format-base64 = PEM пішіміндегі X.509 сертификаты
-cert-format-base64-chain = PEM пішіміндегі X.509 сертификаттар тобы
+cert-format-base64-chain = Сертификаттар тізбегімен бірге X.509 сертификаты (PEM)
 cert-format-der = DER пішіміндегі X.509 сертификаты
 cert-format-pkcs7 = PKCS#7 пішіміндегі X.509 сертификаты
-cert-format-pkcs7-chain = PKCS#7 пішіміндегі X.509 сертификаттар тобы
+cert-format-pkcs7-chain = Сертификаттар тізбегімен бірге X.509 сертификаты (PKCS#7)
 write-file-failure = Файл қатесі

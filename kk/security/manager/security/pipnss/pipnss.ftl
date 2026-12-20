@@ -8,18 +8,18 @@
 # Variables:
 #   $tokenName (String) - The name of the PKCS#11 security device (token)
 #   requesting authentication (e.g. "OS Client Cert Token (Modern)").
-pipnss-security-device-authentication-prompt = Қауіпсіздік құрылғысына ({ $tokenName }) аутентификация жасаңыз.
+pipnss-security-device-authentication-prompt = Қауіпсіздік құрылғысында ({ $tokenName }) түпнұсқалығыңызды растаңыз.
 pipnss-primary-password-prompt = Басты пароліңізді енгізіңіз.
 
 ## Names of the built-in PKCS#11 module, slots and tokens, displayed in the
 ## Device Manager.
 
-pipnss-root-cert-module-name = Құрамдағы Roots Module
+pipnss-root-cert-module-name = Кірістірілген түбірлер модулі
 pipnss-manufacturer-id = Mozilla.org
-pipnss-token-description = Generic Crypto Services
+pipnss-token-description = Криптоқызметтер
 pipnss-private-token-description = Software Security Device
 pipnss-slot-description = PSM ішкі криптографиялық қызметтері
-pipnss-private-slot-description = PSM жеке кілттері
+pipnss-private-slot-description = PSM жабық кілттері
 pipnss-fips140-token-description = Software Security Device (FIPS)
 pipnss-fips140-slot-description = FIPS 140 Cryptographic, Key and Certificate Services
 
@@ -31,13 +31,13 @@ pipnss-fips140-slot-description = FIPS 140 Cryptographic, Key and Certificate Se
 #   $caName (String) - The name of the certificate authority (e.g. "VeriSign").
 pipnss-cert-nickname = { $caName } шығарған { $commonName } сертификаты
 pipnss-p12-default-nickname = Импортталған сертификат
-pipnss-cert-no-email-address = (адресі жоқ)
+pipnss-cert-no-email-address = (электрондық пошта адресі жоқ)
 pipnss-cert-org-unknown = (белгісіз)
 pipnss-cert-not-stored = (сақталмады)
 
 ## Certificate import alerts
 
-pipnss-ca-cert-exists = Бұл сертификат сертификаттау орталығын анықтайдын ретінде орнатылып тұр.
-pipnss-not-a-ca-cert = Бұл - сертификаттау орталығын растайтын сертификат емес, сондықтан ол импортталмайды.
-pipnss-user-cert-ignored-no-private-key = Жеке сертификатты орнату мүмкін емес, өйткені сертификат сұранысында көрсетілген жеке кілттің иесі сіз емессіз.
-pipnss-user-cert-imported = Жеке сертификатыңыз орнатылды. Сіз осы сертификаттың қалпына келтіру көшірмесін жасауыңыз керек.
+pipnss-ca-cert-exists = Бұл сертификат сертификаттау орталығының сертификаты ретінде орнатылып қойған.
+pipnss-not-a-ca-cert = Бұл сертификат сертификаттау орталығына тиесілі болмағандықтан, оны сертификаттау орталықтарының тізіміне импорттау мүмкін емес.
+pipnss-user-cert-ignored-no-private-key = Бұл жеке сертификатты орнату мүмкін емес, себебі сертификатты сұратқан кезде жасалған тиісті жабық кілт сізде жоқ.
+pipnss-user-cert-imported = Жеке сертификатыңыз орнатылды. Бұл сертификаттың сақтық көшірмесін жасап, сақтап қойған жөн.
