@@ -65,6 +65,9 @@ site-permissions-name-popup-only = Abrir janelas ou abas
 site-permissions-name-popup-and-framebusting = Abertura de janelas e redirecionamento de terceiros
 site-permissions-name-framebusting-only = Redirecionamentos de terceiros
 site-permissions-name-geo = Acessar sua localização
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Ler o conteúdo da área de transferência
 site-permissions-name-localhost = Acessar este dispositivo
 site-permissions-name-local-network = Acessar dispositivos na rede local
 site-permissions-name-xr = Acessar dispositivos de realidade virtual
