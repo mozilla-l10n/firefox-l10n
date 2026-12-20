@@ -28,7 +28,7 @@ customkeys-view-bookmarks-toolbar = Vis/skjul bokmerkeverktøylinjen
 customkeys-view-picture-in-picture = Bilde-i-bilde
 customkeys-view-add-split-view = Legg til delt visning
 # Separate is a verb
-customkeys-view-separate-split-view = Separat delt visning
+customkeys-view-separate-split-view = Opphev delt visning
 customkeys-dev-tools = Verktøy for webutviklere
 customkeys-dev-inspector = DOM and Style Inspector
 customkeys-dev-webconsole = Web Console
@@ -66,7 +66,7 @@ customkeys-category-split-view =
     .heading = Delt visning
 customkeys-split-view-add-split-view = Legg til delt visning
 # Separate is a verb
-customkeys-split-view-separate-split-view = Separat delt visning
+customkeys-split-view-separate-split-view = Opphev delt visning
 # Reverses the order left/right of two split view tabs
 customkeys-split-view-reverse-tabs-split-view = Bytt plass på fanene i delt visning
 customkeys-split-view-close-tabs-split-view = Lukk fanene i delt visning

@@ -476,7 +476,7 @@ tab-context-open-in-split-view =
     .accesskey = p
 # Separate the two split view tabs and display the tabs and their contents as normal
 tab-context-separate-split-view =
-    .label = Separat delt visning
+    .label = Opphev delt visning
     .accesskey = p
 # Separate the two split view tabs and display the tabs and their contents as normal
 tab-context-separate-split-view-alt =
