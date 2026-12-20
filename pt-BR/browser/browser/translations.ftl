@@ -192,6 +192,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Traduzir texto do link para { $language }
     .accesskey = z
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Traduzir página…
+    .accesskey = z
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Traduzir página para { $language }
+    .accesskey = z
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Tradução
 # Text displayed above the from-language dropdown menu.
