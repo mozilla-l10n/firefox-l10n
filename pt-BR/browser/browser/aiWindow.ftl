@@ -509,6 +509,7 @@ smartwindow-tasks-panel-new-matches = Novas correspondências
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recentes
 smartwindow-tasks-panel-empty-title = Ocupar menos tempo verificando
+smartwindow-tasks-panel-empty-description = Descreva uma mudança a ser monitorada nas páginas que você escolher. { -smart-window-brand-name } vai te notificar quando encontrar.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Monitorar esta página
@@ -792,6 +793,42 @@ smartwindow-tasks-chat-watching-daily = Verificarei { $monitorName } diariamente
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time, on the scheduled day of the week
 smartwindow-tasks-chat-watching-weekly = Verificarei { $monitorName } semanalmente, { DATETIME($time, weekday: "long") } às { DATETIME($time, hour: "numeric", minute: "2-digit") }. Aviso quando encontrar conteúdo que corresponda à tarefa. Veja ou edite esta tarefa quando quiser em <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Parei de monitorar { $monitorName } e excluí esta tarefa.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Cancelado. Há mais alguma coisa em que posso ajudar?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Verificado, não atendeu aos critérios da sua tarefa. Verifique novamente mais tarde.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Excluir esta tarefa?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } não vai mais monitorar estas páginas. Para interromper o monitoramento temporariamente, use a opção de pausar.
+smartwindow-tasks-delete-dialog-confirm-button = Excluir
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Correspondência
+    .title = Correspondência
+smartwindow-tasks-last-result-no-match = Nenhuma correspondência
+    .title = Nenhuma correspondência
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Não foi possível verificar
+    .title = Não foi possível verificar
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Correspondência
+smartwindow-tasks-history-no-match = Nenhuma correspondência
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Não foi possível verificar
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } não conseguiu se conectar a esta página, por isso nenhuma comparação foi feita. A tarefa tentará novamente no próximo horário agendado.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
