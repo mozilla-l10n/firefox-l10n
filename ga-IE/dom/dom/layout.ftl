@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = Tá ga diúltach ag an aitreabúid “
 layout-image-map-poly-wrong-number-of-coords = Níl an aitreabúid “coords” den chlib <area shape="poly"> san fhormáid “x1,y1,x2,y2 …”.
 layout-image-map-poly-odd-number-of-coords = Tá an “y” deireanach den aitreabúid “coords” den chlib <area shape="poly"> ar iarraidh (“x1,y1,x2,y2 …” an fhormáid cheart).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = Téacschomhartha nach rabhthas ag súil leis i 
 css-keyframes-bad-name = Bhíothas ag súil le haitheantóir mar ainm ar riail @keyframes.
 css-unknown-font-face-descriptor = Tuarascálaí anaithnid ‘{ $snippet }’ i riail @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -79,3 +86,23 @@ css-media-query-invalid-feature-value = Fuarthas luach neamhbhailí le haghaidh 
 
 css-border-radius-too-large-dashed = Ní féidir an stíl ‘daiseanna’ a úsáid toisc go bhfuil ga na himlíne rómhór (is é 100000pct an uasteorainn). Á rindreáil mar líne neamhbhriste.
 css-border-radius-too-large-dotted = Ní féidir an stíl ‘poncanna’ a úsáid toisc go bhfuil ga na himlíne rómhór (is é 100000pct an uasteorainn). Á rindreáil mar líne neamhbhriste.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Marcáil neamhbhailí: Bhíothas ag súil le heilimint Base amháin in <mmultiscripts/>. Ní bhfuarthas aon cheann.
+mathml-sub-sup-mismatch = Marcáil neamhbhailí: Péire neamhiomlán foscript/forscript in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Earráid agus luach ‘{ $value }’ á pharsáil don aitreabúid ‘{ $attribute }’ de <{ $tagName }/>. Neamhaird déanta de.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Earráid agus luach ‘{ $value }’ á pharsáil don aitreabúid ‘{ $attribute }’.  Neamhaird déanta de.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Earráid agus luach aitreabúide MathML ‘{ $value }’ á pharsáil mar fhad.  Neamhaird déanta de.
