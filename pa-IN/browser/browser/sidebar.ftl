@@ -18,6 +18,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = ਬਾਹੀ ਦਾ ਆਕਾਰ ਬਦਲੋ
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = ਬੇਨਾਮਾ ਗਰੁੱਪ
 
 ## Labels for sidebar history panel
 
