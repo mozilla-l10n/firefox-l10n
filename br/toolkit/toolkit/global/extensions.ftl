@@ -11,6 +11,7 @@
 ##   $extension (String): replaced with the localized name of the extension.
 
 webext-perms-sideload-header = { $extension } ouzhpennet
+webext-perms-header2 = Ouzhpennañ { $extension }
 
 ## Headers used in the webextension permissions dialog, inside the content.
 

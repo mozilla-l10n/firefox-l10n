@@ -23,3 +23,7 @@ share-panel-os-share-2 =
 # Clicking this will bring them to a place where they can connect other devices.
 share-panel-send-to-mobile =
     .label = Kas d’ur pellgomzer hezoug
+# Shown below the device list in the share panel's device subview. Clicking it
+# opens the flow to connect another device to the user's account.
+share-panel-connect-device-2 =
+    .label = Ouzhpennañ un trevnad

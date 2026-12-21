@@ -71,6 +71,9 @@ about-processes-bulk-cancel-selection =
 # closing the tabs (see about-processes-unload-tab for the per-row version).
 about-processes-bulk-unload-tabs =
     .label = Diskargañ
+# Bulk-action bar button: closes every selected tab.
+about-processes-bulk-close-tabs =
+    .label = Serriñ
 
 ## Utility process actor names
 

@@ -272,6 +272,10 @@ pdfjs-editor-signature-add-signature-button-label = Ouzhpennañ ur sinadur nevez
 #   $description (String) - a string describing/labeling the signature.
 pdfjs-editor-add-saved-signature-button =
     .title = Sinadur enrollet: { $description }
+pdfjs-editor-comments-sidebar-close-button =
+    .aria-label = Serriñ ar varrenn gostez
+    .title = Serriñ ar varrenn gostez
+pdfjs-editor-comments-sidebar-close-button-label = Serriñ ar varrenn gostez
 
 ## Alt-text dialog
 
@@ -321,6 +325,9 @@ pdfjs-editor-signature-added-alert = Sinadur ouzhpennet
 ## "Annotations removed" bar
 
 pdfjs-editor-undo-bar-message-signature = Sinadur dilamet
+pdfjs-editor-undo-bar-close-button =
+    .title = Serriñ
+pdfjs-editor-undo-bar-close-button-label = Serriñ
 
 ## Add a signature dialog
 
@@ -337,6 +344,7 @@ pdfjs-editor-add-signature-clear-button-label = Diverkañ ar sinadur
 pdfjs-editor-add-signature-clear-button =
     .title = Diverkañ ar sinadur
 pdfjs-editor-add-signature-save-checkbox = Enrollañ ar sinadur
+pdfjs-editor-add-signature-error-close-button = Serriñ
 
 ## Dialog buttons
 
@@ -353,6 +361,9 @@ pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
 ##  - layers.
 ## The thumbnails view is used to edit the pdf: remove/insert pages, ...
 
+pdfjs-views-manager-status-close-button =
+    .title = Serriñ
+pdfjs-views-manager-status-close-button-label = Serriñ
 # Badge used to promote a new feature in the UI, keep it as short as possible.
 # It's spelled uppercase for English, but it can be translated as usual.
 pdfjs-new-badge-content = NEVEZ

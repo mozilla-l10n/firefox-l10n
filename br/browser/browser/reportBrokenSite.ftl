@@ -6,6 +6,8 @@ report-broken-site-mainview-title = Danevelliñ ur gudenn gant al lec’hienn-ma
 report-broken-site-panel-header =
     .label = Danevelliñ ur gudenn gant al lec’hienn-mañ
     .title = Danevelliñ ur gudenn gant al lec’hienn-mañ
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = Chomlec’h al lec’hienn
 report-broken-site-panel-url-label = URL al lec’hienn torret
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Un dra bennak all

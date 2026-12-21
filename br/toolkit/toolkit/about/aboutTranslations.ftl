@@ -2,6 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = Serriñ an troidigezhioù { -brand-short-name }
 # An error message displayed when the language list fails to load.
 about-translations-language-load-error-message-2 =
     .heading = N’haller ket kargañ ar yezhoù

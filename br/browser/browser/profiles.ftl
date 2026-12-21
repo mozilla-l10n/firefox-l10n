@@ -12,6 +12,7 @@ avatar-selector-cancel-button =
     .label = Nullañ
 avatar-selector-save-button =
     .label = Enrollañ
+avatar-selector-add-image = Ouzhpennañ ur skeudenn
 edit-profile-page-profile-saved = Enrollet
 new-profile-page-title = Profil nevez
 new-profile-page-header = Personelait ho profil nevez

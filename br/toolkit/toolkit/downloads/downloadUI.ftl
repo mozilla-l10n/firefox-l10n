@@ -40,6 +40,7 @@ download-ui-cancel-downloads-ok =
        *[other] Nullañ { $downloadsCount } a bellgargadurioù
     }
 download-ui-confirm-cancel-button = Nullañ
+download-ui-confirm-private-browsing-button = Serriñ ar prenestr
 
 ##
 

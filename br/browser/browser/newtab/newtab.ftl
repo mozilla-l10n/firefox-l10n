@@ -28,6 +28,16 @@ home-homepage-new-tabs =
 
 ## Custom URLs subpage
 
+# Subheader on the Custom Homepage subpage. Followed by a form to enter URLs and a list of URLs already saved, if any.
+home-custom-homepage-card-header =
+    .label = Chomlec’h(où) lec’hienn(où)
+home-custom-homepage-address =
+    .placeholder = Skrivañ ar chomlec’h
+home-custom-homepage-address-button =
+    .label = Ouzhpennañ ur chomlec’h
+home-custom-homepage-delete-address-button =
+    .aria-label = Dilemel ar chomlec’h
+    .title = Dilemel ar chomlec’h
 # Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
 home-custom-homepage-bookmarks-button =
     .label = Sinedoù…
@@ -316,6 +326,7 @@ newtab-custom-settings = Merañ muioc'h a arventennoù
 newtab-wallpaper-title = Drekleurioù
 #  (developer note): @nova-cleanup(remove-string): Remove old "Upload an image" string once Nova lands. The new "Add an image"  string will take over
 newtab-wallpaper-upload-image = Kas ur skeudenn
+newtab-wallpaper-add-an-image = Ouzhpennañ ur skeudenn
 newtab-wallpaper-custom-color = Dibab ul liv
 newtab-wallpaper-toggle-title =
     .label = Drekleurioù
@@ -510,8 +521,17 @@ newtab-sports-widget-match-aria-label-upcoming-cancelled =
 
 ## Strings for the Clock widget
 
+# "Add new clock" is an icon-only button in the widget toolbar — the
+# attributes are consumed as tooltip/screen-reader label only. The button
+# never renders visible text.
+newtab-clock-widget-button-add =
+    .aria-label = Ouzhpennañ un eurier nevez
+    .title = Ouzhpennañ un eurier nevez
+newtab-clock-widget-button-add-clock = Ouzhpennañ
 newtab-clock-widget-button-cancel = Nullañ
 newtab-clock-widget-button-save = Enrollañ
+newtab-clock-widget-add-clock-form =
+    .aria-label = Ouzhpennañ un eurier
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = New York

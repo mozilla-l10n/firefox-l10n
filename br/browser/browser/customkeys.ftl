@@ -8,6 +8,8 @@
 customkeys-search = Klask:
 customkeys-file-unload-tab = Diskargañ an ivinell
 customkeys-dev-accessibility = Haezadusted
+customkeys-shortcut-unassigned =
+    .placeholder = Ouzhpennañ ur verradenn
 
 ## Confirmation dialogs
 

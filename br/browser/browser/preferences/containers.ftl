@@ -4,6 +4,9 @@
 
 containers-window-close =
     .key = w
+containers-name-label2 =
+    .label = Anv
+    .placeholder = Ouzhpennañ un anv
 containers-dialog2 =
     .buttonlabelaccept = Enrollañ
     .buttonaccesskeyaccept = E

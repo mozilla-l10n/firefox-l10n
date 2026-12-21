@@ -59,6 +59,7 @@ certificate-viewer-timestamp = Merk amzer
 certificate-viewer-value = Talvoudegezh
 certificate-viewer-version = Handelv
 certificate-viewer-business-category = Rummad business
+certificate-viewer-street-address = Chomlec’h
 certificate-viewer-subject-name = Anv an danvez
 certificate-viewer-issuer-name = Anv ar skigner
 certificate-viewer-validity = Talvoudegezh

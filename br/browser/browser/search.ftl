@@ -39,6 +39,12 @@ remove-search-engine-button = Mat eo
 
 reset-search-settings-button = Mat eo
 
+## Infobar shown when user is prompted to install search engine.
+## Variables
+## $engineName (String) - the name of the search engine to install.
+
+install-search-engine-add = Ouzhpennañ
+
 ## The following strings are used as input labels.
 
 add-engine-window =

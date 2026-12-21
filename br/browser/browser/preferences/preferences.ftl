@@ -242,10 +242,19 @@ fx-translate-web-pages = { -translations-brand-name }
 translate-exceptions =
     .label = Nemedennoù…
     .accesskey = N
+settings-translations-subpage-language-select-option =
+    .label = Ouzhpennañ ur yezh
+settings-translations-subpage-language-add-button =
+    .aria-label = Ouzhpennañ ur yezh
+    .title = Ouzhpennañ ur yezh
+settings-translations-subpage-no-languages-added =
+    .label = N’eus bet ouzhpennet yezh ebet
 settings-translations-subpage-download-retry-button =
     .label = Klask en-dro
 settings-translations-subpage-download-cancel-button =
     .label = Nullañ
+settings-translations-subpage-no-sites-added =
+    .label = N’eus bet ouzhpennet lec’hienn ebet
 # Variables:
 #    $localeName (string) - Localized name of the locale to be used.
 use-system-locale =
@@ -469,6 +478,18 @@ home-homepage-new-windows =
     .label = Prenestroù nevez
 home-homepage-new-tabs =
     .label = Ivinelloù nevez
+# Subheader on the Custom Homepage subpage. Followed by a form to enter URLs and a list of URLs already saved, if any.
+home-custom-homepage-card-header =
+    .label = Chomlec’h(où) lec’hienn(où)
+home-custom-homepage-list =
+    .aria-label = Chomlec’hioù lec’hiennoù
+home-custom-homepage-address =
+    .placeholder = Skrivañ ar chomlec’h
+home-custom-homepage-address-button =
+    .label = Ouzhpennañ ur chomlec’h
+home-custom-homepage-delete-address-button =
+    .aria-label = Dilemel ar chomlec’h
+    .title = Dilemel ar chomlec’h
 # Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
 home-custom-homepage-bookmarks-button =
     .label = Sinedoù…
@@ -547,7 +568,11 @@ search-remove-engine =
 search-add-engine =
     .label = Ouzhpennañ
     .accesskey = O
+search-add-engine-2 =
+    .label = Ouzhpennañ ul lusker enklask
+    .accesskey = O
 search-find-more-link = Klask luskerioù klask all
+search-filtering-for-add-engine = Ouzhpennañ ul lusker
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
 search-keyword-warning-title = Arredaoliñ ur ger alc'hwez
@@ -572,6 +597,9 @@ containers-list =
 containers-new-tab-check3 =
     .label = Diuzit un endalc’her evit pep ivinell nevez
     .accesskey = D
+containers-sites-add-button =
+    .label = Ouzhpennañ ul lec’hienn
+    .accesskey = O
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -822,6 +850,9 @@ payments-delete-payment-prompt-cancel-button = Nullañ
 autofill-addresses-checkbox-message =
     .label = Enrollañ ha leuniañ ar chomlec’hioù en un doare emgefreek
     .accesskey = E
+addresses-list-header =
+    .label = Chomlec’hioù
+addresses-delete-address-prompt-title = Dilemel ar chomlec’h-mañ?
 addresses-delete-address-prompt-cancel-button = Nullañ
 autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
 autofill-personal-info-checkbox-message =
@@ -854,6 +885,8 @@ payment-moz-box-item-with-security-code-3 =
 payment-moz-box-item-security-code-only-3 =
     .description = { $securityCode } enrollet
     .label = { $cardNumber }
+addresses-group =
+    .label = Chomlec’hioù hag all
 
 ## Privacy Section - History
 
