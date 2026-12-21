@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Arrossegueu cap avall per veure l'historial
            *[other] Premeu amb el botó dret o arrossegueu cap avall per veure l'historial
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copia la selecció
+    .accesskey = C
 
 ## Back
 
@@ -165,6 +171,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Edita l'adreça d'interès…
     .tooltiptext = Edita l'adreça d'interès ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Obre
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = Obre en una pestanya nova
+    .accesskey = t
+main-context-menu-open-link-split-view-2 =
+    .label = Obre en una vista dividida
+    .accesskey = v
+main-context-menu-open-link-container-tab-2 =
+    .label = Obre en una pestanya de contenidor nova
+    .accesskey = c
+main-context-menu-open-link-new-window-2 =
+    .label = Obre en una finestra nova
+    .accesskey = f
+main-context-menu-open-link-mini-window =
+    .label = Obre en una minifinestra
+    .accesskey = m
+main-context-menu-open-link-new-private-window-2 =
+    .label = Obre en una finestra privada nova
+    .accesskey = p
+main-context-menu-bookmark-link-3 =
+    .label = Afegeix a les adreces d'interès…
+    .accesskey = i
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -391,6 +421,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = Activa el menú d'accions
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = Envia als vostres dispositius
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = Envia l'enllaç al dispositiu
     .accesskey = d
