@@ -133,3 +133,15 @@ css-border-radius-too-large-dotted = ‘dotted’ 스타일에 대한 border rad
 # scripts are attached.
 mathml-no-base = 바르지 않은 마크 업: <mmultiscripts/> 내에 정확히 한 개의 Base 요소를 두어야 하나 하나도 찾지 못했습니다.
 mathml-sub-sup-mismatch = 바르지 않은 마크 업: <mmultiscripts/> 내의 subscript/superscript 조가 불완전합니다.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> 태그 '{ $attribute }'속성 값 '{ $value }'의 파싱중에 오류가 발생했습니다. 이 속성은 무시됩니다.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }'속성의 값 '{ $value }'의 파싱중에 오류가 발생했습니다. 이 속성은 무시됩니다.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML 속성치 '{ $value }'를 길이로서 파싱중에 오류가 발생했습니다. 이 속성은 무시됩니다.
