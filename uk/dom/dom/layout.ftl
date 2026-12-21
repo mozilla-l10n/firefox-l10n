@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Надто великий радіус гр
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Помилка розмітки: <{ $childTag }> не може використовуватись в якості наступника для <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Помилка розмітки: Некоректне число наступників для мітки <{ $tagName }/>.
+mathml-duplicate-mprescripts = Помилка розмітки: Більше одного <mprescripts/> в <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Помилка розмітки: Очікувався саме один елемент Base в <mmultiscripts/>.  Не знайдено жодного.
