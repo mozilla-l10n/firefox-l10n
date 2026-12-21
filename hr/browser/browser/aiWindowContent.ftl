@@ -22,6 +22,12 @@ smartwindow-assistant-error-budget-header = Dostigao/la si današnje ograničenj
 smartwindow-assistant-error-account-header = Za korištenje funkcije „{ -smart-window-brand-name }” se moraš prijaviti.
 smartwindow-assistant-error-capacity-header = { -smart-window-brand-name } je trenutačno popunjen. Pokušaj kasnije ponovo.
 smartwindow-assistant-error-budget-body = I dalje možeš pretraživati u ovom prozoru. Razgovor će biti ponovo dostupan nakon što se tvoje dnevno ograničenje resetira.
+smartwindow-assistant-error-many-requests-header = Pričekaj trenutak i pokušaj ponovo. Poslano je previše poruka u kratkom vremenu.
+smartwindow-assistant-error-max-length-header = Vrijeme je za početak novog chata. Ovaj je dosegao ograničenje duljine.
+smartwindow-assistant-error-request-blocked-header = { -smart-window-brand-name } nije uspio pristupiti serveru. Pokušaj jednu drugu mrežu ili deaktiviraj VPN.
+# Variables:
+#   $status (Number) - HTTP status code returned by the inference back-end
+smartwindow-assistant-error-http-header = Greška servera { $status }). Pokušaj ponovo.
 smartwindow-retry-btn = Pokušaj ponovo
 smartwindow-clear-btn = Novi razgovor
 smartwindow-signin-btn = Prijavi se
@@ -70,6 +76,7 @@ aiwindow-jump-to-bottom =
 
 smartwindow-nl-retry-tool-button =
     .label = Pokušaj ponovno
+smartwindow-nl-retry-message = Ako i dalje želiš zatvoriti kartice, odaberi <strong>Pokušaj ponovo</strong>i odaberi opciju u kartici koja se otvori.
 smartwindow-nl-thinking = Traženje odgovarajućih kartica…
 smartwindow-loading-assistant-response =
     .aria-label = Učitavanje odgovora asistenta
