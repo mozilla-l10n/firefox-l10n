@@ -141,3 +141,15 @@ mathml-duplicate-mprescripts = Codice non valido: rilevato più di un <mprescrip
 # scripts are attached.
 mathml-no-base = Codice non valido: previsto esattamente un elemento Base in <mmultiscripts/>, non è stato rilevato alcun elemento.
 mathml-sub-sup-mismatch = Codice non valido: coppia incompleta subscript/superscript in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Errore durante l’analisi del valore “{ $value }” per “{ $attribute }” (attributo di <{ $tagName }/>).  Attributo ignorato.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Errore durante l’analisi del valore “{ $value }” per l’attributo “{ $attribute }”.  Attributo ignorato.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Errore durante l’analisi come lunghezza del valore “{ $value }” dell’attributo. Attributo ignorato.
