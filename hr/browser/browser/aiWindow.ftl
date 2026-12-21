@@ -154,6 +154,12 @@ aiwindow-firstrun-memories-checkbox-browsing = Pregledavanje širom { -brand-pro
 aiwindow-firstrun-memories-update-settings = Ažuriraj u postavkama bilo kada.
 aiwindow-firstrun-memories-no-create = Shvaćam. { -smart-window-brand-name } neće stvarati sjećanja. To možeš promijeniti bilo kada u postavkama.
 
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-subtitle = Pregledavaj, pretraži i postavljaj pitanja na jednom mjestu. Privatne i klasične prozore možeš i dalje otvoriti kad god želiš.
+aiwindow-firstrun-default-checkbox-label = Uvijek otvori { -brand-product-name } u { -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-description = Promijeni u postavkama bilo kada
+
 ## Ask Toolbar Button
 
 smartwindow-ask-button =
