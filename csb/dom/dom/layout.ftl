@@ -70,3 +70,15 @@ css-media-query-invalid-feature-value = Nalazłô lëchô wôrtnota céchë medi
 
 ## CSS rendering warnings, reported in the web console.
 
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Lëché znakòwanié: <{ $childTag }> nie mòże bëc dzeckã <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Lëché znakòwónié: Lëchô wielnota dzecy dlô znakòwnika <{ $tagName }/>.
+mathml-duplicate-mprescripts = Lëché znakòwónié: Je wicy jak jeden <mprescripts/> w <mmultiscripts/>.
