@@ -90,6 +90,14 @@ css-border-radius-too-large-dotted = Ní féidir an stíl ‘poncanna’ a úsá
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcáil neamhbhailí: Ní cheadaítear <{ $childTag }> mar mhac-eilimint de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcáil neamhbhailí: Líon mícheart mac-eilimintí taobh istigh de chlib <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcáil neamhbhailí: Níos mó ná <mprescripts/> amháin i <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Marcáil neamhbhailí: Bhíothas ag súil le heilimint Base amháin in <mmultiscripts/>. Ní bhfuarthas aon cheann.
