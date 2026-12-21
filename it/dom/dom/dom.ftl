@@ -32,6 +32,11 @@ dom-svg-reference-chain-length-exceeded = Una catena di riferimenti SVG <{ $tagN
 #   $attribute (String) - Name of the SVG attribute.
 #   $value (String) - Value of the attribute that could not be parsed.
 dom-svg-attribute-parse-warning = Valore non previsto { $value } durante l’interpretazione dell’attributo { $attribute }.
+# “<?{ $target }?>” is an XML processing instruction, and the prolog is the part
+# of an XML document before its root element.
+# Variables:
+#   $target (String) - Target of the processing instruction, e.g. “csp”.
+dom-xul-processing-instruction-not-in-prolog = L’istruzione di elaborazione <?{ $target }?> non ha effetto al di fuori del prolog.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
