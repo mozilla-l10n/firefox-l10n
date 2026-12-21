@@ -93,6 +93,14 @@ css-border-radius-too-large-dotted = Re ledan eo skin ar riblenn evit ar stil â€
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Klav didalvoudek: <{ $childTag }> n'eo ket aotreet evel bugel eus <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Klav didalvoudek: direizh eo an niver a vugale evit ar c'hlav <{ $tagName }/>.
+mathml-duplicate-mprescripts = Klav didalvoudek: kavet ez eus bet meur a glav <mprescripts/> e-barzh <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Klav didalvoudek: gortozet e oa un elfenn Base rik-ha-rik e-barzh <mmultiscripts/>. N'eo ket bet kavet hini ebet.
