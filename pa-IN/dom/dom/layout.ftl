@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ਦੇ "coords" 
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ਦੇ "coords" ਗੁਣ ਦਾ ਫਾਰਮੈਟ "x1,y1,x2,y2 ..." ਨਹੀਂ ਹੈ।
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ਟੈਗ ਦੇ "coords" ਗੁਣ ਵਿੱਚ ਅੰਤਮ "y" ਮੁੱਲ ਮੌਜੂਦ ਨਹੀਂ ਹੈ (ਠੀਕ ਫਾਰਮੈਟ ਹੈ "x1,y1,x2,y2 ...")।
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = ਰੂਲ ਉੱਤੇ '{ $snippet }' ਬੇਪਛਾਣ �
 css-namespace-unexpected-token = @namespace ਵਿੱਚ ਗ਼ੈਰ-ਲੋੜੀਦਾ ਟੋਕਨ: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes ਨਿਯਮ ਦੇ ਨਾਂ ਲਈ ਮੰਗ ਕੀਤਾ ਪਛਾਣਕਰਤਾ।
 css-unknown-font-face-descriptor = @font-face rule ਵਿੱਚ ਅਣਜਾਣ ਵੇਰਵੇ ਦੇਣ ਵਾਲਾ '{ $snippet }'
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -63,3 +75,23 @@ css-media-query-invalid-feature-value = ਮੀਡਿਆ ਫੀਚਰ ਲਈ ਗ�
 
 css-border-radius-too-large-dashed = ‘dashed’ ਸਟਾਈਲ ਲਈ ਹਾਸ਼ੀਏ ਦਾ ਰੇਡੀਅਸ ਬਹੁਤ ਵੱਡਾ (ਹੱਦ 100000px) ਹੈ। ਰੈਂਡਰਿੰਗ ਇਕਸਾਰ ਹੈ।
 css-border-radius-too-large-dotted = ‘dotted’ ਸਟਾਈਲ ਲਈ ਹਾਸ਼ੀਏ ਦਾ ਰੇਡੀਅਸ ਬਹੁਤ ਵੱਡਾ (ਹੱਦ 100000px) ਹੈ। ਰੈਂਡਰਿੰਗ ਇਕਸਾਰ ਹੈ।
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = ਗਲਤ ਮਾਰਕਅੱਪ:  <mmultiscripts/> ਵਿੱਚ ਬੇਸ ਐਲੀਮੈਂਟ ਦੀ ਮੰਗ ਸੀ। ਕੋਈ ਨਹੀਂ ਲੱਭਿਆ।
+mathml-sub-sup-mismatch = ਗਲਤ ਮਾਰਕਅੱਪ: <mmultiscripts/> ਵਿੱਚ ਅਧੂਰੀ ਘਾਤ/ਹੇਠਾਂ ਪੇਅਰ।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> ਦੇ '{ $attribute }' ਗੁਣ ਲਈ  '{ $value }' ਨੂੰ ਪਾਰਸ ਕਰਨ ਲਈ ਗਲਤੀ ਹੈ। ਗੁਣ ਅਣਡਿੱਠਾ ਕੀਤਾ ਗਿਆ।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' ਗੁਣ ਲਈ '{ $value }' ਮੁੱਲ ਪਾਰਸ ਕਰਨ ਲਈ ਗਲਤੀ। ਗੁਣ ਅਣਡਿੱਠਾ ਕੀਤਾ ਗਿਆ।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML ਗੁਣ ਮੁੱਲ '{ $value }' ਨੂੰ ਲੰਬਾਈ ਵਜੋਂ ਪਾਰਸ ਕਰਨ ਵਿੱਚ ਗਲਤੀ। ਗੁਣ ਅਣਡਿੱਠਾ ਕੀਤਾ ਗਿਆ।
