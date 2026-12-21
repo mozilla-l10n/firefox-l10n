@@ -121,3 +121,23 @@ css-media-query-invalid-feature-value = Знойдзена няспраўнае 
 
 css-border-radius-too-large-dashed = Радыус скруглення занадта вялікі для стылю ‘dashed’ (мяжа - 100000 пікселяў). Візуалізую як суцэльны.
 css-border-radius-too-large-dotted = Радыус скруглення занадта вялікі для стылю ‘dotted’ (мяжа - 100000 пікселяў). Візуалізую як суцэльны.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Крывая разметка: Чакаўся дакладна адна базавая адзінка ў <mmultiscripts/>. Не знойдзена ніводнага.
+mathml-sub-sup-mismatch = Крывая разметка: Незавершаная пара subscript/superscript у <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Памылка разбору '{ $value }' атрыбута '{ $attribute }' у <{ $tagName }/>.  Атрыбут праігнараваны.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Памылка разбору '{ $value }' атрыбута '{ $attribute }'.  Атрыбут праігнараваны.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Памылка разбору значэння атрыбута MathML '{ $value }' як даўжыні.  Атрыбут праігнараваны.
