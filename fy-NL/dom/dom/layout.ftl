@@ -122,3 +122,11 @@ css-media-query-invalid-feature-value = Foute wearde fûn foar mediakenmerk.
 
 css-border-radius-too-large-dashed = Border-straal is te grut foar ‘dashed’ styl (de limyt is 100.000px). Wurdt renderd as solid.
 css-border-radius-too-large-dotted = Border-straal is te grut foar ‘dotted’ styl (de limyt is 100.000px). Wurdt renderd as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Net jildige opmaak: eksakt ien Base-elemint yn <mmultiscripts/> ferwacht. Gjin fûn.
+mathml-sub-sup-mismatch = Ferkearde markup: Ynkomplete subskript/superskript pear yn <mmultiscripts/>.
