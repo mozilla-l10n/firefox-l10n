@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = خٲلی سٹرینگ دِتمُت عنصر Id() ہسابئ انئ نئ خٲطرئ
 dom-document-write-ignored = یک طرف آیہ تراونْہ اکھ کال ڈاکیمینٹ ڈاٹ رایِٹ() کُن اکِہ ایسینکرونسلی۔لوڈیڈ ایکْسٹرنل سیکریپٹْہ پیٹھ۔
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = غئر موتوقع قٲمتھ { $value } پارسینگ { $attribute }  خصوصیت
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
