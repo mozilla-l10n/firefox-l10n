@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = Enporzhiañ eus ur me
 contextual-manager-passwords-command-import = Enporzhiañ adalek ur restr…
 contextual-manager-passwords-command-export = Ezporzhiañ ar gerioù-tremen
 contextual-manager-passwords-command-remove-all = Dilemel an holl c’herioù-tremen
+contextual-manager-passwords-command-delete-all = Dilemel an holl c’herioù-tremen
 contextual-manager-passwords-command-help = Skoazell
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
 # This message can be seen when attempting to export a password in about:logins on Windows.
@@ -93,6 +94,16 @@ contextual-manager-passwords-remove-all-title =
         [many] Dilemel { $total } ger-tremen?
        *[other] Dilemel { $total } ger-tremen?
     }
+# Confirm the deletion of all saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-title =
+    { $total ->
+        [one] Dilemel { $total } ger-tremen?
+        [two] Dilemel { $total } c’her-tremen?
+        [few] Dilemel { $total } ger-tremen?
+        [many] Dilemel { $total } ger-tremen?
+       *[other] Dilemel { $total } ger-tremen?
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
@@ -110,6 +121,17 @@ contextual-manager-passwords-remove-all-confirm-button =
     { $total ->
         [1] Dilemel
         [one] Dilemel
+        [two] Dilemel pep tra
+        [few] Dilemel pep tra
+        [many] Dilemel pep tra
+       *[other] Dilemel pep tra
+    }
+# Button label to confirm deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-confirm-button =
+    { $total ->
+        [1] Dilemel
+        [one] Dilemel pep tra
         [two] Dilemel pep tra
         [few] Dilemel pep tra
         [many] Dilemel pep tra
@@ -154,6 +176,8 @@ contextual-manager-passwords-delete-password-success-button = Graet
 contextual-manager-passwords-radiobutton-all = An holl ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Dilemel ar ger-tremen?
+# This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-title = Dilemel ar ger-tremen?
 # This message gives the user an option to go back to the edit login form.
 contextual-manager-passwords-remove-login-card-back-message = Distreiñ
 # This message confirms that the user wants to remove an existing login.

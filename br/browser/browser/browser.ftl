@@ -1460,6 +1460,10 @@ trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
 trustpanel-delete-site-data-button = Dilemel roadennoù al lec’hiennoù
 trustpanel-clear-cookies-subview-button-clear = Skarzhañ
 trustpanel-clear-cookies-subview-button-cancel = Nullañ
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = Dilemel roadennoù al lec’hienn evit { $host }
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
 trustpanel-blocker-see-all = Gwelet pep tra
 
