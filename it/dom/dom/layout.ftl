@@ -125,3 +125,19 @@ css-media-query-invalid-feature-value = Rilevato valore non valido per media fea
 
 css-border-radius-too-large-dashed = Il raggio del bordo supera la dimensione massima consentita (100000px) per lo stile “dashed”. Il bordo verrà visualizzato come una linea continua.
 css-border-radius-too-large-dotted = Il raggio del bordo supera la dimensione massima consentita (100000px) per lo stile “dotted”. Il bordo verrà visualizzato come una linea continua.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Codice non valido: <{ $childTag }> non è consentito come figlio di <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Codice non valido: numero di elementi figlio non corretto per il tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Codice non valido: rilevato più di un <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Codice non valido: previsto esattamente un elemento Base in <mmultiscripts/>, non è stato rilevato alcun elemento.
+mathml-sub-sup-mismatch = Codice non valido: coppia incompleta subscript/superscript in <mmultiscripts/>.
