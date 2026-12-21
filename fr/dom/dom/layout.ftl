@@ -125,3 +125,23 @@ css-media-query-invalid-feature-value = Valeur non valide trouvée pour la fonct
 
 css-border-radius-too-large-dashed = La valeur de border radius est trop importante pour le style « dashed » (la limite est 100000 px). Le rendu sera effectué avec le style « solid ».
 css-border-radius-too-large-dotted = La valeur de border radius est trop importante pour le style « dotted » (la limite est 100000 px). Le rendu sera effectué avec le style « solid ».
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Balisage non valide : un seul élément utilisé comme base attendu dans <mmultiscripts/>. Aucun trouvé.
+mathml-sub-sup-mismatch = Balisage non valide : la paire subscript/superscript est incomplète dans <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Erreur dans l’analyse de la valeur « { $value } » pour l’attribut « { $attribute } » de <{ $tagName }/>. Attribut ignoré.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Erreur dans l’analyse de la valeur « { $value } » pour l’attribut « { $attribute } ». Attribut ignoré.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Erreur dans l’analyse de la valeur de l’attribut MathML « { $value } » en tant que longueur. Attribut ignoré.
