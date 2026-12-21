@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = 설정에 추가
 toolbox-local-mode-notice-try-it-button = 사용해 보기
 toolbox-local-mode-notice-navigate-to-existing-mapping = 기존 매핑으로 이동
 toolbox-local-mode-notice-always-hide = 다시 표시 안 함
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = 주의해서 사용하세요
+toolbox-onboarding-page-message = 개발자 도구는 보안에 영향을 미칠 수 있으므로 주의해서 사용해야 합니다.
+toolbox-onboarding-page-checkbox-label = 개발자 도구를 열려고 할 때 경고
+toolbox-onboarding-page-accept-button = 위험을 감수하고 개발자 도구 열기

@@ -3,6 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 profile-window-create-profile = Krouiñ ur profil
+profile-card-edit-button =
+    .aria-label = Kemmañ ar profil
+    .title = Kemmañ ar profil
 profile-card-delete-button =
     .aria-label = Dilemel ar profil
     .title = Dilemel ar profil
@@ -12,9 +15,12 @@ profile-card =
     .aria-label = Digeriñ { $profileName }
     .title = Digeriñ { $profileName }
 default-desktop-shortcut-name = { -brand-short-name }
+edit-profile-page-title = Kemmañ ar profil
+edit-profile-page-header = Kemmañ ho profil
 edit-profile-page-profile-name-label = Anv ar profil
 edit-profile-page-delete-button =
     .label = Dilemel
+edit-profile-page-avatar-selector-opener-link = Kemmañ
 avatar-selector-cancel-button =
     .label = Nullañ
 avatar-selector-save-button =

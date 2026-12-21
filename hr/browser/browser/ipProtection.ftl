@@ -144,6 +144,13 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Postavke
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Automatski uključiti VPN?
+    .message = VPN će se uključiti svaki put kada pokreneš { -brand-short-name }
+ip-protection-auto-on-promo-button = Koristi ovu postavku
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN je uključen

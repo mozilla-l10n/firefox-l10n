@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = 사이드바에서 바로 �
 experimental-features-copy-clean-link =
     .label = ‘링크 정리 복사’를 기본 복사 옵션으로 설정
 experimental-features-copy-clean-link-description = 링크를 복사할 때 불필요한 요소와 추적기를 자동으로 제거하는 ‘링크 정리 복사’ 기능을 기본 복사 방식으로 사용합니다.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = 사용자 지정 위젯
+experimental-features-custom-widgets-description = 습관 추적기나 단어 카운터처럼 원하는 내용을 간단히 설명하기만 하면 홈페이지나 사이드바용 위젯을 만들 수 있습니다. 개인 정보 보호를 위해 Mozilla는 사용자의 위젯에 접근할 수 없습니다. <br/><a data-l10n-name="learn-more">더 알아보기</a><br/><a data-l10n-name="connect ">의견 공유</a>

@@ -12,6 +12,7 @@ confirmation-hint-password-updated = Ger-tremen hizivaet
 confirmation-hint-address-created = Chomlec'h enrollet
 confirmation-hint-address-updated = Chomlec'h hizivaet
 confirmation-hint-payment-method-saved = Doare paeañ enrollet
+confirmation-hint-payment-method-updated = Doare paeañ hizivaet
 confirmation-hint-credit-card-created = Kartenn enrollet
 confirmation-hint-credit-card-updated = Kartenn hizivaet
 confirmation-hint-passport-created = Paseporzh enrollet

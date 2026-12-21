@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = 이 디렉터리 외부의 파일 무시 해제
     .accesskey = o
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = 이 스타일 시트는 읽기 전용이어서 보기에 토글할 수 없습니다.

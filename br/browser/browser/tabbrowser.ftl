@@ -435,6 +435,9 @@ tab-group-context-open-saved-group-in-new-window =
 
 ## Tab Notes
 
+tab-context-edit-note =
+    .label = Kemmañ an notenn
+    .accesskey = K
 tab-context-delete-note =
     .label = Dilemel an notenn
     .accesskey = D

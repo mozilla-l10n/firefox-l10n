@@ -368,8 +368,16 @@ pdfjs-editor-add-signature-error-close-button = Serriñ
 pdfjs-editor-add-signature-cancel-button = Nullañ
 pdfjs-editor-add-signature-add-button = Ouzhpennañ
 
+## Comment popup
+
+pdfjs-editor-edit-comment-popup-button-label = Kemmañ an evezhiadenn
+pdfjs-editor-edit-comment-popup-button =
+    .title = Kemmañ an evezhiadenn
+
 ##  Edit a comment dialog
 
+# An existing comment is edited
+pdfjs-editor-edit-comment-dialog-title-when-editing = Kemmañ an evezhiadenn
 # No existing comment
 pdfjs-editor-edit-comment-dialog-title-when-adding = Ouzhpennañ un evezhiadenn
 pdfjs-editor-edit-comment-dialog-save-button-when-adding = Ouzhpennañ
@@ -468,3 +476,11 @@ pdfjs-toggle-views-manager-button1 =
 pdfjs-editor-delete-signature-button1 =
     .title = Dilemel ar sinadur enrollet
 pdfjs-editor-delete-signature-button-label1 = Dilemel ar sinadur enrollet
+
+## Editor toolbar
+
+pdfjs-editor-add-signature-edit-button-label = Kemmañ an deskrivadur
+
+## Edit signature description dialog
+
+pdfjs-editor-edit-signature-dialog-title = Kemmañ an deskrivadur

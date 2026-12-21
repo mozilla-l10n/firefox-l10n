@@ -83,3 +83,6 @@ text-action-copy-link-to-highlight =
 # and it strips trackers etc.
 text-action-copy-clean-link-to-highlight =
     .label = Eilañ an ere naet da sklêrijennañ
+profile-window-menu-edit =
+    .label = Kemmañ
+    .accesskey = K

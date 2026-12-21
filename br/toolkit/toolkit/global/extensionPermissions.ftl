@@ -37,3 +37,4 @@ webext-perms-description-webNavigation = Haeziñ oberiantiz ar merdeer e-pad ar 
 ## This is used when the data collection permissions are required.
 
 webext-perms-description-data-short-bookmarksInfo = sinedoù
+webext-perms-description-data-short-financialAndPaymentInfo = titouroù arc’hant ha paeañ

@@ -898,6 +898,11 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
+autofill-payment-methods-header =
+    .aria-label = Doareoù paeañ
+autofill-payment-methods-checkbox-message-2 =
+    .label = Enrollañ ha leuniañ an doareoù paeañ ent-emgefreek
+    .accesskey = p
 autofill-payment-methods-manage-payments-title =
     .heading = Merañ an doareoù paeañ
 autofill-payment-methods-manage-payments-button =
@@ -908,6 +913,9 @@ autofill-payment-methods-save-security-codes-checkbox =
     .label = Enrollañ ar c’hodoù surentez
     .accesskey = c
 autofill-payment-methods-add-button = Ouzhpennañ un doare paeañ nevez
+payments-list-header =
+    .label = Doareoù paeañ
+payments-delete-payment-prompt-title = Dilemel an doare paeañ-mañ?
 payments-delete-payment-prompt-cancel-button = Nullañ
 payments-edit-payment-button-label =
     .aria-label = Kemmañ
@@ -919,6 +927,8 @@ autofill-addresses-manage-addresses-button =
     .accesskey = M
 addresses-list-header =
     .label = Chomlec’hioù
+addreses-edit-address-button-label =
+    .aria-label = Kemmañ
 addresses-delete-address-prompt-title = Dilemel ar chomlec’h-mañ?
 addresses-delete-address-prompt-cancel-button = Nullañ
 autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
@@ -930,6 +940,8 @@ autofill-personal-info-manage-button =
     .label = Merañ an titouroù personel
 passports-list-header =
     .label = Paseporzhioù
+passports-edit-passport-button-label =
+    .aria-label = Kemmañ
 passports-delete-passport-prompt-title = Dilemel ar paseporzh-mañ?
 passports-delete-passport-prompt-cancel-button = Nullañ
 autofill-passports-add-button = Ouzhpennañ ur paseporzh nevez
@@ -960,6 +972,8 @@ payment-moz-box-item-security-code-only-3 =
     .label = { $cardNumber }
 addresses-group =
     .label = Chomlec’hioù hag all
+payments-group =
+    .label = Doareoù paeañ
 
 ## Privacy Section - History
 

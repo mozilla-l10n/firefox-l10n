@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI 챗봇
+menu-view-custom-widgets =
+    .label = 사용자 지정 위젯
 menu-view-contextual-password-manager =
     .label = 비밀번호
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI 챗봇
+sidebar-menu-custom-widgets-label =
+    .label = 사용자 지정 위젯
 sidebar-menu-history-label =
     .label = 기록
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = 다른 기기의 탭
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = 열린 탭
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = 사용자 지정 위젯
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = 창 { $winID }
 sidebar-bookmarks-title = 북마크
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = 의견 공유
+# Opens the support page about custom widgets.
+widget-studio-menu-about = 사용자 정의 위젯 정보
 
 ## Labels for the synced tabs panel
 

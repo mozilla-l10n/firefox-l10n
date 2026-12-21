@@ -33,12 +33,15 @@ autocomplete-use-generated-password = Implijout ur ger-tremen savet en un doare 
 autocomplete-generated-password-will-be-saved = { -brand-shorter-name } a enrollo ger-tremen al lec'hienn-mañ.
 # Shown below a saved login that belongs to the current website.
 autocomplete-login-from-this-website = Eus al lec'hienn-mañ
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = Kemmañ an titouroù kennaskañ
 # Footer of the popup, opens the saved passwords.
 autocomplete-manage-passwords = Merañ ar gerioù-tremen
 
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-edit-password = Kemmañ ar ger-tremen-mañ
 autocomplete-delete-password = Dilemel ar ger-tremen-mañ
 autocomplete-edit-address = Kemmañ ar chomlec’h-mañ
 # Tooltip for the trash button on an address row.
@@ -48,8 +51,9 @@ autocomplete-delete-address = Dilemel ar chomlec’h-mañ?
 # Variables:
 #   $entry (String) - The saved address the button would delete.
 autocomplete-delete-address-entry = Dilemel ar chomlec’h { $entry }
+autocomplete-edit-payment-method = Kemmañ an doare paeañ-mañ
 # Tooltip for the trash button on a payment method row.
-autocomplete-delete-payment-method = Enrollañ an doare paeañ-mañ
+autocomplete-delete-payment-method = Dilemel an doare paeañ-mañ
 # Accessible name for the button. Names the payment method so screen reader
 # users know which entry the button deletes.
 # Variables:

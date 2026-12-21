@@ -52,6 +52,7 @@ autofill-manage-payment-methods-label = Merañ an doareoù paeañ
 ## Used on the doorhanger when a saved card is submitted with changed details
 ## and security codes can be saved.
 
+credit-card-update-saved-payment-method-doorhanger-header = Hizivaat an doare paeañ-mañ enrollet?
 # Saves the submitted details as a new payment method instead of updating
 # the saved one.
 credit-card-capture-save-as-new-payment-method-button =

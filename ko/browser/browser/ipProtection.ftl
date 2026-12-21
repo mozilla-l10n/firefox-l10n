@@ -174,6 +174,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = 설정
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = VPN을 자동으로 켜시겠습니까?
+    .message = { -brand-short-name }를 시작할 때마다 VPN이 켜집니다.
+ip-protection-auto-on-promo-button = 이 설정 사용
+ip-protection-auto-on-promo-success =
+    .heading = 저장되었습니다. { -brand-short-name }를 시작할 때마다 VPN이 켜집니다
+    .message = 설정에서 언제든지 변경할 수 있습니다.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = 규칙을 설정하여 VPN을 자동으로 켜거나 끕니다.
+    .label = VPN 규칙 관리
+ip-protection-browser-rules-section =
+    .description = { -brand-short-name }에서 VPN이 작동하는 방식에 대한 규칙을 설정합니다. 웹 사이트 규칙이 항상 먼저 적용됩니다.
+    .label = 브라우저 규칙
+ip-protection-auto-on-toggle =
+    .label = { -brand-short-name }를 시작할 때 항상 VPN 켜기
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN 켜짐
