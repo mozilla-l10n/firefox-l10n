@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ట్యాగ�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ "x1,y1,x2,y2 ..." రూపీకరణలో లేదు.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ట్యాగు యొక్క "coords" యాట్రిబ్యూట్ చివరి "y" కోఆర్డినేట్ ను తప్పిపోతోంది (ఖచ్చితమైన రూపీకరణ "x1,y1,x2,y2 ...").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = @namespace: '{ $snippet }' లో ఊహిం�
 css-keyframes-bad-name = @keyframes నియమపు పేరు కొరకు ఊహించిన ఐడెంటిఫైర్‌.
 css-unknown-font-face-descriptor = @font-face నియమములో తెలియని వివరము '{ $snippet }'.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -79,3 +86,23 @@ css-media-query-invalid-feature-value = మాధ్యమపు లక్షణ
 
 css-border-radius-too-large-dashed = బోర్డర్ వ్యాసార్థం 'గీతల' శైలి కోసం చాలా పెద్దది (పరిమితి 100000px ఉంది). ఘన రెండరింగ్.
 css-border-radius-too-large-dotted = బోర్డర్ వ్యాసార్థం 'డాటెడ్' శైలి కోసం చాలా పెద్దది (పరిమితి 100000px ఉంది). ఘన రెండరింగ్.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = చెల్లని మార్కప్: <mmultiscripts/> నందు ఒక బేస్ యెలిమెంట్ కావాలి. ఏమీ లేదు.
+mathml-sub-sup-mismatch = చెల్లని మార్కప్: అసంపూర్ణ సబ్‌స్క్రిప్ట్/సూపర్‌స్క్రిప్ట్ జోడీ <mmultiscripts/> నందు.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> ఏట్రిబ్యూట్ యొక్క  '{ $attribute }' కొరకు '{ $value }' విలువను పార్స్ చేయుటలో దోషం.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' ఏట్రిబ్యూట్ కొరకు '{ $value }' విలువను పార్స్ చేయుటలో దోషం. ఏట్రిబ్యూట్ విస్మరించబడెను.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML ఏట్రిబ్యూట్ విలువ '{ $value }' ను పొడవు వలె పార్స్ చేయుటలో దోషం. ఏట్రిబ్యూట్ విస్మరించబడెను.
