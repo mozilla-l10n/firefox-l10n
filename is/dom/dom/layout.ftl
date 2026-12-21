@@ -92,6 +92,14 @@ css-border-radius-too-large-dotted = Radíus jaðars er of stór fyrir ‘dotted
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Ógildur kóði: <{ $childTag }> er ekki leyft undir <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ógildur kóði: Rangur fjöldi af afleiðum fyrir <{ $tagName }/> merki.
+mathml-duplicate-mprescripts = Ógildur kóði: Fleiri en eitt <mprescripts/> í <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Ógildur kóði: Bjóst við nákvæmlega einu Base einindi í <mmultiscripts/>.  Fann ekkert.
