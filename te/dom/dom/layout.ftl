@@ -90,6 +90,14 @@ css-border-radius-too-large-dotted = బోర్డర్ వ్యాసార
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = చెల్లని మార్కప్: <{ $childTag }> అనునది <{ $parentTag }> యొక్క చైల్డ్‌గా అనుమతించబడదు.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = చెల్లని మార్కప్: <{ $tagName }/> ట్యాగు కొరకు చెల్లని చిల్డ్రన్ సంఖ్య.
+mathml-duplicate-mprescripts = చెల్లని మార్కప్: ఒకటి కన్నా ఎక్కువ <mprescripts/> లో <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = చెల్లని మార్కప్: <mmultiscripts/> నందు ఒక బేస్ యెలిమెంట్ కావాలి. ఏమీ లేదు.
