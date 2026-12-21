@@ -57,6 +57,15 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = { $method } verilerini kopyala
     .accesskey = e
+network-request-list-copy-data-as-text =
+    .label = Metin olarak kopyala
+    .accesskey = M
+network-request-list-copy-data-as-b64 =
+    .label = Base64 olarak kopyala
+    .accesskey = B
+network-request-list-copy-data-as-hex =
+    .label = HEX olarak kopyala
+    .accesskey = H
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
