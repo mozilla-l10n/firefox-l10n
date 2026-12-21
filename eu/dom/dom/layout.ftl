@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = Ertzaren erradioa handiegia da 'dotted' est
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Markaketa baliogabea: <{ $childTag }> ez dago baimenduta <{ $parentTag }> etiketaren ume gisa.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Markaketa baliogabea: ume kopuru okerra <{ $tagName }/> etiketarentzat.
+mathml-duplicate-mprescripts = Markaketa baliogabea: <mprescripts/> bat baino gehiago <mmultiscripts/> barruan.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Markaketa baliogabea: zehazki Base elementu bakarra espero zen <mmultiscripts/> barruan. Ez da bat ere aurkitu.
