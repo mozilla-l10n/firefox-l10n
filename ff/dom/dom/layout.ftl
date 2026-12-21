@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = Joopannde “coords” maantorde <area
 layout-image-map-poly-wrong-number-of-coords = Joopannde “coords” maantorde <area shape="poly"> wonaa mbayka “x1,y1,x2,y2 …” kaa.
 layout-image-map-poly-odd-number-of-coords = Joopannde “coords” maantorde <area shape="poly"> ina ŋakki kumi “y” cakkitiiɗi ɗii (mbayka feewka kaa ko “x1,y1,x2,y2 …”).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = Seede nde ɗaminaaka e ndeer @namespace: '{ $sn
 css-keyframes-bad-name = Ɗamuya annditorde innde doosgal @keyframes.
 css-unknown-font-face-descriptor = Ciforgal ngal anndaaka ‘{ $snippet }’ nder doosgal @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,23 @@ css-media-query-invalid-feature-value = Njaru ngu moƴƴaani tawaama e fannu mej
 
 css-border-radius-too-large-dashed = Hakkungol ŋorol ina mawniri kettol ‘dashed’ (kaaɗtudi ndii ko 100000 px). Njaltudi ko tiiɗndi.
 css-border-radius-too-large-dotted = Hakkungol ŋorol ina mawniri kettol ‘dotted’ (kaaɗtudi ndii ko 100000 px). Njaltudi ko tiiɗndi.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Maantagol moƴƴaani: Fad-noo tan ko geɗel Diiñorde gootel nder <mmultiscripts/>.  Yiytaanii hay batte.
+mathml-sub-sup-mismatch = Maantol ñawngol: ɗiɗiwol finnde/superscript ŋakkungol nder <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Juumre kewii e ƴeewtagol njaru ‘{ $value }’ wonande ‘{ $attribute }’ joopol <{ $tagName }/>.  Joopol ngol teskaaka.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Juumre kewii e njaru ‘{ $value }’ wonande joopol ‘{ $attribute }’.  Joopol ngol teskaaka.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Juumre kewii e MathML njaru joopol ‘{ $value }’ no njuuteendi. Joopol teskaaka.
