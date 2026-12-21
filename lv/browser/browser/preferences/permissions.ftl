@@ -139,14 +139,14 @@ permissions-exceptions-addons-desc = Var norādīt, kurām tīmekļvietnēm ir �
 
 permissions-site-autoplay-window2 =
     .style = { permissions-window2.style }
-    .title = Iestatījumi — automātiskā atskaņošana
+    .title = Iestatījumi — automātiska atskaņošana
 permissions-site-autoplay-desc = Šeit varat pārvaldīt vietnes, kas neievēro jūsu noklusējuma automātiskās atskaņošanas iestatījumus.
 
 ## Site Permissions - Notifications
 
 permissions-site-notification-window2 =
     .style = { permissions-window2.style }
-    .title = Iestatījumi - paziņojumu atļaujas
+    .title = Iestatījumi — paziņojumu atļaujas
 permissions-site-notification-desc = Šīs tīmekļvietnes ir pieprasījušas sūtīt paziņojumus. Var norādīt, kurām tīmekļvietnēm ir atļauts sūtīt paziņojumus. Tāpat var liegt jaunus pieprasījumus, kuros tiek lūgts atļaut paziņojumu sūtīšanu.
 permissions-site-notification-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts atļaut paziņojumu sūtīšanu
@@ -162,7 +162,7 @@ permissions-site-notification-closed-delivery-desc = Uz šo attiecas arī sistē
 
 permissions-site-location-window2 =
     .style = { permissions-window2.style }
-    .title = Iestatījumi - atrašanās vietas atļaujas
+    .title = Iestatījumi — atrašanās vietas atļaujas
 permissions-site-location-desc = Zemāk esošās tīmekļvietnes ir pieprasījušas piekļuvi atrašanās vietai. Var norādīt, kurām lapām ir atļauts piekļūt atrašanās vietai. Var arī liegt jaunus pieprasījumus, kuros vaicā piekļūt atrašanās vietai.
 permissions-site-location-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt atrašanās vietai
@@ -184,14 +184,14 @@ permissions-site-xr-disable-desc = Tas liegs jebkādām timekļvietnēm, kas nav
 
 permissions-site-app-links-window =
     .style = { permissions-window2.style }
-    .title = Iestatījumi — Lietotņu saitēm liegtās vietnes
+    .title = Iestatījumi — lietotņu saitēm liegtās vietnes
 permissions-site-app-links-desc = Šīm vietnēm ir liegts vaicāt atvērt lietotņu saites, piemēram, e-pasta (mailto:). Vietne ir jānoņem, lai atļautu tai atkal vaicāt.
 
 ## Site Permissions - Camera
 
 permissions-site-camera-window2 =
     .style = { permissions-window2.style }
-    .title = Iestatījumi - kameras atļaujas
+    .title = Iestatījumi — kameras atļaujas
 permissions-site-camera-desc = Šīs tīmekļvietnes ir pieprasījušas piekļuvi kamerai. Var norādīt, kurām vietnēm ir atļauts tai piekļūt. Var arī liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt kamerai.
 permissions-site-camera-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt kamerai
@@ -221,7 +221,7 @@ permissions-site-local-network-disable-desc = Tas neļaus nevienai tīmekļvietn
 
 permissions-site-microphone-window2 =
     .style = { permissions-window2.style }
-    .title = Iestatījumi - mikrofona atļaujas
+    .title = Iestatījumi — mikrofona atļaujas
 permissions-site-microphone-desc = Šīs tīmekļvietnes ir pieprasījušas piekļuvi mikrofonam. Var norādīt, kurām vietnēm ir atļauts tam piekļūt. Var arī liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt mikrofonam.
 permissions-site-microphone-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt mikrofonam

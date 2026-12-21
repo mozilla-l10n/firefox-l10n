@@ -30,7 +30,7 @@ layout-principal-writing-mode-propagation-warning = Kad tiek atveidots <html> el
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
 #   $total (Number) - Total distance adjusted, in CSS pixels.
-layout-scroll-anchoring-disabled-in-container = Ritināšanas konteinerā tika atspējota ritināšanas piesaiste pārāk daudzu secīgu korekciju ({ $adjustments }) dēļ ar pārāk mazu kopējo attālumu (vidēji { $average } pikseļi, kopā { $total } pikseļi).
+layout-scroll-anchoring-disabled-in-container = Ritināšanas konteinerā tika atspējota ritināšanas piesaiste pārāk daudzu secīgu pielāgojumu ({ $adjustments }) dēļ ar pārāk mazu kopējo attālumu (vidēji { $average } pikseļi, pavisam { $total } pikseļi).
 layout-forced-layout-start = Izkārtojums tika piespiedu kārtā ielādēts pirms lapas pilnīgas ielādes. Ja stila lapas vēl nav ielādētas, tas var izraisīt nestilizēta satura uzplaiksnījumu.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
