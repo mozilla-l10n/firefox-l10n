@@ -111,6 +111,14 @@ css-border-radius-too-large-dotted = La valor del contorn es tròp importanta pe
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Balisatge invalid : <{ $childTag }> pòt pas èsser un enfant de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Balisatge invalid : lo nombre d'enfants de la balisa <{ $tagName }/> es incorrècte.
+mathml-duplicate-mprescripts = Balisatge invalid : mai d'una balisa <mprescripts/> dins <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Balisatge invalid : un sol element utilizat coma basa esperat dins <mmultiscripts/>.  Pas cap de trobat.
