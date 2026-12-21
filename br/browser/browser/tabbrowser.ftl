@@ -145,6 +145,7 @@ tabbrowser-confirm-close-windows-warn-shortcut-button =
         [windows] Kuitaat { -brand-short-name }
        *[other] Kuitaat { -brand-short-name }
     }
+tabbrowser-confirm-close-tab-only-button = Serriñ an ivinell a-vremañ
 
 ## Confirmation dialog when opening multiple tabs simultaneously
 

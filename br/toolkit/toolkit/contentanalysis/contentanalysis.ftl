@@ -6,5 +6,6 @@ contentanalysis-operationtype-clipboard = golver
 contentanalysis-operationtype-print = moullañ
 contentanalysis-warndialog-response-deny = Nullañ
 contentanalysis-error-message-print = Moulladur nac’het.
+contentanalysis-block-dialog-title-print = N’oc’h ket aotreet da voullañ an teul-mañ
 contentanalysis-inprogress-quit-title = Kuitaat { -brand-shorter-name }?
 contentanalysis-inprogress-quit-yesbutton = Ya, kuitaat
