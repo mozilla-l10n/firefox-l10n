@@ -120,3 +120,23 @@ css-media-query-invalid-feature-value = 发现无效的媒体特性值。
 
 css-border-radius-too-large-dashed = ‘dashed’ 样式的边框半径太大（限制为 100000px）。渲染为 solid。
 css-border-radius-too-large-dotted = ‘dotted’ 样式的边框半径太大（限制为 100000px）。渲染为 solid。
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = 无效的标记：预期恰好有一个基本元素在 <mmultiscripts/>。未发现。
+mathml-sub-sup-mismatch = 无效标签：<mmultiscripts/> 中的 subscript/superscript 不配对。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = 解析 <{ $tagName }/> 的 '{ $attribute }' 属性的值 '{ $value }' 时发生错误，属性被忽略。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = 解析 '{ $attribute }' 属性的值 '{ $value }' 时发生错误，属性被忽略。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = 将 MathML 属性值 '{ $value }' 解析为长度时发生错误。属性被忽略。
