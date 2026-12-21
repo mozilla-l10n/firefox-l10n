@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = Атрибутот "coords" на та�
 layout-image-map-poly-wrong-number-of-coords = Атрибутот "coords" на тагот <area shape="poly">не е во формат "x1,y1,x2,y2 …" .
 layout-image-map-poly-odd-number-of-coords = На атрибутот "coords" на тагот <area shape="poly"> му недостасува последниот "y" координат (точниот формат е "x1,y1,x2,y2 …").
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = Непознато at-rule или грешка при не
 css-namespace-unexpected-token = Неочекуван токен во @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-unknown-font-face-descriptor = Непознат опишувач '{ $snippet }' во @font-face правилото.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -55,3 +67,34 @@ css-pseudo-class-argument-not-identifier = Се очекува идентифи�
 css-media-query-expected-feature-name = Се очекува име на media својство, но најдено е '{ $snippet }'.
 css-media-query-min-max-without-value = Media својства со min- или max- мора да имаат вредност.
 css-media-query-invalid-feature-value = Најдена невалидна вредност за media својство.
+
+## CSS rendering warnings, reported in the web console.
+
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Неважечка ознака: <{ $childTag }> не е дозволена како под-ознака на <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Invalid markup: Incorrect number of children for <{ $tagName }/> tag.
+mathml-duplicate-mprescripts = Invalid markup: More than one <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.
+mathml-sub-sup-mismatch = Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error in parsing the value '{ $value }' for '{ $attribute }' attribute of <{ $tagName }/>.  Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error in parsing the value '{ $value }' for '{ $attribute }' attribute.  Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error in parsing MathML attribute value '{ $value }' as length.  Attribute ignored.
