@@ -38,11 +38,20 @@ ipprotection-feature-introduction-button-secondary-no-thanks-menuitem =
     .label = Na, grazia
 ipprotection-feature-introduction-button-get-started = Cumenzar
 
+## Callout shown when the user opens a private browsing window
+
+
+## Summer promo offramp callout buttons
+
+
 ## Site settings callout
 
 ipprotection-site-settings-callout-title = Tscherna nua utilisar il VPN
 ipprotection-site-settings-callout-subtitle = Deactivescha il VPN per ina website specifica e nus tegnain endament quai per la proxima visita.
 ipprotection-site-settings-callout-button = Chapì
+
+## Location selection callout
+
 
 ## VPN for Android promo callout
 
@@ -51,6 +60,12 @@ ipprotection-android-promo-callout-primary-button = Chapì
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Betg ussa
+
+## Holiday Promotion Callout
+
+
+## Holiday Promotion Offramp Callout
+
 
 ## Panel
 
@@ -66,6 +81,16 @@ site-exclusion-toggle-disabled-1 =
     .label = Utilisar il VPN per questa website
 ipprotection-settings-link =
     .label = Parameters
+
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = Il VPN è activà
 
 ## Status card
 
@@ -86,6 +111,12 @@ ipprotection-connection-status-excluded-1 = Il VPN è deactivà per questa websi
     .aria-label = Il VPN è deactivà per questa website
 ipprotection-connection-status-connecting-1 = Il VPN connectescha…
     .aria-label = Il VPN connectescha…
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+
+## Location controls
+
 
 ## VPN paused state
 
@@ -161,3 +192,18 @@ ip-protection-autostart-checkbox =
     .label = Cura che jau avr { -brand-short-name }
 ip-protection-autostart-private-checkbox =
     .label = En fanestras privatas
+
+## IP Protection dialogs
+
+
+## IP Protection Bandwidth
+
+
+## IP Protection bandwidth reset callout
+
+
+## IP Protection add-on breakage warnings
+
+
+## IP Protection alerts
+
