@@ -122,3 +122,23 @@ css-media-query-invalid-feature-value = Found invalid value for media feature.
 
 css-border-radius-too-large-dashed = مرز شعاع برای سبک‘dashed’ بسیار بزرگ است ( محدودیت 100000پیکسل است). رندر کردن به صورت ثابت.
 css-border-radius-too-large-dotted = مرز شعاع برای سبک‘dotted’ بسیار بزرگ است ( محدودیت 100000پیکسل است). رندر کردن به صورت ثابت.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = نشانه گذاری نادرست: انتظار می رود دقیقا یک عنصر پایه درهیچ کدام از  <mmultiscripts/> یافت نشود.
+mathml-sub-sup-mismatch = نشانه‌گذاری نامعتبر: زوج زیرنویس/بالانویس ناقص در <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = خطا در تجزیه مقدار "{ $value }" برای ویژگی "{ $attribute }" از <{ $tagName }/>.  ویژگی نادیده‌ گرفته شد.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = خطا در تجزیه ارزش '{ $value }' برای صفت '{ $attribute }'.  صفت نادیده گرفته شد.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = خطا در تجزیه صفت MathML با مقدار ‘{ $value }’ به عنوان طول.  صفت نادیده گرفته شد.
