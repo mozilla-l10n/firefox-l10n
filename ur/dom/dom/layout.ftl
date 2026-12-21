@@ -86,6 +86,14 @@ css-border-radius-too-large-dotted = سرحد رداس 'بندیدار' سٹائ
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = غلط مارکاپ:<{ $childTag }> کے ایک بچے کے طور پر <{ $parentTag }>کی اجازت نہیں ہے.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = ناجائز مارک اپ کے لئے تابع کی غلط نمبر <{ $tagName }/> ٹیگ.
+mathml-duplicate-mprescripts = ناجائز مارک اپ: ایک سے زیادہ <mprescripts/> میں <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = ناجائز مارکاپ: <mmultiscripts /> میں بالکل ایک بیس عنصر متوقع. ملا کوئی نہیں.
