@@ -171,7 +171,7 @@ newtab-topsites-add-button = Ouzhpennañ
 
 newtab-confirm-delete-history-p1 = Sur oc'h e fell deoc'h dilemel kement eriol eus ar bajenn-mañ diouzh ho roll istor?
 # "This action" refers to deleting a page from history.
-newtab-confirm-delete-history-p2 = Ne c'haller ket dizober ar gwezh-mañ.
+newtab-confirm-delete-history-p2 = Ne c’haller ket dizober kement-mañ.
 
 ## Top Sites - Sponsored label
 
@@ -367,6 +367,8 @@ newtab-wallpaper-remove-image-numbered =
     .aria-label = Dilemel ar skeudenn { $number }
     .title = Dilemel ar skeudenn { $number }
 newtab-wallpaper-remove-image-title = Dilemel ar skeudenn?
+# "This action" refers to removing a saved wallpaper image.
+newtab-wallpaper-remove-image-body = Ne c’haller ket dizober kement-mañ.
 newtab-wallpaper-remove-image-cancel = Nullañ
 
 ## Solid Colors

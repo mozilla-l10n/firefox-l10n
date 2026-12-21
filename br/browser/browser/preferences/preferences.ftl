@@ -347,6 +347,9 @@ applications-use-os-default-label =
 applications-save-for-new-types =
     .label = Enrollañ ar restroù
     .accesskey = S
+applications-save-for-new-types2 =
+    .label = Enrollañ ar restroù ent-emgefreek
+    .accesskey = E
 applications-ask-before-handling =
     .label = Goulenn ma tleer digeriñ pe enrollañ ar restroù
     .accesskey = G
@@ -848,6 +851,10 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
+# Security codes are the CVV/CVC card codes
+autofill-payment-methods-save-security-codes-checkbox =
+    .label = Enrollañ ar c’hodoù surentez
+    .accesskey = c
 autofill-payment-methods-add-button = Ouzhpennañ un doare paeañ nevez
 payments-delete-payment-prompt-cancel-button = Nullañ
 autofill-addresses-checkbox-message =

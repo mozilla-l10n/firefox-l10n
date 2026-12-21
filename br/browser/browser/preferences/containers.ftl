@@ -25,5 +25,7 @@ containers-site-dialog =
 ## Container creation panel, anchored to the URL bar.
 
 containers-panel-title = Ouzhpennañ un endalc’her nevez
+containers-panel-create-button =
+    .label = Graet
 containers-panel-cancel-button =
     .label = Nullañ

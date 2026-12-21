@@ -395,6 +395,7 @@ pdfjs-views-manager-pages-status-undo-delete-label =
         [many] { $count } fajenn dilamet
        *[other] { $count } a bajennoù dilamet
     }
+pdfjs-views-manager-status-done-button-label = Graet
 pdfjs-views-manager-status-close-button =
     .title = Serriñ
 pdfjs-views-manager-status-close-button-label = Serriñ

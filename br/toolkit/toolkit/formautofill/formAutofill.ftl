@@ -47,9 +47,29 @@ autofill-clear-form-label = Skarzhañ ar furmskrid emleunius
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-addresses-label = Merañ ar chomlec’hioù
 
+## Used on the doorhanger when a saved card is submitted with changed details
+## and security codes can be saved.
+
+# Saves the submitted details as a new payment method instead of updating
+# the saved one.
+credit-card-capture-save-as-new-payment-method-button =
+    .label = Enrollañ evel ur gartenn nevez
+    .accessKey = E
+
+## Used on the doorhanger when a saved card is submitted with a new or changed
+## security code.
+
+credit-card-save-security-code-doorhanger-header = Enrollañ ar c’hod surentez?
+
 ## Used on the doorhanger when users submit a new card and security codes can be saved.
 
 credit-card-save-payment-method-doorhanger-header = Enrollañ an doare paeañ-mañ?
+# The toggle turns saving security codes on and off. The label stays the same
+# in both states.
+credit-card-doorhanger-always-save-security-codes-toggle =
+    .label = Enrollañ ar c’hodoù surentez atav
+credit-card-doorhanger-dont-save-security-codes-toggle =
+    .label = Na enrollañ ar c’hodoù surentez
 
 ## These are brand names and should only be translated when a locale-specific name for that brand is in common use
 

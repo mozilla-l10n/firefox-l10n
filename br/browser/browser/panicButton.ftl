@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 panic-button-open-new-window = Digeriñ ur prenestr nevez
-panic-button-undo-warning = Ne c'haller ket dizober ar gwezh-mañ..
+panic-button-undo-warning = Ne c’haller ket dizober kement-mañ.
 panic-button-forget-button =
     .label = Ankouaat!
 
