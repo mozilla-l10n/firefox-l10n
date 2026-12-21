@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = UI chatbot
+menu-view-custom-widgets =
+    .label = Prilagođeni widgeti
 menu-view-contextual-password-manager =
     .label = Lozinke
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = UI chatbot
+sidebar-menu-custom-widgets-label =
+    .label = Prilagođeni widgeti
 sidebar-menu-history-label =
     .label = Povijest
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Kartice s drugih uređaja
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Otvorene kartice
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Prilagođeni widgeti
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Prozor { $winID }
 sidebar-bookmarks-title = Zabilješke
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Dijeli povratne informacije
+# Opens the support page about custom widgets.
+widget-studio-menu-about = O prilagođenim widgetima
 
 ## Labels for the synced tabs panel
 

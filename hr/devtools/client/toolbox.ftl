@@ -43,3 +43,10 @@ toolbox-always-on-top-enabled2 = Deaktiviraj uvijek ispred
     .title = Ovo će ponovo pokrenuti alate za programere
 toolbox-always-on-top-disabled2 = Aktiviraj uvijek ispred
     .title = Ovo će ponovo pokrenuti alate za programere
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Nastavi oprezno
+toolbox-onboarding-page-message = Alate za programere se trebaju koristiti s oprezom jer mogu utjecati na tvoju sigurnost.
+toolbox-onboarding-page-checkbox-label = Upozori me kada pokušam otvoriti alate za programere
