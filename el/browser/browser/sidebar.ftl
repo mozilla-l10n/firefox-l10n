@@ -355,11 +355,11 @@ sidebar-opentabs-window-header =
     .heading = Παράθυρο { $winID }
 sidebar-bookmarks-title = Σελιδοδείκτες
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Ομάδα χωρίς όνομα
 # Variables:
 #   $linkCount (Number) - The number of links in the tab group.
 sidebar-syncedtabs-context-copy-tab-group-links =
