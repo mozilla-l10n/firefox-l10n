@@ -30,13 +30,29 @@ notification-box-close-button-tooltip = Tanca aquest missatge
 
 search-modifier-case-sensitive = Distingeix entre majúscules i minúscules
 
+## Filter box, used in several panels.
+
+# Tooltip of the button used to clear the filter box. It’s only displayed when
+# the input is not empty.
+search-box-clear-button-title = Neteja l'entrada del filtre
+
 ## Tooltips of the button used to expand or collapse a node in a tree.
 
 tree-node-collapse-button-title = Redueix
+tree-node-expand-button-title = Amplia
 
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+# Summary of the search results, when one of them is selected, e.g. “5 of 10 results”.
+# Variables:
+#   $current (Number): The position of the selected result.
+#   $total (Number): The total number of results.
+source-search-selected-result =
+    { $total ->
+        [one] { $current } d'{ $total } resultat
+       *[other] { $current } de { $total } resultats
+    }
 # Summary of the search results, when none of them is selected. Also used in
 # the project search of the Debugger.
 # Variables:
@@ -51,6 +67,8 @@ source-search-no-results = No s'ha trobat cap resultat
 source-search-next-result = Resultat següent
 # Tooltip of the button used to select the previous result.
 source-search-previous-result = Resultat anterior
+# Tooltip of the button used to close the search bar.
+source-search-close = Tanca la cerca
 # Placeholder of the search input.
 source-search-placeholder = Cerca en el fitxer…
 # Keyboard shortcut used to search within the file currently open in the

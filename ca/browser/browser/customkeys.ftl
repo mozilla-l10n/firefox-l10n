@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Aquesta tecla ja està assignada a { $conflict }. 
 customkeys-reset-all-confirm = Segur que voleu reiniciar totes les dreceres de teclat als valors per defecte?
 customkeys-file-duplicate-tab = Duplica la pestanya
 customkeys-file-copy-tab-url = Copia l'URL de la pestanya
+customkeys-file-unload-tab = Descarrega la pestanya de la memòria
 customkeys-file-focus-search = Focus a la barra de cerca
 customkeys-history-reopen-tab = Torna a obrir la darrera pestanya tancada
 customkeys-history-reopen-window = Torna a obrir la darrera finestra tancada

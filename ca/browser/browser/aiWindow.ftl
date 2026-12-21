@@ -460,6 +460,23 @@ smartwindow-tasks-panel-manage = Gestiona les tasques
 ## AI Tasks
 
 smartwindow-tasks-notification-dismiss = Descarta
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Aquesta tasca s'ha aturat automàticament després d'{ $days } dia sense cap coincidència. Podeu reprendre-la en qualsevol moment.
+       *[other] Aquesta tasca s'ha aturat automàticament després de { $days } dies sense cap coincidència. Podeu reprendre-la en qualsevol moment.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Aquesta tasca s'ha aturat automàticament després d'{ $days } dia. Podeu reprendre-la en qualsevol moment.
+       *[other] Aquesta tasca s'ha aturat automàticament després de { $days } dies. Podeu reprendre-la en qualsevol moment.
+    }
 smartwindow-tasks-notification-resume = Reprèn
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog

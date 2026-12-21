@@ -173,6 +173,14 @@ webconsole-close-sidebar-button-tooltip = Tanca la barra lateral
 
 webconsole-reverse-search-input-placeholder = Cerca en l'historial
 webconsole-reverse-search-close-button-tooltip = Tanca ({ $shortcut })
+# Variables:
+#   $index (Number) - Index of the displayed result.
+#   $total (Number) - Total number of results.
+webconsole-reverse-search-results =
+    { $total ->
+        [one] { $total } resultat
+       *[other] { $index } de { $total } resultats
+    }
 webconsole-reverse-search-no-result = Cap resultat
 webconsole-reverse-search-previous-button-tooltip = Resultat anterior ({ $shortcut })
 webconsole-reverse-search-next-button-tooltip = Resultat següent ({ $shortcut })
