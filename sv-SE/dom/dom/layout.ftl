@@ -125,3 +125,23 @@ css-media-query-invalid-feature-value = Hittade ogiltigt värde för mediafunkti
 
 css-border-radius-too-large-dashed = Gränsradie är för stor för ‘streckad’ stil (gränsen är 100000 px). Renderar som fylld.
 css-border-radius-too-large-dotted = Gränsradie är för stor för ‘prickad’ stil (gränsen är 100000 px). Renderar som fylld.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Ogiltig märkning: Förväntade sig exakt ett Base-element i <mmultiscripts/>. Hittade ingen.
+mathml-sub-sup-mismatch = Ogiltig märkning: Ej komplett subscript/superscript-par i <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Fel vid tolkningen av värdet ”{ $value }” för attributet ”{ $attribute }” av <{ $tagName }/>.  Attributet ignorerades.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Fel vid tolkningen av värdet ”{ $value }” för attributet ”{ $attribute }”.  Attributet ignorerades.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Fel vid tolkningen av MathML-attributsvärdet ”{ $value }” som length.  Attributet ignorerades.
