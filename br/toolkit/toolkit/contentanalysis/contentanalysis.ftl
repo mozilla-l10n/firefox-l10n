@@ -3,6 +3,8 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 contentanalysis-operationtype-clipboard = golver
+contentanalysis-operationtype-print = moullañ
 contentanalysis-warndialog-response-deny = Nullañ
+contentanalysis-error-message-print = Moulladur nac’het.
 contentanalysis-inprogress-quit-title = Kuitaat { -brand-shorter-name }?
 contentanalysis-inprogress-quit-yesbutton = Ya, kuitaat
