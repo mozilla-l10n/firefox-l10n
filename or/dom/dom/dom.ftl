@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = getElementById()କୁ ଖାଲି ବାକ୍ୟଖଣ୍ଡ ପଠାଯାଇଛି.
 dom-document-write-ignored = ଗୋଟିଏ ଅସନ୍ତୁଳିତ ଭାବରେ ଧାରଣ କରାଯାଇଥିବା ବାହ୍ୟ ସ୍କ୍ରିପ୍ଟରୁ document.write() କୁ ଡାକରାକୁ ଅଗ୍ରାହ୍ୟ କରାଯାଇଛି।
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = ଅପ୍ରତ୍ୟାଶିତ ମୂଲ୍ୟ { $value }  { $attribute } ଗୁଣକୁ ବିଶ୍ଲେଷଣ କରୁଛି.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
