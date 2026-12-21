@@ -172,6 +172,7 @@ ipprotection-settings-link =
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
+ip-protection-auto-on-confirmation-hint = VPN オン
 
 ## Status card
 
