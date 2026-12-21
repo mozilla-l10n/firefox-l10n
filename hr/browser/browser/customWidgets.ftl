@@ -99,6 +99,9 @@ widget-composer-tip-refine = Možeš usavršiti svoj widget nakon što ga stvori
 # Labels the placeholder of a widget being made.
 widget-placeholder-building =
     .aria-label = Stvaranje tvog widgeta
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Tvoj se widget nije mogao stvoriti
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Odustani
@@ -113,6 +116,7 @@ widget-placeholder-dismiss-button =
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
 widget-studio-sign-in-title = Prijavi se za stvaranje prilagođenih widgeta
+widget-studio-sign-in-description = Gradi korisne alate za svoju početnu stranicu ili bočnu traku.
 widget-studio-sign-in-button =
     .label = Prijavi se
 # Decoration only: the period the habit tracker preview shows.

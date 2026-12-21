@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Se estimert minne- og CPU-b
 experimental-features-copy-clean-link =
     .label = Angi «Kopier ren lenke» som standardvalg for kopiering
 experimental-features-copy-clean-link-description = Fjern automatisk unødvendige elementer og sporere fra lenkene dine når du kopierer dem, ved å gjøre «Kopier ren lenke» til standardvalget for kopiering.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Tilpassede widgeter
+experimental-features-custom-widgets-description = Lag widgeter for startsiden eller sidestolpen ved ganske enkelt å beskrive hva du ønsker, for eksempel en vaneoversikt eller en ordteller. For å beskytte personvernet ditt har ikke Mozilla tilgang til widgetene dine.<br/><a data-l10n-name="learn-more">Les mer</a><br/><a data-l10n-name="connect">Gi tilbakemelding</a>

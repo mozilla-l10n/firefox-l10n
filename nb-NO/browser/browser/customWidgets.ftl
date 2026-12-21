@@ -135,3 +135,35 @@ widget-studio-sign-in-title = Logg inn for å opprette tilpassede widgeter
 widget-studio-sign-in-description = Lag nyttige verktøy for startsiden eller sidestolpen.
 widget-studio-sign-in-button =
     .label = Logg inn
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = En vaneoversikt med kalender
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Morgentrening: { $days } dag på rad
+       *[other] Morgentrening: { $days } dager på rad
+    }
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Denne måneden
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Logg inn på nytt for å opprette eller redigere widgeter.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } er klar til bruk.
+    .title = Widgeten din er klar
+custom-widgets-notification-failed =
+    .body = Åpne tilpassede widgeter for å se hva som skjedde.
+    .title = Kunne ikke opprette widgeten din
