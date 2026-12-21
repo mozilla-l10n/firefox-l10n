@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = Gränsradie är för stor för ‘prickad�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Ogiltig märkning: <{ $childTag }> tillåts inte som barn till <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ogiltig märkning: Felaktigt antal barn för <{ $tagName }/>-taggen.
+mathml-duplicate-mprescripts = Ogiltig märkning: Fler än en <mprescripts/> i <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Ogiltig märkning: Förväntade sig exakt ett Base-element i <mmultiscripts/>. Hittade ingen.
