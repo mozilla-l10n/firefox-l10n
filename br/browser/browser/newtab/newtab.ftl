@@ -304,6 +304,10 @@ newtab-custom-row-selector2 =
         }
 newtab-recommended-stories-toggle =
     .label = Pennadoù erbedet
+# Tooltip for close button
+newtab-custom-close-menu-button =
+    .aria-label = Serriñ al lañser
+    .title = Serriñ
 newtab-custom-settings = Merañ muioc'h a arventennoù
 
 ## New Tab Wallpapers
@@ -489,6 +493,9 @@ newtab-widget-lists-dropdown-create =
 ##
 
 newtab-sports-widget-cancel = Nullañ
+newtab-sports-widget-watch-dialog-close =
+    .aria-label = Serriñ
+    .title = Serriñ
 newtab-sports-widget-cancelled = Nullet
 
 ## Accessible labels for match rows in the sports widget. These are read by

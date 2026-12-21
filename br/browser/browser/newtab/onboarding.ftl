@@ -295,6 +295,10 @@ create-backup-screen-1-flair = Erbedet
 # Preceded by a green check mark indicating that these are included in "Easy setup" backup
 create-backup-screen-2-easy-list-1 = Sinedoù, roll istor, arventennoù hag all
 
+## Fx Backup confirmation screen strings
+
+fx-backup-confirmation-screen-close-button = Serriñ
+
 ## These strings appear as a confirmation of which items will or won't be included as part of the selected backup method.
 
 fx-backup-confirmation-screen-all-data-item-text-2 = Enrollet war ho trevnad
@@ -304,10 +308,15 @@ fx-backup-confirmation-screen-easy-setup-item-text-2 = Enrollet war ho trevnad
 ## Restored from Backup spotlight
 
 restored-from-backup-success-with-checklist-primary-button = Enrollañ ha kenderc’hel
+restored-from-backup-error-primary-button = Serriñ
 
 ## First Run Onboarding refresh strings
 
 onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
+
+## Smart Window Sidebar Auto-Open Pref
+
+smartwindow-sidebar-auto-open-callout-accept = Ya, derc’hel serret
 
 ## Theme Picker screen strings
 

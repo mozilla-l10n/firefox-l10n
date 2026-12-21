@@ -242,6 +242,14 @@ pdfjs-highlight-floating-button1 =
     .aria-label = Sklerijennañ
     .title = Sklerijennañ
 pdfjs-highlight-floating-button-label = Sklerijennañ
+pdfjs-editor-signature-button =
+    .title = Ouzhpennañ ur sinadur
+pdfjs-editor-signature-button-label = Ouzhpennañ ur sinadur
+
+## Remove button for the various kind of editor.
+
+pdfjs-editor-remove-signature-button =
+    .title = Dilemel ar sinadur
 
 ##
 
@@ -306,8 +314,28 @@ pdfjs-editor-new-alt-text-error-close-button = Serriñ
 
 pdfjs-editor-alt-text-settings-close-button = Serriñ
 
+## Accessibility labels (announced by screen readers) for objects added to the editor.
+
+pdfjs-editor-signature-added-alert = Sinadur ouzhpennet
+
+## "Annotations removed" bar
+
+pdfjs-editor-undo-bar-message-signature = Sinadur dilamet
+
+## Add a signature dialog
+
+pdfjs-editor-add-signature-dialog-title = Ouzhpennañ ur sinadur
+
+## Tab panels
+
+pdfjs-editor-add-signature-draw-placeholder = Tresit ho sinadur
+
 ## Controls
 
+pdfjs-editor-add-signature-description-default-when-drawing = Sinadur
+pdfjs-editor-add-signature-clear-button-label = Diverkañ ar sinadur
+pdfjs-editor-add-signature-clear-button =
+    .title = Diverkañ ar sinadur
 pdfjs-editor-add-signature-save-checkbox = Enrollañ ar sinadur
 
 ## Dialog buttons

@@ -96,6 +96,26 @@ sidebar-bookmarks-context-menu-delete-bookmark2 =
     .label = Dilemel ar sined
     .accesskey = D
 
+## Labels for sidebar open tabs context menu items
+
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab =
+    .label = Serriñ an ivinell
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = Serriñ an ivinell
+    .accesskey = S
+
+## Labels for the open tabs hover preview
+
+# Tooltip for the button that closes a tab from the Open Tabs hover preview.
+# Variables:
+#   $tabTitle (String) - Title of tab being closed
+sidebar-opentabs-preview-close-tab =
+    .title = Serriñ { $tabTitle }
+
 ## Labels for sidebar menu items.
 
 sidebar-menu-genai-chat-label =

@@ -81,9 +81,16 @@ menu-file-close-tab =
            *[other] Serriñ { $tabCount } ivinell
         }
     .accesskey = S
+# Replaces menu-file-close-tab in a window that can only ever hold one tab,
+# such as a popup, where closing the tab closes the window.
+menu-file-close =
+    .label = Serriñ
+    .accesskey = S
 menu-file-close-window =
     .label = Serriñ ar prenestr
     .accesskey = r
+menu-file-close-all-windows =
+    .label = Serriñ an holl prenestroù
 menu-file-save-page =
     .label = Enrollañ ar bajenn evel…
     .accesskey = a

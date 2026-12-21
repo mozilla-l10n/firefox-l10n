@@ -104,11 +104,35 @@ aiwindow-input-model-select-settings-link = Arventennoù ar patromoù
 
 aiwindow-firstrun-memories-checkbox-browsing = Merdeiñ war { -brand-product-name }
 
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Goulenn
+
 ## New Chat Button
 
 aiwindow-new-chat =
     .aria-label = Kaozeadenn nevez
     .tooltiptext = Kaozeadenn nevez
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Serriñ
+    .tooltiptext = Serriñ
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Dibarzhioù ouzhpenn
+    .tooltiptext = Dibarzhioù ouzhpenn
+aiwindow-history-menu-back =
+    .aria-label = Kent
+    .tooltiptext = Kent
+aiwindow-history-menu-settings = Arventennoù { -smart-window-brand-name }
 
 ## Fullpage top actions
 ## Labeled buttons shown at the top of the fullpage Smart Window.

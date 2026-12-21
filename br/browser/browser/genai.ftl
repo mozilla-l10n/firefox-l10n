@@ -92,3 +92,5 @@ genai-model-optin-cancel =
 
 # Text for the retry link when generation fails
 link-preview-generation-retry = Klask en-dro
+# Onboarding card Close button
+link-preview-onboarding-close = Serriñ

@@ -98,6 +98,7 @@ ip-protection-delete-site-rule-retry =
 
 vpn-paused-alert-title = VPN ehanet
 vpn-error-page-new-session = Kregiñ gant un estez nevez
+vpn-paused-alert-close-tabs-button = Serriñ an holl ivinelloù
 vpn-paused-alert-continue-wo-vpn-button = Kenderc’hel hep VPN
 vpn-error-alert-title = Ne ya ket en-dro ar VPN evit poent.
 vpn-error-alert-body = Klaskit en-dro diwezhatoc’h.

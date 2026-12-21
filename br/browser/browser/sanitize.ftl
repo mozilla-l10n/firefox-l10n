@@ -94,6 +94,10 @@ sanitize-button-ok2 =
     .label = Skarzhañ
 sanitize-button-ok-on-shutdown =
     .label = Enrollañ ar c’hemmoù
+# Icon-only button in the dialog's top right corner. Dismisses the dialog
+# without deleting anything, the same as the Cancel button.
+sanitize-dialog-close-button =
+    .title = Serriñ
 # The label for the default button between the user clicking it and the window
 # closing.  Indicates the items are being cleared.
 sanitize-button-clearing =
