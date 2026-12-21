@@ -65,6 +65,9 @@ site-permissions-name-popup-only = Opne sprettoppvindauge
 site-permissions-name-popup-and-framebusting = Sprettoppvindauge og tredjepartvidaresendingar
 site-permissions-name-framebusting-only = Tredjepartvidaresendingar
 site-permissions-name-geo = Sjå plasseringa di
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Les utklippstavla di
 site-permissions-name-localhost = Få tilgang til denne eininga
 site-permissions-name-local-network = Få tilgang til lokale nettverkseiningar
 site-permissions-name-xr = Få tilgang til virtuelle røyndomseiningar

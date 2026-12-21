@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Denne tasten er allereie tildelt { $conflict }. Vi
 customkeys-reset-all-confirm = Er du sikker på at du vil stille tilbake alle hurtigtastar til standardinnstilling?
 customkeys-file-duplicate-tab = Dupliser fane
 customkeys-file-copy-tab-url = Kopier fane-URL
+customkeys-file-unload-tab = Frigjer fane
 customkeys-file-focus-search = Fokuser på søkjefeltet
 customkeys-history-reopen-tab = Opne siste attlatne fane
 customkeys-history-reopen-window = Opne siste attlatne vindauge
@@ -58,11 +59,17 @@ customkeys-nav-select-tab-8 = Gå til fane 8
 customkeys-nav-select-last-tab = Gå til siste fane
 customkeys-nav-toggle-mute = Lyd av/på
 customkeys-edit-find-previous = Søk etter føregåande
+customkeys-edit-find-selection = Bruk utval for søk
 customkeys-tools-screenshot = Ta eit skjermbilde
 customkeys-tools-lock-windows = Lås private vindauge
 customkeys-category-split-view =
     .heading = Delt visning
 customkeys-split-view-add-split-view = Legg til delt visning
+# Separate is a verb
+customkeys-split-view-separate-split-view = Opphev delt visning
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Byt plass på fanene i delt visning
+customkeys-split-view-close-tabs-split-view = Lat att fanene i delt visning
 customkeys-category-navigation-2 =
     .heading = Navigasjon
 customkeys-caution-message = Denne funksjonen er eksperimentell og kan fungere annleis enn forventa.

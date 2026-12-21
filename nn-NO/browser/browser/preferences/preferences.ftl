@@ -2234,6 +2234,12 @@ preferences-doh-custom-provider-label =
 preferences-doh-header2 =
     .heading = DNS over HTTPS
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-vpn = Eit VPN er i bruk.
+preferences-doh-heuristic-proxy = Ein proxy er i bruk.
+
 ## Connection and software security section
 
 preferences-connection-header =

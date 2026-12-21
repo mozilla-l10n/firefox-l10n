@@ -71,6 +71,10 @@ certificate-viewer-timestamp = Tidsstempel
 certificate-viewer-value = Verdi
 certificate-viewer-version = Versjon
 certificate-viewer-business-category = Føretakskategori
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Katalognamn
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Registrert ID
 certificate-viewer-subject-name = Namn til eigar
 certificate-viewer-issuer-name = Namn til utskrivar
 certificate-viewer-validity = Gyldigheit

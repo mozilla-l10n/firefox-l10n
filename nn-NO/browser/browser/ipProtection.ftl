@@ -150,6 +150,9 @@ site-rules-status-heading = Din regel
 site-rules-description-exclusion = VPN er av på denne nettstaden
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN er på på denne nettstaden
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = VPN er på for andre nettstadar
+    .aria-label = VPN er på for andre nettstadar
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")

@@ -601,6 +601,7 @@ smartwindow-tasks-form-required-note = * Påkravd
 smartwindow-tasks-page-title = Oppgåver
 smartwindow-tasks-page-create-button = Opprett oppgåve
 smartwindow-tasks-page-unavailable-message = Les meir <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = { -smart-window-brand-name }-oppgåver er blokkerte i KI-kontrollar
 smartwindow-tasks-page-empty-title = Følg med på det som er viktig
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiv
@@ -631,9 +632,14 @@ smartwindow-tasks-page-group-show-less = Vis mindre
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Skriv inn eit namn for denne oppgåva.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Skriv inn det du vil følgje med på.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Skriv inn ein gyldig URL.
+smartwindow-tasks-form-error-duplicate-url = Denne nettadressa er allereie lagt til.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Legg til minst éi side å følgje med på.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -643,6 +649,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultat
+smartwindow-tasks-details-pages = Sider å følgje med på
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Varsle meg når
 
@@ -664,12 +671,32 @@ smartwindow-tasks-details-schedule-weekly-saturday = Sjekk kvar veke på laurdag
 smartwindow-tasks-status-active = Aktiv
 smartwindow-tasks-status-paused = Sett på pause
 
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Sideovervaking
+
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Slette denne oppgåva?
+smartwindow-tasks-delete-dialog-confirm-button = Slett
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Treff
+    .title = Treff
+smartwindow-tasks-last-result-no-match = Ingen treff
+    .title = Ingen treff
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Klarte ikkje å sjekke
+    .title = Klarte ikkje å sjekke
 
 ## Used in the history table as a simple status badge
 
+smartwindow-tasks-history-match = Treff
+smartwindow-tasks-history-no-match = Ingen treff
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Klarte ikkje å sjekke
 

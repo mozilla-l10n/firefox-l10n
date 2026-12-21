@@ -198,6 +198,7 @@ tab-groups-2026-onboarding-cta-button = Lag ei gruppe
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.
 
+closed-browser-notifications-callout-title = Få nettstadvarsel når { -brand-short-name } er attlaten
 # Opens the notification settings.
 closed-browser-notifications-callout-manage-button = Handsam
 # Stops notifications from being delivered while the browser is closed.
