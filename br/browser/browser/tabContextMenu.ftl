@@ -88,6 +88,10 @@ move-to-new-window-alt =
 tab-context-close-multiple-tabs =
     .label = Serriñ meur a ivinell
     .accesskey = r
+# Sub-menu label in context menu with different options to close multiple tabs (e.g. close to right, left, etc.).
+tab-context-close-multiple-tabs2 =
+    .label = Serriñ meur a ivinell
+    .accesskey = m
 tab-context-close-duplicate-tabs =
     .label = Serriñ an ivinelloù doubl
     .accesskey = e
@@ -127,6 +131,17 @@ tab-context-close-n-tabs =
     .label =
         { $tabCount ->
             [1] Serriñ { $tabCount } ivinell
+            [one] Serriñ { $tabCount } ivinell
+            [two] Serriñ { $tabCount } ivinell
+            [few] Serriñ { $tabCount } ivinell
+            [many] Serriñ { $tabCount } ivinell
+           *[other] Serriñ { $tabCount } ivinell
+        }
+    .accesskey = S
+tab-context-close-n-tabs2 =
+    .label =
+        { $tabCount ->
+            [1] Serriñ
             [one] Serriñ { $tabCount } ivinell
             [two] Serriñ { $tabCount } ivinell
             [few] Serriñ { $tabCount } ivinell

@@ -19,11 +19,23 @@ genai-menu-remove-generic =
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Lemel { $provider }
+# $provider (string) - name of the chatbot provider
+genai-more-actions-ai-provider =
+    .label = Goulenn ouzh { $provider }
+genai-more-actions-ai-generic =
+    .label = Goulenn ouzh an IA
+# $provider (string) - name of the AI chat provider
+genai-shortcut-button =
+    .aria-label = Goulenn ouzh { $provider }
 genai-menu-new-badge = Nevez
 genai-menu-summarize-page = Diverrañ ar bajenn
 genai-menu-summarize-with-ai = Diverrañ gan an IA
+genai-input-ask-smart-window =
+    .placeholder = Goulenn…
 genai-input-ask-generic =
     .placeholder = Goulenn digant an chatbot IA…
+genai-input-ask-ai =
+    .placeholder = Goulenn ouzh an IA…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Goulenn digant { $provider }…
@@ -34,9 +46,16 @@ genai-menu-choose-chatbot =
 genai-menu-ask-generic-2 =
     .label = Goulenn digant un chatbot IA
     .accesskey = Z
+# $provider (string) - name of the provider
+genai-menu-ask-provider-2 =
+    .label = Goulenn ouzh { $provider }
+    .accesskey = G
 genai-menu-no-provider-2 =
     .label = Goulenn digant un chatbot IA
     .accesskey = Z
+genai-menu-ask-smart-window =
+    .label = Goulenn…
+    .accesskey = G
 
 ## Chatbot header
 
@@ -92,5 +111,10 @@ genai-model-optin-cancel =
 
 # Text for the retry link when generation fails
 link-preview-generation-retry = Klask en-dro
+# $provider (string) - name of the AI chatbot provider
+highlight-to-search-settings-ask-provider =
+    .label = Goulenn ouzh { $provider }
+highlight-to-search-settings-ask-generic =
+    .label = Goulenn ouzh an IA
 # Onboarding card Close button
 link-preview-onboarding-close = Serriñ

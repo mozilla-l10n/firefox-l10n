@@ -320,6 +320,9 @@ pdfjs-editor-alt-text-settings-close-button = Serriñ
 
 ## Accessibility labels (announced by screen readers) for objects added to the editor.
 
+pdfjs-editor-freetext-added-alert = Testenn ouzhpennet
+pdfjs-editor-ink-added-alert = Tresadenn ouzhpennet
+pdfjs-editor-stamp-added-alert = Skeudenn ouzhpennet
 pdfjs-editor-signature-added-alert = Sinadur ouzhpennet
 
 ## "Annotations removed" bar
@@ -349,10 +352,19 @@ pdfjs-editor-add-signature-error-close-button = Serriñ
 ## Dialog buttons
 
 pdfjs-editor-add-signature-cancel-button = Nullañ
+pdfjs-editor-add-signature-add-button = Ouzhpennañ
 
 ##  Edit a comment dialog
 
+# No existing comment
+pdfjs-editor-edit-comment-dialog-title-when-adding = Ouzhpennañ un evezhiadenn
+pdfjs-editor-edit-comment-dialog-save-button-when-adding = Ouzhpennañ
 pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
+
+## Edit a comment button in the editor toolbar
+
+pdfjs-editor-add-comment-button =
+    .title = Ouzhpennañ un evezhiadenn
 
 ## The view manager is a sidebar displaying different views:
 ##  - thumbnails;
@@ -361,6 +373,9 @@ pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
 ##  - layers.
 ## The thumbnails view is used to edit the pdf: remove/insert pages, ...
 
+pdfjs-views-manager-add-file-button =
+    .title = Ouzhpennañ ur restr
+pdfjs-views-manager-add-file-button-label = Ouzhpennañ ur restr
 pdfjs-views-manager-status-close-button =
     .title = Serriñ
 pdfjs-views-manager-status-close-button-label = Serriñ
