@@ -121,3 +121,23 @@ css-media-query-invalid-feature-value = Chattà ina valur nunvalida per ina func
 
 css-border-radius-too-large-dashed = Il radius da la bordura e memia grond per il stil ‘dashed’ (la limita è 100000px). Il stil ‘solid‘ vegn utilisà.
 css-border-radius-too-large-dotted = Il radius da la bordura e memia grond per il stil ‘dotted’ (la limita è 100000px). Il stil ‘solid‘ vegn utilisà.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Markup nunvalid: Spetgà spetgà exact in element da basa en <mmultiscripts/>. Chattà nagin.
+mathml-sub-sup-mismatch = Markup nunvalid: Pèr da subscript/superscript nuncumplet en <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Errur cun elavurar la valur '{ $value }' per l'attribut '{ $attribute }' da <{ $tagName }/>.  Ignorà l'attribut.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Errur cun elavurar la valur '{ $value }' per l'attribut '{ $attribute }'.  Ignorà l'attribut.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Errur cun elavurar la valur da l'attribut da MathML '{ $value }' sco lunghezza.  Ignorà l'attribut.
