@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = مُرِّر سطر فارغ إلى ‪getElementById()‬.
 dom-document-write-ignored = حدث تجاهل لاستدعاء document.write() من سكربت خارجي محمّل بشكل غير تزامنيّ.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = قيمة غير متوقعة { $value } لصفة التحليل { $attribute }.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

@@ -74,6 +74,14 @@ css-media-query-invalid-feature-value = قيمة ميزة الوسائط غير 
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = رقْم غير صالح: ليس مسموحًا بأن يكون <{ $childTag }> ابن <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = رقْم غير صالح: عدد الأبناء لوسم <{ $tagName }/> غير صحيح.
+mathml-duplicate-mprescripts = رقْم غير صالح: أكثر من ‪<mprescripts/>‬ واحد في ‪<mmultiscripts/>‬.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = رقْم غير صالح: توقعتُ عنصر أساس واحد فقط في ‪<mmultiscripts/>‬.  لم أجد شيئا.
