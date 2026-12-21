@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = ‘dotted’ 스타일에 대한 border rad
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = 바르지 않은 마크 업: <{ $childTag }> 태그를 <{ $parentTag }> 자식 요소로 취급할 수 없습니다.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = 바르지 않은 마크 업: <{ $tagName }/> 태그 자식 요소 수가 올바르지 않습니다.
+mathml-duplicate-mprescripts = 바르지 않은 마크 업: <mmultiscripts/>내에 <mprescripts/>를 복수로 둘 수 없습니다.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = 바르지 않은 마크 업: <mmultiscripts/> 내에 정확히 한 개의 Base 요소를 두어야 하나 하나도 찾지 못했습니다.
