@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ٹیگ کے "coo
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ٹیگ کا "coords" وصف "x1,y1,x2,y2 ..." وضع میں نہیں ہے۔
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ٹیگ کے "coords" وصف کا آخری "y" معدد غائب ہے (صحیح وضع "x1,y1,x2,y2 ..." ہے)۔
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -44,6 +47,10 @@ css-unknown-at-rule = غیر پہچان ایٹ-رول یا ایٹ-رول '{ $sni
 css-namespace-unexpected-token = @namespace میں غیرمتوقع ٹوکن: '{ $snippet }'۔
 css-keyframes-bad-name = @keyframes کے قائدہ کا متوقع شناخت کنندہ نام۔
 css-unknown-font-face-descriptor = @font-face کے قائدہ میں نامعلوم ویورنک '{ $snippet }'۔
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -75,3 +82,23 @@ css-media-query-invalid-feature-value = میڈیا فیچر کے لیے ناجا
 
 css-border-radius-too-large-dashed = سرحد رداس 'ڈیش دار' سٹائل کے لیے بہت بڑی ہے (حد 100000 px ہے). کے طور پر ٹھوس رینڈرینگ.
 css-border-radius-too-large-dotted = سرحد رداس 'بندیدار' سٹائل کے لیے بہت بڑی ہے (حد 100000 پکسلز ہے). کے طور پر ٹھوس رینڈرینگ.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = ناجائز مارکاپ: <mmultiscripts /> میں بالکل ایک بیس عنصر متوقع. ملا کوئی نہیں.
+mathml-sub-sup-mismatch = غلط مارکاپ: برائے نامکمل نوشت / نوشت جوڑی <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = نقص قدر, کی تصریف میں ‘{ $value }’  برائے ‘{ $attribute }’ کا وصف ہے۔ <{ $tagName }/>وصف نظر انداز کر دیا۔
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = نقص قدر, کی تصریف میں ‘{ $value }’  برائے ‘{ $attribute }’  وصف ہے ۔  وصف نظر انداز کر دیا۔
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = ماٹحمل خصوصیت قدر, کی تصریف میں نقص ‘{ $value }’  لمبائی کے طور پر۔  وصف نظر انداز کر دیا۔
