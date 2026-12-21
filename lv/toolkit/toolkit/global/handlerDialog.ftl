@@ -90,7 +90,7 @@ mailto-handler-picker-window =
 mailto-handler-picker-subtitle = Izvēlies lietotni, kuru vēlies izmantot e-pasta saitēm. To vēlāk var mainīt iestatījumos.
 # Checkbox letting the user keep being prompted with this picker each time they
 # click an email link, instead of remembering the chosen handler.
-mailto-handler-picker-always-ask = Vienmēr jautāt man, kad noklikšķinu uz e-pasta saites
+mailto-handler-picker-always-ask = Vienmēr vaicāt man, kad noklikšķinu uz e-pasta saites
 # Confirms the picker: sets the selected app as the handler for email links.
 mailto-handler-picker-set-default =
     .label = Iestatīt kā noklusējumu
