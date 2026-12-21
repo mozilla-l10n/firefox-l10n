@@ -40,6 +40,27 @@ download-ui-cancel-downloads-ok =
        *[other] Nullañ { $downloadsCount } a bellgargadurioù
     }
 download-ui-confirm-cancel-button = Nullañ
+download-ui-confirm-quit-title =
+    { PLATFORM() ->
+        [windows]
+            { $downloadsCount ->
+                [1] Ehan 1 pellgargadur ha kuitaat { -brand-short-name }?
+                [one] Ehan { $downloadsCount } pellgargadur ha kuitaat { -brand-short-name }?
+                [two] Ehan { $downloadsCount } bellgargadur ha kuitaat { -brand-short-name }?
+                [few] Ehan { $downloadsCount } fellgargadur ha kuitaat { -brand-short-name }?
+                [many] Ehan { $downloadsCount } fellgargadur ha kuitaat { -brand-short-name }?
+               *[other] Ehan { $downloadsCount } a bellgargadurioù ha kuitaat { -brand-short-name }?
+            }
+       *[other]
+            { $downloadsCount ->
+                [1] Ehan 1 pellgargadur ha kuitaat { -brand-short-name }?
+                [one] Ehan { $downloadsCount } pellgargadur ha kuitaat { -brand-short-name }?
+                [two] Ehan { $downloadsCount } bellgargadur ha kuitaat { -brand-short-name }?
+                [few] Ehan { $downloadsCount } fellgargadur ha kuitaat { -brand-short-name }?
+                [many] Ehan { $downloadsCount } fellgargadur ha kuitaat { -brand-short-name }?
+               *[other] Ehan { $downloadsCount } a bellgargadurioù ha kuitaat { -brand-short-name }?
+            }
+    }
 download-ui-confirm-private-browsing-button = Serriñ ar prenestr
 
 ##

@@ -48,6 +48,11 @@ clear-time-duration-suffix =
 ## to select the items to remove
 
 history-section-label = Roll istor
+item-history-and-downloads2 =
+    .label = Roll istor ar merdeiñ hag ar pellgargadurioù
+    .accesskey = R
+# Description for the "Browsing and downloads history" item, which can be selected for deletion
+item-history-and-downloads-description3 = Roll al lec’hiennoù gweladennet hag ar pellgargadurioù
 item-history-and-downloads =
     .label = Roll istor ar merdeiñ hag ar pellgargadurioù
     .accesskey = i

@@ -288,6 +288,8 @@ multi-profile-callout-cta = Krouiñ ur profil
 ## Desktop to Mobile Adoption feature callout strings
 
 dismiss-button-label = Argas
+desktop-to-mobile-qr-code-alt =
+    .aria-label = Kod QR evit pellgargañ { -brand-product-name } war ho pellgomzer hezoug
 
 ## Fx Backup onboarding: Create Backup spotlight
 

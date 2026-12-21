@@ -83,11 +83,11 @@ accessibility-infobar-text-label-issue-frame = “frame” elementiem ir jābūt
 accessibility-infobar-text-label-issue-glyph = Jāizmanto īpašība “alt”, lai “mglyph” elementiem pievienotu iezīmi.
 accessibility-infobar-text-label-issue-heading = Virsrakstiem ir jābūt iezīmei.
 accessibility-infobar-text-label-issue-heading-content = Virsrakstos ir jābūt redzamam teksta saturam.
-accessibility-infobar-text-label-issue-iframe = Izmantojiet atribūtu “title”, lai aprakstītu “iframe” saturu.
-accessibility-infobar-text-label-issue-image = Saturam ar attēliem ir jābūt etiķetētam.
-accessibility-infobar-text-label-issue-interactive = Interaktīvie elementi ir jāetiķetē.
-accessibility-infobar-text-label-issue-optgroup-label = Izmantojiet atribūtu “label”, lai etiķetētu “optgroup”.
-accessibility-infobar-text-label-issue-toolbar = Ja ir vairākas rīkjoslas, tās ir jāetiķetē.
+accessibility-infobar-text-label-issue-iframe = Jāizmanto īpašība “title”, lai aprakstītu “iframe” saturu.
+accessibility-infobar-text-label-issue-image = Saturam ar attēliem ir jābūt ar iezīmēm.
+accessibility-infobar-text-label-issue-interactive = Mijiedarbīgiem elementiem ir jābūt iezīmei.
+accessibility-infobar-text-label-issue-optgroup-label = Jāizmanto īpašība “label”, lai “optgroup” pievienotu iezīmi.
+accessibility-infobar-text-label-issue-toolbar = Rīkjoslām ir jābūt ar iezīmēm, kad to ir vairāk nekā viena.
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 

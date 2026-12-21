@@ -25,7 +25,7 @@ layout-scroll-linked-effect-found = Šķiet, ka šī vietne izmanto ar ritināš
 # technical terms.
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
-layout-principal-writing-mode-propagation-warning = Renderējot <html> elementu, izmantotās CSS īpašību “writing-mode”, “direction” un “text-orientation” vērtības <html> elementā tiek ņemtas no <body> elementa aprēķinātajām vērtībām, nevis no paša <html> elementa vērtībām. Apsveriet iespēju iestatīt šīs īpašības :root CSS pseidoklasei. Plašāku informāciju skatiet sadaļā “The Principal Writing Mode” vietnē { $url }
+layout-principal-writing-mode-propagation-warning = Kad tiek atveidots <html> elements, izmantotās CSS īpašību “writing-mode”, “direction” un “text-orientation” vērtības <html> elementā tiek ņemtas no <body> elementa aprēķinātajām vērtībām, nevis no paša <html> elementa vērtībām. Jāapsver iespēja iestatīt šīs īpašības :root CSS pseidoklasei. Vairāk informācijas meklēt { $url } sadaļā “The Principal Writing Mode”
 # Variables:
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.

@@ -40,6 +40,10 @@ pane-privacy-section =
 pane-sync-title3 = Goubredañ
 pane-about-firefox-title = Diwar-benn { -brand-short-name }
     .title = { pane-about-firefox-title }
+pane-downloads-title2 = Pellgargadurioù
+    .title = Pellgargadurioù
+pane-downloads3 =
+    .heading = Pellgargadurioù
 pane-accessibility-title = Haezadusted
     .title = { pane-accessibility-title }
 settings-pane-labs-title2 = { -firefoxlabs-brand-name }
@@ -248,8 +252,20 @@ settings-translations-subpage-language-select-option =
 settings-translations-subpage-language-add-button =
     .aria-label = Ouzhpennañ ur yezh
     .title = Ouzhpennañ ur yezh
+settings-translations-subpage-download-languages-header =
+    .label = Pellgargañ yezhoù
+settings-translations-subpage-download-languages-button =
+    .aria-label = Pellgargañ ar yezh
+    .title = Pellgargañ ar yezh
+settings-translations-subpage-no-languages-downloaded =
+    .label = N’eus bet pellgarget yezh ebet
 settings-translations-subpage-no-languages-added =
     .label = N’eus bet ouzhpennet yezh ebet
+settings-translations-subpage-download-progress = O pellgargañ…
+# Variables:
+#   $language (string) - The localized display name of the language.
+#   $size (string) - The download size of the language in megabytes.
+settings-translations-subpage-download-error = Ne c’haller ket pellgargañ { $language } ({ $size }MB)
 settings-translations-subpage-download-retry-button =
     .label = Klask en-dro
 settings-translations-subpage-download-delete-button =
@@ -265,6 +281,8 @@ use-system-locale =
 check-user-spelling =
     .label = Gwiriañ ar reizhskrivañ pa skrivan
     .accesskey = G
+spellcheck-download-dictionaries =
+    .label = Pellgargañ geriadurioù
 
 ## Downloads - Files and applications
 

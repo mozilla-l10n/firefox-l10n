@@ -505,6 +505,12 @@ newtab-section-mangage-topics-followed-topics = O heuliañ
 newtab-section-mangage-topics-blocked-topics = Stanket
 newtab-custom-wallpaper-cta = Esaeañ
 
+## Strings for download mobile highlight
+
+newtab-download-mobile-highlight-title = Pellgargit { -brand-product-name } evit ho pellgomzer hezoug.
+newtab-download-mobile-highlight-image =
+    .aria-label = Kod QR evit pellgargañ { -brand-product-name } war ho pellgomzer hezoug
+
 ## Strings for reporting issues with ads and content
 ## Preceded by "Why are you reporting this?"
 

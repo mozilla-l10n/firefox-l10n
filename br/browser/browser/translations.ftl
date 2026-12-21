@@ -97,6 +97,7 @@ translations-manage-header = Troidigezhioù
 translations-manage-settings-button =
     .label = Arventennoù…
     .accesskey = t
+translations-manage-download-description = Pellgargañ yezhoù evit treiñ ezlinenn.
 translations-manage-language-download-button =
     .label = Pellgargañ
 translations-manage-language-download-all-button =
