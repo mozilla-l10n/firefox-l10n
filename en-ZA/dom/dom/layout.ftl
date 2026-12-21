@@ -86,3 +86,7 @@ mathml-invalid-child = Invalid markup: <{ $childTag }> is not allowed as a child
 #   $tagName (String) - Tag name of the element.
 mathml-incorrect-child-count = Invalid markup: Incorrect number of children for <{ $tagName }/> tag.
 mathml-duplicate-mprescripts = Invalid markup: More than one <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.
+mathml-sub-sup-mismatch = Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.
