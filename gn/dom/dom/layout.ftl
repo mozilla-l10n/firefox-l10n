@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Ndojejuhúi peteĩ tepy oikóva hupytyha
 
 css-border-radius-too-large-dashed = Radio tembe’ygua tuicha mbohekoha ‘ojoapykuerigua’ỹva’ (ipaháva ha’e 100000px). Oñerrenderisáva hatãvaramo.
 css-border-radius-too-large-dotted = Radio tembe’ygua tuicha mbohekoha ‘oñembokytáva’ (ipaháva ha’e 100000px). Oñerrenderisáva hatãvaramo.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Mongurusu ndoikóiva: <{ $childTag }> noñemoneĩri <{ $parentTag }> ra’ýramo.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Mongurusu ndoikóiva: ta’ýra rehegua papapy oĩvaíva teramoĩme <{ $tagName }/>.
+mathml-duplicate-mprescripts = Mongurusu ndoikóiva: hetave peteĩgui <mprescripts/> <mmultiscripts/>-pe.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Mongurusu ndoikóiva: eha’ãrõ ha’etéva mba’eporu Tendaite <mmultiscripts/>-pe. Ndojejuhúi mba’eve.
+mathml-sub-sup-mismatch = Mongurusu ndoikóiva: mokõiguáva oĩmba’ỹva mbopapapy’i/mbopapapyguasu <mmultiscripts/>-pe.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Jejavy ehesa’ỹijóvo tepykue ‘{ $value }’ tekome’ẽ ‘{ $attribute }’-pe g̃uarã <{ $tagName }/>.  Ojehejareíma tekome’ẽ.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Jejavy ehesa’ỹijóvo tepykue ‘{ $value }’ tekome’ẽ ‘{ $attribute }’-pe g̃uarã.  Ojehejareíma tekome’ẽ.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Jejavy ehesa’ỹijóvo tepykue tekome’ẽ MathML ‘{ $value }’ pukukuéramo.  Ojehejareíma tekome’ẽ.
