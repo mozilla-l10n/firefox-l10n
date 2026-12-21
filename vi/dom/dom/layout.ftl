@@ -118,3 +118,11 @@ css-media-query-invalid-feature-value = Đã tìm thấy giá trị không hợp
 
 css-border-radius-too-large-dashed = Border radius quá lớn với kiểu ‘dashed’ (giới hạn là 100000px). Đang render với kiểu solid.
 css-border-radius-too-large-dotted = Border radius quá lớn với kiểu ‘dotted’ (giới hạn là 100000px). Đang render với kiểu solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Đánh dấu không hợp lệ: Thiếu một phần tử cơ sở trong <mmultiscripts/>.  Không tìm thấy.
+mathml-sub-sup-mismatch = Đánh dấu không hợp lệ: Không đủ cặp subscript/superscript trong thẻ <mmultiscripts/>.
