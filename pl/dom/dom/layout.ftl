@@ -129,3 +129,15 @@ css-border-radius-too-large-dotted = Promień obramowania jest zbyt duży dla st
 # scripts are attached.
 mathml-no-base = Nieprawidłowa składnia: oczekiwano dokładnie jednego elementu bazowego w <mmultiscripts/>. Nie odnaleziono żadnego.
 mathml-sub-sup-mismatch = Nieprawidłowa składnia: niekompletna para „subscript”-„superscript” w „<mmultiscripts/>”.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Błąd przetwarzania wartości „{ $value }” dla atrybutu „{ $attribute }” elementu „<{ $tagName }/>”. Atrybut zignorowany.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Błąd przetwarzania wartości „{ $value }” dla atrybutu „{ $attribute }”. Atrybut zignorowany.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Błąd przetwarzania wartości „{ $value }” atrybutu MathML jako długości. Atrybut zignorowany.
