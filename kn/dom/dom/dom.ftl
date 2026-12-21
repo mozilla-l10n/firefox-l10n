@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = getElementById() ಗೆ ಖಾಲಿ ವಾಕ್ಯವನ್ನು ಪಾರ್ಸ್‍ ಮಾಡಲಾಗಿದೆ.
 dom-document-write-ignored = document.write()ಗಾಗಿನ ಕರೆಯು ಹೊಂದಿಕೆಯಾಗದ ರೀತಿಯಲ್ಲಿ ಲೋಡ್ ಮಾಡಲಾದ ಹೊರಗಿನ ಸ್ಕ್ರಿಪ್ಟನ್ನು ಕಡೆಗಣಿಸಲಾಗಿದೆ.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = ಅನಪೇಕ್ಷಿತ ಮೌಲ್ಯ { $value }, ವೈಶಿಷ್ಟ್ಯ { $attribute } ಅನ್ನು ಪಾರ್ಸ್ ಮಾಡುವಾಗ.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
