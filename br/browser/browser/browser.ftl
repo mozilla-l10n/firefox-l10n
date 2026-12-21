@@ -1471,17 +1471,68 @@ trustpanel-clear-cookies-header-redesign =
     .title = Dilemel roadennoù al lec’hienn evit { $host }
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
 trustpanel-blocker-see-all = Gwelet pep tra
+trustpanel-blocker-see-trackers-button = Gwelout an heulierien
+# Keep this string as short as possible, this is displayed in the URL bar
+# Variables
+#  $count (number): the number of trackers blocked.
+urlbar-trust-icon-trackers-blocked-longform-label =
+    { $count ->
+        [one] { $count } heulier stanket
+        [two] { $count } heulier stanket
+        [few] { $count } heulier stanket
+        [many] { $count } heulier stanket
+       *[other] { $count } heulier stanket
+    }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } heulier stanket el lec’hienn-mañ
+        [two] { $count } heulier stanket el lec’hienn-mañ
+        [few] { $count } heulier stanket el lec’hienn-mañ
+        [many] { $count } heulier stanket el lec’hienn-mañ
+       *[other] { $count } heulier stanket el lec’hienn-mañ
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = Heulier ebet kavet el lec’hienn-mañ.
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
 
 trustpanel-report-broken-site-button = Danevelliñ ul lec’hienn torret
+trustpanel-list-label-social-tracking =
+    { $count ->
+        [one] { $count } heulier ar mediaoù sokial
+        [two] { $count } heulier ar mediaoù sokial
+        [few] { $count } heulier ar mediaoù sokial
+        [many] { $count } heulier ar mediaoù sokial
+       *[other] { $count } heulier ar mediaoù sokial
+    }
+trustpanel-tracking-content-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus stanket { $count } heulier
+        [two] { -brand-product-name } en deus stanket { $count } heulier
+        [few] { -brand-product-name } en deus stanket { $count } heulier
+        [many] { -brand-product-name } en deus stanket { $count } heulier
+       *[other] { -brand-product-name } en deus stanket { $count } heulier
+    }
+trustpanel-tracking-content-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus aotreet { $count } heulier
+        [two] { -brand-product-name } en deus aotreet { $count } heulier
+        [few] { -brand-product-name } en deus aotreet { $count } heulier
+        [many] { -brand-product-name } en deus aotreet { $count } heulier
+       *[other] { -brand-product-name } en deus aotreet { $count } heulier
+    }
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
 trustpanel-site-issue-step-vpn = VPN enframmet
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-no-trackers-header-redesign = Heulier ebet kavet el lec’hienn-mañ
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

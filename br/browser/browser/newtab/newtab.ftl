@@ -98,6 +98,24 @@ home-prefs-weather-header-srd =
 home-prefs-support-firefox-header-srd =
     .label = Skoazellit { -brand-product-name }
 
+## Privacy widget — count readout
+
+# Label shown under the large tracker-count number, appearing like:
+# Line 1: 86
+# Line 2: Trackers blocked today
+# Translations can be adjusted to "Today's blocked trackers" or something
+# similar if this fixed order causes issues.
+# Variables:
+#   $count (number) - Number of trackers blocked today
+newtab-privacy-trackers-blocked-today =
+    { $count ->
+        [one] Heulier stanket hiziv
+        [two] Heulierien stanket hiziv
+        [few] Heulierien stanket hiziv
+        [many] Heulierien stanket hiziv
+       *[other] Heulierien stanket hiziv
+    }
+
 ## Privacy widget — promotional messages
 ##
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each

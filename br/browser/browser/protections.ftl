@@ -248,6 +248,16 @@ bar-tooltip-cryptominer =
            *[other] { $count } kriptogleuzer ({ $percentage }%)
         }
     .title = Kriptogleuzerien
+# Variables:
+#   $count (Number) - Number of trackers blocked
+privacy-metrics-trackers =
+    { $count ->
+        [one] { $count } heulier
+        [two] { $count } heulier
+        [few] { $count } heulier
+        [many] { $count } heulier
+       *[other] { $count } heulier
+    }
 
 ## VPN promo card and banner
 

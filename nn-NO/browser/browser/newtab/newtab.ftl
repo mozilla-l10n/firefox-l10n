@@ -598,6 +598,12 @@ newtab-widget-wrexhamafc-view-fixtures = Speleplan
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Bakgrunnsbilde
 
+## “About” dialog showing information on a custom widget.
+
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Oppdatert
+newtab-widget-about-close-button = Lat att
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 
