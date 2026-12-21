@@ -80,6 +80,14 @@ css-border-radius-too-large-dotted = সীমান্তৰ ব্যাসা
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = অবৈধ মাৰ্কআপ: <{ $childTag }> ক <{ $parentTag }> ৰ সন্তান হিচাপে অনুমোদিত নহয়।
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = অবৈধ মাৰ্কআপ: <{ $tagName }/> টেগৰ বাবে সন্তানৰ ভুল সংখ্যা।
+mathml-duplicate-mprescripts = অবৈধ মাৰ্কআপ: <mmultiscripts/> ত এটাতকৈ বেছি <mprescripts/>।
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = অবৈধ মাৰ্কআপ: <mmultiscripts/> ত এটা ভিত্তি উপাদান আশা কৰা হৈছিল।  এটাও পোৱা নগল।
