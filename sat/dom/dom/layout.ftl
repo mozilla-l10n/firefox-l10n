@@ -114,3 +114,31 @@ css-media-query-invalid-feature-value = ᱢᱤᱰᱤᱭᱟ ᱵᱟᱝᱟᱜ ᱞ�
 
 css-border-radius-too-large-dashed = ᱵᱚᱰᱚᱨ ᱨᱮᱰᱤᱭᱚᱥ ᱫᱚ ‘dashed’ ᱥᱴᱤᱭᱤᱞ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤᱜᱮ ᱢᱟᱨᱟᱝ ᱟ (ᱞᱤᱢᱤᱴ ᱫᱚ 100000px ᱠᱟᱱᱟ) ᱾ ᱥᱚᱞᱤᱰ ᱞᱮᱠᱷᱟ ᱨᱤᱱᱰᱚᱨᱤᱝ ᱾
 css-border-radius-too-large-dotted = ᱵᱚᱰᱚᱨ ᱨᱮᱰᱤᱭᱚᱥ ᱫᱚ ‘dotted’ ᱥᱴᱤᱭᱤᱞ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤᱜᱮ ᱢᱟᱨᱟᱝ ᱟ (ᱞᱤᱢᱤᱴ ᱫᱚ 100000px ᱠᱟᱱᱟ) ᱾ ᱥᱚᱞᱤᱰ ᱞᱮᱠᱷᱟ ᱨᱤᱱᱰᱚᱨᱤᱝ ᱾
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱜᱟᱣ: <{ $childTag }> ᱫᱚ <{ $parentTag }> ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱜᱤᱫᱨᱟᱹ ᱞᱮᱠᱟ ᱵᱟᱛᱟᱣ ᱵᱟᱝ ᱮᱢ᱾
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱜᱟᱣ: <{ $tagName }/> ᱛᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱜᱤᱫᱨᱟᱹ ᱠᱚᱣᱟᱜ ᱵᱟᱝ ᱥᱩᱦᱤ ᱞᱮᱠᱷᱟ᱾
+mathml-duplicate-mprescripts = ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱜᱟᱣ: ᱢᱤᱫ ᱠᱷᱚᱱ ᱰᱷᱮᱨ <mprescripts/> ᱨᱮ <mmultiscripts/> ᱾
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱜᱟᱣ: <mmultiscripts/> ᱨᱮ ᱵᱟᱹᱭᱥᱟᱹᱣ ᱡᱤᱱᱤᱥ ᱢᱤᱫ ᱳᱱᱟ ᱩᱛᱟᱹᱨ ᱟᱸᱥ ᱞᱮᱱᱟ᱾ ᱡᱟᱦᱟᱸᱱᱟᱜ ᱵᱟᱭ ᱧᱟᱢ ᱞᱮᱱᱟ᱾
+mathml-sub-sup-mismatch = ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱪᱤᱱᱦᱟᱹ ᱞᱟᱜᱟᱣ: ᱵᱟᱝ ᱯᱩᱨᱟᱹᱣ ᱠᱷᱩᱸᱴ ᱪᱤᱠᱤ /ᱢᱟᱨᱟᱝ ᱪᱤᱠᱤ ᱡᱚᱲ <mmultiscripts/> ᱨᱮ᱾
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = ᱜᱚᱱᱚᱝ ᱵᱮᱭᱟᱱ ᱮᱢ ᱨᱮ ᱵᱷᱩᱞ '{ $value }' ᱞᱟᱹᱜᱤᱫ '{ $attribute }' <{ $tagName }/> ᱨᱮᱭᱟᱜ ᱜᱟᱞᱟᱝ᱾ ᱜᱟᱞᱟᱝ ᱟᱲᱟᱜ ᱠᱟᱜ ᱱᱟ ᱾
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = ᱜᱚᱱᱚᱝ ᱵᱮᱭᱟᱱ ᱮᱢ ᱨᱮ ᱵᱷᱩᱞ '{ $value }' ᱞᱟᱹᱜᱤᱫ '{ $attribute }' ᱜᱟᱞᱟᱝ᱾ ᱜᱟᱞᱟᱝ ᱟᱲᱟᱜ ᱠᱟᱜ ᱱᱟ᱾
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML ᱜᱟᱞᱟᱝ ᱜᱚᱱᱚᱝ ᱵᱮᱭᱟᱱ ᱮᱢ ᱨᱮ ᱵᱷᱩᱞ ‘{ $value }’ ᱡᱤᱞᱤᱧ ᱞᱮᱠᱟ ᱛᱮ᱾  ᱜᱟᱞᱟᱝ ᱟᱲᱟᱜ ᱠᱟᱜ ᱱᱟ᱾
