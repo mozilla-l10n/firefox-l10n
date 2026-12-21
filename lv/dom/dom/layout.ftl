@@ -125,3 +125,23 @@ css-media-query-invalid-feature-value = Atrasta nederīga mēdiju izteiksmes vē
 
 css-border-radius-too-large-dashed = Robežu rādiuss ir pārāk liels ‘dashed’ stilam (limits ir 100000px). Attēlo, kā solid.
 css-border-radius-too-large-dotted = Robežu rādiuss ir pārāk liels ‘dotted’ stilam (limits ir 100000px). Attēlo, kā solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Nederīgs formatējums: Tika gaidīts tieši viens bāzes elements iekš <mmultiscripts/>. Netika atrasts neviens.
+mathml-sub-sup-mismatch = Nederīgs formatējums: Nepilnīgs subscript/superscript pāris iekš <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Kļūda apstrādājot '{ $attribute }' atribūta vērtību '{ $value }' <{ $tagName }/>.  Atribūts tiek ignorēts.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Kļūda apstrādājot '{ $attribute }' atribūta vērtību '{ $value }'.  Atribūts tiek ignorēts.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Kļūda apstrādājot MathML atribūta vērtību '{ $value }' kā garumu.  Atribūts tiek ignorēts.
