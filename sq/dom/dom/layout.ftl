@@ -110,3 +110,23 @@ css-media-query-invalid-feature-value = U gjet vlerë e pavlefshme për veçori 
 
 css-border-radius-too-large-dashed = Rrezja e anës është shumë e gjerë për stilin ‘me vija’ (kufiri është 100000px). Po vizatohet si e mbushur.
 css-border-radius-too-large-dotted = Rrezja e anës është shumë e gjerë për stilin ‘me pika’ (kufiri është 100000px). Po vizatohet si e mbushur.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = "Markup" i pavlefshëm: Pritej saktësisht një element Base në <mmultiscripts/>.  Nuk u gjet ndonjë.
+mathml-sub-sup-mismatch = "Markup" i pavlefshëm: Çift subscript/superscript i paplotë te <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Gabim gjatë përtypjes së vlerës '{ $value }' për atributin '{ $attribute }' e <{ $tagName }/>.  Atributi u shpërfill.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Gabim gjatë përtypjes së vlerës '{ $value }' për atributin '{ $attribute }'.  Atributi u shpërfill.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Gabim gjatë përtypjes së vlerës për atributin MathML '{ $value }' si gjatësi.  Atributi u shpërfill.
