@@ -121,3 +121,23 @@ css-media-query-invalid-feature-value = Najdena neveljavna vrednost lastnosti me
 
 css-border-radius-too-large-dashed = Polmer obrobe je prevelik za slog 'črtkano' (omejitev je 100.000 pik). Izrisan bo v polnem slogu.
 css-border-radius-too-large-dotted = Polmer obrobe je prevelik za slog 'pikčasto' (omejitev je 100.000 pik). Izrisan bo v polnem slogu.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Napaka pri označevanju: pričakovan natančno en element Base v <mmultiscripts/>, vendar najden noben.
+mathml-sub-sup-mismatch = Napaka pri označevanju: nedokončan par podpisano/nadpisano v <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Napaka pri razčlenjevanju vrednosti '{ $value }' za atribut '{ $attribute }' elementa <{ $tagName }/>. Atribut prezrt.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Napaka pri razčlenjevanju vrednosti '{ $value }' za atribut '{ $attribute }'. Atribut prezrt.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Napaka pri razčlenjevanju vrednosti atributa MathML '{ $value }' kot dolžine. Atribut prezrt.
