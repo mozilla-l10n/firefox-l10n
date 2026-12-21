@@ -43,6 +43,9 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
     .label = أزِل الـ VPN من شريط الأدوات
 ipprotection-feature-introduction-button-get-started = ابدأ
 
+## Callout shown when the user opens a private browsing window
+
+
 ## Summer promo offramp callout buttons
 
 ipprotection-summer-promo-offramp-get-subscription-button = احصل على { -mozilla-vpn-brand-name }
@@ -73,6 +76,9 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = رفض
 
 ipprotection-holiday-promo-secondary-button = رفض
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -90,6 +96,16 @@ site-exclusion-toggle-disabled-1 =
 site-exclusion-toggle-description = الموقع لا يعمل؟ حاول إيقاف تشغيل VPN.
 ipprotection-settings-link =
     .label = الإعدادات
+
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = ال VPN مفعّل
 
 ## Status card
 
@@ -114,6 +130,9 @@ ipprotection-connection-status-connecting-1 = يتصل VPN...
     .aria-label = يتصل VPN...
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = عطّل
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
 
 ## Location controls
 
