@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = Kantradius er for stor for ‘prikket’ st
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Ugyldig oppmerking: <{ $childTag }> er ikke tillat som barn av <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ugyldig oppmerking: Feil antall barn i <{ $tagName }/>-merkelapp.
+mathml-duplicate-mprescripts = Ugyldig oppmerking: Mer enn en <mprescripts/> i <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Ugyldig oppmerking: Forventet bare ett Base-element i <mmultiscripts/>.  Fant ingen.
