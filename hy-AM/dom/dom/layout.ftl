@@ -107,6 +107,14 @@ css-border-radius-too-large-dotted = Սահմանի շառավղը չափազա�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Անվավեր նշարկում ՝ <{ $childTag }> չի թույլատրվում որպես <{ $parentTag }>-ի ժառանգ։
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Անվավեր նշարկում ՝ <{ $tagName }/> պիտակի համար հետնորդների սխալ քանակ։
+mathml-duplicate-mprescripts = Անվավեր նշարկում ՝ մեկից ավելի <mprescripts/> <mmultiscripts/>-ում։
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Անվավեր նշարկում ՝ <mmultiscripts/>-ում սպասվում էր ճիշտ մեկ Base (Հենակետ) տարր: Ոչ մի հատ չհայտնաբերվեց:
