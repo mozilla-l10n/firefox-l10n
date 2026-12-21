@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Odnaleziono nieprawidłową wartość ce
 
 css-border-radius-too-large-dashed = Promień obramowania jest zbyt duży dla stylu „dashed” (limit to 100000 px), wyświetlanie jako „solid”.
 css-border-radius-too-large-dotted = Promień obramowania jest zbyt duży dla stylu „dotted” (limit to 100000 px), wyświetlanie jako „solid”.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Nieprawidłowa składnia: „<{ $childTag }>” nie może być elementem potomnym „<{ $parentTag }>”.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Nieprawidłowa składnia: niewłaściwa liczba elementów podrzędnych elementu „<{ $tagName }/>”.
+mathml-duplicate-mprescripts = Nieprawidłowa składnia: więcej niż jeden znacznik „<mprescripts/>” w elemencie „<mmultiscripts/>”.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Nieprawidłowa składnia: oczekiwano dokładnie jednego elementu bazowego w <mmultiscripts/>. Nie odnaleziono żadnego.
+mathml-sub-sup-mismatch = Nieprawidłowa składnia: niekompletna para „subscript”-„superscript” w „<mmultiscripts/>”.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Błąd przetwarzania wartości „{ $value }” dla atrybutu „{ $attribute }” elementu „<{ $tagName }/>”. Atrybut zignorowany.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Błąd przetwarzania wartości „{ $value }” dla atrybutu „{ $attribute }”. Atrybut zignorowany.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Błąd przetwarzania wartości „{ $value }” atrybutu MathML jako długości. Atrybut zignorowany.

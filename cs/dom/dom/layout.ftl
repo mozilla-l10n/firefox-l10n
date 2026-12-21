@@ -123,3 +123,31 @@ css-media-query-invalid-feature-value = Nalezena neplatná hodnota vlastnosti v 
 
 css-border-radius-too-large-dashed = Hodnota poloměru ohraničení je příliš vysoká pro styl ‘dashed’ (limit je 100000 px). Vykresleno jako nepřerušované.
 css-border-radius-too-large-dotted = Hodnota poloměru ohraničení je příliš vysoká pro styl ‘dotted’ (limit je 100000 px). Vykresleno jako nepřerušované.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Neplatný zápis: <{ $childTag }> nemůže být potomkem <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Neplatný zápis: Nesprávný počet potomků značky <{ $tagName }/>.
+mathml-duplicate-mprescripts = Neplatný zápis: Více než jedna značka <mprescripts/> v <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Neplatný zápis: Očekáván právě jeden „base“ prvek v <mmultiscripts/>. Žádný nebyl nalezen.
+mathml-sub-sup-mismatch = Neplatný zápis: Nekompletní pár v <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Chyba při parsování hodnoty „{ $value }“ v atributu „{ $attribute }“ značky <{ $tagName }/>. Atribut byl ignorován.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Chyba při parsování hodnoty „{ $value }“ v atributu „{ $attribute }“. Atribut byl ignorován.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Chyba při parsování hodnoty atributu „{ $value }“ jako délky. Atribut byl ignorován.

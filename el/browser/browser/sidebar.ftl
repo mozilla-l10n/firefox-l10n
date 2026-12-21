@@ -18,6 +18,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = Αλλαγή μεγέθους πλαϊνής γραμμής
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = Ομάδα χωρίς όνομα
 
 ## Labels for sidebar history panel
 
@@ -355,11 +359,11 @@ sidebar-opentabs-window-header =
     .heading = Παράθυρο { $winID }
 sidebar-bookmarks-title = Σελιδοδείκτες
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Ομάδα χωρίς όνομα
 # Variables:
 #   $linkCount (Number) - The number of links in the tab group.
 sidebar-syncedtabs-context-copy-tab-group-links =

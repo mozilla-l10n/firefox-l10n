@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Βρέθηκε μη έγκυρη τιμ�
 
 css-border-radius-too-large-dashed = Η ακτίνα των ορίων είναι πολύ μεγάλη για το στυλ ‘dashed’ (το όριο είναι 100000px). Απόδοση ως στερεό.
 css-border-radius-too-large-dotted = Η ακτίνα των ορίων είναι πολύ μεγάλη για το στυλ ‘dotted’ (το όριο είναι 100000px). Απόδοση ως στερεά.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Μη έγκυρη σήμανση: το <{ $childTag }> δεν επιτρέπεται ως παιδί του <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Μη έγκυρη σήμανση: εσφαλμένος αριθμός παιδιών για την ετικέτα <{ $tagName }/>.
+mathml-duplicate-mprescripts = Μη έγκυρη σήμανση: περισσότερα από ένα <mprescripts/> στο <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Μη έγκυρη σήμανση: αναμενόταν ακριβώς ένα στοιχείο ως Βάση στην <mmultiscripts/>.  Δεν βρέθηκε κανένα.
+mathml-sub-sup-mismatch = Μη έγκυρη σήμανση: ελλιπές ζεύγος δείκτη/εκθέτη στο <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Σφάλμα κατά την ανάλυση της τιμής «{ $value }» της ιδιότητας «{ $attribute }» στην <{ $tagName }/>.  Η ιδιότητα αγνοήθηκε.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Σφάλμα κατά την ανάλυση της τιμής «{ $value }» της ιδιότητας «{ $attribute }».  Η ιδιότητα αγνοήθηκε.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Σφάλμα κατά την ανάλυση της τιμής «{ $value }» ως μήκος της ιδιότητας MathML.  Η ιδιότητα αγνοήθηκε.

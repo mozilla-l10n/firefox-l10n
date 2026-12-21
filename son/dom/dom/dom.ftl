@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = Karfu koonu kaŋ bisa nda getElementById().
 dom-document-write-ignored = Ciyari foo document.write() se ka hun tarayhere waati-waati šigira dumi murayndi.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Hinna manti naatante { $value } fesu-feršiyan { $attribute } alhaali.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

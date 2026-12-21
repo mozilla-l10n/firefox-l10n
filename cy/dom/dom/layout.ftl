@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = Canfod gwerth annilys ar gyfer nodwedd c
 
 css-border-radius-too-large-dashed = Mae radiws yr ymyl yn rhy fawr ar gyfer arddull toredig (y terfyn yw 100000px). Rendro fel solet.
 css-border-radius-too-large-dotted = Mae radiws yr ymyl yn rhy fawr ar gyfer arddull dotiog (y terfyn yw 100000px). Rendro fel solet.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Nod annilys: Nid yw <{ $childTag }> yn cael ei ganiatáu fel plentyn <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Tagio annilys: Nifer anghywir o blant ar gyfer tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Tagio annilys: Mwy nag un <mprescripts/>yn <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Iaith tagio annilys: Disgwyl un elfen Sail yn <mmultiscripts/>.  Canfod dim.
+mathml-sub-sup-mismatch = Tagio annilys: : Pâr uwchysgrif/isysgrif anghyflawn yn <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Gwall wrth ddidoli'r gwerth priodoledd '{ $value }' am '{ $attribute }' <{ $tagName }/>.  Anwybyddwyd y briodoledd.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Gwall wrth ddidoli'r gwerth priodoledd '{ $value }' for '{ $attribute }'.  Anwybyddwyd y briodoledd.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Gwall wrth ddidoli gwerth priodoledd MathML '{ $value }' fel hyd.  Anwybyddwyd y briodoledd.

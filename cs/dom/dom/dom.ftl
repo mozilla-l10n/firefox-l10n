@@ -28,6 +28,15 @@ dom-svg-reference-loop = SVG <{ $tagName }> s ID „{ $id }“ obsahuje cyklick�
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Řetězec referencí SVG <{ $tagName }> je moc dlouhý a byl opuštěn u prvku s ID „{ $id }“.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Neočekávaná hodnota { $value } při parsování atributu { $attribute }.
+# “<?{ $target }?>” is an XML processing instruction, and the prolog is the part
+# of an XML document before its root element.
+# Variables:
+#   $target (String) - Target of the processing instruction, e.g. “csp”.
+dom-xul-processing-instruction-not-in-prolog = Procesní instrukce <?{ $target }?> nemá žádný efekt mimo prolog.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

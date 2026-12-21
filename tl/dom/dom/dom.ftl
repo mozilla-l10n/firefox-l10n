@@ -21,6 +21,10 @@ dom-svg-reference-loop = Ang SVG <{ $tagName }> na may ID “{ $id }” ay may r
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = May isang SVG <{ $tagName }> reference chain na masyadong mahaba ay inabandona sa element na may ID “{ $id }”.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Hindi inaasahang halaga na { $value } sa pag-parse ng { $attribute } attribute.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

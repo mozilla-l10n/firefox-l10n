@@ -24,6 +24,10 @@ dom-svg-reference-loop = L’element SVG <{ $tagName }> amb l’ID “{ $id }”
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = Una cadena de referéncia SVG <{ $tagName }> es tròp longa e es estada arrestada al nivèl de l’element que l’identifiant es « { $id } ».
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Valor { $value } inesperada al moment de l'analisi de l'atribut { $attribute }.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

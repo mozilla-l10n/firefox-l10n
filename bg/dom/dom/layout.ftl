@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = Атрибутът „coords“ на �
 layout-image-map-poly-wrong-number-of-coords = Атрибутът „coords“ на етикета <area shape="poly"> не е във формата „x1,y1,x2,y2…“.
 layout-image-map-poly-odd-number-of-coords = Атрибутът „coords“ на етикета <area shape="poly"> има липсваща координата „y“ (правилният формат е „x1,y1,x2,y2…“).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = Неочакван токен вътре в @na
 css-keyframes-bad-name = Очакваше се идентификатор на име на правило @keyframes.
 css-unknown-font-face-descriptor = Неизвестен дескриптор „{ $snippet }“ в правило @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,31 @@ css-media-query-invalid-feature-value = Невалидна стойност за
 
 css-border-radius-too-large-dashed = Радиусът на рамката е твърде голям за „dashed“ (при ограничение от 100000px). Рамката ще се показва плътна.
 css-border-radius-too-large-dotted = Радиусът на рамката е твърде голям за „dotted“ (при ограничение от 100000px). Рамката ще се показва плътна.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Невалидно маркиране: Не е позволено <{ $childTag }> да е наследник на <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Невалидно маркиране: Неправилен брой наследници на елемента <{ $tagName }/>.
+mathml-duplicate-mprescripts = Невалидно маркиране: Повече от един <mprescripts/> в <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Невалидно маркиране: Очакваше се точно един елемент Base в <mmultiscripts/>.  Нямаше никакви елементи.
+mathml-sub-sup-mismatch = Невалидно маркиране: Незавършена двойка subscript/superscript в <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Грешка при разпознаването на стойността „{ $value }“ за атрибута „{ $attribute }“ на <{ $tagName }/>.  Атрибутът е пренебрегнат.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Грешка при разпознаването на стойността „{ $value }“ за атрибута „{ $attribute }“. Атрибутът е пренебрегнат.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Стойността на атрибута на MathML „{ $value }“ е неразпозната като дължина. Атрибутът е пренебрегнат.

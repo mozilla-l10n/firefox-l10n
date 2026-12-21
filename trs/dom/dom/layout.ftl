@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = Sa atributo “coords” riña etiquet
 layout-image-map-poly-wrong-number-of-coords = Sa atributo “coords” riña etiqueta <area shape="poly"> nitaj si huaj 'ngà formato “x1,y1,x2,y2 …”.
 layout-image-map-poly-odd-number-of-coords = Sa atributo “coords” riña etiqueta <area shape="poly"> gachín a'ngo sa rukù ni'in “y” c (formato hua hu'é “x1,y1,x2,y2 …”).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = 'Ngò token nit si Hua hue'è 'ninj siganinj @n
 css-keyframes-bad-name = Sa nani'īn si yugui regla @keyframes.
 css-unknown-font-face-descriptor = Se sa ni'ìn huin deskritor na '{ $snippet }' riña regla @font-face rule.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -79,3 +86,31 @@ css-media-query-invalid-feature-value = Nitaj si hua hue'è sa nikaj ñu'unj med
 
 css-border-radius-too-large-dashed = Ûta yachij ma guenda ‘dashed’ (dà hiuj ga'ue huin 100000 px). Sa ran doj.
 css-border-radius-too-large-dotted = Ûta yachij ma guenda ‘dotted’ (dà hiuj ga'ue huin 100000 px). Sa ran doj.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Se sa ni'ñanj huin ma: <{ $childTag }> si ga'ue gatu da'nī <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Se sa ni'ñanj huin ma: nitaj si hua hue'è nej da'nì ma <{ $tagName }/>.
+mathml-duplicate-mprescripts = Se sa ni'ñanj huin ma: Ga'ì ma nū <mprescripts/> ma riña <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Se sa ni'ñanj huin ma: Si ana'uij ma 'ngo sa ni'nanj <mmultiscripts/>.  Nū nari'ij.
+mathml-sub-sup-mismatch = Se sa ni'ñanj huin ma: nitaj si huaos hue'è huej subíndice/superíndice riña <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Gire' ma 'ngà nadigi'ñù ma daj du'ue '{ $value }' guenda atributo '{ $attribute }' si'iaj <{ $tagName }/>. Nū gi'iaj guenda ma atributo.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Gire' ma 'ngà nadigi'ñù ma daj du'ue '{ $value }' guenda atributo '{ $attribute }'. Nū gi'iaj guenda ma atributo.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Gire' ma 'ngà nadigi'ñù ma daj du'ue si atributo MathML '{ $value }' guenda ye'ê ma. Nū gi'iaj guendaj atributo na.

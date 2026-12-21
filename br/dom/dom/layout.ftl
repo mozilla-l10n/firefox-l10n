@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = An doareenn "coords" eus ar c'hlav <ar
 layout-image-map-poly-wrong-number-of-coords = An doareenn "coords" eus ar c'hlav <area shape="poly"> n'eo ket er mentrezh "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = Gant an doareenn ”coords” eus ar c'hlav <area shape="poly"> e vank ar ”y” diwezhañ (ar mentrezh reizh zo: ”x1,y1,x2,y2…”).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -50,6 +53,10 @@ css-keyframes-bad-name = Gortozet e oa un naoudi evit anv ar reolenn @keyframes.
 css-import-rule-disallowed = Ar reolennoù @import n'int ket talvoudek evit ar poent er follennoù stil savet.
 css-unknown-font-face-descriptor = Taolenner '{ $snippet }' dianav e-barzh ar reolenn @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -82,3 +89,31 @@ css-media-query-invalid-feature-value = Kavet ez eus bet ur werzh didalvoudek ev
 
 css-border-radius-too-large-dashed = Re ledan eo skin ar riblenn evit ar stil ‘dashed’ (100000piksel eo ar vevenn). Deouezañ evel unvan .
 css-border-radius-too-large-dotted = Re ledan eo skin ar riblenn evit ar stil ‘dotted’ (100000piksel eo ar vevenn). Deouezañ evel unvan.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Klav didalvoudek: <{ $childTag }> n'eo ket aotreet evel bugel eus <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Klav didalvoudek: direizh eo an niver a vugale evit ar c'hlav <{ $tagName }/>.
+mathml-duplicate-mprescripts = Klav didalvoudek: kavet ez eus bet meur a glav <mprescripts/> e-barzh <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Klav didalvoudek: gortozet e oa un elfenn Base rik-ha-rik e-barzh <mmultiscripts/>. N'eo ket bet kavet hini ebet.
+mathml-sub-sup-mismatch = Klav didalvoudek: diglok eo ar c'houblad subscript/superscript e-barzh <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Fazi e-pad dezrannañ ar werzh '{ $value }' evit an doareenn '{ $attribute }' eus <{ $tagName }/>. Laosket eo bet an doareenn a-gostez.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Fazi e-pad dezrannañ ar werzh '{ $value }' evit an doareenn '{ $attribute }'. Laosket eo bet an doareenn a-gostez.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Fazi e-pad dezrannañ ar werzh doareenn MathML '{ $value }' evel hirder. Laosket eo bet an doareenn a-gostez.

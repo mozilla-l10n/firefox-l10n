@@ -24,6 +24,10 @@ dom-svg-reference-loop = SVG <{ $tagName }> su ID „{ $id }“ turi ciklinę nu
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> nuorodų grandinė, kuri yra per ilga, buvo nutraukta ties elementu su ID „{ $id }“.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Nelaukta reikšmė „{ $value }“, analizuojant „{ $attribute } savybę.“
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

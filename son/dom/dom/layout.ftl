@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = "coords" alhaali <area shape="circle">
 layout-image-map-poly-wrong-number-of-coords = "coords" alhaali <area shape="poly"> kanjoo še šii "x1,y1,x2,y2 …" takari ra.
 layout-image-map-poly-odd-number-of-coords = "coords" alhaali <area shape="poly"> kanjoo še ši duwandi "y" dobu koraa ra (takari boryaa ti "x1,y1,x2,y2 …").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -44,6 +47,10 @@ css-unknown-at-rule = Mana-bayrante at-rule wala firka fesu-feršiyan at-rule '{
 css-namespace-unexpected-token = Tammaasa manti naatante @namespace: '{ $snippet }' gundoo ra.
 css-keyframes-bad-name = Šilbayhaya naatante @keyframes ašariya maaɲoo še.
 css-unknown-font-face-descriptor = Šigira-dumi šilbaykaw šibayante '{ $snippet }' goo @font-face rule ra.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -75,3 +82,31 @@ css-media-query-invalid-feature-value = Duwante hinna laala alhabar goyjinay alh
 
 css-border-radius-too-large-dashed = Hirri humekarfu ga hansa ka hay ‘dashed’ fasaloo se (fellaa ti 100000px). Willandi sanda haya šenda.
 css-border-radius-too-large-dotted = Hirri humekarfu ga hansa ka hay ‘dotted’ fasaloo se (fellaa ti 100000px). Willandi sanda haya šenda.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Kalimaɲaa kunahaw laala: <{ $childTag }> ši nda fonda ka tee ize <{ $parentTag }> še.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Kalimaɲaa kunahaw laala: ize hinna leybante <{ $tagName }/>kanji še.
+mathml-duplicate-mprescripts = Kalimaɲaa kunahaw laala: ga bisa <mprescripts/> foo <mmultiscripts/> ra.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Kalimaɲaa kunahaw laala: naatandi alhakiika ra ganda hayiize <mmultiscripts/> ra.  Kul mana duwandi.
+mathml-sub-sup-mismatch = Kalimaɲaa kunahaw laala: subscript/superscript ihinka <mmultiscripts/> ra.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Firka bangay '{ $value }' hinnaa fesu-fesuyan ra '{ $attribute }' alhaaloo še <{ $tagName }/> še. Alhaali murante.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Firka bangay '{ $value }' hinnaa fesu-fesuyan ra '{ $attribute }' alhaaloo še. Alhaali murante.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Firka bangay MathML alhaaloo hinnaa '{ $value }' kuuyan še.  Alhaali murante.

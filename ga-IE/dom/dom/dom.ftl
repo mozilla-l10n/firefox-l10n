@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = Tugadh teaghrán folamh do getElementById().
 dom-document-write-ignored = Rinneadh neamhaird de ghlao document.write() ó script sheachtrach a bhí lódáilte go haisioncronach.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Luach { $value } nach rabhthas ag súil leis agus aitreabúid { $attribute } á parsáil.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

@@ -122,3 +122,31 @@ css-media-query-invalid-feature-value = S-a găsit o valoare nevalidă pentru fu
 
 css-border-radius-too-large-dashed = Border radius este prea mare pentru stilul „dashed” (limita este 100000px). Se redă ca solid.
 css-border-radius-too-large-dotted = Border radius este prea mare pentru stilul „dotted” (limita este 100000px). Se redă ca solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcaj nevalid: <{ $childTag }> nu este permis ca copil al <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcaj nevalid: Număr incorect de copii pentru eticheta <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcaj nevalid: Mai mult de un <mprescripts/> în <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Marcaj nevalid: Se aștepta exact un element de bază în <mmultiscripts/>.  Nu s-a găsit niciunul.
+mathml-sub-sup-mismatch = Marcaj nevalid: Pereche incompletă de indice/exponent în <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Eroare la analizarea valorii '{ $value }' pentru atributul '{ $attribute }' al <{ $tagName }/>. Atribut ignorat.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Eroare la analizarea valorii '{ $value }' pentru atributul '{ $attribute }'.  Atribut ignorat.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Eroare la interpretarea valorii atributului MathML '{ $value }' ca lungime. Atribut ignorat.

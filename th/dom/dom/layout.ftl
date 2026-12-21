@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = พบค่าของคุณลั�
 
 css-border-radius-too-large-dashed = รัศมีเส้นขอบใหญ่เกินไปสำหรับสไตล์ ‘dashed’ (ขีดจำกัดคือ 100000px) จึงแสดงผลแบบ solid
 css-border-radius-too-large-dotted = รัศมีเส้นขอบใหญ่เกินไปสำหรับสไตล์ ‘dotted’ (ขีดจำกัดคือ 100000px) จึงแสดงผลแบบ solid
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = มาร์กอัพไม่ถูกต้อง: <{ $childTag }> ไม่ได้รับอนุญาตให้เป็น child ของ <{ $parentTag }>
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = มาร์กอัพไม่ถูกต้อง: จำนวนของ children สำหรับแท็ก <{ $tagName }/> ไม่ถูกต้อง
+mathml-duplicate-mprescripts = มาร์กอัพไม่ถูกต้อง: มี <mprescripts/> มากกว่าหนึ่งใน <mmultiscripts/>
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = มาร์กอัพไม่ถูกต้อง: คาดหวัง Base element ตัวเดียวที่ถูกต้องใน <mmultiscripts/>  ไม่พบอะไรเลย
+mathml-sub-sup-mismatch = มาร์กอัพไม่ถูกต้อง: คู่ของ subscript/superscript ใน <mmultiscripts/> ไม่สมบูรณ์
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = ข้อผิดพลาดในการแจงค่า '{ $value }' สำหรับ '{ $attribute }' แอตทริบิวต์ของ <{ $tagName }/>  แอตทริบิวต์ถูกเพิกเฉย
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = ข้อผิดพลาดในการแจงค่า '{ $value }' สำหรับ '{ $attribute }' แอตทริบิวต์  แอตทริบิวต์ถูกเพิกเฉย
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = ข้อผิดพลาดในการแจงค่าแอตทริบิวต์ MathML '{ $value }' เป็นความยาว  แอตทริบิวต์ถูกเพิกเฉย

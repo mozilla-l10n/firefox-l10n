@@ -122,3 +122,31 @@ css-media-query-invalid-feature-value = მოიძებნა მცდარ
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = არასწორი კორექტურა: <{ $childTag }> <{ $parentTag }>-ის ბავშვად დაშვებული არაა.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = არასწორი კორექტურა: შვილობილი ელემენტების დაუშვებელი რაოდენობა <{ $tagName }/> ტეგში.
+mathml-duplicate-mprescripts = არასწორი კორექტურა: <mmultiscripts/>-ში ერთზე მეტია <mprescripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = არასწორი გაფორმება: <mmultiscripts/>-ში უნდა იყოს ზუსტად ერთი საწყისი ელემენტი.  ვერცერთი ვერ მოინახა.
+mathml-sub-sup-mismatch = არასწორი მონიშვნა: <mmultiscripts/>-ში subscript/superscript წყვილი არასრულია.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/>ის '{ $attribute }' თვისებისთვის '{ $value }' მნიშვნელობის გარჩევის შეცდომა.  თვისება უგულებელყოფილია.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = ‘{ $attribute }’ თვისების ‘{ $value }’ მნიშვნელობის გარჩევის შეცდომა.  თვისება უგულებელყოფილია.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = შეცდომა, MathML-თვისების მნიშვნელობის ‘{ $value }’ სიგრძედ გარჩევისას.  თვისება უგულებელყოფილია.

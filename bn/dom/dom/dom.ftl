@@ -17,6 +17,10 @@ dom-performance-observer-no-valid-entry-types = কোনো বৈধ এন্
 #   $tagName (String) - Tag name of the element that starts the loop.
 #   $id (String) - ID of the element.
 dom-svg-reference-loop = আইডি “{ $tagName }” এর SVG <{ $id }> এর রেফারেন্স লুপ আছে।
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = { $attribute } বৈশিষ্ট্য পার্স করার সময় অপ্রত্যাশিত মান { $value } পাওয়া গিয়েছে।
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

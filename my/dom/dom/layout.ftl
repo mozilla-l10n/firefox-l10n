@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> စာအမှ�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုဟာ "x1,y1,x2,y2 …" အမျိုးအစားထဲမှာ မရှိဘူး။
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> စာအမှတ်ရဲ့ "coords" တွက်ချက်မှုမှာ နောက်ဆုံး "y" ဆုံချက် ပျောက်ဆုံးနေတယ် (အမျိုးအစား အမှန်က "x1,y1,x2,y2 …" ဖြစ်တယ်)။
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -44,6 +47,10 @@ css-unknown-at-rule = Unrecognized at-rule or error parsing at-rule '{ $snippet 
 css-namespace-unexpected-token = @namespace ထဲမှ မမျှော်လင့်ထားတဲ့ အမှတ်အသား '{ $snippet }'.
 css-keyframes-bad-name = @keyframes စည်းမျဉ်းအမည်အတွက် identifier ကို မျှော်မှန်းထားသည်။
 css-unknown-font-face-descriptor = @font-face စည်းကမ်းထဲမှ အမည်မသိ ဖေါ်ပြကိရိယာ '{ $snippet }'။
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -75,3 +82,31 @@ css-media-query-invalid-feature-value = မီဒီယာ အင်္ဂါရ
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = မက္ကပ်အရေးအသား မှားနေသည်။ <{ $childTag }> သည် <{ $parentTag }> အောက်တွင် ရှိမနေရပါ။
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Invalid markup: Incorrect number of children for <{ $tagName }/> tag.
+mathml-duplicate-mprescripts = Invalid markup: More than one <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.
+mathml-sub-sup-mismatch = Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.

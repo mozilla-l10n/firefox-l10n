@@ -124,3 +124,31 @@ css-media-query-invalid-feature-value = Ortam özelliği için geçersiz değer 
 
 css-border-radius-too-large-dashed = ‘dashed’ stili için kenar yarıçapı çok geniş (limit 100000px). solid olarak render ediliyor.
 css-border-radius-too-large-dotted = ‘dotted’ stili için kenar yarıçapı çok geniş (limit 100000px). solid olarak render ediliyor.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Geçersiz işaretleme: <{ $childTag }>, <{ $parentTag }> altında kullanılamaz.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Geçersiz işaretleme: <{ $tagName }/> etiketi için hatalı alt eleman sayısı.
+mathml-duplicate-mprescripts = Geçersiz işaretleme: <mmultiscripts/> içinde birden fazla <mprescripts/> var.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Geçersiz işaretleme: <mmultiscripts/> içinde bir adet Base elemanı bekleniyordu, bulunamadı.
+mathml-sub-sup-mismatch = Geçersiz işaretleme: <mmultiscripts/> içinde eksik as/üs çifti.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> için ‘{ $attribute }’ özniteliğinin ‘{ $value }’ değeri işlenirken hata oluştu.  Öznitelik görmezden gelindi.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = ‘{ $attribute }’ özniteliğinin ‘{ $value }’ değeri işlenirken hata oluştu.  Öznitelik görmezden gelindi.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML öznitelik değeri ‘{ $value }’ uzunluk olarak işlenirken hata oluştu.  Öznitelik görmezden gelindi.

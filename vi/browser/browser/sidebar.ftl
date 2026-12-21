@@ -18,6 +18,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = Thay đổi kích thước thanh lề
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = Nhóm không tên
 
 ## Labels for sidebar history panel
 
@@ -355,11 +359,11 @@ sidebar-opentabs-window-header =
     .heading = Cửa sổ { $winID }
 sidebar-bookmarks-title = Dấu trang
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Nhóm không tên
 # Context menu item that opens a copy of a tab group from another device in
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =

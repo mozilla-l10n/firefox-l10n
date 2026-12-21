@@ -125,6 +125,9 @@ ipprotection-holiday-promo-primary-button = VPN-i aç
 ipprotection-holiday-promo-secondary-button = Rədd et
 ipprotection-holiday-promo-title-1 = 31 yanvara qədər limitsiz VPN əldə edin
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -159,6 +162,16 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Tənzimləmələr
 
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = VPN açıqdır
+
 ## Status card
 
 # Button to turn off the VPN
@@ -182,6 +195,9 @@ ipprotection-connection-status-connecting-1 = VPN qoşulur…
     .aria-label = VPN qoşulur…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Söndür
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
 
 ## Location controls
 

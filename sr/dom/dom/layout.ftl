@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Пронађена је неисправ
 
 css-border-radius-too-large-dashed = Border radius је превелик за стил ‘dashed’ (органичење је 100000px). Рендерује се као solid.
 css-border-radius-too-large-dotted = Border radius је превелик за стил ‘dotted’ (органичење је 100000px). Рендерује се као solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Неисправне ознаке: <{ $childTag }> није дозвољен као подрђен елеменат од <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Неисправне ознаке: неисправан број подређених елемената за ознаку <{ $tagName }/>.
+mathml-duplicate-mprescripts = Неисправне ознаке: Више од једног <mprescripts/> у <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Неисправне ознаке: Очекивао се тачно један основни елеменат у <mmultiscripts/>.  Ниједан није пронађен.
+mathml-sub-sup-mismatch = Неисправне ознаке: Недовршен subscript/superscript пар у <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Грешка при обрађивању вредности '{ $value }' за '{ $attribute }' атрибут елемента <{ $tagName }/>.  Атрибут је занемарен.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Грешка при обрађивању вредности '{ $value }' за '{ $attribute }' атрибут. Атрибут је занемарен.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Грешка при обрађивању вредности '{ $value }' MathML атрибута као дужине.  Атрибут је занемарен.

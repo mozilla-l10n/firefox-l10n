@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Encontrado valor inválido de recurso de
 
 css-border-radius-too-large-dashed = Raio de borda grande demais no estilo ‘dashed’ (o limite é 100000px). Renderizando como sólido.
 css-border-radius-too-large-dotted = Raio de borda grande demais no estilo ‘dotted’ (o limite é 100000px). Renderizando como sólido.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcação inválida: <{ $childTag }> não é permitido como filho de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcação inválida: número incorreto de filhos do tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcação inválida: mais de um <mprescripts/> em <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Marcação inválida: esperado exatamente um elemento Base em <mmultiscripts/>. Não encontrou nenhum.
+mathml-sub-sup-mismatch = Marcação inválida: par incompleto de subscript/superscript em <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Erro ao analisar o valor '{ $value }' do atributo '{ $attribute }' de <{ $tagName }/>. Atributo ignorado.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Erro ao analisar o valor '{ $value }' do atributo '{ $attribute }'. Atributo ignorado.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Erro ao analisar o valor '{ $value }' do atributo MathML como comprimento. Atributo ignorado.

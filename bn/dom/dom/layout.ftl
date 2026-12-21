@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ট্যাগ�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ট্যাগের "coords" বৈশিষ্ট্য "x1,y1,x2,y2 ..." বিন্যাস অনুযায়ী করা হয়নি।
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ট্যাগের "coords" বৈশিষ্ট্যের শেষ "y" স্থানাঙ্ক (coordinate) উপস্থিত নেই (সঠিক বিন্যাস "x1,y1,x2,y2 ...")।
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -44,6 +47,10 @@ css-unknown-at-rule = অজ্ঞাত at-rule অথবা at-rule '{ $snippe
 css-namespace-unexpected-token = @namespace এর মধ্যে অপ্রত্যাশিত টোকেন: '{ $snippet }'।
 css-keyframes-bad-name = @keyframes নিয়মের নামে প্রত্যাশিত শনাক্তকারী।
 css-unknown-font-face-descriptor = @font-face নিয়মে অপরিচিত বর্ণনাকারী '{ $snippet }'।
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -77,3 +84,31 @@ css-media-query-invalid-feature-value = মিডিয়া বৈশিষ্ট
 
 css-border-radius-too-large-dashed = সীমানার ব্যাসার্ধ ‘dashed’ শৈলীর( 100000px অবধি) জন্য অনেক বড়। নিরেট হিসেবে রেন্ডার করা হচ্ছে।
 css-border-radius-too-large-dotted = সীমানার ব্যাসার্ধ ‘dotted’ শৈলীর( 100000px অবধি) জন্য অনেক বড়। নিরেট হিসেবে রেন্ডার করা হচ্ছে।
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = অকার্যকর মার্কআপ:<{ $parentTag }> এর child হিসেবে <{ $childTag }> অনুমোদিত নয়।
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = অকার্যকর মার্কআপ: <{ $tagName }/> ট্যাগের জন্য children সংখ্যা সঠিক নয়।
+mathml-duplicate-mprescripts = অকার্যকর মার্কআপ: <mmultiscripts/> এ একের অধিক <mprescripts/> ।
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = অকার্যকর মার্কআপ: <mmultiscripts/> একটি বেজ ইলেমেন্ট প্রত্যাশিত।  একটিও পাওয়া যায়নি।
+mathml-sub-sup-mismatch = অকার্যকর মার্কআপ: <mmultiscripts/> এ অসমাপ্ত সাবস্ক্রিপ্ট/সুপারস্ক্রিপ্ট জোড়া।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> এর '{ $attribute }' attribute এর জন্য '{ $value }' পার্স করতে ব্যর্থ।  Attribute উপেক্ষিত।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' attribute এর জন্য '{ $value }' মানটি পার্স করতে ব্যর্থ।  Attribute উপেক্ষিত।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = দৈর্ঘ্য হিসাবে '{ $value }' MathML Attribute এর মান পার্স করতে ব্যর্থ।   Attribute উপেক্ষিত।

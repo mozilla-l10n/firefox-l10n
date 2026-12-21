@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Знайдено неправильне 
 
 css-border-radius-too-large-dashed = Надто великий радіус границі для стилю ‘dashed’ (обмеження 100000px). Візуалізація як суцільний.
 css-border-radius-too-large-dotted = Надто великий радіус границі для стилю ‘dotted’ (обмеження 100000px). Візуалізація як суцільний.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Помилка розмітки: <{ $childTag }> не може використовуватись в якості наступника для <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Помилка розмітки: Некоректне число наступників для мітки <{ $tagName }/>.
+mathml-duplicate-mprescripts = Помилка розмітки: Більше одного <mprescripts/> в <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Помилка розмітки: Очікувався саме один елемент Base в <mmultiscripts/>.  Не знайдено жодного.
+mathml-sub-sup-mismatch = Помилка розмітки: Неповна пара subscript/superscript в <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Помилка розбору значення ‘{ $value }’ для атрибута ‘{ $attribute }’ в <{ $tagName }/>.  Атрибут проігноровано.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Помилка розбору значення ‘{ $value }’ для атрибута ‘{ $attribute }’.  Атрибут проігноровано.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Помилка розбору значення ‘{ $value }’ атрибута MathML як довжини.  Атрибут проігноровано.

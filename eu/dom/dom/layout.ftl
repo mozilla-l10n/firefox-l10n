@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = Balio okerra aurkitua euskarri ezaugarri
 
 css-border-radius-too-large-dashed = Ertzaren erradioa handiegia da 'dashed' estilorako (muga 100000px da). Solido gisa errendatzen.
 css-border-radius-too-large-dotted = Ertzaren erradioa handiegia da 'dotted' estilorako (muga 100000px da). Solido gisa errendatzen.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Markaketa baliogabea: <{ $childTag }> ez dago baimenduta <{ $parentTag }> etiketaren ume gisa.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Markaketa baliogabea: ume kopuru okerra <{ $tagName }/> etiketarentzat.
+mathml-duplicate-mprescripts = Markaketa baliogabea: <mprescripts/> bat baino gehiago <mmultiscripts/> barruan.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Markaketa baliogabea: zehazki Base elementu bakarra espero zen <mmultiscripts/> barruan. Ez da bat ere aurkitu.
+mathml-sub-sup-mismatch = Markaketa baliogabea: azpi-indize/goi-indize pare osatugabea <mmultiscripts/> barruan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Errorea <{ $tagName }/> etiketaren '{ $attribute }' atributuaren '{ $value }' balioa analizatzean. Atributua ezikusi da.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Errorea '{ $attribute }' atributuaren '{ $value }' balioa analizatzean. Atributua ezikusi da.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Errorea MathML atributuaren '{ $value }' balioa luzera gisa analizatzean. Atributua ezikusi da.

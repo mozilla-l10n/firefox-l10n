@@ -125,6 +125,9 @@ ipprotection-holiday-promo-primary-button = Malfermi VPN
 ipprotection-holiday-promo-secondary-button = Ignori
 ipprotection-holiday-promo-title-1 = Profitu senliman VPN ĝis la 31a de januaro
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -158,6 +161,16 @@ site-rules-inclusion-prompt =
     .message = Modifu viajn regulojn iam ajn en la agordoj.
 ipprotection-settings-link =
     .label = Agordoj
+
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = VPN ŝaltita
 
 ## Status card
 

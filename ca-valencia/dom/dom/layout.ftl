@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = L'atribut «coords» de l'etiqueta <ar
 layout-image-map-poly-wrong-number-of-coords = L'atribut «coords» de l'etiqueta <area shape="poly"> no està en el format «x1,y1,x2,y2…».
 layout-image-map-poly-odd-number-of-coords = A l'atribut «coords» de l'etiqueta <area shape="poly"> li falta l'última coordenada «y» (el format correcte és «x1,y1,x2,y2…»).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -39,6 +42,10 @@ css-unknown-at-rule = No s'ha reconegut la regla-a o s'ha produït un error en r
 css-namespace-unexpected-token = Testimoni inesperat dins de @namespace: «{ $snippet }».
 css-keyframes-bad-name = S'esperava un identificador per al nom de la regla @keyframes.
 css-unknown-font-face-descriptor = El descriptor «{ $snippet }» és desconegut a la regla @font-face.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -70,3 +77,31 @@ css-media-query-invalid-feature-value = S'ha trobat un valor no vàlid per a la 
 
 css-border-radius-too-large-dashed = El radi del contorn és massa gran per a l'estil «dashed» (el límit és 100000px). Es representarà com a sòlid.
 css-border-radius-too-large-dotted = El radi del contorn és massa gran per a l'estil «dotted» (el límit és 100000px). Es representarà com a sòlid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcador no vàlid: <{ $childTag }> no es permet com a fill de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcador no vàlid: Nombre de fills incorrecte per a l'etiqueta <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcador no vàlid: S'han trobat diversos <mprescripts/> a <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = L'etiquetatge no és vàlid. S'esperava exactament un element Base en <mmultiscripts/> però no se n'ha trobat cap.
+mathml-sub-sup-mismatch = Marcador no vàlid: S'ha trobat una parella subscript/superscript incompleta a <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = S'ha produït un error en analitzar el valor «{ $value }» de l'atribut «{ $attribute }» de <{ $tagName }/>. S'ha ignorat l'atribut.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = S'ha produït un error en analitzar el valor «{ $value }» de l'atribut «{ $attribute }». S'ha ignorat l'atribut.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = S'ha produït un error en analitzar el valor «{ $value }» a la cadena de codi MathML. S'ha ignorat l'atribut.

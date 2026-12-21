@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = میڈیا فیچر کیتے غلط قد
 
 css-border-radius-too-large-dashed = بارڈر دا رداس 'ڈیشڈ' سٹائل کیتے ٻہوں وݙا ہے (حد 100000px ہے)۔ ٹھوس دے طور تے پیش کرݨ۔
 css-border-radius-too-large-dotted = بارڈر دا رداس 'ڈاٹڈ' سٹائل کیتے ٻہوں وݙا ہے (حد 100000px ہے)۔ ٹھوس دے طور تے پیش کرݨ۔
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = غلط مارک اپ: <{ $parentTag }> دے تابع دے طور تے <{ $childTag }> دی اجازت کائنی۔
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = غلط مارک اپ: <{ $tagName }/> ٹیگ کیتے ٻآلاں دی غلط تعداد۔
+mathml-duplicate-mprescripts = غلط مارک اپ: <mmultiscripts/> وِچ ہک کنوں زیادہ <mprescripts/>۔
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = غلط مارک اپ: <mmultiscripts/> وِچ بالکل ہک بنیادی عنصر دی توقع ہے۔ کوئی نہیں ملیا۔
+mathml-sub-sup-mismatch = غلط مارک اپ: <mmultiscripts/> وِچ نامکمل سب سکرپٹ/سپر سکرپٹ جوڑا۔
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> دے '{ $attribute }' وصف کیتے قدر '{ $value }' کوں پارس کرݨ وِچ خرابی۔ وصف کوں نظر انداز کر ݙتا ڳیا۔
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' وصف کیتے قدر '{ $value }' کوں پارس کرݨ وِچ خرابی۔ وصف کوں نظر انداز کر ݙتا ڳیا۔
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML وصف قدر '{ $value }' کوں لمبائی دے طور تے پارس کرݨ وِچ خرابی۔ وصف کوں نظر انداز کر ݙتا ڳیا۔

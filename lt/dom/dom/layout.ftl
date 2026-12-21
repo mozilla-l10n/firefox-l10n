@@ -70,6 +70,10 @@ css-keyframes-bad-name = Turėtų būti „@keyframes“ taisyklės pavadinimas 
 css-import-rule-disallowed = Kol kas „@import“ taisyklės nėra galimos konstruotuose stilių aprašuose.
 css-unknown-font-face-descriptor = Nežinomas aprašas „{ $snippet }“ „@font-face“ taisyklėje.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -103,3 +107,31 @@ css-media-query-invalid-feature-value = Rasta netinkama medijos savybės reikšm
 
 css-border-radius-too-large-dashed = Rėmelio spindulys yra per didelis „dashed“ stiliui (riba yra 100000 taškų). Atvaizduojamas kaip vientisas.
 css-border-radius-too-large-dotted = Rėmelio spindulys yra per didelis „dotted“ stiliui (riba yra 100000 taškų). Atvaizduojamas kaip vientisas.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Klaida ženklinime – gairė <{ $childTag }> negali būti gairės <{ $parentTag }> pogaire.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Klaida ženklinime – netinkamas pogairių skaičius <{ $tagName }/> gairėje.
+mathml-duplicate-mprescripts = Klaida ženklinime – daugiau nei viena <mprescripts/> gairė <mmultiscripts/> gairėje.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Klaida ženklinime – turėtų būti lygiai vienas bazinis elementas <mmultiscripts/> gairėje, tačiau nėra nė vieno.
+mathml-sub-sup-mismatch = Klaida ženklinime – nepilna apatinio ir viršutinio indeksų pora <mmultiscripts/> gairėje.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Klaida analizuojant gairės <{ $tagName }/> atributo „{ $attribute }“ reikšmę „{ $value }“. Atributo nepaisoma.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Klaida analizuojant atributo „{ $attribute }“ reikšmę „{ $value }“. Atributo nepaisoma.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Klaida interpretuojant „MathML“ atributo reikšmę „{ $value }“ kaip ilgį. Atributo nepaisoma.

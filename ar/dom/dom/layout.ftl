@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = صفة ”coords“ في وسم <area 
 layout-image-map-poly-wrong-number-of-coords = صفة ”coords“ في وسم <area shape="poly"> ليست بصيغة ”x1,y1,x2,y2 …“.
 layout-image-map-poly-odd-number-of-coords = صفة ”coords“ في وسم <area shape="poly"> تفتقد آخر إحداثي ”y“ (الصيغة الصحيحة هي ”x1,y1,x2,y2 …“).
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = قاعدة at-rule تعذر تمييزها أو خطأ أ�
 css-namespace-unexpected-token = علامة غير متوقّعة ضمن ‪@‬namespace:‏ ’{ $snippet }‘.
 css-keyframes-bad-name = توقعت معرّفًا لاسم قاعدة @keyframes.
 css-unknown-font-face-descriptor = الواصف’{ $snippet }‘ في قاعدة ‪@font-face‬ غير معروف.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -55,3 +67,34 @@ css-pseudo-class-argument-not-identifier = كان المتوقع وجود معر
 css-media-query-expected-feature-name = وُجِدَ ’{ $snippet }‘ بدلًا من اسم ميزة الوسائط المتوقع.
 css-media-query-min-max-without-value = ميزات الوسائط التي لها قيمة قصوى أو دنيا يجب أن يكون لها قيمة.
 css-media-query-invalid-feature-value = قيمة ميزة الوسائط غير صالحة.
+
+## CSS rendering warnings, reported in the web console.
+
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = رقْم غير صالح: ليس مسموحًا بأن يكون <{ $childTag }> ابن <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = رقْم غير صالح: عدد الأبناء لوسم <{ $tagName }/> غير صحيح.
+mathml-duplicate-mprescripts = رقْم غير صالح: أكثر من ‪<mprescripts/>‬ واحد في ‪<mmultiscripts/>‬.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = رقْم غير صالح: توقعتُ عنصر أساس واحد فقط في ‪<mmultiscripts/>‬.  لم أجد شيئا.
+mathml-sub-sup-mismatch = رقْم غير صالح: زوج الأحرف المنخفضة/المرتفعة غير مكتمل في ‪<mmultiscripts/>‬.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = خطأ في تحليل قيمة ’{ $value }‘ لصفة ’{ $attribute }‘ ل‍ ‪<{ $tagName }/>‬.  تجاهلتُ الصفة.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = خطأ في تحليل قيمة ’{ $value }‘ لصفة ’{ $attribute }‘.  تجاهلتُ الصفة.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = خطأ أثناء قراءة قيمة خاصية MathML ‏ ’{ $value }‘ كطول.  تجاهلت الخاصية.

@@ -67,6 +67,10 @@ css-keyframes-bad-name = K'utüy oyob'en richin ri rub'i' @keyframes b'eyal.
 css-import-rule-disallowed = @import b'eyal k'a man e okel ta pa ruxaq b'anikil yenuk'.
 css-unknown-font-face-descriptor = Man etaman ta ruwäch ri tzijöy '{ $snippet }' pa @font-face rub'eyal.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -100,3 +104,31 @@ css-media-query-invalid-feature-value = Xilitäj jun man okel ta chi rajilab'al 
 
 css-border-radius-too-large-dashed = Ri ruchi' yalan nïm richin ri ‘dashed’ b'anikil (ri ruchi' ja ri 100000px). Tz'aqon rutzub'al.
 css-border-radius-too-large-dotted = Ri ruchi' yalan nïm richin ri ‘dotted’ b'anikil (ri ruchi' ja ri 100000px). Tz'aqon rutzub'al.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Man okel ta retab'al: <{ $childTag }> man nik'ulutäj ta achi'el ralk'wal <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Man ütz ta chi etal: man ütz ta ri kajilab'al alk'walaxela' pa <{ $tagName }/> retal.
+mathml-duplicate-mprescripts = Man okel ta chi etalin: jotöl chuwäch jun <mprescripts/> chupam <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Man okel ta chi etalin: Oyob'en jun ruxe' ch'akulal pa <mmultiscripts/>.  Man xilitäj ta.
+mathml-sub-sup-mismatch = Man oke ta chi etalin: Man e tz'aqät ta ri k'ulaj richin ri xetz'ib'/witz'ib' pa <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Xsach toq ninik'öx ri ejqalem '{ $value }' richin ri b'anikil '{ $attribute }' pa <{ $tagName }/>.  Xch'aqïx kan ri b'anikil.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Xsach toq ninik'öx ri ejqalem '{ $value }' richin ri b'anikil '{ $attribute }'.  Xch'aqïx kan ri b'anikil.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Xsach toq xunik'oj ri rejqalem rub'anikil MathML '{ $value }' achi'el raqän.  Xch'aqïx kan ri rub'anikil.

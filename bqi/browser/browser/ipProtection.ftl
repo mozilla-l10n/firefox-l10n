@@ -37,6 +37,9 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = گۊشیڌن VPN
 ipprotection-feature-introduction-button-get-started = ناهاڌن پا کار
 
+## Callout shown when the user opens a private browsing window
+
+
 ## Summer promo offramp callout buttons
 
 # Generic summer promo offramp message
@@ -81,6 +84,9 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = رڌ کرد
 ipprotection-holiday-promo-primary-button = گۊشیڌن VPN
 ipprotection-holiday-promo-secondary-button = رڌ کردن
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -105,6 +111,16 @@ site-rules-description-inclusion = VPN سی ای وبگه رۊشن هڌ
 ipprotection-settings-link =
     .label = سامووا
 
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = VPN رۊشن هڌ
+
 ## Status card
 
 # Button to turn off the VPN
@@ -128,6 +144,9 @@ ipprotection-connection-status-connecting-1 = VPN هونی منپیز ابۊ…
     .aria-label = VPN هونی منپیز ابۊ…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = کۊر کردن
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
 
 ## Location controls
 
@@ -177,6 +196,12 @@ ipprotection-connection-error-continue-without-vpn-1 = کۊر کردن VPN
 # Shown in place of the error title while the VPN tries to connect again
 ipprotection-connection-status-trying-again-title-1 = هونی منپیز ابۊ…
     .aria-label = هونی منپیز ابۊ…
+
+## IP Protection bandwidth callouts
+
+
+## IP Protection bandwidth warning infobar
+
 
 ## IP Protection Settings
 
@@ -242,6 +267,9 @@ ip-protection-bandwidth-header-1 = مئدۊدیت داده ماهانه
 
 ipprotection-bandwidth-reset-text = سی قلوه کردن هریم سیخومی، VPN ن رۊشن کۊنین، هر ما مۊفتی.
 ipprotection-bandwidth-reset-button = فئمیم
+
+## IP Protection add-on breakage warnings
+
 
 ## IP Protection alerts
 

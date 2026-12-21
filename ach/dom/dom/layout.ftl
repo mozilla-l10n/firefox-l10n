@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = Lapok kin jami me "coords" pa coc me <
 layout-image-map-poly-wrong-number-of-coords = Lapok kin jami me "coords" pa coc me <area shape="poly"> peke i "x1,y1,x2,y2 …" kit.
 layout-image-map-poly-odd-number-of-coords = Lapok kin jami me "coords" pa coc me <area shape="poly"> tye karem ki "y" coordinate (kit matye kakare aye "x1,y1,x2,y2 …").
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = Bot-cik mape ngene onyo bal i ngiyo bot-cik '{ $snippet }'
 css-namespace-unexpected-token = Pwoc mape kigeno i akina @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Lapok yore ma kigeno pi nying me @keyframes cik.
 css-unknown-font-face-descriptor = Latit lok pe ngene '{ $snippet }' i in @font-face cik.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -56,3 +68,34 @@ css-pseudo-class-argument-not-identifier = Lapok yore ma kigeno pi pseudo-rwome 
 css-media-query-expected-feature-name = Okuro nying kit me adyere ento onongo '{ $snippet }'.
 css-media-query-min-max-without-value = Jami me adyere matye ki min- onyo max- myero bed ki wel.
 css-media-query-invalid-feature-value = Kinongo wel mape tiyo pi jami me adyere.
+
+## CSS rendering warnings, reported in the web console.
+
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Cik mape atir: <{ $childTag }> pe kiye calo latin pa <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Cik mape atir: wel lutino mape kakare pi <{ $tagName }/> coc.
+mathml-duplicate-mprescripts = Cik mape atir: <mprescripts/> makato acel iye <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Cik mape atir: Okuro gin acel kikome me jenge i <mmultiscripts/>.  Pe onongo mo.
+mathml-sub-sup-mismatch = Cik mape atir: Jami aryo marom me subscript/superscript mape otum i <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Bal i ngiyo wel me '{ $value }' pi '{ $attribute }' lapok kin jami pa <{ $tagName }/>.  Kicayo lapok kin jami.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Bal i ngiyo wel me '{ $value }' pi lapok kin jami me '{ $attribute }' .  Kicayo lapok kin jami.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Bal i ngiyo lapok kin jami me MathML '{ $value }' calo borre.  Kicayo lapok kin jami.

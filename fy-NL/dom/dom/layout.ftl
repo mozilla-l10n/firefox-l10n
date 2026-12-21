@@ -122,3 +122,31 @@ css-media-query-invalid-feature-value = Foute wearde fûn foar mediakenmerk.
 
 css-border-radius-too-large-dashed = Border-straal is te grut foar ‘dashed’ styl (de limyt is 100.000px). Wurdt renderd as solid.
 css-border-radius-too-large-dotted = Border-straal is te grut foar ‘dotted’ styl (de limyt is 100.000px). Wurdt renderd as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Unjildige opmaak: it is net tastien dat <{ $childTag }> in bern fan <{ $parentTag }> is.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ferkearde markup: Ynkorrekt oantal bern foar <{ $tagName }/> label.
+mathml-duplicate-mprescripts = Ferkearde markup: Mear as ien <mprescripts/> yn <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Net jildige opmaak: eksakt ien Base-elemint yn <mmultiscripts/> ferwacht. Gjin fûn.
+mathml-sub-sup-mismatch = Ferkearde markup: Ynkomplete subskript/superskript pear yn <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Flater yn ferwurkjen fan de wearde ‘{ $value }’ foar ‘{ $attribute }’-attribút fan <{ $tagName }/>.  Attribút negearre.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Flater yn ferwurkjen fan de wearde ‘{ $value }’ foar ‘{ $attribute }’-attribút.  Attribút negearre.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Flater yn ferwurkjen MathML-attribútwearde ‘{ $value }’ as lingte.  Attribút negearre.

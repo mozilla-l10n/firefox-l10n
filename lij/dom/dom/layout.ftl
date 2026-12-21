@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = L'atributo “coords” do tag de <are
 layout-image-map-poly-wrong-number-of-coords = L'atributo “coords” do tag de <area shape="poly"> o no l'é into formou "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = L'atributo “coords” do tag de  <area shape="poly">o l'à perso a cordinâ "y" (o formou coretto o l'é "x1,y1,x2,y2 …").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = No m'aspetavo sto token con @namespace: '{ $sni
 css-keyframes-bad-name = M'aspetavo 'n'identificatô pe-o nomme da regola @keyframes.
 css-unknown-font-face-descriptor = Descritô sconosciuo '{ $snippet }' inta regola @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,31 @@ css-media-query-invalid-feature-value = Ò trovou 'n valô no valido pe-a carate
 
 css-border-radius-too-large-dashed = O raggio do bòrdo a l'é tròppo larga pe-o stile ‘dashed’ (o limite o l'é 100000px). Generandolo comme sòlido.
 css-border-radius-too-large-dotted = O raggio do bòrdo a l'é tròppo larga pe-o stile ‘dotted’ (o limite o l'é 100000px). Generandolo comme sòlido.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Còdice no bon: <{ $childTag }> o no l'é consentio comme figgio de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Còdice no bon: numero d'elementi figgio sbalou pe-o tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Còdice no bon: rilevou ciù de un <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Còdice no bon: m'aspetavo pròpio un elemento Base in <mmultiscripts/>, no l'é stæto atrovou nisciun elemento.
+mathml-sub-sup-mismatch = Còdice no bon: cobbia inconpleta subscript/superscript in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Erô inte l'analixi do valô '{ $value }' pe '{ $attribute }' (atributo de <{ $tagName }/>).  Atributo ignorou.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Erô inte l'analixi do valô '{ $value }' pe l'atributo '{ $attribute }'.  Atributo ignorou.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Erô inte l'analixi comme longhessa do valô '{ $value }' de l'atributo. Atributo ignorou.

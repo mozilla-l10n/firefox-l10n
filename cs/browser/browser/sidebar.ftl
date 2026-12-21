@@ -18,6 +18,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = Změnit velikosti postranní lišty
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = Nepojmenovaná skupina
 
 ## Labels for sidebar history panel
 
@@ -367,11 +371,11 @@ sidebar-opentabs-window-header =
     .heading = Okno { $winID }
 sidebar-bookmarks-title = Záložky
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Nepojmenovaná skupina
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:

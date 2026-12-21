@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = <area shape="circle"> tegi "coords" at
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> tegi "coords" atributi "x1,y1,x2,y2 …" formatda emas.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> tegi "coords" atributi so‘nggi "y" koordinatasida (to‘g‘ri format: "x1,y1,x2,y2 …") qoldirib ketilgan.
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = Qoidadagi aniqlanmadi yoki '{ $snippet }' qoidadagi ajrati
 css-namespace-unexpected-token = @namespace ichida marker kutilmagandi: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes qoidasi nomi uchun identifikator kutilgandi.
 css-unknown-font-face-descriptor = @font-face qoidasida '{ $snippet }' noma’lum ta’riflagich.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -56,3 +68,34 @@ css-pseudo-class-argument-not-identifier = pseudo-class parameter uchun identifi
 css-media-query-expected-feature-name = Media xususiyati nomi kutilgandi, ammo '{ $snippet }' topildi.
 css-media-query-min-max-without-value = min- yoki max- bor media xususiyatlarda qiymat bo‘lishi kerak.
 css-media-query-invalid-feature-value = Media xususiyat uchun noto‘g‘ri qiymat topildi.
+
+## CSS rendering warnings, reported in the web console.
+
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Noto‘g‘ri belgilash: <{ $childTag }> <{ $parentTag }>ning bolasi sifaitda ruxsat bermaydi.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Noto‘g‘ri belgilash: <{ $tagName }/> teg uchun bola raqami noto‘g‘ri.
+mathml-duplicate-mprescripts = Noto‘g‘ri belgilash: birdan ortiq <mprescripts/> <mmultiscripts/>da.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Noto‘g‘ri belgilash: <mmultiscripts/>da bir asosiy element kutilgandi.  Bitta ham topilmadi.
+mathml-sub-sup-mismatch = Noto‘g‘ri belgilash: subscript/superscript birlashtirish <mmultiscripts/>da tugamagan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = «{ $value }» qiymatini «{ $attribute }» atributi uchun <{ $tagName }/>da ajratishda xatolik.  Atribut rad qilindi.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' atributi uchun '{ $value }' qiymatni ajratishda xatolik.  Atribut rad qilindi.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML attributi '{ $value }' qiymatini uzunligi kabi ajartishda xatolik.  Atribut rad qilindi.

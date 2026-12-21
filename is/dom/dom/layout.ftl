@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = Eigindið “coords” fyrir <area sha
 layout-image-map-poly-wrong-number-of-coords = Eigindið “coords” fyrir <area shape="poly"> tagið er ekki á “x1,y1,x2,y2 …” sniði.
 layout-image-map-poly-odd-number-of-coords = Eigindið “coords” fyrir <area shape="poly"> merkið vantar seinasta “y” hnitið (rétt snið er “x1,y1,x2,y2 …”).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = Óvænt teikni í @namespace: ‘{ $snippet }�
 css-keyframes-bad-name = Bjóst við auðkenni fyrir nafn á @keyframes reglu.
 css-unknown-font-face-descriptor = Óþekkt lýsing ‘{ $snippet }’ í @font-face reglu.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,31 @@ css-media-query-invalid-feature-value = Fann ógilt gildi fyrir miðilsaðgerð.
 
 css-border-radius-too-large-dashed = Ramma radíus er of stór fyrir ‘dashed’ stíl (hámark er 100000px). Teiknað sem gegnheilt.
 css-border-radius-too-large-dotted = Radíus jaðars er of stór fyrir ‘dotted’ stíl (hámark er 100000px). Myndgert sem gegnheilt.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Ógildur kóði: <{ $childTag }> er ekki leyft undir <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ógildur kóði: Rangur fjöldi af afleiðum fyrir <{ $tagName }/> merki.
+mathml-duplicate-mprescripts = Ógildur kóði: Fleiri en eitt <mprescripts/> í <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Ógildur kóði: Bjóst við nákvæmlega einu Base einindi í <mmultiscripts/>.  Fann ekkert.
+mathml-sub-sup-mismatch = Ógildur kóði: Óklárað subscript/superscript pari í <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Villa í þáttun á gildi ‘{ $value }’ fyrir ‘{ $attribute }’ eigindi á <{ $tagName }/>.  Eigindi hunsað.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Villa í þáttun á gildi ‘{ $value }’ fyrir ‘{ $attribute }’ eigindi.  Eigindi hunsað.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Villa í þáttun á MathML gildi ‘{ $value }’ sem lengd.  Eigindi hunsað.

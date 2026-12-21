@@ -117,3 +117,31 @@ css-media-query-invalid-feature-value = Pronađena je neispravna vrijednost za f
 
 css-border-radius-too-large-dashed = Polumjer obruba je prevelik za „iscrtkani” stil (ograničenje je 100000px). Iscrtava se ispunjeno.
 css-border-radius-too-large-dotted = Polumjer obruba je prevelik za „istočkani” stil (ograničenje je 100000px). Iscrtava se ispunjeno.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Neispravan markup: <{ $childTag }> nije dopušten kao podstavka od <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Pogrešna oznaka: Netočan broj djece za <{ $tagName }/> oznaku.
+mathml-duplicate-mprescripts = Pogrešna oznaka: Više od jedne <mprescripts/> u <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Pogrešna oznaka: Očekivan točno jedan Base element u <mmultiscripts/>.  Niti jedan nije pronađen.
+mathml-sub-sup-mismatch = Pogrešna oznaka: Nepotpuni indeks/eksponent par u <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Greška u obradi vrijednosti '{ $value }' za '{ $attribute }' atribut od <{ $tagName }/>.  Atribut zanemaren.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Greška u obradi vrijednosti '{ $value }' za '{ $attribute }' atribut.  Atribut zanemaren.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Greška u obradi MathML atributa vrijednosti '{ $value }' kao duljina.  Atribut zanemaren.

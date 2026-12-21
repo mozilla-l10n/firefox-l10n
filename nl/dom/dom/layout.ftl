@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = Ongeldige waarde voor mediafunctie gevon
 
 css-border-radius-too-large-dashed = Border-straal is te groot voor ‘dashed’ stijl (de limiet is 100.000px). Wordt gerenderd als solid.
 css-border-radius-too-large-dotted = Border-straal is te groot voor ‘dotted’ stijl (de limiet is 100.000px). Wordt gerenderd als solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Ongeldige opmaak: <{ $childTag }> is niet toegestaan als een onderliggend item van <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ongeldige opmaak: onjuist aantal onderliggende items voor <{ $tagName }/>-tag.
+mathml-duplicate-mprescripts = Ongeldige opmaak: meer dan één <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Ongeldige opmaak: exact één Base-element in <mmultiscripts/> verwacht. Geen gevonden.
+mathml-sub-sup-mismatch = Ongeldige opmaak: onvolledig subscript/superscript-paar in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Fout tijdens het parsen van waarde ‘{ $value }’ voor ‘{ $attribute }’-attribuut van <{ $tagName }/>. Attribuut genegeerd.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Fout tijdens het parsen van waarde ‘{ $value }’ voor ‘{ $attribute }’-attribuut. Attribuut genegeerd.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Fout tijdens het parsen van MathML-attribuutwaarde ‘{ $value }’ als lengte. Attribuut genegeerd.

@@ -125,6 +125,9 @@ ipprotection-holiday-promo-primary-button = Obre la VPN
 ipprotection-holiday-promo-secondary-button = Descarta
 ipprotection-holiday-promo-title-1 = Obteniu VPN il·limitada fins al 31 de gener
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -158,6 +161,16 @@ site-rules-inclusion-prompt =
     .message = Podeu canviar les regles en qualsevol moment a la configuració.
 ipprotection-settings-link =
     .label = Paràmetres
+
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = La VPN està activada
 
 ## Status card
 

@@ -71,3 +71,31 @@ css-media-query-invalid-feature-value = मिडिया वैशिश्ट
 
 ## CSS rendering warnings, reported in the web console.
 
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = अमान्य मार्कअप: <{ $childTag }> क <{ $parentTag }> चे भुरगे म्हण परवानगी ना.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = अमान्य मार्कअप: <{ $tagName }> टॅगाखातीर भुरग्यांची चुकीची संख्या.
+mathml-duplicate-mprescripts = अमान्य मार्कअप:  <mmultiscripts/> न एकापरस चड <mprescripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = अमान्य मार्कअप:  <mmultiscripts/> न फकत एकूच मूळ घटक अपेक्षित. एकूय मेळू ना.
+mathml-sub-sup-mismatch = अमान्य मार्कअप:  <mmultiscripts/> न अपुरी सबस्क्रिप्ट/सुपरस्क्रिप्ट जोडी.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> च्या '{ $attribute }' गुणधर्माखातीर '{ $value }' मोल पार्स करतना एरर.  गुणधर्म दुर्लक्ष केला.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' गुणधर्माखातीर '{ $value }' मोल पार्स करतना एरर.  गुणधर्म दुर्लक्ष केला.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML गुणधर्म मोल '{ $value }' लांबाय म्हण पार्स करपाक एरर.  गुणधर्म दुर्लक्ष केला.

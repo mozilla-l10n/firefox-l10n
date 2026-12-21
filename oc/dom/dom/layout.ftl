@@ -70,6 +70,10 @@ css-keyframes-bad-name = Identificador esperat pel nom de la règla @keyframes.
 css-import-rule-disallowed = Las règlas @import son pas encara validas dins de fuèlhs d’estil construits.
 css-unknown-font-face-descriptor = Descriptor desconegut « { $snippet } » dins la règla @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -103,3 +107,31 @@ css-media-query-invalid-feature-value = Valor invalida trobada per la foncionali
 
 css-border-radius-too-large-dashed = La valor del contorn es tròp importanta per l'estil « dashed » (lo limit es 100000 px). Lo rendut se donarà amb l'estil « solid ».
 css-border-radius-too-large-dotted = La valor del contorn es tròp importanta per l'estil « dotted » (lo limit es 100000 px). Lo rendut se donarà amb l'estil « solid ».
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Balisatge invalid : <{ $childTag }> pòt pas èsser un enfant de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Balisatge invalid : lo nombre d'enfants de la balisa <{ $tagName }/> es incorrècte.
+mathml-duplicate-mprescripts = Balisatge invalid : mai d'una balisa <mprescripts/> dins <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Balisatge invalid : un sol element utilizat coma basa esperat dins <mmultiscripts/>.  Pas cap de trobat.
+mathml-sub-sup-mismatch = Balisatge invalid : la para subscript/superscript es incomplèta dins <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error dins l'analisi de la valor « { $value } » per l'atribut « { $attribute } » de <{ $tagName }/>.  Atribut ignorat.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error dins l'analisi de la valor « { $value } » per l'atribut « { $attribute } ».  Atribut ignorat.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error dins l'analisi de la valor de l'atribut MathML « { $value } » en tant que longor.  Atribut ignorat.

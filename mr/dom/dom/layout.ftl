@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> "निबंध
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> टॅगचे "निबंधक" गुणधर्मातील "x1,y1,x2,y2 ..." प्रकारात नाही.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> टॅगचे "निबंधक" गुणधर्मातील शेवटचे "y" निबंधक आढळले नाही (व्यवस्थित प्रकार असा आहे "x1,y1,x2,y2 ...").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = @namespace: अंतर्गत अनपे�
 css-keyframes-bad-name = @keyframes नियमाचे अपेक्षीत आइडेंटिफायर.
 css-unknown-font-face-descriptor = @font-face नियम अंतर्गत अपरिचीत वरणकर्ता '{ $snippet }' आढळले.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -79,3 +86,31 @@ css-media-query-invalid-feature-value = मिडीया गुणविशे
 
 css-border-radius-too-large-dashed = सीमा त्रिज्या ‘dashed’ साठी फार मोठी आहे(100000px पर्यंत मर्यादा आहे). सॉलिड म्हणून रेंडरिंग.
 css-border-radius-too-large-dotted = सीमा त्रिज्या ‘dotted’ साठी फार मोठी आहे(100000px पर्यंत मर्यादा आहे). सॉलिड म्हणून रेंडरिंग.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = अवैध मार्कअप: <{ $childTag }> यास <{ $parentTag }> चे चाइल्ड, असे स्वीकारले जात नाही.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = अवैध मार्कअप: <{ $tagName }/> टॅगकरिता अयोग्य childrenची संख्या.
+mathml-duplicate-mprescripts = अवैध मार्कअप: एकापेक्षाजास्त <mprescripts/>, <mmultiscripts/> मध्ये.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = अवैध मार्कअप: <mmultiscripts/>मध्ये एकच मूळ घटक अपेक्षित.  एकही सापडले नाही.
+mathml-sub-sup-mismatch = अवैध मार्कअप: <mmultiscripts/>मध्ये अपूर्ण subscript किंवा superscript जोडी.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/>च्या '{ $attribute }' गुणधर्मकरिता मूल्य '{ $value }' वाचतेवेळी त्रुटी.  गुणधर्म दुर्लक्षित.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' गुणधर्मकरिता मूल्य '{ $value }' वाचतेवेळी त्रुटी.  गुणधर्म दुर्लक्षित.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML गुणधर्म मूल्य '{ $value }' यास लांबी असे वाचतेवेळी त्रुटी.  गुणधर्म दुर्लक्षित.

@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = A médiafunkció értéke érvénytelen.
 
 css-border-radius-too-large-dashed = A szegélysugár túl nagy a „dashed” stílushoz (a korlát 100000px). Megjelenítés tömörként.
 css-border-radius-too-large-dotted = A szegélysugár túl nagy a „dotted” stílushoz (a korlát 100000px). Megjelenítés tömörként.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Érvénytelen jelölés: <{ $childTag }> nem engedélyezett a(z) <{ $parentTag }> gyermekeként.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Érvénytelen jelölés: A gyermekek száma helytelen a(z) <{ $tagName }/> címkéhez.
+mathml-duplicate-mprescripts = Érvénytelen jelölés: Több <mprescripts/> ebben: <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Érvénytelen jelölés: Pontosan egy Base elemnek kellett volna lennie a <mmultiscripts/> címkében, de egy sem volt.
+mathml-sub-sup-mismatch = Érvénytelen jelölés: Hiányos alsó/felső index pár a <mmultiscripts/> címkében.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Hiba a(z) <{ $tagName }/> címke „{ $attribute }” attribútumának „{ $value }” értékének feldolgozásakor. Az attribútum figyelmen kívül hagyva.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Hiba a(z) „{ $attribute }” attribútum „{ $value }” értékének feldolgozásakor. Az attribútum figyelmen kívül hagyva.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Hiba a(z) „{ $value }” MathML attribútumérték feldolgozásakor hosszként. Az attribútum figyelmen kívül hagyva.

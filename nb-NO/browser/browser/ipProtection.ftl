@@ -174,6 +174,16 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Innstillinger
 
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = VPN er på
+
 ## Status card
 
 # Button to turn off the VPN

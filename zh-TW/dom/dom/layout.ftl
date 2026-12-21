@@ -122,3 +122,31 @@ css-media-query-invalid-feature-value = 找到無效的媒體功能值。
 
 css-border-radius-too-large-dashed = 「dashed」樣式的邊框半徑太大（限制為 100000px），以 solid 描繪。
 css-border-radius-too-large-dotted = 「dotted」樣式的邊框半徑太大（限制為 100000px），以 solid 描繪。
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = 無效標記: <{ $childTag }> 不被允許成為 <{ $parentTag }> 的子元素。
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = 無效標記: <{ $tagName }/> 標籤的子元素數量不正確。
+mathml-duplicate-mprescripts = 無效標記: <mmultiscripts/> 當中有超過一個 <mprescripts/>。
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = 無效標記: <mmultiscripts/> 中預期應有一個 Base 元素，卻未找到。
+mathml-sub-sup-mismatch = 無效標記: <mmultiscripts/> 中有無效的 subscript/superscript 對。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = 剖析 <{ $tagName }/> 標籤的「{ $attribute }」屬性的「{ $value }」值時發生錯誤。已忽略屬性。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = 剖析「{ $attribute }」屬性的「{ $value }」值時發生錯誤。已忽略屬性。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = 將 MathML 屬性值「{ $value }」作為長度剖析時發生錯誤。已忽略屬性。

@@ -70,6 +70,10 @@ css-keyframes-bad-name = Aithnichear ris a bha dùil mar ainm na riaghail @keyfr
 css-import-rule-disallowed = @import rules are not yet valid in constructed stylesheets.
 css-unknown-font-face-descriptor = Tuairisgeulaiche neo-aithnichte '{ $snippet }' anns an righailte @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -103,3 +107,31 @@ css-media-query-invalid-feature-value = Fhuaradh luach mì-dhligheach airson fea
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Invalid markup: <{ $childTag }> is not allowed as a child of <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Markup mì-dhligheach: Àireamh chearr a chlann airson an taga <{ $tagName }/>.
+mathml-duplicate-mprescripts = Markup mì-dhligheach: Barrachd air aon <mprescripts/> ann an <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Markup mì-dhligheach: Bha dùil ri dìreach aon eileamaid Base ann an <mmultiscripts/>.  Cha deach gin a lorg.
+mathml-sub-sup-mismatch = Markup mì-dhligheach: Paidhir fho-sgrìobhte/os-sgrìobhte nach eil iomlan ann an <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Mearachd a' parsadh an luach "{ $value }" airson buadh "{ $attribute }" aig <{ $tagName }/>.  Chaidh a bhuadh a leigeil seachad.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Mearachd a' parsadh an luach "{ $value }" airson buadh "{ $attribute }".  Chaidh a bhuadh a leigeil seachad.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Mearachd a' parsadh luach na buaidh MathML "{ $value }" mar fhaid.  Chaidh a bhuadh a leigeil seachad.

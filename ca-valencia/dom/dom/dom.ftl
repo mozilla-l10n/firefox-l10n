@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = S'ha passat una cadena en blanc a getElementById().
 dom-document-write-ignored = S'ha ignorat una crida a document.write() des d'un script extern carregat asíncronament.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = S'ha trobat un valor no esperat, { $value }, analitzant l'atribut { $attribute }.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

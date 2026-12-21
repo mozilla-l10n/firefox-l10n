@@ -67,6 +67,10 @@ css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-import-rule-disallowed = Ang mga @import rule ay hindi pa valid sa mga constructed stylesheet.
 css-unknown-font-face-descriptor = Unknown descriptor ‘{ $snippet }’ in @font-face rule.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -99,3 +103,31 @@ css-media-query-invalid-feature-value = Nakakita ng maling value para sa media f
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Di-wastong markup: Hindi pinapayagan ang <{ $childTag }> bilang isang bata ng <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Di-wastong markup: Maling bilang ng mga bata para sa tag na <{ $tagName }/>.
+mathml-duplicate-mprescripts = Di-wastong markup: Higit sa isang <mprescripts /> sa <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Di-wastong markup: Inaasahang eksaktong isang elemento ng Base sa <mmultiscripts/>.  Hindi natagpuan.
+mathml-sub-sup-mismatch = Di-wastong markup: Hindi kumpleto ang subscript /superscript na pares sa <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error sa pag-parse ng halaga na ‘{ $value }’ para sa ‘{ $attribute }’ na attribute ng <{ $tagName }/>.  Hindi pansinin ang katangian.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error sa pag-parse ng halaga na ‘{ $value }’ para sa ‘{ $attribute }’ attribute.  Hindi pansinin ang katangian.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error sa pag-parse ng MathML attribute value na ‘{ $value }’ bilang haba.  Hindi pansinin ang katangian.

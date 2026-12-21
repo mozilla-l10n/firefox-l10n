@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Fandt ugyldig værdi for media feature.
 
 css-border-radius-too-large-dashed = Radius på border er for stor til at kunne bruge 'dashed' (grænsen er 100000px). Bruger i stedet 'solid'.
 css-border-radius-too-large-dotted = Radius på border er for stor til at kunne bruge 'dotted' (grænsen er 100000px). Bruger i stedet 'solid'.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Ugyldig markup: <{ $childTag }> er ikke tilladt som barn af <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Ugyldig markup: Forkert antal børn for tagget <{ $tagName }/>.
+mathml-duplicate-mprescripts = Ugyldig markup: Mere end én forekomst af <mprescripts/> i <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Ugyldig markup: Forventede ét base-element i <mmultiscripts/>.  Fandt ingen.
+mathml-sub-sup-mismatch = Ugyldig markup: Ufuldstændigt par af subscript/superscript i <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Fejl i tolkning af værdien '{ $value }' i attributten '{ $attribute }' for <{ $tagName }/>.  Attributten ignoreres.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Fejl i tolkning af værdien '{ $value }' i attributten '{ $attribute }'.  Attributten ignoreres.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Fejl i tolkning af MathML-attributten med værdien '{ $value }' som længde.  Attributten ignoreres.

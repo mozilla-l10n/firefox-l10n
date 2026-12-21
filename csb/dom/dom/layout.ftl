@@ -70,3 +70,31 @@ css-media-query-invalid-feature-value = Nalazłô lëchô wôrtnota céchë medi
 
 ## CSS rendering warnings, reported in the web console.
 
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Lëché znakòwanié: <{ $childTag }> nie mòże bëc dzeckã <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Lëché znakòwónié: Lëchô wielnota dzecy dlô znakòwnika <{ $tagName }/>.
+mathml-duplicate-mprescripts = Lëché znakòwónié: Je wicy jak jeden <mprescripts/> w <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Fela zanacznika: Żdôł za chòc jedną pôrą <mmultiscripts/>. Nick nie nazôł.
+mathml-sub-sup-mismatch = Lëché znakòwónié: Niekòpletnô pôra subscript/superscript w <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Fela w parsowanim wôrtnotë '{ $value }' dlô '{ $attribute }' atribùtu <{ $tagName }/>.  Atribùt òstôł zignorowóny.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Fela w parsowanim wôrtnotë '{ $value }' dlô '{ $attribute }' atribùtu. Atribùt òstôł zignorowóny.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Fela w parsowanim MathML wôrtnotë atribùtu '{ $value }' jakno długòsc. Atribùt òstôł zignorowóny.

@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = "अक्ष" गुण <area shape="
 layout-image-map-poly-wrong-number-of-coords = "अक्ष" गुण <area shape="poly"> टैग "x1,y1,x2,y2 ..." प्रारूपेँ नहि  अछि .
 layout-image-map-poly-odd-number-of-coords = "अक्ष" गुण <area shape="poly"> टैग अंतिम "y" अक्ष (सही प्रारूपेँ नहि "x1,y1,x2,y2 ...") केँ मिस करैत  अछि .
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = अपरिचित नियम अथवा निय�
 css-namespace-unexpected-token = अप्रत्याशित टोकेन @namespace क भीतर: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes नियमक लेल प्रत्याशित पहचानकएनिहार.
 css-unknown-font-face-descriptor = अज्ञात विवरणकर्ता'{ $snippet }' @font-face नियममे.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -56,3 +68,34 @@ css-pseudo-class-argument-not-identifier = छद्म वर्ग पैर�
 css-media-query-expected-feature-name = प्रत्याशित मीडिया फीचर नाम मुदा भेटल '{ $snippet }'.
 css-media-query-min-max-without-value = मीडिया फीचर केँ अधिकतम अथवा न्यूनतम क सँग जरूर मान रखनाइ चाही.
 css-media-query-invalid-feature-value = मीडिया फीचर क लेल अवैध मान भेटल.
+
+## CSS rendering warnings, reported in the web console.
+
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = अवैध मार्कअप: <{ $childTag }> केँ बतौर <{ $parentTag }> क संतति अनुमतिप्राप्त नहि अछि.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = अमान्य मार्कअप: टैग <<{ $tagName }/> क लेल संततिक गलत संख्या.
+mathml-duplicate-mprescripts = अमान्य मार्कअप <mmultiscripts/> मे एक स बेसी <mprescripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = अवैध मार्कअप: <mmultiscripts/> मे पूर्ण बेस तत्व प्रत्याशित. कोओ नहि भेटल.
+mathml-sub-sup-mismatch = अमान्य मार्कअपमे अधूरा जोड़ <mmultiscripts/> / सबस्क्रिप्ट सुपरस्क्रिप्ट:.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = मान '{ $value }' केँ '{ $attribute }' क लेल <{ $tagName }/> एट्रीब्यूटक विश्लेषणमे त्रुटि.  एट्रीब्यूट अनदेखा कएल गेल.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = मान '{ $value }' '{ $attribute }' विशेषताक लेल पार्स करबामे त्रुटि. ऐट्रिब्यूट नजरअंदाज करि देलक.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = नमाइ रूपेँ MathML विशेषता मान '{ $value }' पार्स करबा मे त्रुटि. ऐट्रिब्यूट नजरअंदाज कए देलकाह.

@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = Njepłaćiwa hódnota za medijowu funkci
 
 css-border-radius-too-large-dashed = Ramikowy radius je přewulki za ‘smužkowaty’ stil (limit je 100000px).
 css-border-radius-too-large-dotted = Ramikowy radius je přewulki za ‘dypkowaty’ stil (limit je 100000px).
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Njepłaćiwe wuznamjenjenje: <{ $childTag }> njeje dowoleny jako dźěćo za <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Njepłaćiwe tekstowe wuznamjenjenje: Wopačna ličba dźěćacych elementow za element <{ $tagName }/>.
+mathml-duplicate-mprescripts = Njepłaćiwe tekstowe wuznamjenjenje: Wjace hač jedyn element <mprescripts/> w elemenće <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Njepłaćiwe tekstowe wuznamjenjenje: Je so eksaktnje jedyn element Base w <mmultiscripts/>. Njeje so žadyn namakał.
+mathml-sub-sup-mismatch = Njepłaćiwe tekstowe wuznamjenjenje: Njedospołny por subscript/superscript w <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Zmylk při parsowanju hódnoty '{ $value }' za atribut '{ $attribute }' elementa <{ $tagName }/>. Atribut je so ignorował.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Zmylk při parsowanju hódnoty '{ $value }' za atribut '{ $attribute }'. Atribut je so ignorował.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Zmylk při parsowanju atributoweje hódnoty MathML '{ $value }' jako dołhosć. Atribut je so ignorował.

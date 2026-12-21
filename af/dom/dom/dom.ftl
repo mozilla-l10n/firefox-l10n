@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = Leë string na getElementById() deurgegee.
 dom-document-write-ignored = 'n Roep na document.write() van 'n asinchroon gelaaide eksterne skrip is geïgnoreer.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Onverwagte waarde { $value } toe { $attribute } attribuut ontleed is.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

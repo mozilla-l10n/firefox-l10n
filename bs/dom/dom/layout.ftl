@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Pronađena je pogrešna vrijednost za od
 
 css-border-radius-too-large-dashed = Poluprečnik border-a je prevelič za ‘dashed’ stil (granica je 100000px). Renderujem kao solid.
 css-border-radius-too-large-dotted = Poluprečnik border-a je prevelič za ‘dotted’ stil (granica je 100000px). Renderujem kao solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Neispravan markup: <{ $childTag }> nije dopušten kao dijete od <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Neispravan markup: Neispravan broj djece za <{ $tagName }/> tag.
+mathml-duplicate-mprescripts = Neispravan markup: Više od jednog <mprescripts/> u <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Neispravan markup: Očekivan tačno jedan Base element u <mmultiscripts/>.  Nijedan nije pronađen.
+mathml-sub-sup-mismatch = Neispravan markup: Nekompletan subscript/superscript par u <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Greška pri parsiranju vrijednosti '{ $value }' za '{ $attribute }' atribut od <{ $tagName }/>.  Atribut ignorisan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Greška pri parsiranju vrijednosti '{ $value }' za '{ $attribute }' atribut.  Atribut ignorisan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Greška pri parsiranju MathML vrijednosti atributa '{ $value }' kao dužine.  Atribut ignorisan.

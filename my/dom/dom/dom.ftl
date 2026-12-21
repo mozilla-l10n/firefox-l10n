@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = ဗလာ စာတန်းကို getElementById() ထဲ ၀င်ရောက်သွားတယ်။
 dom-document-write-ignored = document.write() သို့သင်၏ပြင်ပါ ဆင့်ကဲ ကုဒ်များ မှာခေါ်ဆောက်လုပ်ဆောင်ချက်အားစွန့်ပစ်ခြင်းခံရသည်။
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = မျှော်လင့်မထားတဲ့ { $value } တန်ဖိုးက { $attribute } အရည်အသွေးကို ခွဲခြား ဖော်ပြနေတယ်။
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

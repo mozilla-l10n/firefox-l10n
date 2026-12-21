@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Барои хусусияти расон
 
 css-border-radius-too-large-dashed = Радиуси гирдсозии марз барои услуби «dashed» хеле калон аст (маҳдуд 100000px аст). Ҳамчун яклухт нишон дода мешавад.
 css-border-radius-too-large-dotted = Радиуси гирдсозии марз барои услуби «dotted» хеле калон аст (маҳдуд 100000px аст). Ҳамчун яклухт нишон дода мешавад.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Хатои нишонагузорӣ: Истифодаи <{ $childTag }> ҳамчун натиҷаи <{ $parentTag }> иҷозат дода намешавад.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Хатои нишонагузорӣ: Шумораи нодурусти натиҷа барои барчаспи <{ $tagName }/>.
+mathml-duplicate-mprescripts = Хатои нишонагузорӣ: Зиёда аз як <mprescripts/> дар <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Хатои нишонагузорӣ: Танҳо як унсури «Base» дар <mmultiscripts/> мунтазир буд.  Ҳеҷ чиз ёфт нашуд.
+mathml-sub-sup-mismatch = Хатои нишонагузорӣ: Ҷуфти нопурраи зернигошт/абарнигошт дар <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Ҳангоми таҷзияи қимати «{ $value }» барои сифати «{ $attribute }» дар <{ $tagName }/> хато ба миён омад.  Сифат рад карда шудааст.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Ҳангоми таҷзияи қимати «{ $value }» барои сифати «{ $attribute }» хато ба миён омад.  Сифат рад карда шудааст.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Ҳангоми таҷзияи қимати «MathML» дар сифати «{ $value }» ҳамчун дарозӣ хато ба миён омад.  Сифат рад карда шудааст.
