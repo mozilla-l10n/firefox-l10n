@@ -28,6 +28,15 @@ dom-svg-reference-loop = ID 為「{ $tagName }」的 SVG <{ $id }> 當中發生�
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
 dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> 的參照鏈太長，在 ID 為「{ $id }」的元素後就被放棄。
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = 解析 { $attribute } 屬性時發現未預期的值 { $value }。
+# “<?{ $target }?>” is an XML processing instruction, and the prolog is the part
+# of an XML document before its root element.
+# Variables:
+#   $target (String) - Target of the processing instruction, e.g. “csp”.
+dom-xul-processing-instruction-not-in-prolog = <?{ $target }?> 處理指令 (Processing instruction) 出現於前言 (Prolog) 以外時將不再有任何效果。
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
