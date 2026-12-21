@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ટેગના 
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> ટેગનું "coords" લક્ષણ એ "x1,y1,x2,y2 ..." બંધારણમાં નથી.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> ટેગનું "coords" લક્ષણને છેલ્લો "y" અક્ષ ગુમ થયેલ છે (સાચું બંધારણ "x1,y1,x2,y2 ..." છે).
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = @namespace માં અનિચ્છનિ�
 css-keyframes-bad-name = @keyframes નિયમનાં નામ માટે ઇચ્છિત ઓળખનાર.
 css-unknown-font-face-descriptor = @font-face નિયમમાં અજ્ઞાત વર્ણનકાર '{ $snippet }'.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,31 @@ css-media-query-invalid-feature-value = મીડિયા લક્ષણ મ�
 
 css-border-radius-too-large-dashed = ‘ડેશ’ શૈલી (મર્યાદા 100000px છે) માટે બોર્ડર ત્રિજ્યા ખૂબ મોટી છે. ઘન તરીકે રેન્ડરિંગ.
 css-border-radius-too-large-dotted = ‘ડોટેડ’ શૈલી (મર્યાદા 100000px) માટે બોર્ડર ત્રિજ્યા ખૂબ મોટી છે. ઘન તરીકે રેન્ડરિંગ.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = અયોગ્ય માર્કઅપ: <{ $childTag }> એ <{ $parentTag }> ના બાળક તરીકે માન્ય નથી.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = અયોગ્ય માર્કઅપ: <{ $tagName }/> ટૅગ માટે બાળની અયોગ્ય સંખ્યા.
+mathml-duplicate-mprescripts = અયોગ્ય માર્કઅપ: <mmultiscripts/> માં એક <mprescripts/> કરતા વધારે.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = અયોગ્ય માર્કઅપ: <mmultiscripts/> માં ઇચ્છિત એક મૂળભૂત ઘટક .  કંઇ મળ્યુ નથી.
+mathml-sub-sup-mismatch = અયોગ્ય માર્કઅપ: <mmultiscripts/> માં અપૂર્ણ સબસ્ક્રીપ્ટ/સુપરસ્ક્રીપ્ટ .
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> નાં '{ $attribute }' ગુણધર્મ માટે કિંમત '{ $value }'નું પદચ્છેદન કરવામાં ભૂલ.  ગુણધર્મ અવગણેલ છે.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' ગુણધર્મ માટે  કિંમત '{ $value }'નું પદચ્છેદન કરવામાં ભૂલ. ગુણધર્મ અવગણેલ છે.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = લંબાઇ તરીકે MathML ગુણધર્મ કિંમત '{ $value }' નું પદચ્છેદન કરવામાં ભૂલ. ગુણધર્મ અવગણેલ છે.
