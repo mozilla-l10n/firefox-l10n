@@ -126,6 +126,14 @@ css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = არასწორი კორექტურა: <{ $childTag }> <{ $parentTag }>-ის ბავშვად დაშვებული არაა.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = არასწორი კორექტურა: შვილობილი ელემენტების დაუშვებელი რაოდენობა <{ $tagName }/> ტეგში.
+mathml-duplicate-mprescripts = არასწორი კორექტურა: <mmultiscripts/>-ში ერთზე მეტია <mprescripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = არასწორი გაფორმება: <mmultiscripts/>-ში უნდა იყოს ზუსტად ერთი საწყისი ელემენტი.  ვერცერთი ვერ მოინახა.
