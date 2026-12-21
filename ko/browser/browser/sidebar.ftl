@@ -18,6 +18,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = 사이드바 크기 조정
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = 이름없는 그룹
 
 ## Labels for sidebar history panel
 
