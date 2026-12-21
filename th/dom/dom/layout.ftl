@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = รัศมีเส้นขอบให�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = มาร์กอัพไม่ถูกต้อง: <{ $childTag }> ไม่ได้รับอนุญาตให้เป็น child ของ <{ $parentTag }>
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = มาร์กอัพไม่ถูกต้อง: จำนวนของ children สำหรับแท็ก <{ $tagName }/> ไม่ถูกต้อง
+mathml-duplicate-mprescripts = มาร์กอัพไม่ถูกต้อง: มี <mprescripts/> มากกว่าหนึ่งใน <mmultiscripts/>
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = มาร์กอัพไม่ถูกต้อง: คาดหวัง Base element ตัวเดียวที่ถูกต้องใน <mmultiscripts/>  ไม่พบอะไรเลย
