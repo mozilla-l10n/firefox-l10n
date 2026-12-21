@@ -90,3 +90,15 @@ mathml-duplicate-mprescripts = Invalid markup: More than one <mprescripts/> in <
 # scripts are attached.
 mathml-no-base = Invalid markup: Expected exactly one Base element in <mmultiscripts/>.  Found none.
 mathml-sub-sup-mismatch = Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error in parsing the value '{ $value }' for '{ $attribute }' attribute of <{ $tagName }/>.  Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error in parsing the value '{ $value }' for '{ $attribute }' attribute.  Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error in parsing MathML attribute value '{ $value }' as length.  Attribute ignored.
