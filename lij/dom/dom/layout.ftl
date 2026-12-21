@@ -100,3 +100,19 @@ mathml-invalid-child = Còdice no bon: <{ $childTag }> o no l'é consentio comme
 #   $tagName (String) - Tag name of the element.
 mathml-incorrect-child-count = Còdice no bon: numero d'elementi figgio sbalou pe-o tag <{ $tagName }/>.
 mathml-duplicate-mprescripts = Còdice no bon: rilevou ciù de un <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Còdice no bon: m'aspetavo pròpio un elemento Base in <mmultiscripts/>, no l'é stæto atrovou nisciun elemento.
+mathml-sub-sup-mismatch = Còdice no bon: cobbia inconpleta subscript/superscript in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Erô inte l'analixi do valô '{ $value }' pe '{ $attribute }' (atributo de <{ $tagName }/>).  Atributo ignorou.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Erô inte l'analixi do valô '{ $value }' pe l'atributo '{ $attribute }'.  Atributo ignorou.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Erô inte l'analixi comme longhessa do valô '{ $value }' de l'atributo. Atributo ignorou.
