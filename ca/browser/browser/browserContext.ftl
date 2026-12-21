@@ -425,7 +425,7 @@ main-context-menu-link-send-to-your-devices =
     .label = Envia als vostres dispositius
     .accesskey = n
 main-context-menu-link-send-to-device =
-    .label = Envia l'enllaç al dispositiu
+    .label = Envia l’enllaç al dispositiu
     .accesskey = d
 main-context-menu-link-send-to-mobile =
     .label = Envia l’enllaç al mòbil
@@ -493,9 +493,14 @@ main-context-menu-eme-learn-more =
     .accesskey = D
 # Variables
 #   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Obre en una pestanya nova de { $containerName }
+    .accesskey = t
+# Variables
+#   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
     .label = Obre l'enllaç en una pestanya nova de { $containerName }
-    .accesskey = O
+    .accesskey = t
 main-context-menu-reveal-password =
     .label = Mostra la contrasenya
     .accesskey = M

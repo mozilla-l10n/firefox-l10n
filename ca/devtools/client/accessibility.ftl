@@ -52,6 +52,8 @@ accessibility-filter-text-label = Etiquetes de text
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Cap
 accessibility-simulation-protanopia = Protanopia (sense vermell)
 accessibility-simulation-deuteranopia = Deuteranopia (sense verd)
 accessibility-simulation-tritanopia = Tritanopia (sense blau)

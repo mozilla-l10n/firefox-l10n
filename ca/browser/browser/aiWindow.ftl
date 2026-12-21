@@ -417,6 +417,7 @@ smartwindow-onboarding-save =
 ai-smart-form-fill-autocomplete-loading = S'està carregant
 ai-smart-form-fill-close-review-button =
     .label = Tanca
+ai-smart-form-fill-saved-addresses-heading = Adreces desades
 ai-smart-form-fill-other-tabs-heading = Altres pestanyes
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancel·la
@@ -430,3 +431,41 @@ ai-smart-form-fill-cancel-review-button =
     .label = Cancel·la
 ai-smart-form-fill-try-again-button =
     .label = Torna-ho a provar
+
+## AI Tasks Toolbar Panel
+
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recents
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Crea una tasca
+
+## Task Alert Actions - Button labels for task alert management
+
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = S'està generant…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Reintenta
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Crea una tasca
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tasques
+smartwindow-tasks-page-create-button = Crea una tasca
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Actives
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = En pausa
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Activa

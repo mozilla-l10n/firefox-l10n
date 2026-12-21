@@ -233,7 +233,7 @@ tab-context-send-to-device =
         }
     .accesskey = n
 tab-context-send-to-device2 =
-    .label = Envia als teus dispositius
+    .label = Envia als vostres dispositius
     .accesskey = n
 # The following string intentionally omits the word "Tab" from the singular and includes it in the plural.
 tab-context-send-to-mobile =
