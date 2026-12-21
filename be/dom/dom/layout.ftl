@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Радыус скруглення зана�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Крывая разметка: <{ $childTag }> не дазволена быць дзіцём <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Памылка разметкі: Няправільны лік нашчадкаў тэга <{ $tagName }/>.
+mathml-duplicate-mprescripts = Крывая разметка: Больш адной <mprescripts/> у <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Крывая разметка: Чакаўся дакладна адна базавая адзінка ў <mmultiscripts/>. Не знойдзена ніводнага.
