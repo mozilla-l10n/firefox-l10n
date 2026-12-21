@@ -351,11 +351,11 @@ sidebar-opentabs-window-header =
     .heading = Ovetã { $winID }
 sidebar-bookmarks-title = Techaukahaita
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Aty hera’ỹva
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:
