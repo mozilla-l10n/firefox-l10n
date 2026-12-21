@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Batas radius terlalu besar untuk gaya ‘do
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Markup tidak valid: <{ $childTag }> tidak diizinkan sebagai anakan <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Markup tidak valid: jumlah anakan salah untuk tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Markup tidak valid: lebih dari satu <mprescripts/> dalam <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Markup tidak valid: diharapkan tepat satu elemen Base pada <mmultiscripts/>.  Tidak ditemukan.
