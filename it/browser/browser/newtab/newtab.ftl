@@ -623,12 +623,12 @@ newtab-widget-about-menu-item = Informazioni su questo widget
 newtab-widget-about-title = Informazioni su questo widget personalizzato
 newtab-widget-about-description-label = Come hai descritto questo widget
 # Followed, on a new line, by the widget’s creation date
-newtab-widget-about-created-label = Creato
+newtab-widget-about-created-label = Data creazione
 # Variables:
 #   $date (number) - when the widget was created.
 newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 # Followed, on a new line, by the widget’s last update date
-newtab-widget-about-updated-label = Aggiornato
+newtab-widget-about-updated-label = Ultimo aggiornamento
 # Variables:
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
