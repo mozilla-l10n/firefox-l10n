@@ -271,6 +271,7 @@ multi-cta-fox-doodle-start-browsing-primary-button-label = Kregiñ gant ar merde
 ## Windows 10 EoS Sync messages group 1 toast notification
 
 windows-10-eos-sync-toast-primary-label = Kregiñ ganti
+windows-10-eos-sync-toast-secondary-label = Degas da soñj din diwezhatoc’h
 
 ## Windows 10 EoS sync messages group 2 feature callouts
 

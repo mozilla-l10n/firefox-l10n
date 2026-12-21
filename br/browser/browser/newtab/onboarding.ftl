@@ -317,6 +317,7 @@ onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
 ## Smart Window Sidebar Auto-Open Pref
 
 smartwindow-sidebar-auto-open-callout-accept = Ya, derc’hel serret
+smartwindow-sidebar-auto-open-callout-dismiss = Ket, trugarez
 
 ## Theme Picker screen strings
 

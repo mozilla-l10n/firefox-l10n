@@ -18,6 +18,9 @@ ipprotection-title = VPN
 ## Buttons used for all feature introduction callouts
 
 ipprotection-feature-introduction-title-1 = Esaeit ar VPN enframmet eus { -brand-product-name }
+ipprotection-feature-introduction-button-secondary-no-thanks = Ket, trugarez
+ipprotection-feature-introduction-button-secondary-no-thanks-menuitem =
+    .label = Ket, trugarez
 ipprotection-feature-introduction-button-secondary-remove = Lemel ar VPN diouzh ar varrenn ostilhoù
 ipprotection-feature-introduction-button-secondary-remove-1 =
     .label = Lemel ar VPN diouzh ar varrenn ostilhoù
