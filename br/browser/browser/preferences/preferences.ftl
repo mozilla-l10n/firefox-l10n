@@ -142,6 +142,7 @@ preferences-profiles-group-header =
     .heading = Profiloù
 preferences-manage-profiles-button =
     .label = Merañ ar profiloù
+preferences-copy-profile-button = Eilañ
 tabs-browsing-section =
     .heading = Ivinelloù ha merdeiñ
 pane-tabs-browsing-title2 = Ivinelloù ha merdeiñ

@@ -241,14 +241,14 @@ webconsole-settings-instant-evaluation =
 # Variables:
 #   $url (String) - The new URL.
 webconsole-navigated = Merdeer betek { $url }
-webconsole-close-sidebar-button-tooltip = Close Sidebar
+webconsole-close-sidebar-button-tooltip = Serriñ ar varrenn gostez
 
 ## Reverse search UI, used to search the command history.
 ## Variables:
 ##   $shortcut (String) - Keyboard shortcut for the action.
 
 webconsole-reverse-search-input-placeholder = Search history
-webconsole-reverse-search-close-button-tooltip = Close ({ $shortcut })
+webconsole-reverse-search-close-button-tooltip = Serriñ ({ $shortcut })
 # Variables:
 #   $index (Number) - Index of the displayed result.
 #   $total (Number) - Total number of results.
@@ -276,7 +276,7 @@ webconsole-confirm-dialog-getter-label = Invoke getter <span data-l10n-name="get
 webconsole-confirm-dialog-getter-invoke-button = Invoke ({ $shortcut })
 # Variables:
 #   $shortcut (String) - Keyboard shortcut for the action.
-webconsole-confirm-dialog-getter-close-button-tooltip = Close ({ $shortcut })
+webconsole-confirm-dialog-getter-close-button-tooltip = Serriñ ({ $shortcut })
 
 ##
 

@@ -6,6 +6,7 @@
 ## Added shortcuts:
 
 customkeys-search = Klask:
+customkeys-file-copy-tab-url = Eilañ URL an ivinell
 customkeys-file-unload-tab = Diskargañ an ivinell
 customkeys-sidebar-toggle = Diskouez/kuzhat ar varrenn gostez
 customkeys-dev-accessibility = Haezadusted

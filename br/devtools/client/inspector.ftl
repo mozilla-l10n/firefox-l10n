@@ -13,7 +13,7 @@ colorpicker-tooltip-eyedropper-title = Pick color on page
 # A title text for the closest color name shown in the color picker tooltip, used together with the actual color.
 # Variables:
 #   $colorName (String): the color name the current color is closest to.
-colorpicker-tooltip-color-name-title = Closest to: { $colorName }
+colorpicker-tooltip-color-name-title = Liv tostañ da: { $colorName }
 # A title text for the hue slider in the color picker tooltip.
 colorpicker-tooltip-hue-slider-title = Hue
 # A title text for the alpha slider in the color picker tooltip.

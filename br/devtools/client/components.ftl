@@ -23,7 +23,7 @@ frame-view-source-in-style-editor = View source in Style Editor → { $url }
 ## Notification box, displayed at the top of some panels.
 
 # Tooltip of the button used to close a notification.
-notification-box-close-button-tooltip = Close this message
+notification-box-close-button-tooltip = Serriñ ar gemennadenn-mañ
 
 ## Displayed in place of a DevTools panel when it crashes.
 

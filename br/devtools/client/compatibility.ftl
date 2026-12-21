@@ -44,4 +44,4 @@ compatibility-issue-occurrences =
     }
 compatibility-no-issues-found = No compatibility issues found.
 compatibility-close-settings-button =
-    .title = Close settings
+    .title = Serriñ an arventennoù

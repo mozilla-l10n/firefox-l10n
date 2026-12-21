@@ -21,11 +21,16 @@ genai-menu-remove-provider =
     .label = Lemel { $provider }
 genai-menu-remove-sidebar =
     .label = Lemel diouzh ar varrenn gostez
+genai-shortcut-copy-button =
+    .aria-label = Eilañ an destenn diuzet
+    .tooltiptext = Eilañ an destenn diuzet
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = Goulenn ouzh { $provider }
 genai-more-actions-ai-generic =
     .label = Goulenn ouzh an IA
+genai-more-actions-copy =
+    .label = Eilañ
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = Goulenn ouzh { $provider }
@@ -118,5 +123,10 @@ highlight-to-search-settings-ask-provider =
     .label = Goulenn ouzh { $provider }
 highlight-to-search-settings-ask-generic =
     .label = Goulenn ouzh an IA
+# Checkbox label for one of the actions in the menu that appears when selecting
+# text on a page. "Copy" is a verb: the action copies the selected text to the
+# clipboard.
+highlight-to-search-settings-copy =
+    .label = Eilañ
 # Onboarding card Close button
 link-preview-onboarding-close = Serriñ

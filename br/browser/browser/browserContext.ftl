@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Sachit etrezek an traoñ evit diskouez ar roll istor
            *[other] Grit ur c'hlik dehou pe sachit etrezek an traoñ evit diskouez ar roll istor
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Eilañ an diuzad
+    .accesskey = E
 
 ## Back
 

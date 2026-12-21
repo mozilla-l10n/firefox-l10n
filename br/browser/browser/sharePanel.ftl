@@ -10,6 +10,8 @@ urlbar-share-button =
     .aria-label = Rannañ ar bajenn-mañ
     .tooltiptext = Rannañ ar bajenn-mañ
 share-panel-heading = Rannañ ar bajenn
+share-panel-copy-link =
+    .label = Eilañ an ere
 # Share with Windows/Mac means to pass a given link to the native OS sharing
 # system so that a given link can be shared with native apps
 share-panel-os-share-2 =

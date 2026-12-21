@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = Погледнете ја �
 experimental-features-copy-clean-link =
     .label = Поставете „Копирај чиста врска“ како стандардна опција за копирање
 experimental-features-copy-clean-link-description = Автоматски отстранувајте код за следење од вашите врски додека ги копирате, со што функцијата „Копирај чист линк“ ќе биде стандардна копија.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Сопствени помагала

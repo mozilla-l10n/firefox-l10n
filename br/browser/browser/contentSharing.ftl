@@ -14,6 +14,8 @@ content-sharing-tabs-title =
         [many] { $count } ivinell
        *[other] { $count } ivinell
     }
+content-sharing-modal-copy-link =
+    .label = Eilañ an ere
 content-sharing-modal-sign-in-2 =
     .label = Kennaskit evit rannañ
 # Variables:

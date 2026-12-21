@@ -179,13 +179,13 @@ debugger-download-file =
 ## Context menu of a source tab.
 
 debugger-tab-close =
-    .label = Close tab
-    .accesskey = c
+    .label = Serriñ an ivinell
+    .accesskey = S
 debugger-tab-close-others =
-    .label = Close others
+    .label = Serriñ an ivinelloù all
     .accesskey = o
 debugger-tab-close-to-end =
-    .label = Close tabs to the right
+    .label = Serriñ an ivinelloù war an tu dehoù
     .accesskey = e
 debugger-tab-close-all =
     .label = Serriñ an holl ivinelloù
