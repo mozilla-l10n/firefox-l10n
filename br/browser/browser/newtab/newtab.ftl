@@ -113,6 +113,20 @@ newtab-privacy-message-promo-vpn-3-cta = Digeriñ ar VPN
 # Context menu item linking to more information about the widget.
 newtab-travel-menu-learn-more = Gouzout hiroc’h
 
+## “About” dialog showing information on a custom widget.
+
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Krouet
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Hizivaet
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-close-button = Serriñ
+
 ## Search box component.
 
 # "Search" is a verb/action

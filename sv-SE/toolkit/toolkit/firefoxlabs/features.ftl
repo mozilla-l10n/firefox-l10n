@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Se uppskattad minnes- och p
 experimental-features-copy-clean-link =
     .label = Ange ”Kopiera ren länk” som standardalternativ för kopiering
 experimental-features-copy-clean-link-description = Rensa automatiskt bort onödiga parametrar och spårare från länkar när du kopierar dem, så att Kopiera ren länk används som standard.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Anpassade widgetar
+experimental-features-custom-widgets-description = Bygg widgets för din startsida eller sidofält genom att helt enkelt beskriva vad du vill, som en vanespårare eller ordräknare. Av din integritet kan Mozilla inte komma åt dina widgetar.<br/><a data-l10n-name="learn-more">Läs mer</a><br/><a data-l10n-name="connect ">Dela feedback</a>

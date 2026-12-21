@@ -7,6 +7,25 @@ smart-window-block-title = Block { -smart-window-brand-name }?
 smart-window-block-description-both = This will delete your { -smart-window-brand-name } chats and memories.
 smart-window-block-description-chats = This will delete your { -smart-window-brand-name } chats.
 smart-window-block-description-memories = This will delete your { -smart-window-brand-name } memories.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets.
+    .label = Custom widgets
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Custom widgets
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Custom widgets
 ai-window-features-group =
     .description = Ask questions, compare pages and get personalised suggestions with a built-in assistant.
     .label = { -smart-window-brand-name }

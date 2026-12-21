@@ -9,6 +9,10 @@ menu-view-genai-chat =
 # the browser, not an instruction to open tabs.
 menu-view-open-tabs =
     .label = Ivinelloù digor
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = Strollad dizanv
 
 ## Labels for sidebar history panel
 
@@ -226,6 +230,11 @@ sidebar-opentabs-title = Ivinelloù digor
 # panel.
 sidebar-opentabs-pinned-tabs =
     .title = Ivinelloù spilhennet
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Reiñ hoc’h ali
 
 ## Labels for the synced tabs panel
 

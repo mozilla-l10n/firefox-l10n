@@ -174,6 +174,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Paramètres
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Activer le VPN automatiquement ?
+    .message = Le VPN sera activé à chaque démarrage de { -brand-short-name }.
+ip-protection-auto-on-promo-button = Utiliser ce paramètre
+ip-protection-auto-on-promo-success =
+    .heading = Enregistrée. Le VPN s’activera à chaque démarrage de { -brand-short-name }
+    .message = Modifiez à tout moment depuis les paramètres.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Définissez des règles pour activer ou désactiver automatiquement le VPN.
+    .label = Gérer les règles VPN
+ip-protection-browser-rules-section =
+    .description = Définissez des règles sur le fonctionnement du VPN sur { -brand-short-name }. Les règles de votre site web s’appliquent toujours en premier.
+    .label = Règles du navigateur
+ip-protection-auto-on-toggle =
+    .label = Toujours activer le VPN au démarrage de { -brand-short-name }
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = Le VPN est activé

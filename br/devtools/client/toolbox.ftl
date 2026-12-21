@@ -39,3 +39,8 @@ toolbox-mode-parent-process-label = Parent process only
 toolbox-mode-parent-process-sub-label = (Fast)
 toolbox-mode-parent-process-container =
     .title = Only focus on resources from the parent process.
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Kendalc’hit gant evezh

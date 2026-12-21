@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-custom-widgets =
+    .label = Anpassade widgetar
 menu-view-contextual-password-manager =
     .label = Lösenord
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI chatbot
+sidebar-menu-custom-widgets-label =
+    .label = Anpassade widgetar
 sidebar-menu-history-label =
     .label = Historik
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Flikar från andra enheter
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Öppna flikar
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Anpassade widgetar
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Fönster { $winID }
 sidebar-bookmarks-title = Bokmärken
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Dela feedback
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Om anpassade widgetar
 
 ## Labels for the synced tabs panel
 

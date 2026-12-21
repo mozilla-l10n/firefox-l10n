@@ -174,6 +174,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Inställningar
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Vill du aktivera VPN automatiskt?
+    .message = VPN slås på varje gång du startar upp { -brand-short-name }.
+ip-protection-auto-on-promo-button = Använd den här inställningen
+ip-protection-auto-on-promo-success =
+    .heading = Sparad. VPN slås på när du startar { -brand-short-name }
+    .message = Du kan ändra detta när som helst i inställningarna.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Ange regler för att slå på eller inaktivera VPN automatiskt.
+    .label = Hantera VPN-regler
+ip-protection-browser-rules-section =
+    .description = Ange regler för hur VPN fungerar i { -brand-short-name }. Reglerna för din webbplats gäller alltid först.
+    .label = Webbläsarens regler
+ip-protection-auto-on-toggle =
+    .label = Slå alltid på VPN när jag startar { -brand-short-name }
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN är på
