@@ -126,6 +126,14 @@ css-border-radius-too-large-dotted = مرز شعاع برای سبک‘dotted’
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = نشانه‌ گذاری نامعتبر :<{ $childTag }> مجوز قرار گیری به عنوان فرزند<{ $parentTag }> را ندارد.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = نشانه‌گذاری نامعتبر: تعداد فرزند نادرست برای برچسب <{ $tagName }/>.
+mathml-duplicate-mprescripts = نشانه گذاری نادرست: بیشتر از یکی<mprescripts/> در <mmultiscripts/>
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = نشانه گذاری نادرست: انتظار می رود دقیقا یک عنصر پایه درهیچ کدام از  <mmultiscripts/> یافت نشود.
