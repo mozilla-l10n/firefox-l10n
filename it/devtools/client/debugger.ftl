@@ -261,3 +261,4 @@ debugger-source-tree-unignore-outside-directory =
 # when the selected source is a read-only style sheet.
 debugger-source-footer-readonly-icon =
     .title = Questo foglio di stile è di sola lettura e non è possibile attivarne o disattivarne la visibilità.
+

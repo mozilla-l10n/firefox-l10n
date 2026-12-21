@@ -153,3 +153,4 @@ mathml-attribute-parsing-error-no-tag = Errore durante l’analisi del valore �
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 mathml-length-parsing-error = Errore durante l’analisi come lunghezza del valore “{ $value }” dell’attributo. Attributo ignorato.
+

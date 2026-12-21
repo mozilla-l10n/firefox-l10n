@@ -71,3 +71,4 @@ dom-fullscreen-denied-not-focused-tab = Richiesta di passare alla modalità sche
 dom-fullscreen-denied-permissions-policy = Richiesta di passare alla modalità schermo intero rifiutata a causa delle direttive Permissions Policy.
 dom-fullscreen-exit-window-focus = Abbandonata la modalità schermo intero in quanto una finestra è stata selezionata (focused).
 dom-fullscreen-element-removed = Abbandonata la modalità schermo intero in quanto l’elemento full-screen è stato rimosso dal documento.
+
