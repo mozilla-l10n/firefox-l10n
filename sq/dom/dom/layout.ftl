@@ -114,6 +114,14 @@ css-border-radius-too-large-dotted = Rrezja e anës është shumë e gjerë për
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = "Markup" i pavlefshëm: <{ $childTag }> nuk lejohet si pjellë e <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = "Markup" i pavlefshëm: Numër i pasaktë pjellash për etiketën <{ $tagName }/>.
+mathml-duplicate-mprescripts = "Markup" i pavlefshëm: Më tepër se një <mprescripts/> te <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = "Markup" i pavlefshëm: Pritej saktësisht një element Base në <mmultiscripts/>.  Nuk u gjet ndonjë.
