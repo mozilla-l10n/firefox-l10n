@@ -75,6 +75,14 @@ css-media-query-invalid-feature-value = Kinongo wel mape tiyo pi jami me adyere.
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Cik mape atir: <{ $childTag }> pe kiye calo latin pa <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Cik mape atir: wel lutino mape kakare pi <{ $tagName }/> coc.
+mathml-duplicate-mprescripts = Cik mape atir: <mprescripts/> makato acel iye <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Cik mape atir: Okuro gin acel kikome me jenge i <mmultiscripts/>.  Pe onongo mo.

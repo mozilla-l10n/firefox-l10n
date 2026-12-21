@@ -7,6 +7,10 @@
 
 dom-get-element-by-id-empty-param = Tol manono kimiyo bot getElementById().
 dom-document-write-ignored = Lwongo bot document.write() ki i coc ma aa kiwoko ma kicano marom kicayo woko.
+# Variables:
+#   $attribute (String) - Name of the SVG attribute.
+#   $value (String) - Value of the attribute that could not be parsed.
+dom-svg-attribute-parse-warning = Wel mape kibedo kakuro { $value } tye ka ngiyo lapok kin jami { $attribute }.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
