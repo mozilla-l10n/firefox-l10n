@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Poluprečnik border-a je prevelič za ‘do
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Neispravan markup: <{ $childTag }> nije dopušten kao dijete od <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Neispravan markup: Neispravan broj djece za <{ $tagName }/> tag.
+mathml-duplicate-mprescripts = Neispravan markup: Više od jednog <mprescripts/> u <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Neispravan markup: Očekivan tačno jedan Base element u <mmultiscripts/>.  Nijedan nije pronađen.
