@@ -11,7 +11,7 @@
 font-inspector-system = system
 font-inspector-no-fonts-used = No fonts used on the current element.
 # Tooltip for the button that copies the font URL to the clipboard.
-font-inspector-copy-url-title = Copy URL
+font-inspector-copy-url-title = Eilañ an URL
 # An "instance" is the term used by font authors for a named group of
 # predefined font settings, similar to a preset. This is the label of the
 # dropdown used to select one.

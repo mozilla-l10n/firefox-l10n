@@ -22,7 +22,7 @@ styleeditor-no-stylesheet-tip = Perhaps you'd like to <a data-l10n-name="append-
 styleeditor-open-link-new-tab =
     .label = Open Link in New Tab
 styleeditor-copy-url =
-    .label = Copy URL
+    .label = Eilañ an URL
 styleeditor-find =
     .label = Klask
     .accesskey = K

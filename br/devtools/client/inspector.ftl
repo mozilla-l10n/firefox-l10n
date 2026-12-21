@@ -26,19 +26,19 @@ style-inspector-context-menu-copy =
     .accesskey = C
 # Copies the source location of the rule.
 style-inspector-context-menu-copy-location =
-    .label = Copy Location
-    .accesskey = C
+    .label = Eilañ al lec’hiadur
+    .accesskey = t
 style-inspector-context-menu-copy-rule =
-    .label = Copy Rule
-    .accesskey = C
+    .label = Eilañ ar reolenn
+    .accesskey = r
 # Shown when a color value was clicked.
 style-inspector-context-menu-copy-color =
-    .label = Copy Color
+    .label = Eilañ al liv
     .accesskey = L
 # Shown for an image URL. Copies the URL to the clipboard.
 style-inspector-context-menu-copy-url =
-    .label = Copy URL
-    .accesskey = U
+    .label = Eilañ an URL
+    .accesskey = E
 # Shown for an image URL. Copies the image as a Data-URL to the clipboard.
 style-inspector-context-menu-copy-image-data-url =
     .label = Copy Image Data-URL
@@ -122,11 +122,11 @@ markup-context-menu-scroll-into-view =
     .accesskey = S
 # Opens a submenu of Copy items.
 markup-context-menu-copy =
-    .label = Copy
-    .accesskey = C
+    .label = Eilañ
+    .accesskey = E
 # Opens a submenu of Paste items.
 markup-context-menu-paste =
-    .label = Paste
+    .label = Pegañ
     .accesskey = P
 markup-context-menu-expand-all =
     .label = Expand All

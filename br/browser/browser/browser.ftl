@@ -196,6 +196,9 @@ urlbar-star-add-bookmark-without-shortcut =
 urlbar-menuitem-paste-and-go =
     .label = Pegañ & Mont
     .accesskey = P
+urlbar-menuitem-paste-and-search =
+    .label = Pegañ ha klask
+    .accesskey = k
 
 ## Searchbar context menu
 

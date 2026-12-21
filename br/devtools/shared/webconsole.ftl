@@ -160,8 +160,8 @@ webconsole-menu-store-as-global-var =
     .accesskey = S
 # Copies the content of the message, or the user selection if there’s one.
 webconsole-menu-copy-message =
-    .label = Copy message
-    .accesskey = C
+    .label = Eilañ ar gemennadenn
+    .accesskey = E
 webconsole-menu-copy-object =
     .label = Copy object
     .accesskey = o

@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = Автоматски отс�
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Сопствени помагала
+experimental-features-custom-widgets-description = Создадете помагала за вашата почетна страница или странична лента едноставно опишувајќи што сакате, на пример следење на навики или бројач на зборови. За ваша приватност, Mozilla не може да пристапи до вашите помагала.<br/><a data-l10n-name="learn-more">Дознајте повеќе</a><br/><a data-l10n-name="connect">Споделете повратни информации</a>

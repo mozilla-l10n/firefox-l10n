@@ -47,11 +47,11 @@ network-menu-summary-tooltip-finish =
 ## Copy Value opens a submenu of the Copy items.
 
 network-request-list-copy-url =
-    .label = Copy URL
+    .label = Eilañ an URL
     .accesskey = U
 network-request-list-copy-url-params =
-    .label = Copy URL Parameters
-    .accesskey = P
+    .label = Eilañ arventennoù an URL
+    .accesskey = a
 # Variables:
 #   $method (String): The HTTP method of the request, e.g. POST, PATCH, PUT or DELETE.
 network-request-list-copy-request-data =
@@ -80,7 +80,7 @@ network-request-list-copy-response-headers =
     .label = Copy Response Headers
     .accesskey = S
 network-request-list-copy-response =
-    .label = Copy Response
+    .label = Eilañ ar respont
     .accesskey = R
 network-request-list-copy-image-as-data-uri =
     .label = Copy Image as Data URI

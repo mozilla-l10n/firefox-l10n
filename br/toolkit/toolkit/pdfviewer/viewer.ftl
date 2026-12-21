@@ -386,6 +386,7 @@ pdfjs-views-manager-sidebar =
 pdfjs-views-manager-add-file-button =
     .title = Ouzhpennañ ur restr
 pdfjs-views-manager-add-file-button-label = Ouzhpennañ ur restr
+pdfjs-views-manager-pages-status-copy-button-label = Eilañ
 pdfjs-views-manager-pages-status-delete-button-label = Dilemel
 # Variables:
 #   $count (Number) - the number of selected pages to be deleted.
@@ -401,6 +402,13 @@ pdfjs-views-manager-status-done-button-label = Graet
 pdfjs-views-manager-status-close-button =
     .title = Serriñ
 pdfjs-views-manager-status-close-button-label = Serriñ
+pdfjs-views-manager-paste-button-label = Pegañ
+pdfjs-views-manager-paste-button-before =
+    .title = Pegañ a-raok ar bajenn gentañ
+# Variables:
+#   $page (Number) - the page number after which the paste button is.
+pdfjs-views-manager-paste-button-after =
+    .title = Pegañ goude ar bajenn { $page }
 # Badge used to promote a new feature in the UI, keep it as short as possible.
 # It's spelled uppercase for English, but it can be translated as usual.
 pdfjs-new-badge-content = NEVEZ

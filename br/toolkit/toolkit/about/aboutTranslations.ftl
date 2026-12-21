@@ -12,3 +12,11 @@ about-translations-language-load-error-message-2 =
 about-translations-language-load-error-button = Klask en-dro
 about-translations-translation-error-subtext = Klaskit en-dro mar plij.
 about-translations-translation-error-button = Klask en-dro
+# Button label for copying the translated output to the clipboard.
+about-translations-copy-button-default =
+    .label = Eilañ
+    .title = Eilañ an droidigezh
+# Button label shown after the translated output has been copied to the clipboard.
+about-translations-copy-button-copied =
+    .label = Eilet
+    .title = Eilañ an droidigezh
