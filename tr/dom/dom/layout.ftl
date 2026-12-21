@@ -128,6 +128,14 @@ css-border-radius-too-large-dotted = ‘dotted’ stili için kenar yarıçapı 
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Geçersiz işaretleme: <{ $childTag }>, <{ $parentTag }> altında kullanılamaz.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Geçersiz işaretleme: <{ $tagName }/> etiketi için hatalı alt eleman sayısı.
+mathml-duplicate-mprescripts = Geçersiz işaretleme: <mmultiscripts/> içinde birden fazla <mprescripts/> var.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Geçersiz işaretleme: <mmultiscripts/> içinde bir adet Base elemanı bekleniyordu, bulunamadı.
