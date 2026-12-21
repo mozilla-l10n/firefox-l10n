@@ -58,6 +58,12 @@ widget-studio-group-homepage =
 widget-studio-group-sidebar =
     .heading = In der Sidebar ({ $count })
 
+## Shown inside the “On homepage” section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-title = Nutzen Sie Ihre Startseite optimal
+widget-studio-empty-description = Fügen Sie benutzerdefinierte Widgets hinzu, die auf jedem neuen Tab angezeigt werden sollen.
+
 ## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
 ## the section has no widgets.
 
@@ -86,6 +92,8 @@ widget-composer-examples-intro = Nutzen Sie eines dieser Beispiele oder formulie
 
 widget-composer-tip =
     .heading = Mehr Details für bessere Widgets
+widget-composer-tip-describe = Beschreiben Sie, was das Widget tun und anzeigen soll, zum Beispiel: „Verfolge meine Lektüre, beginnend mit Dracula. Zeige den Lesefortschritt und die Bewertungen an.“
+widget-composer-tip-refine = Sie können Ihr Widget nach der Erstellung weiter optimieren.
 
 ## Each message is a starter for a widget, shown as a button above the empty
 ## text field for describing a widget. The button shows .label. Pressing it
@@ -101,3 +109,45 @@ widget-composer-example-books =
 widget-composer-example-word =
     .label = Ein Wort des Tages
     .prompt = Erstellen Sie ein Wort-des-Tages-Widget, das jeden Tag ein neues Wort aus einer integrierten Liste von 30 Wörtern auswählt und seine Bedeutung und einen Beispielsatz anzeigt, mit Pfeilen, um die Wörter der letzten Woche zu durchblättern.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Ihr Widget wird erstellt
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Ihr Widget konnte nicht erstellt werden
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Abbrechen
+    .title = Abbrechen
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Erneut versuchen
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Abbrechen
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = Melden Sie sich an, um benutzerdefinierte Widgets zu erstellen
+widget-studio-sign-in-description = Erstellen Sie nützliche Tools für Ihre Startseite oder Sidebar.
+widget-studio-sign-in-button =
+    .label = Melden Sie sich an
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Dieser Monat
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } kann verwendet werden.
+    .title = Ihr Widget ist bereit
+custom-widgets-notification-failed =
+    .body = Öffnen Sie benutzerdefinierte Widgets, um zu sehen, was passiert ist.
+    .title = Ihr Widget konnte nicht erstellt werden
