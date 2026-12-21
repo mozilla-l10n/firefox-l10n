@@ -124,6 +124,14 @@ css-border-radius-too-large-dotted = ‘dotted’ 样式的边框半径太大（
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = 无效标记：<{ $childTag }> 不被允许作为 <{ $parentTag }> 的子元素。
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = 无效标签：<{ $tagName }/> 标签的子标签数不正确。
+mathml-duplicate-mprescripts = 无效标签：<mmultiscripts/> 中有超过一个的 <mprescripts/> 标签。
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = 无效的标记：预期恰好有一个基本元素在 <mmultiscripts/>。未发现。
