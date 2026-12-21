@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = Mae radiws yr ymyl yn rhy fawr ar gyfer ard
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Nod annilys: Nid yw <{ $childTag }> yn cael ei ganiatáu fel plentyn <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Tagio annilys: Nifer anghywir o blant ar gyfer tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Tagio annilys: Mwy nag un <mprescripts/>yn <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Iaith tagio annilys: Disgwyl un elfen Sail yn <mmultiscripts/>.  Canfod dim.
