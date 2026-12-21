@@ -75,6 +75,14 @@ css-media-query-invalid-feature-value = ஊடக அம்சத்திற்
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = செல்லுபடியாகாத மார்க்கப்: <{ $parentTag }> இன் சேய் கூறாக இருக்க <{ $childTag }> க்கு அனுமதி இல்லை.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = செல்லுபடியாகாத மார்க்கப்: <{ $tagName }/> குறிச்சொல்லுக்கு தவறான எண்ணிக்கையிலான சேய் உறுப்புகள்.
+mathml-duplicate-mprescripts = செல்லுபடியாகாத மார்க்கப்: <mmultiscripts/> இல் ஒன்றுக்கு மேற்பட்ட <mprescripts/> உள்ளன.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = செல்லுபடியாகாத மார்க்கப்: <mmultiscripts/> இல் சரியாக ஒரே ஒரு அடிப்படைக் கூறையே எதிர்பார்த்தது.  ஆனால் ஒன்றும் கண்டறியப்படவில்லை.
