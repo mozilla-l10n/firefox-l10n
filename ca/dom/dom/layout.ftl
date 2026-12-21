@@ -84,6 +84,14 @@ css-border-radius-too-large-dotted = El radi del contorn és massa gran per a l'
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcador no vàlid: <{ $childTag }> no es permet com a fill de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcador no vàlid: Nombre de fills incorrecte per a l'etiqueta <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcador no vàlid: S'han trobat diversos <mprescripts/> a <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = L'etiquetatge no és vàlid. S'esperava exactament un element Base en <mmultiscripts/> però no se n'ha trobat cap.
