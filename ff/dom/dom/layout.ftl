@@ -92,6 +92,14 @@ css-border-radius-too-large-dotted = Hakkungol ŋorol ina mawniri kettol ‘dott
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Maantagol moƴƴaani: <{ $childTag }> yamiraaka hono ɓinngel <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Maantagol moƴƴaani: Limoore sukaaɓe nde feewaani wonande <{ $tagName }/> tagere.
+mathml-duplicate-mprescripts = Maantagol moƴƴaani: Ko ɓuri <mprescripts/> gooto nder <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Maantagol moƴƴaani: Fad-noo tan ko geɗel Diiñorde gootel nder <mmultiscripts/>.  Yiytaanii hay batte.
