@@ -122,7 +122,27 @@ css-border-radius-too-large-dotted = Border radius quá lớn với kiểu ‘do
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Đánh dấu không hợp lệ: <{ $childTag }> không phải là con của <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Đánh dấu không hợp lệ: số lượng thẻ con cho thẻ <{ $tagName }/> không chính xác.
+mathml-duplicate-mprescripts = Đánh dấu không hợp lệ: có nhiều hơn một thẻ <mprescripts/> trong <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Đánh dấu không hợp lệ: Thiếu một phần tử cơ sở trong <mmultiscripts/>.  Không tìm thấy.
 mathml-sub-sup-mismatch = Đánh dấu không hợp lệ: Không đủ cặp subscript/superscript trong thẻ <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Lỗi phân tích giá trị ‘{ $value }’ cho thuộc tính ‘{ $attribute }’ của <{ $tagName }/>. Thuộc tính bị bỏ qua.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Lỗi phân tích giá trị '{ $value }' cho thuộc tính '{ $attribute }'. Thuộc tính bị bỏ qua.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Lỗi phân tích '{ $value }' giá trị thuộc tính MathML chẳng hạn như lỗi độ dài. Thuộc tính bị bỏ qua.
