@@ -54,8 +54,6 @@ layout-compositor-animation-warning-opacity-frame-inactive = Animation cannot be
 layout-compositor-animation-warning-has-rendering-observer = Animation cannot be run on the compositor because the element has rendering observers (-moz-element or SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Animations of ‘background-color’ cannot be run on the compositor with ‘current-color’ keyframe.
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animations of a potential anchor and their ancestors cannot be run on the compositor
-# Shown when the text of a CSS error is missing.
-css-error-unknown = Error in parsing CSS.
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
@@ -63,6 +61,8 @@ css-error-unknown = Error in parsing CSS.
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Error in parsing CSS.
 css-declaration-dropped = Declaration dropped.
 css-declaration-skipped = Skipped to next declaration.
 css-declaration-expected = Expected declaration but found “{ $snippet }”.
@@ -125,3 +125,23 @@ css-media-query-invalid-feature-value = Found invalid value for media feature.
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Invalid markup: Expected exactly one Base element in <mmultiscripts/>. Found none.
+mathml-sub-sup-mismatch = Invalid markup: Incomplete subscript/superscript pair in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>. Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute. Attribute ignored.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error in parsing MathML attribute value ‘{ $value }’ as length. Attribute ignored.
