@@ -110,6 +110,8 @@ fxa-menu-sync-status-turn-on-button-aria-label = Gweredekaat
 # Shown as a secondary label under "Sync is Off" when the user needs to sign in
 # (again) for sync to work.
 fxa-menu-sync-off-signin-description = Kennaskañ evit goubredañ
+fxa-menu-manage-sync-settings =
+    .label = Merañ an arventennoù goubredañ
 fxa-menu-add-device =
     .label = Ouzhpennañ un trevnad
 fxa-menu-manage-devices =

@@ -11,6 +11,7 @@ profile-card-delete-button =
 profile-card =
     .aria-label = Digeriñ { $profileName }
     .title = Digeriñ { $profileName }
+default-desktop-shortcut-name = { -brand-short-name }
 edit-profile-page-profile-name-label = Anv ar profil
 edit-profile-page-delete-button =
     .label = Dilemel
@@ -56,3 +57,4 @@ book-avatar-alt =
 
 book-avatar = Levr
 profiles-appmenu-callout-tour-title = Prest eo ho profil nevez
+profiles-appmenu-callout-tour-primary-button = Diskouez din penaos ober

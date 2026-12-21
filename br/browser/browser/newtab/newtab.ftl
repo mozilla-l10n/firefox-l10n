@@ -179,6 +179,7 @@ newtab-topsites-add-shortcut-label = Ouzhpennañ ur verradenn
 newtab-topsites-add-shortcut-title =
     .aria-label = Ouzhpennañ ur verradenn
     .title = Ouzhpennañ ur verradenn
+newtab-shortcuts-pinned-area = Takad spilhennet
 newtab-topsites-title-label = Titl
 newtab-topsites-title-input =
     .placeholder = Enankañ un titl

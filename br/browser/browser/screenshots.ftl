@@ -38,6 +38,16 @@ screenshots-component-copy-button-2 = Eilañ
 screenshots-component-download-button-2 = Pellgargañ
     .aria-label = Pellgargañ
     .title = Pellgargañ ({ $shortcut })
+# Variables
+#   $shortcut (String) - A keyboard shortcut for the screenshot command.
+screenshot-toolbar-button =
+    .label = Tapadenn-skramm
+    .tooltiptext = Kemer un dapadenn-skramm ({ $shortcut })
+# Used instead of screenshot-toolbar-button while taking a screenshot has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+screenshot-toolbar-button-without-shortcut =
+    .label = Tapadenn-skramm
+    .tooltiptext = Kemer un dapadenn-skramm
 
 ## These are the letters shown in the copy and download button tooltips.
 ## Changing them will not change the shortcut, which always uses the C and S

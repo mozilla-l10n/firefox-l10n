@@ -179,6 +179,10 @@ sidebar-menu-customize-label =
 
 ## Tooltips for sidebar menu items.
 
+# The tooltip to show over the history icon, when history is not currently showing.
+# Variables:
+#   $shortcut (String) - The OS specific keyboard shortcut.
+sidebar-menu-open-history-tooltip = Digeriñ ar roll-istor ({ $shortcut })
 # The tooltip to show over the history icon, when history is currently showing.
 # Variables:
 #   $shortcut (String) - The OS specific keyboard shortcut.
@@ -198,6 +202,7 @@ sidebar-menu-close-bookmarks-tooltip = Serriñ ar sinedoù ({ $shortcut })
 ##   $provider (String) - The name of the AI chatbot provider (if available).
 
 sidebar-menu-open-ai-chatbot-tooltip-generic = Digeriñ an chatbot IA ({ $shortcut })
+sidebar-menu-open-ai-chatbot-provider-tooltip = Digeriñ { $provider } ({ $shortcut })
 sidebar-menu-close-ai-chatbot-tooltip-generic = Serriñ an chatbot IA ({ $shortcut })
 sidebar-menu-close-ai-chatbot-provider-tooltip = Serriñ { $provider } ({ $shortcut })
 

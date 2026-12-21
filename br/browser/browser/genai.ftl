@@ -21,9 +21,20 @@ genai-menu-remove-provider =
     .label = Lemel { $provider }
 genai-menu-remove-sidebar =
     .label = Lemel diouzh ar varrenn gostez
+# $engine (string) - name of the search engine
+# $selection (string) - the selected text, truncated
+genai-shortcut-search-button =
+    .aria-label = Klask “{ $selection }” gant { $engine }
+    .tooltiptext = Klask “{ $selection }” gant { $engine }
 genai-shortcut-copy-button =
     .aria-label = Eilañ an destenn diuzet
     .tooltiptext = Eilañ an destenn diuzet
+# Shown briefly after clicking the Copy action in the text selection menu,
+# confirming the selection was copied to the clipboard.
+genai-shortcut-copy-confirmation = Eilet
+genai-shortcut-more-actions-button =
+    .aria-label = Dibarzhioù ouzhpenn
+    .tooltiptext = Dibarzhioù ouzhpenn
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = Goulenn ouzh { $provider }

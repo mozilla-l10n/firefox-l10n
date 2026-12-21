@@ -5,6 +5,7 @@
 
 ## Added shortcuts:
 
+customkeys-title = Berradennoù klavier
 customkeys-search = Klask:
 customkeys-file-copy-tab-url = Eilañ URL an ivinell
 customkeys-file-unload-tab = Diskargañ an ivinell
@@ -12,9 +13,13 @@ customkeys-sidebar-toggle = Diskouez/kuzhat ar varrenn gostez
 customkeys-dev-accessibility = Haezadusted
 customkeys-shortcut-unassigned =
     .placeholder = Ouzhpennañ ur verradenn
+# Variables:
+# $keyLabel (string) - The name of the shortcut, e.g. “New Tab”.
+customkeys-shortcut-input = Berradenn evit: { $keyLabel }
 
 ## Confirmation dialogs
 
+customkeys-conflict-confirm-title = Dilemel ur verradenn all?
 customkeys-conflict-confirm-button-cancel = Nullañ
 customkeys-reset-all-confirm-button-cancel = Nullañ
 
@@ -22,6 +27,8 @@ customkeys-reset-all-confirm-button-cancel = Nullañ
 
 customkeys-sidebar =
     .aria-label = Barrenn gostez
+customkeys-title-heading =
+    .heading = Berradennoù klavier
 # Search is a verb, as in "search through shortcuts".
 customkeys-search-input =
     .aria-label = Klask er berradennoù

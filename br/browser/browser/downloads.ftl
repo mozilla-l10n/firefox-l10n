@@ -221,6 +221,9 @@ downloads-details =
 
 ## These strings are displayed in the private browsing view of the downloads panel
 
+downloads-private-browsing-delete-button =
+    .label = Dilemel ar restroù ent-emgefreek
+    .accesskey = D
 downloads-private-browsing-accept-button =
     .label = Komprenet am eus
     .accesskey = K

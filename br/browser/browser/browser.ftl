@@ -668,6 +668,9 @@ urlbar-result-realtime-opt-in-allow = Diskouez an erbedadennoù
 # This string is shown in split button to dismiss activation the Realtime suggestion.
 urlbar-result-realtime-opt-in-not-now = Diwezhatoc’h
 urlbar-result-realtime-opt-in-dismiss = Argas
+urlbar-result-realtime-opt-in-dismiss-all2 = Na ziskouez an erbedadennoù-mañ
+urlbar-result-realtime-opt-in-dismiss-all =
+    .label = Na ziskouez an erbedadennoù-mañ
 
 ## These strings are used for suggestions of important dates in the urlbar.
 
@@ -1304,6 +1307,7 @@ restore-session-startup-suggestion-button = Diskouez din penaos ober
 ##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
 ##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
 
+urlbar-addons-shortcut-moved-change-shortcuts = Merañ ar berradennoù
 urlbar-addons-shortcut-moved-dismiss = Komprenet am eus
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
@@ -1317,6 +1321,11 @@ private-browsing-indicator-label = Merdeiñ prevez
 # Tooltip for the indicator shown in the private browsing window titlebar.
 private-browsing-indicator-tooltip =
     .tooltiptext = Merdeiñ prevez
+# Tooltip for the private browsing indicator button that opens the info panel.
+private-browsing-indicator-button =
+    .tooltiptext = Titouroù diwar-benn ar merdeiñ prevez
+# Title shown in the private browsing info panel.
+private-browsing-info-panel-title = En ur prenestr merdeiñ prevez emaoc’h
 content-analysis-panel-title = Gwarez ar roadennoù
 
 ## Unified extensions (toolbar) button
