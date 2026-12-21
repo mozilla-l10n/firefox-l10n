@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = "coords" বৈশিষ্ট্য�
 layout-image-map-poly-wrong-number-of-coords = "coords" বৈশিষ্ট্যত <area shape="poly"> টেগৰ "x1,y1,x2,y2 ..." বিন্যাসত নাই।
 layout-image-map-poly-odd-number-of-coords = "coords" বৈশিষ্ট্যত <area shape="poly"> টেগৰ শেষৰ "y" অক্ষ নাই (সঠিক বিন্যাস হ'ল "x1,y1,x2,y2 ...")।
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -31,6 +39,10 @@ css-namespace-unexpected-token = @namespace ৰ মাজত অপ্ৰত্�
 css-keyframes-bad-name = @keyframes নিয়মৰ নামৰ বাবে প্ৰত্যাশিত পৰিচয়ক।
 css-import-rule-disallowed = নিৰ্মিত ষ্টাইলশ্বীটত @import নীতি-নিয়ম এতিয়ালৈকে বৈধ নহয়।
 css-unknown-font-face-descriptor = অজ্ঞাত ডেস্ক্ৰিপ্টৰ '{ $snippet }' @font-face নিয়মত।
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -64,3 +76,23 @@ css-media-query-invalid-feature-value = মাধ্যমৰ বৈশিষ্
 
 css-border-radius-too-large-dashed = সীমান্তৰ ব্যাসাৰ্ধ ‘ডেশ্ব্‌ড' শৈলীৰ বাবে খুবেই ডাঙৰ (সীমা হ'ল 100000px)। গোটা হিচাপে ৰেণ্ডাৰ কৰি থকা হৈছে।
 css-border-radius-too-large-dotted = সীমান্তৰ ব্যাসাৰ্ধ ‘ফুটফুটীয়া' শৈলীৰ বাবে খুবেই ডাঙৰ (সীমা হ'ল 100000px)। গোটা হিচাপে ৰেণ্ডাৰ কৰি থকা হৈছে।
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = অবৈধ মাৰ্কআপ: <mmultiscripts/> ত এটা ভিত্তি উপাদান আশা কৰা হৈছিল।  এটাও পোৱা নগল।
+mathml-sub-sup-mismatch = অবৈধ মাৰ্কআপ: <mmultiscripts/> ত অসম্পূৰ্ণ চাবস্ক্ৰিপ্ট/চুপাৰস্ক্ৰিপ্ট যোৰ।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> ৰ '{ $attribute }' বৈশিষ্ট্যৰ বাবে মান '{ $value }' বিশ্লেষণ কৰোঁতে ত্ৰুটি।  বৈশিষ্ট্য উপেক্ষা কৰা হৈছে।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' বৈশিষ্ট্যৰ বাবে মান '{ $value }' বিশ্লেষণ কৰোঁতে ত্ৰুটি।  বৈশিষ্ট্য উপেক্ষা কৰা হৈছে।
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML বৈশিষ্ট্য মান '{ $value }' ক দৈৰ্ঘ্য হিচাপে বিশ্লেষণ কৰোঁতে ত্ৰুটি।  বৈশিষ্ট্য উপেক্ষা কৰা হৈছে।
