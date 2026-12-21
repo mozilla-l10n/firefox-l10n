@@ -15,6 +15,14 @@ layout-image-map-circle-negative-radius = <area shape="circle"> ടാഗിന�
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly">ടാഗിന്റെ  "coords"  വിശേഷത  "x1,y1,x2,y2 ..." എന്ന ക്റമത്തിലല്ല.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly">ടാഗിന്റെ  "coords"  വിശേഷതയില്‍ അവസാനമുള്ള "y" കോറ്‍ഡിനേറ്റ് ലഭ്യമല്ല(ശരിയായ ക്റമം "x1,y1,x2,y2 ..."എന്നാകുന്നു).
 
+##
+
+
+## Reasons why an animation cannot be run on the compositor, displayed in the
+## Animations panel of the Developer Tools.
+## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
+
+
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -30,6 +38,10 @@ css-unknown-at-rule = അപരിചിതമായ  at-rule അല്ലെങ
 css-namespace-unexpected-token = @namespace-നുള്ളില്‍ അപ്രതീക്ഷിതമായ ടോക്കന്‍: '{ $snippet }'
 css-keyframes-bad-name = @keyframes നിയമത്തിന്റെ പേരു് പ്രതീക്ഷിയ്ക്കുന്ന ഐഡന്റിഫയര്‍.
 css-unknown-font-face-descriptor = @font-face നിയമത്തിന്റെ അപരിചിതമായ വിശദീരണം '{ $snippet }'.
+
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -56,3 +68,34 @@ css-pseudo-class-argument-not-identifier = pseudo-class പരാമീറ്റ
 css-media-query-expected-feature-name = മീഡിയാ വിശേഷതാ നാമം പ്രതീക്ഷിച്ചു, പക്ഷേ ലഭ്യമായതു് '{ $snippet }'.
 css-media-query-min-max-without-value = min- അല്ലെങ്കില്‍ max- ഉള്ള മീഡിയാ വിശേഷതകള്‍ക്കു് ഒരു മൂല്ല്യമുണ്ടായിരിയ്ക്കണം.
 css-media-query-invalid-feature-value = മീഡിയാ വിശേഷതയ്ക്കു് തെറ്റായ മൂല്ല്യം ലഭ്യമായി.
+
+## CSS rendering warnings, reported in the web console.
+
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = തെറ്റായ മാര്‍ക്കപ്പ്: <{ $childTag }>, <{ $parentTag }>-ന്റെ ചൈള്‍ഡായി അനുവദിയ്ക്കുന്നില്ല.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = തെറ്റായ അടയാളം: <{ $tagName }/> റ്റാഗിനുള്ള ചിള്‍ഡ്രന്‍ എണ്ണം തെറ്റു്.
+mathml-duplicate-mprescripts = തെറ്റായ അടയാളം: ഒന്നില്‍ കൂടുതല്‍ <mprescripts/> <mmultiscripts/> -ല്‍ ഉണ്ട്.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = തെറ്റായ അടയാളം: <mmultiscripts/>-ല്‍ കൃത്യം ഒരു ബെയിസ് എലമെന്റ് പ്രതീക്ഷിച്ചു്.  ഒന്നും ലഭ്യമായില്ല.
+mathml-sub-sup-mismatch = അസാധുവായ അടയാളം: <mmultiscripts/>-ല്‍ അപൂര്‍ണ്ണമായ സബ്‌സ്ക്രിപ്റ്റ്/സൂപ്പര്‍സ്ക്രിപ്റ്റ് ജോടി.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/>-ന്റെ '{ $attribute }' വിശേഷതയ്ക്കുള്ള '{ $value }'  മൂല്ല്യം പാഴ്സ് ചെയ്യുന്നതില്‍ പിശക്.   വിശേഷത ഉപേക്ഷിച്ചു.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' വിശേഷതയ്ക്കുള്ള '{ $value }'  മൂല്ല്യം പാഴ്സ് ചെയ്യുന്നതില്‍ പിശക്.   വിശേഷത ഉപേക്ഷിച്ചു.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = വ്യാപ്തിയായി MathML വിശേഷത മൂല്ല്യം '{ $value }' പാഴ്സ് ചെയ്യുന്നതില്‍ പിശക്.  വിശേഷത ഉപേക്ഷിച്ചു.
