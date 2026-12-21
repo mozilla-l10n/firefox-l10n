@@ -1354,6 +1354,10 @@ reset-pbm-panel-complete = Roadennoù an estez prevez dilamet
 fire-button-panel-cancel-button =
     .label = Nullañ
     .accesskey = N
+fire-button-panel-confirm-button =
+    .label = Dilemel pep tra
+    .accesskey = D
+fire-button-panel-complete = Dilamet eo bet ar roadennoù merdeiñ
 
 ## Autorefresh blocker
 
@@ -1453,6 +1457,7 @@ process-hang-stop-button =
 ## The urlbar trust icon & panel
 
 trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
+trustpanel-delete-site-data-button = Dilemel roadennoù al lec’hiennoù
 trustpanel-clear-cookies-subview-button-clear = Skarzhañ
 trustpanel-clear-cookies-subview-button-cancel = Nullañ
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn

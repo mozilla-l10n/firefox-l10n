@@ -394,6 +394,15 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Disoc’h
 
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Oberiant
+smartwindow-tasks-status-paused = Ehanet
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Dilemel
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
