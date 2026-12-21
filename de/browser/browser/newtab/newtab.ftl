@@ -601,6 +601,10 @@ newtab-widget-wrexhamafc-menu-wallpapers = Hintergrundbilder
 ## Custom widgets, which people create by describing them in the Custom
 ## Widgets sidebar.
 
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = Erstellen Sie Ihr erstes eigenes Widget
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Ein Widget erstellen
@@ -629,6 +633,11 @@ newtab-widget-about-created-label = Erstellt
 newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 # Followed, on a new line, by the widget’s last update date
 newtab-widget-about-updated-label = Aktualisiert
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = KI kann Fehler machen. Überprüfen Sie, ob Ihr Widget wie erwartet funktioniert.
+newtab-widget-about-close-button = Schließen
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.

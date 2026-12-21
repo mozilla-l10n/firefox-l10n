@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Ignorierung von Dateien außerhalb dieses Verzeichnisses beenden
     .accesskey = n
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Dieses Stil-Dokument ist schreibgeschützt und seine Sichtbarkeit kann nicht umgeschaltet werden.

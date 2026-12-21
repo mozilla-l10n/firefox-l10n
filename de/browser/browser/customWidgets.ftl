@@ -135,8 +135,24 @@ widget-studio-sign-in-title = Melden Sie sich an, um benutzerdefinierte Widgets 
 widget-studio-sign-in-description = Erstellen Sie nützliche Tools für Ihre Startseite oder Sidebar.
 widget-studio-sign-in-button =
     .label = Melden Sie sich an
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Ein Gewohnheits-Tracker mit einem Kalender
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] morgendliche Trainings-Serie: { $days } Tag
+       *[other] morgendliche Trainings-Serie: { $days } Tage
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Dieser Monat
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Melden Sie sich erneut an, um Widgets zu erstellen oder zu bearbeiten.
 
 ## Operating system notification shown when a custom widget is ready or can’t be
 ## created while the Custom Widgets sidebar is closed. Clicking the notification
