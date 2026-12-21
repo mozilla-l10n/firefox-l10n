@@ -121,3 +121,23 @@ css-media-query-invalid-feature-value = Ditemukan nilai yang tidak sah untuk fit
 
 css-border-radius-too-large-dashed = Batas radius terlalu besar untuk gaya ‘dashed’ (batasnya adalah 100000 px). Dirender sebagai solid.
 css-border-radius-too-large-dotted = Batas radius terlalu besar untuk gaya ‘dotted’ (batasnya adalah 100000 px). Dirender sebagai solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Markup tidak valid: diharapkan tepat satu elemen Base pada <mmultiscripts/>.  Tidak ditemukan.
+mathml-sub-sup-mismatch = Markup tidak valid: pasangan subskrip/superskrip tidak lengkap dalam <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Galat saat menguraikan nilai '{ $value }' untuk atribut '{ $attribute }' milik <{ $tagName }/>.  Atribut diabaikan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Galat saat menguraikan nilai '{ $value }' untuk atribut '{ $attribute }'.  Atribut diabaikan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Galat saat mengurai nilai atribut MathML '{ $value }' sebagai panjang.  Atribut diabaikan.
