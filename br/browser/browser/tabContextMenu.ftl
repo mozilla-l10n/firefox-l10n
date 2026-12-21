@@ -25,6 +25,11 @@ duplicate-tabs =
 close-tabs-to-the-start =
     .label = Serriñ an ivinelloù war an tu kleiz
     .accesskey = l
+# The following string is displayed on a menuitem ("Close Multiple") that closes the tabs from the start of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
+# In left-to-right languages this should use "Left" and in right-to-left languages this should use "Right".
+close-tabs-to-the-start-alt =
+    .label = Ivinelloù war an tu kleiz
+    .accesskey = k
 close-tabs-to-the-start-vertical =
     .label = Serriñ an ivinelloù a-us
     .accesskey = u
@@ -33,6 +38,11 @@ close-tabs-to-the-start-vertical =
 close-tabs-to-the-end =
     .label = Serriñ an ivinelloù war an tu dehou
     .accesskey = i
+# The following string is displayed on a menuitem ("Close Multiple") that closes the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
+# In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
+close-tabs-to-the-end-alt =
+    .label = Ivinelloù war an tu dehoù
+    .accesskey = d
 close-tabs-to-the-end-vertical =
     .label = Serriñ an ivinelloù a-is
     .accesskey = i
@@ -95,6 +105,10 @@ tab-context-close-multiple-tabs2 =
 tab-context-close-duplicate-tabs =
     .label = Serriñ an ivinelloù doubl
     .accesskey = e
+# The following string is displayed on a menuitem "Close Multiple", this closes all duplicate tabs of the selected tab in the tabstrip.
+tab-context-close-duplicate-tabs-alt =
+    .label = Eilañ an ivinelloù
+    .accesskey = x
 tab-context-share-url =
     .label = Rannañ
     .accesskey = h

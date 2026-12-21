@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+profile-window-create-profile = Krouiñ ur profil
 profile-card-delete-button =
     .aria-label = Dilemel ar profil
     .title = Dilemel ar profil
@@ -29,6 +30,8 @@ profile-window-logo =
 # Variables
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Dilemel ar profil { $profilename }?
+# Open is an adjective, as in "browser tabs currently open".
+delete-profile-tabs = Ivinelloù digor
 delete-profile-bookmarks = Sinedoù
 # Variables
 #   $profilename (String) - The name of the profile.

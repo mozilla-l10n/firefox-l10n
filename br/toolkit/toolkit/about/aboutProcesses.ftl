@@ -16,11 +16,18 @@ about-processes-shutdown-tab =
     .title = Serriñ an ivinell
 about-processes-unload-tab =
     .title = Diskargañ an ivinell
+about-processes-select-all-tabs =
+    .title = Diuzañ an holl ivinelloù
 # See about-processes-expand-site for what a site is.
 # Variables:
 #   $site (String) The site’s name, e.g. example.com.
 about-processes-unload-site =
     .title = Diskargañ an ivinelloù eus { $site }
+# Search field above the tab list, filtering tabs by title or site. The
+# placeholder is shown inside the empty field.
+about-processes-search-tabs =
+    .aria-label = Klask ivinelloù
+    .placeholder = Klask ivinelloù
 
 ## Column headers
 
@@ -64,6 +71,39 @@ about-processes-thread-name-and-id = { $name }
 # Variables:
 #   $name (String) The name of the tab (typically the title of the page, might be the url while the page is loading).
 about-processes-tab-name = Ivinell: { $name }
+# Tab count shown in the groupby=tab view's totals bar.
+# Variables:
+#   $count (Number) The number of open tabs currently listed. Always ≥ 0.
+about-processes-tab-count =
+    { $count ->
+        [one] { $count } ivinell
+        [two] { $count } ivinell
+        [few] { $count } ivinell
+        [many] { $count } ivinell
+       *[other] { $count } ivinell
+    }
+# Selected-tab count shown in the groupby=tab view's bulk-action bar.
+# Variables:
+#   $count (Number) The number of selected tabs. Always ≥ 1.
+about-processes-bulk-selected-count =
+    { $count ->
+        [one] { $count } ivinell diuzet
+        [two] { $count } ivinell diuzet
+        [few] { $count } ivinell diuzet
+        [many] { $count } ivinell diuzet
+       *[other] { $count } ivinell diuzet
+    }
+# Shown next to a site’s label in a group header row.
+# Variables:
+#   $count (Number) The number of tabs in the site group.
+about-processes-site-tab-count =
+    { $count ->
+        [one] ({ $count } ivinell)
+        [two] ({ $count } ivinell)
+        [few] ({ $count } ivinell)
+        [many] ({ $count } ivinell)
+       *[other] ({ $count } ivinell)
+    }
 # Bulk-action bar icon button: clears the selection without acting on it.
 about-processes-bulk-cancel-selection =
     .title = Nullañ an diuzad

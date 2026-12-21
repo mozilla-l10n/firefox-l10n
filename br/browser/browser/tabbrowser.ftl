@@ -276,9 +276,25 @@ tab-group-menu-closed-tab-group =
     .label = { $tabGroupName }
     .title = { $tabGroupName } — Serret
 tab-group-description = { $tabGroupName } — Strollad ivinelloù
+tab-group-label-tooltip-collapsed = { $tabGroupName } — Bihanaet
+tab-group-label-tooltip-expanded = { $tabGroupName } — Dispaket
 tab-context-unnamed-group =
     .label = Strollad dizanv
 tab-group-name-default = Strollad dizanv
+
+## Tab Groups
+## Variables:
+##  $tabGroupName (String): The name of the tab group. See also tab-group-name-default, which will be
+##                          used when the group's name is empty.
+
+# Title placed over a list of all of the user's tab groups
+tab-groups-list-title = Strolladoù ivinelloù
+
+## When collapsed, the tab group label's aria-description will indicate
+## whether the hover menu is open or closed.
+
+tab-group-preview-open-description = Roll an ivinelloù digor
+tab-group-preview-closed-description = Roll an ivinelloù serret
 
 ##
 
@@ -363,11 +379,20 @@ tab-context-ungroup-tab =
            *[other] Lemel diouzh ar strolladoù
         }
     .accesskey = m
+tab-group-overflow-count-tooltip =
+    { $tabCount ->
+        [one] { $tabCount } ivinell ouzhpenn
+        [two] { $tabCount } ivinell ouzhpenn
+        [few] { $tabCount } ivinell ouzhpenn
+        [many] { $tabCount } ivinell ouzhpenn
+       *[other] { $tabCount } ivinell ouzhpenn
+    }
 
 ## The tab groups list provides a list of all open tab groups and saved tab
 ## groups in one place. When the user has no tab groups, the list instead
 ## recommends that the user create a tab group.
 
+tab-groups-list-empty-button = Krouiñ ur strollad ivinelloù
 # Text for a button that, when clicked, creates a new tab group
 tab-groups-list-create-group-button = Strollad nevez
 
@@ -422,4 +447,16 @@ tab-note-panel-add-note-new-badge =
 
 ## Split View
 
+# Separate the two split view tabs and display the tabs and their contents as normal
+tab-context-separate-split-view-alt =
+    .label = Disrannañ an ivinelloù
+    .accesskey = i
 tab-context-badge-new = Nevez
+
+## Manage Split View (icon in the address bar & three-dot menu in the footer)
+
+# "Separate" is a verb, as in "separate the split view tabs and display them normally".
+split-view-menuitem-separate-tabs =
+    .label = Disrannañ an ivinelloù
+split-view-menuitem-close-both-tabs =
+    .label = Serriñ an div ivinell

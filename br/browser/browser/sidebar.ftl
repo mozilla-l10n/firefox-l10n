@@ -4,6 +4,11 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
+# Label for the Open Tabs entry in the View > Sidebars menu bar menu.
+# "Open Tabs" is a noun phrase referring to the tabs currently open in
+# the browser, not an instruction to open tabs.
+menu-view-open-tabs =
+    .label = Ivinelloù digor
 
 ## Labels for sidebar history panel
 
@@ -140,6 +145,10 @@ sidebar-opentabs-context-close-tab2 =
 
 ## Labels for the open tabs hover preview
 
+# Heading at the top of the preview shown when hovering the Open Tabs button
+# in the sidebar. "Recent tabs" refers to the tabs that were active most
+# recently, not to tabs that were recently opened.
+sidebar-opentabs-preview-heading = Ivinelloù nevesañ
 # Tooltip for the button that closes a tab from the Open Tabs hover preview.
 # Variables:
 #   $tabTitle (String) - Title of tab being closed
@@ -154,6 +163,11 @@ sidebar-menu-history-label =
     .label = Roll istor
 sidebar-menu-synced-tabs-label =
     .label = Ivinelloù an trevnadoù all
+# Label for the Open Tabs panel in the sidebar tools list and customize
+# menu. "Open tabs" is a noun phrase referring to the tabs currently open
+# in the browser, not an instruction to open tabs.
+sidebar-menu-open-tabs-label =
+    .label = Ivinelloù digor
 sidebar-menu-bookmarks-label =
     .label = Sinedoù
 sidebar-menu-customize-label =
@@ -191,6 +205,10 @@ sidebar-menu-history-header =
     .heading = Roll istor
 sidebar-menu-syncedtabs-header =
     .heading = Ivinelloù an trevnadoù all
+# Heading shown at the top of the Open Tabs sidebar panel. "Open tabs"
+# refers to the tabs currently open in the browser.
+sidebar-menu-open-tabs-header =
+    .heading = Ivinelloù digor
 sidebar-menu-bookmarks-header =
     .heading = Sinedoù
 sidebar-panel-header-close-button =
@@ -201,6 +219,13 @@ sidebar-panel-header-close-button =
 sidebar-customize-title = Personelaat ar varrenn gostez
 sidebar-history-title = Roll istor
 sidebar-syncedtabs-title = Ivinelloù an trevnadoù all
+# Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
+# currently open in the browser.
+sidebar-opentabs-title = Ivinelloù digor
+# Title attribute for the pinned tabs section in the Open Tabs sidebar
+# panel.
+sidebar-opentabs-pinned-tabs =
+    .title = Ivinelloù spilhennet
 
 ## Labels for the synced tabs panel
 
