@@ -355,11 +355,11 @@ sidebar-opentabs-window-header =
     .heading = Vindauge { $winID }
 sidebar-bookmarks-title = Bokmerke
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Namnlaus gruppe
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:
