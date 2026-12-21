@@ -93,6 +93,14 @@ css-border-radius-too-large-dotted = Lo radio d'o border ye masiau amplo pa lo e
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcache no valido <{ $childTag }> no se premite como fillo de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcador no valido: Nombre de filo erronio por a etiqueta <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcador no valido: S'ha trobau quantos  <mprescripts/> en <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Marcador no valido: Cal que i haiga un elemento "Base" en <mmultiscripts/>.  No se n'ha trobau garra.
