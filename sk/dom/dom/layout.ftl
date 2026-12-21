@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = Hodnota polomeru ohraničenia je moc vysok�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Neplatný kód: <{ $childTag }> nemôže byť potomkom <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Neplatný kód: nesprávny počet potomkov pre značku <{ $tagName }/>.
+mathml-duplicate-mprescripts = Neplatný kód: viac ako jeden <mprescripts/> v <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Neplatný kód: v <mmultiscripts/> sa očakáva presne jeden základný prvok. Nebol nájdený žiadny.
