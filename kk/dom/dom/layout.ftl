@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = Медиа мүмкіндігінің қ
 
 css-border-radius-too-large-dashed = Шекара радиусы "штрихты" стилі үшін тым үлкен (шегі 100000 пиксель). Бүтін ретінде талдау.
 css-border-radius-too-large-dotted = Шекара радиусы "нүктелі" стилі үшін тым үлкен (шегі 100000 пиксель). Бүтін ретінде талдау.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Жарамсыз белгілеу: <{ $childTag }> элементі <{ $parentTag }> элементінің еншілес элементі бола алмайды.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Жарамсыз белгілеу: <{ $tagName }/> тегінің еншілес элементтерінің саны қате.
+mathml-duplicate-mprescripts = Жарамсыз белгілеу: <mmultiscripts/> ішінде бірнеше <mprescripts/> элементі бар.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Жарамсыз белгілеу: <mmultiscripts/> ішінде бір ғана Base элементі болуы керек. Бірде-бірі табылмады.
+mathml-sub-sup-mismatch = Жарамсыз белгілеу: <mmultiscripts/> ішіндегі төменгі және жоғарғы индекстер жұбы толық емес.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> элементінің «{ $attribute }» атрибутындағы «{ $value }» мәнін талдау кезінде қате шықты. Атрибут еленбеді.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = «{ $attribute }» атрибутындағы «{ $value }» мәнін талдау кезінде қате шықты. Атрибут еленбеді.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML атрибутының «{ $value }» мәнін ұзындық ретінде талдау кезінде қате шықты. Атрибут еленбеді.
