@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = L'atributo "coords" d'a etiqueta <area
 layout-image-map-poly-wrong-number-of-coords = L'atributo "coords" d'a etiqueta <area shape="poly"> no ye en o formato "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = A l'atributo "coords" d'a etiqueta <area shape="poly"> le falta a zaguera coordenada "y" (o formato correcto ye "x1,y1,x2,y2 …").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -50,6 +53,10 @@ css-keyframes-bad-name = Identificador asperau ta lo nombre d'un regle @keyframe
 css-import-rule-disallowed = Las reglas @import no son encara validas en pachinas d'estilos construyidas.
 css-unknown-font-face-descriptor = Descriptor desconoixiu  '{ $snippet }' en o regle @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -82,3 +89,23 @@ css-media-query-invalid-feature-value = No s'ha trobau una valura correcta ta la
 
 css-border-radius-too-large-dashed = Lo radio d'o border ye masiau amplo pa lo estilo ‘dashed’ (lo maximo ye 100000px). Se fa como solido.
 css-border-radius-too-large-dotted = Lo radio d'o border ye masiau amplo pa lo estilo ‘dotted’ (lo maximo ye 100000px). Se fa como solido.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Marcador no valido: Cal que i haiga un elemento "Base" en <mmultiscripts/>.  No se n'ha trobau garra.
+mathml-sub-sup-mismatch = Marcador no valido: S'ha trobau una parella  subscript/superscript incompleta en <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = S'ha produciu una error en analizar a valura «{ $value }» de l'atributo «{ $attribute }» de <{ $tagName }/>. S'ha ignorau l'atributo.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = S'ha produciu una error en analisar a valura «{ $value }» de l'atributo «{ $attribute }». S'ha ignorau l'atributo.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = S'ha produciu una error en analisar a valura «{ $value }» en a cadena de codigo MathML. S'ha ignorau l'atributo.
