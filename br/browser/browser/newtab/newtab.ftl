@@ -353,6 +353,11 @@ newtab-custom-close-menu-button =
     .title = Serriñ
 newtab-custom-settings = Merañ muioc'h a arventennoù
 
+## New Tab Appearance (browser theme picker)
+
+# Title of the full theme selection sub-panel, also used as its back button label.
+newtab-appearance-manage-title = Neuzioù { -brand-product-name }
+
 ## New Tab Wallpapers
 
 #  (developer note): @nova-cleanup(remove-string): Remove old "Wallpapers" heading string once Nova lands. The newtab-wallpaper-toggle-title string will take over

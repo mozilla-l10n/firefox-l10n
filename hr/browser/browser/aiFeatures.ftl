@@ -7,6 +7,11 @@ smart-window-block-title = Blokirati { -smart-window-brand-name }?
 smart-window-block-description-both = Ovo će izbrisati tvoje razgovore i sjećanja u značajci { -smart-window-brand-name }
 smart-window-block-description-chats = Ovo će izbrisati tvoje razgovore u značajci { -smart-window-brand-name }.
 smart-window-block-description-memories = Ovo će izbrisati tvoja sjećanja u značajci { -smart-window-brand-name }.
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABORATORIJI
 ai-window-features-group =
     .description = Pitaj pitanja, uspoređuj stranice i primaj personalizirane prijedloge uz pomoć ugrađenog asistenta.
     .label = { -smart-window-brand-name }

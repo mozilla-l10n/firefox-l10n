@@ -47,6 +47,8 @@ unauthenticated-vpn-title = Esaeit ar VPN enframmet eus { -brand-product-name }
 unauthenticated-private-location-message = Sikour a ra da <a data-l10n-name="learn-more-vpn">zerc’hel ho lec’hiadur prevez</a> e { -brand-product-name }.
 unauthenticated-get-started = Kregiñ ganti
 unauthenticated-terms-of-service-privacy-notice = Ma kendalc’hit ec’h asantit d’an <a data-l10n-name="vpn-terms-of-service">divizoù implij</a> ha d’an <a data-l10n-name="vpn-privacy-notice">evezhiadennoù a-fet buhez prevez</a>.
+# Manages rules for VPN to turn on or off automatically for certain websites
+site-rules-manage-rules-link-text = Merañ reolennoù ar VPN
 
 ## Auto-on at browser launch in-panel promo
 

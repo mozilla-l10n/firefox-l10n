@@ -7,6 +7,25 @@ smart-window-block-title = { -smart-window-brand-name }를 차단하시겠습니
 smart-window-block-description-both = { -smart-window-brand-name } 채팅과 기억이 삭제됩니다.
 smart-window-block-description-chats = { -smart-window-brand-name } 채팅이 삭제됩니다.
 smart-window-block-description-memories = { -smart-window-brand-name } 기억이 삭제됩니다.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = 홈페이지나 사이드바에 추가할 위젯을 만드세요. 개인 정보 보호를 위해 Mozilla는 위젯에 접근할 수 없습니다.
+    .label = 사용자 지정 위젯
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = 실험
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = 사용자 지정 위젯
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = 사용자 지정 위젯
 ai-window-features-group =
     .description = 내장 어시스턴트로 질문하고, 페이지를 비교하며, 맞춤형 제안을 받아보세요.
     .label = { -smart-window-brand-name }

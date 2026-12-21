@@ -46,6 +46,8 @@ credit-card-capture-save-new-button =
 autofill-clear-form-label = Skarzhañ ar furmskrid emleunius
 # Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
 autofill-manage-addresses-label = Merañ ar chomlec’hioù
+# Used as a label for the button, displayed at the bottom of the dropdown suggestion, to open Form Autofill browser preferences.
+autofill-manage-payment-methods-label = Merañ an doareoù paeañ
 
 ## Used on the doorhanger when a saved card is submitted with changed details
 ## and security codes can be saved.

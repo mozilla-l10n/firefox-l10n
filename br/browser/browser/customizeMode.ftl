@@ -31,6 +31,7 @@ customize-mode-uidensity-menu-compact-unsupported =
     .accesskey = K
 customize-mode-undo-cmd =
     .label = Dizober
+customize-mode-lwthemes-link-2 = Merañ an neuzioù
 customize-mode-lwthemes-link = Merañ an neuzioù
 customize-mode-touchbar-cmd =
     .label = Personelaat ar varrenn-stok…

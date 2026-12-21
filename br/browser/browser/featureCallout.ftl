@@ -80,6 +80,13 @@ perplexity-callout-secondary-label-2 = Komprenet am eus
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = Merañ
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Diskouez titl an ivinelloù er varrenn gostez

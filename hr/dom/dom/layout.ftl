@@ -56,6 +56,8 @@ layout-compositor-animation-warning-has-current-color = Animacije s „backgroun
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Greška u obradi CSS-a.
 css-declaration-dropped = Deklaracija odbačena.
 css-declaration-skipped = Preskočio na iduću deklaraciju.
 css-declaration-expected = Očekuje se deklaracija, ali je pronađen '{ $snippet }'.
@@ -67,6 +69,7 @@ css-namespace-unexpected-token = Neočekivana oznaka unutar @namespace: '{ $snip
 css-keyframes-bad-name = Očekuje se identifikator za ime @keyframes pravila.
 css-import-rule-disallowed = @import pravila još ne vrijede u izgrađenim stilskim predlošcima.
 css-unknown-font-face-descriptor = Nepoznati opisnik '{ $snippet }' u pravilu @font-face.
+css-unknown-view-transition-descriptor = Nepoznati opisnik '{ $snippet }' u pravilu @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

@@ -65,6 +65,7 @@ autocomplete-delete-form-history-entry2 = Dilemel { $entry } eus ar roll istor
 ## Confirmation shown before a record is removed from the autocomplete dropdown.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-remove-record-message = Ne c’hallit ket dizober kement-se.
 autocomplete-delete-record-button = Dilemel
 autocomplete-delete-password-title = Dilemel ar ger-tremen?
 autocomplete-delete-address-title = Dilemel ar chomlec’h?

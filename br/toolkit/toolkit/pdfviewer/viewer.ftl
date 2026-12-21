@@ -329,8 +329,13 @@ pdfjs-editor-signature-added-alert = Sinadur ouzhpennet
 
 ## "Annotations removed" bar
 
+pdfjs-editor-undo-bar-message-freetext = Testenn dilamet
+pdfjs-editor-undo-bar-message-ink = Tresadenn dilamet
 pdfjs-editor-undo-bar-message-stamp = Skeudenn dilamet
 pdfjs-editor-undo-bar-message-signature = Sinadur dilamet
+pdfjs-editor-undo-bar-message-comment = Evezhiadenn dilamet
+pdfjs-editor-undo-bar-undo-button =
+    .title = Dizober
 pdfjs-editor-undo-bar-close-button =
     .title = Serriñ
 pdfjs-editor-undo-bar-close-button-label = Serriñ
@@ -381,13 +386,54 @@ pdfjs-editor-add-comment-button =
 ##  - layers.
 ## The thumbnails view is used to edit the pdf: remove/insert pages, ...
 
+pdfjs-toggle-views-manager-button1-label = Merañ ar pajennoù
 pdfjs-views-manager-sidebar =
     .aria-label = Barrenn gostez
+pdfjs-views-manager-view-selector-button =
+    .title = Gwelioù
+pdfjs-views-manager-view-selector-button-label = Gwelioù
+pdfjs-views-manager-pages-title = Pajennoù
+pdfjs-views-manager-pages-option-label = Pajennoù
+pdfjs-views-manager-layers-option-label = Gwiskadoù
 pdfjs-views-manager-add-file-button =
     .title = Ouzhpennañ ur restr
 pdfjs-views-manager-add-file-button-label = Ouzhpennañ ur restr
+# Variables:
+#   $count (Number) - the number of selected pages.
+pdfjs-views-manager-pages-status-action-label =
+    { $count ->
+        [one] { $count } diuzet
+        [two] { $count } diuzet
+        [few] { $count } diuzet
+        [many] { $count } diuzet
+       *[other] { $count } diuzet
+    }
+pdfjs-views-manager-pages-status-none-action-label = Diuzañ pajennoù
+pdfjs-views-manager-pages-status-action-button-label = Merañ
 pdfjs-views-manager-pages-status-copy-button-label = Eilañ
+pdfjs-views-manager-pages-status-cut-button-label = Troc’hañ
 pdfjs-views-manager-pages-status-delete-button-label = Dilemel
+pdfjs-views-manager-pages-status-export-selected-button-label = Ezporzhiañ an diuzad…
+# Variables:
+#   $count (Number) - the number of selected pages to be cut.
+pdfjs-views-manager-status-undo-cut-label =
+    { $count ->
+        [one] 1 bajenn troc’het
+        [two] { $count } bajenn troc’het
+        [few] { $count } fajenn troc’het
+        [many] { $count } fajenn troc’het
+       *[other] { $count } a bajennoù troc’het
+    }
+# Variables:
+#   $count (Number) - the number of selected pages to be copied.
+pdfjs-views-manager-pages-status-undo-copy-label =
+    { $count ->
+        [one] 1 bajenn eilet
+        [two] { $count } bajenn eilet
+        [few] { $count } fajenn eilet
+        [many] { $count } fajenn eilet
+       *[other] { $count } a bajennoù eilet
+    }
 # Variables:
 #   $count (Number) - the number of selected pages to be deleted.
 pdfjs-views-manager-pages-status-undo-delete-label =
@@ -398,6 +444,7 @@ pdfjs-views-manager-pages-status-undo-delete-label =
         [many] { $count } fajenn dilamet
        *[other] { $count } a bajennoù dilamet
     }
+pdfjs-views-manager-status-undo-button-label = Dizober
 pdfjs-views-manager-status-done-button-label = Graet
 pdfjs-views-manager-status-close-button =
     .title = Serriñ
@@ -412,6 +459,8 @@ pdfjs-views-manager-paste-button-after =
 # Badge used to promote a new feature in the UI, keep it as short as possible.
 # It's spelled uppercase for English, but it can be translated as usual.
 pdfjs-new-badge-content = NEVEZ
+pdfjs-toggle-views-manager-button1 =
+    .title = Merañ ar pajennoù
 
 ## Main menu for adding/removing signatures
 

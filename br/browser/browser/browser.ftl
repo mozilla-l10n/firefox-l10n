@@ -1291,6 +1291,9 @@ tabs-toolbar =
     .aria-label = Ivinelloù merdeer
 tabs-toolbar-new-tab =
     .label = Ivinell nevez
+tabs-toolbar-list-all-tabs-2 =
+    .label = Klask ha merañ an ivinelloù
+    .tooltiptext = Klask ha merañ an ivinelloù
 tabs-toolbar-list-all-tabs =
     .label = Roll an holl ivinelloù
     .tooltiptext = Roll an holl ivinelloù
@@ -1472,6 +1475,7 @@ process-hang-stop-button =
 
 trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
 trustpanel-delete-site-data-button = Dilemel roadennoù al lec’hiennoù
+trustpanel-manage-settings-button = Merañ an arventennoù
 trustpanel-clear-cookies-subview-button-clear = Skarzhañ
 trustpanel-clear-cookies-subview-button-cancel = Nullañ
 # Variables

@@ -166,6 +166,9 @@ show-tabs-in-taskbar =
     .label = Diskouez alberzioù an ivinelloù e-barzh barrenn an trevelloù
     .accesskey = i
 browser-containers-learn-more = Gouzout hiroc’h
+browser-containers-settings-2 =
+    .label = Merañ an arventennoù
+    .accesskey = M
 containers-disable-alert-title = Serriñ an holl ivinelloù endalc'her?
 startup-group =
     .label = Loc'hañ
@@ -491,6 +494,9 @@ home-mode-choice-blank =
     .label = Pajenn wenn
 home-homepage-custom-url =
     .placeholder = Pegañ un URL…
+# This button is shown when the homepage is managed by an extension and is placed below extension-controlling-homepage.
+home-homepage-manage-extension-button =
+    .label = Merañ an askouezh
 # This string has a special case for '1' and [other] (default). If necessary for
 # your language, you can add {$tabCount} to your translations and use the
 # standard CLDR forms, or only use the form for [other] if both strings should
@@ -878,6 +884,11 @@ autofill-creditcard-os-auth-dialog-caption = { -brand-full-name }
 
 ## Privacy section - Autofill
 
+autofill-payment-methods-manage-payments-title =
+    .heading = Merañ an doareoù paeañ
+autofill-payment-methods-manage-payments-button =
+    .label = Merañ an doareoù paeañ
+    .accesskey = M
 # Security codes are the CVV/CVC card codes
 autofill-payment-methods-save-security-codes-checkbox =
     .label = Enrollañ ar c’hodoù surentez
@@ -887,18 +898,27 @@ payments-delete-payment-prompt-cancel-button = Nullañ
 autofill-addresses-checkbox-message =
     .label = Enrollañ ha leuniañ ar chomlec’hioù en un doare emgefreek
     .accesskey = E
+autofill-addresses-manage-addresses-button =
+    .label = Merañ ar chomlec’hioù hag all
+    .accesskey = M
 addresses-list-header =
     .label = Chomlec’hioù
 addresses-delete-address-prompt-title = Dilemel ar chomlec’h-mañ?
 addresses-delete-address-prompt-cancel-button = Nullañ
 autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
+autofill-addresses-manage-addresses-title =
+    .heading = Merañ ar chomlec’hioù hag all
 autofill-personal-info-checkbox-message =
     .label = Enrollañ ha leuniañ an titouroù personel en un doare emgefreek
+autofill-personal-info-manage-button =
+    .label = Merañ an titouroù personel
 passports-list-header =
     .label = Paseporzhioù
 passports-delete-passport-prompt-title = Dilemel ar paseporzh-mañ?
 passports-delete-passport-prompt-cancel-button = Nullañ
 autofill-passports-add-button = Ouzhpennañ ur paseporzh nevez
+autofill-personal-info-manage-title =
+    .heading = Merañ an titouroù personel
 # This message is displayed when no passports are stored in Firefox
 passports-no-passports-stored-message =
     .label = Paseporzh ebet ouzhpennet
@@ -948,6 +968,9 @@ history-clear-on-close-option =
 history-clear-on-close-settings =
     .label = Arventennoù…
     .accesskey = v
+history-shutdown-exceptions =
+    .label = Merañ an nemedennoù
+    .accesskey = n
 history-clear-button =
     .label = Skarzhañ ar roll istor…
     .accesskey = r
@@ -968,6 +991,9 @@ sitedata-option-block-unvisited =
     .label = Toupinoù al lec'hiennoù n'int ket bet gweladennet
 sitedata-option-block-all =
     .label = An holl doupinoù (terriñ a raio mont-en-dro lec'hiennoù ’zo)
+sitedata-settings2 =
+    .label = Merañ ar roadennoù merdeiñ
+    .accesskey = M
 sitedata-cookies-exceptions =
     .label = Merañ an nemedennoù…
     .accesskey = M
@@ -1079,6 +1105,10 @@ permissions-notification-pause =
     .accesskey = E
 permissions-autoplay2 =
     .label = Lenn emgefreek
+# Opens the list of sites that are blocked from asking to open app links.
+permissions-app-links-manage-button =
+    .label = Merañ al lec’hiennoù stanket
+    .accesskey = M
 permissions-location2 =
     .label = Lec'hiadur
 permissions-xr2 =
@@ -1123,6 +1153,9 @@ space-alert-over-5gb-settings-button =
     .accesskey = D
 space-alert-over-5gb-message2 = <strong>{ -brand-short-name } n'eus ket kalz a blas ken war ar gantenn.</strong> Gallout a ra al lec'hienn bezañ skrammet a-dreuz. Gallout a rit skarzhañ ar roadennoù kadavet e Arventennoù > Buhez prevez ha diogelroez > Toupinoù ha roadennoù lec'hienn.
 space-alert-under-5gb-message2 = <strong>Ne chom ket kalz a blas war ar gantenn evit { -brand-short-name }.</strong> Gallout a ra al lec’hiennoù skrammañ en un doare dizereat. Klikit war "Gouzout hiroc’h" evit gwellekaat arver ho kantenn ha kas un amzer merdeiñ gwelloc’h.
+certs-view2 =
+    .label = Merañ an testenioù
+    .accesskey = t
 
 ## Privacy Section - HTTPS-Only
 

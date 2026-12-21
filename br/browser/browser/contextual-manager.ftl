@@ -19,6 +19,7 @@ contextual-manager-passwords-command-import = Enporzhiañ adalek ur restr…
 contextual-manager-passwords-command-export = Ezporzhiañ ar gerioù-tremen
 contextual-manager-passwords-command-remove-all = Dilemel an holl c’herioù-tremen
 contextual-manager-passwords-command-delete-all = Dilemel an holl c’herioù-tremen
+contextual-manager-passwords-command-options = Dibarzhioù
 contextual-manager-passwords-command-help = Skoazell
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
 # This message can be seen when attempting to export a password in about:logins on Windows.
@@ -174,6 +175,9 @@ contextual-manager-passwords-delete-password-success-button = Graet
 # Radiobutton label to display total number of passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-radiobutton-all = An holl ({ $total })
+# Radiobutton label to display total number of alerts
+#   $total (number) - Total number of alerts
+contextual-manager-passwords-radiobutton-alerts = Galvoù-diwall ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = Dilemel ar ger-tremen?
 # This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
@@ -188,6 +192,8 @@ contextual-manager-passwords-delete-login-card-delete-button = Dilemel
 contextual-manager-passwords-remove-login-card-cancel-button = Nullañ
 contextual-manager-passwords-alert-back-button =
     .label = Distreiñ
+contextual-manager-passwords-alert-list =
+    .aria-label = Roll ar galvoù-diwall
 contextual-manager-passwords-change-password-button = Kemmañ ar ger-tremen
 contextual-manager-passwords-add-username-button = Ouzhpennañ un anv implijer
 contextual-manager-passwords-title = Gerioù-tremen
@@ -196,6 +202,8 @@ contextual-manager-passwords-title = Gerioù-tremen
 
 contextual-manager-passwords-create-label =
     .label = Ouzhpennañ ur ger-tremen
+contextual-manager-passwords-update-label =
+    .label = Hizivaat ar ger-tremen
 contextual-manager-passwords-remove-label =
     .title = Dilemel ar ger-tremen
 # Tooltip for the delete button in the edit password form when per-device sync is enabled
@@ -255,6 +263,18 @@ contextual-manager-password-login-line-with-alert =
     .title = Eilañ ar ger-tremen (diwallit)
 contextual-manager-edit-login-button = Kemmañ
     .tooltiptext = Kemmañ ar ger-tremen
+# Variables
+#   $count (number) - The number of active alerts associated with the login
+contextual-manager-view-alert-heading-2 =
+    .heading =
+        { $count ->
+            [1] Gwelout ar galv-diwall
+            [one] Gwelout ar galv-diwall
+            [two] Gwelout ar galvoù-diwall
+            [few] Gwelout ar galvoù-diwall
+            [many] Gwelout ar galvoù-diwall
+           *[other] Gwelout ar galvoù-diwall
+        }
 contextual-manager-show-password-button =
     .aria-label = Diskouez ar ger-tremen
     .title = Diskouez ar ger-tremen
@@ -270,6 +290,8 @@ contextual-manager-passwords-no-passwords-found-header =
 
 # This string encourages the user to save their passwords to Firefox again.
 contextual-manager-passwords-no-passwords-get-started-message = Ouzhpennit anezho amañ evit kregiñ ganti.
+# This string is displayed in a button. If the user clicks it, they will be taken to a form to create a new password.
+contextual-manager-passwords-add-manually = Ouzhpennañ gant an dorn
 # This string encourages the user to save their passwords in Firefox (the "safe spot").
 contextual-manager-passwords-no-passwords-header-2 = Gwarezit ho kerioù-tremen en ul lec’h sur
 
@@ -302,3 +324,6 @@ contextual-manager-passwords-delete-all-passwords-checkbox =
         [many] Ya, dilemel ar gerioù-tremen
        *[other] Ya, dilemel ar gerioù-tremen
     }
+# This string informs the user their primary password is used to authenticate and access their passwords
+contextual-manager-primary-password-reauth-button = Enankañ ar ger-tremen pennañ
+contextual-manager-primary-password-learn-more-link = Gouzout hiroc’h

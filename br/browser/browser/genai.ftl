@@ -42,6 +42,8 @@ genai-more-actions-ai-generic =
     .label = Goulenn ouzh an IA
 genai-more-actions-copy =
     .label = Eilañ
+genai-more-actions-manage-settings =
+    .label = Merañ an arventennoù
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = Goulenn ouzh { $provider }

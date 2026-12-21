@@ -209,6 +209,10 @@ action-log-searched-web = Pretražen je web
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searching-web-with-exa = Pretraživanje weba pomoću servisa <a data-l10n-name="exa-link">Exa</a>
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = Upit: { $query }
 action-log-checking-memories = Provjera sjećanja
 action-log-checked-memories = Provjerena su sjećanja
 action-log-searching-settings = Pretraživanje postavki
