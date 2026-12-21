@@ -600,6 +600,7 @@ smartwindow-tasks-form-required-note = * Påkravd
 
 smartwindow-tasks-page-title = Oppgåver
 smartwindow-tasks-page-create-button = Opprett oppgåve
+smartwindow-tasks-page-unavailable-message = Les meir <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-empty-title = Følg med på det som er viktig
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiv
