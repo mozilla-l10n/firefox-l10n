@@ -94,6 +94,10 @@ sanitize-button-ok2 =
     .label = Skarzhañ
 sanitize-button-ok-on-shutdown =
     .label = Enrollañ ar c’hemmoù
+# Confirm button used whenever this dialog is opened to delete data, whichever
+# entry point it was opened from.
+sanitize-button-delete =
+    .label = Dilemel
 # Icon-only button in the dialog's top right corner. Dismisses the dialog
 # without deleting anything, the same as the Cancel button.
 sanitize-dialog-close-button =

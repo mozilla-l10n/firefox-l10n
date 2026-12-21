@@ -39,14 +39,36 @@ autocomplete-manage-passwords = Merañ ar gerioù-tremen
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-delete-password = Dilemel ar ger-tremen-mañ
 autocomplete-edit-address = Kemmañ ar chomlec’h-mañ
 # Tooltip for the trash button on an address row.
 autocomplete-delete-address = Dilemel ar chomlec’h-mañ?
+# Accessible name for the button. Names the address so screen reader
+# users know which entry the button deletes.
+# Variables:
+#   $entry (String) - The saved address the button would delete.
+autocomplete-delete-address-entry = Dilemel ar chomlec’h { $entry }
+# Tooltip for the trash button on a payment method row.
+autocomplete-delete-payment-method = Enrollañ an doare paeañ-mañ
+# Accessible name for the button. Names the payment method so screen reader
+# users know which entry the button deletes.
+# Variables:
+#   $entry (String) - The saved payment method the button would delete.
+autocomplete-delete-payment-method-entry = Dilemel an doare paeañ { $entry }
+# Tooltip for the trash button on a form history entry.
+autocomplete-delete-entry = Dilemel
+# aria-label for the trash button on a form history entry.
+# Variables:
+#   $entry (String) - The text of the saved form history entry that would be deleted.
+autocomplete-delete-form-history-entry2 = Dilemel { $entry } eus ar roll istor
 
 ## Confirmation shown before a record is removed from the autocomplete dropdown.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-delete-record-button = Dilemel
+autocomplete-delete-password-title = Dilemel ar ger-tremen?
 autocomplete-delete-address-title = Dilemel ar chomlec’h?
+autocomplete-delete-payment-method-title = Enrollañ an doare paeañ?
 
 ## Device sign-in prompt shown before a password is removed from the autocomplete
 ## dropdown. The -win and -macosx variants are selected at runtime; other platforms

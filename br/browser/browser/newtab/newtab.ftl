@@ -345,6 +345,28 @@ newtab-wallpaper-dark-mountain = Menezioù
 ## can be a file they uploaded, a Picture of the Day they chose to keep, or a
 ## Firefox wallpaper kept for them when it was retired.
 
+newtab-wallpaper-your-images = Ho skeudennoù
+# Read by screen readers for an image someone added themselves. Firefox counts
+# these as they are saved rather than keeping the name of their file.
+# Variables:
+#   $number (number) - Which saved image this is, counting from one
+newtab-wallpaper-your-images-item-numbered = Skeudenn { $number }
+# Each saved image has its own remove button. The tooltip stays short because
+# a name can be long and some locales put it before the verb, which would push
+# "remove" out of view. The full name is on the label a screen reader reads.
+# Variables:
+#   $name (string) - The picture's own title, or the Firefox wallpaper's name
+newtab-wallpaper-remove-image =
+    .aria-label = Dilemel { $name }
+    .title = Dilemel ar skeudenn
+# The remove button for an image someone added themselves. .title is the
+# tooltip and .aria-label is what a screen reader reads.
+# Variables:
+#   $number (number) - Which saved image this is, counting from one
+newtab-wallpaper-remove-image-numbered =
+    .aria-label = Dilemel ar skeudenn { $number }
+    .title = Dilemel ar skeudenn { $number }
+newtab-wallpaper-remove-image-title = Dilemel ar skeudenn?
 newtab-wallpaper-remove-image-cancel = Nullañ
 
 ## Solid Colors
@@ -493,7 +515,9 @@ newtab-report-submit = Kas
 newtab-widget-lists-label-new =
     .label = Nevez
 newtab-widget-lists-menu-create = Krouiñ ur roll nevez
+newtab-widget-lists-menu-delete = Dilemel ar roll-mañ
 newtab-widget-lists-input-menu-open-link = Digeriñ an ere
+newtab-widget-lists-input-menu-delete = Dilemel
 newtab-widget-lists-edit-clear =
     .aria-label = Nullañ
     .title = Nullañ

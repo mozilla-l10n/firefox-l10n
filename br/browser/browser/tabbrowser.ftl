@@ -403,12 +403,19 @@ tab-group-context-open-saved-group-in-new-window =
 
 ## Tab Notes
 
+tab-context-delete-note =
+    .label = Dilemel an notenn
+    .accesskey = D
 tab-note-editor-button-cancel =
     .label = Nullañ
     .accesskey = N
 tab-note-editor-button-save =
     .label = Enrollañ
     .accesskey = E
+tab-note-editor-button-delete =
+    .aria-label = Dilemel an notenn
+    .title = Dilemel an notenn
+    .accesskey = D
 tab-note-panel-add-note-new-badge =
     .label = Nevez
 

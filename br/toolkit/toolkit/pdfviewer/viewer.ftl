@@ -248,6 +248,8 @@ pdfjs-editor-signature-button-label = Ouzhpennañ ur sinadur
 
 ## Remove button for the various kind of editor.
 
+pdfjs-editor-remove-stamp-button =
+    .title = Dilemel ar skeudenn
 pdfjs-editor-remove-signature-button =
     .title = Dilemel ar sinadur
 
@@ -327,6 +329,7 @@ pdfjs-editor-signature-added-alert = Sinadur ouzhpennet
 
 ## "Annotations removed" bar
 
+pdfjs-editor-undo-bar-message-stamp = Skeudenn dilamet
 pdfjs-editor-undo-bar-message-signature = Sinadur dilamet
 pdfjs-editor-undo-bar-close-button =
     .title = Serriñ
@@ -335,6 +338,11 @@ pdfjs-editor-undo-bar-close-button-label = Serriñ
 ## Add a signature dialog
 
 pdfjs-editor-add-signature-dialog-title = Ouzhpennañ ur sinadur
+
+## Tab names
+
+pdfjs-editor-add-signature-image-button = Skeudenn
+    .title = Skeudenn
 
 ## Tab panels
 
@@ -376,6 +384,17 @@ pdfjs-editor-add-comment-button =
 pdfjs-views-manager-add-file-button =
     .title = Ouzhpennañ ur restr
 pdfjs-views-manager-add-file-button-label = Ouzhpennañ ur restr
+pdfjs-views-manager-pages-status-delete-button-label = Dilemel
+# Variables:
+#   $count (Number) - the number of selected pages to be deleted.
+pdfjs-views-manager-pages-status-undo-delete-label =
+    { $count ->
+        [one] 1 bajenn dilamet
+        [two] { $count } bajenn dilamet
+        [few] { $count } fajenn dilamet
+        [many] { $count } fajenn dilamet
+       *[other] { $count } a bajennoù dilamet
+    }
 pdfjs-views-manager-status-close-button =
     .title = Serriñ
 pdfjs-views-manager-status-close-button-label = Serriñ

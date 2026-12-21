@@ -44,3 +44,5 @@ about-logging-saved = Enrollet war { $path }
 ## Uploaded Profiles section
 
 about-logging-share-uploaded-profile = Rannañ
+about-logging-delete-uploaded-profile = Dilemel
+about-logging-delete-profile-confirm-title = Dilemel ar profil

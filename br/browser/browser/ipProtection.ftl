@@ -102,6 +102,8 @@ ip-protection-delete-all-site-rules-confirm =
     .label = Dilemel an holl reolennoù
 # Shown in place of the delete confirmation when deleting a rule fails.
 ip-protection-delete-site-rule-error = Ne c’haller ket dilemel ar reolenn
+# Shown in place of the delete confirmation when deleting all rules fails.
+ip-protection-delete-all-site-rules-error = Ne c’haller ket dilemel ar reolennoù
 ip-protection-delete-site-rule-retry =
     .label = Klask en-dro
 

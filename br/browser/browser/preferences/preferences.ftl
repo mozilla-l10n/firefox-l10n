@@ -188,6 +188,7 @@ containers-disable-alert-cancel-button = Leuskel gweredekaet
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Dilemel an endalc’her { $name }?
+containers-delete-alert-ok-button = Dilemel
 containers-remove-alert-title = Lemel an endalc'had kuit?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -251,6 +252,8 @@ settings-translations-subpage-no-languages-added =
     .label = N’eus bet ouzhpennet yezh ebet
 settings-translations-subpage-download-retry-button =
     .label = Klask en-dro
+settings-translations-subpage-download-delete-button =
+    .label = Dilemel
 settings-translations-subpage-download-cancel-button =
     .label = Nullañ
 settings-translations-subpage-no-sites-added =

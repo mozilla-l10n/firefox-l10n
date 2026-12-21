@@ -2,12 +2,17 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+profile-card-delete-button =
+    .aria-label = Dilemel ar profil
+    .title = Dilemel ar profil
 # Variables
 #   $profileName (string) - The name of the profile
 profile-card =
     .aria-label = Digeriñ { $profileName }
     .title = Digeriñ { $profileName }
 edit-profile-page-profile-name-label = Anv ar profil
+edit-profile-page-delete-button =
+    .label = Dilemel
 avatar-selector-cancel-button =
     .label = Nullañ
 avatar-selector-save-button =
@@ -25,11 +30,19 @@ profile-window-logo =
 #   $profilename (String) - The name of the profile.
 delete-profile-header = Dilemel ar profil { $profilename }?
 delete-profile-bookmarks = Sinedoù
+# Variables
+#   $profilename (String) - The name of the profile.
+delete-profile-page-title-2 = Dilemel ar profil “{ $profilename }”
+# Variables
+#   $profilename (String) - The name of the profile.
+delete-profile-header-2 = Dilemel ar profil “{ $profilename }”?
 
 ##
 
 # Button label
 delete-profile-cancel = Nullañ
+# Button label
+delete-profile-confirm = Dilemel
 
 ## Alternative text for default profile icons
 

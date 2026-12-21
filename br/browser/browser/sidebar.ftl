@@ -77,11 +77,28 @@ sidebar-context-menu-unpin-extension =
 
 ## Labels for sidebar history context menu items
 
+sidebar-history-context-menu-delete-page-2 =
+    .label = Dilemel ar bajenn eus ar roll istor
 sidebar-history-context-menu-bookmark-page =
     .label = Lakaat ar bajenn-mañ er sinedoù…
+sidebar-history-context-menu-delete-pages =
+    .label = Dilemel ar pajennoù eus ar roll istor
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete =
+    .label = Dilemel
+sidebar-history-context-menu-delete-page-3 =
+    .label = Dilemel ar bajenn eus ar roll istor
+    .accesskey = D
 sidebar-history-context-menu-bookmark-page2 =
     .label = Lakaat ar bajenn-mañ er sinedoù…
     .accesskey = s
+sidebar-history-context-menu-delete-pages2 =
+    .label = Dilemel ar pajennoù eus ar roll istor
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = Dilemel
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -89,11 +106,16 @@ sidebar-bookmarks-context-menu-edit-bookmark =
     .label = Kemmañ ar sined…
 sidebar-bookmarks-context-menu-delete-bookmark =
     .label = Dilemel ar sined
+sidebar-bookmarks-context-menu-delete-separator =
+    .label = Dilemel
 sidebar-bookmarks-context-menu-edit-bookmark2 =
     .label = Kemmañ ar sined…
     .accesskey = K
 sidebar-bookmarks-context-menu-delete-bookmark2 =
     .label = Dilemel ar sined
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = Dilemel
     .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
