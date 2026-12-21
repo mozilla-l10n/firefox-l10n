@@ -125,3 +125,23 @@ css-media-query-invalid-feature-value = Nájdená neplatná hodnota pre funkciu 
 
 css-border-radius-too-large-dashed = Hodnota polomeru ohraničenia je moc vysoká pre štýl ‘dashed’ (limit je 100000 px). Vykreslené ako neprerušované.
 css-border-radius-too-large-dotted = Hodnota polomeru ohraničenia je moc vysoká pre štýl ‘dotted’ (limit je 100000 px). Vykreslené ako neprerušované.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Neplatný kód: v <mmultiscripts/> sa očakáva presne jeden základný prvok. Nebol nájdený žiadny.
+mathml-sub-sup-mismatch = Neplatný kód: nekompletný pár 'dolný index'/'horný index' v <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Chyba pri spracovaní hodnoty '{ $value }' pre atribút '{ $attribute }' pre <{ $tagName }/>. Atribút bol ignorovaný.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Chyba pri spracovaní hodnoty '{ $value }' pre atribút '{ $attribute }'. Atribút bol ignorovaný.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Chyba pri spracovaní hodnoty '{ $value }' ako dĺžky pre atribút MathML. Atribút bol ignorovaný.
