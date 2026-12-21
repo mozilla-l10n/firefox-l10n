@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = <area shape="circle"> etiketi içində
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> etiketi içindəki "coords" atributu  "x1,y1,x2,y2 …" formatında deyil.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly">etiketi içindəki "coords" atributunda son "y" koordinatı əksikdir (doğru format: "x1,y1,x2,y2 …").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -50,6 +53,10 @@ css-keyframes-bad-name = @keyframes qaydasının adı üçün gözlənilən təy
 css-import-rule-disallowed = @import qayları hələlik yaradılmış ("constructed") stil fayllarında keçərli deyil.
 css-unknown-font-face-descriptor = @font-face qaydasında naməlum təyin edici '{ $snippet }'.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -82,3 +89,23 @@ css-media-query-invalid-feature-value = Media xüsusiyyəti üçün etibarsız d
 
 css-border-radius-too-large-dashed = Sərhəd (border) radiusu ‘dashed’ stili üçün çox böyükdür (limit 100000px-dir). Qalın olaraq render edilir.
 css-border-radius-too-large-dotted = Sərhəd (border) radiusu ‘dotted’ stili üçün çox böyükdür (limit 100000px-dir). Qalın olaraq render edilir.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Yanlış işarələmə: <mmultiscripts/> içində bir ədəd Base elementi gözlənirdi, lakin tapıla bilmədi.
+mathml-sub-sup-mismatch = Yanlış işarələmə: <mmultiscripts/> içində natamam subscript/superscript cütü.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> üçün '{ $attribute }' atributunun '{ $value }' dəyəri təhlil edilərkən xəta baş verdi. Atribut nəzərə alınmadı.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' atributunun '{ $value }' dəyəri təhlil edilərkən xəta baş verdi. Atribut nəzərə alınmadı.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML atribut dəyəri '{ $value }' uzunluq olaraq təhlil edilərkən xəta baş verdi. Atribut nəzərə alınmadı.
