@@ -114,3 +114,31 @@ css-media-query-invalid-feature-value = Azal mačči d ameɣtu yettwaf deg tmahi
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Taṛekkazt tarameɣtut: <{ $childTag }> ur izmir ara ad yili d mmi-s n <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Taṛekkazt tarameɣtut: amḍan n warrac n tebzimt <{ $tagName }/> d arameɣtu.
+mathml-duplicate-mprescripts = Tabzimt tarameɣtut: Ugar n yiwen n <mprescripts/> deg <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Taṛakkazt tarameɣtut: yiwen kan n uferdis i itturajun di <mmultiscripts/>. Ula d yiwen ulac-it.
+mathml-sub-sup-mismatch = Taṛekkazt tarameɣtut: tayuga subscript/superscript d tarummidt deg <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Tuccḍa di tesleṭ n wazal '{ $value }' i yemyerr '{ $attribute }' n <{ $tagName }/>.  Imyerr iţwanef.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Tuccḍa di tesleṭ n wazal '{ $value }' i yemyerr  '{ $attribute }'. Imyerr yeţwanef.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Tuccḍa di tesleṭ n wazal n imyerr MathML '{ $value }' am teɣzi. Imyerr iţwanef.
