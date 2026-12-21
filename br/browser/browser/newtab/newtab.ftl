@@ -528,6 +528,8 @@ newtab-widget-lists-dropdown-create =
 ##
 
 newtab-sports-widget-cancel = Nullañ
+newtab-sports-widget-done-button =
+    .label = Graet
 newtab-sports-widget-watch-dialog-close =
     .aria-label = Serriñ
     .title = Serriñ

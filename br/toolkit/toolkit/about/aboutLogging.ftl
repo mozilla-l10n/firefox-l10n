@@ -46,3 +46,7 @@ about-logging-saved = Enrollet war { $path }
 about-logging-share-uploaded-profile = Rannañ
 about-logging-delete-uploaded-profile = Dilemel
 about-logging-delete-profile-confirm-title = Dilemel ar profil
+# Confirmation message shown when deleting an uploaded profile.
+# Variables:
+#   $profileName (string) - The name of the profile being deleted.
+about-logging-delete-profile-confirm = Sur oc’h e fell deoc’h dilemel “{ $profileName }”? Ne c’haller ket dizober kement-mañ.

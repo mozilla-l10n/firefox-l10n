@@ -339,3 +339,4 @@ restore-session-startup-suggestion-button = Diskouez din penaos ober
 # Button shown in each row of the list of websites. Clicking it adds the
 # website in that row to the Windows taskbar.
 taskbar-tabs-spotlight-add-button = Ouzhpennañ
+taskbar-tabs-spotlight-done-button = Graet
