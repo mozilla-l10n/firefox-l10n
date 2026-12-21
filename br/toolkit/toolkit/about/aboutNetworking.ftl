@@ -68,9 +68,25 @@ about-networking-networkid = ID ar rouedad
 about-networking-networkid-id = ID ar rouedad
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Dilec’hiet eo bet ar bajenn-mañ etrezek <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Diskouez ar jedoueroù diamzeret
+
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Jedouer
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
 
+about-networking-ssl-tokens-summary-tokens-term = Jedoueroù
 # $saved (Number) - Percentage of space saved by compression
 about-networking-ssl-tokens-summary-compression-saved = { $saved }% espernet
+
+## Legend and tooltips of the cache capacity bar. Each certificate is stored
+## once, however many tokens use it, so the tokens' cache space excludes their
+## certificates. In the legend, "@" joins a number of items and the cache space
+## they take.
+
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = Jedoueroù all: { $count } @ { $size } KB
