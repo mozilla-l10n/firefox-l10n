@@ -77,6 +77,7 @@ aiwindow-jump-to-bottom =
 smartwindow-nl-retry-tool-button =
     .label = Pokušaj ponovno
 smartwindow-nl-retry-message = Ako i dalje želiš zatvoriti kartice, odaberi <strong>Pokušaj ponovo</strong>i odaberi opciju u kartici koja se otvori.
+smartwindow-nl-retry-group-tabs-message = Ako i dalje želiš grupirati kartice, odaberi <strong>Pokušaj ponovo</strong> i odaberi one koje se otvore u kartici.
 smartwindow-nl-thinking = Traženje odgovarajućih kartica…
 smartwindow-loading-assistant-response =
     .aria-label = Učitavanje odgovora asistenta

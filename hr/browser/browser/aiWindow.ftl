@@ -96,8 +96,10 @@ aiwindow-website-chip-remove-button =
 
 aiwindow-firstrun-title = Dobro došli u { -smart-window-brand-name }
 aiwindow-firstrun-model-title-v2 = Odaberi model za početak
+aiwindow-firstrun-model-subtitle-v2 = Svaki model ti može pomoći u sažimanju, usporedbi i istraživanju na svim tvojim karticama. Prebaci se bilo kada.
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = Brzo: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = Najbolje za brze odgovore kada se brzo krećeš
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-flexible-label = Fleksibilno: { $shortName }
 aiwindow-firstrun-model-flexible-body = Spreman za razne zadatke
@@ -105,6 +107,7 @@ aiwindow-firstrun-model-flexible-body = Spreman za razne zadatke
 aiwindow-firstrun-model-recommended = Preporučeno
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-personal-label-v2 = Osobno: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Izrađeno za personaliziranu pomoć na svim jezicima
 aiwindow-firstrun-button = Idemo
 aiwindow-firstrun-back-button = Natrag
 aiwindow-firstrun-next-button = Sljedeće
@@ -127,9 +130,22 @@ aiwindow-input-model-select-recommended-badge =
     .title = Preporučeni model
 aiwindow-input-model-select-settings-link = Postavke modela
 
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } bira najbolji model za tvoj zadatak
+aiwindow-input-model-select-fast-description = Brzi odgovori kada se brzo krećeš
+aiwindow-input-model-select-flexible-description = Spreman za razne zadatke
+aiwindow-input-model-select-personal-description = Dobro ako razgovaraš i pretražuješ na raznim jezicima.
+
 ## Firstrun memories onboarding
 
+aiwindow-firstrun-memories-title = Više korisnih odgovora, pod tvojim uvjetima
 aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } može učiti iz tvojih razgovora, pregledavanja ili oboje i time stvarati sjećanja. Sjećanja s vremenom čine odgovore korisnijima.
+aiwindow-firstrun-memories-conversation-title = Nastavi razgovor
+aiwindow-firstrun-memories-conversation-body = Učenje iz razgovora znači da ćeš se morati manje ponavljati.
+aiwindow-firstrun-memories-relevance-title = Relevantniji odgovori
+aiwindow-firstrun-memories-relevance-body = { -smart-window-brand-name } dobiva širu sliku pomoću učenja iz pregledavanja.
 aiwindow-firstrun-memories-privacy-body = Sjećanja se pohranjuju na ovom uređaju. Možeš ih izbrisat ili isključiti bilo kada.
 aiwindow-firstrun-memories-checkbox-chats = Razgovori u značajci „{ -smart-window-brand-name }”
 aiwindow-firstrun-memories-update-settings = Ažuriraj u postavkama bilo kada.
