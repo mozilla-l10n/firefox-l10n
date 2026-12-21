@@ -45,7 +45,7 @@ css-declaration-expected = Diskleriadur gortozet met kavet eo bet '{ $snippet }'
 css-unknown-property = Perzh dianav '{ $snippet }'.
 css-value-parsing-error = Fazi en ur zezrannañ ar werzh evit '{ $snippet }'.
 css-unknown-at-rule = Reolenn "at" dianavezet pe fazi en ur zezrannañ ar reolenn "at" '{ $snippet }'.
-css-namespace-unexpected-token = Reveziadenn dic'hortoz e @namespace: '{ $snippet }'.
+css-namespace-unexpected-token = Jedouer dic’hortoz e-barzh @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = Gortozet e oa un naoudi evit anv ar reolenn @keyframes.
 css-import-rule-disallowed = Ar reolennoù @import n'int ket talvoudek evit ar poent er follennoù stil savet.
 css-unknown-font-face-descriptor = Taolenner '{ $snippet }' dianav e-barzh ar reolenn @font-face.
@@ -62,7 +62,7 @@ css-unknown-namespace-prefix = Rakger anv domani dianav '{ $snippet }'.
 css-attribute-name-expected = Gortozet e oa un naoudi evit un anv doareenn met kavet eo bet '{ $snippet }'.
 css-attribute-name-or-namespace-expected = Gortozet e oa anv an doareenn pe anv an domani met kavet eo bet '{ $snippet }'.
 css-attribute-selector-no-bar = Gortozet e oa '|' met kavet eo bet '{ $snippet }'.
-css-attribute-selector-unexpected-token = Reveziadenn dic'hortoz en diuzer doareenn: '{ $snippet }'.
+css-attribute-selector-unexpected-token = Jedouer dic’hortoz en diuzer doareenn: ‘{ $snippet }’.
 css-attribute-selector-bad-value = Gortozet e oa un naoudi pe un hedad evit ar werzh e diuzer an doareenn met kavet eo bet '{ $snippet }'.
 css-pseudo-selector-bad-name = Gortozet e oa un naoudi evit ar brizhrummad pe vrizhelfenn met kavet eo bet '{ $snippet }'.
 css-pseudo-selector-end-or-user-action = Gortozet e oa dibenn an diuzer pe ur brizhrummad gwezh arveriad goude ar brizhelfenn met kavet eo bet '{ $snippet }'.
@@ -73,7 +73,7 @@ css-pseudo-class-argument-not-identifier = Naoudi gortozet evit an arventenn bri
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = Oberataer dic'hortoz e-barzh ar roll mediaoù.
-css-media-query-unexpected-token = Odeer dic'hortoz ‘{ $snippet }’ e-barzh ar roll mediaoù.
+css-media-query-unexpected-token = Jedouer dic’hortoz ‘{ $snippet }’ e-barzh ar roll mediaoù.
 css-media-query-expected-feature-name = Gortozet e oa anv keweriuster ur media met kavet eo bet '{ $snippet }'.
 css-media-query-min-max-without-value = Ret eo da geweriusterioù ar media gant min- pe max- kaout ur werzh.
 css-media-query-invalid-feature-value = Kavet ez eus bet ur werzh didalvoudek evit ar c'heweriuster media.

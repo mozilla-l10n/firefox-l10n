@@ -10,6 +10,35 @@ about-networking-dns-trr-url = URL DoH
 about-networking-dns-trr-mode = Mod DoH
 about-networking-dns-suffix = Lostger DNS
 about-networking-websockets = WebSockets
+about-networking-ssl-tokens = Jedoueroù TLS
+# $count (Number) - Number of cached TLS resumption tokens
+about-networking-ssl-tokens-summary-count =
+    { $count ->
+        [one] { $count } jedouer
+        [two] { $count } jedouer
+        [few] { $count } jedouer
+        [many] { $count } jedouer
+       *[other] { $count } jedouer
+    }
+about-networking-ssl-tokens-tokens-column = Jedoueroù
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } jedouer
+        [two] { $count } jedouer
+        [few] { $count } jedouer
+        [many] { $count } jedouer
+       *[other] { $count } jedouer
+    }
+# $count (Number) - Number of tokens sharing this row's host and certificate
+about-networking-ssl-tokens-token-list =
+    { $count ->
+        [one] { $count } jedouer
+        [two] { $count } jedouer
+        [few] { $count } jedouer
+        [many] { $count } jedouer
+       *[other] { $count } jedouer
+    }
 about-networking-refresh = Freskaat
 about-networking-auto-refresh = Azbevaat ent emgefreek pep 3 eilenn
 about-networking-hostname = Anv ostiz
