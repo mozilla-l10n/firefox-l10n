@@ -70,6 +70,10 @@ css-keyframes-bad-name = @keyframes կանոնի անուանման համար �
 css-import-rule-disallowed = @import կանոնները դեռ վաւեր չէն ոճաթերթերում։
 css-unknown-font-face-descriptor = Անյայտ բնութագրիչ` «{ $snippet }» @font-face կանոնում։
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -103,3 +107,31 @@ css-media-query-invalid-feature-value = Յայտնաբերուեց մեդիայ 
 
 css-border-radius-too-large-dashed = Եզրագծի շառաւիղը չափազանց մեծ է «dashed» ոճի համար (սահմանը 100000px է)։ Ցուցադրուում է հոծ գոյնով։
 css-border-radius-too-large-dotted = Սահմանի շառաւիղը չափազանց մեծ է "dotted" ոճի համար (սահմանը 100000px է): Ցուցադրուում է հոծ գոյնով։
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Անվաւեր նշարկում ՝ <{ $childTag }> չի թոյլատրուում որպէս <{ $parentTag }>-ի ժառանգ։
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Անվաւեր նշարկում ՝ <{ $tagName }/> պիտակի համար ժառանգների սխալ քանակ։
+mathml-duplicate-mprescripts = Անվաւեր նշարկում ՝ մեկից աւելի <mprescripts/> <mmultiscripts/> -ում։
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Անվաւեր նշարկում ՝ <mmultiscripts/>-ում սպասուում էր ճիշդ մեկ հիմնային տարր։   Ոչինչ չյայտնաբերուեց։
+mathml-sub-sup-mismatch = Անվաւեր նշարկում ՝ <mmultiscripts/>-ում subscript/superscript  ոչ ամբողջական զոյգ։
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/>ում «{ $attribute }» յատկանիշի համար «{ $value }» արժէքի սխալ վերլուծում։ Յատկանիշը մերժուել է։
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = '{ $attribute }' յատկանիշի համար '{ $value }' արժէքի սխալ պարզաբանում։ Յատկանիշը մերժուած է։
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML յատկանիշի '{ $value }' արժէքի սխալ վերլուծում։   Յատկանիշը մերժուած է։
