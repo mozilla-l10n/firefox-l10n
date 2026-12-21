@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = "अक्ष" गुण <area shape="
 layout-image-map-poly-wrong-number-of-coords = "अक्ष" गुण <area shape="poly"> टैग "x1,y1,x2,y2 ..." प्रारूप में नहीं है.
 layout-image-map-poly-odd-number-of-coords = "अक्ष" गुण <area shape="poly"> टैग अंतिम "y" अक्ष (सही प्रारूप में नहीं "x1,y1,x2,y2 ...") को मिस करता है.
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = अप्रत्याशित टोके�
 css-keyframes-bad-name = @keyframes नियम के लिए प्रत्याशित पहचानकर्ता.
 css-unknown-font-face-descriptor = अज्ञात विवरणकर्ता'{ $snippet }' @font-face नियम में.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -80,3 +87,23 @@ css-media-query-invalid-feature-value = मीडिया फीचर के �
 
 css-border-radius-too-large-dashed = ‘छापा’ अभिकल्प के लिए सीमा त्रिज्या काफ़ी बड़ी है (दायरा 100000पीएक्स है). ठोस के रूप में प्रतिपादन हो रहा है.
 css-border-radius-too-large-dotted = ‘बिदुवत’ अभिकल्प के लिए सीमा त्रिज्या काफ़ी बड़ी है (दायरा 100000पीएक्स है). ठोस के रूप में प्रतिपादन हो रहा है.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = अवैध मार्कअप: <mmultiscripts/> में पूरा बेस तत्व प्रत्याशित. कोई नहीं मिला.
+mathml-sub-sup-mismatch = अमान्य मार्कअप में अधूरा जोड़ी <mmultiscripts/> / सबस्क्रिप्ट सुपरस्क्रिप्ट:.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = मान '{ $value }' को '{ $attribute }' के लिए <{ $tagName }/> एट्रीब्यूट के विश्लेषण में त्रुटि.  एट्रीब्यूट अनदेखा किया गया.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = मान '{ $value }' '{ $attribute }' विशेषता के लिए पार्स करने में त्रुटि. ऐट्रिब्यूट नजरअंदाज कर दिया.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = लंबाई के रूप में MathML विशेषता मान '{ $value }' पार्स करने में त्रुटि. ऐट्रिब्यूट नजरअंदाज कर दिया.
