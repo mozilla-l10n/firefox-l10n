@@ -129,6 +129,14 @@ css-border-radius-too-large-dotted = La valeur de border radius est trop importa
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Balisage non valide : <{ $childTag }> ne peut pas être un enfant de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Balisage non valide : le nombre d’enfants de la balise <{ $tagName }/> est incorrect.
+mathml-duplicate-mprescripts = Balisage non valide : plus d’une balise <mprescripts/> dans <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Balisage non valide : un seul élément utilisé comme base attendu dans <mmultiscripts/>. Aucun trouvé.
