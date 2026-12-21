@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Η ακτίνα των ορίων είνα�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Μη έγκυρη σήμανση: το <{ $childTag }> δεν επιτρέπεται ως παιδί του <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Μη έγκυρη σήμανση: εσφαλμένος αριθμός παιδιών για την ετικέτα <{ $tagName }/>.
+mathml-duplicate-mprescripts = Μη έγκυρη σήμανση: περισσότερα από ένα <mprescripts/> στο <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Μη έγκυρη σήμανση: αναμενόταν ακριβώς ένα στοιχείο ως Βάση στην <mmultiscripts/>.  Δεν βρέθηκε κανένα.
