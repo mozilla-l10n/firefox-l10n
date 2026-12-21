@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = Cjatât valôr no valit pe carateristich
 
 css-border-radius-too-large-dashed = Il rai dal ôr al supere la dimension massime ametude (100000px) pal stîl ‘dashed’. L'ôr al vignarà visualizât come une linie continue.
 css-border-radius-too-large-dotted = Il rai dal ôr al supere la dimension massime ametude (100000px) pal stîl ‘dotted’. L'ôr al vignarà visualizât come une linie continue.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Markup no valit: <{ $childTag }> nol è ametût tant che fi di <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Markup no valit: numar sbaliât di fîs pe etichete <{ $tagName }/>.
+mathml-duplicate-mprescripts = Markup no valit: plui di un <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Markup no valit: si spietave juste un element Base in <mmultiscripts/>.  No'nd è stât cjatât nissun.
+mathml-sub-sup-mismatch = Markup no valit: cubie deponent/esponent incomplete in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Erôr tal analizâ il valôr ‘{ $value }’ pal atribût ‘{ $attribute }’ di <{ $tagName }/>.  Atribût ignorât.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Erôr tal analizâ il valôr ‘{ $value }’ pal atribût ‘{ $attribute }’.   Atribût ignorât.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Erôr tal analizâ come lungjece il valôr dal atribût MathML ‘{ $value }’.  Atribût ignorât.
