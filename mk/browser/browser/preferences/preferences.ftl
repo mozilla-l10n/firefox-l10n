@@ -148,7 +148,7 @@ extension-controlling-feature = <strong>{ $name }</strong> ја контроли
 search-results-header = Резултати од пребарувањето
 search-results-help-link = Треба помош? Проверете на <a data-l10n-name="url">Поддршка за { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Секогаш проверувај дали { -brand-short-name } е мојот основен прелистувач
@@ -180,7 +180,7 @@ containers-disable-alert-ok-button =
 containers-disable-alert-cancel-button = Задржи овозможено
 containers-remove-cancel-button = Не го бриши овој контејнер
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Јазик и изглед
 preferences-fonts-header2 =
@@ -275,7 +275,7 @@ update-in-progress-ok-button = &Отфрли
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Продолжи
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Дознајте повеќе
 performance-allow-hw-accel =

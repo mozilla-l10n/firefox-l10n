@@ -148,7 +148,7 @@ search-results-header = Որոնման արդյունքներ
 search-results-empty-message2 = Կներե՛ք։ Կարգավորումներում «<span data-l10n-name="query"></span>»-ի համար արդյունքներ չկան։
 search-results-help-link = Օգնությու՞ն է պետք: Այցելեք <a data-l10n-name="url">{ -brand-short-name } աջակցում</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Միշտ ստուգել, թե արդյոք { -brand-short-name }-ը Ձեր սկզբնադիր դիտարկիչն է
@@ -294,7 +294,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Էջի նավիգացիա
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Լեզուն և տեսքը
 appearance-group2 =
@@ -654,7 +654,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Գրանցվել
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Իմանալ ավելին
 performance-allow-hw-accel =
@@ -743,7 +743,7 @@ preferences-fonts-advanced-settings =
     .label = Ընդլայնված կարգավորումներ
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Կազմաձևեք, թե ինչպես { -brand-short-name }-ը կապակցվի համացանցին:

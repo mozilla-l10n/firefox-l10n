@@ -158,7 +158,7 @@ search-results-header = Hakutulokset
 search-results-empty-message2 = Ei hakutuloksia asetuksista haulle ”<span data-l10n-name="query"></span>”.
 search-results-help-link = Tarvitsetko apua? Avaa <a data-l10n-name="url">{ -brand-short-name }-tuki</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Tarkista aina, onko { -brand-short-name } oletusselain
@@ -310,7 +310,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Sivun navigointi
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Kieli ja ulkoasu
 appearance-group2 =
@@ -664,7 +664,7 @@ support-get-help =
 support-share-ideas =
     .label = Jaa ideoita ja palautetta
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Lue lisää
 performance-allow-hw-accel =
@@ -759,7 +759,7 @@ preferences-fonts-advanced-settings =
     .label = Lisäasetukset
     .accesskey = L
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Määritä miten { -brand-short-name } yhdistää Internetiin.

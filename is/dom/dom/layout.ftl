@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = Eigindið “coords” fyrir <area sha
 layout-image-map-poly-wrong-number-of-coords = Eigindið “coords” fyrir <area shape="poly"> tagið er ekki á “x1,y1,x2,y2 …” sniði.
 layout-image-map-poly-odd-number-of-coords = Eigindið “coords” fyrir <area shape="poly"> merkið vantar seinasta “y” hnitið (rétt snið er “x1,y1,x2,y2 …”).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = Óþekkt at-rule eða villa í þáttun at-rule ‘{ $snip
 css-namespace-unexpected-token = Óvænt teikni í @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = Bjóst við auðkenni fyrir nafn á @keyframes reglu.
 css-unknown-font-face-descriptor = Óþekkt lýsing ‘{ $snippet }’ í @font-face reglu.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

@@ -164,7 +164,7 @@ search-results-header = ძიების შედეგები
 search-results-empty-message2 = ვწუხვართ! შედეგები ფრაზისთვის „<span data-l10n-name="query"></span>“ ვერ მოიძებნა პარამეტრებში.
 search-results-help-link = გესაჭიროებათ დახმარება? ეწვიეთ <a data-l10n-name="url">{ -brand-short-name } მხარდაჭერის გვერდს</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ყოველთვის შემოწმდეს, არის თუ არა { -brand-short-name } ნაგულისხმევი ბრაუზერი
@@ -316,7 +316,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = ვებგვერდზე გადაადგილება
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ენა და იერსახე
 appearance-group2 =
@@ -678,7 +678,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = შექმნა
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ვრცლად
 performance-allow-hw-accel =
@@ -773,7 +773,7 @@ preferences-fonts-advanced-settings =
     .label = გაფართოებული პარამეტრები
     .accesskey = ო
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = გამართეთ, როგორ დაუკავშირდეს { -brand-short-name } ქსელს.

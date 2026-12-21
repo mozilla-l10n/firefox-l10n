@@ -31,9 +31,6 @@ ipprotection-feature-introduction-button-secondary-no-thanks-menuitem =
 ipprotection-feature-introduction-button-open-vpn = Opna VPN
 ipprotection-feature-introduction-button-get-started = Hefjast handa
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Opna VPN
@@ -65,9 +62,6 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Afgreiða
 ipprotection-holiday-promo-primary-button = Opna VPN
 ipprotection-holiday-promo-secondary-button = Afgreiða
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 unauthenticated-private-location-message = Hjálpar til við að <a data-l10n-name="learn-more-vpn">halda staðsetningu þinni leyndri</a> í { -brand-product-name }.
@@ -80,12 +74,6 @@ site-rules-description-exclusion = Slökkt er á VPN fyrir þetta vefsvæði
 site-rules-description-inclusion = Kveikt er á VPN fyrir þetta vefsvæði
 ipprotection-settings-link =
     .label = Stillingar
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -111,9 +99,6 @@ ipprotection-connection-status-excluded-1 = Slökkt er á VPN fyrir þetta vefsv
 ipprotection-connection-status-connecting-1 = VPN tengist…
     .aria-label = VPN tengist…
 
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
-
 ## Location controls
 
 ipprotection-recommended-location-badge = NÝTT
@@ -137,15 +122,6 @@ upgrade-vpn-button = Prófaðu { -mozilla-vpn-brand-name }
 ipprotection-connection-status-paused-description-1 = Þú hefur notað öll { $maxUsage } GB af VPN-gögnunum þínum. Aðgangur endurstillist í næsta mánuði.
 ipprotection-connection-status-paused-title-2 = VPN er í biðstöðu
     .aria-label = VPN er í biðstöðu
-
-## Messages and errors
-
-
-## IP Protection bandwidth callouts
-
-
-## IP Protection bandwidth warning infobar
-
 
 ## IP Protection Settings
 
@@ -177,12 +153,6 @@ ip-protection-exceptions-dialog-window =
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ip-protection-bandwidth-hit-for-the-month = Þú hefur notað öll { $maxUsage } GB af VPN-gögnunum þínum. Aðgangur endurstillist í næsta mánuði.
-
-## IP Protection bandwidth reset callout
-
-
-## IP Protection add-on breakage warnings
-
 
 ## IP Protection alerts
 

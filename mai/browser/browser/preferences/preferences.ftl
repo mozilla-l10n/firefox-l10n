@@ -29,7 +29,7 @@ should-restart-title = { -brand-short-name } फेर आरंभ करू
 should-restart-ok = { -brand-short-name } केँ अखन फेर आरंभ करू
 restart-later = कनि काल मे फेर सँ शुरू करू
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = टैब
@@ -39,7 +39,7 @@ show-tabs-in-taskbar =
 startup-group =
     .label = आरंभन
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = अपन पसंदीदा भाषा पृष्ठ केँ देखाबैक लेल करू
 choose-button =
@@ -107,7 +107,7 @@ applications-use-other-label =
 
 play-drm-content-learn-more = आओर जानू
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = उपलब्ध हए पर हार्ड त्वरण क उपयोग  करू

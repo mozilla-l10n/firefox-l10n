@@ -124,7 +124,7 @@ search-results-header = Igmaḍ n unadi
 search-results-empty-message2 = Nesḥassef! Ulac igmaḍ deg yiɣewwaren i "<span data-l10n-name="query"></span>"
 search-results-help-link = Tesriḍ tallelt? Rzu γer <a data-l10n-name="url">{ -brand-short-name } Tallelt</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Senqed yal tikkelt ma yella { -brand-short-name } d iminig-ik amezwar
@@ -215,7 +215,7 @@ settings-tabs-show-image-in-preview =
 browser-layout-header2 =
     .label = Taneɣruft n yiminig
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Tutlayt d urwes
 preferences-web-appearance-choice-light2 =
@@ -402,7 +402,7 @@ update-in-progress-ok-button = &Kkes
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kemmel
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Issin ugar
 performance-allow-hw-accel =

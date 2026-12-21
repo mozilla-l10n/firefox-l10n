@@ -47,7 +47,7 @@ extension-controlled-enable = Da' garasut extension nī <img data-l10n-name="add
 search-results-header = Nana'ui'
 search-results-help-link = Ni'ñanj sa rugujñu'unj so' aj? huij ñuna <a data-l10n-name="url">{ -brand-short-name } Support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Natsi' si { -brand-short-name } huin raj sun' da' gaché nu'.
@@ -101,7 +101,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Dure' markador na
 containers-remove-cancel-button = Si dure' markador na
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Nânj a'mi' ni daj ga ma
 language-header = Nanj a'min'
@@ -210,7 +210,7 @@ update-in-progress-ok-button = &Discard
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Gun' ne' ñaan
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Gahuin chrun doj
 performance-allow-hw-accel =

@@ -44,7 +44,7 @@ restart-later = دوواتر پێبکەوە
 
 search-results-header = گەڕانی ئەنجامەکان
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = هەموو کات چێکی ئەوە بکە کە { -brand-short-name } وێبگەڕی بنەڕەتییە
@@ -86,7 +86,7 @@ containers-remove-alert-title = ئەم لەخۆگرە بسڕەوە؟
 containers-remove-ok-button = ئەم لەخۆگرە بسڕەوە
 containers-remove-cancel-button = ئەم لەخۆگرە مەسڕەوە
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = زمانەکان و ڕووکارەکان
 preferences-default-zoom-label =
@@ -216,7 +216,7 @@ update-in-progress-ok-button = &هەڵیبوەشینەوە
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &بەردەوام بە
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = زیاتر بزانە
 # Variables:

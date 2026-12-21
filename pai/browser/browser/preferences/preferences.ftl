@@ -10,7 +10,7 @@ settings-pane-labs-title2 = { -firefoxlabs-brand-name }
 close-button =
     .aria-label = Ŕ´amch
 
-## General Section
+## Tabs and browsing page
 
 browser-containers-learn-more = Terabum ŕpo
 
@@ -18,7 +18,7 @@ browser-containers-learn-more = Terabum ŕpo
 
 play-drm-content-learn-more = Terabum ŕpo
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Terabum ŕpo
 

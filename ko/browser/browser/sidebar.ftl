@@ -359,9 +359,6 @@ sidebar-opentabs-window-header =
     .heading = 창 { $winID }
 sidebar-bookmarks-title = 북마크
 
-## Menu in the header of the Custom Widgets sidebar.
-
-
 ## Labels for the synced tabs panel
 
 # Context menu item that opens a copy of a tab group from another device in

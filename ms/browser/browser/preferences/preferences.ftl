@@ -51,7 +51,7 @@ extension-controlled-enable = Untuk membolehkan ekstensi pergi ke Add-ons <img d
 search-results-header = Hasil Carian
 search-results-help-link = Perlu bantuan? Lawat <a data-l10n-name="url">Sokongan { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Sentiasa semak samada { -brand-short-name } adalah pelayar piawai anda
@@ -93,7 +93,7 @@ containers-remove-alert-msg = Jika anda mengalih keluar Penyimpan ini sekarang, 
 containers-remove-ok-button = Buang Penyimpan Ini
 containers-remove-cancel-button = Jangan buang Penyimpan Ini
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Bahasa dan Penampilan
 # Variables:
@@ -223,7 +223,7 @@ update-in-progress-ok-button = &Buang
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Teruskan
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ketahui selanjutnya
 performance-allow-hw-accel =

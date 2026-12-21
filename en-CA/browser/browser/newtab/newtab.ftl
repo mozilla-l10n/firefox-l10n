@@ -1127,6 +1127,7 @@ newtab-wallpaper-firefox-wrexham = The Wrexham AFC crest on a red background
 ## the scene during the day and the dark variation shows the same scene at
 ## night. Each string describes one variation.
 ## “Kit” is the name of the Firefox mascot and should not be translated.
+
 newtab-wallpaper-firefox-seasonal-summer-light = Kit floating on an inner tube in a pool during the day, wearing sunglasses
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit floating on an inner tube in a pool at night, wearing sunglasses
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit blowing a party horn as fireworks go off over a city skyline in a bright sky
@@ -1893,6 +1894,7 @@ newtab-nova-customization-callout-primary-button =
 ## can be chosen. The winter variant is shown in the Northern Hemisphere, and
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
+
 # "Cozy season" means the cold months, when people enjoy staying warm and
 # comfortable at home. Do not refer to any specific holiday.
 newtab-seasonal-wallpaper-callout-winter-header = New wallpapers for cozy season

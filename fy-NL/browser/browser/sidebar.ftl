@@ -359,9 +359,6 @@ sidebar-opentabs-window-header =
     .heading = Finster { $winID }
 sidebar-bookmarks-title = Blêdwizers
 
-## Menu in the header of the Custom Widgets sidebar.
-
-
 ## Labels for the synced tabs panel
 
 # Context menu item that opens a copy of a tab group from another device in

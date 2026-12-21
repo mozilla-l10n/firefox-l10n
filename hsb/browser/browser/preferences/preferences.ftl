@@ -167,7 +167,7 @@ search-results-header = Pytanske wuslědki
 search-results-empty-message2 = Bohužel žane wuslědki w nastajenjach za “<span data-l10n-name="query"></span>” njejsu.
 search-results-help-link = Trjebaće pomoc? Wopytajće <a data-l10n-name="url">Pomoc za { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Přeco kontrolować, hač { -brand-short-name } je waš standardny wobhladowak
@@ -357,7 +357,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Nawigacija strony
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Rěč a zwonkowne
 appearance-group2 =
@@ -719,7 +719,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Registrować
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Dalše informacije
 performance-allow-hw-accel =
@@ -814,7 +814,7 @@ preferences-fonts-advanced-settings =
     .label = Rozšěrjene nastajenja
     .accesskey = R
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Konfigurujće, kak { -brand-short-name } z internetom zwjazuje.

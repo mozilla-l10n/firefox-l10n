@@ -167,7 +167,7 @@ search-results-header = 搜尋結果
 search-results-empty-message2 = 抱歉！沒有「<span data-l10n-name="query"></span>」的選項搜尋結果。
 search-results-help-link = 需要幫忙嗎？請到 <a data-l10n-name="url">{ -brand-short-name } 技術支援</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = 總是檢查 { -brand-short-name } 是否為您的預設瀏覽器
@@ -327,7 +327,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = 頁面導航
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = 語言與外觀
 appearance-group2 =
@@ -689,7 +689,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = 訂閱
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = 了解更多
 performance-allow-hw-accel =
@@ -784,7 +784,7 @@ preferences-fonts-advanced-settings =
     .label = 進階設定
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = 設定 { -brand-short-name } 要如何連線到網際網路。

@@ -19,7 +19,7 @@ close-button =
 
 should-restart-title = Ddamu otandike { -brand-short-name }
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = Awaddirira
@@ -29,7 +29,7 @@ show-tabs-in-taskbar =
 startup-group =
     .label = Entandika
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = Londako olulimi lwoyagala okulabiramu emiko
 choose-button =
@@ -93,7 +93,7 @@ applications-use-app-default-label =
 applications-use-other-label =
     .value = { applications-use-other.label }
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = Kozesa okwanguya kwe ebyuma wekubanga wekuli

@@ -164,7 +164,7 @@ search-results-header = Вынікі пошуку
 search-results-empty-message2 = Выбачайце! У наладах няма вынікаў для “<span data-l10n-name="query"></span>”.
 search-results-help-link = Патрэбна дапамога? Наведайце <a data-l10n-name="url">Падтрымка { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Заўжды правяраць, ці з'яўляецца { -brand-short-name } прадвызначаным браўзерам
@@ -322,7 +322,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Навігацыя па старонцы
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Мова і выгляд
 appearance-group2 =
@@ -684,7 +684,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Падпісацца
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Падрабязней
 performance-allow-hw-accel =
@@ -779,7 +779,7 @@ preferences-fonts-advanced-settings =
     .label = Дадатковыя налады
     .accesskey = Д
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Наладзьце, як { -brand-short-name } злучаецца з Інтэрнэтам.

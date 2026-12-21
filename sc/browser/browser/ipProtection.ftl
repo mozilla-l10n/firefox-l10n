@@ -39,9 +39,6 @@ ipprotection-feature-introduction-button-secondary-no-thanks-menuitem =
 ipprotection-feature-introduction-button-open-vpn = Aberi sa VPN
 ipprotection-feature-introduction-button-get-started = Cumintza
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Aberi sa VPN
@@ -79,9 +76,6 @@ ipprotection-holiday-promo-primary-button = Aberi sa VPN
 ipprotection-holiday-promo-secondary-button = Iscarta
 ipprotection-holiday-promo-title-1 = Otene VPN sena lìmites finas a su 31 de ghennàrgiu
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -103,12 +97,6 @@ site-rules-description-exclusion = Sa VPN est disativada pro custu situ
 site-rules-description-inclusion = Sa VPN est ativa pro custu situ
 ipprotection-settings-link =
     .label = Cunfiguratzione
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -133,9 +121,6 @@ ipprotection-connection-status-excluded-1 = Sa VPN est disativada pro custu situ
     .aria-label = Sa VPN est disativada pro custu situ
 ipprotection-connection-status-connecting-1 = Connessione VPN in cursu…
     .aria-label = Connessione VPN in cursu…
-
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
 
 ## Location controls
 
@@ -171,12 +156,6 @@ ipprotection-open-button = Aberi { -brand-product-name }
 ipprotection-connection-status-generic-error-title-1 = Impossìbile connètere a sa VPN
     .aria-label = Impossìbile connètere a sa VPN
 
-## IP Protection bandwidth callouts
-
-
-## IP Protection bandwidth warning infobar
-
-
 ## IP Protection Settings
 
 ip-protection-description =
@@ -199,15 +178,9 @@ ip-protection-autostart-private-checkbox =
 
 ip-protection-exclusions-desc = Imprea sa VPN pro totu is sitos francu cussos de sa lista. Agiunghe unu situ inoghe o aberi sa VPN.
 
-## IP Protection Bandwidth
-
-
 ## IP Protection bandwidth reset callout
 
 ipprotection-bandwidth-reset-button = Apo cumprèndidu
-
-## IP Protection add-on breakage warnings
-
 
 ## IP Protection alerts
 

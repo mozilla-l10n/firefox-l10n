@@ -100,7 +100,7 @@ search-results-header = ຜົນການຊອກຫາ
 search-results-empty-message2 = ຂໍ​ໂທດ! ບໍ່ມີຜົນໄດ້ຮັບໃນການຕັ້ງຄ່າສໍາລັບ “<span data-l10n-name="query"></span>".
 search-results-help-link = ຕ້ອງ​ການ​ຄວາມ​ຊ່ວຍ​ເຫຼືອ? ເຂົ້າເບິ່ງ <a data-l10n-name="url">{ -brand-short-name } Support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ກວດສອບທຸກຄັ້ງວ່າ { -brand-short-name } ແມ່ນບຣາວເຊີເລີ່ມຕົ້ນຂອງທ່ານຫລືບໍ່
@@ -136,7 +136,7 @@ containers-remove-alert-msg = ຖ້າທ່ານເອົາ Container ນີ
 containers-remove-ok-button = ເອົາຕູ້ຄອນເທນເນີນີ້ອອກ
 containers-remove-cancel-button = ຢ່າເອົາ Container ນີ້ອອກ
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ພາສາແລະລັກສະນະທີ່ປະກົດ
 preferences-web-appearance-choice-light2 =
@@ -298,7 +298,7 @@ update-in-progress-ok-button = &ຍົກເລີກ
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &ສືບຕໍ່
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ຮຽນຮູ້ເພີ່ມເຕີມ
 performance-allow-hw-accel =

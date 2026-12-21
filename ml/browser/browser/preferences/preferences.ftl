@@ -61,7 +61,7 @@ restart-later = പിന്നീട് പുനരാരംഭിക്കു
 
 search-results-header = തിരച്ചില്‍ ഫലങ്ങള്‍
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = { -brand-short-name } താങ്ങളുടെ തനതായ അന്വേഷിയന്ത്രമാണെന്നു് എപ്പോഴും പരിശോധിക്കുക
@@ -146,7 +146,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = ഈ കണ്ടൈനര്‍ നീക്കം ചെയ്യുക
 containers-remove-cancel-button = ഈ കണ്ടൈനര്‍ നീക്കം ചെയ്യാതിരിക്കുക
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ഭാഷയും രൂപവും
 web-appearance-group =
@@ -307,7 +307,7 @@ update-in-progress-cancel-button = &തുടരുക
 support-get-help =
     .label = പിന്തുണ നേടുക
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = കൂടുതല്‍ അറിയുക
 performance-allow-hw-accel =

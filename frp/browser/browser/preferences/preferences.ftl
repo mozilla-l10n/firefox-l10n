@@ -16,7 +16,7 @@ close-button =
 
 cancel-no-restart-button = Anular
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Tojòrn vèrifiar que { -brand-short-name } est lo navìgatòr prèsèlèccionâ

@@ -164,7 +164,7 @@ search-results-header = ਖੋਜ ਨਤੀਜੇ
 search-results-empty-message2 = ਅਫ਼ਸੋਸ! “<span data-l10n-name="query"></span>” ਲਈ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕੋਈ ਨਤੀਜੇ ਨਹੀਂ ਹਨ।
 search-results-help-link = ਮਦਦ ਚਾਹੀਦੀ ਹੈ? <a data-l10n-name="url">{ -brand-short-name } ਸਹਿਯੋਗ</a> ਵੇਖੋ
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ਹਮੇਸ਼ਾ ਜਾਂਚ ਕਰੋ ਕਿ ਕੀ { -brand-short-name } ਤੁਹਾਡਾ ਮੂਲ ਬਰਾਊਜ਼ਰ ਹੈ
@@ -320,7 +320,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = ਸਫ਼ੇ ਵਿੱਚ ਨੇਵੀਗੇਸ਼ਨ
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ਬੋਲੀ ਅਤੇ ਦਿੱਖ
 appearance-group2 =
@@ -682,7 +682,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = ਸਾਈਨ ਅੱਪ ਕਰੋ
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ਹੋਰ ਜਾਣੋ
 performance-allow-hw-accel =
@@ -777,7 +777,7 @@ preferences-fonts-advanced-settings =
     .label = ਤਕਨੀਕੀ ਸੈਟਿੰਗਾਂ
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = { -brand-short-name } ਨੂੰ ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਸੰਰਚਨਾ ਕਰੋ

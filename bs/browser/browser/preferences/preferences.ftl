@@ -124,7 +124,7 @@ search-results-header = Rezultati pretrage
 search-results-empty-message2 = Izvinite! Nema rezultata u postavkama za “<span data-l10n-name="query"></span>”.
 search-results-help-link = Trebate pomoć? Posjetite <a data-l10n-name="url">{ -brand-short-name } podrška</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Uvijek provjeravaj da li je { -brand-short-name } glavni browser
@@ -221,7 +221,7 @@ browser-layout-show-sidebar2 =
     .description = Brzo pristupite zabilješkama, karticama s telefona, AI chatbotovima i još mnogo čemu bez napuštanja glavnog prikaza.
     .label = Prikaži bočnu traku
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Jezik i izled
 preferences-web-appearance-choice-light2 =
@@ -406,7 +406,7 @@ update-in-progress-ok-button = &Odbaci
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Nastavi
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Saznajte više
 performance-allow-hw-accel =

@@ -69,7 +69,7 @@ search-results-header = Resultaos de la busca
 search-results-empty-message2 = ¡Sentímoslo! Nun hai nengún resultáu n'Axustes pa «<span data-l10n-name="query"></span>»
 search-results-help-link = ¿Precises ayuda? Visita <a data-l10n-name="url">Sofitu de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Comprobar siempres si { -brand-short-name } ye'l restolador predetermináu
@@ -123,7 +123,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Quitar esti contenedor
 containers-remove-cancel-button = Nun quitar esti contenedor
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Llingua y aspeutu
 preferences-default-zoom-label =
@@ -262,7 +262,7 @@ update-in-progress-ok-button = &Escartar
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Siguir
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Lleer más
 performance-allow-hw-accel =

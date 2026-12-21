@@ -158,7 +158,7 @@ search-results-header = Resultats de la cerca
 search-results-empty-message2 = No s'ha trobat «<span data-l10n-name="query"></span>» als paràmetres.
 search-results-help-link = Necessiteu ajuda? Visiteu l'<a data-l10n-name="url">assistència del { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Comprova sempre si el { -brand-short-name } és el navegador per defecte
@@ -311,7 +311,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navegació de la pàgina
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Llengua i aparença
 appearance-group2 =
@@ -670,7 +670,7 @@ support-share-ideas =
 newsletter-sign-up-link =
     .label = Registre
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Més informació
 performance-allow-hw-accel =
@@ -765,7 +765,7 @@ preferences-fonts-advanced-settings =
     .label = Paràmetres avançats
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configureu com el { -brand-short-name } es connecta a Internet.

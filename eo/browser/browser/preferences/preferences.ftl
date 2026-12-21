@@ -164,7 +164,7 @@ search-results-header = Serĉrezultoj
 search-results-empty-message2 = Bedaŭrinde ne estas rezultoj kongruaj kun “<span data-l10n-name="query"></span>” inter la agordoj.
 search-results-help-link = Ĉu vi bezonas helpon? Vizitu <a data-l10n-name="url">Helpo por { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ĉiam kontroli ĉu { -brand-short-name } estas via ĉefa retumilo
@@ -319,7 +319,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigado en paĝoj
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Lingvo kaj aspekto
 appearance-group2 =
@@ -681,7 +681,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Aboni
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Pli da informo
 performance-allow-hw-accel =
@@ -776,7 +776,7 @@ preferences-fonts-advanced-settings =
     .label = Spertulaj agordoj
     .accesskey = S
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Agordi la manieron, kiel { -brand-short-name } konektiĝas al la reto.

@@ -118,7 +118,7 @@ search-results-header = Disoc'hoù ar c'hlask
 search-results-empty-message2 = Digarezit! N'eus disoc'h ebet en arventennoù evit “<span data-l10n-name="query"></span>”.
 search-results-help-link = Ezhomm sikour? Gweladenniñ <a data-l10n-name="url">Skoazell { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Gwiriañ atav ma'z eo { -brand-short-name } ho merdeer dre ziouer
@@ -211,7 +211,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Dilemel an Endalc'her-mañ
 containers-remove-cancel-button = Chom hep dilemel an Endalc'her-mañ
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Yezh ha neuz
 preferences-web-appearance-link =
@@ -408,7 +408,7 @@ update-in-progress-ok-button = &Argas
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kenderc'hel
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Gouzout hiroc'h
 performance-allow-hw-accel =

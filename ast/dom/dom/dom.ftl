@@ -16,7 +16,3 @@ dom-svg-attribute-parse-warning = Valor inesperáu { $value } al analizar l'atri
 
 dom-connection-failure = Refugóse la conexón al tentar de ponese en contautu con { $url }.
 dom-connection-interrupted = La conexón a { $url } terminó inesperadamente. Quiciabes se tresfirieren dalgunos datos.
-
-## Messages reported when a request for fullscreen is denied, or when
-## fullscreen is exited.
-

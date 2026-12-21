@@ -157,7 +157,7 @@ search-results-header = Jehekakue rehegua
 search-results-empty-message2 = ¡Rombyasy! ndaipóri tapykuere “<span data-l10n-name="query"></span>” peg̃uarã moĩporãme.
 search-results-help-link = ¿Eikotevẽpa pytyvõ? Eike <a data-l10n-name="url">{ -brand-short-name } Ñepytyvõ</a> pe
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ehecha tapia ha’épa { -brand-short-name } kundaha ypykuéva
@@ -314,7 +314,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Ñeikundaha kuatiarogue ndive
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Ñe’ẽ ha Mba’ejeguarã
 appearance-group2 =
@@ -671,7 +671,7 @@ support-share-ideas =
 newsletter-sign-up-link =
     .label = Mboheraguapy
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Kuaave
 performance-allow-hw-accel =
@@ -766,7 +766,7 @@ preferences-fonts-advanced-settings =
     .label = Ñemboheko opapotáva
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Emboheko mba’éichapa { -brand-short-name } ojuaju ñandutíre.

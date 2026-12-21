@@ -111,7 +111,7 @@ search-results-header = Otsingutulemused
 search-results-empty-message2 = Vabandust! Sätete seast ei leitud vastet otsingule “<span data-l10n-name="query"></span>”.
 search-results-help-link = Vajad abi? Külasta lehte <a data-l10n-name="url">{ -brand-short-name }i abi</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Alati kontrollitakse, kas { -brand-short-name } on vaikebrauser
@@ -172,7 +172,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Eemalda see konteiner
 containers-remove-cancel-button = Ära eemalda seda konteinerit
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Keel ja välimus
 preferences-web-appearance-choice-light2 =
@@ -344,7 +344,7 @@ update-in-progress-ok-button = &Loobu
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = %Jätka
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Rohkem teavet
 performance-allow-hw-accel =

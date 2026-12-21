@@ -167,7 +167,7 @@ search-results-header = 검색 결과
 search-results-empty-message2 = 죄송합니다! 설정에서 “<span data-l10n-name="query"></span>”에 대한 결과가 없습니다.
 search-results-help-link = 도움이 필요하세요? <a data-l10n-name="url">{ -brand-short-name } 지원</a>에 방문하세요.
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = { -brand-short-name }가 기본 브라우저인지 항상 확인
@@ -327,7 +327,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = 페이지 탐색
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = 언어 및 모양
 appearance-group2 =
@@ -689,7 +689,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = 가입
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = 더 알아보기
 performance-allow-hw-accel =
@@ -784,7 +784,7 @@ preferences-fonts-advanced-settings =
     .label = 고급 설정
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = { -brand-short-name }가 인터넷에 연결되는 방법을 구성합니다.

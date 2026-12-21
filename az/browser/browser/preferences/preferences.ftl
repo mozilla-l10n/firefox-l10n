@@ -158,7 +158,7 @@ search-results-header = Axtarış Nəticələri
 search-results-empty-message2 = Kusura bakmayın, tənzimləmələrdə “<span data-l10n-name="query"></span>” ile ilgili bir sonuç bulamadık.
 search-results-help-link = Kömək lazımdır? <a data-l10n-name="url">{ -brand-short-name } Dəstək</a> ziyarət edin
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = { -brand-short-name } səyyahının əsas səyyahınız olub olmadığını hər dəfə yoxla
@@ -310,7 +310,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Sayfada gezinti
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Dil və Görünüş
 appearance-group2 =
@@ -664,7 +664,7 @@ support-get-help =
 support-share-ideas =
     .label = Fikirlerinizi ve görüşlerinizi paylaşın
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ətraflı öyrən
 performance-allow-hw-accel =
@@ -759,7 +759,7 @@ preferences-fonts-advanced-settings =
     .label = Qabaqcıl tənzimləmələr
     .accesskey = Q
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = { -brand-short-name } tarayıcısının internete nasıl bağlanacağını yapılandırın.

@@ -111,7 +111,7 @@ search-results-header = Wyniki szukanio
 search-results-empty-message2 = Do szukanio “<span data-l10n-name="query"></span>” niy ma żodnych wynikōw we sztalōnkach.
 search-results-help-link = Potrzebujesz pōmocy? Nawiydź <a data-l10n-name="url">Spōmożka aplikacyje { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Zawdy badej, jeźli { -brand-short-name } to je twoja bazowo przeglōndarka
@@ -171,7 +171,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Wyciep tyn kōntyner
 containers-remove-cancel-button = Niy wyciepuj tego kōntynera
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Godki i wyglōnd
 preferences-web-appearance-choice-light2 =
@@ -343,7 +343,7 @@ update-in-progress-ok-button = &Pociep
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Idź dalij
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Przewiydz sie wiyncyj
 performance-allow-hw-accel =

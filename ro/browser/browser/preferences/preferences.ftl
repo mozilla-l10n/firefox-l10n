@@ -167,7 +167,7 @@ search-results-header = Rezultatele căutării
 search-results-empty-message2 = Ne pare rău! Nu există rezultate în Setări pentru „<span data-l10n-name="query"></span>”.
 search-results-help-link = Ai nevoie de ajutor? Intră pe <a data-l10n-name="url">pagina de asistență { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Verifică întotdeauna dacă { -brand-short-name } este browserul implicit
@@ -352,7 +352,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigare în pagină
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Limbă și aspect
 appearance-group2 =
@@ -714,7 +714,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Fă-ți un cont
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Află mai multe
 performance-allow-hw-accel =
@@ -809,7 +809,7 @@ preferences-fonts-advanced-settings =
     .label = Setări avansate
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configurează cum se conectează { -brand-short-name } la internet.

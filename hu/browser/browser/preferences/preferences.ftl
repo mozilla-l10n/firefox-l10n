@@ -167,7 +167,7 @@ search-results-header = Találatok
 search-results-empty-message2 = Elnézését, nincs találat a Beállítások közt erre: „<span data-l10n-name="query"></span>”.
 search-results-help-link = Segítségre van szüksége? Látogasson el ide: <a data-l10n-name="url">{ -brand-short-name } támogatás</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Mindig ellenőrizze, hogy a { -brand-short-name }-e az alapértelmezett böngésző
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Oldalnavigáció
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Nyelv és megjelenés
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Feliratkozás
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = További tudnivalók
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = Speciális beállítások
     .accesskey = S
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = A { -brand-short-name } internethez való kapcsolódásának beállítása.

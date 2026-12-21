@@ -18,7 +18,3 @@ dom-svg-attribute-parse-warning = Неочекувана вредност { $val
 
 dom-connection-failure = При обидот за контакт со { $url }, врската беше одбиена.
 dom-connection-interrupted = Врската со { $url } неочекувано беше прекината. Некои податоци можеби се пренесени.
-
-## Messages reported when a request for fullscreen is denied, or when
-## fullscreen is exited.
-

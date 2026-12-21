@@ -44,7 +44,7 @@ extension-controlled-enable = ដើម្បីអនុញ្ញាតផ្�
 search-results-header = លទ្ធផល​ស្វែងរក
 search-results-help-link = ត្រូវការជំនួយទេ? មើល<a data-l10n-name="url">ផ្នែកជំនួយរបស់ { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ពិនិត្យជានិច្ច ថា { -brand-short-name } ជា​កម្មវិធី​អ៊ីនធឺណិត​លំនាំដើម
@@ -95,7 +95,7 @@ containers-remove-alert-msg = បើ​អ្នក​លុប​​ឧបក�
 containers-remove-ok-button = លុប​ប្រអប់​នេះ​ចេញ
 containers-remove-cancel-button = កុំ​លុប​ប្រអប់​នេះ​ចេញ​អី
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ភាសា និង​ការបង្ហាញ
 language-header = ភាសា
@@ -200,7 +200,7 @@ update-history-2 =
     .label = បង្ហាញ​ប្រវត្តិ​បច្ចុប្បន្នភាព
     .accesskey = p
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ស្វែងយល់​បន្ថែម
 performance-allow-hw-accel =

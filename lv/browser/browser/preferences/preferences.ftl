@@ -167,7 +167,7 @@ search-results-header = Meklēšanas iznākums
 search-results-empty-message2 = Atvainojamies! Iestatījumos meklējumam “<span data-l10n-name="query"></span>” nav iznākuma.
 search-results-help-link = Vajadzīga palīdzība? Apmeklē <a data-l10n-name="url">{ -brand-short-name } atbalsta vietni</a>!
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Vienmēr pārbaudīt vai { -brand-short-name } ir noklusējuma pārlūks
@@ -353,7 +353,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Pārvietošanās lapā
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Valoda un izskats
 appearance-group2 =
@@ -715,7 +715,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Reģistrēties
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Uzzināt vairāk
 performance-allow-hw-accel =
@@ -810,7 +810,7 @@ preferences-fonts-advanced-settings =
     .label = Paplašinātie iestatījumi
     .accesskey = a
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Konfigurēt, kā { -brand-short-name } savienojas ar internetu.

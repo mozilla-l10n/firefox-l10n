@@ -167,7 +167,7 @@ search-results-header = Результаты поиска
 search-results-empty-message2 = Извините! В настройках не найдено результатов по запросу «<span data-l10n-name="query"></span>».
 search-results-help-link = Нужна помощь? Зайдите на <a data-l10n-name="url">сайт поддержки { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Всегда проверять, является ли { -brand-short-name } вашим браузером по умолчанию
@@ -352,7 +352,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Навигация по странице
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Язык и внешний вид
 appearance-group2 =
@@ -714,7 +714,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Подписаться
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Подробнее
 performance-allow-hw-accel =
@@ -809,7 +809,7 @@ preferences-fonts-advanced-settings =
     .label = Дополнительные настройки
     .accesskey = Ф
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Настройте способ подключения { -brand-short-name } к интернету.

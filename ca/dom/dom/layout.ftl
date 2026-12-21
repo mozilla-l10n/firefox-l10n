@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = L'atribut «coords» de l'etiqueta <ar
 layout-image-map-poly-wrong-number-of-coords = L'atribut «coords» de l'etiqueta <area shape="poly"> no està en el format «x1,y1,x2,y2…».
 layout-image-map-poly-odd-number-of-coords = A l'atribut «coords» de l'etiqueta <area shape="poly"> li falta l'última coordenada «y» (el format correcte és «x1,y1,x2,y2…»).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -43,10 +40,6 @@ css-unknown-at-rule = No s'ha reconegut la regla-a o s'ha produït un error en r
 css-namespace-unexpected-token = Testimoni inesperat dins de @namespace: «{ $snippet }».
 css-keyframes-bad-name = S'esperava un identificador per al nom de la regla @keyframes.
 css-unknown-font-face-descriptor = El descriptor «{ $snippet }» és desconegut a la regla @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

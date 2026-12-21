@@ -51,7 +51,7 @@ restart-later = Atosaigh Ar Ball
 
 search-results-header = Torthaí an Chuardaigh
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Seiceáil i gcónaí an é { -brand-short-name } an brabhsálaí réamhshocraithe
@@ -109,7 +109,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Bain an Coimeádán seo
 containers-remove-cancel-button = Ná bain an Coimeádán seo
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Teanga agus Cuma
 language-header = Teanga
@@ -199,7 +199,7 @@ update-history-2 =
     .label = Taispeáin Stair na Nuashonruithe
     .accesskey = p
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Tuilleadh eolais
 performance-allow-hw-accel =

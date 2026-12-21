@@ -167,7 +167,7 @@ search-results-header = Zoekresultaten
 search-results-empty-message2 = Sorry! Er zijn geen resultaten in Instellingen voor ‘<span data-l10n-name="query"></span>’.
 search-results-help-link = Hulp nodig? Bezoek <a data-l10n-name="url">{ -brand-short-name } Support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Altijd controleren of { -brand-short-name } uw standaardbrowser is
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Paginanavigatie
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Taal en Vormgeving
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Registreren
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Meer info
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = Geavanceerde instellingen
     .accesskey = a
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configureren hoe { -brand-short-name } verbindt met het internet.

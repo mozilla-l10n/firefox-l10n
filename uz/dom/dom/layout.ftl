@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = <area shape="circle"> tegi "coords" at
 layout-image-map-poly-wrong-number-of-coords = <area shape="poly"> tegi "coords" atributi "x1,y1,x2,y2 …" formatda emas.
 layout-image-map-poly-odd-number-of-coords = <area shape="poly"> tegi "coords" atributi so‘nggi "y" koordinatasida (to‘g‘ri format: "x1,y1,x2,y2 …") qoldirib ketilgan.
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = Qoidadagi aniqlanmadi yoki '{ $snippet }' qoidadagi ajrati
 css-namespace-unexpected-token = @namespace ichida marker kutilmagandi: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes qoidasi nomi uchun identifikator kutilgandi.
 css-unknown-font-face-descriptor = @font-face qoidasida '{ $snippet }' noma’lum ta’riflagich.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -68,9 +56,6 @@ css-pseudo-class-argument-not-identifier = pseudo-class parameter uchun identifi
 css-media-query-expected-feature-name = Media xususiyati nomi kutilgandi, ammo '{ $snippet }' topildi.
 css-media-query-min-max-without-value = min- yoki max- bor media xususiyatlarda qiymat bo‘lishi kerak.
 css-media-query-invalid-feature-value = Media xususiyat uchun noto‘g‘ri qiymat topildi.
-
-## CSS rendering warnings, reported in the web console.
-
 
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.

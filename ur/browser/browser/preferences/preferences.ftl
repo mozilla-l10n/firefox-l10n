@@ -47,7 +47,7 @@ restart-later = بعد میں دوباره شروع کریں
 search-results-header = تلاش کے نتائج
 search-results-help-link = مدد کی ضرورت ہے؟ <a data-l10n-name="url">{ -brand-short-name } معاونت</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ہمیشہ جانچ پڑتال کریں کہ { -brand-short-name } آپ کا پہلے سے طے شدہ براؤزر ہے
@@ -99,7 +99,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = اس حامل کو ہٹائیں
 containers-remove-cancel-button = اس حامل کو مت ہٹائیں
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = زبان اور ظاہری شکل
 preferences-default-zoom-label =
@@ -220,7 +220,7 @@ update-in-progress-ok-button = &رد کريں
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &جاری رکھیں
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = مزید سیکھیں
 performance-allow-hw-accel =

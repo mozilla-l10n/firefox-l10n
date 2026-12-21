@@ -158,7 +158,7 @@ search-results-header = نتائج البحث
 search-results-empty-message2 = للأسف لا نتائج في الإعدادات عن ”<span data-l10n-name="query"></span>“.
 search-results-help-link = أتحتاج للمساعدة؟ زُر <a data-l10n-name="url">دعم { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = تحقق دائمًا من كون { -brand-short-name } متصفّحك المبدئي
@@ -317,7 +317,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = التنقل بين الصفحات
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = اللغة و المظهر
 appearance-group2 =
@@ -669,7 +669,7 @@ support-get-help =
 support-share-ideas =
     .label = شارك الأفكار والتعليقات
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = اطّلع على المزيد
 performance-allow-hw-accel =
@@ -764,7 +764,7 @@ preferences-fonts-advanced-settings =
     .label = إعدادات متقدّمة
     .accesskey = ع
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = أعدّ كيفية اتصال { -brand-short-name } بالإنترنت.

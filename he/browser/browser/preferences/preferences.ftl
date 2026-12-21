@@ -167,7 +167,7 @@ search-results-header = תוצאות חיפוש
 search-results-empty-message2 = אין תוצאות בהגדרות לביטוי ״<span data-l10n-name="query"></span>״, עמך הסליחה.
 search-results-help-link = לעזרה נוספת, נא לפנות אל <a data-l10n-name="url">אתר התמיכה של { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = תמיד לבדוק אם { -brand-short-name } הוא דפדפן ברירת המחדל
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = ניווט בדף
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = שפה ותצוגה
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = הרשמה
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = מידע נוסף
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = הגדרות מתקדמות
     .accesskey = ה
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = הגדרת אופן החיבור של { -brand-short-name } לאינטרנט.

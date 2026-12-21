@@ -125,9 +125,6 @@ ipprotection-holiday-promo-primary-button = VPN ਨੂੰ ਖੋਲ੍ਹੋ
 ipprotection-holiday-promo-secondary-button = ਖ਼ਾਰਜ ਕਰੋ
 ipprotection-holiday-promo-title-1 = 31 ਜਨਵਰੀ ਤੱਕ ਬੇਅੰਤ VPN ਲਵੋ
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -167,12 +164,6 @@ site-rules-inclusion-prompt =
     .message = ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਜਾ ਕੇ ਕਦੇ ਵੀ ਆਪਣੇ ਨਿਯਮਾਂ ਨੂੰ ਅੱਪਡੇਟ ਕਰੋ।
 ipprotection-settings-link =
     .label = ਸੈਟਿੰਗਾਂ
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

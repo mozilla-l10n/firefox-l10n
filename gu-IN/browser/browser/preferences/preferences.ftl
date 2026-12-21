@@ -44,7 +44,7 @@ extension-controlled-enable = <img data-l10n-name="menu-icon"/> મેનૂમ�
 search-results-header = શોધ પરિણામ
 search-results-help-link = મદદ જોઈઅે છે? <a data-l10n-name="url">{ -brand-short-name } સમર્થન</a> ની મુલાકાત લો
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = હંમેશાં તપાસો કે { -brand-short-name } તમારું મૂળભૂત બ્રાઉઝર છે
@@ -98,7 +98,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = આ કન્ટેઈનર દૂર કરો
 containers-remove-cancel-button = આ કન્ટેઈનરને દૂર કરશો નહીં
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ભાષા અને દેખાવ
 language-header = ભાષા
@@ -195,7 +195,7 @@ update-history-2 =
     .label = અપડેટ ઇતિહાસ બતાવો
     .accesskey = P
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = વધુ શીખો
 performance-allow-hw-accel =

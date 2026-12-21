@@ -33,7 +33,7 @@ restart-later = Tunandi taaga nd'a too kayna
 
 search-results-header = Ceeci duurawey
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Guna waati kul wala { -brand-short-name } ti war tilasu ceecikaa
@@ -75,7 +75,7 @@ containers-remove-alert-title = Sunoo woo kaa?
 containers-remove-ok-button = Sunoo woo kaa
 containers-remove-cancel-button = Ma ši sunoo woo kaa
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = War šenni ibaayantaa suuba ka moɲey cebe
 choose-button =
@@ -149,7 +149,7 @@ update-history-2 =
     .label = Taagandiri taariki cebe
     .accesskey = a
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = Goy nda jinay šenda cahãndikaw nd'a ga bara

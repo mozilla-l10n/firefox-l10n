@@ -129,7 +129,7 @@ search-results-header = Resultats da tschertga
 search-results-empty-message2 = Perstgisa! Impussibel da chattar «<span data-l10n-name="query"></span>» en ils parameters.
 search-results-help-link = Dovras agid? Consultescha las paginas <a data-l10n-name="url">{ -brand-short-name }d'agid</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Adina controllar sche { -brand-short-name } è il navigatur da standard
@@ -252,7 +252,7 @@ browser-layout-show-sidebar2 =
     .description = Acceda directamain als segnapaginas, als tabs da tes telefonin, a chatbots IA e dapli – senza bandunar la vista principala.
     .label = Mussar la trav laterala
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Lingua ed apparientscha
 preferences-web-appearance-choice-light2 =
@@ -449,7 +449,7 @@ support-get-help =
 support-share-ideas =
     .label = Cundivider ideas e resuns
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ulteriuras infurmaziuns
 performance-allow-hw-accel =

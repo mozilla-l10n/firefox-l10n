@@ -19,7 +19,7 @@ feature-enable-requires-restart = گْژھ ضرور  دوبار شروع گژھ�
 feature-disable-requires-restart = گْژھ ضرور  دوبار شروع گژھُن یہ فییچر  ڈیسیبْل کرنْہ باپت۔{ -brand-short-name }
 should-restart-title = { -brand-short-name }  كریو وئن شروع
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = ٹیبس
@@ -29,7 +29,7 @@ show-tabs-in-taskbar =
 startup-group =
     .label = شروعات
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = پن۪ین پسندیدئ زبان ژٲریو صفحئ ہاونئ خٲطرئ
 choose-button =
@@ -93,7 +93,7 @@ applications-use-app-default-label =
 applications-use-other-label =
     .value = { applications-use-other.label }
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = ہارڈ ویر اكسیلریشن كریو استیمال یل۪ی دستیاب آس۪ی

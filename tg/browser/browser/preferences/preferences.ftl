@@ -151,7 +151,7 @@ search-results-header = Натиҷаи ҷустуҷӯ
 search-results-empty-message2 = Бубахшед! Ягон натиҷа барои “<span data-l10n-name="query"></span>” дар Танзимот вуҷуд надорад.
 search-results-help-link = Ба кумак ниёз доред? Ба сомонаи <a data-l10n-name="url">Дастгирии «{ -brand-short-name }»</a> гузаред
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ҳамеша тафтиш кунед, ки «{ -brand-short-name }» браузери пешфарзи шумо мебошад
@@ -282,7 +282,7 @@ browser-layout-show-sidebar2 =
     .description = Аз саҳифаи асосии худ нарафта, ба хатбаракҳо, варақаҳо дар телефони худ, чат-боти зеҳни сунъӣ «AI» ва имкониятҳои дигар зуд дастрасӣ пайдо намоед.
     .label = Намоиш додани навори ҷонибӣ
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Забон ва намуди зоҳирӣ
 preferences-web-appearance-choice-light2 =
@@ -576,7 +576,7 @@ support-get-help =
 support-share-ideas =
     .label = Паҳн кардани фикру ақидаҳо ва изҳори назар
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Маълумоти бештар
 performance-allow-hw-accel =

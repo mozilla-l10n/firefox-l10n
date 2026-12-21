@@ -15,14 +15,6 @@ layout-image-map-circle-negative-radius = இந்த "coords" <area shape="cir
 layout-image-map-poly-wrong-number-of-coords = இந்த "coords" <area shape="poly"> ஒட்டின் அளவுரு "x1,y1,x2,y2 ..." வடிவில் இருக்காது.
 layout-image-map-poly-odd-number-of-coords = இந்த "coords" <area shape="poly"> ஒட்டு அளவுரு கடைசி "y" புள்ளிகளை கொண்டுள்ளது (சரியான வடிவம் "x1,y1,x2,y2 ...").
 
-##
-
-
-## Reasons why an animation cannot be run on the compositor, displayed in the
-## Animations panel of the Developer Tools.
-## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
-
-
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
 ## “Unknown pseudo-class or pseudo-element ‘::foo’.” followed by “Ruleset ignored due to bad selector.”
@@ -38,10 +30,6 @@ css-unknown-at-rule = அடையாளம் காணப்படாத at-ru
 css-namespace-unexpected-token = @namespace இல் எதிர்பாராத டோக்கன்: '{ $snippet }'.
 css-keyframes-bad-name = @keyframes விதியின் பெயருக்கு அடையாளம் காட்டியை எதிர்பார்த்தது.
 css-unknown-font-face-descriptor = @font-face விதியில் தெரியாத விவரிப்பு '{ $snippet }'.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
@@ -68,9 +56,6 @@ css-pseudo-class-argument-not-identifier = போலி-வகுப்பு �
 css-media-query-expected-feature-name = ஊடக வசதி பெயர் எதிர்பார்க்கப்பட்டது ஆனால் கண்டறிந்தது '{ $snippet }'.
 css-media-query-min-max-without-value = min- அல்லது max- கொண்டுள்ள ஊடக அம்சங்களுக்கு ஒரு மதிப்பு இருக்க வேண்டியது அவசியம்.
 css-media-query-invalid-feature-value = ஊடக அம்சத்திற்கு செல்லுபடியாகாத மதிப்பு கண்டறியப்பட்டது.
-
-## CSS rendering warnings, reported in the web console.
-
 
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.

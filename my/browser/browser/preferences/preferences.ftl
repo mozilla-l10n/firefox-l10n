@@ -44,7 +44,7 @@ extension-controlled-enable = ပေါင်းထည့်ဆော့ဖ်�
 search-results-header = ရှာဖွေမှု ရလဒ်များ
 search-results-help-link = အကူအညီ လိုပါသလား။ <a data-l10n-name="url">{ -brand-short-name } အထောက်အပံ့</a> တွင် ကြည့်ရှုပါ
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = { -brand-short-name } သည် ပုံသေဘရောင်ဇာ ဟုတ်/မဟုတ် အမြဲစစ်ဆေးပါ
@@ -86,7 +86,7 @@ containers-remove-alert-msg = ယခုကွန်တိန်နာကို �
 containers-remove-ok-button = ကွန်တိုင်အား ဖယ်ပါ
 containers-remove-cancel-button = ကွန်တိုင်အား မဖယ်ပါနှင့်
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ဘာသာစကားနှင့် အသွင်အပြင်
 language-header = ဘာသာစကား
@@ -183,7 +183,7 @@ update-history-2 =
     .label = မြှင့်တင်မှုမှတ်တမ်းကို ပြပါ
     .accesskey = p
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ပိုမိုလေ့လာရန်
 performance-allow-hw-accel =

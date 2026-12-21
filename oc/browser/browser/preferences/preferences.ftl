@@ -122,7 +122,7 @@ search-results-header = Resultats de la recèrca
 search-results-empty-message2 = Desolat ! I a pas de resultats dins los Paramètres per « <span data-l10n-name="query"></span> ».
 search-results-help-link = Vos cal d’ajuda ? Consultatz l’<a data-l10n-name="url">Assisténcia de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Totjorn verificar se { -brand-short-name } es vòstre navegador per defaut
@@ -210,7 +210,7 @@ browser-layout-show-sidebar2 =
     .description = Accedissètz rapidament als marcapaginas, als onglets del vòstre telefòn, als chatbots d’IA e a encara mai, sens quitar la vista principala.
     .label = Mostrar la barra laterala
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Lenga e aparéncia
 preferences-web-appearance-choice-light2 =
@@ -386,7 +386,7 @@ update-in-progress-ok-button = &Ignorar
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Contunhar
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ne saber mai
 performance-allow-hw-accel =

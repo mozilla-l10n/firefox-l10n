@@ -44,7 +44,7 @@ extension-controlled-enable = Eklentini qabilleştirmek içün <img data-l10n-na
 search-results-header = Qıdırma Neticeleri
 search-results-help-link = Yardım kerekmi? <a data-l10n-name="url">{ -brand-short-name } Destegi</a>’ni ziyaret etiñiz.
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ögbelgilengen kezicimniñ { -brand-short-name } olıp olmağanını er zaman teşker
@@ -98,7 +98,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Bu Konteynerni Çetleştir
 containers-remove-cancel-button = Bu Konteynerni Çetleştirme
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Til ve Körünim
 language-header = Til
@@ -197,7 +197,7 @@ update-history-2 =
 update-application-warning-cross-user-setting-2 =
     .message = Bu ayar, { -brand-short-name } tatbiqiniñ bu qurulımını qullanğan Windows esaplarınıñ ve { -brand-short-name } profilleriniñ episine uyğulanacaq.
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Daa çoq ögren
 performance-allow-hw-accel =

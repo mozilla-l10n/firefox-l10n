@@ -69,7 +69,7 @@ search-results-header = Sairch Results
 search-results-empty-message2 = Ach! There's nae results in Settins fur “<span data-l10n-name="query"></span>”.
 search-results-help-link = Needin a haun? Veesit <a data-l10n-name="url">{ -brand-short-name } Hauners</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ayeweys check if { -brand-short-name } is yer staunart stravaiger
@@ -126,7 +126,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Remuive this Conteener
 containers-remove-cancel-button = Dinnae remuive this Conteener
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Leid and Kythe
 preferences-default-zoom-label =
@@ -275,7 +275,7 @@ update-in-progress-ok-button = &Discaird
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Haud Forrit
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Lairn mair
 performance-allow-hw-accel =

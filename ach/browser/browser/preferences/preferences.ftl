@@ -42,7 +42,7 @@ extension-controlled-enable = Me cako lamed meno cit i Med-ikome <img data-l10n-
 search-results-header = Adwogi me yeny
 search-results-help-link = Imito kony? Lim <a data-l10n-name="url">Kony pa { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Jwijwi rot kace { -brand-short-name } tye layeny mamegi makwongo
@@ -96,7 +96,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Kwany Lamak jami man
 containers-remove-cancel-button = Pe ikwany Lamak jami man
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Leb ki Neno
 language-header = Leb
@@ -195,7 +195,7 @@ update-in-progress-ok-button = &Juki
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Mede
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Nong ngec mapol
 performance-allow-hw-accel =

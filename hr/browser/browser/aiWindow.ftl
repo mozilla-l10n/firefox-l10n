@@ -5,6 +5,9 @@
 
 ## Chrome
 
+main-context-menu-open-link-new-smart-window =
+    .label = Otvori poveznicu u novom { -smart-window-brand-name }
+    .accesskey = O
 appmenuitem-new-ai-window =
     .label = Novi { -smart-window-brand-name }
     .value = Novi { -smart-window-brand-name }
@@ -214,6 +217,10 @@ aiwindow-fullpage-chat-history =
 aiwindow-fullpage-more =
     .label = Više
     .title = Više
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Sinkronizirani podaci će ostati na tvom računu. Otvaranjem { -smart-window-brand-name(plural-form: "true") } će prebaciti na klasični prozor.
 
 ## Smart Window Toggle Button (in-page)
 

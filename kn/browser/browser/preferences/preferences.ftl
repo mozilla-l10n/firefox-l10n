@@ -36,7 +36,7 @@ restart-later = ಆಮೇಲೆ ಮರು ಆರಂಭಿಸು
 search-results-header = ಹುಡುಕು ಫಲಿತಾಂಶಗಳು
 search-results-help-link = ಸಹಾಯ ಬೇಕೆ? ಭೇಟಿ ಮಾಡಿ <a data-l10n-name="url">{ -brand-short-name } ಬೆಂಬಲ</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ಯಾವಾಗಲೂ { -brand-short-name } ನಿಮ್ಮ ಪೂರ್ವನಿಯೋಜಿತ ವೀಕ್ಷಕವಾಗಿದೆಯೆ ಎಂದು ಪರೀಕ್ಷಿಸಿ
@@ -68,7 +68,7 @@ containers-remove-alert-title = ಈ ಕಂಟೇನರ್ ತೆಗೆದುಹ�
 containers-remove-ok-button = ಈ ಕಂಟೇನರ್ ತೆಗೆದುಹಾಕು
 containers-remove-cancel-button = ಈ ಕಂಟೇನರ್ ತೆಗೆದುಹಾಕಬೇಡ
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ಭಾಷೆ ಮತ್ತು ನೋಟ
 language-header = ಭಾಷೆ
@@ -151,7 +151,7 @@ update-history-2 =
     .label = ಅಪ್ಡೇಟ್ ಇತಿಹಾಸವನ್ನು ತೋರಿಸು
     .accesskey = p
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ
 performance-allow-hw-accel =

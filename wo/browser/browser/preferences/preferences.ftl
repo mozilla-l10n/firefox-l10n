@@ -13,7 +13,7 @@ focus-search =
 close-button =
     .aria-label = Tëj
 
-## General Section
+## Tabs and browsing page
 
 show-tabs-in-taskbar =
     .label = Wone seenub koñ yi ci banqaasu sas bu windows
@@ -21,7 +21,7 @@ show-tabs-in-taskbar =
 startup-group =
     .label = Tàmbali
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = Tànn lammiñ ngir wone xët yi
 choose-button =
@@ -85,7 +85,7 @@ applications-use-app-default-label =
 applications-use-other-label =
     .value = { applications-use-other.label }
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = Jëfandikoo xiiralu masin bi su feexee

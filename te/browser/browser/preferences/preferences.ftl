@@ -62,7 +62,7 @@ restart-later = తరువాత పునఃప్రారంభించు
 search-results-header = వెతుకుడు ఫలితాలు
 search-results-help-link = సహాయం కావాలా? <a data-l10n-name="url">{ -brand-short-name } తోడ్పాటు</a>కి వెళ్ళండి
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = { -brand-short-name } మీ అప్రమేయ విహారిణియేనా అని ఎల్లప్పుడూ పరిశీలించు
@@ -124,7 +124,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = ఈ కంటెయినరును తొలగించండి
 containers-remove-cancel-button = ఈ కంటెయినరును తొలగించ వద్దు
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = భాష, రూపురేఖలు
 # Variables:
@@ -256,7 +256,7 @@ update-in-progress-cancel-button = కొనసాగించు (&C)
 support-get-help =
     .label = సహాయం పొందండి
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ఇంకా తెలుసుకోండి
 performance-allow-hw-accel =

@@ -164,7 +164,7 @@ search-results-header = Αποτελέσματα αναζήτησης
 search-results-empty-message2 = Δυστυχώς, δεν υπάρχουν αποτελέσματα για το «<span data-l10n-name="query"></span>» στις ρυθμίσεις.
 search-results-help-link = Χρειάζεστε βοήθεια; Επισκεφθείτε την <a data-l10n-name="url">Υποστήριξη { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Να ελέγχεται πάντα εάν το { -brand-short-name } είναι το προεπιλεγμένο πρόγραμμα περιήγησης
@@ -320,7 +320,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Πλοήγηση στις σελίδες
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Γλώσσα και εμφάνιση
 appearance-group2 =
@@ -682,7 +682,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Εγγραφή
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Μάθετε περισσότερα
 performance-allow-hw-accel =
@@ -777,7 +777,7 @@ preferences-fonts-advanced-settings =
     .label = Σύνθετες ρυθμίσεις
     .accesskey = Σ
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Ρυθμίστε τον τρόπο σύνδεσης του { -brand-short-name } με το διαδίκτυο.

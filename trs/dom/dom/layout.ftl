@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = Sa atributo “coords” riña etiquet
 layout-image-map-poly-wrong-number-of-coords = Sa atributo “coords” riña etiqueta <area shape="poly"> nitaj si huaj 'ngà formato “x1,y1,x2,y2 …”.
 layout-image-map-poly-odd-number-of-coords = Sa atributo “coords” riña etiqueta <area shape="poly"> gachín a'ngo sa rukù ni'in “y” c (formato hua hu'é “x1,y1,x2,y2 …”).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = Na'ue nani'ì ma regla at, na'e nahia ma regla at '{ $snip
 css-namespace-unexpected-token = 'Ngò token nit si Hua hue'è 'ninj siganinj @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = Sa nani'īn si yugui regla @keyframes.
 css-unknown-font-face-descriptor = Se sa ni'ìn huin deskritor na '{ $snippet }' riña regla @font-face rule.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

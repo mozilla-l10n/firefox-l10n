@@ -44,7 +44,7 @@ extension-controlled-enable = Untôk peu-udép èktènsi, neucok  <img data-l10n
 search-results-header = Hasé Mita
 search-results-help-link = Peureulèë tulông? Saweuë Dukôngan <a data-l10n-name="url">{ -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Parèksa sabé peuë { -brand-short-name } nakeuh browser baku
@@ -95,7 +95,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Bëh kontener nyôe
 containers-remove-cancel-button = Bék neuböh kontener nyôe
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Basa dan hi
 language-header = Basa
@@ -174,7 +174,7 @@ update-history-2 =
     .label = Peuleumah Riwayat Seubarô
     .accesskey = S
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Meurunoë lom
 performance-allow-hw-accel =

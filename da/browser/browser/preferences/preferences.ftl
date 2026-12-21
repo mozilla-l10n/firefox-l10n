@@ -155,7 +155,7 @@ search-results-header = Søgeresultater
 search-results-empty-message2 = Beklager, der er ingen resultater for "<span data-l10n-name="query"></span>" i indstillingerne.
 search-results-help-link = Har du brug for hjælp? Besøg <a data-l10n-name="url">Hjælp til { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Undersøg altid om { -brand-short-name } er min standardbrowser
@@ -299,7 +299,7 @@ browser-layout-show-sidebar2 =
     .description = Få hurtig adgang til bogmærker, faneblade fra din telefon, AI-chatbots og mere uden at forlade din primære visning.
     .label = Vis sidepanel
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Sprog og udseende
 preferences-web-appearance-choice-light2 =
@@ -650,7 +650,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Tilmeld dig
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Læs mere
 performance-allow-hw-accel =
@@ -731,7 +731,7 @@ preferences-fonts-advanced-settings =
     .label = Avancerede indstillinger
     .accesskey = v
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Indstil hvordan { -brand-short-name } skal oprette forbindelse til internettet.

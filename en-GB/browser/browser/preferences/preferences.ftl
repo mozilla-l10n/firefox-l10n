@@ -167,7 +167,7 @@ search-results-header = Search results
 search-results-empty-message2 = Sorry! There are no results in Settings for “<span data-l10n-name="query"></span>”.
 search-results-help-link = Need help? Visit <a data-l10n-name="url">{ -brand-short-name } Support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Always check if { -brand-short-name } is your default browser
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Page navigation
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Language and Appearance
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Sign up
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Learn more
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = Advanced settings
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configure how { -brand-short-name } connects to the internet.

@@ -152,7 +152,7 @@ search-results-header = Resurtados de sa chirca
 search-results-empty-message2 = Nissunu resurtadu in sa Cunfiguratzione pro “<span data-l10n-name="query"></span>”.
 search-results-help-link = Boles agiudu? Bae a s'<a data-l10n-name="url">Assistèntzia de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Controlla semper si { -brand-short-name } est su navigadore predefinidu tuo
@@ -301,7 +301,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigatzione intre is pàginas
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Limbas e aspetu
 preferences-web-appearance-choice-auto3 =
@@ -626,7 +626,7 @@ support-get-help =
 support-share-ideas =
     .label = Cumpartzi ideas e cummentos
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Leghe àteru
 performance-allow-hw-accel =

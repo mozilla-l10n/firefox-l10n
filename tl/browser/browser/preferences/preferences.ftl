@@ -72,7 +72,7 @@ search-results-header = Resulta ng Paghahanap
 search-results-empty-message2 = Pasensya na! Walang resulta para sa Mga Setting ng "<span data-l10n-name ="query"></span>".
 search-results-help-link = Kailangan ng tulong? Bisitahin ang <a data-l10n-name="url">{ -brand-short-name } Support </a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Laging suriin kung { -brand-short-name } ang iyong default na browser
@@ -126,7 +126,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Alisin ang Container na Ito
 containers-remove-cancel-button = Huwag alisin ang Container na ito
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Wika at Hitsura
 preferences-fonts-header2 =
@@ -269,7 +269,7 @@ update-in-progress-ok-button = Isantabi
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Magpatuloy
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Alamin
 performance-allow-hw-accel =

@@ -11,14 +11,14 @@ settings-pane-labs-title2 = { -firefoxlabs-brand-name }
 close-button =
     .aria-label = Mikani
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = Arhukutarakua
 startup-group =
     .label = Uénakua
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = Eraku ma uantakuani nákinkari uekaka parakari xaranharitaka web
 choose-button =

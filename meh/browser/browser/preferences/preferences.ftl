@@ -50,7 +50,7 @@ restart-later = Nakajie'e inka ichi
 search-results-header = Nánuku resultados
 search-results-help-link = ¿Nukunu chineiani noo´o? Kune´ya <a data-l10n-name="url">Nuu chinei{ -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 disable-extension =
     .label = Xita extensión
@@ -78,7 +78,7 @@ containers-remove-alert-title = ¿Xina marcador?
 containers-remove-ok-button = Xina a ta´a ini noo´o ya´a
 containers-remove-cancel-button = Nxina a ta´a ini noo´o ya´a
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Tu´un ji naja kutuvi
 preferences-default-zoom-label =
@@ -207,7 +207,7 @@ update-in-progress-ok-button = &Xita
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kɨ´ɨ
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ka´vi jiee ya´a
 performance-allow-hw-accel =

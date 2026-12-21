@@ -47,7 +47,7 @@ extension-controlled-enable = Pa activar la extensión ves ta <img data-l10n-nam
 search-results-header = Resultaus de buscar
 search-results-help-link = Te cal aduya? Vesita <a data-l10n-name="url">Aduya de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Comprebar siempre si lo { -brand-short-name } ye o suyo navegador por defecto
@@ -101,7 +101,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Borrar iste contenedor
 containers-remove-cancel-button = No borrar iste contenedor
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Idioma y aparición
 preferences-default-zoom-label =
@@ -237,7 +237,7 @@ update-in-progress-ok-button = &Descartar
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Continar
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Saber-ne mas
 performance-allow-hw-accel =

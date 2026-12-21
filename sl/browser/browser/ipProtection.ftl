@@ -43,9 +43,6 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = Odpri VPN
 ipprotection-feature-introduction-button-get-started = Začni
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 # Generic summer promo offramp message
@@ -90,9 +87,6 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Zapri
 ipprotection-holiday-promo-primary-button = Odpri VPN
 ipprotection-holiday-promo-secondary-button = Zapri
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -110,12 +104,6 @@ site-exclusion-toggle-disabled-1 =
 site-exclusion-toggle-description = Stran ne deluje? Poskusite izklopiti VPN.
 ipprotection-settings-link =
     .label = Nastavitve
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -140,9 +128,6 @@ ipprotection-connection-status-excluded-1 = VPN je na tem spletnem mestu izklopl
     .aria-label = VPN je na tem spletnem mestu izklopljen
 ipprotection-connection-status-connecting-1 = VPN se povezuje …
     .aria-label = VPN se povezuje …
-
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
 
 ## Location controls
 
@@ -198,9 +183,6 @@ ipprotection-connection-status-generic-error-title-1 = Povezava z VPN ni bila mo
 ## IP Protection bandwidth callouts
 
 ipprotection-bandwidth-upgrade-title = Vam je vgrajeni VPN všeč? Zagotovite si zaščito tudi zunaj { -brand-product-name(sklon: "rodilnik") } z { -mozilla-vpn-brand-name }.
-
-## IP Protection bandwidth warning infobar
-
 
 ## IP Protection Settings
 
@@ -293,9 +275,6 @@ ip-protection-bandwidth-header-1 = Mesečna omejitev prenosa podatkov
 ## IP Protection bandwidth reset callout
 
 ipprotection-bandwidth-reset-button = Razumem
-
-## IP Protection add-on breakage warnings
-
 
 ## IP Protection alerts
 

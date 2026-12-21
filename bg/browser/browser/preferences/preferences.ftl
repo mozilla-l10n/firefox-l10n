@@ -156,7 +156,7 @@ search-results-header = Резултати
 search-results-empty-message2 = Съжаляваме! В настройките няма резултати за „<span data-l10n-name="query"></span>“.
 search-results-help-link = Имате нужда от помощ? Посетете <a data-l10n-name="url">поддръжката за { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Винаги да се проверява дали { -brand-short-name } е браузър по подразбиране
@@ -308,7 +308,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Навигация в страницата
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Език и изглед
 appearance-group2 =
@@ -662,7 +662,7 @@ support-get-help =
 support-share-ideas =
     .label = Споделяне на идеи и обратна връзка
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Научете повече
 performance-allow-hw-accel =
@@ -757,7 +757,7 @@ preferences-fonts-advanced-settings =
     .label = Разширени настройки
     .accesskey = з
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Настройте как { -brand-short-name } да се свърже с Интернет.

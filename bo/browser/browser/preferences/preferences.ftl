@@ -44,7 +44,7 @@ extension-controlled-enable = To enable the extension go to <img data-l10n-name=
 search-results-header = Search Results
 search-results-help-link = Need help? Visit <a data-l10n-name="url">{ -brand-short-name } Support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = དུས་རྟག་ཏུ་{ -brand-short-name }་ནི་སྔོན་སྒྲིག་གི་ལྟ་བྱེད་ཡིན་མིན་ལྟ་ཞིབ་བྱེད
@@ -98,7 +98,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Remove this Container
 containers-remove-cancel-button = Don’t remove this Container
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = སྐད་ཡིག་དང་འཆར་སྟངས
 language-header = སྐད་ཡིག
@@ -156,7 +156,7 @@ update-history-2 =
     .label = གསར་སྒྱུར་གྱི་ལོ་རྒྱུས་སྟོན་པ
     .accesskey = p
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = དེ་ལས་མང་པ་སྦྱོང་བ
 performance-allow-hw-accel =

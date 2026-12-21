@@ -111,7 +111,7 @@ search-results-header = Որոնման արդիւնքներ
 search-results-empty-message2 = Կարգաւորումներում արդիւնքներ չկան «<span data-l10n-name="query"></span>-ի համար:
 search-results-help-link = Աւգնութիւ՞ն է պէտք: Այցելէք <a data-l10n-name="url">{ -brand-short-name } Աջակցում</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Միշտ ստուգել՝ արդեւք { -brand-short-name }-ը ձեր լռելեայն զննարկիչն է
@@ -168,7 +168,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Հեռացնել այս պարունակը
 containers-remove-cancel-button = Չհեռացնել այս պարունակը
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Լեզուն եւ տեսքը
 preferences-web-appearance-choice-light2 =
@@ -340,7 +340,7 @@ update-in-progress-ok-button = &Հրաժարուել
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Շարունակել
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Իմանալ աւելին
 performance-allow-hw-accel =

@@ -27,7 +27,7 @@ restart-later = Xamtel la xe'tisal
 
 search-results-header = ichukax tok'eb'al
 
-## General Section
+## Tabs and browsing page
 
 browser-containers-learn-more = Ootzi ka'te
 
@@ -35,7 +35,7 @@ browser-containers-learn-more = Ootzi ka'te
 
 containers-disable-alert-cancel-button = JAJELKAN KUXHTU
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Yolb'al tuk' ikaye'
 language-header = Yolb'al
@@ -85,7 +85,7 @@ update-in-progress-ok-button = &Eesa kan
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = %Yakeb'en
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ootzi ka'te
 # Variables:

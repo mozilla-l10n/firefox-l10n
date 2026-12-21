@@ -59,7 +59,7 @@ extension-controlled-enable = এক্সটেনশনটি সক্রি�
 search-results-header = অনুসন্ধানের ফলাফল
 search-results-help-link = সাহায্য প্রয়োজন? <a data-l10n-name="url">{ -brand-short-name } সহায়তা</a> দেখুন
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = সর্বদা যাচাই করবে { -brand-short-name } আপনার ডিফল্ট ব্রাউজার কি না
@@ -116,7 +116,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = এই কন্টেইনার সরান
 containers-remove-cancel-button = এই কন্টেইনার অপসারণ কর না
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ভাষা ও অবয়ব
 preferences-default-zoom-label =
@@ -241,7 +241,7 @@ update-in-progress-ok-button = &বাতিল
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &চালিয়ে যান
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = আরও জানুন
 performance-allow-hw-accel =

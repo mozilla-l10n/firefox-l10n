@@ -111,7 +111,7 @@ search-results-header = Toraidhean luirg
 search-results-empty-message2 = Tha sinn duilich ach chan eil toradh sam bith dhut sna roghainnean airson “<span data-l10n-name="query"></span>”.
 search-results-help-link = A bheil cobhair a dhìth ort. Tadhail air <a data-l10n-name="url">Taic { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Dèan cinnteach an-còmhnaidh an e { -brand-short-name } fhèin do roghainn brabhsair
@@ -177,7 +177,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Thoir an soitheach seo air falbh
 containers-remove-cancel-button = Na thoir an soitheach seo air falbh
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Cànan is coltas
 preferences-web-appearance-choice-light2 =
@@ -349,7 +349,7 @@ update-in-progress-ok-button = &Tilg air falbh
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Lean air adhart
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Barrachd fiosrachaidh
 performance-allow-hw-accel =

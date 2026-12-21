@@ -167,7 +167,7 @@ search-results-header = Rezultati pretraživanja
 search-results-empty-message2 = Oprosti! Među postavkama nema rezultata za “<span data-l10n-name="query"></span>”.
 search-results-help-link = Trebaš pomoć? Posjeti <a data-l10n-name="url">{ -brand-short-name } podršku</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Uvijek provjeri je li { -brand-short-name } standardni preglednik
@@ -330,7 +330,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigacija stranicom
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Jezik i izgled
 appearance-group2 =
@@ -684,7 +684,7 @@ support-get-help =
 support-share-ideas =
     .label = Dijeli ideje i povratne informacije
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Saznaj više
 performance-allow-hw-accel =
@@ -779,7 +779,7 @@ preferences-fonts-advanced-settings =
     .label = Napredne postavke
     .accesskey = a
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Konfiguriraj kako se { -brand-short-name } povezuje s internetom.

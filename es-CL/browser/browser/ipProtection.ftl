@@ -125,9 +125,6 @@ ipprotection-holiday-promo-primary-button = Abrir VPN
 ipprotection-holiday-promo-secondary-button = Ocultar
 ipprotection-holiday-promo-title-1 = Obtén VPN ilimitada hasta el 31 de enero
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -162,12 +159,6 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Ajustes
 
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
-
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN activada
@@ -195,9 +186,6 @@ ipprotection-connection-status-connecting-1 = VPN se está conectando…
     .aria-label = VPN se está conectando…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Desactivar
-
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
 
 ## Location controls
 

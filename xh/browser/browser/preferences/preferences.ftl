@@ -33,7 +33,7 @@ restart-later = Qalisa ngokutsha Kamva
 
 search-results-header = IZiphumo zoKhangelo
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Khangela qho ukuba i-{ -brand-short-name } iyibhrawuza yakho esisiseko
@@ -82,7 +82,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Yisuse le Khonteyina
 containers-remove-cancel-button = Musa ukuyisusa le Khonteyina
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = Khetha ulwimi oluthandayo lokubonisa amaphepha
 choose-button =
@@ -162,7 +162,7 @@ update-history-2 =
     .label = Bonisa iMbali yoHlaziyo
     .accesskey = l
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Funda okungakumbi
 performance-allow-hw-accel =

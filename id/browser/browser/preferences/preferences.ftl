@@ -124,7 +124,7 @@ search-results-header = Hasil Pencarian
 search-results-empty-message2 = Maaf! Tidak ada hasil di Pengaturan untuk “<span data-l10n-name="query"></span>”.
 search-results-help-link = Butuh bantuan? Kunjungi <a data-l10n-name="url">Dukungan { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Selalu periksa apakah { -brand-short-name } adalah peramban baku Anda
@@ -206,7 +206,7 @@ browser-layout-show-sidebar2 =
     .description = Akses markah, tab dari ponsel Anda, chatbot AI, dan lainnya dengan cepat tanpa meninggalkan tampilan utama Anda.
     .label = Tampilkan bilah samping
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Bahasa dan Tampilan
 preferences-web-appearance-choice-light2 =
@@ -391,7 +391,7 @@ update-in-progress-ok-button = &Hapus Perubahan
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Lanjutkan
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Pelajari lebih lanjut
 performance-allow-hw-accel =

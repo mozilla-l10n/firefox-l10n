@@ -19,7 +19,7 @@ feature-enable-requires-restart = { -brand-short-name } lazima ianze upya ili iw
 feature-disable-requires-restart = { -brand-short-name } lazima ianze upya ili ilemaze kipengele hiki.
 should-restart-title = Washa upya { -brand-short-name }
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = Vichupo
@@ -29,7 +29,7 @@ show-tabs-in-taskbar =
 startup-group =
     .label = Uwashaji
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = Chagua lugha unayopendelea ya kuonyesha kurasa
 choose-button =
@@ -93,7 +93,7 @@ applications-use-app-default-label =
 applications-use-other-label =
     .value = { applications-use-other.label }
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = Tumia viharakishi maunzi wakati zinapatikana

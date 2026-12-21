@@ -122,7 +122,7 @@ extension-controlling-feature = <strong>{ $name }</strong> ای سامووݩ ن 
 
 search-results-header = نتیجه یل پیتینیڌن
 
-## General Section
+## Tabs and browsing page
 
 disable-extension =
     .label = قیرفعال کردن وردنی
@@ -186,7 +186,7 @@ containers-disable-alert-cancel-button = فعال بمهنه
 browser-layout-header2 =
     .label = تئر بندی گشت گر
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = زووݩ وو شؽوات
 web-appearance-group =
@@ -420,7 +420,7 @@ support-get-help =
 support-share-ideas =
     .label = یک رسۊوی ایده یل وو منشڌا
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = قلوه دووسته بۊین
 performance-allow-hw-accel =

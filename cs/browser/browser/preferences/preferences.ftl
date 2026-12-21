@@ -204,7 +204,7 @@ search-results-help-link =
        *[no-cases] Potřebujete pomoc? Navštivte <a data-l10n-name="url">Podporu aplikace { -brand-short-name }</a>
     }
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Kontrolovat, jestli je { -brand-short-name } výchozím webovým prohlížečem
@@ -375,7 +375,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigace po stránce
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Zobrazení a jazyk stránek
 appearance-group2 =
@@ -783,7 +783,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Přihlásit se
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Zjistit více
 performance-allow-hw-accel =
@@ -882,7 +882,7 @@ preferences-fonts-advanced-settings =
     .label = Pokročilé nastavení
     .accesskey = P
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Určete, jak se má { -brand-short-name } připojovat k internetu.

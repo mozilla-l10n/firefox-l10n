@@ -50,9 +50,6 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = Åben VPN
 ipprotection-feature-introduction-button-get-started = Kom i gang
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Åben VPN
@@ -88,9 +85,6 @@ ipprotection-holiday-promo-primary-button = Åben VPN
 ipprotection-holiday-promo-secondary-button = Afvis
 ipprotection-holiday-promo-title-1 = Få ubegrænset VPN indtil 31. januar
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -124,12 +118,6 @@ site-rules-inclusion-prompt =
     .message = Opdater dine regler når som helst i indstillingerne.
 ipprotection-settings-link =
     .label = Indstillinger
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

@@ -164,7 +164,7 @@ search-results-header = Përfundime Kërkimi
 search-results-empty-message2 = Na ndjeni! Te Rregullimet s’ka përfundime për “<span data-l10n-name="query"></span>”.
 search-results-help-link = Ju duhet ndihmë? Vizitoni <a data-l10n-name="url">Asistencë { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Kontrollo përherë për të parë nëse { -brand-short-name }-i është shfletuesi parazgjedhje
@@ -324,7 +324,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Lëvizje në faqe
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Gjuhë dhe Dukje
 appearance-group2 =
@@ -686,7 +686,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Regjistrohuni
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Mësoni më tepër
 performance-allow-hw-accel =
@@ -781,7 +781,7 @@ preferences-fonts-advanced-settings =
     .label = Rregullime të mëtejshme
     .accesskey = R
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Formësoni se si lidhet në internet { -brand-short-name }-i.

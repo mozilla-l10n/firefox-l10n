@@ -21,12 +21,12 @@ should-restart-title = Irugi manen ti { -brand-short-name }
 cancel-no-restart-button = Ibabawi
 restart-later = Irugi Manen Intono Madamdama
 
-## General Section
+## Tabs and browsing page
 
 startup-group =
     .label = Pagirugian
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-button =
     .label = Pilien...
@@ -69,7 +69,7 @@ applications-use-app-default-label =
 applications-use-other-label =
     .value = { applications-use-other.label }
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-allow-hw-accel =
     .label = Aramaten ti Pannakapapardas iti hardware no maal-ala

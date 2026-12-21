@@ -156,7 +156,7 @@ search-results-header = Risultâts de ricercje
 search-results-empty-message2 = Nus displâs, nol è stât cjatât nissun risultât par “<span data-l10n-name="query"></span>” tes impostazions.
 search-results-help-link = Convential jutori? Visite il <a data-l10n-name="url">Supuart di { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Controle simpri se { -brand-short-name } al è il tô navigadôr predefinît
@@ -308,7 +308,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigazion tra lis pagjinis
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Lenghe e aspiet
 appearance-group2 =
@@ -660,7 +660,7 @@ support-get-help =
 support-share-ideas =
     .label = Condivît ideis e opinions
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Plui informazions
 performance-allow-hw-accel =
@@ -746,7 +746,7 @@ preferences-fonts-advanced-settings =
     .label = Impostazions avanzadis
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configure cemût che { -brand-short-name } si conet a internet.

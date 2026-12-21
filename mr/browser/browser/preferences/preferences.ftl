@@ -47,7 +47,7 @@ extension-controlled-enable = एक्स्टेंशन कार्या�
 search-results-header = शोध परिणाम
 search-results-help-link = मदत हवी आहे? भेट द्या <a data-l10n-name="url">{ -brand-short-name } मदत</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = नेहमी { -brand-short-name } पूर्वनिर्धारित ब्राउझर आहे याची खात्री करा
@@ -101,7 +101,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = हा कंटेनर काढून टाका
 containers-remove-cancel-button = हा कंटेनर काढू नका
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = भाषा आणि स्वरुप
 language-header = भाषा
@@ -205,7 +205,7 @@ update-in-progress-ok-button = रद्द करा
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = पुढे चला
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = अधिक जाणा
 performance-allow-hw-accel =

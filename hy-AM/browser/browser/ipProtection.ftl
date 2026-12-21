@@ -49,9 +49,6 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = Բացել VPN-ը
 ipprotection-feature-introduction-button-get-started = Սկսել
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 # Generic summer promo offramp message
@@ -117,9 +114,6 @@ ipprotection-holiday-promo-primary-button = Բացել VPN-ը
 ipprotection-holiday-promo-secondary-button = Բաց թողնել
 ipprotection-holiday-promo-title-1 = Ստացեք անսահմանափակ VPN մինչև հունվարի 31-ը
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -159,12 +153,6 @@ site-rules-inclusion-prompt =
     .message = Թարմացրեք ձեր կանոնները ցանկացած պահի կարգավորումներում։
 ipprotection-settings-link =
     .label = Կարգավորումներ
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -453,9 +441,6 @@ ip-protection-bandwidth-header-1 = Ամսական տվյալների սահմա�
 ipprotection-bandwidth-reset-title = { $maxUsage } ԳԲ VPN, թարմացված և պատրաստ օգտագործման համար
 ipprotection-bandwidth-reset-text = Միացրեք VPN-ը՝ գաղտնիության լրացուցիչ բարձրացման համար, ամեն ամիս անվճար։
 ipprotection-bandwidth-reset-button = Հասկացա
-
-## IP Protection add-on breakage warnings
-
 
 ## IP Protection alerts
 

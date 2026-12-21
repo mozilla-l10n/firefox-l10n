@@ -167,7 +167,7 @@ search-results-header = Kết quả tìm kiếm
 search-results-empty-message2 = Xin lỗi! Không có kết quả nào trong Cài đặt cho “<span data-l10n-name="query"></span>”.
 search-results-help-link = Cần trợ giúp? Đi đến <a data-l10n-name="url">Hỗ trợ { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Luôn kiểm tra xem { -brand-short-name } có phải trình duyệt mặc định không
@@ -327,7 +327,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Điều hướng trang
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Ngôn ngữ và chủ đề
 appearance-group2 =
@@ -689,7 +689,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Đăng ký
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Tìm hiểu thêm
 performance-allow-hw-accel =
@@ -784,7 +784,7 @@ preferences-fonts-advanced-settings =
     .label = Cài đặt nâng cao
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Cấu hình cách { -brand-short-name } kết nối với internet.

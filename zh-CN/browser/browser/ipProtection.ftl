@@ -54,9 +54,6 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = 打开 VPN
 ipprotection-feature-introduction-button-get-started = 开始使用
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 # Generic summer promo offramp message
@@ -109,9 +106,6 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = 知道了
 ipprotection-holiday-promo-primary-button = 打开 VPN
 ipprotection-holiday-promo-secondary-button = 知道了
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -130,12 +124,6 @@ site-exclusion-toggle-disabled-1 =
 site-exclusion-toggle-description = 网站无法正常使用？请尝试关闭 VPN。
 ipprotection-settings-link =
     .label = 设置
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -160,9 +148,6 @@ ipprotection-connection-status-excluded-1 = VPN 已为此网站关闭
     .aria-label = VPN 已为此网站关闭
 ipprotection-connection-status-connecting-1 = VPN 正在连接…
     .aria-label = VPN 正在连接…
-
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
 
 ## Location controls
 

@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = Tá ga diúltach ag an aitreabúid “
 layout-image-map-poly-wrong-number-of-coords = Níl an aitreabúid “coords” den chlib <area shape="poly"> san fhormáid “x1,y1,x2,y2 …”.
 layout-image-map-poly-odd-number-of-coords = Tá an “y” deireanach den aitreabúid “coords” den chlib <area shape="poly"> ar iarraidh (“x1,y1,x2,y2 …” an fhormáid cheart).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = @-riail anaithnid, nó earráid pharsála san @-riail ‘{
 css-namespace-unexpected-token = Téacschomhartha nach rabhthas ag súil leis i @namespace: "{ $snippet }".
 css-keyframes-bad-name = Bhíothas ag súil le haitheantóir mar ainm ar riail @keyframes.
 css-unknown-font-face-descriptor = Tuarascálaí anaithnid ‘{ $snippet }’ i riail @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

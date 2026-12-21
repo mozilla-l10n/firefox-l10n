@@ -167,7 +167,7 @@ search-results-header = ڳول تے نتائج
 search-results-empty-message2 = معذرت! "<span data-l10n-name="query"></span>" کیتے ترتیباں وِچ کوئی نتیجہ کائنی۔
 search-results-help-link = مدد چاہیدی اے؟ <a data-l10n-name="url">{ -brand-short-name } سپورٹ ملاحظہ کرو </a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ہمیشاں جانچ پڑتال کرو جو { -brand-short-name } تہاݙا پہلے کنوں طے شدہ براؤزر ہے
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = صفحے دی رہنمائی
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = زبان تے ظاہری شکل
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = سائن اپ
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ٻیا سِکھو
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = ایڈوانس سیٹنگز
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = ایہ طے کرو جے { -brand-short-name } انٹرنیٹ نال کیویں جڑدا ہے۔

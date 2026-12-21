@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = An doareenn "coords" eus ar c'hlav <ar
 layout-image-map-poly-wrong-number-of-coords = An doareenn "coords" eus ar c'hlav <area shape="poly"> n'eo ket er mentrezh "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = Gant an doareenn ”coords” eus ar c'hlav <area shape="poly"> e vank ar ”y” diwezhañ (ar mentrezh reizh zo: ”x1,y1,x2,y2…”).
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -52,10 +49,6 @@ css-namespace-unexpected-token = Jedouer dic’hortoz e-barzh @namespace: ‘{ $
 css-keyframes-bad-name = Gortozet e oa un naoudi evit anv ar reolenn @keyframes.
 css-import-rule-disallowed = Ar reolennoù @import n'int ket talvoudek evit ar poent er follennoù stil savet.
 css-unknown-font-face-descriptor = Taolenner '{ $snippet }' dianav e-barzh ar reolenn @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

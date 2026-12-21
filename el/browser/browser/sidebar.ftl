@@ -359,9 +359,6 @@ sidebar-opentabs-window-header =
     .heading = Παράθυρο { $winID }
 sidebar-bookmarks-title = Σελιδοδείκτες
 
-## Menu in the header of the Custom Widgets sidebar.
-
-
 ## Labels for the synced tabs panel
 
 # Variables:

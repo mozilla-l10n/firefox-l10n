@@ -124,7 +124,7 @@ search-results-header = Resultados da busca
 search-results-empty-message2 = Sentímolo! Non hai resultados na Configuración para «<span data-l10n-name="query"></span>».
 search-results-help-link = Precisa axuda? Visite a <a data-l10n-name="url">Asistencia do { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Comprobar sempre se { -brand-short-name } é o seu navegador predeterminado
@@ -218,7 +218,7 @@ browser-layout-show-sidebar2 =
     .description = Accede rapidamente aos marcadores, pestanas do teu teléfono, chatbots de IA e moito máis sen saír da túa vista principal.
     .label = Amosar barra lateral
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Idioma e aparencia
 preferences-web-appearance-choice-light2 =
@@ -403,7 +403,7 @@ update-in-progress-ok-button = &Descartar
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Continuar
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Máis información
 performance-allow-hw-accel =

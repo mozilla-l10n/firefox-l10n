@@ -36,7 +36,7 @@ restart-later = उनाव फिन जागाय
 search-results-header = नागिरनायनि फिन
 search-results-help-link = हेफाजाब नांगौ ? <a data-l10n-name="url">{ -brand-short-name } हेफाजाब </a> आव थां
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = टेब
@@ -60,7 +60,7 @@ containers-disable-alert-ok-button =
 
 containers-disable-alert-cancel-button = हाहोनाय खालामना दोननाय
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = राव आरो नुजाथिनाय
 language-header = राव
@@ -140,7 +140,7 @@ update-in-progress-ok-button = &नागार
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &सालाय लांबाय था
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = गोबां सोलों
 performance-allow-hw-accel =

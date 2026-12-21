@@ -70,10 +70,6 @@ css-keyframes-bad-name = Aithnichear ris a bha dùil mar ainm na riaghail @keyfr
 css-import-rule-disallowed = @import rules are not yet valid in constructed stylesheets.
 css-unknown-font-face-descriptor = Tuairisgeulaiche neo-aithnichte '{ $snippet }' anns an righailte @font-face.
 
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
-
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 

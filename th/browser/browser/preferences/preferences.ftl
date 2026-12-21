@@ -158,7 +158,7 @@ search-results-header = ผลการค้นหา
 search-results-empty-message2 = ขออภัย! ไม่มีผลลัพธ์สำหรับ “<span data-l10n-name="query"></span>” ในการตั้งค่า
 search-results-help-link = ต้องการความช่วยเหลือ? เยี่ยมชม <a data-l10n-name="url">การสนับสนุนของ { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ตรวจสอบเสมอว่า { -brand-short-name } เป็นเบราว์เซอร์เริ่มต้นของคุณหรือไม่
@@ -298,7 +298,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = ระบบนำทางภายในหน้า
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ภาษาและรูปลักษณ์
 appearance-group2 =
@@ -650,7 +650,7 @@ support-get-help =
 support-share-ideas =
     .label = แบ่งปันแนวคิดและข้อเสนอแนะ
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = เรียนรู้เพิ่มเติม
 performance-allow-hw-accel =
@@ -741,7 +741,7 @@ preferences-fonts-advanced-settings =
     .label = การตั้งค่าขั้นสูง
     .accesskey = ส
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = กำหนดค่าว่า { -brand-short-name } จะเชื่อมต่อกับอินเทอร์เน็ตอย่างไร

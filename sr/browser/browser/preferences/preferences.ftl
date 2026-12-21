@@ -182,7 +182,7 @@ search-results-header = Резултати претраге
 search-results-empty-message2 = У подешавањима нема резултата за „<span data-l10n-name="query"></span>”.
 search-results-help-link = Треба вам помоћ? Посетите <a data-l10n-name="url">{ -brand-short-name } подршку</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Проверавај да ли је { -brand-short-name } подразумевани прегледач
@@ -337,7 +337,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Навигирање страницом
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Језик и изглед
 appearance-group2 =
@@ -696,7 +696,7 @@ support-get-help =
 support-share-ideas =
     .label = Поделите идеје и повратне информације
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Сазнајте више
 performance-allow-hw-accel =
@@ -787,7 +787,7 @@ preferences-fonts-advanced-settings =
     .label = Напредна подешавања
     .accesskey = А
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Подесите како се { -brand-short-name } повезује на интернет.

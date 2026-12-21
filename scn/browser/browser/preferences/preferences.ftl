@@ -63,7 +63,7 @@ extension-controlled-enable = P’abbilitari u stinneriu vai nnî <img data-l10n
 search-results-header = Risurtati dâ risciduta
 search-results-help-link = Ti serbi ajutu? Vìsita u situ pû <a data-l10n-name="url">supportu di { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Cuntrolla sempri si { -brand-short-name } è u to navicaturi pridifinutu
@@ -117,7 +117,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Leva stu cuntinituri
 containers-remove-cancel-button = Nun livari stu cuntinituri
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Lingua e aspettu
 preferences-default-zoom-label =
@@ -236,7 +236,7 @@ update-in-progress-ok-button = &Stagghia
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Cuntinua
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Cchiù nfurmazzioni
 performance-allow-hw-accel =

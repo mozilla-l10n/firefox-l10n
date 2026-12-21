@@ -35,7 +35,7 @@ restart-later = Herbegin later
 
 search-results-header = Soekresultate
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Kontroleer altyd of { -brand-short-name } die verstekblaaier is
@@ -87,7 +87,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Verwyder dié konteks
 containers-remove-cancel-button = Moenie dié konteks verwyder nie
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Taal en Voorkoms
 preferences-default-zoom-label =
@@ -177,7 +177,7 @@ play-drm-content-learn-more = Meer inligting
 # $version (string) - Firefox version
 update-application-version = Weergawe { $version } <a data-l10n-name="learn-more">Wat’s nuut?</a>
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Meer inligting
 performance-allow-hw-accel =

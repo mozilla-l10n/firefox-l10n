@@ -111,7 +111,7 @@ search-results-header = Paieškos rezultatai
 search-results-empty-message2 = Deja! Nuostatose nėra rezultatų, atitinkančių „<span data-l10n-name="query"></span>“.
 search-results-help-link = Reikia pagalbos? Aplankykite <a data-l10n-name="url">„{ -brand-short-name }“ pagalbą</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Visada tikrinti, ar „{ -brand-short-name }“ yra jūsų numatytoji naršyklė
@@ -171,7 +171,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Pašalinti šį sudėtinį rodinį
 containers-remove-cancel-button = Palikti šį sudėtinį rodinį
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Kalba ir išvaizda
 preferences-web-appearance-choice-light2 =
@@ -343,7 +343,7 @@ update-in-progress-ok-button = &Atmesti
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Tęsti
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Sužinoti daugiau
 performance-allow-hw-accel =

@@ -42,7 +42,7 @@ restart-later = Keyinroq qayta ishga tushirish
 search-results-header = Qidiruv natijalari
 search-results-help-link = Yordam kerakmi? <a data-l10n-name="url">{ -brand-short-name }Yordam</a> sahifasiga kiring
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Agar { -brand-short-name } standart brauzeringiz bo‘lsa, doimo tekshirilsin
@@ -99,7 +99,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Bu konteynerni olib tashlash
 containers-remove-cancel-button = Bu konteyner olib tahlanmasin
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Til va interfeys
 preferences-default-zoom-label =
@@ -212,7 +212,7 @@ update-in-progress-ok-button = &Rad etish
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Davom etish
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Batafsil ma’lumot
 performance-allow-hw-accel =

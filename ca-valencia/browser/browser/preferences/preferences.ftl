@@ -69,7 +69,7 @@ search-results-header = Resultats de la cerca
 search-results-empty-message2 = No s'ha trobat «<span data-l10n-name="query"></span>» als paràmetres.
 search-results-help-link = Necessiteu ajuda? Visiteu l'<a data-l10n-name="url">assistència del { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Comprova sempre si el { -brand-short-name } és el navegador per defecte
@@ -126,7 +126,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Elimina este contenidor
 containers-remove-cancel-button = No eliminis este contenidor
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Llengua i aparença
 preferences-default-zoom-label =
@@ -275,7 +275,7 @@ update-in-progress-ok-button = &Descarta
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Continua
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Més informació
 performance-allow-hw-accel =

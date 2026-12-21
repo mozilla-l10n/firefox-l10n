@@ -167,7 +167,7 @@ search-results-header = نتایج جست‌وجو
 search-results-empty-message2 = متأسفیم! هیچ نتیجه‌ای در تنظیمات برای «<span data-l10n-name="query"></span>» پیدا نشد.
 search-results-help-link = به راهنمایی نیاز دارید؟ به <a data-l10n-name="url">پشتیبانی { -brand-short-name }</a> سر بزنید
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = همیشه بررسی شود که آیا { -brand-short-name } مرورگر پیش‌فرض است یا خیر
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = پیمایش صفحه
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = زبان و ظاهر
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = نام‌نویسی
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = بیشتر بدانید
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = تنظیمات پیشرفته
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = نحوهٔ اتصال { -brand-short-name } به اینترنت را پیکربندی کنید.

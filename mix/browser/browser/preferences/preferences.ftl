@@ -35,7 +35,7 @@ restart-later = Ndakitsa nunu ka
 
 search-results-header = Nduku resultados
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = Xikua
@@ -44,7 +44,7 @@ containers-disable-alert-title = ¿A kunu kasu ntii xikua?
 startup-group =
     .label = Xina
 
-## General Section - Language & Appearance
+## Languages page
 
 language-header = Tu'un
 choose-button =
@@ -66,7 +66,7 @@ play-drm-content-learn-more = Skua'a kuakaa
 # $version (string) - Firefox version
 update-application-version = Versión { $version } <a data-l10n-name="learn-more">Nchi yee</a>
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Kavi
 

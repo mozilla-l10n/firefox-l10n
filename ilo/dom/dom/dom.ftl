@@ -16,7 +16,3 @@ dom-svg-attribute-parse-warning = Napettat ti pateg a { $value } bayat ti panagu
 
 dom-connection-failure = Napaidam ti panilpo idi pinadas a kontaktaran ti { $url }.
 dom-connection-interrupted = The connection to { $url } has terminated unexpectedly. Some data may have been transferred.
-
-## Messages reported when a request for fullscreen is denied, or when
-## fullscreen is exited.
-

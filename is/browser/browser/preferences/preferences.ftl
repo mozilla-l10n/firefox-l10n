@@ -150,7 +150,7 @@ search-results-header = Leitarniðurstöður
 search-results-empty-message2 = Því miður! Engar niðurstöður eru til í stillingum fyrir “<span data-l10n-name="query"></span>”.
 search-results-help-link = Þarftu aðstoð? Skoðaðu <a data-l10n-name="url">{ -brand-short-name } hjálparsvæðið</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Alltaf athuga hvort { -brand-short-name } sé sjálfgefinn vafri
@@ -299,7 +299,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Síðuflakk
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Tungumál og útlit
 appearance-group2 =
@@ -649,7 +649,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Skráðu þig
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Kanna nánar
 performance-allow-hw-accel =

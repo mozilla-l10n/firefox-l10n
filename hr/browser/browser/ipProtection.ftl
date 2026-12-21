@@ -106,9 +106,6 @@ ipprotection-holiday-promo-description = Učini svoje pregledavanje privatnim i 
 ipprotection-holiday-promo-primary-button = Otvori VPN
 ipprotection-holiday-promo-secondary-button = Odbaci
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -147,12 +144,6 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Postavke
 
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
-
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN je uključen
@@ -180,9 +171,6 @@ ipprotection-connection-status-connecting-1 = VPN se spaja …
     .aria-label = VPN se spaja …
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Isključi
-
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
 
 ## Location controls
 
@@ -247,9 +235,6 @@ ipprotection-connection-status-try-again-button = Pokušaj ponovo
 ## IP Protection bandwidth callouts
 
 ipprotection-bandwidth-upgrade-title = Sviđa ti se ugrađeni VPN. Dobij još veću zaštitu izvan { -brand-product-name(case: "gen") } pomoću { -mozilla-vpn-brand-name }.
-
-## IP Protection bandwidth warning infobar
-
 
 ## IP Protection Settings
 
@@ -406,9 +391,6 @@ ip-protection-bandwidth-header-1 = Mjesečno ograničenje podataka
 ipprotection-bandwidth-reset-title = { $maxUsage } GB VPN-a, osvježeno i spremno za korištenje
 ipprotection-bandwidth-reset-text = Uključi VPN za dodatno poboljšanje privatnosti, besplatno svaki mjesec.
 ipprotection-bandwidth-reset-button = Razumijem
-
-## IP Protection add-on breakage warnings
-
 
 ## IP Protection alerts
 

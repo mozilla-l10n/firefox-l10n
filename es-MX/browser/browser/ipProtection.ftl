@@ -125,9 +125,6 @@ ipprotection-holiday-promo-primary-button = Abrir VPN
 ipprotection-holiday-promo-secondary-button = No ahora
 ipprotection-holiday-promo-title-1 = Disfruta de VPN ilimitada hasta el 31 de enero
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -161,12 +158,6 @@ site-rules-inclusion-prompt =
     .message = Puedes ajustar tus reglas de VPN en cualquier momento en la sección ajustes.
 ipprotection-settings-link =
     .label = Ajustes
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

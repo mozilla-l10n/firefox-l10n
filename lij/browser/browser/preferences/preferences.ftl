@@ -44,7 +44,7 @@ extension-controlled-enable = Pe abilitâ l'estenscion vanni into conponente azo
 search-results-header = Exiti da riçerca
 search-results-help-link = Serve agiutto? Vixita <a data-l10n-name="url">Sopòrto de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Contròlla de longo se { -brand-short-name } o l'é o navegatô predefinio
@@ -98,7 +98,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Scancella sto Contegnitô
 containers-remove-cancel-button = No scancelâ sto Contegnitô
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Lengoa e Aparensa
 language-header = Lengoa
@@ -195,7 +195,7 @@ update-history-2 =
     .label = Fanni vedde a stöia di agiornamenti
     .accesskey = g
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Saccine de ciù
 performance-allow-hw-accel =

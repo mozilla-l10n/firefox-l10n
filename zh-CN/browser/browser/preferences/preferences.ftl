@@ -167,7 +167,7 @@ search-results-header = 搜索结果
 search-results-empty-message2 = 很抱歉，没有找到有关“<span data-l10n-name="query"></span>”的设置。
 search-results-help-link = 需要帮助？访问 <a data-l10n-name="url">{ -brand-short-name } 技术支持</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = 总是检查 { -brand-short-name } 是否是您的默认浏览器
@@ -335,7 +335,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = 页面导航
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = 语言与外观
 appearance-group2 =
@@ -697,7 +697,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = 订阅
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = 详细了解
 performance-allow-hw-accel =
@@ -792,7 +792,7 @@ preferences-fonts-advanced-settings =
     .label = 高级设置
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = 配置 { -brand-short-name } 连接互联网的方式。

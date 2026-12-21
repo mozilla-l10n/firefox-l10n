@@ -125,9 +125,6 @@ ipprotection-holiday-promo-primary-button = Opne VPN
 ipprotection-holiday-promo-secondary-button = Ignorer
 ipprotection-holiday-promo-title-1 = Få uavgrensa VPN fram til 31. januar
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -164,12 +161,6 @@ site-rules-inclusion-prompt =
     .message = Du kan når som helst endre reglane dine i innstillingane.
 ipprotection-settings-link =
     .label = Innstillingar
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

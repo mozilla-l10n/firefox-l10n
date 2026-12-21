@@ -44,7 +44,7 @@ extension-controlled-enable = Ngam hurminde timmitere ndee yah to <img data-l10n
 search-results-header = Njaltudi Njiilawu
 search-results-help-link = Aɗa sokli ballal? Yillo <a data-l10n-name="url">{ -brand-short-name } Wallitorde</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ƴeewto sahaa kala so { -brand-short-name } ko wanngorde maa woowaande
@@ -98,7 +98,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Momtu ngal baɗirgal
 containers-remove-cancel-button = Hoto momtu ngal Baɗirgal
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Ɗemngal e Mbaydi
 # Variables:
@@ -216,7 +216,7 @@ update-in-progress-ok-button = &Woppu
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Jokku
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Jokku taro
 performance-allow-hw-accel =

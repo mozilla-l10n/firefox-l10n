@@ -174,12 +174,6 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Налаштування
 
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
-
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN увімкнено
@@ -346,6 +340,11 @@ ip-protection-learn-more = Докладніше
 ip-protection-not-opted-in-4 =
     .heading = Спробуйте вбудовану VPN від { -brand-short-name }
     .message = Вебперегляд з додатковим захистом завдяки приховуванню вашого розташування.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ip-protection-not-opted-in-inclusions-enabled =
+    .heading = Готові спробувати?
+    .message = Щомісяця безплатно отримуйте { $maxUsage } ГБ і вибирайте сайти, які використовуватимуть VPN.
 ip-protection-not-opted-in-button = Розпочати
 # Variables:
 #   $count (number) - The number of sites saved as VPN exclusions.
@@ -357,6 +356,33 @@ ip-protection-site-exceptions-all-sites-button =
            *[many] { $count } вебсайтів
         }
     .label = Керування налаштуваннями вебсайтів
+ip-protection-site-rules-header-1 =
+    .heading = Керування правилами VPN
+ip-protection-site-rules-button-1 =
+    .description = Налаштування правил додаткової приватності або вимкнення VPN для окремих сайтів.
+    .label = Керувати правилами VPN
+ip-protection-site-rules-list-section-1 =
+    .description = Налаштування правил для автоматичного ввімкнення або вимкнення VPN.
+    .label = Правила вебсайтів
+ip-protection-site-rules-add-button =
+    .label = Налаштувати правило
+ip-protection-site-rules-delete-all-button =
+    .label = Видалити всі правила
+ip-protection-site-rules-empty = Тут з'являться налаштовані вами правила.
+# Shown on a website whose rule turns the VPN on for it
+ip-protection-site-rules-rule-included = VPN завжди ввімкнено
+# Shown on a website whose rule turns the VPN off for it
+ip-protection-site-rules-rule-excluded = VPN завжди вимкнено
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-site-rules-edit-button =
+    .aria-label = Редагувати правило для { $website }
+    .title = Редагувати
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-site-rules-delete-button =
+    .aria-label = Видалити правило для { $website }
+    .title = Видалити
 ip-protection-autostart =
     .label = Автоматичне ввімкнення VPN
 ip-protection-autostart-checkbox =
@@ -375,6 +401,52 @@ ip-protection-vpn-upgrade-link-1 =
 ip-protection-exceptions-dialog-window =
     .title = Керування налаштуваннями вебсайтів
 ip-protection-exclusions-desc = Використовуйте VPN для всіх вебсайтів, окрім зазначених у цьому списку. Додайте вебсайт тут або відкривши VPN.
+ip-protection-site-rule-window =
+    .title = Налаштування правила
+ip-protection-edit-site-rule-window =
+    .title = Редагування правила
+ip-protection-site-rule-dialog =
+    .buttonlabelaccept = Налаштувати
+    .buttonaccesskeyaccept = в
+ip-protection-edit-site-rule-dialog =
+    .buttonlabelaccept = Зберегти
+    .buttonaccesskeyaccept = З
+# VPN status refers to a state of 'always on' or 'always off' applied to a site
+ip-protection-site-rule-intro = Введіть адресу сайту, а потім виберіть для нього стан VPN.
+# "ex:" is short for "example".
+ip-protection-site-rule-website-field =
+    .label = Вебсайт
+    .placeholder = Приклад: mozilla.org
+# VPN status refers to a state of 'always on' or 'always off' applied to a site
+ip-protection-site-rule-status-field =
+    .label = Стан VPN
+ip-protection-site-rule-status-on =
+    .label = Завжди ввімкнено
+ip-protection-site-rule-status-off =
+    .label = Завжди вимкнено
+# Shown below the website field when what was typed is not a website address.
+ip-protection-site-rule-invalid-error = Введіть дійсну адресу вебсайту.
+# Shown below the website field when the typed website already has a rule.
+ip-protection-site-rule-duplicate-error = Для цього сайту вже є правило.
+# Shown at the top of the dialog when the rule could not be saved.
+ip-protection-site-rule-save-error =
+    .message = Помилка створення правила. Повторіть спробу.
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-delete-site-rule-message = Видалити правило для { $website }?
+ip-protection-delete-site-rule-cancel =
+    .label = Скасувати
+ip-protection-delete-site-rule-confirm =
+    .label = Видалити
+ip-protection-delete-all-site-rules-message = Видалити всі правила для вебсайтів?
+ip-protection-delete-all-site-rules-confirm =
+    .label = Видалити всі правила
+# Shown in place of the delete confirmation when deleting a rule fails.
+ip-protection-delete-site-rule-error = Не вдалося видалити правило
+# Shown in place of the delete confirmation when deleting all rules fails.
+ip-protection-delete-all-site-rules-error = Не вдалося видалити правила
+ip-protection-delete-site-rule-retry =
+    .label = Повторити спробу
 
 ## IP Protection Bandwidth
 
@@ -439,5 +511,7 @@ vpn-error-page-keep-browsing = Продовжити перегляд у цьом
 vpn-error-page-new-session = Розпочати новий сеанс
 vpn-paused-alert-close-tabs-button = Закрити всі вкладки
 vpn-paused-alert-continue-wo-vpn-button = Продовжити без VPN
+vpn-error-alert-title-1 = VPN і правила зараз не працюють.
+vpn-error-alert-body-1 = Увімкнення та вимкнення VPN може виправити проблему.
 vpn-error-alert-title = VPN зараз не працює.
 vpn-error-alert-body = Повторіть спробу згодом.

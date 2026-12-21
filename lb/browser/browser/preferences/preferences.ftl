@@ -42,7 +42,7 @@ extension-controlled-enable = Fir d'Erweiderung z'aktivéieren géi op <img data
 search-results-header = Sichresultater
 search-results-help-link = Brauchs Du Hëllef? Besich de <a data-l10n-name="url">{ -brand-short-name } Support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Ëmmer nokucken ob { -brand-short-name } de Standard-Browser ass
@@ -68,7 +68,7 @@ startup-group =
 
 containers-disable-alert-cancel-button = Aktivéiert loossen
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Sprooch an Ausgesinn
 language-header = Sprooch
@@ -126,7 +126,7 @@ applications-use-other-label =
 
 play-drm-content-learn-more = Fir méi ze wëssen
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Fir méi ze wëssen
 performance-group =

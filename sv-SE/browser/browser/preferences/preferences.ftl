@@ -167,7 +167,7 @@ search-results-header = Sökresultat
 search-results-empty-message2 = Förlåt! Det finns inga resultat i Inställningar för "<span data-l10n-name="query"></span>"
 search-results-help-link = Behöver du hjälp? Besök <a data-l10n-name="url">{ -brand-short-name } support</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Kontrollera alltid om { -brand-short-name } är din standardwebbläsare
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Sidnavigering
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Språk och utseende
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Registrera dig
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Läs mer
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = Avancerade inställningar
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Konfigurera hur { -brand-short-name } ansluter till internet.

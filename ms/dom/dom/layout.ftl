@@ -15,9 +15,6 @@ layout-image-map-circle-negative-radius = atribut "coords" tag <area shape="circ
 layout-image-map-poly-wrong-number-of-coords = atribut "coords" tag <area shape="poly"> tidak dalam format "x1,y1,x2,y2 ...".
 layout-image-map-poly-odd-number-of-coords = atribut "coords" tag <area shape="poly"> telah kehilangan kordinat "y" terakhir (ormat yang betul adalah "x1,y1,x2,y2   ...").
 
-##
-
-
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -51,10 +48,6 @@ css-unknown-at-rule = at-ruletidak dikenali atau ralat menghurai at-rule '{ $sni
 css-namespace-unexpected-token = Token tidak dijangka di antara @namespace: '{ $snippet }' .
 css-keyframes-bad-name = Menjangka pengenal untuk nama daripada peraturan @keyframes.
 css-unknown-font-face-descriptor = Pemerihal ‘{ $snippet }’ tidak diketahui dalam peraturan @font-face.
-
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

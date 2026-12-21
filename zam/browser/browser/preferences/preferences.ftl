@@ -19,14 +19,14 @@ should-restart-title = Bí~&rè là kíy { -brand-short-name }
 should-restart-ok = Bí~rè là kíy { -brand-short-name } nál
 restart-later = Bí~rè là kíy sé rá
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = Loo yib
 startup-group =
     .label = Tòlô
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = Toob dizh koo lash lu lab luu lo Firefox
 choose-button =

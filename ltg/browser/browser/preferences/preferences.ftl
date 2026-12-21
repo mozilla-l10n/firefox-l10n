@@ -42,7 +42,7 @@ extension-controlled-enable = Kab aktivātu paplašinojumu, vaicoj <img data-l10
 search-results-header = Mekliešonys rezultati
 search-results-help-link = Vajadzeiga paleidzeiba? Ej uz <a data-l10n-name="url">{ -brand-short-name } Tehniskais atbolsts</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Vīnmār puorbaudeit voi { -brand-short-name } ir nūkluseitais puorlūks
@@ -99,7 +99,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Nūjimt itū skreini
 containers-remove-cancel-button = Najimt nūst itū skreini
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Volūda un izskots
 language-header = Volūda
@@ -191,7 +191,7 @@ update-history-2 =
     .label = Paruodeit atjaunynuojumu viesturi
     .accesskey = v
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Uzzynojit vairuok
 performance-allow-hw-accel =

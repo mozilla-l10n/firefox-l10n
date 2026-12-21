@@ -27,7 +27,7 @@ feature-disable-requires-restart = ଏହି ବିଶେଷତାକୁ ନି�
 should-restart-title = { -brand-short-name } କୁ ପୁନଃଚାଳନ କରନ୍ତୁ
 cancel-no-restart-button = ବାତିଲ କରନ୍ତୁ
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = ଟ୍ଯାବଗୁଡ଼ିକ
@@ -38,7 +38,7 @@ browser-containers-learn-more = ଅଧିକ ଜାଣନ୍ତୁ
 startup-group =
     .label = ଆରମ୍ଭ
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = ପୃଷ୍ଠାଗୁଡ଼ିକୁ ଦର୍ଶାଇବା ପାଇଁ ଆପଣଙ୍କର ପସନ୍ଦଯୋଗ୍ୟ ଭାଷା ବାଛନ୍ତୁ
 choose-button =
@@ -106,7 +106,7 @@ applications-use-other-label =
 
 play-drm-content-learn-more = ଅଧିକ ଜାଣନ୍ତୁ
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ଅଧିକ ଜାଣନ୍ତୁ
 performance-allow-hw-accel =

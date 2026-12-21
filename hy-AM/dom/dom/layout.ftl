@@ -67,10 +67,6 @@ css-keyframes-bad-name = @keyframes կանոնի անվանման համար ս�
 css-import-rule-disallowed = @import-ի կանոնները դեռևս վավեր չեն կառուցված ոճերի թերթերում:
 css-unknown-font-face-descriptor = Անհայտ բնութագրիչ` '{ $snippet }' @font-face կանոնում:
 
-## CSS parser errors in the descriptors of @property rules.
-## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
-
-
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 

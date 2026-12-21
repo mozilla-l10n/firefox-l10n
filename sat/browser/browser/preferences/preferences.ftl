@@ -111,7 +111,7 @@ search-results-header = ᱥᱮᱸᱫᱽᱨᱟ ᱛᱮᱞᱟ ᱠᱚ
 search-results-empty-message2 = ᱤᱠᱟᱹ! ᱥᱟᱡᱟᱣ ᱨᱮ ᱫᱚ “<span data-l10n-name="query"></span>” ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱛᱟᱞᱟ ᱜᱮ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾
 search-results-help-link = ᱜᱚᱲᱚ ᱞᱟᱹᱠᱛᱤᱭᱟ? <a data-l10n-name="url">{ -brand-short-name } ᱜᱚᱲᱚ</a> ᱧᱮᱞ ᱢᱮ
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = ᱫᱤᱱ ᱜᱮ ᱧᱮᱞ ᱢᱮ ᱡᱩᱫᱤ { -brand-short-name } ᱫᱚ ᱟᱢᱟᱜ ᱢᱩᱞ ᱵᱽᱨᱟᱣᱡᱚᱨ ᱠᱟᱱᱟ ᱥᱮ ᱵᱟᱝᱟ
@@ -174,7 +174,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = ᱱᱚᱶᱟ ᱠᱚᱱᱴᱮᱱᱚᱨ ᱚᱪᱚᱜᱽ ᱢᱮ
 containers-remove-cancel-button = ᱱᱚᱶᱟ ᱠᱚᱱᱴᱮᱱᱚᱨ ᱟᱞᱚᱢ ᱚᱪᱚᱜᱽ ᱟ
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = ᱯᱟᱹᱨᱥᱤ ᱟᱨ ᱧᱮᱞᱚᱜ
 preferences-web-appearance-choice-light2 =
@@ -346,7 +346,7 @@ update-in-progress-ok-button = ᱵᱟᱹᱨᱜᱤᱞ
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &ᱞᱟᱦᱟᱜ ᱢᱮ
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = ᱰᱷᱮᱨ ᱥᱮᱬᱟᱭ ᱢᱮ
 performance-allow-hw-accel =

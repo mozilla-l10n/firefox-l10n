@@ -167,7 +167,7 @@ search-results-header = Výsledky vyhľadávania
 search-results-empty-message2 = Mrzí nás to, ale pre hľadaný výraz “<span data-l10n-name="query"></span>” sme v možnostiach nič nenašli.
 search-results-help-link = Potrebujete pomoc? Navštívte <a data-l10n-name="url">stránku podpory pre prehliadač { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Vždy kontrolovať, či je { -brand-short-name } predvoleným prehliadačom
@@ -352,7 +352,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigácia na stránke
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Jazyk a vzhľad stránok
 appearance-group2 =
@@ -714,7 +714,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Prihlásiť sa
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Ďalšie informácie
 performance-allow-hw-accel =
@@ -809,7 +809,7 @@ preferences-fonts-advanced-settings =
     .label = Rozšírené nastavenia
     .accesskey = R
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Nakonfigurujte, ako sa { -brand-short-name } pripája k internetu.

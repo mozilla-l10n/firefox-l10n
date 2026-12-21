@@ -51,9 +51,6 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = Vierç VPN
 ipprotection-feature-introduction-button-get-started = Scomence
 
-## Callout shown when the user opens a private browsing window
-
-
 ## Summer promo offramp callout buttons
 
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Vierç VPN
@@ -87,9 +84,6 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Ignore
 ipprotection-holiday-promo-primary-button = Vierç VPN
 ipprotection-holiday-promo-secondary-button = Ignore
 
-## Holiday Promotion Offramp Callout
-
-
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -108,12 +102,6 @@ site-exclusion-toggle-disabled-1 =
 site-exclusion-toggle-description = Il sît nol funzione? Prove a disativâ la VPN.
 ipprotection-settings-link =
     .label = Impostazions
-
-## Auto-on at browser launch in-panel promo
-
-
-## Auto-on at browser launch in about:settings
-
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -138,9 +126,6 @@ ipprotection-connection-status-excluded-1 = La VPN e je disativade par chest sî
     .aria-label = La VPN e je disativade par chest sît
 ipprotection-connection-status-connecting-1 = La VPN e je daûr a conetisi…
     .aria-label = La VPN e je daûr a conetisi…
-
-## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
-
 
 ## Location controls
 

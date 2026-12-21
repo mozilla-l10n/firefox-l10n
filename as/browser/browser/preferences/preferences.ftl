@@ -21,7 +21,7 @@ feature-enable-requires-restart = এই বৈশিষ্ট্য সাম�
 feature-disable-requires-restart = এই বৈশিষ্ট্য অসামৰ্থবান কৰিবলে { -brand-short-name } পুনাৰম্ভ কৰিব লাগিব।
 should-restart-title = { -brand-short-name } পুনাৰম্ভ কৰক
 
-## General Section
+## Tabs and browsing page
 
 tabs-group-header2 =
     .label = টেবসমূহ
@@ -32,7 +32,7 @@ browser-containers-learn-more = অধিক জানক
 startup-group =
     .label = আৰম্ভণি
 
-## General Section - Language & Appearance
+## Languages page
 
 choose-language-description = পৃষ্ঠা প্ৰদৰ্শনৰ বাবে আপোনাৰ পছন্দৰ ভাষা নিৰ্ব্বাচন কৰক
 choose-button =
@@ -102,7 +102,7 @@ applications-use-other-label =
 
 play-drm-content-learn-more = অধিক জানক
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = অধিক জানক
 performance-allow-hw-accel =

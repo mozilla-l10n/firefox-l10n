@@ -167,7 +167,7 @@ search-results-header = Resultados de búsqueda
 search-results-empty-message2 = ¡Disculpe! No hay resultados en Preferencias para “<span data-l10n-name="query"></span>”.
 search-results-help-link = ¿Necesita ayuda? Visite <a data-l10n-name="url">Ayuda de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Siempre verificar si { -brand-short-name } es el navegador predeterminado
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navegación por la página
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Idioma y apariencia
 appearance-group2 =
@@ -706,7 +706,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Registrarse
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Conocer más
 performance-allow-hw-accel =
@@ -801,7 +801,7 @@ preferences-fonts-advanced-settings =
     .label = Opciones avanzadas
     .accesskey = a
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configurar como { -brand-short-name } se conecta a internet.

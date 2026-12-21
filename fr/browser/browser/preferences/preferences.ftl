@@ -167,7 +167,7 @@ search-results-header = Résultats de la recherche
 search-results-empty-message2 = Désolé, il n’y a aucun résultat dans les paramètres pour « <span data-l10n-name="query"></span> ».
 search-results-help-link = Besoin d’aide ? Consultez <a data-l10n-name="url">l’assistance de { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Toujours vérifier que { -brand-short-name } est votre navigateur par défaut
@@ -347,7 +347,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Navigation dans les pages
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Langue et apparence
 appearance-group2 =
@@ -709,7 +709,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = S’inscrire
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = En savoir plus
 performance-allow-hw-accel =
@@ -804,7 +804,7 @@ preferences-fonts-advanced-settings =
     .label = Paramètres avancés
     .accesskey = P
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Configurer la façon dont { -brand-short-name } se connecte à Internet.

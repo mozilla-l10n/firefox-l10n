@@ -18,7 +18,3 @@ dom-svg-attribute-parse-warning = { $attribute } ਗੁਣ (ਐਟਰੀਬਿ�
 
 dom-connection-failure = { $url } ਨਾਲ ਕੁਨੈਕਸ਼ਨ ਬਣਾਉਣ ਦੌਰਾਨ ਇਸ ਲਈ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।
 dom-connection-interrupted = ਕੁਨੈਕਸ਼ਨ { $url } ਨਾਲ ਅਸਧਾਰਨ ਢੰਗ ਨਾਲ ਸਮਾਪਤ ਹੋ ਗਿਆ ਹੈ। ਕੁਝ ਡਾਟਾ ਤਬਦੀਲ ਹੋ ਚੁੱਕਿਆ ਹੋ ਸਕਦਾ ਹੈ।
-
-## Messages reported when a request for fullscreen is denied, or when
-## fullscreen is exited.
-

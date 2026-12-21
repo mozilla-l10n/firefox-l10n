@@ -167,7 +167,7 @@ search-results-header = Canlyniadau Chwilio
 search-results-empty-message2 = Ymddiheuriadau! Nid oes canlyniadau yn y Dewisiadau ar gyfer “<span data-l10n-name="query"></span>”.
 search-results-help-link = Angen help? Ewch i <a data-l10n-name="url">Cefnogaeth { -brand-short-name }</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Wrth gychwyn, gwirio ai { -brand-short-name } yw eich porwr ragosodedig
@@ -367,7 +367,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = Llywio tudalen
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Iaith a Gwedd
 appearance-group2 =
@@ -729,7 +729,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = Ymuno
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Darllen rhagor
 performance-allow-hw-accel =
@@ -824,7 +824,7 @@ preferences-fonts-advanced-settings =
     .label = Gosodiadau uwch
     .accesskey = G
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .description = Ffurfweddu sut mae { -brand-short-name } yn cysylltu â'r rhyngrwyd.

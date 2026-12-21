@@ -42,7 +42,7 @@ extension-controlled-enable = <img data-l10n-name="menu-icon"/> பட்டி�
 search-results-header = தேடலின் முடிவுகள்
 search-results-help-link = உதவி தேவையா? <a data-l10n-name="url">{ -brand-short-name } ஆதரவு</a> பார்வையிடவும்
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = துவக்கத்தில் { -brand-short-name } முன்னிருப்பு உலாவியாக இருக்கிறதா என்று எப்போதும் சரி பார்
@@ -96,7 +96,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = இக்கலனை நீக்கு
 containers-remove-cancel-button = இக்கலனை நீக்க வேண்டாம்
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = மொழி மற்றும் தோற்றம்
 language-header = மொழி
@@ -194,7 +194,7 @@ update-in-progress-ok-button = & நிராகரி
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &தொடரவும்
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = மேலும் அறிய
 performance-allow-hw-accel =

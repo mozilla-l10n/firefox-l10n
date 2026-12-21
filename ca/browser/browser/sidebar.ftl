@@ -359,9 +359,6 @@ sidebar-opentabs-window-header =
     .heading = Finestra { $winID }
 sidebar-bookmarks-title = Adreces d'interès
 
-## Menu in the header of the Custom Widgets sidebar.
-
-
 ## Labels for the synced tabs panel
 
 # Variables:

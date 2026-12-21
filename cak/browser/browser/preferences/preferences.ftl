@@ -105,7 +105,7 @@ search-results-header = Taq ruq'i'oj kanoxïk
 search-results-empty-message2 = ¡Kojakuyu'! Majun achike xqïl pa taq Runuk'ulem richin ri “<span data-l10n-name="query"></span>”.
 search-results-help-link = ¿La nawajo' ato'ik? Tatz'eta' <a data-l10n-name="url">{ -brand-short-name } To'ïk</a>
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = Junelïk tinik'öx we { -brand-short-name } ja ri' ri awokik'amaya'l
@@ -165,7 +165,7 @@ containers-remove-alert-msg =
 containers-remove-ok-button = Tiyuj el re k'wayöl re'
 containers-remove-cancel-button = Man tiyuj el re k'wayöl re'
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = Ch'ab'äl chuqa' Rutzub'al
 preferences-colors-manage-button2 =
@@ -329,7 +329,7 @@ update-in-progress-ok-button = &Tich'aqïx
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Titikïr chik el
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Tetamäx ch'aqa' chik
 performance-allow-hw-accel =
