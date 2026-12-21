@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = atribut "coords" tag <area shape="circ
 layout-image-map-poly-wrong-number-of-coords = atribut "coords" tag <area shape="poly"> tidak dalam format "x1,y1,x2,y2 ...".
 layout-image-map-poly-odd-number-of-coords = atribut "coords" tag <area shape="poly"> telah kehilangan kordinat "y" terakhir (ormat yang betul adalah "x1,y1,x2,y2   ...").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = Token tidak dijangka di antara @namespace: '{ $
 css-keyframes-bad-name = Menjangka pengenal untuk nama daripada peraturan @keyframes.
 css-unknown-font-face-descriptor = Pemerihal ‘{ $snippet }’ tidak diketahui dalam peraturan @font-face.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,23 @@ css-media-query-invalid-feature-value = Jumpa nilai yang tidak sah untuk ciri me
 
 css-border-radius-too-large-dashed = Radius sempadan terlalu besar untuk gaya ‘sempang’ (had ialah 100000 px). Hurai sebagai Padat.
 css-border-radius-too-large-dotted = Radius sempadan terlalu besar untuk gaya ‘titik’ (had ialah 100000 px). Hurai sebagai padat.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Markup tidak sah: Mengharapkan hanya saru lement Base dalam <mmultiscripts/>.  Tidak menemui apa-apa.
+mathml-sub-sup-mismatch = Markup tidak sah: Padanan subscript/superscript tidak sempurna dalam <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Ralat dalam nilai penghuraian '{ $value }' untuk '{ $attribute }' attribute kepada <{ $tagName }/>. Attribute diabaikan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Ralat dalam penghuraian nilai '{ $value }' untuk attribute '{ $attribute }'. Attribute diabaikan.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Ralat dalam penguraian nilai attribute MathML '{ $value }' sebagai panjang. Attribute diabaikan.
