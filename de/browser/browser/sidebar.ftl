@@ -355,11 +355,11 @@ sidebar-opentabs-window-header =
     .heading = Fenster { $winID }
 sidebar-bookmarks-title = Lesezeichen
 
+## Menu in the header of the Custom Widgets sidebar.
+
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Gruppe ohne Namen
 # Context menu item that opens a copy of a tab group from another device in
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
