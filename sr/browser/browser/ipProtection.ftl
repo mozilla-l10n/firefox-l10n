@@ -119,6 +119,9 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Одбац�
 ipprotection-holiday-promo-primary-button = Отвори ВПН
 ipprotection-holiday-promo-secondary-button = Одбаци
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -147,6 +150,16 @@ site-rules-description-inclusion = ВПН је укључен за ову стр
 ipprotection-settings-link =
     .label = Подешавања
 
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = ВПН је укључен
+
 ## Status card
 
 # Button to turn off the VPN
@@ -166,6 +179,9 @@ ipprotection-connection-status-excluded-1 = ВПН је искључен за о
     .aria-label = ВПН је искључен за ову страницу
 ipprotection-connection-status-connecting-1 = Повезивање на ВПН је у току…
     .aria-label = Повезивање на ВПН је у току…
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
 
 ## Location controls
 
