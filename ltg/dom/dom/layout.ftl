@@ -15,6 +15,9 @@ layout-image-map-circle-negative-radius = Atributs "coords" nu <area shape="circ
 layout-image-map-poly-wrong-number-of-coords = Atributs "coords" nu <area shape="poly"> taga nav formatā "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = Atributam "coords" nu <area shape="poly"> taga nav pādejuos y koordinatys (pareizais formats ir "x1,y1,x2,y2 …").
 
+##
+
+
 ## Reasons why an animation cannot be run on the compositor, displayed in the
 ## Animations panel of the Developer Tools.
 ## Do not translate CSS property names, like ‘transform’ and ‘opacity’.
@@ -49,6 +52,10 @@ css-namespace-unexpected-token = Nagaideita virkne @namespace lykumā: '{ $snipp
 css-keyframes-bad-name = Tyka gaideits @keyframes nūsacejuma vuorda identifikators.
 css-unknown-font-face-descriptor = Nazynuoms apraksteituojs '{ $snippet }' fonta @font-face lykumā.
 
+## CSS parser errors in the descriptors of @property rules.
+## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
+
+
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.
 
@@ -81,3 +88,31 @@ css-media-query-invalid-feature-value = Atrosta nadereiga medeju izteiksmes vier
 
 css-border-radius-too-large-dashed = Border radius is too large for ‘dashed’ style (the limit is 100000px). Rendering as solid.
 css-border-radius-too-large-dotted = Border radius is too large for ‘dotted’ style (the limit is 100000px). Rendering as solid.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Nadereigs formatiejums: <{ $childTag }> nadreikst byut <{ $parentTag }> bārns.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Nadereigs formatiejums: Nadereigs skaits bārnu <{ $tagName }/> tagam.
+mathml-duplicate-mprescripts = Nadereigs formatiejums: Vairuok kai vīns <mprescripts/> īkš <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Nadereigs formatiejums: Tyka gaideits tīši vīns bāzes elements īkš <mmultiscripts/>. Natyka atrosts nivīns.
+mathml-sub-sup-mismatch = Nadereigs formatiejums: Napilneigs subscript/superscript puors īkš <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Klaida apstruodojūt '{ $attribute }' atributa vierteibu '{ $value }' <{ $tagName }/>.  Atributs tīk ignoreits.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Klaida apstruodojūt '{ $attribute }' atributa vierteibu '{ $value }'.  Atributs tīk ignoreits.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Klaida apstruodojūt MathML atributa vierteibu '{ $value }' kai garumu.  Atributs tīk ignoreits.
