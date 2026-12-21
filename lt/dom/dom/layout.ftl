@@ -111,6 +111,14 @@ css-border-radius-too-large-dotted = Rėmelio spindulys yra per didelis „dotte
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Klaida ženklinime – gairė <{ $childTag }> negali būti gairės <{ $parentTag }> pogaire.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Klaida ženklinime – netinkamas pogairių skaičius <{ $tagName }/> gairėje.
+mathml-duplicate-mprescripts = Klaida ženklinime – daugiau nei viena <mprescripts/> gairė <mmultiscripts/> gairėje.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Klaida ženklinime – turėtų būti lygiai vienas bazinis elementas <mmultiscripts/> gairėje, tačiau nėra nė vieno.
