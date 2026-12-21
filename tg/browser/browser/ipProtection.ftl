@@ -41,6 +41,9 @@ ipprotection-feature-introduction-button-secondary-remove-1 =
 ipprotection-feature-introduction-button-open-vpn = Кушодани «VPN»
 ipprotection-feature-introduction-button-get-started = Оғози кор
 
+## Callout shown when the user opens a private browsing window
+
+
 ## Summer promo offramp callout buttons
 
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Кушодани «VPN»
@@ -72,6 +75,9 @@ ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Нодид�
 ipprotection-holiday-promo-primary-button = Кушодани «VPN»
 ipprotection-holiday-promo-secondary-button = Нодида гузарондан
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 unauthenticated-get-started = Оғози кор
@@ -83,6 +89,16 @@ site-exclusion-toggle-disabled-1 =
     .label = Истифодаи «VPN» барои ин сомона
 ipprotection-settings-link =
     .label = Танзимот
+
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = «VPN» фаъол аст
 
 ## Status card
 
@@ -103,6 +119,9 @@ ipprotection-connection-status-excluded-1 = «VPN» барои ин сомона
     .aria-label = «VPN» барои ин сомона ғайрифаъол аст
 ipprotection-connection-status-connecting-1 = «VPN» пайваст шуда истодааст…
     .aria-label = «VPN» пайваст шуда истодааст…
+
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
 
 ## Location controls
 
@@ -146,6 +165,12 @@ ipprotection-open-button = Кушодани «{ -brand-product-name }»
 ipprotection-connection-status-generic-error-title-1 = Ба «VPN» пайваст шуда натавонист
     .aria-label = Ба «VPN» пайваст шуда натавонист
 
+## IP Protection bandwidth callouts
+
+
+## IP Protection bandwidth warning infobar
+
+
 ## IP Protection Settings
 
 ip-protection-learn-more = Маълумоти бештар
@@ -176,6 +201,9 @@ ip-protection-bandwidth-header-1 = Маҳдудияти моҳонаи маъл�
 ## IP Protection bandwidth reset callout
 
 ipprotection-bandwidth-reset-button = Фаҳмидам
+
+## IP Protection add-on breakage warnings
+
 
 ## IP Protection alerts
 
