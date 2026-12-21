@@ -125,3 +125,11 @@ css-media-query-invalid-feature-value = 유효하지 않은 매체 표현이 있
 
 css-border-radius-too-large-dashed = ‘dashed’ 스타일에 대한 border radius가 너무 큽니다(최대 100000px). solid로 랜더링합니다.
 css-border-radius-too-large-dotted = ‘dotted’ 스타일에 대한 border radius가 너무 큽니다(최대 100000px). solid로 랜더링합니다.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = 바르지 않은 마크 업: <mmultiscripts/> 내에 정확히 한 개의 Base 요소를 두어야 하나 하나도 찾지 못했습니다.
+mathml-sub-sup-mismatch = 바르지 않은 마크 업: <mmultiscripts/> 내의 subscript/superscript 조가 불완전합니다.
