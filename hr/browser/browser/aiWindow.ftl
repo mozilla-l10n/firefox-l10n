@@ -150,6 +150,7 @@ aiwindow-firstrun-memories-privacy-title = Privatno po dizajnu
 aiwindow-firstrun-memories-privacy-body = Sjećanja se pohranjuju na ovom uređaju. Možeš ih izbrisat ili isključiti bilo kada.
 aiwindow-firstrun-memories-choose-label = Odaberi od čega { -smart-window-brand-name } uči
 aiwindow-firstrun-memories-checkbox-chats = Razgovori u značajci „{ -smart-window-brand-name }”
+aiwindow-firstrun-memories-checkbox-browsing = Pregledavanje širom { -brand-product-name(case: "gen") }
 aiwindow-firstrun-memories-update-settings = Ažuriraj u postavkama bilo kada.
 aiwindow-firstrun-memories-no-create = Shvaćam. { -smart-window-brand-name } neće stvarati sjećanja. To možeš promijeniti bilo kada u postavkama.
 
