@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Raio de borda grande demais no estilo ‘do
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcação inválida: <{ $childTag }> não é permitido como filho de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcação inválida: número incorreto de filhos do tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcação inválida: mais de um <mprescripts/> em <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Marcação inválida: esperado exatamente um elemento Base em <mmultiscripts/>. Não encontrou nenhum.
