@@ -10,6 +10,8 @@
 glean-sdk-brand-name = { -glean-brand-name } SDK
 about-glean-page-title2 = Quant a { -glean-brand-name }
 about-glean-header = Quant a { -glean-brand-name }
+about-glean-category-about-glean = Quant al { -glean-brand-name }
+about-glean-category-manual-testing = Proves manuals
 # Variables:
 #   $data-upload-pref-value (String): the value of the datareporting.healthreport.uploadEnabled pref. Typically "true", sometimes "false"
 # Do not translate strings between <code> </code> tags.
@@ -34,6 +36,7 @@ about-glean-metrics-table-header-type = Tipus
 about-glean-metrics-table-header-value = Valor
 # This message refers to the UI action buttons for a given metric.
 about-glean-metrics-table-header-actions = Accions
+about-glean-metrics-table-settings-button = Paràmetres
 about-glean-metrics-table-settings-category-general = General
 # This is a heading that is immediately followed by an example data visualization
 about-glean-metrics-table-settings-visualization-example = Exemple
@@ -42,7 +45,13 @@ about-glean-metrics-table-settings-timelines-height = Alçada
 about-glean-metrics-table-settings-timelines-width = Amplada
 # Label displayed near an input field that can be used to filter metrics
 about-glean-label-for-filter-metrics = Filtre
+# A button that, when pressed, exports the data currently shown in the metrics table
+about-glean-button-export-data = Exporta les dades
 about-glean-button-load-value = Carrega
+# "Docs" is shorthand for "documentation"
+about-glean-button-dictionary-link = Documentació
 about-glean-button-watch = Vigila
 # Label for selection drop-down list containing Pings for selection
 about-glean-store-submitted-pings-select-label = Ping:
+# Header for a section that shows client information
+about-glean-submitted-ping-client-info-title = Informació del client

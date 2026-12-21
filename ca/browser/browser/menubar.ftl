@@ -91,6 +91,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Tanca la finestra
     .accesskey = f
+menu-file-close-all-windows =
+    .label = Tanca totes finestres
 menu-file-save-page =
     .label = Anomena i desa la pàgina…
     .accesskey = s
@@ -133,9 +135,24 @@ menu-edit-find-in-page =
 menu-edit-find-again =
     .label = Torna a cercar
     .accesskey = o
+menu-edit-find-selection =
+    .label = Utilitza la selecció per a la cerca
+    .accesskey = s
 menu-edit-bidi-switch-text-direction =
     .label = Canvia la direcció del text
     .accesskey = v
+
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-find-submenu =
+    .label = Cerca
+menu-edit-find-next =
+    .label = Cerca el següent
+menu-edit-find-previous =
+    .label = Cerca l'anterior
+menu-edit-use-selection-for-find =
+    .label = Utilitza la selecció per a la cerca
 
 ## View Menu
 

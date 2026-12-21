@@ -13,6 +13,11 @@
 perftools-heading-settings = Tots els paràmetres
 perftools-heading-features-experimental = Experimental
 
+## The controls for the interval at which the profiler samples the code.
+
+perftools-range-interval-milliseconds2 = { NUMBER($interval, maximumFractionDigits: 2) } ms
+perftools-range-interval-milliseconds = { NUMBER($interval, maxFractionalUnits: 2) } ms
+
 ## Generic memory units that can be used in various places, eg for the buffer size.
 
 # Byte
@@ -59,6 +64,10 @@ perftools-range-entries-label = Mida de la memòria intermèdia:
 perftools-devtools-interval-label = Interval:
 perftools-devtools-settings-label = Paràmetres
 
+## These are shown briefly when the user is waiting for the profiler to respond.
+
+perftools-request-to-stop-profiler = Atura l'enregistrament
+
 ##
 
 perftools-button-start-recording = Inicia l'enregistrament
@@ -82,7 +91,9 @@ perftools-presets-web-developer-description = Preconfiguració recomanada per a 
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = Preconfiguració recomanada per a fer anàlisis de rendiment del { -brand-shorter-name }.
 perftools-presets-benchmark-label = Test de referència
+perftools-presets-graphics-label = Gràfics
 perftools-presets-graphics-description = Preconfiguració recomanada per a investigar errors de gràfics del { -brand-shorter-name }.
+perftools-presets-media-label = Multimèdia
 perftools-presets-media-description2 = Preconfiguració recomanada per a investigar errors d'àudio i vídeo del { -brand-shorter-name }.
 perftools-presets-ml-label = Aprenentatge automàtic
 perftools-presets-ml-description2 = Preconfiguració recomanada per a investigar errors d'aprenentatge automàtic del { -brand-shorter-name }.

@@ -1061,6 +1061,14 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Afegeix un lloc web
     .accesskey = w
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Edita { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Suprimeix { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1907,6 +1915,12 @@ notifications-list-header-state = Permet notificacions
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Llocs web
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Elimina { $site }
+    .title = Elimina
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2136,6 +2150,9 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Utilitza el vostre sistema de resolució de DNS per defecte.
     .label = Desactivat
+preferences-doh-advanced-button-off =
+    .description = El DNS sobre HTTPS està desactivat.
+    .label = Paràmetres avançats
 preferences-doh-advanced-button =
     .label = Paràmetres avançats
 preferences-doh-advanced-section =

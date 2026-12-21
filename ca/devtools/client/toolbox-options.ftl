@@ -52,6 +52,11 @@ options-default-color-unit-name = Noms de colors
 # The heading
 options-webconsole-label = Consola web
 
+## Network Monitor section
+
+# The heading
+options-netmonitor-label = Monitor de xarxa
+
 ## Experimental section
 
 # The heading
@@ -95,6 +100,10 @@ options-sourceeditor-expandtab-label = Sagna mitjançant espais
 options-sourceeditor-tabsize-label = Mida de la tabulació
 options-sourceeditor-keybinding-label = Assignacions de tecles
 options-sourceeditor-keybinding-default-label = Per defecte
+
+## Local Mode section
+
+options-local-mode-folder-label = Carpeta local:
 
 ## Advanced section
 

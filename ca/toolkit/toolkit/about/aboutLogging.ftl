@@ -63,6 +63,9 @@ about-logging-preset-gfx-description = Mòduls de registre per diagnosticar prob
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Mòduls de registre per diagnosticar problemes específics del Microsoft Windows
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Mètode d'entrada
 about-logging-preset-custom-label = Personalitzat
 about-logging-preset-custom-description = Mòduls de registre seleccionats manualment
 # Error handling
@@ -73,7 +76,16 @@ about-logging-error = Error:
 about-logging-invalid-output = El valor "{ $v }" no és vàlid per a la clau "{ $k }"
 about-logging-unknown-option = L'opció " { $k } " d'«about:logging» és desconeguda
 about-logging-configuration-url-ignored = S'ha ignorat l'URL de configuració
+# Variables:
+#   $errorText (string) - The received error message, inserted as is.
+about-logging-unknown-error = S'ha produït un error: { $errorText }
 about-logging-configured-via-url = Opció configurada mitjançant URL
+
+## The upload interface is shown only with the preference toolkit.aboutLogging.uploadProfileToCloud
+## set to true. It is false by default, except on Android.
+
+about-logging-save-button = Desa
+about-logging-upload-button = Puja
 
 ## Uploaded Profiles section
 

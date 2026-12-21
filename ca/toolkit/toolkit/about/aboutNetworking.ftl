@@ -14,12 +14,15 @@ about-networking-dns-suffix = Sufix DNS
 about-networking-websockets = WebSockets
 about-networking-alt-svc-origin = Origen
 about-networking-alt-svc-alpn = ALPN
+about-networking-alt-svc-validated = Validat
 about-networking-alt-svc-ttl = TTL
+about-networking-alt-svc-origin-attributes-suffix = Clau d'aïllament
 about-networking-ssl-tokens = Testimonis TLS
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes
 # $percent (Number) - Percentage of the cache capacity currently in use
 about-networking-ssl-tokens-summary-capacity = { $used } / { $capacity } KB ({ $percent } %)
+about-networking-ssl-tokens-certificate = Certificat
 about-networking-ssl-tokens-expired =
     .alt = Ha vençut
     .title = Ha vençut
@@ -53,6 +56,7 @@ about-networking-networkid-id = ID de xarxa
 
 ## Headers of the per-row table listing each token.
 
+about-networking-ssl-tokens-token-column = Testimoni
 # Header of the column with the application protocol (such as h2 or h3) of the
 # connection each token is from
 about-networking-ssl-tokens-protocol-column = Protocol
@@ -67,6 +71,7 @@ about-networking-ssl-tokens-protocol-unknown = Desconegut
 
 ## Table of the certificates stored for the TLS tokens, each once.
 
+about-networking-ssl-tokens-cert-subject = Subjecte
 about-networking-ssl-tokens-cert-issuer = Emissor
 # Header of the column with the end of each certificate's validity period
 about-networking-ssl-tokens-cert-not-after = No després de
@@ -74,9 +79,16 @@ about-networking-ssl-tokens-cert-not-after = No després de
 about-networking-ssl-tokens-cert-references = Referències
 # Header of the column with the cache space each certificate takes
 about-networking-ssl-tokens-cert-size-column = Mida
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
 
 ## Summary above the TLS tokens table: each "-term" message labels the
 ## messages that follow it.
 
+about-networking-ssl-tokens-summary-tokens-term = Testimonis
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
 about-networking-ssl-tokens-summary-compression-term = Comprimit
 about-networking-ssl-tokens-summary-capacity-term = Memòria cau
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent } % en ús

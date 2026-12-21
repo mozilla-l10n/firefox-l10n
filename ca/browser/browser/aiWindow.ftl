@@ -417,6 +417,13 @@ smartwindow-onboarding-save =
 ai-smart-form-fill-autocomplete-loading = S'està carregant
 ai-smart-form-fill-close-review-button =
     .label = Tanca
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } pestanya
+       *[other] { $tabs } pestanyes
+    }
 ai-smart-form-fill-saved-addresses-heading = Adreces desades
 ai-smart-form-fill-other-tabs-heading = Altres pestanyes
 ai-smart-form-fill-cancel-tab-select-button =
@@ -429,18 +436,73 @@ ai-smart-form-fill-field-fallback-label =
     .label = Camp
 ai-smart-form-fill-cancel-review-button =
     .label = Cancel·la
+ai-smart-form-fill-no-suggestions-heading = No s'ha trobat cap suggeriment
 ai-smart-form-fill-try-again-button =
     .label = Torna-ho a provar
 
 ## AI Tasks Toolbar Panel
 
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tasques
+    .tooltiptext = Tasques
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tasques
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recents
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Coincidència
+smartwindow-tasks-panel-create = Crea una tasca
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Crea una tasca
+smartwindow-tasks-panel-manage = Gestiona les tasques
+
+## AI Tasks
+
+smartwindow-tasks-notification-dismiss = Descarta
+smartwindow-tasks-notification-resume = Reprèn
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nom de la tasca
+smartwindow-tasks-form-day-label = Dia
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Diàriament
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = diumenge
+smartwindow-tasks-form-weekday-monday =
+    .label = dilluns
+smartwindow-tasks-form-weekday-tuesday =
+    .label = dimarts
+smartwindow-tasks-form-weekday-wednesday =
+    .label = dimecres
+smartwindow-tasks-form-weekday-thursday =
+    .label = dijous
+smartwindow-tasks-form-weekday-friday =
+    .label = divendres
+smartwindow-tasks-form-weekday-saturday =
+    .label = dissabte
 
 ## Task Alert Actions - Button labels for task alert management
 
+smartwindow-tasks-form-create-button = Crea
+smartwindow-tasks-form-cancel-button = Cancel·la
+smartwindow-tasks-form-save-button = Desa els canvis
+smartwindow-tasks-delete-button =
+    .aria-label = Suprimeix la tasca
+smartwindow-tasks-edit-button = Edita
+smartwindow-tasks-pause-button = Pausa
+smartwindow-tasks-resume-button = Reprèn
+smartwindow-tasks-check-now-button =
+    .label = Comprova-ho ara
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = S'està generant…
@@ -460,12 +522,64 @@ smartwindow-tasks-page-create-button = Crea una tasca
 smartwindow-tasks-page-group-active = Actives
 # Heading for the group of paused tasks on the Tasks page.
 smartwindow-tasks-page-group-paused = En pausa
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } de { $limit }
 # Shown next to a group heading. Only the number. Localizers can add
 # surrounding punctuation if their locale needs it.
 # Variables:
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mostra'n menys
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Introduïu un URL vàlid.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Afegeix una pàgina
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultat
 
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Activa
+smartwindow-tasks-status-paused = En pausa
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Suprimeix
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Coincidència
+    .title = Coincidència
+smartwindow-tasks-last-result-no-match = Cap coincidència
+    .title = Cap coincidència
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Coincidència
+smartwindow-tasks-history-no-match = Cap coincidència
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tasques
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = vigila,controla,supervisa

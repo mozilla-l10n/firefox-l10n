@@ -24,6 +24,8 @@ about-webrtc-aec-logging-toggled-off-state-msg = Els fitxers de registre captura
 
 ##
 
+# A button which forces a refresh of displayed statistics
+about-webrtc-force-refresh-button = Actualitza
 # "PeerConnection" is a proper noun associated with the WebRTC module. "ID" is
 # an abbreviation for Identifier. This string should not normally be translated
 # and is used as a data label.
@@ -79,6 +81,7 @@ about-webrtc-log-section-show-msg = Mostra el registre
     .title = Clic per ampliar aquesta secció
 about-webrtc-log-section-hide-msg = Amaga el registre
     .title = Clic per reduir aquesta secció
+about-webrtc-copy-report-button = Copia l'informe
 
 ## These are used to display a header for a PeerConnection.
 ## Variables:
@@ -110,6 +113,14 @@ about-webrtc-current-framerate-label = Imatges per segon
 # Variables:
 #  $path (String) - The path to which the file is saved.
 about-webrtc-save-page-complete-msg = La pàgina s'ha desat a: { $path }
+# This is the number of audio channels encoded or decoded over an RTP stream.
+# Variables:
+#  $channels (Number) - The number of channels encoded or decoded.
+about-webrtc-channels =
+    { $channels ->
+        [one] { $channels } canal
+       *[other] { $channels } canals
+    }
 # Jitter is the variance in the arrival time of packets.
 # See: https://w3c.github.io/webrtc-stats/#dom-rtcreceivedrtpstreamstats-jitter
 # Variables:

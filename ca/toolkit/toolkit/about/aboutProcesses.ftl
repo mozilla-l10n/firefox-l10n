@@ -18,6 +18,10 @@ about-processes-shutdown-tab =
     .title = Tanca la pestanya
 about-processes-unload-tab =
     .title = Descarrega la pestanya
+about-processes-reload-tab =
+    .title = Torna a carregar la pestanya
+about-processes-select-all-tabs =
+    .title = Selecciona totes les pestanyes
 about-processes-expand-all-sites =
     .title = Amplia-ho tot
 about-processes-collapse-all-sites =
@@ -135,6 +139,14 @@ about-processes-tab-count =
     { $count ->
         [one] { $count } pestanya
        *[other] { $count } pestanyes
+    }
+# Selected-tab count shown in the groupby=tab view's bulk-action bar.
+# Variables:
+#   $count (Number) The number of selected tabs. Always ≥ 1.
+about-processes-bulk-selected-count =
+    { $count ->
+        [one] { $count } pestanya seleccionada
+       *[other] { $count } pestanyes seleccionades
     }
 # Bulk-action bar icon button: clears the selection without acting on it.
 about-processes-bulk-cancel-selection =

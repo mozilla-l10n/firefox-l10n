@@ -909,9 +909,32 @@ urlbar-result-dates-today = { $name } · Avui
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Acaba avui
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+urlbar-result-flight-status-status-ontime = Puntual
+urlbar-result-flight-status-status-cancelled = Cancel·lat
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
 
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } a les { $time }
 urlbar-result-sports-status-final = Final
 
 ## Strings used for buttons in the urlbar
@@ -1833,6 +1856,14 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } element de seguiment blocat
        *[other] { $count } elements de seguiment blocats
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } element de seguiment blocat en aquest lloc
+       *[other] { $count } elements de seguiment blocats en aquest lloc
+    }
+urlbar-trust-icon-tracking-protection-off-tooltip = S’ha desactivat la protecció contra el seguiment per a aquest lloc
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
