@@ -42,6 +42,10 @@ appmenuitem-translate =
     .label = Treiñ ar bajenn…
 appmenuitem-zoom =
     .value = Zoum
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+appmenuitem-referrals =
+    .label = Rannañ { -brand-product-name }
 appmenuitem-more-tools =
     .label = Ostilhoù ouzhpenn
 appmenuitem-help =
@@ -324,6 +328,8 @@ appmenu-create-profile =
     .label = Profil nevez
 appmenu-edit-profile =
     .aria-label = Kemmañ ar profil
+appmenu-edit-this-profile =
+    .label = Kemmañ ar profil-mañ
 fxa-menu-create-profile-subpanel =
     .title = Krouiñ ur profil nevez
 fxa-menu-create-profile-confirm =

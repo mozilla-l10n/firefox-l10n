@@ -561,17 +561,25 @@ newtab-report-submit = Kas
 newtab-widget-lists-label-new =
     .label = Nevez
 newtab-widget-task-list-menu-copy = Eilañ
+newtab-widget-lists-menu-edit = Kemmañ anv ar roll
+newtab-widget-lists-menu-edit2 =
+    .aria-label = Kemmañ anv ar roll
 newtab-widget-lists-menu-create = Krouiñ ur roll nevez
 newtab-widget-lists-menu-delete = Dilemel ar roll-mañ
 newtab-widget-lists-menu-copy = Eilañ ar roll er golver
 newtab-widget-lists-input-menu-open-link = Digeriñ an ere
 newtab-widget-lists-input-menu-delete = Dilemel
+newtab-widget-lists-input-menu-edit = Kemmañ
 newtab-widget-lists-edit-clear =
     .aria-label = Nullañ
     .title = Nullañ
 # the + symbol emphasises the functionality of adding a new list
 newtab-widget-lists-dropdown-create =
     .label = + Krouiñ ur roll nevez
+# The placeholder value of the name field for a newly created list
+newtab-widget-lists-name-placeholder-new2 =
+    .aria-label = Kemmañ anv ar roll
+    .placeholder = Roll nevez
 
 ##
 
@@ -595,6 +603,7 @@ newtab-sports-widget-match-aria-label-upcoming-cancelled =
 
 ## Strings for the Clock widget
 
+newtab-clock-widget-menu-edit = Kemmañ an eurieroù
 # "Add new clock" is an icon-only button in the widget toolbar — the
 # attributes are consumed as tooltip/screen-reader label only. The button
 # never renders visible text.
@@ -603,9 +612,14 @@ newtab-clock-widget-button-add =
     .title = Ouzhpennañ un eurier nevez
 newtab-clock-widget-button-add-clock = Ouzhpennañ
 newtab-clock-widget-button-cancel = Nullañ
+newtab-clock-widget-button-edit-clock =
+    .aria-label = Kemmañ an eurier
+    .title = Kemmañ an eurier
 newtab-clock-widget-button-save = Enrollañ
 newtab-clock-widget-add-clock-form =
     .aria-label = Ouzhpennañ un eurier
+newtab-clock-widget-edit-clock-form =
+    .aria-label = Kemmañ an eurier
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = New York

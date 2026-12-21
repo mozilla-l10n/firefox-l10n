@@ -40,6 +40,7 @@ about-logging-save-button = Enrollañ
 # Variables:
 #   $path (string) - The path where the profile can be found.
 about-logging-saved = Enrollet war { $path }
+about-logging-share-uploaded-url = <img data-l10n-name="share-image"/> Rannañ an URL
 
 ## Uploaded Profiles section
 

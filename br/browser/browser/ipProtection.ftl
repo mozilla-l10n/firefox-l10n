@@ -91,9 +91,16 @@ ip-protection-site-rules-header-1 =
     .heading = Merañ reolennoù ar VPN
 ip-protection-site-rules-delete-all-button =
     .label = Dilemel an holl reolennoù
+# Variables:
+#   $website (string) - The website the rule applies to, e.g. https://example.com
+ip-protection-site-rules-edit-button =
+    .aria-label = Kemmañ ar reolenn evit { $website }
+    .title = Kemmañ
 
 ## IP Protection dialogs
 
+ip-protection-edit-site-rule-window =
+    .title = Kemmañ ar reolenn
 ip-protection-edit-site-rule-dialog =
     .buttonlabelaccept = Enrollañ
     .buttonaccesskeyaccept = E

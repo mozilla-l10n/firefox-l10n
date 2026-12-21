@@ -12,6 +12,13 @@ smart-window-block-description-memories = Ovo će izbrisati tvoja sjećanja u zn
 # uppercase short form of { -firefoxlabs-brand-name }.
 preferences-ai-controls-custom-widgets-badge =
     .label = LABORATORIJI
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Prilagođeni widgeti
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Prilagođeni widgeti
 ai-window-features-group =
     .description = Pitaj pitanja, uspoređuj stranice i primaj personalizirane prijedloge uz pomoć ugrađenog asistenta.
     .label = { -smart-window-brand-name }

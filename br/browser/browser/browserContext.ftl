@@ -156,21 +156,21 @@ main-context-menu-bookmark-page-mac =
 # Cannot be shown at the same time as main-context-menu-bookmark-page-mac,
 # so should probably have the same access key if possible.
 main-context-menu-edit-bookmark-mac =
-    .label = Embann ar sined…
-    .accesskey = E
+    .label = Kemmañ ar sined…
+    .accesskey = K
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut-2 =
     .aria-label = Lakaat ar bajenn-mañ er sinedoù…
     .tooltiptext = Lakaat ar bajenn-mañ er sinedoù ({ $shortcut })
 main-context-menu-edit-bookmark-2 =
-    .aria-label = Embann ar sined…
-    .tooltiptext = Embann ar sined
+    .aria-label = Kemmañ ar sined…
+    .tooltiptext = Kemmañ ar sined
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 main-context-menu-edit-bookmark-with-shortcut-2 =
-    .aria-label = Embann ar sined…
-    .tooltiptext = Embann ar sined -{ $shortcut })
+    .aria-label = Kemmañ ar sined…
+    .tooltiptext = Kemmañ ar sined ({ $shortcut })
 main-context-menu-open-link-new-tab-2 =
     .label = Digeriñ e-barzh un ivinell nevez
     .accesskey = D
@@ -193,15 +193,15 @@ main-context-menu-bookmark-page-with-shortcut =
     .tooltiptext = Lakaat ar bajenn-mañ er sinedoù ({ $shortcut })
     .accesskey = L
 main-context-menu-edit-bookmark =
-    .aria-label = Embann ar sined…
-    .tooltiptext = Embann ar sined
-    .accesskey = E
+    .aria-label = Kemmañ ar sined…
+    .tooltiptext = Kemmañ ar sined
+    .accesskey = K
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 main-context-menu-edit-bookmark-with-shortcut =
-    .aria-label = Embann ar sined…
-    .tooltiptext = Embann ar sined -{ $shortcut })
-    .accesskey = E
+    .aria-label = Kemmañ ar sined…
+    .tooltiptext = Kemmañ ar sined ({ $shortcut })
+    .accesskey = K
 main-context-menu-open-link =
     .label = Digeriñ an ere
     .accesskey = g

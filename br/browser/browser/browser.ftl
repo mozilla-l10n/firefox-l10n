@@ -178,7 +178,7 @@ urlbar-install-blocked =
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the edit bookmark command.
 urlbar-star-edit-bookmark =
-    .tooltiptext = Embann ar sined-mañ ({ $shortcut })
+    .tooltiptext = Kemmañ ar sined-mañ ({ $shortcut })
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
@@ -187,7 +187,7 @@ urlbar-star-add-bookmark =
 # bookmarking has no keyboard shortcut, for example after it was removed in
 # about:keyboard.
 urlbar-star-edit-bookmark-without-shortcut =
-    .tooltiptext = Embann ar sined-mañ
+    .tooltiptext = Kemmañ ar sined-mañ
 urlbar-star-add-bookmark-without-shortcut =
     .tooltiptext = Lakaat ur sined war ar bajenn-mañ
 
@@ -951,7 +951,7 @@ bookmarks-search =
 bookmarks-tools =
     .label = Ostilhoù ar sinedoù
 bookmarks-subview-edit-bookmark =
-    .label = Embann ar sined…
+    .label = Kemmañ ar sined…
 # The aria-label is a spoken label that should not include the word "toolbar" or
 # such, because screen readers already know that this container is a toolbar.
 # This avoids double-speaking.

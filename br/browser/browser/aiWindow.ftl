@@ -276,6 +276,7 @@ smartwindow-onboarding-model-auto = Emgefreek
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Erbedet
 smartwindow-onboarding-memories-both = Kaozeadennoù ha merdeiñ
+smartwindow-onboarding-memories-browsing = Merdeiñ hepken
 smartwindow-onboarding-memories-chats = Kaozeadennoù hepken
 smartwindow-onboarding-save =
     .label = Enrollañ ha kenderc’hel
@@ -362,6 +363,7 @@ smartwindow-tasks-form-weekday-saturday =
 smartwindow-tasks-form-create-button = Krouiñ
 smartwindow-tasks-form-cancel-button = Nullañ
 smartwindow-tasks-form-save-button = Enrollañ ar c’hemmoù
+smartwindow-tasks-edit-button = Kemmañ
 smartwindow-tasks-pause-button = Ehan
 smartwindow-tasks-resume-button = Kenderc’hel
 smartwindow-tasks-check-now-button =

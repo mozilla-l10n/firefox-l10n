@@ -336,6 +336,7 @@ pdfjs-editor-undo-bar-message-signature = Sinadur dilamet
 pdfjs-editor-undo-bar-message-comment = Evezhiadenn dilamet
 pdfjs-editor-undo-bar-undo-button =
     .title = Dizober
+pdfjs-editor-undo-bar-undo-button-label = Dizober
 pdfjs-editor-undo-bar-close-button =
     .title = Serriñ
 pdfjs-editor-undo-bar-close-button-label = Serriñ

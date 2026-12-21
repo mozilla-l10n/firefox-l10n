@@ -16,6 +16,9 @@ customkeys-shortcut-unassigned =
 # Variables:
 # $keyLabel (string) - The name of the shortcut, e.g. “New Tab”.
 customkeys-shortcut-input = Berradenn evit: { $keyLabel }
+customkeys-key-edit =
+    .aria-label = Kemmañ
+    .tooltiptext = Kemmañ
 
 ## Confirmation dialogs
 

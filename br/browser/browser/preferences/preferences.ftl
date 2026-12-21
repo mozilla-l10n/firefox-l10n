@@ -412,6 +412,11 @@ update-in-progress-ok-button = &Argas
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Kenderc'hel
 
+## Firefox support
+
+support-share-ideas =
+    .label = Kinnig mennozhioù hag alioù
+
 ## Tabs and browsing page - Performance
 
 performance-settings-learn-more = Gouzout hiroc'h
@@ -594,6 +599,8 @@ search-one-click-header2 = Berradennoù enklask
 search-one-click-desc = Dibabit al luskerioù enklask all diskouezet dindan ar varrenn chomlec'hioù hag ar varrenn glask pa grogit da skrivañ ur ger.
 search-engine-list =
     .aria-label = Kefluskerioù enklask ha berradennoù
+search-edit-engine-2 =
+    .title = Kemmañ al lusker klask
 search-choose-engine-column =
     .label = Keflusker enklask
 search-choose-keyword-column =
@@ -610,6 +617,9 @@ search-add-engine =
 search-add-engine-2 =
     .label = Ouzhpennañ ul lusker enklask
     .accesskey = O
+search-edit-engine =
+    .label = Kemmañ
+    .accesskey = K
 search-find-more-link = Klask luskerioù klask all
 search-filtering-for-add-engine = Ouzhpennañ ul lusker
 # This warning is displayed when the chosen keyword is already in use
@@ -639,6 +649,10 @@ containers-new-tab-check3 =
 containers-sites-add-button =
     .label = Ouzhpennañ ul lec’hienn
     .accesskey = O
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Kemmañ { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -895,6 +909,8 @@ autofill-payment-methods-save-security-codes-checkbox =
     .accesskey = c
 autofill-payment-methods-add-button = Ouzhpennañ un doare paeañ nevez
 payments-delete-payment-prompt-cancel-button = Nullañ
+payments-edit-payment-button-label =
+    .aria-label = Kemmañ
 autofill-addresses-checkbox-message =
     .label = Enrollañ ha leuniañ ar chomlec’hioù en un doare emgefreek
     .accesskey = E

@@ -16,6 +16,8 @@ containers-dialog =
 
 ## Dialog that binds a website to a container.
 
+containers-site-window-edit =
+    .title = Kemmañ al lec’hienn
 containers-site-container-label =
     .label = Endalc’her
 containers-site-dialog =
