@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = ترجمہ تھیندا پئے
 translations-panel-settings-button =
     .aria-label = ترجمہ ترتیباں منظم کرو
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = ایں صفے دا ترجمہ کرو
+urlbar-translations-button-intro-2 =
+    .tooltiptext = { -brand-shorter-name } وچ ذاتی ترجمے کرݨ دی کوشش کرو
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = ایں ورقے دا ترجمہ کرو؟
 translations-panel-translate-button =
     .label = ترجمہ کرو
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = ونڈے نظارے وچ فوری ترجمے
+    .tooltiptext = ونڈے نظارے وچ فوری ترجمے
 translations-panel-translate-button-loading =
     .label = براہ مہربانی انتظار کرو…
 translations-panel-translate-cancel =
@@ -183,6 +192,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = لنک عبارت دا { $language } وچ ترجمہ کرو
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = صفے دا ترجمہ کرو…
+    .accesskey = l
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = صفے دا { $language } وچ ترجمہ کرو
+    .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = ترجمہ
 # Text displayed above the from-language dropdown menu.

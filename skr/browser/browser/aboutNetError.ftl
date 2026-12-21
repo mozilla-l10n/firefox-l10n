@@ -33,3 +33,9 @@ browser-neterror-short-desc-net-timeout = { $hostname } تے سرور جواب �
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } { $hostAndPort } تے سرور دے نال کنکشن نہیں بݨا سڳدا۔
 browser-neterror-short-desc-net-interrupt = جݙاں ورقہ لوڈ تھیندا پیا ہا تاں { $hostAndPort } نال کنکشن خراب تھی ڳیا ہا۔
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } کائنی ڄاݨدا ایہ پتہ کیویں کھولݨا ہے، کیوں جو ہیٹھ ݙتے پروٹوکولاں وچوں ہک ({ $protocols }) کہیں پروگرام نال جُڑیا کائنی یاں ایں سیاق وچ اجازت کائنی۔

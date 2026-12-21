@@ -65,6 +65,9 @@ site-permissions-name-popup-only = پاپ اپ ونڈو کھولو
 site-permissions-name-popup-and-framebusting = پاپ اپ تے تھرڈ پارٹی ری ڈائریکٹس
 site-permissions-name-framebusting-only = تھرڈ پارٹی ری ڈائریکٹس
 site-permissions-name-geo = آپݨے مقام تائیں اپڑو
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = تہاݙا کلپ بورڈ پڑھو
 site-permissions-name-localhost = ایں ڈیوائس تک رسائی
 site-permissions-name-local-network = مقامی نیٹ ورک ڈیوائساں تک رسائی
 site-permissions-name-xr = ورچوئل رئیلٹی آلات تائیں رسائی حاصل کرو

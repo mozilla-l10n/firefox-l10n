@@ -154,3 +154,7 @@ csp-invalid-trusted-types-expression = مواد سلامتی پالیسی: 'قا
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = مواد سلامتی پالیسی: صرف رپورٹ پالیسی '{ $policy }' وِچ ڈیلیور کرم تے سینڈ باکس دی ہدایت کوں نظر انداز کرݨ
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: صرف رپورٹ Content Security Policy “{ $policy }” <meta> عنصر ذریعے ݙتی ڳئی، جیہڑا اجازت کائنی۔ پالیسی نظر انداز کر ݙتی ڳئی ہے۔

@@ -32,9 +32,15 @@ ai-window-smart-cursor-in-smart-window =
 smart-window-model-section =
     .description = اپݨیاں ترجیحاں دی بنیاد تے ماڈل چݨو۔
     .label = اسسٹنٹ ماڈل
+smart-window-model-section-v2 =
+    .description = ماڈل او ہن جیہڑے چیٹ تے عمل کوں طاقت ݙیندن۔
+    .label = ماڈل
 smart-window-model-radio-group =
     .aria-label = اسسٹنٹ
 smart-window-model-learn-link = ماڈلاں بارے ڄاݨو
+smart-window-model-auto =
+    .description = { -smart-window-brand-name } تہاݙے کم کیتے سب توں چنگا ماڈل چُݨدے
+    .label = خودکار ماڈل
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection
@@ -60,6 +66,9 @@ smart-window-model-custom-save-confirmation = ماڈل دیاں تفصیلاں �
 ai-window-memories-section =
     .description = { -brand-short-name } تہاݙی سرگرمی توں سکھ کے یاداں بݨا سڳدے۔ اے جواباں کوں ذاتی بݨاوݨ اچ مدد ݙیندن تے تہاݙے ڈیوائس تے مقامی طور تے محفوظ ہوندن۔
     .label = میموری
+ai-window-memories-section-v2 =
+    .description = { -brand-short-name } تہاݙی سرگرمی توں یاداں بݨاوݨ سکھ سڳدے۔ او تہاݙا تجربہ مطابق بݨاوݨ وچ مدد کیتے ورتیاں ویندیاں ہن تے تہاݙے آلے تے مقامی محفوظ ہن۔
+    .label = یاداں
 ai-window-learn-from-chat-activity =
     .label = { -smart-window-brand-name(plural-form: "true") } اچ چیٹاں توں سکھو
 ai-window-learn-from-browsing-activity =
@@ -99,4 +108,10 @@ smart-window-model-personal-v2 =
     .label = { $shortName }: ذاتی
 smart-window-model-qwen =
     .description = مختلف قسماں دے کماں کیتے تیار۔ پورا ناں: { $ownerName } دا { $model }۔
+    .label = { $shortName }
+smart-window-model-mistral =
+    .description = جے تسیں ٻہوں زباناں وچ چیٹ تے براؤز کریندے او تاں چنگا ہے۔ مکمل ناں: { $model } بذریعہ { $ownerName }
+    .label = { $shortName }
+smart-window-model-gemini =
+    .description = تیز جواب جݙاں تسیں تیز ودھدے او۔ مکمل ناں: { $model } بذریعہ { $ownerName }
     .label = { $shortName }

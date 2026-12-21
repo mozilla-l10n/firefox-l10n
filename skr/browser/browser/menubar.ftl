@@ -90,6 +90,8 @@ menu-file-close =
 menu-file-close-window =
     .label = ونڈو بند کرو
     .accesskey = d
+menu-file-close-all-windows =
+    .label = ساریاں ونڈوز بند کرو
 menu-file-save-page =
     .label = صفحہ محفوظ کرو بطور…
     .accesskey = A
@@ -132,6 +134,9 @@ menu-edit-find-in-page =
 menu-edit-find-again =
     .label = دوبارہ ڳولو
     .accesskey = g
+menu-edit-find-selection =
+    .label = لبھݨ کیتے چوݨ ورتو
+    .accesskey = S
 menu-edit-bidi-switch-text-direction =
     .label = متن دا رخ بدالو
     .accesskey = w
@@ -141,6 +146,12 @@ menu-edit-bidi-switch-text-direction =
 
 menu-edit-find-submenu =
     .label = لبھو
+menu-edit-find-next =
+    .label = اڳلا لبھو
+menu-edit-find-previous =
+    .label = پچھلا لبھو
+menu-edit-use-selection-for-find =
+    .label = لبھݨ کیتے چوݨ ورتو
 
 ## View Menu
 

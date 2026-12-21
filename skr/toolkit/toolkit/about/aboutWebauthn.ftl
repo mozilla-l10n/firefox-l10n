@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = PIN  منیجمنٹ
 about-webauthn-credential-management-section-title = سنداں منیج کرو
 about-webauthn-pin-required-section-title = پن ضروری ہے
 about-webauthn-confirm-deletion-section-title = مٹاوݨ دی تصدیق کرو
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = لاگنگ
 # Registered biometric features for authentication. Mostly, but not exclusively, fingerprints.
 about-webauthn-bio-enrollment-section-title = بائیومیٹرک اندراج
 
@@ -31,6 +33,9 @@ about-webauthn-text-non-ctap2-device = اختیارات دا نظم کرݨ کن�
 about-webauthn-text-not-available = اِیں پلیٹ فارم اُتے دستیاب کائنی۔
 about-webauthn-bio-enrollment-list-subsection-title = اندراجات:
 about-webauthn-add-bio-enrollment-section-title = نویں اندراج شامل کرو
+about-webauthn-logging-warning = لاگ وچ ذاتی معلومات ہو سڳدی ہے، جیویں صارف ناں، اکاؤنٹ شناختاں تے ویب سائٹ پتے۔ سانجھا کرݨ توں پہلے اینکوں جانچو۔
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = ایہ صرف { -brand-short-name } دے مقامی CTAP عمل درآمد دیاں درخواستاں لاگ کریندے۔ ایہ پلیٹ فارم WebAuthn APIs یاں براؤزر ایکسٹینشنز دیاں درخواستاں لاگ کائنی کریندا۔
 
 ## Results label
 
@@ -121,6 +126,10 @@ about-webauthn-auth-option-null = سہارا تھیا کائنی
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = وینڈر پروٹو ٹائپ کنفگ کمانڈز
+about-webauthn-auth-info-attestation-formats = تصدیق فارمیٹ
+about-webauthn-auth-info-uv-count-since-last-pin-entry = آخری PIN داخلے بعد صارف تصدیق گنتی
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = ٻیا مقرر کرݨ کیتے لمسا چھوہݨ
 about-webauthn-auth-info-remaining-discoverable-credentials = بقایا قابلِ دریافت سنداں
 about-webauthn-auth-info-certifications = تصدیق نامے
 about-webauthn-auth-info-uv-modality = صارف دی توثیق دا طریقہ

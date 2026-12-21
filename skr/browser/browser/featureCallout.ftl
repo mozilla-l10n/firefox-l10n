@@ -198,6 +198,9 @@ tab-groups-2026-onboarding-cta-button = گروپ بݨاؤ
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.
 
+closed-browser-notifications-callout-title = { -brand-short-name } بند ہووݨ تے ویب اطلاعاں گھنو
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = جنہاں سائٹاں کوں تسیں اجازت ݙیندے او او ہݨ اطلاعاں بھیج سڳدیاں ہن جݙاں { -brand-short-name } بند ہووے۔ <a data-l10n-name="learn-more">مزید ڄاݨو</a>
 # Opens the notification settings.
 closed-browser-notifications-callout-manage-button = بندوبست کرو
 # Stops notifications from being delivered while the browser is closed.

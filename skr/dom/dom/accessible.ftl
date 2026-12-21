@@ -41,6 +41,10 @@ a11y-landmark-region = علاقہ
 a11y-landmark-main = مین
 a11y-landmark-navigation = نیویگیشن
 a11y-landmark-search = ڳولو
+# The role description for a section footer.
+a11y-role-section-footer = سیکشن فوٹر
+# The role description for a section header.
+a11y-role-section-header = سیکشن ہیڈر
 
 ## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
 ## (TalkBack).
@@ -148,5 +152,7 @@ a11y-android-state-partially-checked = جزوی طور تے چیک تھیا
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
 
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Command
 # The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
 a11y-key-option = اختیار

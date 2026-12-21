@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = ٹر�
 layout-compositor-animation-warning-opacity-frame-inactive = کمپوزیٹر تے اینیمیشن نہیں چلائی ونڄ سڳدی کیوں جو فریم کوں 'مبہم' اینیمیشن کیتے فعال نشان زد نہیں کیتا ڳیا۔
 layout-compositor-animation-warning-has-rendering-observer = اینیمیشن کمپوزیٹر تے نہیں چلائی ونڄ سڳدی کیوں جو عنصر وِچ رینڈرنگ مبصر ہن (-moz-element یا SVG کلپنگ/ماسکنگ)
 layout-compositor-animation-warning-has-current-color = 'بیک گراؤنڈ کلر' دی اینیمیشنز 'موجودہ رنگ' دی فریم دے نال کمپوزیٹر تے نہیں چلایاں ونڄ سڳدیاں۔
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = ممکنہ اینکر تے انہاں دے آباؤ اجداد دیاں متحرک تصویراں کمپوزٹر تے کائنی چل سڳدیاں
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
@@ -60,6 +61,8 @@ layout-compositor-animation-warning-has-current-color = 'بیک گراؤنڈ ک�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = CSS پڑھݨ وچ غلطی۔
 css-declaration-dropped = اعلامیہ ختم کر ݙتا ڳیا۔
 css-declaration-skipped = اڳلے اعلامیہ تے چھوڑ ݙتا ڳیا۔
 css-declaration-expected = ہوکا متوقع لیکن '{ $snippet }' ملیا۔
@@ -71,6 +74,7 @@ css-namespace-unexpected-token = @namespace دے اندر غیر متوقع ٹو
 css-keyframes-bad-name = @keyframes اصول دے ناں کیتے متوقع شناخت کنندہ۔
 css-import-rule-disallowed = @import دے ضابطے ہالی تائیں تعمیر شدہ سٹائل شیٹاں وِچ درست کائنی۔
 css-unknown-font-face-descriptor = @font-face اصول وِچ اݨ ڄاتا وضاحت کنندہ '{ $snippet }'۔
+css-unknown-view-transition-descriptor = @view-transition قاعدے وچ نامعلوم وضاحت کنندہ ‘{ $snippet }’۔
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

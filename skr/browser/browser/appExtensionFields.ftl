@@ -77,3 +77,5 @@ extension-classic-yellow-name = پیلا
 extension-classic-red-name = لال
 # Name for an orange theme.
 extension-classic-orange-name = نارنجی
+# Name for a pure black theme, optimized for OLED screens.
+extension-classic-oled-name = OLED Black

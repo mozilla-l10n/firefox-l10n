@@ -83,6 +83,8 @@ memory-snapshot-delete-button =
 memory-snapshot-save-window-title = سنیپ شاٹ ہتھیکڑا کرو
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = سنیپ شاٹ درآمد کرو
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = { -brand-product-name } سنیپ شاٹ
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
@@ -181,6 +183,18 @@ memory-tree-item-root = (پاڑ)
 
 memory-shortest-paths-header = برقرار رکھݨ والے رستے (گاربیج کولیکٹر روٹس کنوں)
 memory-shortest-paths-select-node = ہک چیز کوں اوندے برقرار رکھݨ کیتے رستے ݙیکھݨ کیتے منتخب کرو۔
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } شے
+       *[other] { NUMBER($count, useGrouping: "false") } شیواں
+    }
 
 ## Sizes displayed in a block of the tree map.
 ## Variables:

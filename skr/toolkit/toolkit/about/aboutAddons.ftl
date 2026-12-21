@@ -273,6 +273,9 @@ colorway-removal-notice-button = اپ ڈیٹ شدہ کلر ویز تھیمز ح�
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = تہاݙیاں ونڈوز کنٹراسٹ سیٹنگز { -brand-short-name } تھیمز اُتے غالب آ ڳئیاں ہن۔ { -brand-short-name } وچ تھیمز ورتݨ کیتے ایہ سیٹنگز بند کرو۔
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name } دے اپݨے اندرونی ہلکے تے شوخ تھیمز ہن جیہڑے تہاݙے نظام ترتیباں دے پابند ہن۔
 privacy-policy = رازداری پالیسی
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:
@@ -321,6 +324,8 @@ release-notes-addon-button = ریلیز نوٹ
 permissions-addon-button = اجازتاں
 extension-enabled-heading = فعال تھیا
 extension-disabled-heading = غیرفعال تھیا
+theme-enabled-heading2 =
+    .heading = فعال تھیم
 theme-disabled-heading3 =
     .heading = ہتھکڑے تھئے تھیم
 theme-enabled-heading = فعال تھیا
@@ -602,6 +607,11 @@ themes-mode =
 # Heading for the in-product themes picker section in about:addons
 aboutaddons-themes-picker-heading =
     .heading = تھیمز { -brand-product-name }
+# Heading for the section of the themes picker listing the classic themes
+# (a selection of official Firefox themes from previous Firefox releases,
+# for users who prefer a gradient-free look).
+aboutaddons-classic-themes-heading =
+    .heading = کلاسک تھیمز
 # Show more / show less button at the bottom of the themes picker
 aboutaddons-themes-picker-see-more = بیا ݙیکھو
 aboutaddons-themes-picker-see-less = گھٹ ݙکھاؤ

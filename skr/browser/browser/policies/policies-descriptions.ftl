@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = فائل سلیکشن ڈائیلاگ دی ا�
 policy-AppAutoUpdate = خودکار ایپلیکیشن اپ ڈیٹ کوں فعال یا غیر فعال کرو۔
 policy-AppUpdatePin = { -brand-short-name } کوں مخصوص ورژن کنوں اڳوں تے اپ ڈیٹ تھیوݨ کنوں روکو۔
 policy-AppUpdateURL = حسب ضرورت ایپ اپ ڈیٹ URL سیٹ کرو۔
+policy-Authentication2 = انہاں ویب سائٹاں کیتے مربوط تصدیق مقرر کرو جیہڑیاں ایندی حمایت کریندیاں ہن، تے کیہڑیاں HTTP تصدیق سکیماں بند ہن۔
 policy-Authentication = ایندی حمایت کرݨ والیاں ویب سائٹاں کیتے مربوط تصدیق کوں ترتیب ݙیو۔
 policy-AutofillAddressEnabled = پتیاں کِیتے خود کار طریقے نال پُر کرݨ فعال کرو۔
 policy-AutofillCreditCardEnabled = ادائیگی دے طریقیاں کِیتے خود کار طریقے نال پُر کرݨ فعال کرو۔
@@ -38,6 +39,7 @@ policy-ClearOnShutdown = جڈاں { -brand-short-name } بند تھیوے، تا
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = TLS کیتے CNSA 2.0 ML-KEM-1024 کی ایگریمنٹ کوں فعال کرو۔
+policy-CompressionDictionaryTransportEnabled = HTTP کمپریشن لغتاں چالو یاں بند کرو۔
 policy-ContentAnalysis = ڈیٹا نقصان کنوں بچاء آلے ایجنٹ نال رابطہ کوں فعال یا غیر فعال کرو۔
 policy-Cookies = ویب سائٹس کوں کوکیز سیٹ کرݨ دی اجازت ݙیو یا انکار کرو۔
 # Containers in this context is referring to container tabs in Firefox.
@@ -89,6 +91,9 @@ policy-EnableTrackingProtection = مواد بلاک کرݨ کوں فعال یا 
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = انکرپٹڈ میڈیا ایکسٹینشنز کوں فعال یا غیر فعال کرو اتے اختیاری طور تے اینکوں لاک کرو۔
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = ڈومینز تے مخصوص فائل دیاں ونکیاں کیتے فائل ایکسٹینشن دی بنیاد تے وارننگز کوں غیر فعال کرو۔
+policy-ExtensionInstallAllowlist = ایکسٹینشن IDs جیہڑیاں ایکسٹینشن انسٹال روک فہرست وچ “*” نال ساریاں ایکسٹینشنز روکݨ توں مستثنیٰ ہن۔
+policy-ExtensionInstallBlocklist = ایکسٹینشن IDs جیہڑیاں انسٹال کائنی تھی سڳدیاں۔ ساریاں ایکسٹینشنز روکݨ کیتے “*” ورتو۔
+policy-ExtensionInstallForcelist = ایکسٹینشن IDs جیہڑیاں خودکار انسٹال تھیندیاں ہن تے بند یاں ہٹائیاں کائنی ونڄ سڳدیاں۔
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

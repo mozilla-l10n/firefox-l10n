@@ -51,3 +51,21 @@ dom-form-validation-step-mismatch-one-value = براہ مہربانی ہک در�
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = براہ مہربانی { $minimum } تے { $maximum } دے درمیان ہک قدر منتخب کرو۔
 dom-form-validation-bad-input-number = براہ مہربانی ہک نمبر درج کرو:
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long =
+    { $maxLength ->
+        [one] مہربانی کرکے ایہ متن { $maxLengthText } حرف یاں گھٹ تئیں مختصر کرو (موجودہ لمبائی: { $textLength })۔
+       *[other] مہربانی کرکے ایہ متن { $maxLengthText } حروف یاں گھٹ تئیں مختصر کرو (موجودہ لمبائی: { $textLength })۔
+    }
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short =
+    { $minLength ->
+        [one] مہربانی کرکے گھٹ توں گھٹ { $minLengthText } حرف ورتو (موجودہ لمبائی: { $textLength })۔
+       *[other] مہربانی کرکے گھٹ توں گھٹ { $minLengthText } حروف ورتو (موجودہ لمبائی: { $textLength })۔
+    }

@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = ٻئے براؤزر ک�
 about-logins-menu-menuitem-import-from-a-file = فائل کنوں درآمد کرو…
 about-logins-menu-menuitem-export-logins2 = پاس ورڈز برآمد کرو۔۔۔
 about-logins-menu-menuitem-remove-all-logins2 = سارے پاس ورڈ ہٹاؤ۔۔۔
+about-logins-menu-menuitem-delete-all-logins = سارے پاسورڈ مٹاؤ…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] اختیارات
@@ -179,6 +180,8 @@ about-logins-confirm-delete-dialog-title = پاس ورڈ ہٹاؤں؟
 about-logins-confirm-delete-dialog-title2 = پاسورڈ مٹاؤ؟
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = تساں ایہ عمل واپس نہوے کر سڳدے۔
+# Message for modal to confirm the deletion of one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-message2 = ایہ اینکوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
 about-logins-confirm-remove-dialog-confirm-button = ہٹاؤ
 # Confirm button for the modal to delete one saved password when per-device sync is enabled
 about-logins-confirm-delete-dialog-confirm-button = مٹاؤ
@@ -206,6 +209,13 @@ about-logins-confirm-remove-all-dialog-checkbox-label2 =
         [one] جیہا، پاس ورڈ ہٹاؤ
        *[other] جیہا، پاس ورڈز ہٹاؤ
     }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [1] ہا، پاسورڈ مٹاؤ
+        [one] ہا، پاسورڈ مٹاؤ
+       *[other] ہا، پاسورڈاں مٹاؤ
+    }
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =
     { $count ->
@@ -225,12 +235,25 @@ about-logins-confirm-remove-all-sync-dialog-title2 =
         [one] سبھے ڈیوائساں وِچوں { $count } پاس ورڈ ہَٹا ݙیؤں؟
        *[other] سبھے ڈیوائساں وِچوں { $count } سبّھے پاس ورڈز ہَٹا ݙیؤں؟
     }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] { $count } پاسورڈ مٹاوݨا ہے؟
+       *[other] { $count } پاسورڈاں مٹاوݨے ہن؟
+    }
 # Message for modal to confirm the removal of saved passwords when user IS synced.
 about-logins-confirm-remove-all-sync-dialog-message3 =
     { $count ->
         [1] اِیہ { -brand-short-name } وِچ محفوظ پاس ورڈ کوں سبّھے مطابقت پذیر ڈیوائساں وِچوں ہَٹا ݙیسی۔ اِیہ کئیں وی خلاف ورزی دیاں چِتاوݨیاں جہڑیاں اِتّھاں ظاہر تِھین٘دیاں ہِن کوں وید ہٹا ݙیسی۔ تُساں اِیں کارروائی کوں بَدل نِھیوے سڳدے۔
         [one] اِیہ { -brand-short-name } وِچ محفوظ پاس ورڈ کوں سبّھے  مطابقت پذیر ڈیوائساں وِچوں ہَٹا ݙیسی۔ اِیہ کئیں وی خلاف ورزی دیاں چِتاوݨیاں جہڑیاں اِتّھاں ظاہر تِھین٘دیاں ہِن کوں وید ہٹا ݙیسی۔ تُساں اِیں کارروائی کوں بَدل نِھیوے سڳدے۔
        *[other] اِیہ { -brand-short-name } وِچ محفوظ سبھے پاس ورڈز کوں سبّھے مطابقت پذیر ڈیوائساں وِچوں ہَٹا ݙیسی۔ اِیہ کئیں وی خلاف ورزی دیاں چِتاوݨیاں جہڑیاں اِتّھاں ظاہر تِھین٘دیاں ہِن کوں وید ہٹا ݙیسی۔ تُساں اِیں کارروائی کوں بَدل نِھیوے سڳدے۔
+    }
+# Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
+about-logins-confirm-delete-all-sync-dialog-message =
+    { $count ->
+        [1] ایہ اینکوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
+        [one] ایہ اینکوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
+       *[other] ایہ انہاں کوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
     }
 
 ##

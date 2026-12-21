@@ -6,6 +6,11 @@ about-studies-page-title = مطالعے
 about-studies-status-enabled = ایہ کیا ہے؟ { -brand-short-name } وقتاً فوقتاً سٹڈیز انسٹال تے چلا سڳدا ہے۔
 about-studies-status-disabled = ایہ انہاں مطالعات دی تندیر ہے جنہاں وِچ تساں حصہ گھدا ہے۔ کوئی نویں اسٹڈیز کائنا چلسن۔
 about-studies-learn-more = ٻیا سِکھو
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] ترتیباں اپ ڈیٹ کرو
+       *[other] ترجیحاں اپ ڈیٹ کرو
+    }
 about-studies-list-no-studies = تساں کہیں مطالعہ وِچ حصہ نہیں گھدا۔
 # Title above a list of active studies
 about-studies-list-active-title = فعال مطالعے

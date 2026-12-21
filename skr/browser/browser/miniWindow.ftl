@@ -11,6 +11,11 @@ mini-window-close-button =
 mini-window-restore-button =
     .label = ٹیب واپس گھن آؤ
     .tooltiptext = ٹیب واپس گھن آؤ
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = ٹیب ونڈو وچ منتقل کرو
+    .tooltiptext = ٹیب ونڈو وچ منتقل کرو
 
 ## These strings are used as the label and tooltip for the button that mutes
 ## and unmutes the mini window's tab. The button only appears while the tab is
@@ -62,6 +67,18 @@ move-to-mini-window =
            *[other] منی ونڈو تے گھن ون٘ڄو
         }
     .accesskey = M
+# Moves full tabs to Mini Windows, one window per tab.
+# Appears as an option for the context menu "Move to"
+# Variables
+#  $tabCount (Number): The number of tabs that will be moved.
+move-to-mini-window-alt =
+    .label =
+        { $tabCount ->
+            [1] منی ونڈو
+            [one] منی ونڈو
+           *[other] منی ونڈوز
+        }
+    .accesskey = M
 
 ## These strings label the Screenshots overlay while it is being used to pick
 ## what to move into a Mini Window.
@@ -73,3 +90,7 @@ mini-window-overlay-instructions = منی ونڈو وچ گھن ون٘ڄݨ کیت
 ## Mini Window, shown alongside the Screenshots selection overlay.
 
 mini-window-panel-header = چُݨو جو منی ونڈو وچ کیا گھن ون٘ڄݨا ہے یا انتخاب کرو جو منی ونڈو وچ کیا منتقل کرن٘ا ہے
+# Selection for what to move to a Mini Window
+mini-window-panel-part-of-page = صفے دا حصہ
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = پورا صفحہ

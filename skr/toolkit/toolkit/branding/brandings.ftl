@@ -29,6 +29,7 @@
 -relay-brand-name = Firefox Relay
 -relay-brand-short-name = Relay
 -fakespot-brand-name = Fakespot
+-firefox-enterprise-brand-name = Firefox Enterprise
 -thunderbird-brand-name = Mozilla Thunderbird
 -thunderbird-brand-short-name = Thunderbird
 -mdn-brand-name = MDN Web Docs
@@ -58,4 +59,11 @@
     { $plural-form ->
         [true] سمارٹ ونڈوز
        *[false] سمارٹ ونڈو
+    }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Mozilla اکاؤنٹ
+       *[title] Mozilla اکاؤنٹ
     }

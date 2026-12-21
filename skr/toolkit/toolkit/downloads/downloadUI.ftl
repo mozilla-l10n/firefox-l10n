@@ -45,6 +45,48 @@ download-ui-cancel-downloads-ok =
        *[other] { $downloadsCount } ڈاؤن لوڈ منسوخ کرو
     }
 download-ui-confirm-cancel-button = منسوخ
+download-ui-confirm-quit-title =
+    { PLATFORM() ->
+        [windows]
+            { $downloadsCount ->
+                [1] 1 ڈاؤن لوڈ روکو تے { -brand-short-name } توں ٻاہر ونڄو؟
+                [one] 1 ڈاؤن لوڈ روکو تے { -brand-short-name } توں ٻاہر ونڄو؟
+               *[other] { $downloadsCount } ڈاؤن لوڈاں روکو تے { -brand-short-name } توں ٻاہر ونڄو؟
+            }
+       *[other]
+            { $downloadsCount ->
+                [1] 1 ڈاؤن لوڈ روکو تے { -brand-short-name } بند کرو؟
+                [one] 1 ڈاؤن لوڈ روکو تے { -brand-short-name } بند کرو؟
+               *[other] { $downloadsCount } ڈاؤن لوڈاں روکو تے { -brand-short-name } بند کرو؟
+            }
+    }
+download-ui-confirm-quit-message = { -brand-short-name } ٻیا کھلݨ تے ڈاؤن لوڈاں ٻیا شروع کرݨ دی کوشش کریسی، پر پیش رفت ضائع تھی سڳدی ہے۔
+download-ui-confirm-quit-button =
+    { PLATFORM() ->
+        [windows] { -brand-short-name } توں ٻاہر ونڄو
+       *[other] { -brand-short-name } بند کرو
+    }
+download-ui-confirm-offline-title =
+    { $downloadsCount ->
+        [1] 1 ڈاؤن لوڈ روکو تے آف لائن ونڄو؟
+        [one] 1 ڈاؤن لوڈ روکو تے آف لائن ونڄو؟
+       *[other] { $downloadsCount } ڈاؤن لوڈاں روکو تے آف لائن ونڄو؟
+    }
+download-ui-confirm-offline-message = { -brand-short-name } تہاݙے واپس آن لائن تھیوݨ تے ڈاؤن لوڈاں ٻیا شروع کرݨ دی کوشش کریسی، پر پیش رفت ضائع تھی سڳدی ہے۔
+download-ui-confirm-offline-button = آف لائن ونڄو
+download-ui-confirm-private-browsing-title =
+    { $downloadsCount ->
+        [1] 1 ڈاؤن لوڈ روکو تے ایہ نجی ونڈو بند کرو؟
+        [one] 1 ڈاؤن لوڈ روکو تے ایہ نجی ونڈو بند کرو؟
+       *[other] { $downloadsCount } ڈاؤن لوڈاں روکو تے ایہ نجی ونڈو بند کرو؟
+    }
+download-ui-confirm-private-browsing-message =
+    { $downloadsCount ->
+        [1] تسیں ایہ ڈاؤن لوڈ ٻیا شروع کائنی کر سڳسو۔
+        [one] تسیں ایہ ڈاؤن لوڈ ٻیا شروع کائنی کر سڳسو۔
+       *[other] تسیں ایہ ڈاؤن لوڈاں ٻیا شروع کائنی کر سڳسو۔
+    }
+download-ui-confirm-private-browsing-button = ونڈو بند کرو
 
 ##
 

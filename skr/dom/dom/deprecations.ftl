@@ -21,6 +21,9 @@ dom-deprecated-moz-orientation = mozOrientation فرسودہ ہے۔ ایندے �
 dom-deprecated-moz-orientation-change = onmozorientationchange فرسودہ ہے۔ ایندے بجائے orientation.onchange استعمال کرو۔
 dom-deprecated-moz-lock-orientation = mozLockOrientation() فرسودہ ہے۔ ایندے بجائے orientation.lock() استعمال کرو۔
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() فرسودہ ہے۔ ایندے بجائے orientation.unlock() استعمال کرو۔
+dom-deprecated-gamepad-hand = Gamepad.hand غیر معیاری تے پرانا ہے۔
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators غیر معیاری تے پرانا ہے۔
+dom-deprecated-gamepad-pose = Gamepad.pose غیر معیاری تے پرانا ہے۔
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
@@ -52,6 +55,8 @@ dom-deprecated-mathml-math-variant = MathML عناصر اُتّے “mathvariant
 dom-compat-hack-ckeditor4 = CKEditor 4 دی براؤزر کھوج نال مطابقت کیتے iframe لوڈ ایونٹ ٹائمنگ وچ تبدیلی کیتی ڳئی۔
 dom-compat-hack-gwt-rich-text-area = GWT RichTextArea دی براؤزر کھوج نال مطابقت کیتے iframe لوڈ ایونٹ ٹائمنگ وچ تبدیلی کیتی ڳئی۔
 dom-compat-hack-old-ze = ZE رچ ٹیکسٹ ایڈیٹر دے پراݨے ورژن نال مطابقت کیتے iframe لوڈ ایونٹ ٹائمنگ وچ تبدیلی کیتی ڳئی۔
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = Synology File Station دی براؤزر شناخت نال مطابقت کیتے DataTransfer.types وچ application/x-moz-file شامل کیتا ڳیا
 
 ## Testing-only messages. There's no need to translate them.
 

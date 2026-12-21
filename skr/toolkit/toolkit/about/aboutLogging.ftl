@@ -21,6 +21,7 @@ about-logging-copy-as-url = موجودہ سیٹنگز کوں URL دے طور ت�
 about-logging-url-copied = لاگنگ دیاں سیٹنگز کلپ بورڈ تے پہلے توں سیٹ URL دے طور تے کاپی تھی ڳئیاں۔
 about-logging-buttons-disabled = لاگنگ کوں ماحولیاتی متغیرات دے ذریعے ترتیب ݙتا ڳیا ہے، متحرک ترتیب دستیاب کائنی۔
 about-logging-some-elements-disabled = URL دے ذریعے لاگنگ کنفیگر کیتی ڳئی، کجھ کنفیگریشن آپشنز دستیاب کائنی۔
+about-logging-log-modules-required = لاگنگ شروع کرݨ کیتے لاگنگ پری سیٹ چُݨو یاں لاگ ماڈیول لکھو۔
 about-logging-info = معلومات:
 about-logging-log-modules-selection = لاگ ماڈیول دا انتخاب
 about-logging-new-log-modules = نویں لاگ ماڈیولز:
@@ -68,6 +69,11 @@ about-logging-preset-gfx-description = گرافکس مسائل دی تشخیص �
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = مائیکروسافٹ ونڈوز کِیتے مخصوص مسئلیاں دی تشخیص کِیتے ماڈیول لاگ کرو
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = ان پٹ طریقہ
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = کی بورڈ مسئلے تشخیص کرݨ کیتے لاگ ماڈیول، ان پٹ طریقہ ایڈیٹر (IME) سمیت
 about-logging-preset-custom-label = مخصوص
 about-logging-preset-custom-description = لاگ ماڈیولز دستی طور تے منتخب تھئے۔
 # Error handling

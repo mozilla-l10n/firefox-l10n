@@ -100,3 +100,8 @@ experimental-features-tab-context-menu-description = جڈاں تساں ہک ٹی
 # Resource Monitor
 experimental-features-resource-monitor =
     .label = ریسورس مانیٹر
+experimental-features-resource-monitor-description = اپݨے کھلے ٹیب کیتے اندازہ یادداشت تے CPU ورتݨ سائڈ بار وچ ݙیکھو، تے جیہڑے ٹیب تسیں کائنی ورتیندے انہاں کوں ان لوڈ کرکے وسائل آزاد کرو۔ <a data-l10n-name="connect">رائے سانجھی کرو</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = ‘صاف لنک نقل کرو’ کوں طے شدہ نقل اختیار بݨاؤ
+experimental-features-copy-clean-link-description = جݙاں تسیں لنک نقل کریندے او انہاں توں بکھالا تے ٹریکر خودکار صاف کرو، ‘صاف لنک نقل کرو’ خصوصیت کوں طے شدہ نقل بݨا کے۔

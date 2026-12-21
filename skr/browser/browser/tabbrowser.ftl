@@ -36,6 +36,11 @@ tab-splitview-splitter =
     .aria-label = سپلٹ ویو ٹیبز دا سائز تبدیل کرو
 tab-devtools-splitter =
     .aria-label = ڈویلپر ٹولز پینل دا سائز تبدیل کرو
+# Used for the "Add to Group" submenu when opened on a split view.
+# The split view's two tabs are added to the group together.
+tab-context-add-split-view-to-group =
+    .label = گروپ وچ ٹیب شامل کرو
+    .accesskey = G
 
 ## Tooltips for tab audio control
 ## Variables:
@@ -228,6 +233,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .aria-description = { $tabGroupName } — ٹیب گروپ
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — موجودہ ونڈو
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } — بند ٹیب گروپ
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — موجودہ ونڈو
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — موجودہ ونڈو
@@ -296,6 +305,14 @@ tab-context-move-tab-to-new-group =
             [1] ٹیب کوں نویں گروپ اچ شامل کرو
             [one] ٹیب کوں نویں گروپ اچ شامل کرو
            *[other] ٹیباں کوں نویں گروپ اچ شامل کرو
+        }
+    .accesskey = G
+tab-context-add-tab-to-group =
+    .label =
+        { $tabCount ->
+            [1] گروپ وچ شامل کرو
+            [one] گروپ وچ شامل کرو
+           *[other] گروپ وچ { $tabCount } ٹیب شامل کرو
         }
     .accesskey = G
 tab-context-move-tab-to-group =
@@ -447,6 +464,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = بیا پڑھو
 tab-note-panel-add-note-new-badge =
     .label = نواں
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = ایہ ٹیب سانجھا تھیندا پئے
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:
@@ -471,6 +491,10 @@ tab-context-open-in-split-view =
 # Separate the two split view tabs and display the tabs and their contents as normal
 tab-context-separate-split-view =
     .label = سپلٹ ویو علیحدہ کرو
+    .accesskey = t
+# Separate the two split view tabs and display the tabs and their contents as normal
+tab-context-separate-split-view-alt =
+    .label = ٹیب الڳ کرو
     .accesskey = t
 # Reverse the order of the two tabs in the split view
 tab-context-reverse-split-view =

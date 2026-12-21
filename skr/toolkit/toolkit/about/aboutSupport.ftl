@@ -369,6 +369,7 @@ sandbox-proc-type-content = مواد
 sandbox-proc-type-file = فائل مواد
 sandbox-proc-type-media-plugin = میڈیا پلگ ان
 sandbox-proc-type-data-decoder = ڈیٹا ڈی کوڈر
+sandbox-proc-type-utility = افادیت
 startup-cache-title = سٹارٹ اپ کیشے
 startup-cache-disk-cache-path = ڈسک کیشے دا راہ
 startup-cache-ignore-disk-cache = ڈسک کیشے کوں اہمیت نہ ݙیوو

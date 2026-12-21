@@ -96,15 +96,21 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = تساں جڈاں متن چݨسو تاں ایندا مینیو تساکوں نظر کائنی آوسی۔ ترتیبات <span data-l10n-name="chevron"></span> ٹیبز تے براؤزنگ وچ ونڄ کے ایکوں مڑ ݙکھاؤ۔
 genai-more-actions-manage-settings =
     .label = ترتیبات دا انتظام کرو
+genai-selection-callout-title = عمل چُݨݨ کیتے متن نمایاں کرو
+# "Search" and "Copy" are verbs.
+genai-selection-callout-text = جݙاں تسیں متن چُݨدے او تلاش یاں نقل کرو۔ <span data-l10n-name="more-actions">•••</span> مینو نال چُݨو کیہڑے عمل ظاہر تھیون۔
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = پچھو { $provider }
 genai-menu-new-badge = نواں
 genai-menu-summarize-page = صفحے دا خلاصہ
+genai-menu-summarize-with-ai = AI نال خلاصہ کرو
 genai-input-ask-smart-window =
     .placeholder = پچھو…
 genai-input-ask-generic =
     .placeholder = اے آئی چیٹ بوٹ کنوں پچھو۔۔۔
+genai-input-ask-ai =
+    .placeholder = AI توں پُچھو…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = { $provider } کنوں پچھو ۔۔۔

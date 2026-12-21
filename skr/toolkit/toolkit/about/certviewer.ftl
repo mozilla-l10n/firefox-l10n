@@ -71,8 +71,23 @@ certificate-viewer-timestamp = ٹائم سٹیمپ
 certificate-viewer-value = قدر
 certificate-viewer-version = ورشن
 certificate-viewer-business-category = کاروباری ونکی
+certificate-viewer-street-address = گلی پتہ
+certificate-viewer-postal-code = ڈاک کوڈ
+certificate-viewer-user-id = صارف ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = ڈومین جز
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = عنوان
+# The initials of a person's name.
+certificate-viewer-initials = ابتدائی حروف
+certificate-viewer-pseudonym = فرضی ناں
+certificate-viewer-description = تفصیل
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = ڈائریکٹری ناں
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = رجسٹرڈ ID
 certificate-viewer-subject-name = موضوع دا ناں
 certificate-viewer-issuer-name = جاری کنندہ دا ناں
 certificate-viewer-validity = درستگی

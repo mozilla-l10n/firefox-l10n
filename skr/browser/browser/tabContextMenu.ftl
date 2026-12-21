@@ -34,19 +34,41 @@ duplicate-tabs2 =
 close-tabs-to-the-start =
     .label = ٹیباں کوں کھٻے پاسوں بند کرو
     .accesskey = l
+# The following string is displayed on a menuitem ("Close Multiple") that closes the tabs from the start of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
+# In left-to-right languages this should use "Left" and in right-to-left languages this should use "Right".
+close-tabs-to-the-start-alt =
+    .label = سجے پاسے والے ٹیب
+    .accesskey = l
 close-tabs-to-the-start-vertical =
     .label = اُتے ٹیباں بند کرو
+    .accesskey = l
+# The following string is displayed on a menuitem ("Close Multiple") in vertical layout that closes the tabs from the currently targeted tab to the top of the tabstrip.
+close-tabs-to-the-start-vertical-alt =
+    .label = اتے والے ٹیب
     .accesskey = l
 # The following string is displayed on a menuitem that will close the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
 # In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
 close-tabs-to-the-end =
     .label = ٹیباں کوں سڄے پاسوں بند کرو
     .accesskey = i
+# The following string is displayed on a menuitem ("Close Multiple") that closes the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
+# In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
+close-tabs-to-the-end-alt =
+    .label = کھبے پاسے والے ٹیب
+    .accesskey = i
 close-tabs-to-the-end-vertical =
     .label = تلے ٹیباں بند کرو
     .accesskey = l
+# The following string is displayed on a menuitem ("Close Multiple") in vertical layout that closes the tabs from the currently targeted tab to the bottom of the tabstrip.
+close-tabs-to-the-end-vertical-alt =
+    .label = ہیٹھ والے ٹیب
+    .accesskey = i
 close-other-tabs =
     .label = ٻیاں ٹیباں بند کرو
+    .accesskey = o
+# The following string is displayed on a menuitem ("Close Multiple"), this closes all tabs in the tabstrip except for the selected tab.
+close-other-tabs-alt =
+    .label = ٻے سارے
     .accesskey = o
 reload-tabs =
     .label = ٹیباں دوبارہ لوڈ کرو
@@ -85,6 +107,9 @@ tab-context-open-in-new-container-tab =
 tab-context-open-in-new-container-tab2 =
     .label = نویں کنٹینر ٹیب اچ کھولو
     .accesskey = ن
+tab-context-open-in-container =
+    .label = کنٹینر وچ کھولو
+    .accesskey = e
 move-to-start =
     .label = منڈھ تے ونڄو
     .accesskey = S
@@ -176,6 +201,15 @@ tab-context-move-tabs =
         }
     .accesskey = v
 # Context menu option, highlighting this shows a submenu of potential destinations to move one or more tabs to (tab groups, windows, profiles, start, end, etc.)
+tab-context-move-tabs3 =
+    .label =
+        { $tabCount ->
+            [1] منتقل کرو
+            [one] منتقل کرو
+           *[other] { $tabCount } ٹیب منتقل کرو
+        }
+    .accesskey = v
+# Context menu option, highlighting this shows a submenu of potential destinations to move one or more tabs to (tab groups, windows, profiles, start, end, etc.)
 tab-context-move-tabs2 =
     .label =
         { $tabCount ->
@@ -188,6 +222,10 @@ tab-context-move-tabs2 =
 tab-context-move-split-view =
     .label = سپلٹ ویو موو کرو
     .accesskey = س
+# Context menu option, highlighting this shows a submenu of potential destinations to move two tabs of a split view together to (tab groups, windows, profiles, start, end, etc.)
+tab-context-move-split-view-alt =
+    .label = ٹیب منتقل کرو
+    .accesskey = v
 # The following string intentionally omits the word "Tab" from the singular and includes it in the plural.
 tab-context-send-to-device =
     .label =

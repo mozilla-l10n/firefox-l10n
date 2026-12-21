@@ -30,14 +30,22 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = ویب سائٹ شامل کرو
+containers-site-window-edit =
+    .title = ویب سائٹ تبدیل کرو
 containers-site-label =
     .label = ویب سائٹ
     .placeholder = example.com
 containers-site-container-label =
     .label = کنٹینر
+containers-site-include-subdomains =
+    .description = مثال: blog.mozilla.org
+    .label = ذیلی ڈومین شامل کرو
 containers-site-dialog =
     .buttonlabelaccept = محفوظ کرو
     .buttonaccesskeyaccept = S
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = درست ڈومین یاں ذیلی ڈومین لکھو، جیویں example.com یاں blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = صحیح تے محفوظ ویب سائٹ درج کرو

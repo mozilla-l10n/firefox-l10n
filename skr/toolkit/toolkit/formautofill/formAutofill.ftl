@@ -105,6 +105,12 @@ credit-card-doorhanger-card-details-name-2 = <span data-l10n-name="name">{ $name
 credit-card-capture-update-payment-method-button =
     .label = اپ ڈیٹ کرو
     .accessKey = ا
+credit-card-update-saved-payment-method-doorhanger-header = بچایا ادائیگی طریقہ اپ ڈیٹ کرو؟
+# Saves the submitted details as a new payment method instead of updating
+# the saved one.
+credit-card-capture-save-as-new-payment-method-button =
+    .label = نویں دے طور تے بچاؤ
+    .accessKey = S
 
 ## Used on the doorhanger when a saved card is submitted with a new or changed
 ## security code.

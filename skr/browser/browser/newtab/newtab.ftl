@@ -192,6 +192,9 @@ newtab-privacy-empty-state = { -brand-short-name } خودکار طریقے نا�
 # Here we are referring to the number of trackers blocked, which increases as the user browses.
 # An alternative can be "See a running total here"
 newtab-privacy-empty-state-tally = اتھاں ودھدا ہویا کُل ݙیکھو۔
+# Shorter empty-state copy for the small card, shown as two separate lines.
+newtab-privacy-empty-state-small-title = گھٹ ٹریکر، تیز براؤزنگ۔
+newtab-privacy-empty-state-small-message = روکݨ شروع کرݨ کیتے براؤز کرو۔
 
 ## Privacy widget — Enhanced Tracking Protection off state
 
@@ -295,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } ٹریکرز بلاک کیتے ڳئے۔ اے تساݙیاں شرطاں تے رازداری دی طرف وݙی ترقی ہے۔
     }
 newtab-privacy-message-milestone-total-cta = تحفظات ݙیکھو
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = گھٹ ٹریکر مطلب مزید رازداری۔
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (100+ ٹریکرز اَڄ بلاک کیتے ڳئے۔) گھٹ ٹریکرز دا مطلب ہے زیادہ رازداری۔
 newtab-privacy-message-daily-cap-cta = تحفظات ݙیکھو
@@ -546,6 +552,9 @@ newtab-travel-widget-open-menu-button =
     .title = سفر مینو کھولو
 # Context menu item linking to more information about the widget.
 newtab-travel-menu-learn-more = ٻیا سِکھو
+# Context menu item linking to the Kayak website, the provider of the
+# travel search. “Kayak” is a brand name and should not be translated.
+newtab-travel-menu-powered-by-kayak = Kayak ذریعے
 
 ## Strings for the Solitaire widget. Solitaire is a widget on New Tab where you
 ## can play solitaire, a card game for one player, also known as patience.
@@ -560,6 +569,34 @@ newtab-solitaire-widget-open-menu-button =
     .title = سولیٹئر مینیو کھولو
 # Context menu item linking to more information about the widget.
 newtab-solitaire-menu-learn-more = ٻیا سِکھو
+
+## Strings for the Wrexham AFC widget. Wrexham AFC is a football club from
+## Wrexham, Wales. For now, the widget is only expected to be shown in Welsh
+## and British English. “Wrexham AFC” is the club’s name. Use the name the
+## club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+
+# The widget's name. .title is its heading and accessible name, .label its
+# Customize panel toggle, and .menu-label the screen reader label of the
+# button that opens its menu.
+newtab-custom-widget-wrexhamafc =
+    .label = Wrexham AFC
+    .menu-label = Wrexham AFC مینو کھولو
+    .title = Wrexham AFC
+# Menu item opening a submenu that switches what the widget shows. “View” is a
+# noun here, as in “the view the widget shows”.
+newtab-widget-wrexhamafc-menu-view = نظارہ
+
+## Options in the View submenu, each switching the widget to a different view.
+## These are football terms: “Matches” shows the club’s latest or next match,
+## with its score once it has started; “Table” shows the league table, the
+## standings of the teams in the club’s league; and “Fixtures” lists the club’s
+## upcoming scheduled matches.
+
+newtab-widget-wrexhamafc-view-matches = میچ
+newtab-widget-wrexhamafc-view-table = ٹیبل
+newtab-widget-wrexhamafc-view-fixtures = فکسچر
+# Menu item opening the New Tab customize panel, where wallpapers are chosen.
+newtab-widget-wrexhamafc-menu-wallpapers = وال پیپر
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
@@ -777,6 +814,9 @@ newtab-discovery-empty-section-topstories-header = تساں وٹھیج پئے ا
 newtab-discovery-empty-section-topstories-content = ودھیک کہانیاں کیتے بعد اِچ دوبارہ پڑتال کریجو ۔
 newtab-discovery-empty-section-topstories-try-again-button = ولدا کوشش کرو
 newtab-discovery-empty-section-topstories-loading = لوڈ تھیندا پئے۔۔۔
+# Headline and body shown when stories fail to load, for example when offline or the server can’t be reached.
+newtab-discovery-empty-section-topstories-unavailable-header = کہانیاں ہݨ دستیاب کائنی
+newtab-discovery-empty-section-topstories-unavailable-body = اپݨا کنکشن جانچو یاں بعد وچ ٻیا کوشش کرو۔
 # Displays when a layout in a section took too long to fetch articles.
 newtab-discovery-empty-section-topstories-timed-out = اوہو! اساں ایں حصے کوں لڳ بھڳ لوڈ کر ݙتا ہے، پر سالم کینا۔
 
@@ -1077,6 +1117,23 @@ newtab-wallpaper-firefox-peak-dark = ڳہرے پس منظر تے کھبے کنا
 newtab-wallpaper-firefox-peak-light = ہلکے پس منظر تے کھبے کنارے تے ہِک لومڑی دا چہرہ
 newtab-wallpaper-firefox-sky-dark = رات دے آسمان تلے ڳہریاں جامنی پہاڑیاں
 newtab-wallpaper-firefox-sky-light = نرم آسمان تلے ہلکیاں پہاڑیاں
+# “Wrexham AFC” is the name of a football club. Use the name the club is known
+# by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+# "crest" refers to the football club's logo (team badge).
+newtab-wallpaper-firefox-wrexham = سرخ پس منظر تے Wrexham AFC نشان
+
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit ݙینھ ویلے تالاب وچ اندرونی ٹیوب تے تیرݨ آلا، دھپ عینک پاتی
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit رات ویلے تالاب وچ اندرونی ٹیوب تے تیرݨ آلا، دھپ عینک پاتی
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit روشن آسمان وچ شہر اسکائی لائن تے آتش بازی تھیندے ویلے پارٹی ہارن وجاوݨ آلا
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit رات آسمان تے شہر اسکائی لائن تے آتش بازی روشن تھیندے ویلے پارٹی ہارن وجاوݨ آلا
+newtab-wallpaper-firefox-seasonal-winter-light = Kit بنی ہوئی ٹوپی وچ، ݙینھ ویلے برف وچ لومڑی شکل برف آدمی ݙیکھݨ آلا
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit بنی ہوئی ٹوپی وچ، رات ویلے برف وچ لومڑی شکل برف آدمی ݙیکھݨ آلا
 
 ## Firefox
 
@@ -1314,6 +1371,12 @@ newtab-report-ads-reason-inappropriate =
     .label = ایہہ نامناسب ہے۔
 newtab-report-ads-reason-seen-it-too-many-times =
     .label = میں ایہہ ٻہوں واری ݙیکھ چُکیا ہاں۔
+newtab-report-ads-reason-scam =
+    .label = دھوکہ یاں فریب
+newtab-report-ads-reason-misleading =
+    .label = گمراہ کن یاں جھوٹے دعوے
+newtab-report-ads-reason-offensive =
+    .label = ناگوار یاں نامناسب
 newtab-report-content-wrong-category =
     .label = غلط کیٹیگری
 newtab-report-content-outdated =
@@ -1462,6 +1525,10 @@ newtab-widget-section-show-more =
 # allowing users to collapse it back to one row.
 newtab-widget-section-show-less =
     .label = گھٹ ویجٹس ݙکھاؤ
+# Shown in place of a widget's content when the widget could not be loaded.
+# The widget's name is shown and read out separately, just before this message,
+# so this message names no widget.
+newtab-widget-error-not-available = وجٹ دستیاب کائنی۔ بعد وچ ٻیا ݙیکھو۔
 newtab-widget-lists-name-default = چیک لسٹ
 
 ## Strings introduced by the Nova redesign of the Timer widget
@@ -1824,6 +1891,32 @@ newtab-nova-customization-callout-message = ہلکیاں یا گھاٹیاں ت�
 newtab-nova-customization-callout-primary-button =
     .label = اپݨی شکل چُݨو۔
 
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = آرام دے موسم کیتے نویں وال پیپر
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = برفیلے سردی ݙینھاں یاں چمکدار نویں سال جشن کیتے اپݨا انداز چُݨو۔
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = نویں وال پیپر گرمی دی چھینٹ لیندن
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = دھپ وچ ٻہݨ یاں نواں سال مناوݨ کیتے اپݨا انداز چُݨو۔
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = وال پیپر دریافت کرو
+
 ## Strings for the Clock widget
 
 # Context menu item: toggle the clock card off.
@@ -1840,6 +1933,21 @@ newtab-clock-widget-search-back-button =
 newtab-clock-widget-search-location-input2 =
     .aria-label = شہر ڳولو
     .placeholder = شہر ڳولو
+# "Nickname (optional)" refers to a custom, user-defined label for a saved location
+# (e.g., "Home", "Office", or "School") to make it easier to recognize.
+# Not to be translated as a legal name, username, or alias used for identity verification.
+# The description counts down as the user types.
+# Variables:
+#   $count (number) - How many more characters the nickname can have.
+newtab-clock-widget-input-nickname2 =
+    .aria-label = عرفی ناں (اختیاری)
+    .description =
+        { $count ->
+            [one] { $count } حرف باقی
+           *[other] { $count } حروف باقی
+        }
+    .label = عرفی ناں (اختیاری)
+    .placeholder = عرفی ناں شامل کرو
 newtab-clock-widget-search-location-input =
     .aria-label = شہر ڳولو
     .label = لوکیشن

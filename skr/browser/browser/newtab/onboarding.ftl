@@ -57,6 +57,16 @@ mr1-onboarding-theme-label-dark = شوخ
 mr1-onboarding-theme-label-alpenglow = ایلپینگلو
 onboarding-theme-primary-button-label = تھی ڳیا
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = متحرک تصویراں روکو
+onboarding-animations-play-button =
+    .label = متحرک تصویراں چلاؤ
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.
@@ -395,6 +405,9 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = اپݨے بند �
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = اپݨے ٹیب گروپس کوں کدھی وی “سب ٹیبز دی فہرست” مینیو توں ٻاہر کھولو۔
 tab-groups-onboarding-dismiss = ٹھیک ہے
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
+tab-groups-onboarding-auto-saved-title = ٹیب گروپ خودکار بچائے ویندن۔ انہاں کوں اتھاں لبھو۔
 
 ## Multi Profiles feature onboarding messages
 
@@ -559,6 +572,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = ہِک براؤزر ونڈو جے وچ ٹیبز اسکرین دے پاسے نکّے آئیکونز دے طور تے ݙکھائیاں ویندیاں ہن، ہِک نکّی سائڈبار وچ۔
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI ہمیشہ تہاݙی پسند ہے
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } AI خصوصیات ورتو
+onboarding-refresh-ai-killswitch-use-body = اندرونی ترجمے، ٹیب منظم کرݨ وچ مدد، تے مزید۔
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = اندرونی ترجمے، ٹیب منظم کرݨ وچ مدد، تے مزید۔
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = اندرونی ترجمے، ٹیب منظم کرݨ وچ مدد، تے مزید۔
+onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } AI خصوصیات روکو
+onboarding-refresh-ai-killswitch-block-body = AI خصوصیات تے انہاں دی تشہیر آلیاں پاپ اپ لُکاؤ۔
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = AI خصوصیات تے انہاں دی تشہیر آلیاں پاپ اپ لُکاؤ۔
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = AI خصوصیات تے انہاں دی تشہیر آلیاں پاپ اپ لُکاؤ۔
+onboarding-refresh-ai-killswitch-block-notice = AI کنٹرول Google تلاش نتیجیاں یاں جنہاں سائٹاں تے تسیں ویندے او انہاں دیاں AI خصوصیات تے اثر کائنی پوندا۔
+onboarding-refresh-ai-killswitch-block-notice-link = مزید تفصیل گھنو
+onboarding-refresh-primary-button-save-start = بچاؤ تے براؤزنگ شروع کرو
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = اپݨے سائڈ بار وچ AI کوں طاقت ݙیوݨ کیتے ماڈل چُݨو
+onboarding-refresh-dont-use-model-choice = { -brand-short-name } سائڈ بار وچ AI نہ ورتو
 
 ## Smart window switcher callout
 
@@ -618,3 +653,33 @@ welcome-back-onboarding-card-label-tabs = عمودی ٹیبز تے گروپس ن
 welcome-back-onboarding-card-label-vpn = بلٹ-اِن VPN نال لکیا رہو
 welcome-back-onboarding-card-label-pdf = PDFs تے ہائی لائٹ کرو، دستخط کرو تے کم کرو
 welcome-back-onboarding-card-tilebutton-label = آزماؤ
+
+## New Tab Onboarding cards
+
+hnt-card-import-header = سیکنڈاں وچ اپݨا { -brand-short-name } مقرر کرو
+hnt-card-import-body = ٻئے براؤزر توں اپݨے بک مارک، پاسورڈ، تے مزید لیاؤ۔
+hnt-card-import-primary-button = اپݨا ڈیٹا درآمد کرو
+hnt-card-default-body = { -brand-product-name } واحد وݙا براؤزر ہے جیہڑا تہاݙی حفاظت کیتے بݨایا ڳیا ہے، تہاݙی نگرانی کیتے کائنی۔
+hnt-card-default-primary-button = { -brand-short-name } نال لنک کھولو
+hnt-card-pin-header = { -brand-short-name } ہک کلک دور رکھو
+hnt-card-pin-body =
+    { PLATFORM() ->
+        [macos] اپݨے ڈاک توں محفوظ براؤزنگ وچ ٻیا ونڄو۔
+       *[other] اپݨے ٹاسک بار توں محفوظ براؤزنگ وچ ٻیا ونڄو۔
+    }
+hnt-card-mobile-header = اپݨے فون تے اندرونی حفاظت گھنو
+hnt-card-mobile-body = چلدے پھردے ودھ رازداری کیتے موبائل کیتے { -brand-product-name } ڈاؤن لوڈ کرو۔
+hnt-card-mobile-primary-button2 = موبائل کیتے { -brand-product-name } گھنو
+hnt-card-wallpaper-header = نواں وال پیپر چُݨو
+hnt-card-wallpaper-body = پسندیدہ پس منظر نال ایں سکرین کوں گھر جیہا محسوس کرواؤ۔
+hnt-card-wallpaper-primary-button = ذاتی بݨاوݨ شروع کرو
+hnt-card-taskbar-tabs-header = اپݨیاں پسندیدہ سائٹاں اپݨے Windows ٹاسک بار وچ شامل کرو
+hnt-card-taskbar-tabs-body = اپݨیاں سب توں زیادہ ویکھیاں سائٹاں ایپ جیہا کھولو، { -brand-product-name } دی ساریاں حفاظتاں نال۔
+hnt-card-taskbar-tabs-primary-button = ٹاسک بار وچ سائٹاں شامل کرو
+hnt-card-extensions-header = ایکسٹینشنز نال { -brand-short-name } ودھاؤ
+hnt-card-extensions-body = ساݙیاں سب توں پسندیدہ ایکسٹینشنز نال اپݨی براؤزنگ ذاتی بݨاؤ۔
+hnt-card-extensions-primary-button = دریافت کرو
+# "Do your thing" is an idiom meaning to do what you are interested in or skilled at,
+# rather than simply doing what everyone else does.
+hnt-card-last-card-header-start = سڀ مقرر۔ اپݨا کم کرو۔
+hnt-card-last-card-header-end = نگرانی حفاظت چالو ہے۔

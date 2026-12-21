@@ -17,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = تیڈے اصلی ای میل پتے کوں لکائیے رکھے تاں جو تیڈا ان باکس اسپام توں محفوظ رہے۔
     .label = { -relay-brand-name } ای میل ماسکس تجویز کرو
+preferences-window-lock-macos =
+    .description = { -brand-short-name } تہاݙے آلے پاسورڈ یاں پاسکی منگسی جݙاں تہاݙا کمپیوٹر مقفل تھیوے، سُمیوے، یاں سکرین سیور شروع کرے۔
+    .label = نجی ونڈوز خودکار مقفل کرو
+preferences-window-lock-windows =
+    .description = { -brand-short-name } تہاݙے آلے پاسورڈ یاں پاسکی منگسی تہاݙا کمپیوٹر مقفل تھیوݨ بعد۔
+    .label = نجی ونڈوز خودکار مقفل کرو
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -146,6 +152,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> کنٹرول کریندا ہے جو { -brand-short-name } انٹرنیٹ نال کیویں جڑدا ہے۔
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> تہاݙیاں DNS over HTTPS ترتیباں کنٹرول کریندے۔
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -234,6 +243,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = متعدد ٹیباں کوں بند کرݨ توں پہلے پچھو
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = نجی ونڈوز وچ ٻہوں ٹیب بند کرݨ توں پہلے پُچھو
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -279,6 +291,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = فعال رکھو
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = { $name } کنٹینر مٹاوݨا ہے؟
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } ایں کنٹینر وچ کھلا ٹیب بند کر ݙیسی تے ایندی کوکیز تے سائٹ ڈیٹا صاف کر ݙیسی۔ تسیں انہاں سائٹاں توں سائن آؤٹ تھی ویسو جیہڑیاں تسیں اتھاں ورتیندے ہائیوے۔
+       *[other] { -brand-short-name } ایں کنٹینر وچ کھلے { $tabCount } ٹیب بند کر ݙیسی تے ایندی کوکیز تے سائٹ ڈیٹا صاف کر ݙیسی۔ تسیں انہاں سائٹاں توں سائن آؤٹ تھی ویسو جیہڑیاں تسیں اتھاں ورتیندے ہائیوے۔
+    }
+containers-delete-alert-msg = { -brand-short-name } ایں کنٹینر دی کوکیز تے سائٹ ڈیٹا صاف کر ݙیسی۔ تسیں انہاں سائٹاں توں سائن آؤٹ تھی ویسو جیہڑیاں تسیں اتھاں ورتیندے ہائیوے۔
+containers-delete-alert-ok-button = مٹاؤ
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = ایں کنٹینر دی براؤزنگ ہسٹری کنٹینراں توں ٻاہر رکھی ویسی جے تسیں اینکوں مٹاوݨا نہ چُݨو۔
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] ایں کنٹینر توں براؤزنگ ہسٹری وی مٹاؤ ({ $pageCount } صفحہ)
+       *[other] ایں کنٹینر توں براؤزنگ ہسٹری وی مٹاؤ ({ $pageCount } صفحے)
+    }
 containers-remove-alert-title = ایہ کنٹینر ہٹاؤ؟
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -666,6 +703,9 @@ support-share-ideas =
 
 ## Firefox newsletter
 
+newsletter-settings-heading =
+    .description = طریقے، مشورے، تے خبراں گھنو تاں جو تہاݙا { -brand-product-name } تجربہ تہاݙے کیتے سب توں چنگا کم کرے۔
+    .label = { -brand-product-name } نیوز لیٹر
 newsletter-sign-up-link =
     .label = سائن اپ
 
@@ -1060,6 +1100,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = ویب سائٹ شامل کرو
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = ذیلی ڈومین سمیت
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = { $site } تبدیل کرو
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = { $site } مٹاؤ
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1192,6 +1243,9 @@ prefs-syncing-button =
 prefs-syncing-button-2 =
     .label = سینک تھیندا پئے …
     .title = ہݨیں سینک کرو
+# "Your sync choices" refers to the choices a user makes on what types of data they want to sync
+sync-cwts-migration-notification =
+    .message = تہاݙے ہم وقت چوݨ ہݨ صرف ایں آلے تے لاڳو تھیندن۔
 
 ## The list of things currently syncing.
 
@@ -1229,6 +1283,11 @@ sync-engine-bookmarks =
 sync-engine-history =
     .label = تاریخ
     .accesskey = r
+# This string is a modified noun (i.e. tabs that are open)
+sync-engine-tabs2 =
+    .label = کھلے ٹیب
+    .tooltiptext = تہاݙے ٻے آلیاں توں کھلے ٹیب
+    .accesskey = t
 sync-engine-tabs =
     .label = ٹیباں کھولو
     .tooltiptext = تمام سینکڈ ڈیوائساں تے کیا کھلیا پئے اوندی ہک تندیر
@@ -1237,6 +1296,22 @@ sync-engine-passwords =
     .label = پاس ورڈز
     .tooltiptext = پاس ورڈز جہڑے تساں محفوظ کیتے ہن
     .accesskey = P
+sync-engine-addresses2 =
+    .label = پتے
+    .tooltiptext = پتے جیہڑے تسیں { -brand-short-name } وچ بچائے ہن
+    .accesskey = e
+sync-engine-payment-methods3 =
+    .label = ادائیگی طریقے
+    .tooltiptext = ادائیگی طریقے جیہڑے تسیں بچائے ہن
+    .accesskey = n
+sync-engine-addons2 =
+    .label = ایڈ آنز
+    .tooltiptext = ایکسٹینشنز تے تھیمز جیہڑے تسیں ڈیسک ٹاپ کیتے { -brand-short-name } وچ شامل کیتے ہن
+    .accesskey = A
+sync-engine-settings2 =
+    .label = ترتیباں
+    .tooltiptext = جتھاں لاڳو تھیوے { -brand-short-name } ترتیباں
+    .accesskey = s
 sync-engine-addresses =
     .label = پتے
     .tooltiptext = تہاݙے ہتھیکڑے پوسٹل ایڈریس (صرف ڈیسک ٹاپ)
@@ -1505,6 +1580,26 @@ preferences-passwords-autofill-header =
 #   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
 payment-moz-box-item =
     .description = { $expDate }
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item when a security code is saved alongside
+# the card. Only the presence of a saved security code is ever shown, never the
+# code itself.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-with-security-code-3 =
+    .description = { $expDate } | { $securityCode } بچایا ڳیا
+    .label = { $cardNumber }
+# Used in place of payment-moz-box-item-with-security-code-3 for a card that has
+# a saved security code but no expiry date to show alongside it.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-security-code-only-3 =
+    .description = { $securityCode } بچایا ڳیا
     .label = { $cardNumber }
 addresses-group =
     .label = پتے تے بیا
@@ -1882,6 +1977,18 @@ notifications-list-header-state = اطلاع نامیاں دی اجازت ݙیو
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = ویب سائٹاں
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } کیتے اطلاعاں
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = { $site } ہٹاؤ
+    .title = ہٹاؤ
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1911,6 +2018,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = ہمیشہ
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = جݙاں { -brand-short-name } کھلا ہووے
 notifications-option-never =
     .label = کݙاہیں نہ
 # The website can send notifications. Used when notifications cannot be
@@ -1918,6 +2028,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = اجازت ݙیوو
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } ہمیشہ تے مقرر تھی ڳیا
+notifications-announce-allow = { $site } اجازت تے مقرر تھی ڳیا
+notifications-announce-when-open = { $site } جݙاں { -brand-short-name } کھلا ہووے تے مقرر تھی ڳیا
+notifications-announce-never = { $site } کݙاہیں کائنی تے مقرر تھی ڳیا
+notifications-announce-removed = { $site } ہٹا ݙتا ڳیا
 
 ## Privacy Section - Data Collection
 
@@ -2103,6 +2225,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = اپݨا منڈھلا DNS ریزالور ورتو۔
     .label = بند
+preferences-doh-advanced-button-on =
+    .description = DNS over HTTPS چالو ہے۔
+    .label = جدید ترتیباں
+preferences-doh-advanced-button-off =
+    .description = DNS over HTTPS بند ہے۔
+    .label = جدید ترتیباں
 preferences-doh-advanced-button =
     .label = ایڈوانسڈ سیٹنگز
 preferences-doh-advanced-section =
@@ -2124,6 +2252,16 @@ preferences-doh-fallback-label =
     .label = جڈاں محفوظ ڈی این ایس دستیاب نہ ہووے تاں میکوں ہمیشہ وارننگ ڈیو
 preferences-doh-status-item-off =
     .message = DNS over HTTPS بند اے۔
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS بند ہے
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = خودکار DNS over HTTPS { $region } وچ ہݨ دستیاب کائنی۔
+preferences-doh-off-reason-region-unknown = { -brand-short-name } تہاݙا علاقہ طے کائنی کر سڳیا۔
+preferences-doh-off-reason-user = تسیں ہیٹھ بند چُݨیا۔
+preferences-doh-off-reason-manual = about:config وچ ترجیح خودکار ترتیباں تے غالب ہے۔
+preferences-doh-off-reason-pending = { -brand-short-name } ہلے تہاݙا نیٹ ورک جانچیندا پئے۔
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2157,6 +2295,20 @@ preferences-doh-custom-provider-label =
     .aria-label = ہک کسٹم پرووائیڈر دا URL درج کرو۔
 preferences-doh-header2 =
     .heading = DNS اوور HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = تہاݙا نیٹ ورک Google SafeSearch لاڳو کریندے۔
+preferences-doh-heuristic-youtube = تہاݙا نیٹ ورک YouTube محدود موڈ لاڳو کریندے۔
+preferences-doh-heuristic-zscaler-canary = تہاݙا نیٹ ورک Zscaler Shift ورتیندے۔
+preferences-doh-heuristic-canary = تہاݙے نیٹ ورک { -brand-short-name } کوں آکھیا جو DNS over HTTPS نہ ورتے۔
+preferences-doh-heuristic-browser-parent = والدین کنٹرول چالو ہن۔
+preferences-doh-heuristic-policy = { -brand-short-name } تہاݙی تنظیم سنبھالیندی ہے۔
+preferences-doh-heuristic-vpn = VPN ورتیندا پئے۔
+preferences-doh-heuristic-proxy = پراکسی ورتیندی پئی ہے۔
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = تہاݙے نظام وچ ناں حل پالیسی ٹیبل قاعدے ہن۔
 
 ## Connection and software security section
 

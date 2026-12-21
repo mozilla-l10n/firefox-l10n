@@ -125,6 +125,15 @@ ipprotection-holiday-promo-primary-button = VPN کھولو
 ipprotection-holiday-promo-secondary-button = خارج کرو
 ipprotection-holiday-promo-title-1 = ٣١ جنوری تیکر بے شمار وی پی این مفت گھنو
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = لامحدود VPN ڈیٹا 31 جنوری کوں مکدے
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = عوامی Wi-Fi تے او یاں خریداری کریندے او؟ اپݨی براؤزنگ نجی رکھݨ وچ مدد کیتے VPN ورتو۔ تہاݙی { $maxUsage }GB ماہانہ حد 1 فروری کوں واپس آ ویسی۔
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -150,6 +159,12 @@ site-rules-status-heading = تساݙا رول
 site-rules-description-exclusion = VPN این سائٹ کیتے بند اے
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = VPN این سائٹ کیتے آن اے
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = ٻیاں سائٹاں کیتے VPN چالو ہے
+    .aria-label = ٻیاں سائٹاں کیتے VPN چالو ہے
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = ٻیاں سائٹاں کیتے VPN بند ہے
+    .aria-label = ٻیاں سائٹاں کیتے VPN بند ہے
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -183,6 +198,13 @@ ipprotection-connection-status-connecting-1 = VPN جُڑ رہیا اے…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = بند کرو
 
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = { DATETIME($endDate, day: "numeric", month: "long") } تئیں لامحدود بینڈوتھ
+ipprotection-unlimited-bandwidth-upgraded = لامحدود بینڈوتھ
+
 ## Location controls
 
 # The button displays the selected VPN location.
@@ -209,6 +231,16 @@ ipprotection-locations-subview-promo =
     .heading = { -mozilla-vpn-brand-name } نال حفاظت کوں بیا اڳاں گھن ونڄو
     .message = 300+ لوکیشناں وچوں چݨو تے 5 آلات تک اپݨیاں ساریاں ایپس دی حفاظت کرو۔
 ipprotection-locations-subview-promo-button = { -mozilla-vpn-brand-name } حاصل کرو
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = مزید جاہیں۔ مزید حفاظت۔
+    .message =
+        { $count ->
+            [one] { -brand-short-name } کوں اپݨا طے شدہ بݨاؤ تے { $count } مزید جاہ گھنو۔ تہاݙے لنک اتھاں کھلدن، جتھاں VPN اندرونی ہے۔
+           *[other] { -brand-short-name } کوں اپݨا طے شدہ بݨاؤ تے { $count } مزید جاہیں گھنو۔ تہاݙے لنک اتھاں کھلدن، جتھاں VPN اندرونی ہے۔
+        }
+ipprotection-locations-subview-set-default-promo-button = { -brand-short-name } نال لنک کھولو
 
 ## VPN paused state
 
@@ -228,6 +260,8 @@ ipprotection-connection-status-generic-error-try-again = مہربانی کر ک�
 ipprotection-connection-status-network-error-title-1 = اپݨا انٹرنیٹ کنکشن چیک کرو
     .aria-label = اپݨا انٹرنیٹ کنکشن چیک کرو
 ipprotection-connection-status-network-error-description = انٹرنیٹ نال جڑو، وت VPN چالو کرݨ دی کوشش کرو۔
+ipprotection-connection-status-blocked-error-title-2 = VPN نال جُڑ کائنی سڳیے
+    .aria-label = VPN نال جُڑ کائنی سڳیے
 ipprotection-connection-status-blocked-error-title-1 = VPN دستیاب کائنی
     .aria-label = VPN دستیاب کائنی
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -245,6 +279,15 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = تساں اپݨی VPN حد دے نیڑے پُڄ ڳئے ہو
     .message = تساکوں ایں مہینے { $usageLeft } MB وچوں { $maxUsage } GB باقی بچے ہن۔
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] تہاݙے کول { $additionalLocationsCount } مزید VPN جاہ ہے
+           *[other] تہاݙے کول { $additionalLocationsCount } مزید VPN جاہیں ہن
+        }
+    .message = { -brand-short-name } کوں اپݨا طے شدہ بݨاوݨ دا شکریہ۔ اساں مزید جاہیں شامل کیتیاں ہن جتھاں تسیں براؤز کر سڳدے او۔
 ipprotection-message-continuous-onboarding-intro = اپݨی لوکیشن لکاوݨ تے اپݨی براؤزنگ وچ اضافی انکرپشن شامل کرݨ کیتے VPN چالو کرو۔
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">VPN چالو کرݨ تے سیٹ کرو</a> ہر واری جݙاں تساں تحفظ دی ہِک اضافی تہہ کیتے { -brand-short-name } کھولیسو۔
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } یاد رکھیسی کہ تساں کیڑھیاں ویب سائٹاں VPN ورتݨ کیتے سیٹ کیتیاں ہن۔ ایناں کوں کِسے وی ویلھے <a data-l10n-name="setting-link">سیٹنگز</a> وچ اپ ڈیٹ کرو۔
@@ -461,5 +504,7 @@ vpn-error-page-keep-browsing = این سیشن وچ براؤز کرݨا جاری
 vpn-error-page-new-session = نواں سیشن شروع کرو
 vpn-paused-alert-close-tabs-button = سارے ٹیب بند کرو
 vpn-paused-alert-continue-wo-vpn-button = VPN توں بغیر جاری رکھو
+vpn-error-alert-title-1 = VPN تے قاعدے ہݨ کم کائنی کریندے پئے۔
+vpn-error-alert-body-1 = VPN چالو بند کرݨ مسئلہ ٹھیک کر سڳدے۔
 vpn-error-alert-title = VPN ہݨ ٹھیک کم نیں کر رہیا۔
 vpn-error-alert-body = ٻیا کوشش کرو۔

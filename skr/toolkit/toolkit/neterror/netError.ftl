@@ -14,6 +14,7 @@ neterror-dns-not-found-title = سرور نہیں لبھیا
 neterror-malformed-uri-page-title = غلط یوآرایل
 general-body-title = محتاط رہو۔ کجھ ٹھیک نہیں لگدا۔
 problem-with-this-site-title = ایسا لگدے جو ایں سائٹ اچ کوئی مسئلہ ہے
+neterror-http-auth-scheme-disabled-title = ایں سائٹ دا سائن ان طریقہ بند ہے
 
 ## Error page actions
 
@@ -69,6 +70,9 @@ neterror-search-cta-learn-more = ٻیا ڄاݨو
 ##
 
 neterror-pref-reset = ایویں لڳدا ہے جو تہاݙے نیٹ ورک دی سیکیورٹی دیاں ترتیباں ایندی وجہ بݨدیاں پیاں ہن۔ کیا تساں چاہندے او جو طے شدہ ترتیباں بحال تھیون؟
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } ایہ پتہ لوڈ کائنی کر سڳدا۔
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -94,6 +98,8 @@ neterror-short-desc-addon-blocked = تہاݙی حفاظت کیتے سائٹ بل
 neterror-short-desc-csp-blocked = ایں ورقے وِچ ہک مواد دی سیکیورٹی پالیسی ہے جیڑھی اینکوں ایں طراں بھریجݨ کنوں روکیندی ہے۔
 neterror-short-desc-xfo-blocked = ایں ورقے وِچ ہک ایکس فریم آپشنز پالیسی ہے جیڑھی اینکوں ایں تناظر وِچ بھری ہوئی ہووݨ کنوں روکیندی ہے۔
 neterror-short-desc-inadequate-security = ویب سائٹ سیکیورٹی دی ناکافی سطح تے ڳالھ مہاڑ کرݨ دی کوشش کیتی۔
+neterror-short-desc-network-protocol-error = { -brand-short-name } کوں نیٹ ورک پروٹوکول خلاف ورزی تھئی ہے جیہڑی مرمت کائنی تھی سڳدی۔
+neterror-short-desc-http-auth-scheme-disabled = سائٹ دی منگی تصدیق طریقہ تہاݙیاں کنکشن ترتیباں بند کر ݙتا ہے۔
 neterror-short-desc-basic-http-auth-disabled = کوئی سائٹ بݨ کے تہاݙیاں معلومات چوری کرݨ دی کوشش کر سڳدا اے۔ تہاݙیاں کنیکشن سیٹنگز وی غلط طریقے نال سیٹ تھی سڳدیاں ہن۔
 neterror-short-desc-denied-port-access = سیکورٹی وجوہات دی بنا تے ݙتے ڳئے پورٹ نمبر تائیں رسائی کوں غیر فعال کر ݙٹا ڳیا ہے۔
 neterror-short-desc-coop-coep = ایندا صفحہ لوڈ نہیں تھیا کیوں جو لڳدا اے کہ سیکیورٹی کنفیگریشن پچھلے صفحے نال نہیں ملدی۔
@@ -215,6 +221,7 @@ neterror-unsafe-content-type = براہ مہربانی ویب سائٹ دے ما
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } کوں { $hostname } تے اعتبار کینی کیوں جو کنکشن محفوظ کینی۔ URL کوں HTTPS اچ بدلݨ دی کوشش کرو۔
+neterror-http-auth-scheme-disabled = جے تہاکوں ایں سائٹ وچ سائن ان کرݨا ہے، اپݨے نظام منتظم نال رابطہ کرو۔
 neterror-nss-failure-not-verified = تساں جیڑھے ورقے کوں ݙیکھݨ دی کوشش کریندے پئے او اونکوں نہیں ݙکھایا ونڄ سڳدا کیوں جو وصول تھیوݨ والے ڈیٹا دی صداقت دی تصدیق نہیں تھی سڳی۔
 neterror-nss-failure-contact-website = براہ مہربانی ویب سائٹ دے مالکاں نال رابطہ کر تے انہاں کوں ایں مسئلے بارے ݙساؤ۔
 # Variables:
@@ -300,6 +307,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } نے ایہ ورقہ نئی�
 fp-neterror-blocked-by-policy-intro = تہاݙی تنظیم نے ایں صفحے یا ویب سائٹ تے رسائی روک ݙتی اے۔
 fp-neterror-http-auth-disabled-intro = سائٹ بݨ تے کوئی تہاݙا یوزرنیم، پاسورڈ، یا ای میل چوری کرݨ دی کوشش کر سڳدے۔
 fp-neterror-http-auth-disabled-secure-connection = ایں سائٹ کوں محفوظ کنکشن دی لوڑ اے، تے تساں ایندے تے ونجݨ واسطے کوئی استثنیٰ نئیں ݙے سڳدے۔
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> تہاکوں اوں طریقے نال سائن ان کرݨ کوں آکھیا جیہڑا تہاݙیاں کنکشن ترتیباں وچ بند ہے۔
 fp-neterror-why-did-this-happen = ایہ کیوں تھیا؟
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = لڳدا اے جو ایہ سائٹ پراݨا سافٹ ویئر استعمال کریندی پئی اے جیندے اچ سکیورٹی دے ڄاݨے ونڄݨ آلے مسئلے ہن۔
@@ -312,5 +322,10 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = URL کوں HTTPS اچ بد
 fp-neterror-coop-coep-why-did-this-happen-body = کݙیں کݙیں ویب سائٹاں ٻیاں سائٹاں نال غیر مطلوب تعامل توں بچاوݨ واسطے آپݨے واسطے حفاظتاں لڳیندیاں ہن۔
 fp-learn-more-about-https-connections = HTTPS کنکشنز بارے سکھو۔
 fp-neterror-vpn-error-title = VPN نال جڑ نہ سڳے
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = ٻیا جُڑݨ دی کوشش کرو۔ VPN جُڑے بغیر، { $hostname } تہاݙی جاہ ݙیکھ سڳدے۔
 fp-neterror-vpn-error-description = چند منٹ وچ بیا کوشش کرو۔
+fp-neterror-vpn-error-continue-button = VPN توں بغیر جاری رکھو
+    .accesskey = C
 fp-neterror-denied-port-access = ایہ پتہ ہک نیٹ ورک پورٹ استعمال کریندا ہے جیڑھا عام طور تے ویب براؤزنگ دے علاوہ ٻئے مقاصد کیتے استعمال تھیندا ہے۔ { -brand-short-name }  تہاݙے تحفظ دی درخواست کوں منسوخ کر ݙتا ہے۔

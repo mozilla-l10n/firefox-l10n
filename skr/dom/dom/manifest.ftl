@@ -45,6 +45,17 @@ dom-manifest-image-url-is-invalid = انڈیکس { $index } وِچ { $memberName
 # Example: "icons item at index 2 lacks a usable purpose. It will be ignored."
 dom-manifest-image-unusable = انڈیکس وِچ { $memberName } آئٹم { $index } وِچ قابل استعمال مقصد دی کمی ہے۔ اینکوں نظر انداز کر ݙتا ویسے۔
 # Variables:
+#   $memberName (String) - The name of the parent property that contains the unsupported value, e.g. "icons".
+#   $index (Number) - The index of the image object that has the unsupported value, starting from 0.
+#   $count (Number) - The number of unknown purposes.
+#   $purposes (String) - The list of unknown purposes, already formatted for the current locale, e.g. "a, b".
+# Example: "icons item at index 2 includes unsupported purposes: a, b."
+dom-manifest-image-unsupported-purposes =
+    { $count ->
+        [one] { $memberName } آئٹم انڈیکس { $index } وچ غیر حمایت یافتہ مقصد شامل ہے: { $purposes }۔
+       *[other] { $memberName } آئٹم انڈیکس { $index } وچ غیر حمایت یافتہ مقاصد شامل ہن: { $purposes }۔
+    }
+# Variables:
 #   $memberName (String) - The name of the parent property that has a repeated purpose, e.g. "icons".
 #   $index (Number) - The index of the image object that has the repeated purpose, starting from 0.
 #   $purposes (String) - The list of repeated purposes, already formatted for the current locale, e.g. "a, b".

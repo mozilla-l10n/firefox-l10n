@@ -208,6 +208,16 @@ action-log-searching-web-with-exa = ویب لبھی جا رہی ہے <a data-l10
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = ویب لبھی ڳئی <a data-l10n-name="exa-link">Exa</a> نال
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = سوال: { $query }
+# Shown instead of action-log-searched-web-with-exa when Exa both searched the
+# web and wrote the reply shown to the user, rather than the assistant answering
+# from the search results. Exa is the name of a third-party web search API and a
+# brand name that should not be translated. The <a> wraps "Exa" as a link to a
+# support article explaining the third-party web search integration.
+action-log-searched-and-answered-with-exa = <a data-l10n-name="exa-link">Exa</a> نال تلاش کرکے جواب ݙتا
 action-log-checking-memories = یادداشتاں چیک کیتیاں جا رہیاں ہن
 action-log-checked-memories = یادداشتاں چیک کیتیاں ڳیاں
 action-log-searching-settings = سیٹنگز لبھیاں جا رہیاں ہن
@@ -219,6 +229,10 @@ action-log-completed-steps =
         [one] 1 قدم مکمل تھیا
        *[other] { $count } قدم مکمل تھئے
     }
+# A step in the assistant action log, which lists the model used for the response.
+# Variables
+#   $model (String) - name of the model that answered
+action-log-picked-model = کم کیتے ماڈل چُݨیا: { $model }
 
 ## Assistant Loader
 

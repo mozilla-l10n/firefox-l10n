@@ -99,3 +99,5 @@ user-context-icon-circle =
     .label = نقطہ
 user-context-icon-fence =
     .label = لوڑھا
+user-context-icon-robot =
+    .label = روبوٹ

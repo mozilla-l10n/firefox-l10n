@@ -24,6 +24,8 @@ confirmation-hint-firefox-relay-mask-created = نواں ماسک تخلیق تھ
 confirmation-hint-firefox-relay-mask-reused = موجودہ ماسک ولدا ورتیجا!
 confirmation-hint-screenshot-copied = سکرین شاٹ نقل تھی ڳیا!
 confirmation-hint-tab-group-saved = ٹیب گروپ محفوظ تھی ڳیا
+# Shown after the tab groups button is removed from the toolbar. Points to the app menu where tab groups can still be found.
+confirmation-hint-tab-group-button-removed = ایں مینو وچ ٹیب گروپ لبھو
 # Variables:
 #   $tabCount (Number): The number of duplicate tabs closed, at least 1.
 confirmation-hint-duplicate-tabs-closed =

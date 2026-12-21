@@ -18,6 +18,30 @@ about-processes-shutdown-tab =
     .title = ٹیب بند کرو
 about-processes-unload-tab =
     .title = ٹیب اَن لوڈ کرو
+about-processes-reload-tab =
+    .title = ٹیب ٻیا لوڈ کرو
+about-processes-select-all-tabs =
+    .title = سارے ٹیب چُݨو
+# A site is the set of open tabs on one domain, e.g. example.com and its
+# subdomains.
+about-processes-expand-site =
+    .title = ایں سائٹ دے ٹیب ودھاؤ
+# See about-processes-expand-site for what a site is.
+about-processes-collapse-site =
+    .title = ایں سائٹ دے ٹیب بند کرو
+# See about-processes-expand-site for what a site is.
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-unload-site =
+    .title = { $site } توں ٹیب ان لوڈ کرو
+# Variables:
+#   $site (String) The site’s name, e.g. example.com.
+about-processes-reload-site =
+    .title = { $site } توں ٹیب ٻیا لوڈ کرو
+about-processes-expand-all-sites =
+    .title = سارے ودھاؤ
+about-processes-collapse-all-sites =
+    .title = سارے بند کرو
 # Profiler icons
 # Variables:
 #    $duration (Number) The time in seconds during which the profiler will be running.
@@ -28,12 +52,27 @@ about-processes-profile-process =
             [one] ایں عمل دے تمام تھریڈز کوں { $duration } سیکنڈ کیتے پروفائل کرو۔
            *[other] ایں عمل دے تمام تھریڈز کوں { $duration } سیکنڈ کیتے پروفائل کرو
         }
+# Search field above the tab list, filtering tabs by title or site. The
+# placeholder is shown inside the empty field.
+about-processes-search-tabs =
+    .aria-label = ٹیب گولو
+    .placeholder = ٹیب گولو
+# Shown in place of the tab list when a search matches no open tabs.
+# Variables:
+#   $query (String) The search text the user typed, unmodified.
+about-processes-search-no-results = “{ $query }” نال ملدا کوئی ٹیب کائنی لبھیا
 
 ## Column headers
 
 about-processes-column-name = ناں
 about-processes-column-memory-resident = میموری
 about-processes-column-cpu-total = CPU
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = سارے کوراں وچ کل CPU گنجائش دا فیصد۔ نال چلݨ آلے ٹیب اندازہ حصہ ݙکھیندن۔
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = نال چلݨ آلے ٹیب اپݨی یادداشت دا اندازہ حصہ ݙکھیندن۔
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = ساریاں کوراں تے CPU دی کل صلاحیت دا فیصد
@@ -127,6 +166,35 @@ about-processes-tab-count =
         [one] { $count } ٹیب
        *[other] { $count } ٹیب
     }
+# Selected-tab count shown in the groupby=tab view's bulk-action bar.
+# Variables:
+#   $count (Number) The number of selected tabs. Always ≥ 1.
+about-processes-bulk-selected-count =
+    { $count ->
+        [one] { $count } ٹیب چُݨیا ڳیا
+       *[other] { $count } ٹیب چُݨیے ڳئے
+    }
+# Shown next to a site’s label in a group header row.
+# Variables:
+#   $count (Number) The number of tabs in the site group.
+about-processes-site-tab-count =
+    { $count ->
+        [one] ({ $count } ٹیب)
+       *[other] ({ $count } ٹیبز)
+    }
+# Bulk-action bar icon button: clears the selection without acting on it.
+about-processes-bulk-cancel-selection =
+    .title = چوݨ منسوخ کرو
+# Bulk-action bar button: unloads every selected tab's content without
+# closing the tabs (see about-processes-unload-tab for the per-row version).
+about-processes-bulk-unload-tabs =
+    .label = ان لوڈ کرو
+# Bulk-action bar button: reloads every selected tab.
+about-processes-bulk-reload-tabs =
+    .label = ٻیا لوڈ کرو
+# Bulk-action bar button: closes every selected tab.
+about-processes-bulk-close-tabs =
+    .label = بند کرو
 # Single subframe
 # Variables:
 #   $url (String) The full url of this subframe.
@@ -199,6 +267,20 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
 # A tab’s memory of a gigabyte or more, shown to one decimal place.
 about-processes-tab-memory-gb = { NUMBER($total, maximumFractionDigits: 1, minimumFractionDigits: 1) }{ $totalUnit }
+# Tooltip for a CPU or memory figure that is an estimated share of a process.
+about-processes-tab-estimate-tooltip = اندازہ۔ نال چلݨ آلے ٹیب صرف گروپ دے طور تے ماپے ونڄ سڳدن، تاں ایہ عدد تقریبی ہے۔
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = اندازہ { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = اندازہ { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = اندازہ { about-processes-tab-memory-gb }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

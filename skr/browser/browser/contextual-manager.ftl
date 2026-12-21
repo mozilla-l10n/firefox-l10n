@@ -18,6 +18,7 @@ contextual-manager-passwords-command-import-from-browser = ٻئے براؤزر �
 contextual-manager-passwords-command-import = فائل کنوں درآمد کرو…
 contextual-manager-passwords-command-export = پاس ورڈز برآمد کرو
 contextual-manager-passwords-command-remove-all = سارے پاس ورڈ ہٹاؤ
+contextual-manager-passwords-command-delete-all = سارے پاسورڈ مٹاؤ
 contextual-manager-passwords-command-options = اختیارات
 contextual-manager-passwords-command-help = مدد
 contextual-manager-passwords-os-auth-dialog-caption = { -brand-full-name }
@@ -104,6 +105,13 @@ contextual-manager-passwords-remove-all-title =
         [one] پاس ورڈ مٹاؤ؟
        *[other] سارے { $total } پاس ورڈ مٹاؤ؟
     }
+# Confirm the deletion of all saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-title =
+    { $total ->
+        [one] { $total } پاسورڈ مٹاوݨا ہے؟
+       *[other] { $total } پاسورڈاں مٹاوݨے ہن؟
+    }
 # Checkbox label to confirm the removal of saved passwords
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-confirm =
@@ -143,6 +151,14 @@ contextual-manager-passwords-remove-all-message-sync =
         [1] ایہ او پاس ورڈ مٹا ݙیسی جیہڑا { -brand-short-name } وچ تساݙے سارے سنک کیتے ڳئے ڈیوائساں تے محفوظ ہے تے کوئی وی ڈیٹا لیک الرٹس وی مٹا ݙیسی۔ تساں ایں کوں واپس نئیں کر سڳدے۔
         [one] ایہ او پاس ورڈ مٹا ݙیسی جیہڑا { -brand-short-name } وچ تساݙے سارے سنک کیتے ڳئے ڈیوائساں تے محفوظ ہے تے کوئی وی ڈیٹا لیک الرٹس وی مٹا ݙیسی۔ تساں ایں کوں واپس نئیں کر سڳدے۔
        *[other] ایہ سارے پاس ورڈ مٹا ݙیسی جیہڑے { -brand-short-name } وچ تساݙے سارے سنک کیتے ڳئے ڈیوائساں تے محفوظ ہن تے کوئی وی ڈیٹا لیک الرٹس وی مٹا ݙیسی۔ تساں ایں کوں واپس نئیں کر سڳدے۔
+    }
+# Message for modal to confirm the deletion of all saved passwords when user HAS SYNC with per-device sync
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-message-sync =
+    { $total ->
+        [1] ایہ اینکوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
+        [one] ایہ اینکوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
+       *[other] ایہ انہاں کوں { -brand-short-name } توں ہر آلے تے مٹا ݙیندے جیہڑا تہاݙے پاسورڈ ہم وقت کریندے۔ تسیں ایہ واپس کائنی کر سڳدے۔
     }
 contextual-manager-passwords-origin-label = ویب سائٹ
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
@@ -187,6 +203,8 @@ contextual-manager-passwords-radiobutton-all = سارے ({ $total })
 contextual-manager-passwords-radiobutton-alerts = الرٹس ({ $total })
 # This message is displayed to make sure that a user wants to delete an existing login.
 contextual-manager-passwords-remove-login-card-title = پاس ورڈ ہٹاؤں؟
+# This message is displayed to make sure that a user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-title = پاسورڈ مٹاوݨا ہے؟
 # This message warns the user that deleting a login is permanent.
 contextual-manager-passwords-remove-login-card-message = تساں ایں کوں واپس نئیں کر سڳدے۔
 # This message gives the user an option to go back to the edit login form.
@@ -344,6 +362,14 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] ہا، پاس ورڈ ہٹاؤ
         [one] ہا، پاس ورڈ ہٹاؤ
        *[other] ہا، پاس ورڈز ہٹاؤ
+    }
+# Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-passwords-checkbox =
+    { $total ->
+        [1] ہا، پاسورڈ مٹاؤ
+        [one] ہا، پاسورڈ مٹاؤ
+       *[other] ہا، پاسورڈاں مٹاؤ
     }
 # This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
 contextual-manager-primary-password-reauth-header = اپݨے سنبھالے ہوئے پاس ورڈز ݙیکھݨ کیتے اپݨا پرائمری پاس ورڈ لکھو۔

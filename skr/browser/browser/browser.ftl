@@ -913,7 +913,21 @@ urlbar-result-dates-ends-today = { $name } · اج ختم تھیسی
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = پرواز حالت تجویزاں نہ ݙکھاؤ
+    .accesskey = o
+urlbar-result-flight-status-status-ontime = ویلے تے
+urlbar-result-flight-status-status-inflight = پرواز وچ
+urlbar-result-flight-status-status-arrived = پڄ ڳئی
 urlbar-result-flight-status-status-cancelled = منسوخ
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = { $departureEstimatedTime } تئیں دیر
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } باقی
 # Example: Los Angeles (LAX)
 # Variables:
 #   $city (string) - The city of the airport.
@@ -924,11 +938,36 @@ urlbar-result-flight-status-airport = { $city } ({ $code })
 #   $flightNumber (string) - The flight number.
 #   $airlineName (string) - The airline name.
 urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = پرواز حالت تجویزاں
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
 
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } بمقابلہ { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } کوں { $time } تے
+urlbar-result-sports-status-live = لائیو
 urlbar-result-sports-status-final = فائنل
+urlbar-result-menu-dont-show-sports = کھیل تجویزاں نہ ݙکھاؤ
+    .accesskey = o
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = کھیل تجویزاں
 
 ## Strings used for buttons in the urlbar
 
@@ -1027,6 +1066,14 @@ urlbar-view-context-menu-open-in-window2 = نویں ونڈو وچ کھولو
     .accesskey = N
 urlbar-view-context-menu-open-in-private-window2 = نویں پرائیویٹ ونڈو وچ کھولو
     .accesskey = P
+urlbar-view-context-menu-search-in-tab = نویں ٹیب وچ تلاش کرو
+    .accesskey = w
+urlbar-view-context-menu-search-in-container-tab = نویں کنٹینر ٹیب وچ تلاش کرو
+    .accesskey = i
+urlbar-view-context-menu-search-in-window = نویں ونڈو وچ تلاش کرو
+    .accesskey = N
+urlbar-view-context-menu-search-in-private-window = نویں نجی ونڈو وچ تلاش کرو
+    .accesskey = P
 # A checkable menu item that controls whether pressing the Tab key while
 # navigating the address bar results stops on each result's menu button. When
 # checked, the Tab key moves straight from one result to the next, skipping the
@@ -1054,6 +1101,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = حالیہ ڳولاں
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = شارٹ کٹ
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1227,6 +1279,7 @@ qrcode-save-button =
     .label = محفوظ
 qrcode-window-title = کیوآر کوڈ
 qrcode-dialog-title = کیوآر کوڈ
+qrcode-dialog-title-download-mobile = موبائل کیتے { -brand-product-name } ڈاؤن لوڈ کرو
 qrcode-image =
     .aria-label = کیوآر کوڈ
 qrcode-close-button =
@@ -1781,6 +1834,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = بہتر ٹریکنگ تحفظ آن اے
 trustpanel-etp-label-disabled = بہتر ٹریکنگ تحفظ آف اے
+trustpanel-etp-label-redesign = ودھائی ڳئی نگرانی حفاظت
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1791,6 +1845,9 @@ trustpanel-etp-toggle-off =
     .aria-label = بہتر ٹریکنگ تحفظ: { $host } کیتے آف
 trustpanel-etp-description-enabled = اگر ایں سائٹ تے کجھ ٹُٹا ہویا لڳے، تاں تحفظ بند کرݨ دی کوشش کرو۔
 trustpanel-etp-description-disabled = { -brand-product-name } سمجھدا اے کہ کمپنیاں کوں تہاݙا گھٹ پچھا کرݨا چاہیدا اے۔ جݙاں تسی تحفظ چالو کریندے ہو، اسی جتنا ہو سکے ٹریکرز کوں بلاک کریندے ہاں۔
+trustpanel-trackercount-label = ایڈریس بار وچ روکیے ٹریکر ݙکھاؤ
+trustpanel-trackercount-toggle =
+    .aria-label = ایڈریس بار وچ روکیے ٹریکر ݙکھاؤ
 trustpanel-connection-label-secure = کنکشن محفوظ اے
 trustpanel-connection-label-insecure = کنکشن محفوظ نئیں
 trustpanel-header-enabled = { -brand-product-name } چوکس اے
@@ -1800,7 +1857,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } کجھ مشک�
 trustpanel-header-disabled = تسی تحفظ بند کر ݙتا
 trustpanel-description-disabled = { -brand-product-name } چھٹی تے اے۔ اسی تحفظ واپس چالو کرݨ دا مشورہ ݙیندے ہاں۔
 trustpanel-clear-cookies-button = کوکیز تے سائٹ ڈیٹا صاف کرو
+trustpanel-delete-site-data-button = سائٹ ڈیٹا مٹاؤ
+trustpanel-fix-site-issue-button = سائٹ مسئلہ ٹھیک کرو
 trustpanel-privacy-link = پرائیویسی سیٹنگز
+trustpanel-manage-settings-button = ترتیباں سنبھالو
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1810,10 +1870,23 @@ trustpanel-clear-cookies-subview-button-clear = صاف کرو
 trustpanel-clear-cookies-subview-button-cancel = منسوخ
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = { $host } کیتے سائٹ ڈیٹا مٹاؤ
+trustpanel-clear-cookies-description-redesign = تسیں سائٹاں توں سائن آؤٹ تھی ویسو۔ ایہ خریداری ٹوکریاں صاف کر سڳدے۔
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = { $host } کیتے کنکشن تحفظ
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = { $host } کیتے کنکشن معلومات
+trustpanel-connection-secure = ایں سائٹ دا کنکشن محفوظ ہے۔
+trustpanel-connection-not-secure = ایں سائٹ دا کنکشن محفوظ کائنی۔
+trustpanel-connection-not-secure-description = پاسورڈ یاں کریڈٹ کارڈ جیہی معلومات لکھݨ توں پرہیز کرو تاں جو انہاں کوں چوری تھیوݨ توں بچایا ونڄ سڳے۔
 trustpanel-siteinformation-morelink = سائٹ بارے ہور معلومات
 trustpanel-blocker-see-all = سبھ ݙیکھو
+trustpanel-blocker-see-trackers-button = ٹریکر ݙیکھو
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1830,6 +1903,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } ٹریکر بلاک
        *[other] { $count } ٹریکرز بلاک
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] ایں سائٹ تے { $count } ٹریکر روکیا ڳیا
+       *[other] ایں سائٹ تے { $count } ٹریکر روکیے ڳئے
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = ایں سائٹ تے کوئی ٹریکر کائنی لبھیا
+urlbar-trust-icon-tracking-protection-off-tooltip = ایں سائٹ کیتے نگرانی حفاظت بند ہے
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1840,6 +1922,16 @@ trustpanel-tracking-header = { -brand-product-name } ایہہ چیزاں دی ا
 trustpanel-tracking-description = ٹریکرز دے بغیر، کجھ بٹݨ، فارم تے لاگ اِن فیلڈز کم نئیں کر سکدے۔
 trustpanel-insecure-section-header = تہاݙا کنکشن محفوظ نئیں
 trustpanel-insecure-description = جہڑا ڈیٹا تسی ایں سائٹ کوں بھیج رہے ہو، اوہ انکرپٹڈ نئیں۔ اینوں ݙٹھا، چوری کیتا یا تبدیل کیتا جا سکدا اے۔
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = سائٹ کم کائنی کریندی پئی؟ ایہ قدم آزماؤ۔
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = جے مسئلہ حل تھیندے تاں ݙیکھݨ کیتے ایہ بند کرو:
+trustpanel-report-broken-site-button = خراب سائٹ رپورٹ کرو
+trustpanel-report-broken-site-description = تہاݙی رپورٹ ساکوں ہر کہیں کیتے { -brand-short-name } بہتر بݨاوݨ وچ مدد کریندی ہے۔
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } کراس سائٹ ٹریکنگ کوکی
@@ -1924,6 +2016,31 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> ٹریکر ایں سائٹ تے بلاک تھیا
        *[other] <span data-l10n-name="count">{ $count }</span> ٹریکرز ایں سائٹ تے بلاک تھئے
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = رازداری جیہڑی تہاݙے کیتے کم کریندی ہے
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } کمپنیاں کیتے تہاݙے تے نظر رکھݨ اوکھا کریندے۔ ݙیکھݨ کیتے ڈھال کھولو جو اساں کیہڑے ٹریکر روکیے۔
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = ایکسٹینشنز
+trustpanel-site-issue-step-vpn = اندرونی VPN
+trustpanel-site-issue-step-etp = ودھائی ڳئی نگرانی حفاظت
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } ایں سائٹ تے <span data-l10n-name="count">{ $count }</span> ٹریکر روکیا
+       *[other] { -brand-short-name } ایں سائٹ تے <span data-l10n-name="count">{ $count }</span> ٹریکر روکیے
+    }
+trustpanel-blocker-description-redesign = ایہ ٹریکر تہاݙی براؤزنگ بارے معلومات جمع کرݨ توں روکے ڳئے۔
+trustpanel-no-trackers-header-redesign = ایں سائٹ تے کوئی ٹریکر کائنی لبھیا
+trustpanel-no-trackers-description-redesign = { -brand-short-name } ڄاتے ٹریکراں کیتے جانچیا تے کوئی کائنی لبھیا۔
+trustpanel-etp-off-description-redesign = حفاظتاں چالو کرو تے { -brand-short-name } ڄاتے ٹریکراں کوں تہاݙی براؤزنگ بارے معلومات جمع کرݨ توں روکسی۔
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = ایں سائٹ تے ڈیٹا کوں پڑھ تے تبدیل نوہے کر سڳدے
 origin-controls-state-quarantined = ایں سائٹ تے { -vendor-short-name } ولوں اجازت کائنی
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = ایں سائٹ تے تہاݙی تنظیم اجازت کائنی ݙیندی
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = ایں سائٹ تے { -vendor-short-name } اجازت کائنی ݙیندا
 origin-controls-state-always-on = ایں سائٹ تے ڈیٹا کوں ہمیشاں پڑھ تے تبدیل کر سڳدے او۔
 origin-controls-state-when-clicked = ڈیٹا کوں پڑھݨ تے تبدیل کرݨ کیتے اجازت درکار ہے۔
 origin-controls-state-hover-run-visit-only = صرف ایں دورے کیتے بھڄو
