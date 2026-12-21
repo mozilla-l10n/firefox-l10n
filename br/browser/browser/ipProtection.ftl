@@ -83,6 +83,8 @@ ipprotection-connection-status-try-again-button = Klask en-dro
 ip-protection-not-opted-in-button = Kregiñ ganti
 ip-protection-site-rules-header-1 =
     .heading = Merañ reolennoù ar VPN
+ip-protection-site-rules-delete-all-button =
+    .label = Dilemel an holl reolennoù
 
 ## IP Protection dialogs
 
@@ -94,6 +96,12 @@ ip-protection-site-rule-status-field =
     .label = Statud ar VPN
 ip-protection-delete-site-rule-cancel =
     .label = Nullañ
+ip-protection-delete-site-rule-confirm =
+    .label = Dilemel
+ip-protection-delete-all-site-rules-confirm =
+    .label = Dilemel an holl reolennoù
+# Shown in place of the delete confirmation when deleting a rule fails.
+ip-protection-delete-site-rule-error = Ne c’haller ket dilemel ar reolenn
 ip-protection-delete-site-rule-retry =
     .label = Klask en-dro
 

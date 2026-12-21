@@ -182,6 +182,8 @@ contextual-manager-passwords-delete-login-card-title = Dilemel ar ger-tremen?
 contextual-manager-passwords-remove-login-card-back-message = Distreiñ
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Dilemel
+# This message confirms that the user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-delete-button = Dilemel
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Nullañ
 contextual-manager-passwords-alert-back-button =
@@ -195,6 +197,9 @@ contextual-manager-passwords-title = Gerioù-tremen
 contextual-manager-passwords-create-label =
     .label = Ouzhpennañ ur ger-tremen
 contextual-manager-passwords-remove-label =
+    .title = Dilemel ar ger-tremen
+# Tooltip for the delete button in the edit password form when per-device sync is enabled
+contextual-manager-passwords-delete-label =
     .title = Dilemel ar ger-tremen
 contextual-manager-passwords-origin-field =
     .label = Chomlec’h al lec’hienn
@@ -278,6 +283,17 @@ contextual-manager-passwords-discard-changes-close-button = Serriñ
 contextual-manager-passwords-discard-changes-go-back-button = Distreiñ
 #   $total (number) - Total number of passwords
 contextual-manager-passwords-remove-all-passwords-checkbox =
+    { $total ->
+        [1] Ya, dilemel ar ger-tremen
+        [one] Ya, dilemel ar ger-tremen
+        [two] Ya, dilemel ar gerioù-tremen
+        [few] Ya, dilemel ar gerioù-tremen
+        [many] Ya, dilemel ar gerioù-tremen
+       *[other] Ya, dilemel ar gerioù-tremen
+    }
+# Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-passwords-checkbox =
     { $total ->
         [1] Ya, dilemel ar ger-tremen
         [one] Ya, dilemel ar ger-tremen
