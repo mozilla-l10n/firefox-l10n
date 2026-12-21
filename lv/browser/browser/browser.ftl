@@ -1251,7 +1251,7 @@ library-bookmarks-menu =
 
 repair-text-encoding-button =
     .label = Labot teksta kodējumu
-    .tooltiptext = Minēt pareizo teksta kodējumu, vadoties no lapas satura
+    .tooltiptext = Uzminēt pareizo teksta kodējumu no lapas satura
 
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
