@@ -77,6 +77,14 @@ css-border-radius-too-large-dotted = កាំ​ស៊ុម​គឺ​ធំ�
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = ចំណាំ​មិន​ត្រឹមត្រូវ៖ <{ $childTag }> មិន​អនុញ្ញាត​ជា​កូន​របស់ <{ $parentTag }> ឡើយ។
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = ចំណាំ​មិន​ត្រឹមត្រូវ ៖ លេខ​របស់​កូន​ដែល​ខុស​សម្រាប់​ស្លាក <{ $tagName }/> ។
+mathml-duplicate-mprescripts = ចំណាំ​មិន​ត្រឹមត្រូវ ៖ មាន <mprescripts/> ច្រើន​ជាង​មួយ​នៅ​ក្នុង <mmultiscripts/> ។
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = ចំណាំ​មិន​ត្រឹមត្រូវ៖ បាន​រំពឹង​យ៉ាង​ជាក់លាក់​ថា​មាន​ធាតុ​មូលដ្ឋាន​មួយ​នៅ​ក្នុង <mmultiscripts/>។ រក​មិន​ឃើញ។
