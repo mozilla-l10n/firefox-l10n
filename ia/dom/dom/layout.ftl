@@ -125,3 +125,31 @@ css-media-query-invalid-feature-value = Trovate valor non valide pro un function
 
 css-border-radius-too-large-dashed = Le radio del bordo es troppo grande pro le stilo ‘dashed’ (le limite es 100000px). Rendite como solide.
 css-border-radius-too-large-dotted = Le radio del bordo es troppo grande pro le stilo ‘dotted’ (le limite es 100000px). Rendite como solide.
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Marcation non valide: <{ $childTag }> non es permittite como filio de <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Marcation non valide: numero incorrecte de filios pro le tag <{ $tagName }/>.
+mathml-duplicate-mprescripts = Marcation non valide: plus de un <mprescripts/> in <mmultiscripts/>.
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = Marcation non valide: expectate exactemente un elemento base in <mmultiscripts/>.  Trovate nulle.
+mathml-sub-sup-mismatch = Marcation non valide: par subscript/superscript incomplete in <mmultiscripts/>.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = Error a interpretar le valor ‘{ $value }’ pro le attributo ‘{ $attribute }’ de <{ $tagName }/>.  Attributo ignorate.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = Error a interpretar le valor ‘{ $value }’ pro le attributo ‘{ $attribute }’.  Attributo ignorate.
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = Error a interpretar le valor del attributo MathML ‘{ $value }’ como longor.  Attributo ignorate.
