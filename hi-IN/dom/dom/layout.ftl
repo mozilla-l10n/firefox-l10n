@@ -91,6 +91,14 @@ css-border-radius-too-large-dotted = ‘बिदुवत’ अभिकल्
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = अवैध मार्कअप: <{ $childTag }> को बतौर <{ $parentTag }> के संतति अनुमतिप्राप्त नहीं है.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = अमान्य मार्कअप: टैग <<{ $tagName }/> के लिए संतति की गलत संख्या.
+mathml-duplicate-mprescripts = अमान्य मार्कअप: <mprescripts/> में एक से अधिक<mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = अवैध मार्कअप: <mmultiscripts/> में पूरा बेस तत्व प्रत्याशित. कोई नहीं मिला.
