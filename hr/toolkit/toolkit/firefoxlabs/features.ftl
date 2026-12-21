@@ -91,3 +91,7 @@ experimental-features-tab-notes-description = Bilješke na karticama je eksperim
 # Streamlined Tab Context Menu
 experimental-features-tab-context-menu =
     .label = Pojednostavljeni izbornik kartica
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Prilagođeni widgeti
+experimental-features-custom-widgets-description = Izgradi widgete za svoju početnu stranicu ili bočnu traku jednostavnim opisom onoga što želiš, poput alata za praćenje navika ili brojača riječi. Za štićenje tvoje privatnosti, Mozilla ne može pristupiti tvojim widgetima.<br/><a data-l10n-name="learn-more">Saznaj više</a><br/><a data-l10n-name="connect">Dijeli povratne informacije</a>

@@ -7,6 +7,13 @@ smart-window-block-title = Blokirati { -smart-window-brand-name }?
 smart-window-block-description-both = Ovo će izbrisati tvoje razgovore i sjećanja u značajci { -smart-window-brand-name }
 smart-window-block-description-chats = Ovo će izbrisati tvoje razgovore u značajci { -smart-window-brand-name }.
 smart-window-block-description-memories = Ovo će izbrisati tvoja sjećanja u značajci { -smart-window-brand-name }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Izgradi widgete za dodavanje na početnu stranicu ili bočnu traku. Za štićenje tvoje privatnosti, Mozilla ne može pristupiti tvojim widgetima.
+    .label = Prilagođeni widgeti
 # Badge next to the “Custom widgets” heading in the AI controls section of
 # Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
 # uppercase short form of { -firefoxlabs-brand-name }.

@@ -4,12 +4,24 @@
 
 widget-studio-compose-button =
     .label = Stvori widget
+# Moves the focused widget to the homepage.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-homepage-button =
+    .aria-label = Premjesti widget „{ $name }” na početnu stranicu
+    .label = Premjesti na početnu stranicu
 # Opens the text field to describe changes to the focused widget.
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-edit-widget-button =
     .aria-label = Uredi “{ $name }”
     .title = Uredi widget
+# Moves a widget off the homepage and shows it in full in the sidebar.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-sidebar-button =
+    .aria-label = Premjesti widget „{ $name }” u bočnu traku
+    .label = Premjesti u bočnu traku
 
 ## Menu of a widget card in the Custom Widgets sidebar.
 
@@ -84,6 +96,9 @@ widget-composer-tip-refine = Možeš usavršiti svoj widget nakon što ga stvori
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Stvaranje tvog widgeta
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Odustani
