@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Promień obramowania jest zbyt duży dla st
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Nieprawidłowa składnia: „<{ $childTag }>” nie może być elementem potomnym „<{ $parentTag }>”.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Nieprawidłowa składnia: niewłaściwa liczba elementów podrzędnych elementu „<{ $tagName }/>”.
+mathml-duplicate-mprescripts = Nieprawidłowa składnia: więcej niż jeden znacznik „<mprescripts/>” w elemencie „<mmultiscripts/>”.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Nieprawidłowa składnia: oczekiwano dokładnie jednego elementu bazowego w <mmultiscripts/>. Nie odnaleziono żadnego.
