@@ -125,6 +125,14 @@ css-border-radius-too-large-dotted = Polmer obrobe je prevelik za slog 'pikčast
 ## Messages reported for invalid MathML markup.
 ## Do not translate the MathML markup, like <mmultiscripts/>.
 
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = Napaka pri označevanju: <{ $childTag }> ni dovoljen kot sin <{ $parentTag }>.
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = Napaka pri označevanju: napačno število otrok v oznaki <{ $tagName }/>.
+mathml-duplicate-mprescripts = Napaka pri označevanju: več kot en <mprescripts/> v <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Napaka pri označevanju: pričakovan natančno en element Base v <mmultiscripts/>, vendar najden noben.
