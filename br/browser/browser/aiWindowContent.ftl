@@ -165,6 +165,17 @@ smart-window-opened-tabs-summary-single =
         [many] { $count } ivinell digoret.
        *[other] { $count } ivinell digoret.
     }
+# Variables
+#   $count (number) - Number of tabs opened
+#   $label (string) - The label of the tab group
+smart-window-opened-tabs-summary-group =
+    { $count ->
+        [one] Krouet ar strollad “{ $label }” ha digoret { $count } ivinell.
+        [two] Krouet ar strollad “{ $label }” ha digoret { $count } ivinell.
+        [few] Krouet ar strollad “{ $label }” ha digoret { $count } ivinell.
+        [many] Krouet ar strollad “{ $label }” ha digoret { $count } ivinell.
+       *[other] Krouet ar strollad “{ $label }” ha digoret { $count } ivinell.
+    }
 smart-window-opened-tabs-row-label = Ivinelloù digoret
 # Action result labels for ungrouped tabs
 smart-window-grouped-and-ungrouped-label = Ivinell distrollet

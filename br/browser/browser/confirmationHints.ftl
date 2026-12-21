@@ -23,6 +23,8 @@ confirmation-hint-firefox-relay-mask-created = Alias nevez krouet!
 confirmation-hint-firefox-relay-mask-reused = Alias adimplijet!
 confirmation-hint-screenshot-copied = Tapadenn skramm eilet!
 confirmation-hint-tab-group-saved = Strollad ivinelloù enrollet
+# Shown after the tab groups button is removed from the toolbar. Points to the app menu where tab groups can still be found.
+confirmation-hint-tab-group-button-removed = Adkavit ar strolladoù ivinelloù el lañser-mañ
 # Variables:
 #   $tabCount (Number): The number of duplicate tabs closed, at least 1.
 confirmation-hint-duplicate-tabs-closed =
