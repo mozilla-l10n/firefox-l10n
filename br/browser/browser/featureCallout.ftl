@@ -80,6 +80,10 @@ perplexity-callout-secondary-label-2 = Komprenet am eus
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
+## Sidebar Strings
+
+sidebar-button-callout-title = Diskouez titl an ivinelloù er varrenn gostez
+
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-cta-button = Esaeit an ivinelloù a-serzh

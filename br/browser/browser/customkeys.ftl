@@ -7,6 +7,7 @@
 
 customkeys-search = Klask:
 customkeys-file-unload-tab = Diskargañ an ivinell
+customkeys-sidebar-toggle = Diskouez/kuzhat ar varrenn gostez
 customkeys-dev-accessibility = Haezadusted
 customkeys-shortcut-unassigned =
     .placeholder = Ouzhpennañ ur verradenn
@@ -18,6 +19,8 @@ customkeys-reset-all-confirm-button-cancel = Nullañ
 
 ## Sidebar
 
+customkeys-sidebar =
+    .aria-label = Barrenn gostez
 # Search is a verb, as in "search through shortcuts".
 customkeys-search-input =
     .aria-label = Klask er berradennoù

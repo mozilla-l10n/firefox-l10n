@@ -33,6 +33,11 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Addigeriñ an ivinelloù serret
         }
     .accesskey = g
+toolbar-context-customize-sidebar2 =
+    .label = Personelaat ar varrenn gostez
+    .accesskey = P
+toolbar-context-customize-sidebar =
+    .label = Personelaat ar varrenn gostez
 toolbar-context-menu-manage-extension =
     .label = Merañ an askouezh
     .accesskey = M

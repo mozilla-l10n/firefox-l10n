@@ -24,6 +24,10 @@ sidebar-history-clear =
 
 sidebar-vertical-tabs =
     .label = Ivinelloù a-serzh
+sidebar-show-on-the-right =
+    .label = Dilec’hiañ ar varrenn gostez war an tu dehoù
+sidebar-show-on-the-left =
+    .label = Dilec’hiañ ar varrenn-gostez war an tu kleiz
 
 ## Labels for sidebar context menu items
 
@@ -61,6 +65,10 @@ sidebar-context-menu-bookmark-tab =
     .label = Ouzhpennañ er sinedoù…
 sidebar-context-menu-copy-link =
     .label = Eilañ an ere
+sidebar-context-menu-hide-sidebar =
+    .label = Kuzhat ar varrenn gostez
+sidebar-context-menu-customize-sidebar =
+    .label = Personelaat ar varrenn gostez
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab2 =

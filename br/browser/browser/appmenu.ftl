@@ -328,3 +328,7 @@ fxa-menu-create-profile-learn-more =
     .label = Petra eo ar profiloù?
 appmenu-profiles-2 =
     .label = Profiloù
+# Panel shown when clicking a synced device in the Mozilla account menu.
+# The .title attribute sets the panel header text.
+fxa-menu-device-recent-tabs-panel =
+    .title = Ivinelloù nevesañ

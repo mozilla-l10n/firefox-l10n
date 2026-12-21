@@ -131,9 +131,11 @@ aiwindow-close-sidebar =
 aiwindow-history-menu =
     .aria-label = Dibarzhioù ouzhpenn
     .tooltiptext = Dibarzhioù ouzhpenn
+aiwindow-history-menu-chat-history = Roll istor ar gaozeadenn
 aiwindow-history-menu-back =
     .aria-label = Kent
     .tooltiptext = Kent
+aiwindow-history-menu-view-all-chats = Diskouez an holl gaozeadennoù
 aiwindow-history-menu-settings = Arventennoù { -smart-window-brand-name }
 
 ## Fullpage top actions
@@ -141,6 +143,8 @@ aiwindow-history-menu-settings = Arventennoù { -smart-window-brand-name }
 
 aiwindow-fullpage-new-chat =
     .label = Kaozeadenn nevez
+aiwindow-fullpage-chat-history =
+    .label = Roll istor ar gaozeadenn
 # "More" is the label for a button that opens a menu of additional Smart Window
 # options (currently Smart Window settings) — i.e. "more actions/options", not
 # more content or more chat history.
@@ -170,6 +174,9 @@ smartwindow-disclaimer = An IA a c’hall faziañ.
 firefoxview-chats-nav = Kaozeadennoù
     .title = Kaozeadennoù
 firefoxview-chats-header = Kaozeadennoù
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Klask er c’haozeadennoù
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -178,6 +185,10 @@ firefoxview-chat-date-today = Hiziv - { DATETIME($date, dateStyle: "full") }
 firefoxview-chat-date-yesterday = Dec’h - { DATETIME($date, dateStyle: "full") }
 firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
 firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Distreiñ d’ar c’haozeadennoù
 
 ## Count displayed in fxview chat search results
 
@@ -189,6 +200,12 @@ firefoxview-search-chat-results-count =
         [many] { $count } c’haozeadenn
        *[other] { $count } a gaozeadennoù
     }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = Roll istor ar merdeiñ, ar pellgargadurioù hag ar c’haozeadennoù
+    .accesskey = R
 
 ## Natural Language Interactions
 
@@ -231,6 +248,7 @@ aiwindow-feedback-reason-incorrect-or-misleading = Gaou pe touellus
 aiwindow-feedback-reason-doesnt-address-my-request = Ne respont ket d’am goulenn
 aiwindow-feedback-reason-other = All
 aiwindow-feedback-preview-report = Diskouez munudoù ar gaozeadenn
+aiwindow-feedback-preview-report-with-page = Diskouez munudoù ar gaozeadenn hag ar bajenn
 
 ## Smart Window new-tab conversation starters
 ## These are short suggested user queries used to prompt the AI assistant when clicked on.
@@ -239,6 +257,7 @@ aiwindow-feedback-preview-report = Diskouez munudoù ar gaozeadenn
 ## They should also be concise and direct, but not at the expense of losing meaning.
 
 aiwindow-starter-browsing-summarize = Diverrañ an ivinelloù
+aiwindow-starter-browsing-compare = Keñveriañ ivinelloù
 
 ## Conversation Starter Scroll Buttons
 ## Scrolls the conversation-starter pill row toward its start/end.
@@ -256,6 +275,8 @@ smartwindow-onboarding-model-label = Dibabit ho patrom IA
 smartwindow-onboarding-model-auto = Emgefreek
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
 smartwindow-onboarding-model-recommended = Erbedet
+smartwindow-onboarding-memories-both = Kaozeadennoù ha merdeiñ
+smartwindow-onboarding-memories-chats = Kaozeadennoù hepken
 smartwindow-onboarding-save =
     .label = Enrollañ ha kenderc’hel
 

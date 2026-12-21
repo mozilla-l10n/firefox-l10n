@@ -381,6 +381,8 @@ pdfjs-editor-add-comment-button =
 ##  - layers.
 ## The thumbnails view is used to edit the pdf: remove/insert pages, ...
 
+pdfjs-views-manager-sidebar =
+    .aria-label = Barrenn gostez
 pdfjs-views-manager-add-file-button =
     .title = Ouzhpennañ ur restr
 pdfjs-views-manager-add-file-button-label = Ouzhpennañ ur restr

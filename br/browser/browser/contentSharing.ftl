@@ -6,6 +6,14 @@
 ## Variables
 ##   $count (number) - The number of tabs
 
+content-sharing-tabs-title =
+    { $count ->
+        [one] { $count } ivinell
+        [two] { $count } ivinell
+        [few] { $count } ivinell
+        [many] { $count } ivinell
+       *[other] { $count } ivinell
+    }
 content-sharing-modal-sign-in-2 =
     .label = Kennaskit evit rannañ
 # Variables:

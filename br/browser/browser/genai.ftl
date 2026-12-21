@@ -19,6 +19,8 @@ genai-menu-remove-generic =
 # $provider (string) - name of the provider
 genai-menu-remove-provider =
     .label = Lemel { $provider }
+genai-menu-remove-sidebar =
+    .label = Lemel diouzh ar varrenn gostez
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = Goulenn ouzh { $provider }

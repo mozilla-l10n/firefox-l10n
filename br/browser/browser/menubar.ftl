@@ -241,6 +241,9 @@ menu-history-undo-window-menu =
 # "Search" is a verb, as in "Search in History"
 menu-history-search =
     .label = Klask er roll istor
+# "Search" is a verb, as in "Search in Tabs"
+menu-history-search-tabs =
+    .label = Klask ivinelloù
 
 ## Bookmarks Menu
 
@@ -264,6 +267,10 @@ menu-bookmarks-other =
     .label = Sinedoù all
 menu-bookmarks-mobile =
     .label = Sinedoù hezoug
+# The native macOS menu may limit the number of entries. When that happens,
+# this item opens the bookmarks or history sidebar to show more results.
+menu-places-show-more-in-sidebar =
+    .label = Diskouez muioc’h er varrenn gostez
 
 ## Profiles Menu
 
