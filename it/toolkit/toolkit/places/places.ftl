@@ -9,6 +9,9 @@ places-bookmarks-toolbar-folder-title = Barra dei segnalibri
 
 ## Containers generated when history is grouped by date
 
+places-history-age-this-month = Questo mese
 
 ##
 
+# Container for local files, used when history is grouped by site.
+places-history-local-files = (file locali)
