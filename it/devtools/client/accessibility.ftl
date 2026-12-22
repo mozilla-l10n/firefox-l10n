@@ -60,7 +60,7 @@ accessibility-filter-text-label = etichette di testo
 # Turns off the simulation.
 accessibility-simulation-none = Nessuna
 accessibility-simulation-protanopia = Protanopia (cecità rosso)
-accessibility-simulation-deuteranopia = Deuteranopia (cecità green)
+accessibility-simulation-deuteranopia = Deuteranopia (cecità verde)
 accessibility-simulation-tritanopia = Tritanopia (cecità blu)
 accessibility-simulation-contrast-loss = Perdita di contrasto
 accessibility-simulation-achromatopsia = Acromatopsia (nessun colore)
