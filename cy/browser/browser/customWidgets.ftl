@@ -128,3 +128,26 @@ widget-placeholder-retry-button =
 # Dismisses the error of a widget that couldn’t be made and reopens its prompt.
 widget-placeholder-dismiss-button =
     .label = Diddymu
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = Mewngofnodwch i greu teclynnau cyfaddas
+widget-studio-sign-in-description = Crëwch offer defnyddiol ar gyfer eich tudalen cartref neu'ch bar ochr.
+widget-studio-sign-in-button =
+    .label = Mewngofnodi
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Olrhain arferion gyda chalendr
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Arfer ymarfer corff y bore: { $days } diwrnod
+        [zero] Arfer ymarfer corff y bore: { $days } diwrnodau
+        [two] Arfer ymarfer corff y bore: { $days } ddiwrnod
+        [few] Arfer ymarfer corff y bore: { $days } diwrnod
+        [many] Arfer ymarfer corff y bore: { $days } diwrnod
+       *[other] Arfer ymarfer corff y bore: { $days } diwrnod
+    }
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Mis yma
