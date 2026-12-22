@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Ayarlara ekle
 toolbox-local-mode-notice-try-it-button = Dene
 toolbox-local-mode-notice-navigate-to-existing-mapping = Mevcut eşlemeye git
 toolbox-local-mode-notice-always-hide = Bunu bir daha gösterme
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Dikkatli olun
+toolbox-onboarding-page-message = Geliştirici araçları güvenliğinizi etkileyebileceğinden dikkatli kullanılmalıdır.
+toolbox-onboarding-page-checkbox-label = Geliştirici araçlarını açmaya çalıştığımda beni uyar
+toolbox-onboarding-page-accept-button = Riski kabul et ve geliştirici araçlarını aç

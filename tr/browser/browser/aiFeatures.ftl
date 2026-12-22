@@ -7,6 +7,25 @@ smart-window-block-title = { -smart-window-brand-name(form: "uppercase-singular"
 smart-window-block-description-both = Bu işlem { -smart-window-brand-name } sohbetlerinizi ve anılarınızı silecektir.
 smart-window-block-description-chats = Bu işlem { -smart-window-brand-name } sohbetlerinizi silecektir.
 smart-window-block-description-memories = Bu işlem { -smart-window-brand-name } anılarınızı silecek.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Giriş sayfanıza veya kenar çubuğunuza ekleyebileceğiniz araçlar oluşturun. Gizliliğinizi korumak için Mozilla kişisel araçlarınıza erişemez.
+    .label = Kişisel araçlar
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Kişisel araçlar
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Kişisel araçlar
 ai-window-features-group =
     .description = Yerleşik asistana sorular sorun, sayfaları karşılaştırın ve size özel önerilere ulaşın.
     .label = { -smart-window-brand-name(form: "uppercase-singular") }
