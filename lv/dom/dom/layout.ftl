@@ -140,7 +140,7 @@ mathml-duplicate-mprescripts = Nederīgs iezīmējums: <mmultiscripts/> satur va
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = Nederīgs iezīmējums: <mmultiscripts/> tika gaidīts tieši viens pamata elements.  Netika atrasts neviens.
-mathml-sub-sup-mismatch = Nederīgs formatējums: Nepilnīgs subscript/superscript pāris iekš <mmultiscripts/>.
+mathml-sub-sup-mismatch = Nederīgs iezīmējums: <mmultiscripts/> ir nepilnīgs apakšraksta/augšraksta pāris.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
