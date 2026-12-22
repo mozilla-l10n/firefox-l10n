@@ -180,6 +180,7 @@ perftools-presets-firefox-description =
        *[no-cases] Doporučené nastavení pro profilování aplikace { -brand-shorter-name }.
     }
 perftools-presets-benchmark-label = Výkonnostní test
+perftools-presets-benchmark-description = Předvolba pro analýzu výkonu aplikace { -brand-shorter-name } ve výkonnostních testech, jako je Speedometer, s nízkou režií.
 perftools-presets-graphics-label = Grafika
 perftools-presets-graphics-description =
     { -brand-shorter-name.case-status ->

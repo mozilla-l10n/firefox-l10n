@@ -32,7 +32,11 @@ widget-studio-move-to-sidebar-button =
 widget-studio-card-menu-button =
     .menu-label = Hap menunë “{ $name }”
 widget-studio-card-menu-edit = Përpunoni
+widget-studio-card-menu-move-to-homepage = Kaloje në Faqen Hyrëse
 widget-studio-card-menu-move-to-sidebar = Shpjere në Anështyllë
+widget-studio-card-menu-change-size = Ndryshojini Madhësinë
+widget-studio-card-menu-size-medium = Mesatare
+widget-studio-card-menu-size-large = E madhe
 widget-studio-card-menu-delete = Fshije
 
 ## Confirmation dialog shown before deleting a widget.
@@ -40,8 +44,38 @@ widget-studio-card-menu-delete = Fshije
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-delete-confirm-title = Të fshihet { $name }?
+widget-studio-delete-confirm-message = Kjo fshin përgjithnjë nga { -brand-short-name }-i widget-in dhe të dhënat e tij.
 widget-studio-delete-confirm-button =
     .label = Fshije
+
+## Headings of the two collapsible sections of the Custom Widgets sidebar:
+## widgets that are on the homepage, and widgets that are only in the sidebar.
+## Variables:
+##   $count (number) - Number of widgets in the section.
+
+widget-studio-group-homepage =
+    .heading = Në faqe hyrëse ({ $count })
+widget-studio-group-sidebar =
+    .heading = Në anështyllë ({ $count })
+
+## Shown inside the “On homepage” section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-title = Vëreni në punë faqen tuaj hyrëse
+widget-studio-empty-description = Shtoni widget-e vetjakë që doni t’i shihni në çdo skedë të re.
+
+## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
+## the section has no widgets.
+
+widget-studio-sidebar-empty-title = Boll vend këndej pari
+widget-studio-sidebar-empty-description = Mbusheni me widget-e që mund t’i përdorni teksa shfletoni.
+
+##
+
+# Text field describing the widget to make.
+widget-composer-input =
+    .aria-label = Përshkruani një “widget”
+    .placeholder = Përshkruani një “widget”
 
 ##
 
