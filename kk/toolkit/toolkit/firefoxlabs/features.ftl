@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Ашық беттеріңі
 experimental-features-copy-clean-link =
     .label = «Таза сілтемені көшіру» үнсіз келісім бойынша көшіру опциясы ретінде орнату
 experimental-features-copy-clean-link-description = Сілтемелерді көшірген кезде олардағы артық бөліктер мен трекерлерді автоматты түрде тазалап, «Таза сілтемені көшіру» мүмкіндігін үнсіз келісім бойынша көшіру әрекетіне айналдырады.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Өз виджеттеріңіз
+experimental-features-custom-widgets-description = Басты бетке немесе бүйірлік панельге виджет жасау үшін не керек екенін сипаттаңыз. Мысалы, әдеттерді бақылау құралын немесе сөз санағыш жасай аласыз. Жекелігіңізді қорғау үшін Mozilla виджеттеріңізге қол жеткізе алмайды.<br/><a data-l10n-name="learn-more">Көбірек білу</a><br/><a data-l10n-name="connect">Пікір қалдыру</a>
