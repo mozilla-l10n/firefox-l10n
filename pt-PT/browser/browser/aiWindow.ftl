@@ -444,12 +444,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Editar fontes
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Editar fontes
+ai-smart-form-fill-saved-addresses-heading = Endereços guardados
 ai-smart-form-fill-suggested-tabs-heading = Separadores sugeridos
 ai-smart-form-fill-other-tabs-heading = Outros separadores
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Alternar seleção de separador para “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Alternar seleção de endereço guardada para “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancelar
 ai-smart-form-fill-accept-tab-select-button =
@@ -490,3 +495,17 @@ ai-smart-form-fill-error-heading = As sugestões não foram adicionadas
 ai-smart-form-fill-error-description = Algo correu mal. Para tentar novamente, selecione um campo do formulário e escolha Preencher a partir das fontes.
 ai-smart-form-fill-try-again-button =
     .label = Tentar novamente
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Tarefas
+    .tooltiptext = Tarefas
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Tarefas
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Novas correspondências
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recentes
+smartwindow-tasks-panel-empty-title = Perca menos tempo a verificar
