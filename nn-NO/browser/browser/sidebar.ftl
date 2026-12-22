@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = KI-chatbot
+menu-view-custom-widgets =
+    .label = Tilpassa widgetar
 menu-view-contextual-password-manager =
     .label = Passord
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = KI-chatbot
+sidebar-menu-custom-widgets-label =
+    .label = Tilpassa widgetar
 sidebar-menu-history-label =
     .label = Historikk
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Faner frå andre einingar
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Opne faner
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Tilpassa widgetar
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Vindauge { $winID }
 sidebar-bookmarks-title = Bokmerke
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Del tilbakemelding
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Om tilpassa widgetar
 
 ## Labels for the synced tabs panel
 

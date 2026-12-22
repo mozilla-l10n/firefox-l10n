@@ -162,6 +162,12 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Innstillingar
 
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Angi reglar for å slå VPN på eller av automatisk.
+    .label = Handsam VPN-reglar
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN er på

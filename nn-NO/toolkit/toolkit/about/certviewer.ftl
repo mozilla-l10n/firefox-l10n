@@ -71,6 +71,13 @@ certificate-viewer-timestamp = Tidsstempel
 certificate-viewer-value = Verdi
 certificate-viewer-version = Versjon
 certificate-viewer-business-category = Føretakskategori
+certificate-viewer-street-address = Gateadresse
+certificate-viewer-postal-code = Postnummer
+certificate-viewer-user-id = Brukar-ID
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Domenekomponent
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Tittel
 # A name in an X.500 directory, used as an alternative name of the certificate subject.
 certificate-viewer-directory-name = Katalognamn
 # An object identifier (OID) registered as an alternative name of the certificate subject.

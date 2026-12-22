@@ -541,6 +541,8 @@ smartwindow-tasks-notification-resume = Fortset
 
 smartwindow-tasks-form-name =
     .label = Oppgåvenamn
+smartwindow-tasks-form-frequency-label = Kor ofte det skal sjekkast
+smartwindow-tasks-form-time-label = Tidspunkt for sjekk
 smartwindow-tasks-form-day-label = Dag
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -643,6 +645,8 @@ smartwindow-tasks-form-error-no-pages = Legg til minst éi side å følgje med p
 
 ## Accessibility - ARIA labels and accessibility text
 
+smartwindow-tasks-show-details =
+    .aria-label = Vis oppgåvedetaljar
 smartwindow-tasks-form-add-page =
     .aria-label = Legg til side
 

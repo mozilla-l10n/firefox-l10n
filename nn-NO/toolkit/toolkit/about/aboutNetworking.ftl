@@ -134,6 +134,8 @@ about-networking-ssl-tokens-protocol-none = Ingen
 # Shown in the Protocol column for a token whose application protocol (ALPN)
 # couldn't be read
 about-networking-ssl-tokens-protocol-unknown = Ukjend
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Ikke dekoda
 
 ## Table of the certificates stored for the TLS tokens, each once.
 
@@ -162,6 +164,8 @@ about-networking-ssl-tokens-summary-compression-term = Komprimert
 about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 about-networking-ssl-tokens-summary-certs-term = Sertifikat
 about-networking-ssl-tokens-summary-capacity-term = Snøgglager
+# $percent (Number) - Percentage of the cache capacity currently in use
+about-networking-ssl-tokens-summary-capacity-percent = { $percent } % brukt
 
 ## Link is intended as "network link"
 

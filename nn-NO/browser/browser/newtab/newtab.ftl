@@ -600,6 +600,11 @@ newtab-widget-wrexhamafc-menu-wallpapers = Bakgrunnsbilde
 
 ## “About” dialog showing information on a custom widget.
 
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Om denne widgeten
+newtab-widget-about-title = Om denne tilpassa widgeten
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Laga
 # Followed, on a new line, by the widget’s last update date
 newtab-widget-about-updated-label = Oppdatert
 newtab-widget-about-close-button = Lat att
