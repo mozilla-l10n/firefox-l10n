@@ -108,4 +108,4 @@ experimental-features-copy-clean-link-description = Entfernt beim Kopieren autom
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Benutzerdefinierte Widgets
-experimental-features-custom-widgets-description = Erstellen Sie Widgets für Ihre Startseite oder Sidebar, indem Sie einfach beschreiben, was Sie möchten, z. B. ein Gewohnheitstracker oder ein Wortzähler. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.<br/><a data-l10n-name="learn-more">Weitere Informationen</a><br/><a data-l10n-name="connect ">Feedback teilen</a>
+experimental-features-custom-widgets-description = Erstellen Sie Widgets für Ihre Startseite oder Sidebar, indem Sie einfach beschreiben, was Sie möchten, z. B. ein Gewohnheitstracker oder ein Wortzähler. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.<br/><a data-l10n-name="learn-more">Weitere Informationen</a><br/><a data-l10n-name="connect">Feedback teilen</a>
