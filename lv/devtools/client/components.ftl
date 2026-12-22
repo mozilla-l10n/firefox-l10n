@@ -46,7 +46,7 @@ search-modifier-whole-word = Atbilst visam vārdam
 
 # Tooltip of the button used to clear the filter box. It’s only displayed when
 # the input is not empty.
-search-box-clear-button-title = Notīrīt filtra ievadi
+search-box-clear-button-title = Notīrīt atsijātāja ievadi
 
 ## Tooltips of the button used to expand or collapse a node in a tree.
 

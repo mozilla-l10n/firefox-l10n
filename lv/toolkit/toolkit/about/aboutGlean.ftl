@@ -160,7 +160,7 @@ about-glean-filter-metrics =
     .label = Atsijāt mērījumus
     .placeholder = Meklēt
 # Label displayed near an input field that can be used to filter metrics
-about-glean-label-for-filter-metrics = Filtrs
+about-glean-label-for-filter-metrics = Atsijātājs
 # This message sits alongside an input field, further describing its purpose.
 # Category refers to the category in which a given metric is recorded.
 # Name refers to the name of a given metric.
