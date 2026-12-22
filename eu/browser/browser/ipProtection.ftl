@@ -189,6 +189,11 @@ ip-protection-auto-on-promo-success =
 ip-protection-site-rules-button-2 =
     .description = Ezarri VPNa automatikoki aktibatu edo desaktibatzeko arauak.
     .label = Kudeatu VPN arauak
+ip-protection-browser-rules-section =
+    .description = Ezarri VPNak { -brand-short-name } osoan duen funtzionamendurako arauak. Zure webguneetako arauak lehenesten dira beti.
+    .label = Nabigatzailearen arauak
+ip-protection-auto-on-toggle =
+    .label = Aktibatu beti VPNa { -brand-short-name } abiatzen dudan aldiro.
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

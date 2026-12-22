@@ -121,6 +121,15 @@ widget-studio-sign-in-button =
     .label = Prijavi se
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Praćenje navika s kalendarom
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Jutarnja serija treninga: { $days } dan
+        [few] Jutarnja serija treninga: { $days } dana
+       *[other] Jutarnja serija treninga: { $days } dana
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Ovaj mjesec
 

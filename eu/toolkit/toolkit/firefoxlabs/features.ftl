@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Ikusi irekitako fitxen memo
 experimental-features-copy-clean-link =
     .label = Ezarri 'Kopiatu lotura garbia' kopiatzeko aukera lehenetsi gisa
 experimental-features-copy-clean-link-description = Automatikoki garbitu nahas-mahasa eta jarraipen-elementuak loturetatik hauek kopiatu ahala, 'Kopiatu lotura garbia' eginbidea lehenetsiz.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widget pertsonalizatuak
+experimental-features-custom-widgets-description = Eraiki widgetak zure hasiera-orri eta alboko barrarako nahi duzun hori deskribatuz, adibidez ohituren jarraipena egitekoa edo hitzen kontagailua. Zure pribatutasuna babesteko, Mozillak ez du zure widgetetarako sarbiderik.<br/><a data-l10n-name="learn-more">Argibide gehiago</a><br/><a data-l10n-name="connect">Partekatu iritzia</a>

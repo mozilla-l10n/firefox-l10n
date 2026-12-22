@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Ez ezikusi karpeta honetatik kanpoko fitxategiak
     .accesskey = E
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Estilo-orri hau irakurtzeko soilik da eta ezin da bere ikusgaitasuna txandakatu.

@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AA txatbota
+menu-view-custom-widgets =
+    .label = Widget pertsonalizatuak
 menu-view-contextual-password-manager =
     .label = Pasahitzak
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AA txatbota
+sidebar-menu-custom-widgets-label =
+    .label = Widget pertsonalizatuak
 sidebar-menu-history-label =
     .label = Historia
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Beste gailuetako fitxak
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Irekitako fitxak
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Widget pertsonalizatuak
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = { $winID } leihoa
 sidebar-bookmarks-title = Laster-markak
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Partekatu iritzia
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Widget pertsonalizatuei buruz
 
 ## Labels for the synced tabs panel
 

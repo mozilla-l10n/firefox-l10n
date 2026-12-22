@@ -47,7 +47,7 @@ toolbox-always-on-top-disabled2 = Aktiviraj uvijek ispred
 ## The following labels are shown on toolbox startup, when loading
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
-toolbox-onboarding-page-title = Nastavi oprezno
+toolbox-onboarding-page-title = Nastavi s oprezom
 toolbox-onboarding-page-message = Alate za programere se trebaju koristiti s oprezom jer mogu utjecati na tvoju sigurnost.
 toolbox-onboarding-page-checkbox-label = Upozori me kada pokušam otvoriti alate za programere
 toolbox-onboarding-page-accept-button = Prihvati rizik i otvori alate za programere

@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Gehitu ezarpenetara
 toolbox-local-mode-notice-try-it-button = Probatu
 toolbox-local-mode-notice-navigate-to-existing-mapping = Nabigatu lehendik dagoen mapatzera
 toolbox-local-mode-notice-always-hide = Ez erakutsi hau berriro
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Kontuz jarraitu
+toolbox-onboarding-page-message = Garatzaile-tresnak kontuz erabili behar dira zure segurtasunean eragin dezaketelako.
+toolbox-onboarding-page-checkbox-label = Abisatu garatzaile-tresnak irekitzen saiatzean
+toolbox-onboarding-page-accept-button = Onartu arriskua eta ireki garatzaile-tresnak
