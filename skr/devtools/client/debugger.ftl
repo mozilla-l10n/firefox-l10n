@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = ایں ڈائریکٹری کنوں ٻاہر دیاں فائلاں کوں نظر انداز کرو۔
     .accesskey = o
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = ایہ سٹائل شیٹ صرف پڑھݨ کیتے ہے تے اینکوں ݙکھاوݨ یا لکاوݨ کائنی تھی سڳدا۔

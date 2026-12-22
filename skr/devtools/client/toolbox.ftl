@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = ترتیبات وچ شامل 
 toolbox-local-mode-notice-try-it-button = کوشش کرو
 toolbox-local-mode-notice-navigate-to-existing-mapping = موجودہ میپنگ تے ونڄو
 toolbox-local-mode-notice-always-hide = مینکوں ایہ ٻیا نہ ݙکھاؤ
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = سنبھل تے اڳوں ودھو
+toolbox-onboarding-page-message = Developer Tools سنبھل تے ورتو، کیوں جو او تہاݙی حفاظت تے اثر پا سڳدن۔
+toolbox-onboarding-page-checkbox-label = جݙاں میں Developer Tools کھولݨ دی کوشش کراں، میکوں خبردار کرو
+toolbox-onboarding-page-accept-button = خطرہ من گھنو تے Developer Tools کھولو

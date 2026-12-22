@@ -598,6 +598,21 @@ newtab-widget-wrexhamafc-view-fixtures = Wedstrijdprogramma
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Achtergronden
 
+## “About” dialog showing information on a custom widget.
+
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Aangemaakt
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Bijgewerkt
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = AI kan fouten maken. Controleer of uw widget werkt zoals verwacht.
+newtab-widget-about-close-button = Sluiten
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 

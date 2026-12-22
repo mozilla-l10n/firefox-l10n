@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = اے آئی چیٹ بوٹ
+menu-view-custom-widgets =
+    .label = آپݨی مرضی دے وجٹ
 menu-view-contextual-password-manager =
     .label = پاسورڈز
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = اے آئی چیٹ بوٹ
+sidebar-menu-custom-widgets-label =
+    .label = آپݨی مرضی دے وجٹ
 sidebar-menu-history-label =
     .label = تاریخ
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = ٻیاں ڈیوائساں کنوں ٹیباں
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = کھلے ٹیبز
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = آپݨی مرضی دے وجٹ
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = ونڈو { $winID }
 sidebar-bookmarks-title = بک مارکس
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = رائے سانجھی کرو
+# Opens the support page about custom widgets.
+widget-studio-menu-about = آپݨی مرضی دے وجٹس بارے
 
 ## Labels for the synced tabs panel
 

@@ -174,6 +174,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = سیٹنگز
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = VPN آپے چلاؤ؟
+    .message = جݙاں وی تساں { -brand-short-name } چلایسو، VPN چل ویسی۔
+ip-protection-auto-on-promo-button = ایہ سیٹنگ ورتو
+ip-protection-auto-on-promo-success =
+    .heading = سانڍ گھدا۔ جݙاں وی تساں { -brand-short-name } چلایسو، VPN چل ویسی
+    .message = اینکوں سیٹنگز وچ کݙاہیں وی بدلو۔
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = VPN کوں آپے چلاوݨ یا بند کرݨ کیتے قاعدے بݨاؤ۔
+    .label = VPN دے قاعدیاں دا بندوبست کرو
+ip-protection-browser-rules-section =
+    .description = { -brand-short-name } وچ VPN دے کم کرݨ کیتے قاعدے بݨاؤ۔ تہاݙی ویب سائٹ دے قاعدے ہمیشاں پہلے لاڳو تھیندن۔
+    .label = براؤزر دے قاعدے
+ip-protection-auto-on-toggle =
+    .label = جݙاں میں { -brand-short-name } چلاواں، VPN ہمیشاں چلاؤ
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN آن اے

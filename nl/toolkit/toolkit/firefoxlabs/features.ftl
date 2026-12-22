@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = Bekijk het geschatte geheug
 experimental-features-copy-clean-link =
     .label = ‘Schone koppeling kopiëren’ als de standaardkopieeroptie instellen
 experimental-features-copy-clean-link-description = Verwijder automatisch overbodige rommel en trackers uit koppelingen wanneer u ze kopieert, zodat Schone koppeling kopiëren de standaardkopieeroptie wordt.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Aangepaste widgets

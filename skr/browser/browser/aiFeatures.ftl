@@ -7,6 +7,25 @@ smart-window-block-title = { -smart-window-brand-name } کوں بلاک کرو؟
 smart-window-block-description-both = ایہہ تساݙے { -smart-window-brand-name } چیٹس تے یادداشتاں مٹا ݙیسے۔
 smart-window-block-description-chats = ایہہ تساݙے { -smart-window-brand-name } چیٹس مٹا ݙیسے۔
 smart-window-block-description-memories = ایہہ تساݙیاں { -smart-window-brand-name } یادداشتاں مٹا ݙیسے۔
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = آپݨے مکھ ورقے یا سائیڈ بار وچ شامل کرݨ کیتے وجٹ بݨاؤ۔ تہاݙی رازداری کیتے، Mozilla تہاݙے وجٹس تئیں کائنی پڄ سڳدی۔
+    .label = آپݨی مرضی دے وجٹ
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = آپݨی مرضی دے وجٹ
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = آپݨی مرضی دے وجٹ
 ai-window-features-group =
     .description = سوال پُچھو، صفحیاں دا موازنہ کرو، تے بلٹ ان اسسٹنٹ نال مخصوص تجویزاں حاصل کرو۔
     .label = { -smart-window-brand-name }

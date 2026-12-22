@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = اپݨے کھلے ٹیب ک
 experimental-features-copy-clean-link =
     .label = ‘صاف لنک نقل کرو’ کوں طے شدہ نقل اختیار بݨاؤ
 experimental-features-copy-clean-link-description = جݙاں تسیں لنک نقل کریندے او انہاں توں بکھالا تے ٹریکر خودکار صاف کرو، ‘صاف لنک نقل کرو’ خصوصیت کوں طے شدہ نقل بݨا کے۔
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = آپݨی مرضی دے وجٹ
+experimental-features-custom-widgets-description = آپݨے مکھ ورقے یا سائیڈ بار کیتے وجٹ بݨاؤ صرف ایہ ݙس تے جو تہاکوں کیا چاہیدے، جیویں عادت دا حساب رکھݨ آلا یا لفظ گݨݨ آلا۔ تہاݙی رازداری کیتے، Mozilla تہاݙے وجٹس تئیں کائنی پڄ سڳدی۔<br/><a data-l10n-name="learn-more">ٻیا ڄاݨو</a><br/><a data-l10n-name="connect">رائے سانجھی کرو</a>
