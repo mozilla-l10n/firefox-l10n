@@ -74,6 +74,7 @@ pictureinpicture-subtitles-label = Subtítulos
 # a screen reader whenever a user opens the playback speed settings panel
 # after selecting the playback speed button.
 pictureinpicture-playback-rate-panel-accessible = Ajustes de velocidad de reproducción
+pictureinpicture-playback-rate-label = Velocidad de reproducción
 # The live readout of the current playback speed shown in the playback speed
 # panel, updated as the user moves the slider. Unlike the preset labels, whole
 # numbers are not padded with a trailing ".0" (e.g. "1×", "1.05×", "1.25×",
