@@ -102,4 +102,29 @@ widget-composer-tip-refine = Gallwch barhau i weithio ar eich teclyn ar ôl iddo
 
 widget-composer-example-plants =
     .label = Amserlen dyfrio planhigion
-    .prompt = Mae angen amserlen dyfrio planhigion sy'n cychwyn gyda thri phlanhigyn heddiw ymlaen: monstera bob 7 diwrnod, basil bob 2 ddiwrnod a chactws bob 3 wythnos. Mae modd ychwanegu, golygu a thynnu planhigion a thynnu’r rhai sydd wedi cael eu dyfrio.
+    .prompt = Mae angen amserlen dyfrio planhigion sy'n cychwyn gyda thri phlanhigyn heddiw ymlaen: monstera bob 7 diwrnod, basil bob 2 ddiwrnod a chactws bob 3 wythnos. Bydd modd i mi ychwanegu, golygu a thynnu planhigion a thynnu’r rhai sydd wedi cael eu dyfrio.
+widget-composer-example-books =
+    .label = Cofnod darllen llyfrau
+    .prompt = Creu cofnod darllen llyfrau sy'n dechrau gyda Cysgod y Cryman ar dudalen 120 o 318 ac yn gorffen gyda Llyfr Glas Nebo ar 5 seren. Bydd modd i mi ychwanegu, golygu a thynnu llyfrau, diweddaru fy nhudalen a graddio llyfrau rwyf wedi'u gorffen.
+widget-composer-example-word =
+    .label = Gair y dydd
+    .prompt = Creu teclyn gair y dydd sy'n dewis gair newydd bob dydd o restr barod o 30 gair ac yn dangos eu hystyr a brawddeg enghreifftio. Yna creu saethau er mwyn mynd nôl trwy eiriau'r wythnos flaenorol.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Creu eich teclynnau
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Doedd dim modd creu eich teclyn
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Diddymu
+    .title = Diddymu
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Ceisiwch eto
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Diddymu
