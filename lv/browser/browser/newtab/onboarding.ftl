@@ -197,7 +197,7 @@ mr2022-onboarding-existing-pin-subtitle = Palaidiet veselīgāku internetu no je
 # Subtitle will be used on the welcome screen for existing users
 # when they already have Firefox pinned but not set as default
 mr2022-onboarding-existing-set-default-only-subtitle = Izmantojiet pārlūku, kas aizsargā jūsu konfidencialitāti, kamēr staigājat pa tīmekli. Mūsu jaunākajā atjauninājumā ir iekļautas lietas, kas jums patiks.
-mr2022-onboarding-existing-pin-checkbox-label = Pievienojiet arī { -brand-short-name } privāto pārlūkošanu
+mr2022-onboarding-existing-pin-checkbox-label = Pievieno arī { -brand-short-name } privāto pārlūkošanu
 
 ## MR2022 New User Set Default screen strings
 

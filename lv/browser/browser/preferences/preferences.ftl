@@ -1727,7 +1727,7 @@ cookie-banner-blocker-header = Sīkdatņu paziņojumu aizturētājs
 cookie-banner-blocker-description = Kad vietne jautā, vai tā var izmantot sīkdatnes privātās pārlūkošanas režīmā, { -brand-short-name } automātiski atsakās. Tikai atbalstītajās vietnēs.
 cookie-banner-learn-more = Uzzināt vairāk
 cookie-banner-blocker-checkbox-label =
-    .label = Automātiski atteikt sīkdatņu paziņojumus
+    .label = Automātiski noraidīt sīkdatņu paziņojumus
 
 ## Search Section
 

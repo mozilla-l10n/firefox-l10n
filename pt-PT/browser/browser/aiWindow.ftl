@@ -509,3 +509,13 @@ smartwindow-tasks-panel-new-matches = Novas correspondências
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recentes
 smartwindow-tasks-panel-empty-title = Perca menos tempo a verificar
+smartwindow-tasks-panel-empty-description = Descreva uma alteração a monitorizar nas páginas que escolher. O { -smart-window-brand-name } irá notificá-lo quando a encontrar.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Monitorizar esta página
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Correspondência
+smartwindow-tasks-panel-result-no-match = Sem correspondência
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Não foi possível verificar
+smartwindow-tasks-panel-create = Criar tarefa
