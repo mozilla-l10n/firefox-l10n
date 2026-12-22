@@ -3,25 +3,25 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 widget-studio-compose-button =
-    .label = Izveidojiet logrīku
+    .label = Izveidot logrīku
 # Moves the focused widget to the homepage.
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-move-to-homepage-button =
     .aria-label = Pārvietot “{ $name }” uz sākumlapu
-    .label = Pāriet uz sākumlapu
+    .label = Pārvietot uz sākumlapu
 # Opens the text field to describe changes to the focused widget.
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-edit-widget-button =
-    .aria-label = Mainīt "{ $name }"
-    .title = Mainīt logrīku
+    .aria-label = Labot "{ $name }"
+    .title = Labot logrīku
 # Moves a widget off the homepage and shows it in full in the sidebar.
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-move-to-sidebar-button =
-    .aria-label = Pārvietot “{ $name }” uz sānu joslu
-    .label = Pārvietot uz sānu joslu
+    .aria-label = Pārvietot “{ $name }” uz sānjoslu
+    .label = Pārvietot uz sānjoslu
 
 ## Menu of a widget card in the Custom Widgets sidebar.
 
@@ -33,20 +33,20 @@ widget-studio-card-menu-button =
     .menu-label = Atvērt izvēlni “{ $name }”
 widget-studio-card-menu-edit = Labot
 widget-studio-card-menu-move-to-homepage = Pārvietot uz sākumlapu
-widget-studio-card-menu-move-to-sidebar = Pārvietot uz sānu joslu
-widget-studio-card-menu-change-size = Mainīt izmēru
+widget-studio-card-menu-move-to-sidebar = Pārvietot uz sānjoslu
+widget-studio-card-menu-change-size = Mainīt lielumu
 widget-studio-card-menu-size-medium = Vidējs
 widget-studio-card-menu-size-large = Liels
-widget-studio-card-menu-delete = Dzēst
+widget-studio-card-menu-delete = Izdzēst
 
 ## Confirmation dialog shown before deleting a widget.
 
 # Variables:
 #   $name (string) - The name of the widget.
-widget-studio-delete-confirm-title = Dzēst { $name }?
+widget-studio-delete-confirm-title = Izdzēst { $name }?
 widget-studio-delete-confirm-message = Tas neatgriezeniski izdzēsīs logrīku un tā datus no { -brand-short-name }.
 widget-studio-delete-confirm-button =
-    .label = Dzēst
+    .label = Izdzēst
 
 ## Headings of the two collapsible sections of the Custom Widgets sidebar:
 ## widgets that are on the homepage, and widgets that are only in the sidebar.
@@ -61,8 +61,8 @@ widget-studio-group-sidebar =
 ## Shown inside the “On homepage” section of the Custom Widgets sidebar when
 ## none of the widgets are on the homepage.
 
-widget-studio-empty-title = Lieciet savai mājaslapai darboties
-widget-studio-empty-description = Pievienojiet pielāgotus logrīkus, kurus vēlaties redzēt katrā jaunā cilnē.
+widget-studio-empty-title = Liec savai sākumlapai darboties
+widget-studio-empty-description = Pievieno pielāgotus logrīkus, kurus vēlies redzēt katrā jaunā cilnē!
 
 ## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
 ## the section has no widgets.

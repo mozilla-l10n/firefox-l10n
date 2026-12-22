@@ -12,7 +12,7 @@ smart-window-block-description-memories = Tas izdzēsīs jūsu { -smart-window-b
 # Labs. Custom widgets are small widgets people create from a prompt, for their
 # homepage or sidebar.
 preferences-ai-controls-custom-widgets-group =
-    .description = Izveidojiet logrīkus, ko pievienot sākumlapai vai sānjoslai. Jūsu privātuma apsvērumu dēļ Mozilla nevar piekļūt jūsu logrīkiem.
+    .description = Izveido logrīkus, ko pievienot sākumlapai vai sānjoslai! Privātuma apsvērumu dēļ Mozilla nevar piekļūt Taviem logrīkiem.
     .label = Pielāgoti logrīki
 # Badge next to the “Custom widgets” heading in the AI controls section of
 # Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
