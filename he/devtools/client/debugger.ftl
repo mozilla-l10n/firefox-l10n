@@ -248,3 +248,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = ביטול התעלמות מקבצים מחוץ לספרייה זו
     .accesskey = ב
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = גיליון סגנונות זה הוא לקריאה בלבד ולא ניתן לשנות את נראותו.

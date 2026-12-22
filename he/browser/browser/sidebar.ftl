@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = צ’אטבוט AI
+menu-view-custom-widgets =
+    .label = ווידג’טים מותאמים אישית
 menu-view-contextual-password-manager =
     .label = ססמאות
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = צ’אטבוט AI
+sidebar-menu-custom-widgets-label =
+    .label = ווידג’טים מותאמים אישית
 sidebar-menu-history-label =
     .label = היסטוריה
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = לשוניות ממכשירים אחרים
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = לשוניות פתוחות
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = ווידג’טים מותאמים אישית
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = חלון { $winID }
 sidebar-bookmarks-title = סימניות
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = שיתוף משוב
+# Opens the support page about custom widgets.
+widget-studio-menu-about = על אודות ווידג’טים מותאמים אישית
 
 ## Labels for the synced tabs panel
 

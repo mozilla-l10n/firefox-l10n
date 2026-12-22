@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = הצגת השימוש המ�
 experimental-features-copy-clean-link =
     .label = הגדרת ״העתקת קישור נקי״ כאפשרות ההעתקה ברירת המחדל
 experimental-features-copy-clean-link-description = ניקוי אוטומטי של עומס ורכיבי מעקב מהקישורים שלך בעת העתקתם, מה שהופך את תכונת העתקת הקישור הנקי לברירת המחדל.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = ווידג’טים מותאמים אישית

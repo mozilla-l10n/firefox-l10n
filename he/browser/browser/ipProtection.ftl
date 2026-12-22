@@ -173,6 +173,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = הגדרות
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = להפעיל את ה־VPN באופן אוטומטי?
+    .message = ה־VPN יופעל בכל פעם ש־{ -brand-short-name } ייפתח.
+ip-protection-auto-on-promo-button = שימוש בהגדרה זו
+ip-protection-auto-on-promo-success =
+    .heading = נשמר. ה־VPN יופעל בכל פעם ש־{ -brand-short-name } ייפתח
+    .message = ניתן לשנות זאת בכל עת בהגדרות.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = הגדרת כללים להפעלה או כיבוי VPN באופן אוטומטי.
+    .label = ניהול כללים של VPN
+ip-protection-browser-rules-section =
+    .description = הגדרת כללים לאופן שבו ה־VPN פועל ב־{ -brand-short-name }. כללי האתר שלך תמיד חלים קודם.
+    .label = כללי דפדפן
+ip-protection-auto-on-toggle =
+    .label = תמיד להפעיל את ה־VPN כש־{ -brand-short-name } נפתח
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = ה־VPN פועל
