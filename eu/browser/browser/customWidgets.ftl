@@ -103,6 +103,12 @@ widget-composer-tip-refine = Behin widgeta sortuta, birfintzen jarrai dezakezu.
 widget-composer-example-plants =
     .label = Landareak ureztatzeko programazioa
     .prompt = Sortu landareak ureztatzeko programazioa gaur ureztatzekoak diren hiru landarerekin hasita: monstera 7 egunean behin, albaka 2 egunean behin eta kaktusa 3 astean behin. Landareak gehitu, editatu eta kendu eta ureztatu ditudanak marratu ditzaket.
+widget-composer-example-books =
+    .label = Liburuen irakurketa-erregistroa
+    .prompt = Egin liburuen irakurketa-erregistro bat eta hasi 'Obabakoak'ekin 402tik 120 orri irakurrita eta 'Egunero hasten delako' amaituta, 5 izarrekin. Liburuak gehitu, editatu eta kendu, nire orria eguneratu eta amaitutako liburuak puntua ditzaket.
+widget-composer-example-word =
+    .label = Eguneko hitza
+    .prompt = Egin eguneko hitzaren widgeta, egunean behin hitz berri bat hautatuko duena 30 hitzen integratutako zerrenda batetik eta bere esanahia eta adibide-esaldi bat erakutsiko duena, geziekin aurreko asteko hitzetara itzultzeko.
 
 ##
 
@@ -129,6 +135,16 @@ widget-studio-sign-in-title = Hasi saioa widget pertsonalizatuak sortzeko
 widget-studio-sign-in-description = Sortu tresna lagungarriak hasiera-orri edo alboko barrarako.
 widget-studio-sign-in-button =
     .label = Hasi saioa
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Ohituren jarraipena egitekoa egutegiarekin
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Goizeko entrenamenduaren bolada: egun { $days }
+       *[other] Goizeko entrenamenduaren bolada: { $days } egun
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Hilabete hau
 
