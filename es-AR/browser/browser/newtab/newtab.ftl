@@ -597,6 +597,42 @@ newtab-widget-wrexhamafc-view-fixtures = Fixtures
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Fondos de pantalla
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Crear un widget
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Widgets personalizados
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Administrar widgets personalizados
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Crear un widget
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Acerca de este widget
+newtab-widget-about-title = Acerca de este widget personalizado
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Creado
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Actualizado
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = La IA puede cometer errores. Verifique que su widget funcione como se esperaba.
+newtab-widget-about-close-button = Cerrar
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 
