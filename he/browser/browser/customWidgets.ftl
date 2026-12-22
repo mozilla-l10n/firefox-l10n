@@ -103,3 +103,37 @@ widget-composer-tip-refine = ניתן להמשיך ולשפר את הווידג�
 widget-composer-example-plants =
     .label = לוח זמנים להשקיית צמחים
     .prompt = הכן לוח זמנים להשקיית צמחים שמתחיל עם שלושה צמחים שמועד השקייתם הוא היום: מונסטרה כל 7 ימים, בזיליקום כל יומיים וקקטוס כל 3 שבועות. אני רוצה שתהיה האפשרות להוסיף, לערוך ולהסיר צמחים ולסמן את אלה שאני משקה.
+widget-composer-example-books =
+    .label = יומן קריאת ספרים
+    .prompt = צור יומן קריאה שמתחיל עם הספר ״גאווה ודעה קדומה״ בעמוד 120 מתוך 432, והספר ״ההוביט״ שהקריאה בו הושלמה בדירוג 5 כוכבים. אפשר להוסיף, לערוך ולהסיר ספרים, לעדכן את מספר העמוד הנוכחי ולדרג ספרים לאחר סיום הקריאה.
+widget-composer-example-word =
+    .label = מילה של היום
+    .prompt = צור ווידג’ט של המילה של היום שבוחר מילה חדשה בכל יום מתוך רשימה מובנית של 30 מילים ומציג את המשמעות שלה ומשפט לדוגמה, עם חצים כדי לחזור אחורה בין המילים של השבוע האחרון.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = יצירת הווידג’ט שלך
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = לא ניתן היה ליצור את הווידג’ט שלך
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = ביטול
+    .title = ביטול
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = ניסיון חוזר
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = ביטול
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = יש להיכנס כדי ליצור ווידג’טים מותאמים אישית
+widget-studio-sign-in-description = ניתן לבנות כלים מועילים למסך הבית או לסרגל הצד שלך.
+widget-studio-sign-in-button =
+    .label = כניסה
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = מעקב הרגלים עם לוח שנה

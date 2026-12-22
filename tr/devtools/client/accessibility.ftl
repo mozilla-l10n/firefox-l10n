@@ -57,6 +57,8 @@ accessibility-filter-text-label = Metin etiketleri
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Hiçbiri
 accessibility-simulation-protanopia = Protanopi (kırmızıyı görememe)
 accessibility-simulation-deuteranopia = Döteranopi (yeşili görememe)
 accessibility-simulation-tritanopia = Tritanopi (maviyi görememe)

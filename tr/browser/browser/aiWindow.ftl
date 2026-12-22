@@ -725,6 +725,11 @@ smartwindow-tasks-details-condition = Şu durumda bana bildir
 smartwindow-tasks-details-schedule-daily = Her gün saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
 smartwindow-tasks-details-schedule-weekly-sunday = Her pazar saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
 smartwindow-tasks-details-schedule-weekly-monday = Her pazartesi saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-tuesday = Her salı saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-wednesday = Her çarşamba saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-thursday = Her perşembe saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-friday = Her cuma saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-saturday = Her cumartesi saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
 
 ## Status chip shown on a task
 
@@ -761,6 +766,7 @@ smartwindow-tasks-history-could-not-check = Kontrol edilemedi
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Görevler
+smartbar-command-watch-description = Sayfalar değiştiğinde bildirim alın
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Yakında başka görev türleri de geliyor
