@@ -64,9 +64,9 @@ html-parser-error-eof-in-processing-instruction = Datnes beigas apstrādes norā
 html-parser-error-invalid-first-character-of-processing-instruction-target = Nederīga pirmā rakstzīme apstrādes norādē, kas tiks uzskatīta par piebildi.
 html-parser-error-invalid-processing-instruction-target = Nederīga rakstzīme apstrādes norādē, kas tiks uzskatīta par piebildi.
 html-parser-error-disallowed-processing-instruction-target = Apstrādes norādes mērķi “xml” un “xml-stylesheet” nav atļauti. Apstrādes norāde tiek uzskatīta par piebildi.
-html-parser-error-unescaped-ampersand-interpreted-as-character-reference = Simbolu virkne pēc “&” tika uztverta kā speciālā simbola kods. (“&” visdrīzāk jāpārstrādā kā “&amp;”.)
-html-parser-error-not-semicolon-terminated = Speciālā simbola kods nebeidzas ar semikolu. (Vai arī “&” vajadzētu pārveidot par “&amp;”.)
-html-parser-error-no-named-character-match = “&” nesakrita ar speciālā simbola kodu. (visdrīzāk “&” vajadzētu pārveidot par “&amp;”.)
+html-parser-error-unescaped-ampersand-interpreted-as-character-reference = Virkne pēc “&” tika uztverta kā atsauce uz rakstzīmi. (“&” visdrīzāk jāpārveido par “&amp;”.)
+html-parser-error-not-semicolon-terminated = Nosauktas rakstzīmes atsauce netika pārtraukta ar semikolu. (Vai arī “&” vajadzētu pārveidot par “&amp;”.)
+html-parser-error-no-named-character-match = “&” nesāka rakstzīmes atsauci. (Iespējams, ka “&” vajadzētu pārveidot par “&amp;”.)
 html-parser-error-quote-before-attribute-name = Atrasta pēdiņa gaidot atribūta nosaukumu. Iespējamais cēlonis: Trūkstošs “=” tieši pirms.
 html-parser-error-lt-in-attribute-name = “<” atribūta nosaukumā. Iespējamais cēlonis: Trūkstošs “>” tieši pirms.
 html-parser-error-quote-in-attribute-name = Pēdiņa atribūta nosaukumā. Iespējamais cēlonis: Trūkstoša atbilstošā pēdiņa kaut kur citur.

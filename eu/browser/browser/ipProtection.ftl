@@ -174,6 +174,22 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Ezarpenak
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Aktibatu VPNa automatikoki?
+    .message = VPNa automatikoki aktibatuko da { -brand-short-name } abiatzen duzun aldiro.
+ip-protection-auto-on-promo-button = Erabili ezarpen hau
+ip-protection-auto-on-promo-success =
+    .heading = Gordeta. { -brand-short-name } abiatzen duzun aldiro aktibatuko da VPNa.
+    .message = Aldatu hau edonoiz ezarpenetan.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Ezarri VPNa automatikoki aktibatu edo desaktibatzeko arauak.
+    .label = Kudeatu VPN arauak
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPNa aktibo dago

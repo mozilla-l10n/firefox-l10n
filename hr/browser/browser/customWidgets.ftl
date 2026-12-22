@@ -119,6 +119,8 @@ widget-studio-sign-in-title = Prijavi se za stvaranje prilagođenih widgeta
 widget-studio-sign-in-description = Gradi korisne alate za svoju početnu stranicu ili bočnu traku.
 widget-studio-sign-in-button =
     .label = Prijavi se
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Praćenje navika s kalendarom
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Ovaj mjesec
 

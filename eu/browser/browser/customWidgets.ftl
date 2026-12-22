@@ -94,3 +94,60 @@ widget-composer-tip =
     .heading = Gero eta xehetasun gehiago, gero eta widget hobeak
 widget-composer-tip-describe = Azaldu egin behar duena, adibidez "Egin nire irakurketaren jarraipena, Drakularekin hasita. Erakutsi orriaren aurrerapena eta puntuazioak."
 widget-composer-tip-refine = Behin widgeta sortuta, birfintzen jarrai dezakezu.
+
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Landareak ureztatzeko programazioa
+    .prompt = Sortu landareak ureztatzeko programazioa gaur ureztatzekoak diren hiru landarerekin hasita: monstera 7 egunean behin, albaka 2 egunean behin eta kaktusa 3 astean behin. Landareak gehitu, editatu eta kendu eta ureztatu ditudanak marratu ditzaket.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Zure widgeta sortzea
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Ezin izan da zure widgeta sortu
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Utzi
+    .title = Utzi
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Saiatu berriro
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Utzi
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = Hasi saioa widget pertsonalizatuak sortzeko
+widget-studio-sign-in-description = Sortu tresna lagungarriak hasiera-orri edo alboko barrarako.
+widget-studio-sign-in-button =
+    .label = Hasi saioa
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Hilabete hau
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Hasi saioa berriro widgetak sortu edo editatzeko.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } erabiltzeko prest dago
+    .title = Zure widgeta prest dago
+custom-widgets-notification-failed =
+    .body = Ireki widget pertsonalizatuak gertatu dena ikusteko.
+    .title = Ezin izan da zure widgeta sortu

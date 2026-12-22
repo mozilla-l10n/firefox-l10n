@@ -179,6 +179,21 @@ ipprotection-settings-link =
 ip-protection-auto-on-promo =
     .heading = Включить VPN автоматически?
     .message = VPN будет включаться при каждом запуске { -brand-short-name }.
+ip-protection-auto-on-promo-button = Использовать эту настройку
+ip-protection-auto-on-promo-success =
+    .heading = Сохранено. VPN будет включаться при каждом запуске { -brand-short-name }
+    .message = Измените это в любое время в настройках.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Установите правила для автоматического включения или отключения VPN.
+    .label = Управление правилами VPN
+ip-protection-browser-rules-section =
+    .description = Установите правила работы VPN в { -brand-short-name }. Правила вашего веб-сайта всегда применяются в первую очередь.
+    .label = Правила браузера
+ip-protection-auto-on-toggle =
+    .label = Всегда включать VPN при запуске { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

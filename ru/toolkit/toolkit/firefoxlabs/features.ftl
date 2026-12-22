@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Смотрите приме
 experimental-features-copy-clean-link =
     .label = Установите «Копировать чистую ссылку» как параметр копирования по умолчанию
 experimental-features-copy-clean-link-description = Автоматически очищайте ваши ссылки от лишнего и трекеров по мере их копирования, сделав функцию «Копирование очищенной ссылки» функцией копирования по умолчанию.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Настраиваемые виджеты
+experimental-features-custom-widgets-description = Создавайте виджеты для домашней страницы или боковой панели, просто описав, что вам нужно, например трекер привычек или счётчик слов. В целях защиты вашей конфиденциальности Mozilla не имеет доступа к вашим виджетам.<br/><a data-l10n-name="learn-more">Подробнее</a><br/><a data-l10n-name="connect">Оставить отзыв</a>
