@@ -100,10 +100,11 @@ experimental-features-tab-context-menu-description = Бетті тышқанны
 # Resource Monitor
 experimental-features-resource-monitor =
     .label = Ресурстарды бақылау
+experimental-features-resource-monitor-description = Ашық беттердің жад пен процессорды шамамен қанша пайдаланатынын бүйірлік панельден көріңіз. Ресурстарды үнемдеу үшін қолданып отырмаған беттерді жадтан босатыңыз. <a data-l10n-name="connect">Пікір қалдыру</a>
 # Copy Clean Link
 experimental-features-copy-clean-link =
-    .label = «Таза сілтемені көшіру» үнсіз келісім бойынша көшіру опциясы ретінде орнату
-experimental-features-copy-clean-link-description = Сілтемелерді көшірген кезде олардағы артық бөліктер мен трекерлерді автоматты түрде тазалап, «Таза сілтемені көшіру» мүмкіндігін үнсіз келісім бойынша көшіру әрекетіне айналдырады.
+    .label = «Таза сілтемені көшіру» әрекетін әдепкі ету
+experimental-features-copy-clean-link-description = «Таза сілтемені көшіру» әдепкі әрекетке айналады. Сілтемені көшіргенде, одан артық бөліктер мен бақылау параметрлері автоматты түрде өшіріледі.
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Өз виджеттеріңіз
