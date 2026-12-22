@@ -16,6 +16,8 @@ places-organizer-query-all-bookmarks = Tutti i segnalibri
 
 ## Containers generated when history is grouped by date
 
+places-history-age-today = Oggi
+places-history-age-yesterday = Ieri
 places-history-age-this-month = Questo mese
 
 ##
