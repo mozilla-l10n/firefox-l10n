@@ -93,3 +93,4 @@ widget-composer-examples-intro = Comece com estes exemplos, ou escreva o seu pr�
 widget-composer-tip =
     .heading = Mais detalhes criam widgets melhores
 widget-composer-tip-describe = Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".
+widget-composer-tip-refine = Você pode ir aperfeiçoando seu widget depois de criar.
