@@ -94,3 +94,12 @@ widget-composer-tip =
     .heading = Mais detalhes criam widgets melhores
 widget-composer-tip-describe = Descreva o que ele deve fazer e mostrar, por exemplo "Acompanhe minhas leituras, começando com Drácula. Mostre avaliações e meu progresso de leitura de páginas".
 widget-composer-tip-refine = Você pode ir aperfeiçoando seu widget depois de criar.
+
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Cronograma de regar plantas
+    .prompt = Crie um cronograma de regar plantas, começando com três plantas a partir de hoje: uma bromélia a cada 7 dias, manjericão a cada 2 dias e um cacto a cada 3 semanas. Posso adicionar, editar e remover plantas, além de marcar as que já reguei.
