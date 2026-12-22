@@ -345,6 +345,18 @@ newtab-travel-menu-learn-more = Más información
 # Context menu item linking to more information about the widget.
 newtab-solitaire-menu-learn-more = Más información
 
+## “About” dialog showing information on a custom widget.
+
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Última actualización
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-close-button = Cerrar
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 
