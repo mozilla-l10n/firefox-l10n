@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Pievienot iestatījumiem
 toolbox-local-mode-notice-try-it-button = Izmēģini
 toolbox-local-mode-notice-navigate-to-existing-mapping = Navigācija uz esošo kartējumu
 toolbox-local-mode-notice-always-hide = Nerādīt man to vairs
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Rīkojieties piesardzīgi
+toolbox-onboarding-page-message = Izstrādātāju rīki jāizmanto piesardzīgi, jo tie var ietekmēt jūsu drošību.
+toolbox-onboarding-page-checkbox-label = Brīdināt mani, kad mēģinu atvērt izstrādātāja rīkus
+toolbox-onboarding-page-accept-button = Pieņemiet risku un atveriet Izstrādātāja Rīkus

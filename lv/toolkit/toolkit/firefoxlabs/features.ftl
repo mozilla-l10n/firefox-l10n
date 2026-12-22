@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Sānjoslā apskati atvērto
 experimental-features-copy-clean-link =
     .label = Iestati “Ievietot starpliktuvē tīru saiti” kā noklusējuma ievietošanas starpliktuvē iespēju
 experimental-features-copy-clean-link-description = Automātiski notīri no saitēm nevajadzīgās daļas un izsekotājus, kad ievieto tās starpliktuvē, padarot iespēju “Ievietot starpliktuvē tīru saiti” par noklusējumu!
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Pielāgoti logrīki
+experimental-features-custom-widgets-description = Izveidojiet logrīkus savai sākumlapai vai sānjoslai, vienkārši aprakstot, ko vēlaties, piemēram, paradumu izsekotāju vai vārdu skaitītāju. Jūsu privātuma labad Mozilla nevar piekļūt jūsu logrīkiem.<br/><a data-l10n-name="learn-more">Uzziniet vairāk</a><br/><a data-l10n-name="connect">Kopīgojiet atsauksmes</a>

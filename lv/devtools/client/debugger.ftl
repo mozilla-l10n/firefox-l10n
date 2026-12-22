@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Atcelt datņu ārpus šīs mapes neņemšanu vērā
     .accesskey = p
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Šī stila lapa ir tikai lasāma, un tās redzamību nevar pārslēgt.

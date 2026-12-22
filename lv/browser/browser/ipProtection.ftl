@@ -192,6 +192,8 @@ ip-protection-site-rules-button-2 =
 ip-protection-browser-rules-section =
     .description = Iestatiet noteikumus par to, kā VPN darbojas visā { -brand-short-name } platformā. Jūsu vietnes noteikumi vienmēr tiek piemēroti vispirms.
     .label = Pārlūka noteikumi
+ip-protection-auto-on-toggle =
+    .label = Vienmēr ieslēgt VPN, kad startēju { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
