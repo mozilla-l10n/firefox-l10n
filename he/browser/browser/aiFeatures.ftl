@@ -7,6 +7,25 @@ smart-window-block-title = לחסום את { -smart-window-brand-name }?
 smart-window-block-description-both = פעולה זו תמחק את הצ’אטים והזכרונות שלך מ־{ -smart-window-brand-name }.
 smart-window-block-description-chats = פעולה זו תמחק את הצ’אטים שלך מ־{ -smart-window-brand-name }.
 smart-window-block-description-memories = פעולה זו תמחק את הזכרונות שלך מ־{ -smart-window-brand-name }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = יצירת ווידג’טים להוספה לדף הבית או לסרגל הצד שלך. למען הפרטיות שלך, Mozilla אינה יכולה לגשת לווידג’טים שלך.
+    .label = ווידג’טים מותאמים אישית
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = מעבדות
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = ווידג’טים מותאמים אישית
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = ווידג’טים מותאמים אישית
 ai-window-features-group =
     .description = לשאול שאלות, להשוות בין דפים, ולקבל הצעות מותאמות עבורך באמצעות עוזרת מובנית.
     .label = { -smart-window-brand-name }
