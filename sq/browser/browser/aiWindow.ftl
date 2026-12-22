@@ -500,6 +500,23 @@ smartwindow-tasks-panel-title = Punë
 smartwindow-tasks-panel-new-matches = Përkime të reja
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Së fundi
+smartwindow-tasks-panel-empty-title = Shpenzoni më pak kohë me kontrolle
+smartwindow-tasks-panel-empty-description = Përshkruani një ndryshim për të cilin të vëzhgohet në faqet që zgjidhni. { -smart-window-brand-name } do t’ju njoftojë, kur gjen.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Vëzhgo këtë faqe
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Përkim
+smartwindow-tasks-panel-result-no-match = S’ka përkim
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = S’u kontrollua dot
+smartwindow-tasks-panel-create = Krijoni Punë
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Krijoni Punë
+    .title = Keni mbërrit në kufirin e punëve aktive. Bëni një ndalesë, ose fshini një, që të shtoni një tjetër.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Krijoni një punë
 smartwindow-tasks-panel-manage = Administroni Punë
 
 ## AI Tasks
@@ -515,14 +532,73 @@ smartwindow-tasks-notification-match-body =
         [1] { -smart-window-brand-name } gjeti një përkim në një faqe që e vëzhgoni.
        *[other] { -smart-window-brand-name } gjeti një përkim në faqe që i vëzhgoni.
     }
+smartwindow-tasks-notification-snooze = Dremitje
 smartwindow-tasks-notification-dismiss = Hidhe tej
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Tani { $site } vëzhgohet. Do të merrni një njoftim si ky, kur të ketë një përkim.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Tani vëzhgohet { $site } dhe { $extraCount } faqe tjetër. Do të merrni një njoftim si ky, kur të ketë një përkim.
+       *[other] Tani vëzhgohet { $site } dhe { $extraCount } faqe të tjera. Do të merrni një njoftim si ky, kur të ketë një përkim.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Kjo punë qe ndalur vetvetiu pas { $days } dite pa ndonjë përkim. Mund ta rifilloni kurdo.
+       *[other] Kjo punë qe ndalur vetvetiu pas { $days } ditësh pa ndonjë përkim. Mund ta rifilloni kurdo.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Kjo punë qe ndalur vetvetiu pas { $days } dite. Mund ta rifilloni kurdo.
+       *[other] Kjo punë qe ndalur vetvetiu pas { $days } ditësh. Mund ta rifilloni kurdo.
+    }
 smartwindow-tasks-notification-resume = Rimerre
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Kjo punë s’u ekzekutua dot. Ju lutemi, kontrollojeni.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-name =
     .label = Emër pune
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Përshkruani hollësisht ndryshimin për të cilin doni të vëzhgohet.
+    .label = Njoftomë kur
+    .placeholder =
+        Shembuj:
+        Kufje të reja JBL Tune 670NC nën 50 euro (të përdorura).
+        Te faqja hyrëse e blogut shfaqet recetë kabunije.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Shtoni deri në { $maxPages } faqe.
+           *[other] Shtoni deri në { $maxPages } faqe.
+        }
+    .label = Faqe për t’u vëzhguar
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Sa shpesh të kontrollohet
+smartwindow-tasks-form-time-label = Kohë kur të kontrollohet
 smartwindow-tasks-form-day-label = Ditë
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -558,6 +634,9 @@ smartwindow-tasks-delete-button =
     .aria-label = Fshije punën
 smartwindow-tasks-edit-button = Përpunoni
 smartwindow-tasks-pause-button = Ndalesë
+smartwindow-tasks-resume-button = Rimerre
+smartwindow-tasks-check-now-button =
+    .label = Kontrolloje tani
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Riprovo

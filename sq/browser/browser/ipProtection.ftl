@@ -171,6 +171,9 @@ ip-protection-auto-on-promo-button = Përdor këtë rregullim
 
 ## Auto-on at browser launch in about:settings
 
+ip-protection-site-rules-button-2 =
+    .description = Caktoni rregulla për aktivizim, ose çaktivizim vetvetiu të VPN-së.
+    .label = Administroni rregulla VPN-je
 ip-protection-auto-on-toggle =
     .label = Hape përherë VPN-në, kur nis { -brand-short-name }-in
 
