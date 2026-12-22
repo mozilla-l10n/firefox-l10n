@@ -192,6 +192,39 @@ preonboarding-enterprise-title = Willkommen bei { -brand-short-name }
 # Variant of preonboarding-subtitle (preonboarding.ftl), without the statement
 # about sending data to Mozilla, since data collection is managed by the organization.
 preonboarding-enterprise-subtitle = Wenn Sie fortfahren, stimmen Sie den Nutzungsbedingungen von { -brand-product-name } und unserem Datenschutzhinweis zu. Weitere Informationen zu den Datenrichtlinien Ihrer Organisation erhalten Sie von Ihrer Administration.
+# Written to the system clipboard in place of content that the user's data
+# protection software flagged, until the user releases it from the data loss
+# prevention panel (content-analysis-panel-title2 in browser.ftl) or it is
+# superseded.
+contentanalysis-clipboard-copy-warn-replacement = Die Datenschutzsoftware Ihrer Organisation hat diesen Inhalt beanstandet. Wenn Sie ihn trotzdem verwenden möchten, öffnen Sie den DLP-Bereich in { -brand-short-name } und wählen Sie "Freigeben".
+content-analysis-local-copy-status-pending = Überprüft, was Sie kopiert haben. Sie können ihn zwischenzeitlich in dem Tab einfügen, von dem Sie ihn kopiert haben.
+content-analysis-local-copy-status-warn = Ihre Organisation erlaubt die Verwendung dieses Inhalts nur dort, wo er kopiert wurde. Um ihn in einem anderen Tab oder einer anderen App zu verwenden, geben Sie ihn unten für Ihre Zwischenablage frei.
+content-analysis-local-copy-status-blocked = Ihre Organisation erlaubt die Verwendung dieses Inhalts nur dort, wo er kopiert wurde. Beim Einfügen in einen anderen Tab oder eine andere App wird anstelle des Textes eine Meldung angezeigt.
+# Shown in place of a text preview when the copied content has no plain text.
+content-analysis-local-copy-formatted-content = Formatierter Inhalt
+# Variables:
+#   $host (String): The host name of the page the content was copied from
+content-analysis-local-copy-source = Kopiert von { $host }
+# Puts the flagged copy on the system clipboard anyway.
+content-analysis-local-copy-release-button =
+    .label = Trotzdem kopieren
+
+## The content-analysis-indicator-local-copy-* strings are the tooltip (and
+## accessible name) for the content analysis indicator while it has a dot
+## because something the user copied is being kept inside the browser instead
+## of on the system clipboard.
+## Variables:
+##   $agentName (String): The name of the DLP agent that is connected
+
+# Shown while the DLP agent is checking the copy.
+content-analysis-indicator-local-copy-pending-tooltip =
+    .tooltiptext = Der Schutz vor Datenverlust (DLP) von { $agentName } prüft den kopierten Inhalt. Klicken Sie hier, um mehr zu erfahren.
+# Shown when the DLP agent flagged the copy; the user can release it from the panel.
+content-analysis-indicator-local-copy-warn-tooltip =
+    .tooltiptext = Der Schutz vor Datenverlust (DLP) von { $agentName } hat den kopierten Inhalt beanstandet. Klicken Sie, um ihn zu prüfen oder freizugeben.
+# Shown when the DLP agent blocked the copy.
+content-analysis-indicator-local-copy-blocked-tooltip =
+    .tooltiptext = Der Schutz vor Datenverlust (DLP) von { $agentName } hat das Kopieren blockiert. Klicken Sie hier, um weitere Informationen zu erhalten.
 
 ## Descriptions of the site protections applied by the organization. Each is
 ## shown beneath the name of the enterprise policy that enables it

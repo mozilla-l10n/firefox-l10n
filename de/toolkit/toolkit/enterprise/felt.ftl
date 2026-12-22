@@ -40,6 +40,8 @@ felt-version = { $version }
 # in our felt.xhtml
 felt-urlbar-web-authn-anchor =
     .tooltiptext = Ansicht für Web-Authentifizierung öffnen
+felt-signing-out-status = Sie werden abgemeldet…
+felt-signing-out-details = Bei einer langsamen Verbindung kann dies länger dauern. Anschließend können Sie sich erneut anmelden.
 
 ## Error details when launching the browser crashes
 
