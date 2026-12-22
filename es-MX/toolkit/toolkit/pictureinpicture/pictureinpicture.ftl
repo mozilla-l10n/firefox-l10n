@@ -57,6 +57,9 @@ pictureinpicture-seekbackward-btn =
 pictureinpicture-seekforward-btn =
     .aria-label = Ir adelante
     .tooltip = Ir adelante (→)
+pictureinpicture-playback-rate-btn =
+    .aria-label = Velocidad de reproducción
+    .tooltip = Velocidad de reproducción
 
 ##
 
@@ -67,6 +70,10 @@ pictureinpicture-subtitles-panel-accessible = Configuración de subtítulos
 pictureinpicture-subtitles-toggle =
     .label = Subtítulos
 pictureinpicture-subtitles-label = Subtítulos
+# This string is never displayed on the window. Is intended to be announced by
+# a screen reader whenever a user opens the playback speed settings panel
+# after selecting the playback speed button.
+pictureinpicture-playback-rate-panel-accessible = Ajustes de velocidad de reproducción
 # The live readout of the current playback speed shown in the playback speed
 # panel, updated as the user moves the slider. Unlike the preset labels, whole
 # numbers are not padded with a trailing ".0" (e.g. "1×", "1.05×", "1.25×",

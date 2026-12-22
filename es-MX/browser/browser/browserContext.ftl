@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Arrastrar para mostrar el historial
            *[other] Hacer clic secundario o arrastrar para mostrar el historial
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Copiar selección
+    .accesskey = C
 
 ## Back
 
@@ -422,6 +428,9 @@ main-context-menu-look-up =
 main-context-menu-turn-on-actions-menu =
     .label = Activar menú de acciones
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = Enviar a tus dispositivos
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = Enviar enlace a dispositivo
     .accesskey = d
@@ -489,6 +498,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Más información acerca de DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Abrir en una nueva pestaña de { $containerName }
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =
