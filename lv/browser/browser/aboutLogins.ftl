@@ -210,8 +210,6 @@ about-logins-confirm-delete-all-dialog-confirm-button-label =
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
     { $count ->
         [1] Jā, noņemt paroli
-        [zero] Jā, noņemt paroles
-        [one] Jā, noņemt paroles
        *[other] Jā, noņemt paroles
     }
 # Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync

@@ -202,7 +202,7 @@ neterror-file-not-found-moved = Gwiriwch i weld os yw'r ffeil wedi symud, ailenw
 # Variables:
 #   $path (String) - Path of the local file that could not be found.
 neterror-file-not-found-intro = Dyw { -brand-short-name } ddim yn gallu dod o hyd i'r ffeil yn <strong>{ $path }</strong>. Naill ai dyw e ddim yn bodoli neu mae'r llwybr yn anghywir.
-neterror-file-not-found-what-can-you-do = Os ydych chi  wedi teipio'r cyfeiriad â llaw, gwiriwch am gamgymeriadau priflythrennu  neu gamgymeriadau teipio yn enw'r ffeil neu'r llwybr. Os ydych wedi dilyn nod tudalen neu ddolen wedi'u cadw, mae'n bosibl bod y ffeil wedi'i symud, ei hailenwi neu ei dileu ers iddi gael ei chadw. Ceisiwch ddod o hyd iddo gan ddefnyddio'ch rheolwr ffeiliau neu chwilio diweddar.
+neterror-file-not-found-what-can-you-do = Os ydych chi  wedi teipio'r cyfeiriad â llaw, gwiriwch am gamgymeriadau priflythrennu  neu gamgymeriadau teipio yn enw'r ffeil neu'r llwybr. Os ydych wedi dilyn nod tudalen neu ddolen wedi'u cadw, mae'n bosibl bod y ffeil wedi'i symud, ei hailenwi neu ei dileu ers iddi gael ei chadw. Ceisiwch ddod o hyd iddi gan ddefnyddio'ch rheolwr ffeiliau neu chwilio diweddar.
 neterror-access-denied = Gall ei fod wedi ei dynnu, symud neu fod caniatâd ffeiliau yn rhwystro mynediad.
 neterror-unknown-protocol = Efallai bydd angen i chi osod meddalwedd arall i agor y cyfeiriad yma.
 neterror-redirect-loop = Gall y broblem yma fod wedi ei hachosi drwy analluogi neu wrthod cwci.

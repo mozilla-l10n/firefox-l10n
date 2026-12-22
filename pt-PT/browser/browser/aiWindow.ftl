@@ -519,3 +519,90 @@ smartwindow-tasks-panel-result-no-match = Sem correspondência
 # Shown when the most recent check failed, so there is no match to report.
 smartwindow-tasks-panel-result-could-not-check = Não foi possível verificar
 smartwindow-tasks-panel-create = Criar tarefa
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Criar tarefa
+    .title = Atingiu o limite de tarefas ativas. Pause ou apague uma para adicionar outra.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Criar uma tarefa
+smartwindow-tasks-panel-manage = Gerir tarefas
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Correspondência encontrada
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } encontrou uma correspondência numa página que está a monitorizar.
+        [one] { -smart-window-brand-name } encontrou uma correspondência numa página que está a monitorizar.
+       *[other] { -smart-window-brand-name } encontrou uma correspondência nas páginas que está a monitorizar.
+    }
+smartwindow-tasks-notification-snooze = Adiar
+smartwindow-tasks-notification-dismiss = Dispensar
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = A monitorizar { $site }. Receberá uma notificação como esta quando for encontrada uma correspondência.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] A monitorizar { $site } e mais { $extraCount } página. Receberá uma notificação como esta quando houver uma correspondência.
+       *[other] A monitorizar { $site } e mais { $extraCount } páginas. Receberá uma notificação como esta quando houver uma correspondência.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Esta tarefa foi colocada automaticamente em pausa após { $days } dia sem correspondências. Pode retomá-la a qualquer momento.
+       *[other] Esta tarefa foi colocada automaticamente em pausa após { $days } dias sem correspondências. Pode retomá-la a qualquer momento.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Esta tarefa foi pausada automaticamente após { $days } dia. Pode retomá-la a qualquer momento.
+       *[other] Esta tarefa foi pausada automaticamente após { $days } dias. Pode retomá-la a qualquer momento.
+    }
+smartwindow-tasks-notification-resume = Retomar
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Não foi possível executar esta tarefa. Por favor, verifique.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nome da tarefa
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Descreva em detalhe a alteração a que pretende monitorizar.
+    .label = Notificar-me quando
+    .placeholder =
+        Exemplos:
+        Novos auscultadores JBL Tune 670CN por menos de 50€ (não recondicionados).
+        Receita de lasanha aparece na página inicial do blogue.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Adicione até { $maxPages } página.
+           *[other] Adicione até { $maxPages } páginas.
+        }
+    .label = Páginas a monitorizar
+    .placeholder = https://www.exemplo.com
