@@ -606,3 +606,69 @@ smartwindow-tasks-form-pages =
         }
     .label = Páginas a monitorizar
     .placeholder = https://www.exemplo.com
+smartwindow-tasks-form-frequency-label = Com que frequência verificar
+smartwindow-tasks-form-time-label = Hora da verificação
+smartwindow-tasks-form-day-label = Dia
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Diariamente
+smartwindow-tasks-form-schedule-weekly =
+    .label = Semanalmente
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Domingo
+smartwindow-tasks-form-weekday-monday =
+    .label = Segunda
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Terça
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Quarta
+smartwindow-tasks-form-weekday-thursday =
+    .label = Quinta
+smartwindow-tasks-form-weekday-friday =
+    .label = Sexta
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sábado
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Criar
+smartwindow-tasks-form-cancel-button = Cancelar
+smartwindow-tasks-form-save-button = Guardar alterações
+
+## Error Messages - Validation and error messages for task alert creation
+
+smartwindow-tasks-form-error-duplicate-url = Este URL já foi adicionado.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Adicione pelo menos uma página a monitorizar.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Pode monitorizar até { $maxUrls } página. Apague-a para adicionar outra.
+       *[other] Pode monitorizar até { $maxUrls } páginas. Apague uma para adicionar outra.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Atingiu o limite de tarefas ativas. Pause ou apague uma para adicionar ou retomar outra.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Não foi possível escrever uma sugestão. Tente novamente.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = Mostrar detalhes da tarefa
+smartwindow-tasks-form-add-page =
+    .aria-label = Adicionar página
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Resultado
+smartwindow-tasks-details-history-description = Os resultados mostram o que o { -smart-window-brand-name } encontrou em cada verificação. Abra a página para confirmar.
+smartwindow-tasks-details-pages = Páginas para monitorizar
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Notificar-me quando
