@@ -163,6 +163,9 @@ pdfjs-digital-signature-properties-view-certificate = Ver certificado
 #   $reason (String) - error message describing why the signature
 #                      could not be verified.
 pdfjs-digital-signature-properties-reason = Motivo: { $reason }
+# Variables:
+#   $dateObj (Date) - the signing time from the /Sig dict's /M entry.
+pdfjs-digital-signature-properties-timestamp = Fecha y hora de firma: { DATETIME($dateObj, dateStyle: "short", timeStyle: "medium") }
 
 ## Print
 

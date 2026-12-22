@@ -35,6 +35,14 @@ neterror-view-certificate-link = Ver certificado
 
 neterror-pref-reset = Parece que la configuración de seguridad de tu red podría estar causando este problema. ¿Quieres que se restablezcan las configuraciones predeterminadas?
 
+## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
+## environment variable is set, which causes { -brand-short-name } to log TLS
+## session keys that can be used to decrypt encrypted network traffic.
+
+neterror-sslkeylogging-warning =
+    .heading = Es posible que tu conexión no sea privada
+    .message = Una aplicación o servicio podría ver tu tráfico cifrado de este sitio.
+
 ## Short descriptions of page load errors
 
 neterror-short-desc-malformed-uri = Por favor, revisa que la URL está correcta y vuelve a intentarlo.
