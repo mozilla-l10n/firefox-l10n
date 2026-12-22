@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = ניקוי אוטומטי ש
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = ווידג’טים מותאמים אישית
+experimental-features-custom-widgets-description = בניית ווידג’טים למסך הבית או לסרגל הצד שלך על־ידי תיאור פשוט של מה שרוצים ליצור, כמו מעקב הרגלים או ספירת מילים. למען הפרטיות שלך, Mozilla אינה יכולה לגשת לווידג’טים שלך.<br/><a data-l10n-name="learn-more">מידע נוסף</a><br/><a data-l10n-name="connect">שיתוף משוב</a>
