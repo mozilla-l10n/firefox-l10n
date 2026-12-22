@@ -93,3 +93,13 @@ widget-composer-examples-intro = Cychwynnwch gyda’r enghreifftiau hyn, neu ysg
 widget-composer-tip =
     .heading = Mae mwy o fanylion yn creu gwell teclynnau
 widget-composer-tip-describe = Disgrifia'r hyn ddylai ei wneud a'i ddangos, fel "Tracio fy narllen, gan gychwyn gyda Dracula. Dangos gynnydd y dudalen a'r graddio."
+widget-composer-tip-refine = Gallwch barhau i weithio ar eich teclyn ar ôl iddo gael ei greu.
+
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Amserlen dyfrio planhigion
+    .prompt = Mae angen amserlen dyfrio planhigion sy'n cychwyn gyda thri phlanhigyn heddiw ymlaen: monstera bob 7 diwrnod, basil bob 2 ddiwrnod a chactws bob 3 wythnos. Mae modd ychwanegu, golygu a thynnu planhigion a thynnu’r rhai sydd wedi cael eu dyfrio.
