@@ -104,37 +104,37 @@ widget-composer-example-plants =
     .label = Augu laistīšanas grafiks
     .prompt = Izveido augu laistīšanas grafiku, kas sākas ar trim augiem, kas jāaplaista šodien: monstera ik pēc 7 dienām, baziliks ik pēc 2 dienām un kaktuss ik pēc 3 nedēļām. Es varu pievienot, labot un noņemt augus, kā arī atzīmēt tos, kurus laistu.
 widget-composer-example-books =
-    .label = Grāmatu lasīšanas dienasgrāmata
-    .prompt = Izveidojiet grāmatu lasīšanas dienasgrāmatu, kas sākas ar "Lepnumu un aizspriedumiem" 120. lappusē no 432 un "Hobitu", pabeidzot to ar 5 zvaigznēm. Es varu pievienot, rediģēt un noņemt grāmatas, atjaunināt savu lapu un novērtēt izlasītās grāmatas.
+    .label = Grāmatu lasīšanas žurnāls
+    .prompt = Izveido grāmatu lasīšanas žurnālu, kas sākas ar “Lepnums un aizspriedumi” 120. lappusē no 432 un “Hobits”, kas ir izlasīta un novērtēta ar 5 zvaigznēm. Es varu pievienot, labot un noņemt grāmatas, atjaunināt savu lapu un novērtēt izlasītās grāmatas.
 widget-composer-example-word =
     .label = Dienas vārds
-    .prompt = Izveidojiet dienas vārda logrīku, kas katru dienu izvēlas jaunu vārdu no iebūvēta 30 vārdu saraksta un parāda tā nozīmi un teikuma piemēru ar bultiņām, lai atgrieztos pie iepriekšējās nedēļas vārdiem.
+    .prompt = Izveido dienas vārda logrīku, kas katru dienu izvēlas jaunu vārdu no iebūvēta 30 vārdu saraksta un parāda tā nozīmi un teikuma piemēru ar bultiņām, lai atgrieztos pie iepriekšējās nedēļas vārdiem.
 
 ##
 
 # Labels the placeholder of a widget being made.
 widget-placeholder-building =
-    .aria-label = Jūsu logrīka izveide
+    .aria-label = Izveido Tavu logrīku
 # Labels the placeholder of a widget that couldn’t be made.
 widget-placeholder-failed =
-    .aria-label = Jūsu logrīku nevarēja izveidot.
+    .aria-label = Tavu logrīku nevarēja izveidot
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Atcelt
     .title = Atcelt
 # Sends the failed request for a widget again.
 widget-placeholder-retry-button =
-    .label = Mēģiniet vēlreiz
+    .label = Mēģināt vēlreiz
 # Dismisses the error of a widget that couldn’t be made and reopens its prompt.
 widget-placeholder-dismiss-button =
     .label = Atcelt
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
-widget-studio-sign-in-title = Pierakstieties, lai izveidotu pielāgotus logrīkus
-widget-studio-sign-in-description = Izveidojiet noderīgus rīkus savai sākumlapai vai sānjoslai.
+widget-studio-sign-in-title = Jāpiesakās, lai izveidotu pielāgotus logrīkus
+widget-studio-sign-in-description = Izveido noderīgus rīkus savai sākumlapai vai sānjoslai!
 widget-studio-sign-in-button =
-    .label = Pierakstīties
+    .label = Pieteikties
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Ieradumu izsekotājs ar kalendāru
 # Decoration only: a small preview of a habit tracker widget.
@@ -142,9 +142,9 @@ widget-studio-sign-in-example-prompt = Ieradumu izsekotājs ar kalendāru
 #   $days (number) - Number of days in a row the habit was completed.
 widget-studio-sign-in-calendar-title =
     { $days ->
-        [one] Rīta treniņu sērija: { $days } diena
-        [zero] Rīta treniņu sērija: { $days } dienas
-       *[other] Rīta treniņu sērija: { $days } dienas
+        [one] Rīta treniņu virkne: { $days } diena
+        [zero] Rīta treniņu virkne: { $days } dienu
+       *[other] Rīta treniņu virkne: { $days } dienas
     }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Šomēnes
@@ -153,7 +153,7 @@ widget-studio-sign-in-calendar-period = Šomēnes
 
 # Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
 # prompt, to people who are signed out but still have widgets they made earlier.
-widget-studio-signed-out-message = Lai izveidotu vai rediģētu logrīkus, pierakstieties vēlreiz.
+widget-studio-signed-out-message = Jāpiesakās vēlreiz, lai izveidotu vai labotu logrīkus.
 
 ## Operating system notification shown when a custom widget is ready or can’t be
 ## created while the Custom Widgets sidebar is closed. Clicking the notification
