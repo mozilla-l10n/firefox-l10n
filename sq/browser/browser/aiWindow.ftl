@@ -558,14 +558,34 @@ smartwindow-tasks-delete-button =
     .aria-label = Fshije punën
 smartwindow-tasks-edit-button = Përpunoni
 smartwindow-tasks-pause-button = Ndalesë
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Riprovo
+
+## Dialog Headers - Titles for task alert dialogs
+
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = *E domosdoshme
 
 ## Page Content - Strings displayed on the task alerts page
 
+smartwindow-tasks-page-title = Punë
+smartwindow-tasks-page-create-button = Krijoni punë
+smartwindow-tasks-page-unavailable-message = Mësoni më tepër <a data-l10n-name="smart-window-link">rreth { -smart-window-brand-name }</a>.
 # Shown next to a group heading. Only the number. Localizers can add
 # surrounding punctuation if their locale needs it.
 # Variables:
 #   $count (number) - The number of tasks in the group
 smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Shfaq edhe { $count } tjetër
+       *[other] Shfaq edhe { $count } të tjera
+    }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Shfaq më pak
 
@@ -576,6 +596,7 @@ smartwindow-tasks-form-error-name-required = Jepni një emër për këtë punë.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Jepni një URL të vlefshme.
+smartwindow-tasks-form-error-duplicate-url = Kjo URL është shtuar tashmë.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -594,6 +615,12 @@ smartwindow-tasks-details-condition = Njoftomë kur
 smartwindow-tasks-status-active = Aktive
 smartwindow-tasks-status-paused = E ndalur
 
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = U anulua. Ka gjë tjetër për të cilën mund t’ju ndihmoj?
+
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Të fshihet kjo punë?
@@ -605,3 +632,13 @@ smartwindow-tasks-last-result-match = Përkim
     .title = Përkim
 smartwindow-tasks-last-result-no-match = S’ka përkim
     .title = S’ka përkim
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Punë
+smartbar-command-watch-description = Njoftohuni, kur ndryshojnë faqe
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Më tepër lloje punësh vijnë së shpejti
