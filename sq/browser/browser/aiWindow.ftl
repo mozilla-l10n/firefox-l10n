@@ -637,12 +637,19 @@ smartwindow-tasks-pause-button = Ndalesë
 smartwindow-tasks-resume-button = Rimerre
 smartwindow-tasks-check-now-button =
     .label = Kontrolloje tani
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Shkruaje për mua
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Po prodhohet…
 # Label of the "Write it for me" button once it has filled in the form.
 # Pressing it again writes a new suggestion.
 smartwindow-tasks-form-suggest-retry-button = Riprovo
 
 ## Dialog Headers - Titles for task alert dialogs
 
+smartwindow-tasks-form-title = Krijoni një punë
 # Note shown at the bottom of the create form indicating required fields
 # The asterisk (*) marks form fields that must be filled in.
 smartwindow-tasks-form-required-note = *E domosdoshme
@@ -652,6 +659,16 @@ smartwindow-tasks-form-required-note = *E domosdoshme
 smartwindow-tasks-page-title = Punë
 smartwindow-tasks-page-create-button = Krijoni punë
 smartwindow-tasks-page-unavailable-message = Mësoni më tepër <a data-l10n-name="smart-window-link">rreth { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-empty-title = Vëzhgoni çka vlen
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktive
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Të ndalura
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } nga { $limit } gjithsej
 # Shown next to a group heading. Only the number. Localizers can add
 # surrounding punctuation if their locale needs it.
 # Variables:
@@ -672,22 +689,50 @@ smartwindow-tasks-page-group-show-less = Shfaq më pak
 
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Jepni një emër për këtë punë.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Jepni çfarë dëshironi të vëzhgohet.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
 smartwindow-tasks-form-error-invalid-url = Jepni një URL të vlefshme.
 smartwindow-tasks-form-error-duplicate-url = Kjo URL është shtuar tashmë.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Shtoni të paktën një faqe për t’u vëzhguar.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Mund të vëzhgoni deri në { $maxUrls } faqe. Që të shtoni një tjetër, fshijeni.
+       *[other] Mund të vëzhgoni deri në { $maxUrls } faqe. Që të shtoni një tjetër, fshini një.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Keni mbërritur në kufirin e punëve aktive. Ndalni, ose fshini një, që të shtoni apo rinisni një tjetër.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = S’u shkrua dot një sugjerim. Riprovoni.
 
 ## Accessibility - ARIA labels and accessibility text
 
+smartwindow-tasks-show-details =
+    .aria-label = Shfaq hollësi pune
 smartwindow-tasks-form-add-page =
     .aria-label = Shtoni faqe
 
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Përfundim
+smartwindow-tasks-details-history-description = Përfundimet shfaqin ç’gjeti { -smart-window-brand-name } në kohën e secilit kontroll. Për ta ripohuar, hapni faqen.
 smartwindow-tasks-details-pages = Faqe për t’u vëzhguar
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Njoftomë kur
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Kontrollo çdo ditë më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Kontrollo çdo javë të shtunën më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Kontrollo çdo javë të hënën më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Kontrollo çdo javë të martën më { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 
@@ -712,11 +757,25 @@ smartwindow-tasks-last-result-match = Përkim
 smartwindow-tasks-last-result-no-match = S’ka përkim
     .title = S’ka përkim
 
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } s’kapi dot shërbimin që lexon faqe. S’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } s’ngarkoi dot udhëzimet për këtë kontroll, ndaj s’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-unknown = Diç shkoi ters më anë tonën dhe ky kontroll s’u krye. S’u krahasua gjë.
+
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Punë
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = vëzhgoje
 smartbar-command-watch-description = Njoftohuni, kur ndryshojnë faqe
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.

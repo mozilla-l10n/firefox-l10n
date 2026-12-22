@@ -7,6 +7,11 @@ smart-window-block-title = Blocar { -smart-window-brand-name }?
 smart-window-block-description-both = Isto delera tu chats e tu memorias de { -smart-window-brand-name }.
 smart-window-block-description-chats = Isto delera tu chats de { -smart-window-brand-name }.
 smart-window-block-description-memories = Isto delera tu memorias de { -smart-window-brand-name }.
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
 ai-window-features-group =
     .description = Poner questiones, comparar paginas, e obtener suggestiones personalisate con un assistente integrate.
     .label = { -smart-window-brand-name }

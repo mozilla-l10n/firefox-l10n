@@ -4,6 +4,24 @@
 
 widget-studio-compose-button =
     .label = Krijoni një “widget”
+# Moves the focused widget to the homepage.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-homepage-button =
+    .aria-label = Shpjereni “{ $name }” te faqe hyrëse
+    .label = Shpjere te faqe hyrëse
+# Opens the text field to describe changes to the focused widget.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-edit-widget-button =
+    .aria-label = Përpunoni “{ $name }”
+    .title = Përpunoni widget-in
+# Moves a widget off the homepage and shows it in full in the sidebar.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-sidebar-button =
+    .aria-label = Kalojeni “{ $name }” në anështyllë
+    .label = Kaloje në anështyllë
 
 ## Menu of a widget card in the Custom Widgets sidebar.
 
