@@ -613,39 +613,39 @@ newtab-widget-wrexhamafc-menu-wallpapers = Ekrāntapetes
 # Shown at the end of the “Manage widgets” subpanel of the Customize panel
 # until someone has a custom widget, next to a button that opens the Custom
 # Widgets sidebar, where people describe a widget and Firefox builds it.
-newtab-widget-manage-first-widget-message = Izveidojiet savu pirmo pielāgoto logrīku
+newtab-widget-manage-first-widget-message = Izveido savu pirmo pielāgoto logrīku
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
-    .label = Izveidojiet logrīku
+    .label = Izveidot logrīku
 # Heading of the section at the end of the “Manage widgets” subpanel of the
 # Customize panel once someone has a custom widget.
 newtab-widget-manage-custom-widgets-title = Pielāgoti logrīki
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-custom-widgets-button =
-    .label = Pārvaldīt pielāgotus logrīkus
+    .label = Pārvaldīt pielāgotos logrīkus
 # Button next to the Widgets section heading on New Tab, shown whenever the
 # Custom Widgets feature is available, whether or not the user has created any
 # custom widgets. Opens the Custom Widgets sidebar.
 newtab-widget-section-create-widget-button =
-    .label = Izveidojiet logrīku
+    .label = Izveidot logrīku
 
 ## “About” dialog showing information on a custom widget.
 
 # Context menu item that opens the About dialog for a custom widget.
-newtab-widget-about-menu-item = Par logrīku
-newtab-widget-about-title = Par pielāgoto logrīku
-newtab-widget-about-description-label = Jūsu sniegtais logrīka apraksts
+newtab-widget-about-menu-item = Par šo logrīku
+newtab-widget-about-title = Par šo pielāgoto logrīku
+newtab-widget-about-description-label = Tevis sniegtais logrīka apraksts
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Izveidots
 # Variables:
 #   $date (number) - when the widget was created.
 newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 # Followed, on a new line, by the widget’s last update date
-newtab-widget-about-updated-label = Atjaunots
+newtab-widget-about-updated-label = Atjaunināts
 # Variables:
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
-newtab-widget-about-ai-note = MI var pieļaut kļūdas. Pārbaudiet, vai jūsu logrīks darbojas, kā paredzēts.
+newtab-widget-about-ai-note = MI var pieļaut kļūdas. Pārbaudi, ka Tavs logrīks darbojas tā, kā paredzēts!
 newtab-widget-about-close-button = Aizvērt
 
 ## Strings for the navigable panels that new tab content area can be

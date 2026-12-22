@@ -31,12 +31,12 @@ dom-svg-reference-chain-length-exceeded = SVG <{ $tagName }> atsauces ķēde, ka
 # Variables:
 #   $attribute (String) - Name of the SVG attribute.
 #   $value (String) - Value of the attribute that could not be parsed.
-dom-svg-attribute-parse-warning = Negaidīta vērtība { $value }, apstrādājot { $attribute } atribūtu.
+dom-svg-attribute-parse-warning = Negaidīta vērtība { $value } īpašības { $attribute } apstrādāšanā.
 # “<?{ $target }?>” is an XML processing instruction, and the prolog is the part
 # of an XML document before its root element.
 # Variables:
 #   $target (String) - Target of the processing instruction, e.g. “csp”.
-dom-xul-processing-instruction-not-in-prolog = apstrādes instrukcijai <?{ $target }?> nav nekādas ietekmes ārpus prologa.
+dom-xul-processing-instruction-not-in-prolog = Apstrādes norādei <?{ $target }?> nav nekādas ietekmes ārpus prologa.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:

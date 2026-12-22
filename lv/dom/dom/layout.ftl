@@ -132,14 +132,14 @@ css-border-radius-too-large-dotted = Robežu rādiuss ir pārāk liels ‘dotted
 # Variables:
 #   $childTag (String) - Tag name of the child element that is not allowed.
 #   $parentTag (String) - Tag name of the parent element.
-mathml-invalid-child = Nederīgs formatējums: <{ $childTag }> nedrīkst būt <{ $parentTag }> bērns.
+mathml-invalid-child = Nederīgs iezīmējums: <{ $childTag }> nedrīkst būt <{ $parentTag }> bērns.
 # Variables:
 #   $tagName (String) - Tag name of the element.
-mathml-incorrect-child-count = Nederīgs formatējums: Nederīgs skaits bērnu <{ $tagName }/> tagam.
-mathml-duplicate-mprescripts = Nederīgs formatējums: Vairāk kā viens <mprescripts/> iekš <mmultiscripts/>.
+mathml-incorrect-child-count = Nederīgs iezīmējums: nederīgs <{ $tagName }/> bērnu skaits.
+mathml-duplicate-mprescripts = Nederīgs iezīmējums: <mmultiscripts/> satur vairāk nekā vienu <mprescripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
-mathml-no-base = Nederīgs formatējums: Tika gaidīts tieši viens bāzes elements iekš <mmultiscripts/>. Netika atrasts neviens.
+mathml-no-base = Nederīgs iezīmējums: <mmultiscripts/> tika gaidīts tieši viens pamata elements.  Netika atrasts neviens.
 mathml-sub-sup-mismatch = Nederīgs formatējums: Nepilnīgs subscript/superscript pāris iekš <mmultiscripts/>.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.

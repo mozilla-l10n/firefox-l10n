@@ -58,7 +58,7 @@ toolbox-local-mode-notice-always-hide = Nerādīt man to vairs
 ## The following labels are shown on toolbox startup, when loading
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
-toolbox-onboarding-page-title = Rīkojieties piesardzīgi
-toolbox-onboarding-page-message = Izstrādātāju rīki jāizmanto piesardzīgi, jo tie var ietekmēt jūsu drošību.
-toolbox-onboarding-page-checkbox-label = Brīdināt mani, kad mēģinu atvērt izstrādātāja rīkus
-toolbox-onboarding-page-accept-button = Pieņemiet risku un atveriet Izstrādātāja Rīkus
+toolbox-onboarding-page-title = Turpināt ar piesardzību
+toolbox-onboarding-page-message = Izstrādātāju rīki jāizmanto piesardzīgi, jo tie var ietekmēt Tavu drošību.
+toolbox-onboarding-page-checkbox-label = Brīdināt mani, kad mēģinu atvērt izstrādātāju rīkus
+toolbox-onboarding-page-accept-button = Pieņemt bīstamību un atvērt izstrādātāju rīkus

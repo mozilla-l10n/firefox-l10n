@@ -177,12 +177,12 @@ ipprotection-settings-link =
 ## Auto-on at browser launch in-panel promo
 
 ip-protection-auto-on-promo =
-    .heading = Vai ieslēgt VPN automātiski?
-    .message = VPN ieslēgsies katru reizi, kad startēsiet { -brand-short-name }.
-ip-protection-auto-on-promo-button = Izmantojiet šo iestatījumu
+    .heading = Automātiski ieslēgt VPN?
+    .message = VPN ieslēgsies katru reizi, kad palaidīsi { -brand-short-name }.
+ip-protection-auto-on-promo-button = Izmantot šo iestatījumu
 ip-protection-auto-on-promo-success =
-    .heading = Saglabāts. VPN ieslēgsies ikreiz, kad sāksiet lietot { -brand-short-name }
-    .message = Mainiet to jebkurā laikā iestatījumos.
+    .heading = Saglabāts. VPN ieslēgsies ikreiz, kad sāksi lietot { -brand-short-name }
+    .message = Jebkurā laikā to var mainīt iestatījumos.
 
 ## Auto-on at browser launch in about:settings
 
@@ -190,10 +190,10 @@ ip-protection-site-rules-button-2 =
     .description = Iestati kārtulas, lai automātiski ieslēgtu vai izslēgtu VPN!
     .label = Pārvaldīt VPN kārtulas
 ip-protection-browser-rules-section =
-    .description = Iestatiet noteikumus par to, kā VPN darbojas visā { -brand-short-name } platformā. Jūsu vietnes noteikumi vienmēr tiek piemēroti vispirms.
-    .label = Pārlūka noteikumi
+    .description = Iestati kārtulas, kā VPN darbojas visā { -brand-short-name } platformā. Tavas timekļvietņu kārtulas vienmēr tiek piemērotas vispirms.
+    .label = Pārlūka kartulas
 ip-protection-auto-on-toggle =
-    .label = Vienmēr ieslēgt VPN, kad startēju { -brand-short-name }
+    .label = Vienmēr ieslēgt VPN, kad palaižu { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

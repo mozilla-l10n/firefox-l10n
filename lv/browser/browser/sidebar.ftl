@@ -23,7 +23,7 @@ sidebar-resize-splitter =
 # Label for a tab group that has no name, in the open tabs and synced tabs
 # panels.
 sidebar-tab-group-unnamed =
-    .label = Grupa bez nosaukuma
+    .label = Kopa bez nosaukuma
 
 ## Labels for sidebar history panel
 

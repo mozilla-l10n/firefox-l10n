@@ -163,8 +163,8 @@ widget-studio-signed-out-message = Jāpiesakās vēlreiz, lai izveidotu vai labo
 # Variables:
 #   $name (string) - The name of the widget.
 custom-widgets-notification-created =
-    .body = { $name } ir gatavs lietošanai.
-    .title = Jūsu logrīks ir gatavs
+    .body = { $name } ir gatavs izmantošanai.
+    .title = Tavs logrīks ir gatavs
 custom-widgets-notification-failed =
-    .body = Atveriet pielāgotos logrīkus, lai redzētu, kas notika.
-    .title = Jūsu logrīku nevarēja izveidot.
+    .body = Atver pielāgotos logrīkus, lai redzētu, kas notika!
+    .title = Tavu logrīku nevarēja izveidot.
