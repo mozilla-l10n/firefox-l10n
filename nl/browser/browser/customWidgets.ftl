@@ -83,3 +83,16 @@ widget-placeholder-dismiss-button =
 widget-studio-sign-in-title = Meld u aan om aangepaste widgets te maken
 widget-studio-sign-in-button =
     .label = Aanmelden
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Deze maand
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } is klaar voor gebruik.
+    .title = Uw widget is gereed

@@ -204,6 +204,12 @@ about-logins-confirm-remove-all-dialog-checkbox-label2 =
         [1] Ҳа, ниҳонвожаро тоза намоед
        *[other] Ҳа, ниҳонвожаҳоро тоза намоед
     }
+# Checkbox for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-checkbox-label =
+    { $count ->
+        [1] Ҳа, ниҳонвожаро нест намоед
+       *[other] Ҳа, ниҳонвожаҳоро нест намоед
+    }
 # Title for modal to confirm the removal of all saved passwords when user is NOT synced
 about-logins-confirm-remove-all-dialog-title2 =
     { $count ->

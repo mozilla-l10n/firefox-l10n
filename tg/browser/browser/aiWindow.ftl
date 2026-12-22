@@ -247,12 +247,92 @@ aiwindow-feedback-reason-other = Дигар
 aiwindow-feedback-preview-report = Дидани тафсилоти суҳбат
 aiwindow-feedback-preview-report-with-page = Дидани тафсилоти суҳбат ва саҳифа
 
+## Single-page onboarding
+
+smartwindow-onboarding-memories-chats = Танҳо суҳбатҳо
+
 ## Smart Form Fill
 ## Generates values for form fields from tabs and saved addresses.
 
+ai-smart-form-fill-autocomplete-loading = Бор шуда истодааст
 ai-smart-form-fill-close-review-button =
     .label = Пӯшидан
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Бекор кардан
 ai-smart-form-fill-accept-tab-select-button =
     .label = Тайёр
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Майдон
+ai-smart-form-fill-cancel-review-button =
+    .label = Бекор кардан
+ai-smart-form-fill-try-again-button =
+    .label = Аз нав кӯшиш кардан
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Вазифаҳо
+    .tooltiptext = Вазифаҳо
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Вазифаҳо
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Мутобиқатҳои  нав
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Охирин
+smartwindow-tasks-panel-create = Эҷод кардани вазифа
+
+## AI Tasks
+
+smartwindow-tasks-notification-dismiss = Нодида гузарондан
+smartwindow-tasks-notification-resume = Давом додан
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Номи вазифа
+smartwindow-tasks-form-day-label = Рӯз
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Ҳар рӯз
+smartwindow-tasks-form-schedule-weekly =
+    .label = Ҳар ҳафта
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Якшанбе
+smartwindow-tasks-form-weekday-monday =
+    .label = Душанбе
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Сешанбе
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Чоршанбе
+smartwindow-tasks-form-weekday-thursday =
+    .label = Панҷшанбе
+smartwindow-tasks-form-weekday-friday =
+    .label = Ҷумъа
+smartwindow-tasks-form-weekday-saturday =
+    .label = Шанбе
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Эҷод кардан
+smartwindow-tasks-form-cancel-button = Бекор кардан
+smartwindow-tasks-form-save-button = Нигоҳ доштани тағйирот
+smartwindow-tasks-delete-button =
+    .aria-label = Нест кардани вазифа
+smartwindow-tasks-edit-button = Таҳрир кардан
+smartwindow-tasks-pause-button = Таваққуф кардан
+smartwindow-tasks-resume-button = Давом додан
+smartwindow-tasks-check-now-button =
+    .label = Ҳозир тафтиш карда шавад
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Нест кардан

@@ -598,8 +598,30 @@ newtab-widget-wrexhamafc-view-fixtures = Wedstrijdprogramma
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Achtergronden
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Een widget maken
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Aangepaste widgets
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Aangepaste widgets beheren
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Een widget maken
+
 ## “About” dialog showing information on a custom widget.
 
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Over deze widget
+newtab-widget-about-title = Over deze aangepaste widget
+newtab-widget-about-description-label = Hoe u deze widget hebt beschreven
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Aangemaakt
 # Variables:
