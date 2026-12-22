@@ -61,6 +61,7 @@ autocomplete-more-options = Más opciones
 ## Confirmation shown before a record is removed from the autocomplete dropdown.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 
+autocomplete-remove-record-message = No puedes deshacer esta acción.
 autocomplete-delete-record-button = Eliminar
 autocomplete-delete-password-title = ¿Eliminar contraseña?
 autocomplete-delete-address-title = ¿Eliminar dirección?
@@ -70,4 +71,9 @@ autocomplete-delete-payment-method-title = ¿Eliminar método de pago?
 ## dropdown. The -win and -macosx variants are selected at runtime; other platforms
 ## do not support device sign-in and fall back to the Primary Password dialog.
 
+autocomplete-remove-password-os-auth-dialog-message-win = Para eliminar tu contraseña, ingresa tus credenciales de inicio de sesión de Windows. Esto ayuda a proteger la seguridad de tus cuentas.
+# The macOS strings are preceded by the operating system with "Firefox is trying to "
+# and includes subtitle of "Enter password for the user "xxx" to allow this." These
+# strings together will be presented by the operating system.
+autocomplete-remove-password-os-auth-dialog-message-macosx = eliminar la contraseña guardada
 autocomplete-remove-password-os-auth-dialog-caption = { -brand-full-name }
