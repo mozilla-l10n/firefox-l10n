@@ -12,7 +12,7 @@ smart-window-block-description-memories = Dadurch werden Ihre Erinnerungen aus {
 # Labs. Custom widgets are small widgets people create from a prompt, for their
 # homepage or sidebar.
 preferences-ai-controls-custom-widgets-group =
-    .description = Erstellen Sie Elemente, die Sie zu Ihrer Startseite oder Sidebar hinzufügen können. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.
+    .description = Erstellen Sie Widgets, die Sie zu Ihrer Startseite oder Sidebar hinzufügen können. Aus Datenschutzgründen kann Mozilla nicht auf Ihre Widgets zugreifen.
     .label = Benutzerdefinierte Widgets
 # Badge next to the “Custom widgets” heading in the AI controls section of
 # Settings, marking the feature as a Firefox Labs experiment. “LABS” is the

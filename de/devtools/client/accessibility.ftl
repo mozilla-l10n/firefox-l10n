@@ -62,7 +62,7 @@ accessibility-simulation-none = Keine
 accessibility-simulation-protanopia = Protanopie (kein Rot)
 accessibility-simulation-deuteranopia = Deuteranopie (kein Grün)
 accessibility-simulation-tritanopia = Tritanopie (kein Blau)
-accessibility-simulation-contrast-loss = verringerter Kontrast
+accessibility-simulation-contrast-loss = Verringerter Kontrast
 accessibility-simulation-achromatopsia = Achromatopsie (keine Farben)
 # Opens the documentation about vision deficiency simulations.
 accessibility-simulation-documentation = Dokumentation…
@@ -76,7 +76,7 @@ accessibility-tree-label = Barrierefreiheitsbaum
 accessibility-tree-print-to-json = Als JSON öffnen
 # Accessible name of the group of badges displayed in a row of the
 # accessibility tree when one or more accessibility checks fail.
-accessibility-badges-label = Barrierefreiheit-Überprüfungen
+accessibility-badges-label = Barrierefreiheits-Überprüfungen
 
 ## Headers of the columns of the accessibility tree, displaying the role and the
 ## name of each accessible object.

@@ -1375,7 +1375,7 @@ toolbar-button-zoom-in-without-shortcut =
 ## Variables:
 ##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
 
-dynamic-shortcut-tooltip-bookmarks-menu = Lesezeichen verwalten ({ $shortcut })
+dynamic-shortcut-tooltip-bookmarks-menu = Lesezeichen anzeigen ({ $shortcut })
 dynamic-shortcut-tooltip-reload = Aktuelle Seite neu laden ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Laden dieser Seite stoppen ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Zeigt den Fortschritt der aktuellen Downloads an ({ $shortcut })

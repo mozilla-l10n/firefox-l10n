@@ -537,9 +537,9 @@ smartwindow-tasks-notification-match-title = Übereinstimmung gefunden
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] { -smart-window-brand-name } hat eine Übereinstimmung mit einer Seite gefunden, die Sie beobachten.
-        [one] { -smart-window-brand-name } hat eine Übereinstimmung mit einer Seite gefunden, die Sie beobachten.
-       *[other] { -smart-window-brand-name } hat eine Übereinstimmung mit Seiten gefunden, die Sie beobachten.
+        [1] { -smart-window-brand-name } hat eine Übereinstimmung auf einer Seite gefunden, die Sie beobachten.
+        [one] { -smart-window-brand-name } hat eine Übereinstimmung auf einer Seite gefunden, die Sie beobachten.
+       *[other] { -smart-window-brand-name } hat eine Übereinstimmung auf Seiten gefunden, die Sie beobachten.
     }
 smartwindow-tasks-notification-snooze = Später erinnern
 smartwindow-tasks-notification-dismiss = Schließen
@@ -706,7 +706,7 @@ smartwindow-tasks-form-error-name-required = Geben Sie einen Namen für diese Au
 smartwindow-tasks-form-error-condition-required = Geben Sie an, worauf Sie achten möchten.
 # Shown under the page field for input that isn't a web address. A missing
 # scheme is filled in with https automatically
-smartwindow-tasks-form-error-invalid-url = Gib eine gültige URL ein.
+smartwindow-tasks-form-error-invalid-url = Geben Sie eine gültige URL ein.
 smartwindow-tasks-form-error-duplicate-url = Diese URL wurde bereits hinzugefügt.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Fügen Sie mindestens eine zu überwachende Seite hinzu.

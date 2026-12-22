@@ -101,11 +101,11 @@ widget-composer-tip-refine = Sie können Ihr Widget nach der Erstellung weiter o
 ## people can then edit.
 
 widget-composer-example-plants =
-    .label = Ein Blumengiessplan
-    .prompt = Erstellen Sie einen Giessplan, der mit drei heute fälligen Blumen beginnt: eine Monstera alle 7 Tage, Basilikum alle 2 Tage und ein Kaktus alle 3 Wochen. Ich kann Blumen hinzufügen, bearbeiten und entfernen und die, die ich giesse, abwählen.
+    .label = Ein Blumengießplan
+    .prompt = Erstellen Sie einen Gießplan, der mit drei heute fälligen Blumen beginnt: eine Monstera alle 7 Tage, Basilikum alle 2 Tage und ein Kaktus alle 3 Wochen. Ich kann Blumen hinzufügen, bearbeiten und entfernen und die, die ich gieße, abhaken.
 widget-composer-example-books =
     .label = Ein Buchlese-Protokoll
-    .prompt = Schreiben Sie ein Buchlese-Protokoll, das mit "Stolz und Vorurteil" auf Seite 120 von 432 beginnt und "Der Hobbit" endet mit 5 Sternen. Ich kann Bücher hinzufügen, bearbeiten und entfernen, meine Seite aktualisieren und fertige Bücher bewerten.
+    .prompt = Schreiben Sie ein Buchlese-Protokoll, das mit "Stolz und Vorurteil" auf Seite 120 von 432 beginnt und "Der Hobbit" als gelesen mit 5 Sternen enthält. Ich kann Bücher hinzufügen, bearbeiten und entfernen, meine Seite aktualisieren und fertige Bücher bewerten.
 widget-composer-example-word =
     .label = Ein Wort des Tages
     .prompt = Erstellen Sie ein Wort-des-Tages-Widget, das jeden Tag ein neues Wort aus einer integrierten Liste von 30 Wörtern auswählt und seine Bedeutung und einen Beispielsatz anzeigt, mit Pfeilen, um die Wörter der letzten Woche zu durchblättern.
@@ -142,8 +142,8 @@ widget-studio-sign-in-example-prompt = Ein Gewohnheits-Tracker mit einem Kalende
 #   $days (number) - Number of days in a row the habit was completed.
 widget-studio-sign-in-calendar-title =
     { $days ->
-        [one] morgendliche Trainings-Serie: { $days } Tag
-       *[other] morgendliche Trainings-Serie: { $days } Tage
+        [one] Morgendliche Trainings-Serie: { $days } Tag
+       *[other] Morgendliche Trainings-Serie: { $days } Tage
     }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Dieser Monat
