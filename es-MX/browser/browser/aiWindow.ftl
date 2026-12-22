@@ -434,3 +434,65 @@ ai-smart-form-fill-stop-finding-suggestions =
 ai-smart-form-fill-success-heading = Sugerencias agregadas al formulario
 ai-smart-form-fill-success-description = Revisa el formulario y completa los campos restantes antes de enviarlo.
 ai-smart-form-fill-no-changes-heading = No se agregó nada al formulario
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-day-label = Día
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Diario
+smartwindow-tasks-form-schedule-weekly =
+    .label = Semanal
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Domingo
+smartwindow-tasks-form-weekday-monday =
+    .label = Lunes
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Martes
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Miércoles
+smartwindow-tasks-form-weekday-thursday =
+    .label = Jueves
+smartwindow-tasks-form-weekday-friday =
+    .label = Viernes
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sábado
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Crear
+smartwindow-tasks-form-cancel-button = Cancelar
+smartwindow-tasks-form-save-button = Guardar cambios
+smartwindow-tasks-delete-button =
+    .aria-label = Eliminar tarea
+smartwindow-tasks-edit-button = Editar
+smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-resume-button = Continuar
+smartwindow-tasks-check-now-button =
+    .label = Revisar ahora
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Escríbelo por mí
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Generando…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Reintentar
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Crear una tarea
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Campo obligatorio
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tareas
