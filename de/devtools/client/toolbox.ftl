@@ -59,3 +59,6 @@ toolbox-local-mode-notice-always-hide = Nicht mehr anzeigen
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Vorsicht!
+toolbox-onboarding-page-message = Verwenden Sie Entwicklerwerkzeuge mit Bedacht, da sie Ihre Sicherheit beeinträchtigen können.
+toolbox-onboarding-page-checkbox-label = Warnen, wenn die Entwicklerwerkzeuge geöffnet werden
+toolbox-onboarding-page-accept-button = Risiko akzeptieren und Entwicklerwerkzeuge öffnen
