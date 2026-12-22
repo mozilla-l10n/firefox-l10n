@@ -62,4 +62,3 @@ toolbox-onboarding-page-title = Procedere con cautela
 toolbox-onboarding-page-message = Utilizza gli strumenti di sviluppo con cautela, poiché potrebbero essere utilizzati per compromettere la tua sicurezza.
 toolbox-onboarding-page-checkbox-label = Avvisami quando provo ad aprire gli strumenti di sviluppo
 toolbox-onboarding-page-accept-button = Accetta il rischio e apri gli strumenti di sviluppo
-

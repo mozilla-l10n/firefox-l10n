@@ -109,4 +109,3 @@ experimental-features-copy-clean-link-description = Rimuove automaticamente elem
 experimental-features-custom-widgets =
     .label = Widget personalizzati
 experimental-features-custom-widgets-description = Crea widget per la pagina iniziale o la barra laterale semplicemente descrivendo ciò che desideri, ad esempio un tracker delle abitudini o un sistema per conteggiare il numero di parole. Per proteggere la tua privacy, Mozilla non può accedere ai tuoi widget.<br/><a data-l10n-name="learn-more">Ulteriori informazioni</a><br/><a data-l10n-name="connect">Condividi il tuo feedback</a>
-

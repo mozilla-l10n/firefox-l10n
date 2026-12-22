@@ -167,4 +167,3 @@ custom-widgets-notification-created =
 custom-widgets-notification-failed =
     .body = Apri i widget personalizzati per scoprire che cosa è successo.
     .title = Impossibile creare il widget
-
