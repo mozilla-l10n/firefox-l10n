@@ -436,6 +436,11 @@ set-default-menu-message-row-layout-subtitle-variant =
         [macos] Ten { -brand-short-name } siempre a mano: elígelo como predeterminado y mantenlo en tu Dock.
        *[other] Ten { -brand-short-name } siempre a mano: hazlo tu navegador predeterminado y mantenlo en tu barra de tareas.
     }
+set-default-menu-message-split-layout-title =
+    { PLATFORM() ->
+        [macos] Mantén { -brand-short-name } al alcance de tu mano
+       *[other] Abre todos los enlaces con { -brand-short-name }
+    }
 set-default-menu-message-primary-button = Establecer como predeterminado
 set-default-menu-message-primary-button-variant = Establecer como navegador principal
 

@@ -25,6 +25,9 @@ genai-settings-chat-scout-links = Al elegir Yahoo Scout, aceptas los <a data-l10
 genai-prompts-summarize =
     .label = Resumir
     .value = Resume la selección utilizando lenguaje preciso y conciso. Utiliza encabezados y listas con viñetas para facilitar la lectura. Preserva el significado y la exactitud fáctica.
+# Prompt purpose: help users understand what a webpage covers at a glance
+# $url (string) - address of the webpage to summarize
+genai-prompts-summarize-page = Por favor, resume la página web en { $url } con un lenguaje preciso y conciso. Usa encabezados y listas con viñetas en el resumen para facilitar su lectura rápida. Mantén el significado y la exactitud de los hechos.
 # Prompt purpose: make a selection easier to read
 genai-prompts-simplify =
     .label = Simplificar lenguaje
@@ -60,6 +63,17 @@ genai-menu-remove-provider =
     .label = Eliminar { $provider }
 genai-menu-remove-sidebar =
     .label = Eliminar de la barra lateral
+genai-shortcut-button-3 =
+    .aria-label = Preguntar sobre este texto
+    .tooltiptext = Preguntar sobre este texto
+# $engine (string) - name of the search engine
+# $selection (string) - the selected text, truncated
+genai-shortcut-search-button =
+    .aria-label = Buscar “{ $selection }” en { $engine }
+    .tooltiptext = Buscar “{ $selection }” en { $engine }
+genai-shortcut-copy-button =
+    .aria-label = Copiar el texto seleccionado
+    .tooltiptext = Copiar el texto seleccionado
 # Shown briefly after clicking the Copy action in the text selection menu,
 # confirming the selection was copied to the clipboard.
 genai-shortcut-copy-confirmation = Copiado
@@ -85,10 +99,13 @@ genai-shortcut-button =
     .aria-label = Preguntar { $provider }
 genai-menu-new-badge = Nuevo
 genai-menu-summarize-page = Resumir página
+genai-menu-summarize-with-ai = Resumir con IA
 genai-input-ask-smart-window =
     .placeholder = Preguntar…
 genai-input-ask-generic =
     .placeholder = Preguntar al chatbot IA…
+genai-input-ask-ai =
+    .placeholder = Pregúntale a la IA…
 # $provider (string) - name of the provider
 genai-input-ask-provider =
     .placeholder = Preguntar a { $provider }…
@@ -175,6 +192,8 @@ genai-onboarding-huggingchat-tooltip =
     .title = HuggingChat
 genai-onboarding-lechat-tooltip-2 =
     .title = Mistral Vibe
+genai-onboarding-scout-tooltip =
+    .title = Yahoo Scout
 genai-onboarding-lechat-tooltip =
     .title = Le Chat Mistral
 genai-chatbot-contextual-title = Usa un chatbot de IA sin cambiar de pestaña
