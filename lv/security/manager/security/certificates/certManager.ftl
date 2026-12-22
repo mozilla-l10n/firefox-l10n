@@ -135,7 +135,7 @@ delete-ca-cert-impact = Ja izdzēsīsiet sertifikātu autoritātes (CA) sertifik
 delete-email-cert-title =
     .title = Izdzēst e-pasta sertifikātus
 delete-email-cert-confirm = Vai esat pārliecināts, ka vēlaties dzēst šo cilvēku e-pasta sertifikātus?
-delete-email-cert-impact = Ja izdzēsīsiet personas e-pasta sertifikātu, jūs vairs nevarēsiet šai personai nosūtīt šifrētas vēstules.
+delete-email-cert-impact = Ja izdzēsīsi cilvēka e-pasta sertifikātu, Tu vairs nevarēsi tam nosūtīt šifrētas vēstules.
 # Used for semi-uniquely representing a cert.
 #
 # Variables:

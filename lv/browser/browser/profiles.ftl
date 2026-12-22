@@ -189,7 +189,7 @@ makeup-avatar-alt =
     .alt = Grims
 # Message refers to a text message, not a traditional letter/envelope message
 message-avatar-alt =
-    .alt = Vēstule
+    .alt = Ziņojums
 musical-note-avatar-alt =
     .alt = Muzikālā nots
 palette-avatar-alt =
@@ -245,7 +245,7 @@ leaf-avatar = Lapa
 lightbulb-avatar = Spuldze
 makeup-avatar = Grims
 # Message refers to a text message, not a traditional letter/envelope message
-message-avatar = Vēstule
+message-avatar = Ziņojums
 musical-note-avatar = Muzikālā nots
 palette-avatar = Palete
 paw-print-avatar = Ķepas nospiedums
