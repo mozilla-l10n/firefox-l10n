@@ -134,3 +134,17 @@ widget-studio-sign-in-calendar-period = Tento měsíc
 # Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
 # prompt, to people who are signed out but still have widgets they made earlier.
 widget-studio-signed-out-message = Chcete-li vytvářet nebo upravovat widgety, znovu se přihlaste.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } je připraven k použití.
+    .title = Widget je připraven
+custom-widgets-notification-failed =
+    .body = Otevřete vlastní widgety a podívejte se, co se stalo.
+    .title = Váš widget se nepodařilo vytvořit

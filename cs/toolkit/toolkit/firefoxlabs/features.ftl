@@ -113,3 +113,6 @@ experimental-features-tab-context-menu-description = Zobrazte jednodušší kont
 experimental-features-resource-monitor =
     .label = Správce procesů
 experimental-features-resource-monitor-description = Sledujte odhadované využití paměti a procesoru otevřenými panely přímo v postranní liště a uvolněte nepoužívané panely, abyste šetřili systémové prostředky. <a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Nastavit „Zkopírovat čistý odkaz“ jako výchozí možnost kopírování

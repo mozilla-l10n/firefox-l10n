@@ -178,7 +178,7 @@ ipprotection-settings-link =
 
 ip-protection-auto-on-promo =
     .heading = Troi'r VPN ymlaen yn awtomatig?
-    .message = Bydd y VPN yn troi ymlaen bob tro y byddwch yn cychwyn { -brand-short-name }.
+    .message = Bydd y VPN yn cael ei droi ymlaen bob tro byddwch yn cychwyn { -brand-short-name }.
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

@@ -92,7 +92,7 @@ widget-composer-examples-intro = Cychwynnwch gyda’r enghreifftiau hyn, neu ysg
 
 widget-composer-tip =
     .heading = Mae mwy o fanylion yn creu gwell teclynnau
-widget-composer-tip-describe = Disgrifia'r hyn ddylai ei wneud a'i ddangos, fel "Tracio fy narllen, gan gychwyn gyda Dracula. Dangos gynnydd y dudalen a'r graddio."
+widget-composer-tip-describe = Disgrifiwch yr hyn ddylai ei wneud a'i ddangos, fel "Tracio fy narllen, gan gychwyn gydag Enoc Huws. Dangos gynnydd y dudalen a'r graddio."
 widget-composer-tip-refine = Gallwch barhau i weithio ar eich teclyn ar ôl iddo gael ei greu.
 
 ## Each message is a starter for a widget, shown as a button above the empty
@@ -102,22 +102,22 @@ widget-composer-tip-refine = Gallwch barhau i weithio ar eich teclyn ar ôl iddo
 
 widget-composer-example-plants =
     .label = Amserlen dyfrio planhigion
-    .prompt = Mae angen amserlen dyfrio planhigion sy'n cychwyn gyda thri phlanhigyn heddiw ymlaen: monstera bob 7 diwrnod, basil bob 2 ddiwrnod a chactws bob 3 wythnos. Bydd modd i mi ychwanegu, golygu a thynnu planhigion a thynnu’r rhai sydd wedi cael eu dyfrio.
+    .prompt = Creu amserlen dyfrio planhigion sy'n cychwyn gyda thri phlanhigyn o heddiw ymlaen: monstera bob 7 diwrnod, basil bob 2 ddiwrnod a chactws bob 3 wythnos. Bydd modd i mi ychwanegu, golygu a thynnu planhigion a thynnu’r rhai sydd wedi cael eu dyfrio.
 widget-composer-example-books =
     .label = Cofnod darllen llyfrau
     .prompt = Creu cofnod darllen llyfrau sy'n dechrau gyda Cysgod y Cryman ar dudalen 120 o 318 ac yn gorffen gyda Llyfr Glas Nebo ar 5 seren. Bydd modd i mi ychwanegu, golygu a thynnu llyfrau, diweddaru fy nhudalen a graddio llyfrau rwyf wedi'u gorffen.
 widget-composer-example-word =
     .label = Gair y dydd
-    .prompt = Creu teclyn gair y dydd sy'n dewis gair newydd bob dydd o restr barod o 30 gair ac yn dangos eu hystyr a brawddeg enghreifftio. Yna creu saethau er mwyn mynd nôl trwy eiriau'r wythnos flaenorol.
+    .prompt = Creu teclyn gair y dydd sy'n dewis gair Cymraeg newydd bob dydd o restr barod o 30 gair ac yn dangos eu hystyr a brawddeg enghreifftio. Yna creu saethau er mwyn mynd nôl trwy eiriau'r wythnos flaenorol.
 
 ##
 
 # Labels the placeholder of a widget being made.
 widget-placeholder-building =
-    .aria-label = Creu eich teclynnau
+    .aria-label = Wrthi'n creu'r teclyn
 # Labels the placeholder of a widget that couldn’t be made.
 widget-placeholder-failed =
-    .aria-label = Doedd dim modd creu eich teclyn
+    .aria-label = Doedd dim modd creu'r teclyn
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Diddymu
@@ -142,12 +142,12 @@ widget-studio-sign-in-example-prompt = Olrhain arferion gyda chalendr
 #   $days (number) - Number of days in a row the habit was completed.
 widget-studio-sign-in-calendar-title =
     { $days ->
-        [one] Arfer ymarfer corff y bore: { $days } diwrnod
-        [zero] Arfer ymarfer corff y bore: { $days } diwrnodau
-        [two] Arfer ymarfer corff y bore: { $days } ddiwrnod
-        [few] Arfer ymarfer corff y bore: { $days } diwrnod
-        [many] Arfer ymarfer corff y bore: { $days } diwrnod
-       *[other] Arfer ymarfer corff y bore: { $days } diwrnod
+        [one] Patrwm ymarfer corff y bore: { $days } diwrnod
+        [zero] Patrwm ymarfer corff y bore: { $days } diwrnodau
+        [two] Patrwm ymarfer corff y bore: { $days } ddiwrnod
+        [few] Patrwm ymarfer corff y bore: { $days } diwrnod
+        [many] Patrwm ymarfer corff y bore: { $days } diwrnod
+       *[other] Patrwm ymarfer corff y bore: { $days } diwrnod
     }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Mis yma
@@ -169,5 +169,5 @@ custom-widgets-notification-created =
     .body = Mae { $name } yn barod i'w ddefnyddio.
     .title = Mae eich teclyn yn barod
 custom-widgets-notification-failed =
-    .body = Agor teclynnau cyfadas i weld beth ddigwyddodd.
+    .body = Agor teclynnau cyfaddas i weld beth ddigwyddodd.
     .title = Doedd dim modd creu eich teclyn
