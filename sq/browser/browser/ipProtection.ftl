@@ -125,6 +125,10 @@ ipprotection-holiday-promo-primary-button = Hape VPN-në
 ipprotection-holiday-promo-secondary-button = Hidhe tej
 ipprotection-holiday-promo-title-1 = Merrni VPN të pakufizuar deri më 31 janar
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Të dhëna VPN të pakufizuara përfundojnë më 31 janar
+
 ## Panel
 
 # Also used for the callout shown in private browsing

@@ -368,6 +368,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Zkuste změnit adresu URL 
 fp-neterror-coop-coep-why-did-this-happen-body = Někdy si webové stránky nastavují ochranu před nežádoucími interakcemi s jinými stránkami.
 fp-learn-more-about-https-connections = Další informace o připojeních HTTPS
 fp-neterror-vpn-error-title = Nepodařilo se připojit k VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Zkuste se připojit znovu. Bez připojení k VPN může server { $hostname } zjistit vaši polohu.
 fp-neterror-vpn-error-description = Zkuste to znovu za několik minut.
 fp-neterror-vpn-error-continue-button = Pokračovat bez VPN
     .accesskey = V

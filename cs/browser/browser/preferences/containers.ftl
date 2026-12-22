@@ -37,9 +37,15 @@ containers-site-label =
     .placeholder = example.com
 containers-site-container-label =
     .label = Kontejner
+containers-site-include-subdomains =
+    .description = Příklad: blog.mozilla.org
+    .label = Zahrnout subdomény
 containers-site-dialog =
     .buttonlabelaccept = Uložit
     .buttonaccesskeyaccept = U
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Zadejte platnou doménu nebo subdoménu, například example.com nebo blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Zadejte platnou a zabezpečenou webovou stránku

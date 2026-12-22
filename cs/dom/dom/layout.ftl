@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Anima
 layout-compositor-animation-warning-opacity-frame-inactive = Animaci nelze spustit, protože rámec nebyl označen jako aktivní pro „opacity“ animace
 layout-compositor-animation-warning-has-rendering-observer = Animaci nelze spustit, protože má prvek nastaven observer překreslování (-moz-element nebo SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Animace ’background-color’ nelze spustit v kompozitoru s klíčovým rámcem ’current-color’.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animace potenciální kotvy ani jejích předků nelze spustit v kompozitoru
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
@@ -73,6 +74,7 @@ css-namespace-unexpected-token = Neočekávaný token uvnitř @namespace: „{ $
 css-keyframes-bad-name = Očekáván identifikátor názvu pravidla @keyframes.
 css-import-rule-disallowed = Pravidla @import zatím nejsou v konstruovaných kaskádových stylech validní.
 css-unknown-font-face-descriptor = Neznámý popisovač „{ $snippet }“ v pravidle @font-face.
+css-unknown-view-transition-descriptor = Neznámý deskriptor „{ $snippet }“ v pravidle @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
