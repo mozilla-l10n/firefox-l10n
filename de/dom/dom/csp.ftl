@@ -45,7 +45,7 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Repor
 ##
 
 csp-trusted-types-sink-violation = Content-Security-Policy: Die Einstellungen der Seite haben das Zuweisen einer Injektions-Senke blockiert, da sie gegen die folgende Direktive verstößt: "require-trusted-types-for 'script'"
-csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben das Zuweisen einer Injektions-Senke blockiert, da sie gegen die folgende Direktive verstößt: "require-trusted-types-for 'script'"
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden das Zuweisen einer Injektions-Senke blockieren, da sie gegen die folgende Direktive verstößt: "require-trusted-types-for 'script'"
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
@@ -53,13 +53,13 @@ csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
 csp-style-violation = Content-Security-Policy: Die Einstellungen der Seite haben die Anwendung eines Styles ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: "{ $directive }"
-csp-report-only-style-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben die Anwendung eines Inline-Styles ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: "{ $directive }"
+csp-report-only-style-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden die Anwendung eines Styles ({ $effectiveDirective }) auf { $source } blockieren, da er gegen folgende Direktive verstößt: "{ $directive }"
 csp-script-violation = Content-Security-Policy: Die Einstellungen der Seite haben die Anwendung eines Scripts ({ $effectiveDirective }) auf { $source } blockiert, da es gegen folgende Direktive verstößt: "{ $directive }"
-csp-report-only-script-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: "{ $directive }"
+csp-report-only-script-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden die Ausführung eines Scripts ({ $effectiveDirective }) auf { $source } blockieren, da es gegen folgende Direktive verstößt: "{ $directive }"
 csp-worker-violation = Content-Security-Policy: Die Einstellungen der Seite haben die Anwendung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockiert, da es gegen folgende Direktive verstößt: "{ $directive }"
-csp-report-only-worker-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite haben die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockiert, da er gegen folgende Direktive verstößt: "{ $directive }"
+csp-report-only-worker-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden die Ausführung eines Worker-Scripts ({ $effectiveDirective }) auf { $source } blockieren, da es gegen folgende Direktive verstößt: "{ $directive }"
 csp-generic-violation = Content-Security-Policy: Die Einstellungen der Seite haben das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockiert, da sie gegen folgende Direktive verstößt: "{ $directive }"
-csp-report-only-generic-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockiert, da sie gegen folgende Direktive verstößt: "{ $directive }"
+csp-report-only-generic-violation = Content-Security-Policy: (Report-Only-Regel) Die Einstellungen der Seite würden das Laden einer Ressource ({ $effectiveDirective }) auf { $source } blockieren, da sie gegen folgende Direktive verstößt: "{ $directive }"
 
 ## Violation reports.
 
@@ -100,11 +100,11 @@ csp-unknown-directive = Content-Security-Policy: Unbekannte Direktive '{ $direct
 csp-unsupported-directive = Content-Security-Policy: Direktive '{ $directive }' wird nicht unterstützt. Die Direktive und ihre Werte werden ignoriert.
 csp-duplicate-directive = Content-Security-Policy: Doppelte { $directive }-Direktiven wurden entdeckt. Alle außer der ersten Instanz werden ignoriert.
 csp-ignoring-directive-without-values = Content-Security-Policy: '{ $directive }' wird ignoriert, da es keine Parameter enthält.
-csp-ignoring-sources-for-directive = Content-Security-Policy: srcs für Direktive { $directive }' werden ignoriert
+csp-ignoring-sources-for-directive = Content-Security-Policy: srcs für Direktive '{ $directive }' werden ignoriert
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Quelle '{ $directive }' wird ignoriert (Nicht unterstützt, wenn per Meta-Element geliefert).
 csp-ignoring-unsafe-eval = Content-Security-Policy: 'unsafe-eval' oder 'wasm-unsafe-eval' innerhalb "{ $directive }" wird ignoriert.
-csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Schlüsselwort 'strict-dynamic' innerhalb von "{ $directive }" ohne gültiger Nonce oder Hash kann das Laden aller Skripte blockieren
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Schlüsselwort 'strict-dynamic' innerhalb von "{ $directive }" ohne gültige Nonce oder Hash kann das Laden aller Skripte blockieren
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: '{ $directive }' wird ignoriert, weil die Aktualisierung der Anzeige von gemischtem Inhalt block-all-mixed-content überflüssig macht.
 # Variables:
 #   $token (String) - The token containing invalid characters.

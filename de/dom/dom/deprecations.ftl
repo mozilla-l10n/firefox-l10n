@@ -7,7 +7,7 @@
 
 dom-deprecated-capture-events = captureEvents() sollte nicht mehr verwendet werden. Um Ihren Code zu aktualisieren, verwenden Sie die addEventListener()-Methode aus DOM 2. Weitere Hilfe auf { $url }
 dom-deprecated-release-events = releaseEvents() sollte nicht mehr verwendet werden. Um Ihren Code zu aktualisieren, verwenden Sie die removeEventListener()-Methode aus DOM 2. Weitere Hilfe auf { $url }
-dom-deprecated-sync-xml-http-request = Synchrone XMLHttpRequests am Haupt-Thread sollte nicht mehr verwendet werden, weil es nachteilige Effekte für das Erlebnis der Endbenutzer hat. Für weitere Hilfe siehe { $url }
+dom-deprecated-sync-xml-http-request = Synchroner XMLHttpRequest am Haupt-Thread sollte nicht mehr verwendet werden, weil es nachteilige Effekte für das Erlebnis der Endbenutzer hat. Für weitere Hilfe siehe { $url }
 dom-deprecated-draw-window = Die drawWindow-Methode von CanvasRenderingContext2D ist veraltet. Verwenden Sie stattdessen die Erweiterungs-API tabs.captureTab { $url }
 dom-deprecated-element-set-capture = Element.setCapture() sollte nicht mehr verwendet werden. Verwenden Sie Element.setPointerCapture() stattdessen. Weitere Informationen unter { $url }
 dom-deprecated-element-release-capture = Element.releaseCapture() sollte nicht mehr verwendet werden. Verwenden Sie Element.releasePointerCapture() stattdessen. Weitere Informationen unter { $url }

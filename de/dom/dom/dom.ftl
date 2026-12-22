@@ -57,7 +57,7 @@ dom-fullscreen-denied-html-dialog = Anfrage für Vollbildmodus wurde abgelehnt, 
 # Do not translate "iframe" and "allowfullscreen".
 dom-fullscreen-denied-container-not-allowed = Anfrage für Vollbildmodus wurde abgelehnt, weil zumindest eines der Elemente, die dieses Dokument enthalten, kein iframe ist oder kein "allowfullscreen"-Attribut besitzt.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-not-input-driven = Anfrage für Vollbildmodus wurde abgelehnt, weil Element.mozRequestFullScreen() nicht aus einem kurz laufenden Benutzer-generierten Ereignis-Handler aufgerufen wurde.
+dom-fullscreen-denied-not-input-driven = Anfrage für Vollbildmodus wurde abgelehnt, weil Element.requestFullscreen() nicht aus einem kurz laufenden Benutzer-generierten Ereignis-Handler aufgerufen wurde.
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-mouse-event-only-left-button = Anfrage für Vollbildmodus wurde abgelehnt, weil Element.requestFullscreen() aus einem Ereignis-Handler für einen Mausklick heraus aufgerufen wurde, der nicht durch die linke Maustaste ausgelöst wurde.
 # Do not translate "<svg>", "<math>", and "HTML".
