@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Abrir páginas relacionadas com este
 ai-smart-form-fill-close-review-button =
     .label = Fechar
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } fonte
+       *[other] { $count } fontes
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
