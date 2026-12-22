@@ -496,3 +496,4 @@ smartwindow-tasks-form-required-note = * Campo obligatorio
 ## Page Content - Strings displayed on the task alerts page
 
 smartwindow-tasks-page-title = Tareas
+smartwindow-tasks-page-create-button = Crear tarea

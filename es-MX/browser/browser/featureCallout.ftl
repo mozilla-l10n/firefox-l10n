@@ -141,6 +141,11 @@ taskbar-tabs-email-callout-subtitle-v3 = Abre tus servicios de correo como si fu
 taskbar-tabs-media-callout-title-v3 = Mantén tu contenido en streaming en la barra de tareas
 taskbar-tabs-media-callout-subtitle-v3 = Abre tus sitios multimedia como una app en una ventana simplificada y protegida por { -brand-short-name }.
 taskbar-tabs-value-prop-callout-title-v3 = Fija tus sitios favoritos en la barra de tareas
+taskbar-tabs-value-prop-callout-subtitle-v3 = Abre cualquier sitio web como una aplicación en una ventana simplificada y protegida por { -brand-short-name }.
+taskbar-tabs-gaming-callout-title-v3 = Vuelve a jugar desde tu barra de tareas
+taskbar-tabs-gaming-callout-subtitle-v3 = Abre tus sitios de juegos como aplicaciones en ventanas simplificadas y protegidas por { -brand-short-name }.
+# Button that pins the current site to the taskbar as a taskbar tab
+taskbar-tabs-callout-primary-button-v3 = Anclar a la barra de tareas
 
 ## Windows 10 EoS Sync messages group 1 callouts
 

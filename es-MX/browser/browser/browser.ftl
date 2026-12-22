@@ -918,6 +918,7 @@ urlbar-result-flight-status-status-cancelled = Cancelado
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
 
+urlbar-result-sports-status-final = Finalizado
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
