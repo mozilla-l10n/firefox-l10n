@@ -845,12 +845,21 @@ smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } at
 smartwindow-tasks-history-error-auth = { -smart-window-brand-name } precisa que você entre na sua { -mozilla-account-brand-name(capitalization: "sentence") }, por isso, nada foi comparado. Após entrar na conta, a próxima verificação deverá funcionar.
 smartwindow-tasks-history-error-content-extraction = Não foi possível ler esta página, talvez ela tenha sido movida ou excluída. Verifique o endereço salvo nesta tarefa.
 smartwindow-tasks-history-error-canceled = Você interrompeu esta verificação antes dela terminar, por isso nada foi comparado.
+smartwindow-tasks-history-error-interrupted = O { -brand-short-name } fechou durante a verificação, por isso nenhuma comparação foi feita. Esta tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } não conseguiu acessar o serviço que lê páginas. Nenhuma comparação foi feita. Esta tarefa tentará novamente no próximo horário agendado.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Tarefas
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = monitorar
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Mais tipos de tarefas chegarão em breve
