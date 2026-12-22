@@ -103,3 +103,37 @@ widget-composer-tip-refine = Você pode ir aperfeiçoando seu widget depois de c
 widget-composer-example-plants =
     .label = Cronograma de regar plantas
     .prompt = Crie um cronograma de regar plantas, começando com três plantas a partir de hoje: uma bromélia a cada 7 dias, manjericão a cada 2 dias e um cacto a cada 3 semanas. Posso adicionar, editar e remover plantas, além de marcar as que já reguei.
+widget-composer-example-books =
+    .label = Registro de leitura de livros
+    .prompt = Faça um registro de leitura de livros que comece com Orgulho e Preconceiro na página 120 de 432 e O Hobbit já lido com 5 estrelas. Posso adicionar, editar e remover livros, atualizar minha página e avaliar livros concluídos.
+widget-composer-example-word =
+    .label = Palavra do dia
+    .prompt = Crie um widget de palavra do dia que escolhe uma nova palavra a cada dia de uma lista integrada de 30 palavras e mostra seu significado e uma frase de exemplo, com setas para voltar às palavras da semana anterior.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Criando seu widget
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Não foi possível criar seu widget
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Cancelar
+    .title = Cancelar
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Tentar novamente
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Cancelar
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = Entre na conta para criar widgets personalizados
+widget-studio-sign-in-description = Crie ferramentas úteis para sua página inicial ou painel lateral.
+widget-studio-sign-in-button =
+    .label = Entrar
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Um acompanhador de hábitos com agenda
