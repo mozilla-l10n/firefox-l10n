@@ -98,3 +98,6 @@ experimental-features-tab-context-menu-description = Shihni një menu më të th
 experimental-features-resource-monitor =
     .label = Mbikëqyrës burimesh
 experimental-features-resource-monitor-description = Shihni drejt e në anështyllë harxhim përafërsisht kujtese dhe CPU-je për skedat e hapura dhe hiqni nga kujtesa skeda që s’po i përdorni, për të liruar burime. <a data-l10n-name="connect">Jepni përshtypje</a>
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widget-e vetjakë

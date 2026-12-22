@@ -179,6 +179,10 @@ about-networking-ssl-tokens-summary-capacity-percent = { $percent }% e përdorur
 ## certificates. In the legend, "@" joins a number of items and the cache space
 ## they take.
 
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
 # $count (Number) - Number of stored certificates
 # $size (Number) - Cache space taken by the stored certificates, in kilobytes
 about-networking-ssl-tokens-capacity-certs = Dëshmi: { $count } @ { $size } KB

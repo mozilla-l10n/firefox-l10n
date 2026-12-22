@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Model i rekomanduar për profilizim { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Paracaktim për hetim të funksionimit të { -brand-shorter-name }-it në bankëprova të tilla si Speedometer, me pak ngarkesë për sistemin.
 profiler-popup-presets-benchmark-label =
     .label = Bankëprovë
 profiler-popup-presets-graphics-description = Model për hetim të metash grafike në { -brand-shorter-name }.

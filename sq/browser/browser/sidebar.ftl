@@ -375,6 +375,10 @@ widget-studio-menu-about = Mbi Widget-e Vetjakë
 
 ## Labels for the synced tabs panel
 
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Përsëdyti në këtë pajisje
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:

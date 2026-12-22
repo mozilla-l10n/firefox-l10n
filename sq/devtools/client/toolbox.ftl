@@ -54,3 +54,9 @@ toolbox-local-mode-notice-add-to-settings-button = Shtoje te rregullimet
 toolbox-local-mode-notice-try-it-button = Provojeni
 toolbox-local-mode-notice-navigate-to-existing-mapping = Kalo te përshoqërimi ekzistues
 toolbox-local-mode-notice-always-hide = Mos ma shfaq më këtë
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-checkbox-label = Sinjalizomë kur përpiqem të hap Mjete Zhvilluesi
+toolbox-onboarding-page-accept-button = Pranojeni rrezikun dhe hapni Mjete Zhvilluesi
