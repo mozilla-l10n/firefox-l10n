@@ -139,7 +139,7 @@ mathml-incorrect-child-count = Ungültiges Markup: Falsche Anzahl von untergeord
 mathml-duplicate-mprescripts = Ungültiges Markup: Mehr als ein <mprescripts/> in <mmultiscripts/>.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
-mathml-no-base = Ungültiges Markup: Genau ein Base-Element  in <mmultiscripts/> erwartet. Keines gefunden.
+mathml-no-base = Ungültiges Markup: Genau ein Base-Element in <mmultiscripts/> erwartet. Keines gefunden.
 mathml-sub-sup-mismatch = Ungültiges Markup: Inkomplettes Subskript/Superskript-Paar in <mmultiscripts/>.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.

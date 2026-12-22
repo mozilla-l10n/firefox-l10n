@@ -35,7 +35,7 @@ profile-has-selectable-profiles-message = Um dieses Profil zu löschen, öffnen 
 #   $name (String) - Name of the profile.
 #   $path (String) - Path to the profile folder.
 profile-selection-list-item =
-    .tooltiptext = Profil: "{ $name }" - Pfad: "{ $path }"
+    .tooltiptext = Profil: "{ $name }" – Pfad: "{ $path }"
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.

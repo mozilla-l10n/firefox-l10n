@@ -368,8 +368,8 @@ newtab-picture-attribution-license =
 # icon when not hovered/focused, so .title is its tooltip.
 newtab-picture-set-wallpaper2 =
     .aria-label = Sæt dette billede som din baggrund
-    .label = Indstil baggrund
-    .title = Indstil baggrund
+    .label = Sæt som baggrund
+    .title = Sæt som baggrund
 # Context menu item that opens the New Tab customization panel.
 newtab-picture-menu-manage-wallpaper = Håndter baggrund
 # Context menu item that hides the picture shown in the widget.
