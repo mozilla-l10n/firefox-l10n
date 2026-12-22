@@ -55,7 +55,7 @@ dom-fullscreen-denied-hidden = Richiesta di passare alla modalità schermo inter
 # Do not translate "<dialog>".
 dom-fullscreen-denied-html-dialog = Richiesta di passare alla modalità schermo intero rifiutata in quanto generata da un elemento <dialog>.
 # Do not translate "iframe" and "allowfullscreen".
-dom-fullscreen-denied-container-not-allowed = Richiesta di passare alla modalità schermo intero rifiutata in quanto almeno uno degli elementi che contiene il documento non è un iframe o non presenta l’attributo “allowfullscreen”.
+dom-fullscreen-denied-container-not-allowed = Richiesta di passare alla modalità schermo intero rifiutata in quanto almeno uno degli elementi che contengono il documento non è un iframe o non presenta l’attributo “allowfullscreen”.
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-not-input-driven = Richiesta di passare alla modalità schermo intero rifiutata in quanto Element.requestFullscreen() non è stato chiamato da un gestore eventi rapido generato dall’utente.
 # Do not translate "Element.requestFullscreen()".
@@ -71,4 +71,3 @@ dom-fullscreen-denied-not-focused-tab = Richiesta di passare alla modalità sche
 dom-fullscreen-denied-permissions-policy = Richiesta di passare alla modalità schermo intero rifiutata a causa delle direttive Permissions Policy.
 dom-fullscreen-exit-window-focus = Abbandonata la modalità schermo intero in quanto una finestra è stata selezionata (focused).
 dom-fullscreen-element-removed = Abbandonata la modalità schermo intero in quanto l’elemento full-screen è stato rimosso dal documento.
-

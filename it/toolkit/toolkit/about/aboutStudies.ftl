@@ -11,7 +11,7 @@ about-studies-update-preferences-button-label =
         [windows] Aggiorna impostazioni
        *[other] Aggiorna preferenze
     }
-about-studies-list-no-studies = Non hai ancora partecipato ad alcun studio.
+about-studies-list-no-studies = Non hai ancora partecipato ad alcuno studio.
 # Title above a list of active studies
 about-studies-list-active-title = Studi attivi
 # Title above a list of completed studies

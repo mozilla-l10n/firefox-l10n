@@ -79,14 +79,14 @@ csp-report-only-without-reporting = Content-Security-Policy: Questo sito ({ $ori
 # Variables:
 #   $group (String) - Name of the report group.
 #   $character (String) - The invalid character (e.g. “/” or “$”).
-csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorata direttiva “report-to“ per il gruppo “{ $group }” con token “{ $character }” non valido.
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignorata direttiva “report-to” per il gruppo “{ $group }” con token “{ $character }” non valido.
 
 ## Requests upgraded or blocked by a policy.
 
 # Variables:
 #   $url (String) - URL of the upgraded request.
 #   $scheme (String) - The upgraded scheme (e.g. “https”).
-csp-upgrade-insecure-request = Content-Security-Policy: Aggiornamento richiesta non sicura utilizzando “{ $scheme }” al posto di “{ $url }”
+csp-upgrade-insecure-request = Content-Security-Policy: Aggiornamento della richiesta non sicura “{ $url }” per utilizzare “{ $scheme }”
 # Variables:
 #   $url (String) - URL of the blocked request.
 csp-block-all-mixed-content = Content-Security-Policy: Blocco richiesta non sicura “{ $url }”.
@@ -135,7 +135,7 @@ csp-invalid-host = Content-Security-Policy: Impossibile analizzare l’host non 
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
-csp-hostname-might-be-keyword = Content-Security-Policy: { $hostname } è stato interpretato come un nome host, non come una parola chiave. Utilizzare la forma '{ $keyword }', con il simbolo del primo come delimitatore, affinché venga considerato come una parola chiave
+csp-hostname-might-be-keyword = Content-Security-Policy: { $hostname } è stato interpretato come un nome host, non come una parola chiave. Utilizzare la forma '{ $keyword }', racchiuso tra apici singoli, affinché venga considerato come una parola chiave
 # Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Ignorata opzione sconosciuta { $option }

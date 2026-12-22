@@ -35,7 +35,7 @@ profile-has-selectable-profiles-message = Per eliminare questo profilo, aprilo e
 #   $name (String) - Name of the profile.
 #   $path (String) - Path to the profile folder.
 profile-selection-list-item =
-    .tooltiptext = Profilo: “{ $name }” – Percorso: “{ $path }”
+    .tooltiptext = Profilo: “{ $name }” — Percorso: “{ $path }”
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.

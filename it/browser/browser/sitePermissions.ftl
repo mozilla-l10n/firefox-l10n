@@ -76,7 +76,7 @@ site-permissions-name-focus-tab-by-prompt = Passare a questa scheda
 site-permissions-name-persistent-storage = Salvare dati nell’archivio permanente
 # Lets a site keep its data (cookies, cache, history, etc.) instead of being
 # cleared when the browser closes, for users who clear data on shutdown.
-site-permissions-name-persist-data-on-shutdown = Conserva i dati dei siti alla chiusura
+site-permissions-name-persist-data-on-shutdown = Conservare i dati dei siti alla chiusura
 site-permissions-name-canvas = Accedere ai dati dei canvas
 site-permissions-name-midi = Accedere a dispositivi MIDI
 site-permissions-name-midi-sysex = Accedere ai dispositivi MIDI con supporto SysEx
@@ -84,4 +84,4 @@ site-permissions-name-serial = Accedere alle porte seriali
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Avviare applicazioni
 # Whether the site may ask to open app links for you, like email (mailto:) links.
-site-permissions-name-register-protocol-handler = Chiedi se aprire i link alle app
+site-permissions-name-register-protocol-handler = Chiedere se aprire link alle app

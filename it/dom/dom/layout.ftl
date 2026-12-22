@@ -12,7 +12,7 @@
 layout-image-map-rect-bounds-error = L’attributo “coords” del tag <area shape="rect"> non è nel formato “left, top, right, bottom”.
 layout-image-map-circle-wrong-number-of-coords = L’attributo “coords” del tag <area shape="circle"> non è nel formato “center-x, center-y, radius”.
 layout-image-map-circle-negative-radius = L’attributo “coords” del tag <area shape="circle"> contiene un raggio negativo.
-layout-image-map-poly-wrong-number-of-coords = L’attributo “coords” del tag <area shape="poly"> non è nel formato “x1, y1, x2, y2 …” format.
+layout-image-map-poly-wrong-number-of-coords = L’attributo “coords” del tag <area shape="poly"> non è nel formato “x1, y1, x2, y2 …”.
 layout-image-map-poly-odd-number-of-coords = Nell’attributo “coords” del tag <area shape="poly"> manca l’ultima coordinata “y” (il formato delle coordinate è “x1, y1, x2, y2 …”).
 
 ##
@@ -48,9 +48,9 @@ layout-compositor-animation-warning-content-too-large-area = Impossibile eseguir
 layout-compositor-animation-warning-content-too-large = Impossibile eseguire l’animazione sul programma di composizione (compositor) in quanto la dimensione del frame ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) è troppo grande in confronto al viewport (maggiore di ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) o più grande della dimensione massima consentita ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
 layout-compositor-animation-warning-non-scaling-stroke = Impossibile eseguire l’animazione di “transform” su contenuti che includono elementi non-scaling-stroke sul programma di composizione (compositor)
 layout-compositor-animation-warning-transform-svg = Impossibile eseguire l’animazione di “transform” su elementi con trasformazioni SVG sul programma di composizione (compositor)
-layout-compositor-animation-warning-transform-frame-inactive = Impossibile eseguire l’animazione di “transform” sul programma di composizione (compositor) in quanto il frame non è segnalato come attivo per animazioni di tipo “transform”
-layout-compositor-animation-warning-transform-blocked-by-important-rules = Impossibile eseguire l’animazione di “transform” sul programma di composizione (compositor) in quanto le proprietà collegate a “transform” sono sostituite da regole !important
-layout-compositor-animation-warning-opacity-frame-inactive = Impossibile eseguire l’animazione di “transform” sul programma di composizione (compositor) in quanto il frame non è segnalato come attivo per animazioni di tipo “opacity”
+layout-compositor-animation-warning-transform-frame-inactive = Impossibile eseguire l’animazione sul programma di composizione (compositor) in quanto il frame non è segnalato come attivo per animazioni di tipo “transform”
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Impossibile eseguire l’animazione di trasformazione sul programma di composizione (compositor) in quanto le proprietà collegate a “transform” sono sostituite da regole !important
+layout-compositor-animation-warning-opacity-frame-inactive = Impossibile eseguire l’animazione sul programma di composizione (compositor) in quanto il frame non è segnalato come attivo per animazioni di tipo “opacity”
 layout-compositor-animation-warning-has-rendering-observer = Impossibile eseguire l’animazione sul programma di composizione (compositor) in quanto l’elemento ha dei rendering observer (-moz-element o SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Le animazioni di “background-color” con keyframe “current-color” non possono essere eseguite sul programma di composizione (compositor).
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Le animazioni di una potenziale ancora e dei relativi predecessori non possono essere eseguite sul programma di composizione (compositor)
@@ -69,9 +69,9 @@ css-declaration-expected = Prevista una dichiarazione, invece è stato rilevato 
 css-unknown-property = Proprietà sconosciuta “{ $snippet }”.
 css-value-parsing-error = Errore durante l’interpretazione di “{ $snippet }”.
 css-important-declaration-error = Impossibile dichiarare la proprietà come !important in questo contesto.
-css-unknown-at-rule = at-rule non riconosciuto o errore nell’interpretazione di at-rule “{ $snippet }”.
+css-unknown-at-rule = At-rule non riconosciuto o errore nell’interpretazione di at-rule “{ $snippet }”.
 css-namespace-unexpected-token = Token non previsto nel @namespace: “{ $snippet }”.
-css-keyframes-bad-name = Previsto identificatore per il nome della regola @keyframe.
+css-keyframes-bad-name = Previsto identificatore per il nome della regola @keyframes.
 css-import-rule-disallowed = Le regole @import non sono ancora valide in fogli di stile costruiti.
 css-unknown-font-face-descriptor = Descrittore sconosciuto “{ $snippet }” nella regola @font-face.
 css-unknown-view-transition-descriptor = Descrittore sconosciuto “{ $snippet }” nella regola @view-transition.
@@ -98,7 +98,7 @@ css-property-inherits-invalid = Il descrittore @property inherits “{ $snippet 
 css-ruleset-ignored-bad-selector = Insieme di regole ignorato a causa del selettore errato.
 css-selector-expected = Selettore previsto.
 css-selector-dangling-combinator = Combinatore non terminato.
-css-class-selector-not-identifier = Previsto un identificatore per selettore di classe invece è stato rilevato “{ $snippet }”.
+css-class-selector-not-identifier = Previsto un identificatore per selettore di classe, invece è stato rilevato “{ $snippet }”.
 css-type-selector-not-type = Previsto un nome elemento o “*”, invece è stato rilevato “{ $snippet }”.
 css-unknown-namespace-prefix = Prefisso namespace sconosciuto “{ $snippet }”.
 css-attribute-name-expected = Previsto un identificatore per il nome attributo, invece è stato rilevato “{ $snippet }”.
@@ -153,4 +153,3 @@ mathml-attribute-parsing-error-no-tag = Errore durante l’analisi del valore �
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 mathml-length-parsing-error = Errore durante l’analisi come lunghezza del valore “{ $value }” dell’attributo. Attributo ignorato.
-

@@ -58,8 +58,8 @@ dom-compat-hack-synology-file-station = Aggiunto application/x-moz-file a DataTr
 ## Testing-only messages. There's no need to translate them.
 
 dom-deprecated-testing-interface = TestingDeprecatedInterface è un’interfaccia utilizzata solo a scopo di test. Questo è un messaggio di prova per funzionalità deprecate.
-dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() è un’interfaccia utilizzata solo a scopo di test. Questo è un messaggio di prova per funzionalità deprecate.
-dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute è un’interfaccia utilizzata solo a scopo di test. Questo è un messaggio di prova per funzionalità deprecate.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() è un metodo utilizzato solo a scopo di test. Questo è un messaggio di prova per funzionalità deprecate.
+dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute è un attributo utilizzato solo a scopo di test. Questo è un messaggio di prova per funzionalità deprecate.
 
 ## Deprecated web APIs.
 
