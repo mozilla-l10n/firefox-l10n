@@ -7,6 +7,25 @@ smart-window-block-title = Liegt { -smart-window-brand-name }?
 smart-window-block-description-both = Tas izdzēsīs jūsu { -smart-window-brand-name } sarunas un atmiņas.
 smart-window-block-description-chats = Tas izdzēsīs jūsu { -smart-window-brand-name } tērzēšanas sarunas.
 smart-window-block-description-memories = Tas izdzēsīs jūsu { -smart-window-brand-name } atmiņas.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Izveidojiet logrīkus, ko pievienot sākumlapai vai sānjoslai. Jūsu privātuma apsvērumu dēļ Mozilla nevar piekļūt jūsu logrīkiem.
+    .label = Pielāgoti logrīki
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Pielāgoti logrīki
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Pielāgoti logrīki
 ai-window-features-group =
     .description = Uzdod jautājumus, salīdzini lapas un iegūsti pielāgotus ieteikumus ar iebūvēto palīgu!
     .label = { -smart-window-brand-name }
