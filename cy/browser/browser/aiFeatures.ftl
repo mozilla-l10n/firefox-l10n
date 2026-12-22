@@ -7,6 +7,25 @@ smart-window-block-title = Rhwystro { -smart-window-brand-name }?
 smart-window-block-description-both = Bydd hyn yn dileu eich sgyrsiau ac atgofion { -smart-window-brand-name }.
 smart-window-block-description-chats = Bydd hyn yn dileu eich sgyrsiau { -smart-window-brand-name }.
 smart-window-block-description-memories = Bydd hyn yn dileu eich atgofion { -smart-window-brand-name }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Crëwch declynnau i'w hychwanegu at eich tudalen cartref neu'ch bar ochr. Er mwyn eich preifatrwydd, dyw Mozilla ddim yn gallu cael mynediad i'ch teclynnau.
+    .label = Teclynnau cyfaddas
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Teclynnau cyfaddas
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Teclynnau cyfaddas
 ai-window-features-group =
     .description = Gofyn cwestiynau, cymharu tudalennau a chael awgrymiadau personol gyda chynorthwyydd mewnol.
     .label = { -smart-window-brand-name }

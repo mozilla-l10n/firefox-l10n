@@ -4,7 +4,7 @@
 
 customize-mode-restore-defaults =
     .label = Varsayılanları geri yükle
-customize-mode-menu-and-toolbars-header = Sevdiğiniz öğeleri araç çubuğuna veya adres çubuğu menüsüne sürükleyin.
+customize-mode-menu-and-toolbars-header = Sevdiğiniz öğeleri araç çubuğuna veya taşma menüsüne sürükleyin.
 customize-mode-overflow-list-title = Taşma menüsü
 customize-mode-uidensity =
     .label = Yoğunluk
