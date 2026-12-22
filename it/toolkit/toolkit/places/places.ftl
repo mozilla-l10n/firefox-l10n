@@ -5,7 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu segnalibri
 places-bookmarks-toolbar-folder-title = Barra dei segnalibri
+places-other-bookmarks-folder-title = Altri segnalibri
+places-tags-folder-title = Etichette
+places-mobile-bookmarks-folder-title = Segnalibri da dispositivi mobile
+places-organizer-query-history = Cronologia
+places-organizer-query-downloads = Download
+places-organizer-query-all-bookmarks = Tutti i segnalibri
 
 ## Containers generated when history is grouped by date
 
