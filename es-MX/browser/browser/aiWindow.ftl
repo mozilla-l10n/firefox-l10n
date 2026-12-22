@@ -137,6 +137,9 @@ aiwindow-input-model-select-settings-link = Ajustes del modelo
 ## Auto model is offered.
 
 aiwindow-input-model-select-auto-description = { -smart-window-brand-name } selecciona el modelo más adecuado para tu tarea
+aiwindow-input-model-select-fast-description = Respuestas rápidas cuando tienes prisa
+aiwindow-input-model-select-flexible-description = Listo para diversas tareas
+aiwindow-input-model-select-personal-description = Ideal si chateas y navegas en varios idiomas
 
 ## Firstrun memories onboarding
 
