@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Бұл бумадан тыс файлдарды елемеуді тоқтату
     .accesskey = Б
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Бұл стильдер кестесі тек оқуға арналған. Оны көрсету немесе жасыру күйін өзгерту мүмкін емес.

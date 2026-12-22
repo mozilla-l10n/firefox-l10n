@@ -139,7 +139,7 @@ mathml-incorrect-child-count = Жарамсыз белгілеу: <{ $tagName }/
 mathml-duplicate-mprescripts = Жарамсыз белгілеу: <mmultiscripts/> ішінде бірнеше <mprescripts/> элементі бар.
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
-mathml-no-base = Жарамсыз белгілеу: <mmultiscripts/> ішінде бір ғана Base элементі болуы керек. Бірде-бірі табылмады.
+mathml-no-base = Жарамсыз белгілеу: <mmultiscripts/> ішінде дәл бір негіз элементі болуы керек. Негіз элементі табылмады.
 mathml-sub-sup-mismatch = Жарамсыз белгілеу: <mmultiscripts/> ішіндегі төменгі және жоғарғы индекстер жұбы толық емес.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.

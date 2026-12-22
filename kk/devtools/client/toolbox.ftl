@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Баптауларға қос
 toolbox-local-mode-notice-try-it-button = Қолданып көру
 toolbox-local-mode-notice-navigate-to-existing-mapping = Бұрыннан бар сәйкестікке өту
 toolbox-local-mode-notice-always-hide = Мұны қайта көрсетпеу
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Абай болыңыз
+toolbox-onboarding-page-message = Әзірлеуші құралдары қауіпсіздігіңізге әсер етуі мүмкін, сондықтан оларды абайлап қолданыңыз.
+toolbox-onboarding-page-checkbox-label = Әзірлеуші құралдарын ашар алдында ескерту
+toolbox-onboarding-page-accept-button = Тәуекелді қабылдап, әзірлеуші құралдарын ашу
