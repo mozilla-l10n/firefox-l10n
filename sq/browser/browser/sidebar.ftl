@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Robot IA Fjalosjesh
+menu-view-custom-widgets =
+    .label = Widget-e Vetjakë
 menu-view-contextual-password-manager =
     .label = Fjalëkalime
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Robot IA fjalosjesh
+sidebar-menu-custom-widgets-label =
+    .label = Widget-e vetjakë
 sidebar-menu-history-label =
     .label = Historik
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Skeda prej pajisjesh të tjera
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Skeda të hapura
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Widget-e vetjakë
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Dritare { $winID }
 sidebar-bookmarks-title = Faqerojtës
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Jepni Përshtypje
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Mbi Widget-e Vetjakë
 
 ## Labels for the synced tabs panel
 

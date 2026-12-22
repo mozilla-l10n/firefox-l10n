@@ -1995,6 +1995,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Përherë
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Kur hapet { -brand-short-name }-i
 notifications-option-never =
     .label = Kurrë
 # The website can send notifications. Used when notifications cannot be
@@ -2187,6 +2190,9 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = Përdorni ftilluesin tuaj parazgjedhje DNS.
     .label = Off
+preferences-doh-advanced-button-on =
+    .description = DNS përmes HTTPS-je është aktive.
+    .label = Rregullime të mëtejshme
 preferences-doh-advanced-button-off =
     .description = DNS mbi HTTPS është i çaktivizuar.
     .label = Rregullime të mëtejshme
@@ -2214,6 +2220,12 @@ preferences-doh-status-item-off =
 # The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
 preferences-doh-status-item-off-reasons =
     .heading = DNS përmes HTTPS-je është e çaktivizuar
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS përmes HTTPS-je automatik s’është i pashëm ende në { $region }.
+preferences-doh-off-reason-region-unknown = { -brand-short-name }-i s’përcaktoi dot rajonin tuaj.
+preferences-doh-off-reason-user = Më poshtë përzgjodhët Off.
+preferences-doh-off-reason-pending = { -brand-short-name }-i po kontrollon ende rrjetin tuaj.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2251,6 +2263,10 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = Rrjeti juaj zbaton me detyrim Google SafeSearch.
+preferences-doh-heuristic-youtube = Rrjeti juaj zbaton me detyrim YouTube Restricted Mode.
+preferences-doh-heuristic-zscaler-canary = Rrjeti juaj përdor Zscaler Shift.
+preferences-doh-heuristic-canary = Rrjeti juaj i kërkoi { -brand-short-name }-it të mos përdorë DNS përmes HTTPS-je.
 preferences-doh-heuristic-policy = { -brand-short-name } administrohet nga enti juaj.
 preferences-doh-heuristic-vpn = Ka në përdorim një VPN.
 preferences-doh-heuristic-proxy = Ka në përdorim një ndërmjetës.
