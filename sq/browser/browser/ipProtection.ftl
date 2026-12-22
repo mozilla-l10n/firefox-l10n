@@ -165,6 +165,15 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Rregullime
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo-button = Përdor këtë rregullim
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-auto-on-toggle =
+    .label = Hape përherë VPN-në, kur nis { -brand-short-name }-in
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN është e hapur

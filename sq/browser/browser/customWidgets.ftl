@@ -24,3 +24,25 @@ widget-studio-card-menu-delete = Fshije
 widget-studio-delete-confirm-title = Të fshihet { $name }?
 widget-studio-delete-confirm-button =
     .label = Fshije
+
+##
+
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Anulojeni
+    .title = Anuloje
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Riprovoni
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Anuloje
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-button =
+    .label = Hyni
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Një ndjekës huqesh me një kalendar
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Këtë muaj
