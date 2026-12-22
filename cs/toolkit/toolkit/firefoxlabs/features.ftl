@@ -116,3 +116,8 @@ experimental-features-resource-monitor-description = Sledujte odhadované využi
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = Nastavit „Zkopírovat čistý odkaz“ jako výchozí možnost kopírování
+experimental-features-copy-clean-link-description = Automatické odstraňování balastu a sledovacích prvků z odkazů hned při jejich kopírování - učiňte tak z funkce Zkopírovat čistý odkaz výchozí volbu.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Vlastní widgety
+experimental-features-custom-widgets-description = Vytvářejte widgety pro domovskou stránku nebo postranní lištu jednoduše tím, že popíšete, co potřebujete, například nástroj ke sledování návyků nebo počítadlo slov. Kvůli ochraně vašeho soukromí nemá Mozilla k vašim widgetům přístup.<br/><a data-l10n-name="learn-more">Další informace</a><br/><a data-l10n-name="connect">Sdílet zpětnou vazbu</a>
