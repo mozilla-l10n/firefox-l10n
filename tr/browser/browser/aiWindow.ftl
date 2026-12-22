@@ -584,6 +584,17 @@ smartwindow-tasks-notification-error-body = Bu görev çalıştırılamadı. Lü
 
 smartwindow-tasks-form-name =
     .label = Görev adı
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = İzlemek istediğiniz değişikliği ayrıntılı olarak açıklayın.
+    .label = Şu durumda bana bildir
+    .placeholder =
+        Örnek:
+        3500 TL'nin altında sıfır JBL Tunes 670NC kulaklık (yenilenmiş olmasın).
+        Blog ana sayfasında yeni lazanya tarifi.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
@@ -704,6 +715,16 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Sonuç
 smartwindow-tasks-details-pages = İzlenecek sayfalar
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Şu durumda bana bildir
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Her gün saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-sunday = Her pazar saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
+smartwindow-tasks-details-schedule-weekly-monday = Her pazartesi saat { DATETIME($time, timeStyle: "short") } olduğunda kontrol et
 
 ## Status chip shown on a task
 

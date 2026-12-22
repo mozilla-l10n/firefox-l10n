@@ -441,8 +441,14 @@ set-default-menu-message-split-layout-title =
         [macos] Mantén { -brand-short-name } al alcance de tu mano
        *[other] Abre todos los enlaces con { -brand-short-name }
     }
+set-default-menu-message-split-layout-subtitle =
+    { PLATFORM() ->
+        [macos] Hazlo tu navegador predeterminado y agrégalo al Dock
+       *[other] Navega más rápido y con protección automática de tu privacidad.
+    }
 set-default-menu-message-primary-button = Establecer como predeterminado
 set-default-menu-message-primary-button-variant = Establecer como navegador principal
+set-default-menu-message-primary-button-short-variant = Definir { -brand-short-name } como predeterminado
 
 ## Firefox Relay 50 Masks Announcement
 

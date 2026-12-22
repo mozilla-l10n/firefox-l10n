@@ -175,12 +175,26 @@ newtab-privacy-across-sites =
        *[other] En { $count } sitios web
     }
 
+## Privacy widget — empty state
+
+# Shorter empty-state copy for the small card, shown as two separate lines.
+newtab-privacy-empty-state-small-title = Menos rastreadores, navegación más rápida.
+newtab-privacy-empty-state-small-message = Navega para comenzar a bloquear.
+
 ## Privacy widget — informational messages
 ##
 ## Rotating "info" secondary messages. Each message has a body plus a matched
 ## "-cta" button label sharing the same id stem (the CTA button isn't rendered
 ## yet; the labels are authored so the pairing is ready).
 
+newtab-privacy-message-info-1 = { -brand-short-name } bloquea rastreadores automáticamente mientras navegas.
+newtab-privacy-message-info-1-cta = Ver protecciones
+newtab-privacy-message-info-2 = El bloqueo de rastreadores ayuda a impedir que las empresas te sigan cuando navegas.
+newtab-privacy-message-info-2-cta = Ver protecciones
+newtab-privacy-message-info-3 = Muchos sitios utilizan rastreadores, por lo que pueden seguirte en línea empresas que nunca has visitado.
+newtab-privacy-message-info-3-cta = Ver protecciones
+newtab-privacy-message-info-4 = Cuando escoges { -brand-short-name } estás escogiendo estar protegido por defecto.
+newtab-privacy-message-info-4-cta = Ver protecciones
 newtab-privacy-message-info-5 = Al bloquear rastreadores menos empresas podrán seguirte cuando navegas de un sitio a otro.
 newtab-privacy-message-info-5-cta = Ver protecciones
 newtab-privacy-message-info-6 = Protege tus datos con { -brand-short-name }. Nunca vendemos tus datos, pero no todos los navegadores pueden decir lo mismo.
