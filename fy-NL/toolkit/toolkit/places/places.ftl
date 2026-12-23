@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Blêdwizermenu
+places-bookmarks-toolbar-folder-title = Blêdwizerarkbalke
+places-other-bookmarks-folder-title = Oare blêdwizers
+places-tags-folder-title = Labels
+places-mobile-bookmarks-folder-title = Mobyl-blêdwizers
+places-organizer-query-history = Skiednis
+places-organizer-query-downloads = Downloads
+places-organizer-query-all-bookmarks = Alle blêdwizers
 
 ## Containers generated when history is grouped by date
 
