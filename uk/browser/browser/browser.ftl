@@ -559,6 +559,13 @@ identity-ev-content-owner = Сертифікат виданий: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = З'єднання не захищене
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Розширення ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Завантажено розширенням: { $extensionName }
 
 ## Window controls
 
