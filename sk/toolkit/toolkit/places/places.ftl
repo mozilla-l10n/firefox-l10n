@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Ponuka Záložky
+places-bookmarks-toolbar-folder-title = Panel záložiek
+places-other-bookmarks-folder-title = Ostatné záložky
+places-tags-folder-title = Štítky
+places-mobile-bookmarks-folder-title = Záložky mobilného Firefoxu
+places-organizer-query-history = História
+places-organizer-query-downloads = Stiahnuté súbory
+places-organizer-query-all-bookmarks = Všetky záložky
 
 ## Containers generated when history is grouped by date
 
