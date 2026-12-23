@@ -7,6 +7,13 @@ smart-window-block-title = Blokkere { -smart-window-brand-name }?
 smart-window-block-description-both = Dette vil slette chattane og minna dine i { -smart-window-brand-name }.
 smart-window-block-description-chats = Dette vil slette chattane dine i { -smart-window-brand-name }.
 smart-window-block-description-memories = Dette vil slette minna dine i { -smart-window-brand-name }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Opprett widgetar som du kan leggje til på startsida eller i sidestolpen. For å ta vare på personvernet ditt har ikkje Mozilla tilgang til widgetane dine.
+    .label = Tilpassa widgetar
 # Badge next to the “Custom widgets” heading in the AI controls section of
 # Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
 # uppercase short form of { -firefoxlabs-brand-name }.
