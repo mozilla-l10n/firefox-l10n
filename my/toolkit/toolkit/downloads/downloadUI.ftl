@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = စီမံဆောင်
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ဟာ စီမံဆောင်ရွတ်တဲ့ ဖိုင်တခု ဖြစ်တယ်။ စီမံဆောင်ရွတ်တဲ့ ဖိုင်များမှာ သင်ကွန်ပျူတာကို ဒုက္ခပေးနိုင်တဲ့ ဗိုင်းရပ်စ် (သို့) အ​န္တရယ်ပြုတဲ့ အခြားကုဒ် ပါရှိနိုင်တယ်။ ဒီဖိုင်ကို ဖွင့်တဲ့အခါ သတိချပ်ပါ။ "{ $executable }" ဖွင့်ဖို့ သင် သေချာ သလား။
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ဆွဲချချက်များ
