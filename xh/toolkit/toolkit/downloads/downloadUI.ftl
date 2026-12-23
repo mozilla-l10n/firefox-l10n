@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Uvula ifayile enokusetyenzi
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" yifayile enokusetyenziswa. Iifayile ezinokusetyenziswa zisenokuba nevayirasi okanye ikhowudi enobungozi enokonakalisa ikhompyutha yakho. Lumka xa uvula le fayile. Uqinisekile ufuna ukumisela "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Okukhutshelwayo
