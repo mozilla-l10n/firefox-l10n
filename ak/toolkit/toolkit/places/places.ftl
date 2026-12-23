@@ -5,6 +5,8 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Mbukmaak Menu
+places-bookmarks-toolbar-folder-title = Mbukmaak Tulbaa
 places-tags-folder-title = Ntag
 
 ## Containers generated when history is grouped by date
