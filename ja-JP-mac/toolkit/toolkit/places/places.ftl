@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = ブックマークメニュー
+places-bookmarks-toolbar-folder-title = ブックマークツールバー
+places-other-bookmarks-folder-title = 他のブックマーク
+places-tags-folder-title = タグ
+places-mobile-bookmarks-folder-title = モバイルのブックマーク
+places-organizer-query-history = 履歴
+places-organizer-query-downloads = ダウンロード
+places-organizer-query-all-bookmarks = すべてのブックマーク
 
 ## Containers generated when history is grouped by date
 
