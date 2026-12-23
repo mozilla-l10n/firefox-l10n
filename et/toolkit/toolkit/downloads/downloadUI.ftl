@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Ava käivitatav fail?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" on käivitatav fail. Käivitatavad failid võivad sisaldada viirusi või muid pahatahtlikke koode, mis võivad kahjustada sinu arvutit. Ole ettevaatlik seda faili avades. Kas oled kindel, et soovid käivitada faili "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Allalaadimised
