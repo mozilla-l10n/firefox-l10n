@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = תפריט סימניות
+places-bookmarks-toolbar-folder-title = סרגל כלים סימניות
+places-other-bookmarks-folder-title = סימניות אחרות
+places-tags-folder-title = תגיות
+places-mobile-bookmarks-folder-title = סימניות מהנייד
+places-organizer-query-history = היסטוריה
+places-organizer-query-downloads = הורדות
+places-organizer-query-all-bookmarks = כל הסימניות
 
 ## Containers generated when history is grouped by date
 
