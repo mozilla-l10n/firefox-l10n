@@ -560,6 +560,13 @@ identity-ev-content-owner = Certifikát bol vydaný pre: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Pripojenie nie je zabezpečené
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Rozšírenie ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Načítané doplnkom: { $extensionName }
 
 ## Window controls
 
