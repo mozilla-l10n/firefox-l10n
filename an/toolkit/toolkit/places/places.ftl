@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menú Marcapachinas
+places-bookmarks-toolbar-folder-title = Barra de ferramientas de marcapachinas
+places-other-bookmarks-folder-title = Atros marcapachinas
+places-tags-folder-title = Etiquetas
+places-mobile-bookmarks-folder-title = Marcapachinas d'o mobil
+places-organizer-query-history = Historial
+places-organizer-query-downloads = Descargas
+places-organizer-query-all-bookmarks = Totz los marcapachinas
 
 ## Containers generated when history is grouped by date
 
