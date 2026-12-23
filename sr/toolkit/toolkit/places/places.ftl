@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Мени са обележивачима
+places-bookmarks-toolbar-folder-title = Трака са обележивачима
+places-other-bookmarks-folder-title = Други обележивачи
+places-tags-folder-title = Ознаке
+places-mobile-bookmarks-folder-title = Мобилни обележивачи
+places-organizer-query-history = Историја
+places-organizer-query-downloads = Преузумања
+places-organizer-query-all-bookmarks = Сви обележивачи
 
 ## Containers generated when history is grouped by date
 
