@@ -10,6 +10,9 @@ places-tags-folder-title = Таглаанууд
 
 ## Containers generated when history is grouped by date
 
+places-history-age-today = Өнөөдөр
+places-history-age-yesterday = Өчигдөр
+places-history-age-this-month = Энэ сард
 
 ##
 
