@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Të hapet Kartela e Ekzekut
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” është një kartelë e ekzekutueshme. Kartelat e ekzekutueshme mund të përmbajnë viruse, ose tjetër lloj kodi keqdashës që mund të dëmtojë kompjuterin tuaj. Bëni kujdes, kur hapni këtë kartelë. Jeni i sigurt se doni të niset “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Shkarkime
