@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = બુકમાર્કો મેનુ
+places-bookmarks-toolbar-folder-title = બુકમાર્કો સાધનપટ્ટી
+places-other-bookmarks-folder-title = અન્ય બુકમાર્ક્સ
+places-tags-folder-title = ટેગો
+places-mobile-bookmarks-folder-title = મોબાઇલ બુકમાર્ક્સ
+places-organizer-query-history = ઇતિહાસ
+places-organizer-query-downloads = ડાઉનલોડ
+places-organizer-query-all-bookmarks = બધા બુકમાર્ક્સ
 
 ## Containers generated when history is grouped by date
 
