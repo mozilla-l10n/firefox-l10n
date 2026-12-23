@@ -115,7 +115,7 @@ css-never-matching-host-selector = :host-selektorn i ‘{ $snippet }’ är inte
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
-css-media-query-unexpected-operator = Oväntad operatör i medialistan.
+css-media-query-unexpected-operator = Oväntad operator i medialistan.
 css-media-query-unexpected-token = Oväntat tecken ‘{ $snippet }’ i medialistan.
 css-media-query-expected-feature-name = Väntade sig namn på mediafunktion, men fann ‘{ $snippet }’.
 css-media-query-min-max-without-value = Mediafunktioner med min- eller max- måste ha ett värde.

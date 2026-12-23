@@ -180,6 +180,9 @@ ip-protection-auto-on-promo =
     .heading = VPN awtomatisce zmóžnić?
     .message = VPN so kóždy raz zmóžnja, hdyž { -brand-short-name } startujeće.
 ip-protection-auto-on-promo-button = Tute nastajenje wužiwać
+ip-protection-auto-on-promo-success =
+    .heading = Składowany. VPN so zmóžni, hdyžkuli { -brand-short-name } startujeće
+    .message = Změńće to kóždy čas w nastajenjach.
 
 ## Auto-on at browser launch in about:settings
 

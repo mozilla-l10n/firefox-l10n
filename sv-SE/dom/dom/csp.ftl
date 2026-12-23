@@ -31,10 +31,10 @@ csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only 
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
-csp-eval-violation = Content-Security-Policy: Sidans inställningar blockerade en JavaScript-eval ({ $effectiveDirective }) från att köras eftersom den bryter mot följande direktiv: “{ $directive }” ( Saknar 'unsafe-eval')
-csp-report-only-eval-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en JavaScript-eval ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: “{ $directive }” ( Saknar 'unsafe-eval')
-csp-wasm-eval-violation = Content-Security-Policy: Sidans inställningar blockerade WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” ( Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')
-csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” ( Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')
+csp-eval-violation = Content-Security-Policy: Sidans inställningar blockerade en JavaScript-eval ({ $effectiveDirective }) från att köras eftersom den bryter mot följande direktiv: “{ $directive }” (Saknar 'unsafe-eval')
+csp-report-only-eval-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera en JavaScript-eval ({ $effectiveDirective }) från att exekveras eftersom den bryter mot följande direktiv: “{ $directive }” (Saknar 'unsafe-eval')
+csp-wasm-eval-violation = Content-Security-Policy: Sidans inställningar blockerade WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” (Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only policy) Sidans inställningar skulle blockera WebAssembly ({ $effectiveDirective }) från att köras eftersom det bryter mot följande direktiv: “{ $directive }” (Saknar 'wasm-unsafe-eval' eller 'unsafe-eval')
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).

@@ -123,6 +123,12 @@ widget-studio-sign-in-button =
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Tutón měsac
 
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Přizjewće so znowa, zo byšće asistenty wutworił abo wobdźěłował
+
 ## Operating system notification shown when a custom widget is ready or can’t be
 ## created while the Custom Widgets sidebar is closed. Clicking the notification
 ## opens the sidebar. Script reads .title and .body and shows them as the title
@@ -133,3 +139,6 @@ widget-studio-sign-in-calendar-period = Tutón měsac
 custom-widgets-notification-created =
     .body = { $name } je hotowy k wužiwanju.
     .title = Waš asistent je hotowy.
+custom-widgets-notification-failed =
+    .body = Wočińće swójske asistenty, zo byšće widźał, štož je so stało.
+    .title = Waš asistent njeda so wutworić

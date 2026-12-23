@@ -36,7 +36,7 @@ dom-deprecated-mathml-mover-non-explicit-accent = Att härleda egenskapen accent
 dom-deprecated-mathml-munder-non-explicit-accentunder = Att anta egenskapen accentunder från core-operatorn är föråldrat. Överväg att lägga till ett explicit accentunder-attribut till "{ $element }".
 # Variables:
 #   $element (String) - Name of the MathML element with the href attribute.
-dom-deprecated-mathml-href-on-non-anchor-element = href-attributet på MathML-elementet <{ $element }> är föråldrat. Överväg att använda ett <a> -element istället.
+dom-deprecated-mathml-href-on-non-anchor-element = href-attributet på MathML-elementet <{ $element }> är föråldrat. Överväg att använda ett <a>-element istället.
 
 ## Deprecated MathML features. Don't translate “MathML”.
 

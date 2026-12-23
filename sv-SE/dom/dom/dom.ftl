@@ -59,7 +59,7 @@ dom-fullscreen-denied-container-not-allowed = Begäran om helskärm nekades efte
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-not-input-driven = Begäran om helskärm nekades eftersom Element.requestFullscreen() inte anropas inifrån en användargenererad händelsehanterare.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-mouse-event-only-left-button = Begäran om fullskärm nekades eftersom Element.requestFullscreen() kallades inifrån en mushändelseshandlare som inte utlöses av vänster musknapp.
+dom-fullscreen-denied-mouse-event-only-left-button = Begäran om fullskärm nekades eftersom Element.requestFullscreen() kallades inifrån en mushändelsehanterare som inte utlöses av vänster musknapp.
 # Do not translate "<svg>", "<math>", and "HTML".
 dom-fullscreen-denied-not-html-svg-or-mathml = Begäran om helskärm nekades eftersom elementet som gjorde begäran inte är ett <svg>, <math> eller ett HTML-element.
 dom-fullscreen-denied-not-in-document = Begäran om helskärm nekades eftersom elementet som gjorde begäran inte längre finns i dokumentet.
