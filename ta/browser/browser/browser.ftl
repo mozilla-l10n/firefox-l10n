@@ -180,6 +180,7 @@ identity-weak-encryption = இப்பக்கம் பாதுகாப்�
 identity-permissions-reload-hint = மாற்றங்களைச் செயற்படுத்த பக்கத்தை மீளேற்று.
 identity-clear-site-data =
     .label = நினைவிகளையும் தள தரவையும் துடை…
+identity-cert-exception-overridden = இந்த இணையதளத்திற்கு ஒரு பாதுகாப்பு விதிவிலக்கை சேர்க்க வேண்டும்
 identity-remove-cert-exception =
     .label = விதிவிலக்கை நீக்கு
     .accesskey = R
@@ -194,6 +195,13 @@ identity-description-active-loaded = இத்தளம் பாதுகாப
 identity-description-active-loaded-insecure = இத்தளத்துடன் நீங்கள் பகிரும் தகவல்கள் பிறரால் பார்க்க முடியும் (கடவுச்சொல், செய்தி, கடன் அட்டை, மேலும் பல.).
 identity-more-info-link-text =
     .label = கூடுதல் தகவலுக்கு...
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = சரிபார்த்தது: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-label = நீட்சி ({ $extensionName })
