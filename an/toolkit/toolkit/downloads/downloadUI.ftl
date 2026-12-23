@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Quiere ubrir o fichero exec
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ye un fichero executable. Os fichers executables pueden contener virus u atros codigos maliciosos que podrían fer mal a o suyo equipo. Sía cauteloso en ubrir iste fichero. Ye seguro que quiere executar "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Descargas
