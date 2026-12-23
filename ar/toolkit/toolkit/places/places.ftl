@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = قائمة العلامات
+places-bookmarks-toolbar-folder-title = شريط العلامات
+places-other-bookmarks-folder-title = العلامات الأخرى
+places-tags-folder-title = الوسوم
+places-mobile-bookmarks-folder-title = علامات المحمول
+places-organizer-query-history = التأريخ
+places-organizer-query-downloads = التنزيلات
+places-organizer-query-all-bookmarks = كل العلامات
 
 ## Containers generated when history is grouped by date
 
