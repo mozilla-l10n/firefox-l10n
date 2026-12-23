@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Öppna körbar fil?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” är en körbar fil. Körbara filer kan innehålla virus eller annan illasinnad kod som kan skada din dator. Var försiktig vid öppnande av denna fil. Är du säker på att du vill köra “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Hämtade filer
