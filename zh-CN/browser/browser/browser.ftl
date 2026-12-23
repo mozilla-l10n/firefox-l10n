@@ -538,6 +538,16 @@ identity-description-tls-key-logging-heading = 您的连接可能不私密
 identity-description-tls-key-logging-message = 其他应用或服务可能可以看到您来自此网站的加密流量。
 identity-more-info-link-text =
     .label = 更多信息
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = 验证者：{ $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = 证书颁发给：{ $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = 连接不安全
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
