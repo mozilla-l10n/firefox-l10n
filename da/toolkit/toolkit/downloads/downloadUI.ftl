@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Åbn eksekverbar fil?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" er en eksekverbar fil og kan indeholde vira eller anden ondsindet kode, som kan skade din computer. Vær agtpågivende, når du åbner denne fil. Er du sikker på, at du vil åbne "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Hentede filer
