@@ -433,6 +433,7 @@ identity-connection-not-secure-security-view = Aqli-k ur teqqineḍ ara s wudem 
 identity-connection-verified = Aqli-k teqqneḍ s wudem aɣelsan ɣeṛ usmel-a.
 identity-ev-owner-label = Aselkin yeffeɣ-d i:
 identity-description-custom-root2 = Mozilla ur teɛqil ara amazan-a n uselkin. Ahat yezmer yettwarn seg unagraw-ik n wammud neɣ anedbal.
+identity-cert-exception-overridden = Terniḍ tasureft n tɣellist i usmel-a.
 identity-remove-cert-exception =
     .label = Kkes tasureft
     .accesskey = K
@@ -447,6 +448,16 @@ identity-description-active-loaded = Asmel-a isεa agbur araɣelsan (am iskripte
 identity-description-active-loaded-insecure = Zemren wiyaḍ ad walin talɣut ara tebḍuḍ d usmel-a (am wawalen uffiren, iznan, atg.).
 identity-more-info-link-text =
     .label = Ugar n telɣut
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Yettwasenqed sɣur: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Aselkin yeffeɣ-d i: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Tuqqna d taraɣelsant
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
