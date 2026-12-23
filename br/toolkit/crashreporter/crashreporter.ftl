@@ -4,6 +4,7 @@
 
 crashreporter-apology = Digarezit ac’hanomp
 crashreporter-plea = Evit sikour ac'hanomp da reizhañ ar gudenn, gallout a rit kas deomp un danevell sac'hadenn.
+crashreporter-error-details-header = Munudoù:
 crashreporter-no-run-message = An arload-mañ zo loc'het goude ur sac'hadenn evit danevellañ ar gudenn d'an embanner. Ne rankfe bezañ loc'het war-eeun.
 crashreporter-button-details = Munudoù…
 crashreporter-loading-details = O kargañ…
@@ -21,6 +22,3 @@ crashreporter-button-ok = Mat eo
 crashreporter-button-close = Serriñ
 # $id (String) - the crash id from the server, typically a UUID
 crashreporter-crash-identifier = Naoudi ar sac'hadenn: { $id }
-
-# Error strings
-

@@ -280,6 +280,7 @@ smartwindow-onboarding-model-recommended = Erbedet
 smartwindow-onboarding-memories-both = Kaozeadennoù ha merdeiñ
 smartwindow-onboarding-memories-browsing = Merdeiñ hepken
 smartwindow-onboarding-memories-chats = Kaozeadennoù hepken
+smartwindow-onboarding-memories-browsing-description = Merdeiñ war { -brand-short-name }
 smartwindow-onboarding-save =
     .label = Enrollañ ha kenderc’hel
 
@@ -318,6 +319,10 @@ ai-smart-form-fill-accept-tab-select-button =
     .label = Graet
 ai-smart-form-fill-fill-form-button =
     .label = Leuniañ ar furmskrid
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Maezienn
 ai-smart-form-fill-cancel-review-button =
     .label = Nullañ
 ai-smart-form-fill-try-again-button =
@@ -330,6 +335,11 @@ smartwindow-tasks-panel-recent = Nevesañ
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Evezhiañ ar bejenn-mañ
+
+## AI Tasks
+
+smartwindow-tasks-notification-dismiss = Argas
+smartwindow-tasks-notification-resume = Kenderc’hel
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.

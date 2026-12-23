@@ -314,6 +314,7 @@ restored-from-backup-error-primary-button = Serriñ
 
 ## First Run Onboarding refresh strings
 
+onboarding-refresh-ai-killswitch-block-notice-link = Kaout muioc’h a vunudoù
 onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
 
 ## Smart Window Sidebar Auto-Open Pref

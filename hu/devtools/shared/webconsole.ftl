@@ -62,7 +62,7 @@ webconsole-no-counter-label = <nincs címke>
 webconsole-counter-doesnt-exist = A(z) „{ $name }” számláló nem létezik.
 # Displayed for console.group() calls without a label.
 webconsole-no-group-label = <nincs csoportcímke>
-webconsole-max-timers-exceeded = Ezen az oldalon nem indítható el több óra.
+webconsole-max-timers-exceeded = Ezen az oldalon nem indítható el több időzítő.
 webconsole-timer-already-exists = A(z) „{ $name }” időzítő már létezik.
 webconsole-timer-doesnt-exist = A(z) „{ $name }” időzítő nem létezik.
 webconsole-timer-js-error = Az időzítő nevének feldolgozása meghiúsult.

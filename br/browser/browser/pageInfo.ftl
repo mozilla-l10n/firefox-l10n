@@ -104,7 +104,7 @@ security-view-privacy-viewpasswords =
     .label = Gwelout ar gerioù-tremen bet enrollet
     .accesskey = g
 security-view-technical =
-    .value = Munudoù kalvezel
+    .value = Munudoù teknikel
 help-button =
     .label = Skoazell
 # Variables:

@@ -808,7 +808,7 @@ smartwindow-tasks-chat-history-no-match = Ellenőrizve, nem teljesítette a fela
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Törli ezt a feladatot?
-smartwindow-tasks-delete-dialog-message = Az { -smart-window-brand-name(case: "lower") } többé nem fogja követni ezeket az oldalakat. A megtekintés ideiglenes leállításához inkább szüneteltesse.
+smartwindow-tasks-delete-dialog-message = Az { -smart-window-brand-name(case: "lower") } többé nem fogja követni ezeket az oldalakat. A figyelés ideiglenes leállításához inkább szüneteltesse.
 smartwindow-tasks-delete-dialog-confirm-button = Törlés
 
 ## Used in the header to show the last check result
@@ -845,10 +845,10 @@ smartwindow-tasks-history-error-service-budget = Az { -smart-window-brand-name(c
 # The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
 smartwindow-tasks-history-error-auth = A { -smart-window-brand-name } használatához be kell jelentkeznie a { -mozilla-account-brand-name }jába, ezért az összehasonlítás nem történt meg. Bejelentkezés után a következő ellenőrzésnek már sikerülnie kell.
-smartwindow-tasks-history-error-content-extraction = Az oldal nem olvasható — lehet, hogy áthelyezték vagy törölték. Ellenőrizze a feladathoz mentett címet.
+smartwindow-tasks-history-error-content-extraction = Az oldal nem olvasható – lehet, hogy áthelyezték vagy törölték. Ellenőrizze a feladathoz mentett címet.
 smartwindow-tasks-history-error-canceled = Az ellenőrzés befejezése előtt leállította, így semmi sem lett összehasonlítva.
 smartwindow-tasks-history-error-interrupted = Az ellenőrzés futása során a { -brand-short-name } bezárult, így semmi sem lett összehasonlítva. A feladat újrapróbálkozik a következő ütemezett alkalommal.
-smartwindow-tasks-history-error-model = Az{ -smart-window-brand-name(case: "lower") } nem érte el az oldalakat beolvasó szolgáltatást, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.
+smartwindow-tasks-history-error-model = Az { -smart-window-brand-name(case: "lower") } nem érte el az oldalakat beolvasó szolgáltatást, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.
 smartwindow-tasks-history-error-prompt-load = Az { -smart-window-brand-name(case: "lower") } nem tudta betölteni az ellenőrzéshez szükséges utasításokat, ezért nem történt összehasonlítás. A feladat a következő ütemezett időpontban újra megpróbálja.
 smartwindow-tasks-history-error-unknown = Valami hiba történt a mi oldalunkon, ezért ez az ellenőrzés nem futott le. Semmi sem lett összehasonlítva.
 

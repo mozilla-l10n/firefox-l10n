@@ -51,7 +51,7 @@ layout-compositor-animation-warning-transform-svg = Az SVG átalakításokkal re
 layout-compositor-animation-warning-transform-frame-inactive = Az animáció nem futtatható a kompozitálón, mert a keret nem lett megjelölve aktívként a „transform” animációhoz
 layout-compositor-animation-warning-transform-blocked-by-important-rules = A transzformációs animáció nem futtatható a kompozitálón, mert a transzformációval kapcsolatos tulajdonságokat !important szabályok írják felül
 layout-compositor-animation-warning-opacity-frame-inactive = Az animáció nem futtatható a kompozitálón, mert a keret nem lett megjelölve aktívként az „opacity” animációhoz
-layout-compositor-animation-warning-has-rendering-observer = Az animáció nem futtatható a kompozitálón, mert az elemnek megjelenítésfigyelői vannak  (-moz-element vagy SVG vágás/maszkolás)
+layout-compositor-animation-warning-has-rendering-observer = Az animáció nem futtatható a kompozitálón, mert az elemnek megjelenítésfigyelői vannak (-moz-element vagy SVG vágás/maszkolás)
 layout-compositor-animation-warning-has-current-color = A „background-color” animációi nem futtathatók a kompozitoron a „current-color” kulcsképkockával.
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = A lehetséges horgonyelem és annak őseinek animációi nem futtathatók a kompozitoron
 
@@ -99,7 +99,7 @@ css-ruleset-ignored-bad-selector = A szabálykészlet egy hibás választó miat
 css-selector-expected = Választó volt várva.
 css-selector-dangling-combinator = Fityegő kombinátor.
 css-class-selector-not-identifier = A várt osztályválasztó-azonosító helyett „{ $snippet }” található.
-css-type-selector-not-type = A várt elemnév vagy „*” helyett „{ $snippet }”” található.
+css-type-selector-not-type = A várt elemnév vagy „*” helyett „{ $snippet }” található.
 css-unknown-namespace-prefix = Ismeretlen névtérelőtag: „{ $snippet }”.
 css-attribute-name-expected = A várt attribútumnév-azonosító helyett „{ $snippet }” található.
 css-attribute-name-or-namespace-expected = A várt attribútumnév vagy névtér helyett „{ $snippet }” található.

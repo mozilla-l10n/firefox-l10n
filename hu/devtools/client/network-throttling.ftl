@@ -26,4 +26,4 @@ network-throttling-offline = Kapcsolat nélkül
 ##   $latency (String): The latency, in milliseconds.
 
 network-throttling-profile-label = { $name } (↓ { $downloadValue }{ $downloadUnit } ↑ { $uploadValue }{ $uploadUnit } ⏲ { $latency } ms)
-network-throttling-profile-description = letöltés: { $downloadValue } { $downloadUnit }, feltöltés: { $uploadValue } { $uploadUnit }, késés: { $latency }ms
+network-throttling-profile-description = letöltés: { $downloadValue } { $downloadUnit }, feltöltés: { $uploadValue } { $uploadUnit }, késés: { $latency } ms

@@ -53,7 +53,7 @@ csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Csak je
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked resource (e.g. “img-src”).
 
 csp-style-violation = Content-Security-Policy: Az oldal beállításai letiltották a stílus ({ $effectiveDirective }) alkalmazását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
-csp-report-only-style-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy stílus ({ $effectiveDirective }) alkalmazását itt:  { $source }, mert az sérti a következő direktívát: „{ $directive }”
+csp-report-only-style-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy stílus ({ $effectiveDirective }) alkalmazását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 csp-script-violation = Content-Security-Policy: Az oldal beállításai letiltották egy parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 csp-report-only-script-violation = Content-Security-Policy: (Csak jelentési házirend) Az oldal beállításai letiltanák egy parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
 csp-worker-violation = Content-Security-Policy: Az oldal beállításai letiltották egy worker parancsfájl ({ $effectiveDirective }) végrehajtását itt: { $source }, mert az sérti a következő direktívát: „{ $directive }”
@@ -104,7 +104,7 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: srcs mellőzése e
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: „{ $directive }” forrás mellőzése (Nem támogatott meta elemen keresztüli továbbításkor)
 csp-ignoring-unsafe-eval = Content-Security-Policy: Az „unsafe-eval” vagy „wasm-unsafe-eval” figyelmen kívül hagyása a(z) „{ $directive }” direktívában.
-csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: A(z) „{ $directive }” CSP-ben szereplő, érvényes nonce vagy ujjlenyomat nélküli  „strict-dynamic” kulcsszó blokkolhatja az összes parancsfájl betöltését
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: A(z) „{ $directive }” CSP-ben szereplő, érvényes nonce vagy ujjlenyomat nélküli „strict-dynamic” kulcsszó blokkolhatja az összes parancsfájl betöltését
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: A(z) „{ $directive }” figyelmen kívül hagyása, mert a vegyes tartalom megjelenítésének frissítése elavulttá teszi a block-all-mixed-content direktívát.
 # Variables:
 #   $token (String) - The token containing invalid characters.
@@ -122,7 +122,7 @@ csp-ignored-because-of-directive = Content-Security-Policy: „{ $ignored }” f
 csp-ignoring-duplicate-source = Content-Security-Policy: Többszörös forrás ({ $source }) mellőzése
 csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: A(z) „{ $source }” figyelmen kívül hagyása a(z) { $directive } direktívában: nonce-source vagy hash-source lett megadva
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: A(z) „{ $source }” figyelmen kívül hagyása a(z) { $directive } direktívában: „strict-dynamic” megadva
-csp-ignoring-strict-dynamic = Content-Security-Policy: „{ $source }” forrás figyelmen kívül hagyása (Csak script-src attribútumban támogatott).
+csp-ignoring-strict-dynamic = Content-Security-Policy: „{ $source }” forrás figyelmen kívül hagyása (Csak script-src direktívában támogatott).
 csp-unrecognized-source = Content-Security-Policy: Nem sikerült feldolgozni az ismeretlen { $source } forrást
 csp-invalid-source = Content-Security-Policy: Nem dolgozható fel az érvénytelen { $source } forrás
 csp-invalid-port = Content-Security-Policy: Nem dolgozható fel a port a következőben: { $source }

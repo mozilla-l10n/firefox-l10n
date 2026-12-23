@@ -115,7 +115,7 @@ customkeys-conflict-confirm-title = Eltávolít egy másik gyorsbillentyűt?
 customkeys-conflict-confirm-body = Ezt a kulcsot már a(z) „{ $conflict }” használja.
 customkeys-conflict-confirm-button-confirm = Használat mindenképpen
 customkeys-conflict-confirm-button-cancel = Mégse
-customkeys-conflict-unusable-title = A kulcs nem használható
+customkeys-conflict-unusable-title = A billentyű nem használható
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
 customkeys-conflict-unusable-body = Ezt a kulcsot már a(z) „{ $conflict }” használja, és nem használható.
