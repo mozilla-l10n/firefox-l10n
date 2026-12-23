@@ -174,6 +174,19 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Nastajenja
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = VPN awtomatisce zmóžnić?
+    .message = VPN so kóždy raz zmóžnja, hdyž { -brand-short-name } startujeće.
+ip-protection-auto-on-promo-button = Tute nastajenje wužiwać
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Nastajće prawidła, zo byšće VPN awtomatisce zmóžnił abo znjemóžnił.
+    .label = Prawidła VPN rjadować
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN je zmóžnjeny

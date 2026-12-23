@@ -4,6 +4,24 @@
 
 widget-studio-compose-button =
     .label = Asistent wutworić
+# Moves the focused widget to the homepage.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-homepage-button =
+    .aria-label = “{ $name }” k startowej stronje přesunyć
+    .label = K startowej stronje přesunyć
+# Opens the text field to describe changes to the focused widget.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-edit-widget-button =
+    .aria-label = “{ $name }” wobdźěłać
+    .title = Asistent přidać
+# Moves a widget off the homepage and shows it in full in the sidebar.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-sidebar-button =
+    .aria-label = “{ $name }” k bóčnicy přesunyć
+    .label = K bóčnicy přesunyć
 
 ## Menu of a widget card in the Custom Widgets sidebar.
 
@@ -39,6 +57,11 @@ widget-studio-group-homepage =
 widget-studio-group-sidebar =
     .heading = W bóčnicy ({ $count })
 
+## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
+## the section has no widgets.
+
+widget-studio-sidebar-empty-title = Hišće wjele městna tu
+
 ##
 
 # Text field describing the widget to make.
@@ -48,6 +71,16 @@ widget-composer-input =
 # Makes the widget the prompt describes.
 widget-composer-submit-button =
     .title = Asistent wutworić
+# Line above the prompt examples, shown in the Custom Widgets sidebar while the
+# text field for describing a widget is empty.
+widget-composer-examples-intro = Započńće z tutymi přikładami abo pisajće swójski…
+
+## Tip shown once, above the text field for describing a widget, the first
+## time someone types in it or picks an example. It can be dismissed. The
+## heading is followed by two paragraphs.
+
+widget-composer-tip =
+    .heading = Wjace podrobnosćow za lěpše asistenty
 
 ##
 
@@ -70,6 +103,8 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
+widget-studio-sign-in-title = Přizjewće so, zo byšće swójske asistenty wutworił
+widget-studio-sign-in-description = Wuwiwajće wužitne nastroje za swoju startowu stronu abo bóčnicu.
 widget-studio-sign-in-button =
     .label = Přizjewić
 # Decoration only: the period the habit tracker preview shows.

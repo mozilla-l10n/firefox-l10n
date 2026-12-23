@@ -108,4 +108,4 @@ experimental-features-copy-clean-link-description = Automātiski notīri no sait
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Pielāgoti logrīki
-experimental-features-custom-widgets-description = Izveidojiet logrīkus savai sākumlapai vai sānjoslai, vienkārši aprakstot, ko vēlaties, piemēram, paradumu izsekotāju vai vārdu skaitītāju. Jūsu privātuma labad Mozilla nevar piekļūt jūsu logrīkiem.<br/><a data-l10n-name="learn-more">Uzziniet vairāk</a><br/><a data-l10n-name="connect">Kopīgojiet atsauksmes</a>
+experimental-features-custom-widgets-description = Izveido logrīkus savai sākumlapai vai sānjoslai, vienkārši aprakstot, ko vēlies, piemēram, paradumu izsekotāju vai vārdu skaitītāju! Privātuma dēļ Mozilla nevar piekļūt Taviem logrīkiem.<br/><a data-l10n-name="learn-more">Uzzināt vairāk</a><br/><a data-l10n-name="connect">Kopīgot atsauksmes</a>
