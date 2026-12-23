@@ -348,7 +348,7 @@ addon-detail-homepage-label = Sākumlapa
 addon-detail-rating-label = Vērtējums
 # Message for add-ons with a staged pending update.
 install-postponed-message2 =
-    .message = Šis paplašinājums tiks atjaunināts, kad { -brand-short-name } tiks restartēts.
+    .message = Šis paplašinājums tiks atjaunināts, kad { -brand-short-name } tiks palaists no jauna.
 install-postponed-button = Atjaunināt tagad
 # This string is used to show that an add-on is disabled.
 # Variables:

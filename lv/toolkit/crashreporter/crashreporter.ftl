@@ -4,7 +4,7 @@
 
 crashreporter-branded-title = { -brand-short-name } Avāriju ziņotājs
 crashreporter-apology = Atvainojiet
-crashreporter-crashed-and-restore = { -brand-short-name } radās problēma un avarēja. Mēs mēģināsim atjaunot jūsu cilnes un logus, kad tas tiks restartēts.
+crashreporter-crashed-and-restore = { -brand-short-name } radās sarežģījums un avarēja. Mēs mēģināsim atjaunot Tavas cilnes un logus, kad tas tiks palaists no jauna.
 crashreporter-plea = Lai palīdzētu noteikt cēloni un salabot šo problēmu, varat nosūtīt mums avārijas ziņojumu.
 crashreporter-information = Šī lietojumprogramma tiek palaista pēc avārijas, lai ziņotu par problēmu pakalpojumam { -vendor-short-name }. To nedrīkst palaist tieši.
 crashreporter-error = { -brand-short-name } radās problēma un avarēja. Diemžēl avārijas ziņotājs nevar iesniegt ziņojumu par šo avāriju.
