@@ -168,3 +168,6 @@ widget-studio-signed-out-message = Mewngofnodwch eto i greu neu olygu teclynnau.
 custom-widgets-notification-created =
     .body = Mae { $name } yn barod i'w ddefnyddio.
     .title = Mae eich teclyn yn barod
+custom-widgets-notification-failed =
+    .body = Agor teclynnau personol i weld beth ddigwyddodd.
+    .title = Doedd dim modd creu eich teclyn

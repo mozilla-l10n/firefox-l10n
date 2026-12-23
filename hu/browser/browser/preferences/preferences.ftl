@@ -326,6 +326,9 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Konténer eltávolítása
 containers-remove-cancel-button = Ne távolítsa el a konténert
+settings-tabs-show-image-in-preview =
+    .label = Előnézeti kép megjelenítése, ha az egérmutatót egy lap fölé húzza
+    .accessKey = E
 settings-tabs-drag-to-create-tab-groups =
     .label = Húzzon össze lapokat a lapcsoportok létrehozásához
 browser-layout-header2 =
@@ -437,7 +440,7 @@ manage-browser-languages-button =
 confirm-browser-language-change-description = A { -brand-short-name } újraindítása a változtatások alkalmazásához
 confirm-browser-language-change-button = Alkalmaz és újraindítás
 browser-language-heading =
-    .description = Válasszon nyelvet a { -brand-short-name } menüijeinek, üzeneteinek és értesítéseinek megjelenítéséhez.
+    .description = Válasszon ki a { -brand-short-name } menüinek, üzeneteinek és értesítéseinek megjelenítéséhez használt nyelvet.
     .label = Böngésző nyelve
 browser-language-preferred-label =
     .label = Előnyben részesített nyelv
@@ -1672,7 +1675,7 @@ sitedata-delete-on-close-private-browsing3 =
     .message = Az előzmények beállításai alapján a { -brand-short-name } törli a sütiket és a webhelyadatokat a munkamenetéből, amikor bezárja a böngészőt.
 sitedata-delete-on-close-private-browsing4 =
     .heading = Az előzmények nem lesznek mentve.
-    .message = A { -brand-short-name } törli a sütiket és az webhelyadatokat, ha bezárja a böngészőt.
+    .message = A { -brand-short-name } törli a sütiket és a webhelyadatokat, ha bezárja a böngészőt.
 sitedata-option-block-cross-site-trackers =
     .label = Weboldalak közti nyomkövetők
 sitedata-option-block-cross-site-tracking-cookies =
@@ -1827,15 +1830,15 @@ content-blocking-etp-standard-tcp-title = Tartalmazza a Teljes sütivédelmet, a
 content-blocking-warning-title-2 = Egyes oldalak meghibásodhatnak a szigorú védelemmel
 content-blocking-warning-title-custom = Egyes oldalak meghibásodhatnak az egyéni védelemmel
 # “Fix site issues” references the string content-blocking-exceptions-subheader
-content-blocking-and-isolating-etp-warning-description-4 = A { -brand-short-name } a „Webhelyek javítása” beállítás használatát javasolja, hogy csökkentse a hibás funkciók és tartalmak számát. Ha egy webhely hibásnak tűnik, próbálja meg kikapcsolni a követésvédelmet azon az oldalon, hogy betöltse az összes tartalmat.
+content-blocking-and-isolating-etp-warning-description-4 = A { -brand-short-name } a „Webhelyproblémák javítása” beállítás használatát javasolja, hogy csökkentse a hibás funkciók és tartalmak számát. Ha egy webhely hibásnak tűnik, próbálja meg kikapcsolni a követésvédelmet azon az oldalon, hogy betöltse az összes tartalmat.
 content-blocking-warning-learn-how = Tudja meg, hogyan
 content-blocking-baseline-exceptions-3 =
     .description = Segít a webhelyek és funkciók betöltésében azáltal, hogy feloldja az esetlegesen nyomkövetőket tartalmazó létfontosságú elemeket. Ez lefedi a legtöbb problémát.
-    .label = Nagy webhelyhibák javítása (ajánlott)
+    .label = Nagy webhelyproblémák javítása (ajánlott)
 # This option to fix minor site issues must be used with the option to fix major site issues (string content-blocking-baseline-exceptions-3)
 content-blocking-convenience-exceptions-3 =
-    .description = Visszaállítja az olyan esetlegesen nyomkövetőket tartalmazó dolgokat, mint a cikkekben szereplő videók vagy a hozzászólások. Ez csökkenti a webhelyek problémáit, de kevesebb védelmet nyújt. A legnagyobb problémák javításaival együtt használandó.
-    .label = Kisebb webhelyhibák javítása
+    .description = Helyreállítja az olyan esetlegesen nyomkövetőket tartalmazó dolgokat, mint a cikkekben szereplő videók vagy a hozzászólások. Ez csökkenti a webhelyek problémáit, de kevesebb védelmet nyújt. A legnagyobb problémák javításaival együtt használandó.
+    .label = Kisebb webhelyproblémák javítása
 content-blocking-baseline-uncheck-warning-dialog-title = Biztos, hogy kikapcsolja a javításokat?
 content-blocking-baseline-uncheck-warning-dialog-body = Ez a beállítás segít megoldani a leggyakoribb webhely-problémákat. Ha kikapcsolja, előfordulhat, hogy egyes webhelyek nem fognak működni, és a { -brand-short-name } nem fog tudni segíteni a hibaelhárításban.
 content-blocking-baseline-uncheck-warning-dialog-ok-button = Javítások kikapcsolása
@@ -1993,7 +1996,7 @@ notifications-state-always = Mindig
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Allow" is used where notifications
 # cannot be delivered while Firefox is closed.
-notifications-state-allow = Engedélyezés
+notifications-state-allow = Engedélyezve
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications", for websites blocked from sending
 # notifications.
@@ -2062,7 +2065,7 @@ settings-redesign-promo =
 settings-redesign-promo-dismiss-button =
     .label = Megértettem!
 privacy-segmentation-section-header = Új funkciók, amelyek még jobbá teszik a böngészést
-privacy-segmentation-section-description = Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használja, akkor a személyesebb élmény biztosítására használjuk fel:
+privacy-segmentation-section-description = Amikor olyan funkciókat kínálunk, amelyek az Ön adatait használják, akkor a személyesebb élmény biztosítására használjuk fel:
 privacy-segmentation-radio-off =
     .label = A { -brand-product-name } javaslatainak használata
 privacy-segmentation-radio-on =
@@ -2162,7 +2165,7 @@ preferences-doh-header = HTTPS feletti DNS
 dns-over-https-group2 =
     .description = A HTTPS feletti DNS (DoH) titkosítja a webhelyek lekérdezését, így nehezebb az internetszolgáltatójának vagy másoknak megállapítania, hogy mely webhelyeket keres fel.
     .label = HTTPS feletti DNS
-preferences-doh-description2 = A HTTPS feletti domainnévrendszer (DNS) a domain nevek lekérését titkosított kapcsolaton keresztül küldi el, biztonságos DNS-t biztosítva, így nehezebbé téve mások számára, hogy lássak, hogy melyik weboldalakat éri el.
+preferences-doh-description2 = A HTTPS feletti domainnévrendszer (DNS) a domain nevek lekérését titkosított kapcsolaton keresztül küldi el, biztonságos DNS-t biztosítva, így nehezebbé téve mások számára, hogy lássák, hogy melyik weboldalakat éri el.
 # Variables:
 #   $status (string) - The status of the DoH connection
 preferences-doh-status = Állapot: { $status }
@@ -2453,7 +2456,7 @@ security-privacy-status-up-to-date-label = A { -brand-short-name } legújabb, le
 security-privacy-status-update-needed-label = Elérhető a { -brand-short-name } új verziója.
 security-privacy-status-update-error-label = A { -brand-short-name } nem tudja frissíteni magát
 security-privacy-status-update-checking-label = A { -brand-short-name } frissítéseket keres
-security-privacy-status-update-needed-description = Frissítés a legfrissebb sebességbelii, stabilitási és biztonsági frissítésekért.
+security-privacy-status-update-needed-description = Frissítés a legfrissebb sebességbeli, stabilitási és biztonsági frissítésekért.
 security-privacy-status-update-button-label =
     .label = A { -brand-short-name } frissítése
 security-privacy-image-warning =

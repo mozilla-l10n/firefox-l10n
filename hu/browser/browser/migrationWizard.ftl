@@ -218,7 +218,7 @@ migration-safari-password-import-step3 = Mentse a jelszavakat tartalmazó fájlt
 migration-safari-password-import-step4 = Használja az alábbi „Fájl kiválasztása” lehetőséget a mentett jelszófájl kiválasztásához
 migration-chrome-windows-password-import-header = Hogyan importáljon jelszavakat a Chrome-ból
 migration-chrome-windows-password-import-steps-header = A Chrome-ban:
-migration-chrome-windows-password-import-step1 = Nyissa meg a főmenüt <img data-l10n-name="chrome-icon-3dots"/> és ugorjon a Automatikus kitöltés és jelszavak > Google jelszókezelő menüponthoz.
+migration-chrome-windows-password-import-step1 = Nyissa meg a főmenüt <img data-l10n-name="chrome-icon-3dots"/> és ugorjon az Automatikus kitöltés és jelszavak > Google jelszókezelő menüponthoz.
 migration-chrome-windows-password-import-step2 = Válassza a „Beállítások” lehetőséget a menüből.
 migration-chrome-windows-password-import-step3 = Válassza a „Fájl letöltése” lehetőséget, és mentse el az eszközére.
 migration-chrome-windows-password-import-step4 = Térjen vissza ide, és válassza a „Fájl kiválasztása” lehetőséget az importálás befejezéséhez.

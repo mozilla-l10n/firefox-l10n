@@ -142,7 +142,7 @@ home-prefs-weather-header-srd =
     .label = Időjárás
 home-prefs-support-firefox-header-srd =
     .label = A { -brand-product-name } támogatása
-home-prefs-mission-message-learn-more-link-srd = Tudja meg hogyan
+home-prefs-mission-message-learn-more-link-srd = Tudja meg, hogyan
 
 ## Strings for the Privacy widget
 
@@ -194,7 +194,7 @@ newtab-privacy-empty-state = A { -brand-short-name } automatikusan blokkolja a n
 newtab-privacy-empty-state-tally = Itt láthatja a folyamatosan frissülő összesítést.
 # Shorter empty-state copy for the small card, shown as two separate lines.
 newtab-privacy-empty-state-small-title = Kevesebb nyomkövető, gyorsabb böngészés.
-newtab-privacy-empty-state-small-message = Kezdj el böngészni a blokkolás elkezdéséhez.
+newtab-privacy-empty-state-small-message = Kezdjen el böngészni a blokkolás elkezdéséhez.
 
 ## Privacy widget — Enhanced Tracking Protection off state
 
@@ -1557,7 +1557,7 @@ newtab-widget-add-widgets-button =
 newtab-widget-section-menu-manage = Kisalkalmazások kezelése
 newtab-widget-section-menu-hide-all = Kisalkalmazások elrejtése
 newtab-widget-section-menu-learn-more = További tudnivalók
-newtab-widget-section-feedback = Mondja el nekünk mit gondol
+newtab-widget-section-feedback = Mondja el nekünk, mit gondol
 # Button shown when additional widgets are hidden beyond the
 # first row, allowing users to show them.
 newtab-widget-section-show-more =

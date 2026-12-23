@@ -25,7 +25,7 @@ menu-application-hide-other =
 menu-application-show-all =
     .label = Mindet mutat
 menu-application-touch-bar =
-    .label = Érintősár testreszabása…
+    .label = Érintősáv testreszabása…
 
 ##
 

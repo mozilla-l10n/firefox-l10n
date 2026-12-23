@@ -1858,7 +1858,7 @@ trustpanel-header-disabled = Kikapcsolta a védelmeket
 trustpanel-description-disabled = A { -brand-product-name } szolgálaton kívül van. Javasoljuk a védelmek ismételt bekapcsolását.
 trustpanel-clear-cookies-button = Sütik és oldaladatok törlése
 trustpanel-delete-site-data-button = Webhelyadatok törlése
-trustpanel-fix-site-issue-button = Oldalhiba javítása
+trustpanel-fix-site-issue-button = Webhelyprobléma javítása
 trustpanel-privacy-link = Adatvédelmi beállítások
 trustpanel-manage-settings-button = Beállítások kezelése
 # Variables
