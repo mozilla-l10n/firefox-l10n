@@ -77,6 +77,9 @@ full-screen-exit =
 
 identity-cert-exception-overridden = Te ji bo vê malperê derzagoniyeke ewlekariyê lê zêde kir
 # Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Rastandinkar: { $issuer }
+# Variables:
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
