@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Меню закладок
+places-bookmarks-toolbar-folder-title = Панель закладок
+places-other-bookmarks-folder-title = Інші закладки
+places-tags-folder-title = Мітки
+places-mobile-bookmarks-folder-title = Мобільні закладки
+places-organizer-query-history = Історія
+places-organizer-query-downloads = Завантаження
+places-organizer-query-all-bookmarks = Усі закладки
 
 ## Containers generated when history is grouped by date
 
