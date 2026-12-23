@@ -75,6 +75,11 @@ full-screen-exit =
 
 ## Identity Panel
 
+identity-cert-exception-overridden = Te ji bo vê malperê derzagoniyeke ewlekariyê lê zêde kir
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 
 ## Window controls
 
