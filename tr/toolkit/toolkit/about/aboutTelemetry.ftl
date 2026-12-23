@@ -106,8 +106,8 @@ about-telemetry-telemetry-ping-type-all = tümü
 # button label to copy the histogram
 about-telemetry-histogram-copy = Kopyala
 # these strings are used in the “Slow SQL Statements” section
-about-telemetry-slow-sql-main = Ana parçacıkta yavaş SQL deyimleri
-about-telemetry-slow-sql-other = Yardımcı parçacıklarda yavaş SQL deyimleri
+about-telemetry-slow-sql-main = Ana iş parçacığında yavaş SQL deyimleri
+about-telemetry-slow-sql-other = Yardımcı iş parçacıklarında yavaş SQL deyimleri
 about-telemetry-slow-sql-hits = Hit
 about-telemetry-slow-sql-average = Ort. süre (ms)
 about-telemetry-slow-sql-statement = İfade

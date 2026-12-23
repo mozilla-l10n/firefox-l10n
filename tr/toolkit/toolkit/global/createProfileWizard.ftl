@@ -49,8 +49,8 @@ create-profile-choose-folder-title = Profil klasörünü seçin
 
 create-profile-finish-text =
     { PLATFORM() ->
-        [macos] Bu yeni kimliği oluşturmak için Bitti düğmesine tıklayın.
-       *[other] Bu yeni profili oluşturmayı bitirmek Bitir düğmesine tıklayın.
+        [macos] Bu yeni profili oluşturmak için Bitti düğmesine tıklayın.
+       *[other] Bu yeni profili oluşturmayı bitirmek için Bitir düğmesine tıklayın.
     }
 create-profile-name-empty = Boş bir profil adı kullanamazsınız.
 # Variables:

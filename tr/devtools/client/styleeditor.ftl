@@ -37,7 +37,7 @@ styleeditor-go-to-line =
     .label = Satıra git…
     .accesskey = r
 # Label displayed when searching a term that is not found in any stylesheet path
-styleeditor-stylesheet-all-filtered = Eşleşen stil dosyası bulunamadı.
+styleeditor-stylesheet-all-filtered = Eşleşen stil sayfası bulunamadı.
 # This string is shown in the style sheets list
 # Variables:
 #   $ruleCount (Integer) - The number of rules in the stylesheet.

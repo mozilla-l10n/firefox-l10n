@@ -369,7 +369,7 @@ sidebar-bookmarks-title = Bokmärken
 ## Menu in the header of the Custom Widgets sidebar.
 
 # Opens Mozilla Connect to share feedback about custom widgets.
-widget-studio-menu-share-feedback = Dela feedback
+widget-studio-menu-share-feedback = Lämna synpunkter
 # Opens the support page about custom widgets.
 widget-studio-menu-about = Om anpassade widgetar
 

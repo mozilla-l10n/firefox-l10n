@@ -59,6 +59,6 @@ toolbox-local-mode-notice-always-hide = Visa mig inte det här igen
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Fortsätt med försiktighet
-toolbox-onboarding-page-message = Utvecklarverktyg bör användas med försiktighet eftersom de kan påverka din säkerhet.
-toolbox-onboarding-page-checkbox-label = Varna mig när jag försöker öppna utvecklarverktygen
-toolbox-onboarding-page-accept-button = Acceptera risken och öppna Utvecklarverktyg
+toolbox-onboarding-page-message = Använd utvecklarverktyg med försiktighet eftersom de kan påverka din säkerhet.
+toolbox-onboarding-page-checkbox-label = Varna mig om jag försöker öppna utvecklarverktygen
+toolbox-onboarding-page-accept-button = Godkänn risken och öppna utvecklarverktygen

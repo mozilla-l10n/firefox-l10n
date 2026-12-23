@@ -112,6 +112,9 @@ widget-composer-example-word =
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Skapa din widget
 # Labels the placeholder of a widget that couldn’t be made.
 widget-placeholder-failed =
     .aria-label = Det gick inte att skapa din widget
@@ -133,17 +136,17 @@ widget-studio-sign-in-description = Skapa användbara verktyg för din startsida
 widget-studio-sign-in-button =
     .label = Logga in
 # Example of a prompt, shown as decoration. It is not a text field.
-widget-studio-sign-in-example-prompt = En vanetracker med en kalender
+widget-studio-sign-in-example-prompt = En vanespårare med kalender
 # Decoration only: a small preview of a habit tracker widget.
 # Variables:
 #   $days (number) - Number of days in a row the habit was completed.
 widget-studio-sign-in-calendar-title =
     { $days ->
-        [one] Rad morgonträningspass: { $days } dag
-       *[other] Rad morgonträningspass: { $days } dagar
+        [one] Morgonträning i följd: { $days } dag
+       *[other] Morgonträning i följd: { $days } dagar
     }
 # Decoration only: the period the habit tracker preview shows.
-widget-studio-sign-in-calendar-period = Den här månaden
+widget-studio-sign-in-calendar-period = Denna månad
 
 ##
 
@@ -159,8 +162,8 @@ widget-studio-signed-out-message = Logga in igen för att skapa eller redigera w
 # Variables:
 #   $name (string) - The name of the widget.
 custom-widgets-notification-created =
-    .body = { $name } är klar att använda.
+    .body = { $name } är redo att användas.
     .title = Din widget är redo
 custom-widgets-notification-failed =
-    .body = Öppna anpassade widgetar för att se vad som hände.
+    .body = Öppna anpassade widgetar för att se vad som gick fel.
     .title = Det gick inte att skapa din widget

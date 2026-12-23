@@ -100,15 +100,15 @@ css-selector-dangling-combinator = Asılı birleştirici.
 css-class-selector-not-identifier = Sınıf seçici için tanımlayıcı bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-type-selector-not-type = Eleman adı veya ‘*’ bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-unknown-namespace-prefix = Bilinmeyen isim uzayı ön eki ‘{ $snippet }’.
-css-attribute-name-expected = Öznitelik adı için tanımlayıcı bekleniyordu ama '{ $snippet }' bulundu.
+css-attribute-name-expected = Öznitelik adı için tanımlayıcı bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-attribute-name-or-namespace-expected = Öznitelik adı veya isim uzayı bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-attribute-selector-no-bar = ‘|’ bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-attribute-selector-unexpected-token = Öznitelik seçicide beklenmeyen jeton: ‘{ $snippet }’.
 css-attribute-selector-bad-value = Öznitelik seçicide tanımlayıcı veya değer dizgisi bekleniyordu ama ‘{ $snippet }’ bulundu.
-css-pseudo-selector-bad-name = Sözde sınıf veya sözde eleman tanımlayıcısı bekleniyordu ama ’{ $snippet }’ bulundu.
-css-pseudo-selector-end-or-user-action = Sözde eleman sonrasında seçici sonu veya kullanıcı eylemi sözde sınıfı bekleniyordu ama ’{ $snippet }’ bulundu.
-css-pseudo-selector-unknown = Bilinmeyen sözde sınıf veya sözde eleman ’{ $snippet }’.
-css-pseudo-class-argument-not-identifier = Sözde sınıf parametresi için tanımlayıcı bekleniyordu ama ’{ $snippet }’ bulundu.
+css-pseudo-selector-bad-name = Sözde sınıf veya sözde eleman tanımlayıcısı bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-pseudo-selector-end-or-user-action = Sözde eleman sonrasında seçici sonu veya kullanıcı eylemi sözde sınıfı bekleniyordu ama ‘{ $snippet }’ bulundu.
+css-pseudo-selector-unknown = Bilinmeyen sözde sınıf veya sözde eleman ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Sözde sınıf parametresi için tanımlayıcı bekleniyordu ama ‘{ $snippet }’ bulundu.
 css-never-matching-host-selector = ‘{ $snippet }’ içinde :host seçicisi özelliksiz değildir ve asla eşleşme sağlamaz. :host() kullanmak istemiş olabilir misiniz?
 
 ## CSS parser errors in media queries.
