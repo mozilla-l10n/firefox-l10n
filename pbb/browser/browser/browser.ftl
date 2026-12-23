@@ -116,6 +116,10 @@ identity-description-active-loaded = Ayte ahmea' webte ji'punxi' (nawẽsa scrip
 identity-description-active-loaded-insecure = Ayte ta'sxn katxudenxi vxitetx ya' ta'sxya ewuna (nawẽ vxite paçte fxi'hjnxi, vxite yuwe kahnxisa vxite vxiu ktusehnxinxa'kh, meçxa fxifxisanxakh.).
 identity-more-info-link-text =
     .label = Jweiçxaa pta'sxna
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 
 ## Window controls
 
@@ -247,6 +251,17 @@ bookmarks-toolbar-placeholder-button =
 
 ## Used instead of the toolbar button messages above while the keyboard
 ## shortcut of the button's command is removed, for example in about:keyboard.
+
+
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
 
 
 ## Default filenames used when saving a QR code. The file extension (.png)
