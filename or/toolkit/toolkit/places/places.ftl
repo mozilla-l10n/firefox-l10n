@@ -5,6 +5,9 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = ପୃଷ୍ଠା ସଂକେତ ତାଲିକା
+places-bookmarks-toolbar-folder-title = ପୃଷ୍ଠା ସଂକେତ ସାଧନ ପଟି
+places-tags-folder-title = ସୂଚକ
 
 ## Containers generated when history is grouped by date
 
