@@ -188,6 +188,9 @@ extension-controlling-proxy-config-noicon =
         [with-cases] Připojení { -brand-short-name(case: "gen") } k internetu je spravované rozšířením <strong>{ $name }</strong>.
        *[no-cases] Připojení aplikace { -brand-short-name } k internetu je spravované rozšířením <strong>{ $name }</strong>.
     }
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> řídí vaše nastavení DNS over HTTPS.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.

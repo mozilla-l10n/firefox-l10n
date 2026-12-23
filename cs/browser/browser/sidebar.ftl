@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI chatbot
+menu-view-custom-widgets =
+    .label = Vlastní widgety
 menu-view-contextual-password-manager =
     .label = Hesla
 menu-view-resource-monitor =
@@ -270,6 +272,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI chatbot
+sidebar-menu-custom-widgets-label =
+    .label = Vlastní widgety
 sidebar-menu-history-label =
     .label = Historie
 sidebar-menu-synced-tabs-label =
@@ -353,6 +357,9 @@ sidebar-syncedtabs-title = Panely z jiných zařízení
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Otevřené panely
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Vlastní widgety
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -371,8 +378,29 @@ sidebar-opentabs-window-header =
     .heading = Okno { $winID }
 sidebar-bookmarks-title = Záložky
 
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Sdílet zpětnou vazbu
+# Opens the support page about custom widgets.
+widget-studio-menu-about = O vlastních widgetech
+
 ## Labels for the synced tabs panel
 
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Duplikovat na tomto zařízení
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Kopírovat odkaz ve skupiny
+            [one] Kopírovat { $linkCount } odkaz ve skupině
+            [few] Kopírovat { $linkCount } odkazy ve skupině
+           *[other] Kopírovat { $linkCount } odkazů ve skupině
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:

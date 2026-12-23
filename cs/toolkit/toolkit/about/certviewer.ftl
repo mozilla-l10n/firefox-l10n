@@ -71,8 +71,11 @@ certificate-viewer-timestamp = Časové razítko
 certificate-viewer-value = Hodnota
 certificate-viewer-version = Verze
 certificate-viewer-business-category = Druh společnosti
+certificate-viewer-street-address = Ulice a číslo domu
 certificate-viewer-postal-code = PSČ
 certificate-viewer-user-id = ID uživatele
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Doménová část
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Pozice
 # The initials of a person's name.

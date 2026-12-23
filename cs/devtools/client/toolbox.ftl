@@ -60,3 +60,5 @@ toolbox-local-mode-notice-always-hide = Příště už nezobrazovat
 
 toolbox-onboarding-page-title = Tady pozor
 toolbox-onboarding-page-message = Nástroje pro vývojáře byste měli používat s opatrností, protože mohou ovlivnit vaši bezpečnost.
+toolbox-onboarding-page-checkbox-label = Varovat mě při pokusu o otevření Nástrojů pro vývojáře
+toolbox-onboarding-page-accept-button = Přijmout riziko a otevřít Nástroje pro vývojáře
