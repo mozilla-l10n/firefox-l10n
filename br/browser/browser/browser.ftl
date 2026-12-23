@@ -50,6 +50,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Rannañ…
     .accesskey = R
+
+##
+
 urlbar-identity-button =
     .aria-label = Gwelout titouroù al lec'hienn
 
@@ -417,6 +420,7 @@ identity-verifier-label2 = Gwiriet gant
 identity-ev-owner-label = Testeni roet da:
 identity-verifier-label = Gwiriet gant:
 identity-description-custom-root2 = Ne adanavez ket Mozilla pourchaser an testeni-mañ. Marteze eo bet ouzhpennet gant ho reizhiad korvoiñ pe gant un ardoer.
+identity-cert-exception-overridden = Ouzhpennet hoc'h eus un nemedenn a-fet diogelroez evit al lec'hienn-mañ
 identity-remove-cert-exception =
     .label = Lemel an nemedenn kuit
     .accesskey = L
@@ -431,6 +435,23 @@ identity-description-active-loaded = Endalc'hadoù arvarus a zo el lec'hienn (sk
 identity-description-active-loaded-insecure = Gallout a ra an titouroù rannet gant al lec'hienn bezañ gwelet gant tud all (evel gerioù-tremen, kemennadennoù, kartennoù gred, hag all.).
 identity-more-info-link-text =
     .label = Muioc'h a stlennoù
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Gwiriet gant: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Testeni roet da: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = N'eo ket diarvar ar c'hennask
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Askouezh ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Karget dre askouezh: { $extensionName }
 
 ## Window controls
 
@@ -480,6 +501,9 @@ sharing-warning-proceed-to-tab =
     .label = Kenderc'hel betek an ivinell
 sharing-warning-disable-for-session =
     .label = Diweredekaat ar gwarez rannañ evit an estez-mañ
+
+## WebSerial "select a port" popup
+
 
 ## URL Bar
 
@@ -655,6 +679,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Paeroniet
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Goulenn
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the result is bookmarked. The date will be
 # formatted as an absolute date like: "11 May", "11 May 2026"
 # Variables:
@@ -725,6 +754,10 @@ urlbar-result-flight-status-status-cancelled = Nullet
 #   $flightNumber (string) - The flight number.
 #   $airlineName (string) - The airline name.
 urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -1240,6 +1273,10 @@ menu-share-windows2 =
 ui-tour-info-panel-close =
     .tooltiptext = Serriñ
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
 
 picture-in-picture-hide-toggle =
@@ -1257,6 +1294,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = D
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1299,11 +1339,17 @@ tabs-toolbar-list-all-tabs =
     .label = Roll an holl ivinelloù
     .tooltiptext = Roll an holl ivinelloù
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>Digeriñ an ivinelloù kent?</strong> Gallout a rit assav hoc'h estez kent adalek al lañser arload { -brand-short-name } <img data-l10n-name="icon"/>, dindan Roll istor
 restore-session-startup-suggestion-button = Diskouez din penaos ober
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
 
 ## Address bar result shown when someone who used the Extensions and Themes
 ## keyboard shortcut presses that shortcut after it moved to Search Tabs.
@@ -1355,6 +1401,10 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Askouezhioù
         Ul lodenn eus an askouezhioù n'int ket aotreet
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
 
 ## Private browsing reset button
 
@@ -1445,6 +1495,13 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Diskouez en teuliad
     .accessKey = t
@@ -1472,6 +1529,9 @@ process-hang-stop-button =
     .label = Paouez
     .accesskey = P
 
+## Onboarding Finish Setup checklist
+
+
 ## The urlbar trust icon & panel
 
 trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
@@ -1486,6 +1546,13 @@ trustpanel-clear-cookies-header-redesign =
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
 trustpanel-blocker-see-all = Gwelet pep tra
 trustpanel-blocker-see-trackers-button = Gwelout an heulierien
+
+## The urlbar trust icon & panel
+
+# LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
+# Keep this string as short as possible, this is displayed in the URL bar
+# use a synonym for "safe" or "private" if "secure" is too long.
+urlbar-trust-icon-notsecure-label = Diziogel
 # Keep this string as short as possible, this is displayed in the URL bar
 # Variables
 #  $count (number): the number of trackers blocked.
@@ -1586,6 +1653,9 @@ trustpanel-cryptominer-blocking-tab-header =
         [many] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
        *[other] { -brand-product-name } en deus stanket { $count } a griptogleuzerien
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
