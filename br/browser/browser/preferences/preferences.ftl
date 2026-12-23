@@ -1130,7 +1130,7 @@ content-blocking-cryptominers-label =
 #
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
 content-blocking-known-fingerprinters-label =
-    .label = Dastumerien roudoù niverel anavezet
+    .label = Dinoerien roudoù niverel anavezet
     .accesskey = v
 # The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
