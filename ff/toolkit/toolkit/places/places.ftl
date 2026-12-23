@@ -5,6 +5,11 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Dosol Maantore
+places-bookmarks-toolbar-folder-title = Palal Maantore
+places-other-bookmarks-folder-title = Maantore Goɗɗe
+places-tags-folder-title = Tage
+places-mobile-bookmarks-folder-title = Maantore Cinndel
 
 ## Containers generated when history is grouped by date
 
