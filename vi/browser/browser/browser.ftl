@@ -538,6 +538,16 @@ identity-description-tls-key-logging-heading = Kết nối của bạn có thể
 identity-description-tls-key-logging-message = Một ứng dụng hoặc dịch vụ nào đó có thể xem lưu lượng truy cập được mã hóa của bạn từ trang web này.
 identity-more-info-link-text =
     .label = Thông tin thêm
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Xác minh bởi: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Chứng chỉ được cấp cho: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Kết nối không an toàn
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
