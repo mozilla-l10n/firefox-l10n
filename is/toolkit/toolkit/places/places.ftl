@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Bókamerkjavalmynd
+places-bookmarks-toolbar-folder-title = Bókamerkjastika
+places-other-bookmarks-folder-title = Önnur bókamerki
+places-tags-folder-title = Merki
+places-mobile-bookmarks-folder-title = Farsíma bókamerki
+places-organizer-query-history = Ferill
+places-organizer-query-downloads = Niðurhöl
+places-organizer-query-all-bookmarks = Öll bókamerki
 
 ## Containers generated when history is grouped by date
 
