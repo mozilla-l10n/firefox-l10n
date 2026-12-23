@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = അടയാളക്കുറിപ്പുകള്‍ക്കുള്ള പട്ടിക
+places-bookmarks-toolbar-folder-title = അടയാളക്കുറിപ്പുകള്‍ക്കുള്ള ഉപകരണപ്പട്ട
+places-other-bookmarks-folder-title = മറ്റു അടയാളകുറിപ്പുകള്‍
+places-tags-folder-title = ടാഗുകള്‍
+places-mobile-bookmarks-folder-title = മൊബൈൽ അടയാളകുറിപ്പുകള്‍
+places-organizer-query-history = നാള്‍വഴി
+places-organizer-query-downloads = ഇറക്കിവച്ചതു്
+places-organizer-query-all-bookmarks = എല്ലാ അടയാളക്കുറിപ്പും
 
 ## Containers generated when history is grouped by date
 
