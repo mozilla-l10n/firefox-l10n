@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu Faqerojtësish
+places-bookmarks-toolbar-folder-title = Panel Faqerojtësish
+places-other-bookmarks-folder-title = Faqerojtës të Tjerë
+places-tags-folder-title = Etiketa
+places-mobile-bookmarks-folder-title = Faqerojtës Celulari
+places-organizer-query-history = Historik
+places-organizer-query-downloads = Shkarkime
+places-organizer-query-all-bookmarks = Tërë Faqerojtësit
 
 ## Containers generated when history is grouped by date
 
