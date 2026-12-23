@@ -9,10 +9,10 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
-layout-image-map-rect-bounds-error = Atribút "coords" príkazu <area shape="rect"> nie je vo formáte "left,top,right,bottom".
+layout-image-map-rect-bounds-error = Atribút “coords” príkazu <area shape="rect"> nie je vo formáte “left,top,right,bottom”.
 layout-image-map-circle-wrong-number-of-coords = Atribút “coords” príkazu <area shape="circle"> nie je v požadovanom formáte “center-x,center-y,radius”.
 layout-image-map-circle-negative-radius = Atribút “coords” príkazu <area shape="circle"> má záporný polomer.
-layout-image-map-poly-wrong-number-of-coords = Atribút "coords" príkazu <area shape="poly"> nie je v požadovanom formáte "x1,y1,x2,y2 …".
+layout-image-map-poly-wrong-number-of-coords = Atribút “coords” príkazu <area shape="poly"> nie je v požadovanom formáte “x1,y1,x2,y2 …”.
 layout-image-map-poly-odd-number-of-coords = Atribútu “coords” s príkazom <area shape="poly"> chýba posledná súradnica “y”. Správny formát je “x1,y1,x2,y2 …”.
 
 ##
@@ -25,7 +25,7 @@ layout-scroll-linked-effect-found = Zdá sa, že táto stránka používa efekt 
 # technical terms.
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
-layout-principal-writing-mode-propagation-warning = Pri vykresľovaní prvku <html> sa hodnoty vlastností CSS  “writing-mode”, “direction” a “text-orientation” na prvku <html> preberajú z vypočítaných hodnôt prvku <body>, nie z vlastných hodnôt prvku <html>. Zvážte nastavenie týchto vlastností pre CSS pseudotriedu :root. Ďalšie informácie nájdete v časti “The Principal Writing Mode“ na stránke { $url }.
+layout-principal-writing-mode-propagation-warning = Pri vykresľovaní prvku <html> sa hodnoty vlastností CSS “writing-mode”, “direction” a “text-orientation” na prvku <html> preberajú z vypočítaných hodnôt prvku <body>, nie z vlastných hodnôt prvku <html>. Zvážte nastavenie týchto vlastností pre CSS pseudotriedu :root. Ďalšie informácie nájdete v časti “The Principal Writing Mode” na stránke { $url }.
 # Variables:
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
@@ -105,9 +105,9 @@ css-attribute-name-expected = Očakávaný identifikátor názvu atribútu, ale 
 css-attribute-name-or-namespace-expected = Očakávaný názov atribútu alebo priestoru názvov, ale bolo nájdené '{ $snippet }'.
 css-attribute-selector-no-bar = Očakávaný znak '|', ale bolo nájdené '{ $snippet }'.
 css-attribute-selector-unexpected-token = Neočakávaný token v selektore atribútu: '{ $snippet }'.
-css-attribute-selector-bad-value = Očakávaný identifikátor alebo reťazec pre hodnotu v atribúte selektor, ale bolo nájdené '{ $snippet }'.
+css-attribute-selector-bad-value = Očakávaný identifikátor alebo reťazec pre hodnotu v selektore atribútu, ale bolo nájdené '{ $snippet }'.
 css-pseudo-selector-bad-name = Očakávaný identifikátor pre pseudotriedu/pseudoprvok, ale bolo nájdené '{ $snippet }'.
-css-pseudo-selector-end-or-user-action = Za pseudoprvkom sa očakáva ukončenie selektora alebo pseudotrieda s akciou používateľa, ale bolo nájdené '{ $snippet }.
+css-pseudo-selector-end-or-user-action = Za pseudoprvkom sa očakáva ukončenie selektora alebo pseudotrieda s akciou používateľa, ale bolo nájdené ‘{ $snippet }’.
 css-pseudo-selector-unknown = Neznáma pseudotrieda alebo pseudoprvok '{ $snippet }'.
 css-pseudo-class-argument-not-identifier = Očakávaný identifikátor pre parameter pseudotriedy, ale bol nájdený ‘{ $snippet }’.
 css-never-matching-host-selector = Selektor :host uvedený v ‘{ $snippet }’ nie je selektorom bez funkcie a teda nikdy nebude aplikovaný. Nechceli ste namiesto neho použiť :host()?
@@ -117,7 +117,7 @@ css-never-matching-host-selector = Selektor :host uvedený v ‘{ $snippet }’ 
 
 css-media-query-unexpected-operator = Neočakávaný operátor v zozname médií.
 css-media-query-unexpected-token = Neočakávaný token ‘{ $snippet }’ v zozname médií.
-css-media-query-expected-feature-name = Očakávaný názov funkcií médií, ale bolo nájdené '{ $snippet }'.
+css-media-query-expected-feature-name = Očakávaný názov funkcií médií, ale bolo nájdené ‘{ $snippet }’.
 css-media-query-min-max-without-value = Funkcie médií s predponou min- alebo max- musia mať nastavenú hodnotu.
 css-media-query-invalid-feature-value = Nájdená neplatná hodnota pre funkciu médií.
 

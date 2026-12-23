@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Zrušiť ignorovanie súborov mimo tohto priečinka
     .accesskey = Z
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Tento hárok štýlov je iba na čítanie a jeho viditeľnosť nemožno prepínať.

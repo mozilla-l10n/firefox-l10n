@@ -60,7 +60,7 @@ whypaused-get-watchpoint = Pozastavené pri čítaní hodnoty vlastnosti
 whypaused-set-watchpoint = Pozastavené pri nastavovaní hodnoty vlastnosti
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on an assert
-whypaused-assert = Pozastavené na aserciu
+whypaused-assert = Pozastavené na asercii
 # The text that is displayed in a info block explaining how the debugger is
 # currently paused on a debugger statement
 whypaused-debug-command = Pozastavené na ladiacej funkcii

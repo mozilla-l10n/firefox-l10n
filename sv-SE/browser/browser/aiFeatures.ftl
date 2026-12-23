@@ -12,7 +12,7 @@ smart-window-block-description-memories = Detta tar bort dina minnen i { -smart-
 # Labs. Custom widgets are small widgets people create from a prompt, for their
 # homepage or sidebar.
 preferences-ai-controls-custom-widgets-group =
-    .description = Skapa widgetar att lägga till på din startsida eller sidofält. Av din integritet kan Mozilla inte komma åt dina widgets.
+    .description = Skapa widgetar att lägga till på din startsida eller i sidofältet. Av integritetsskäl kan Mozilla inte komma åt dina widgetar.
     .label = Anpassade widgetar
 # Badge next to the “Custom widgets” heading in the AI controls section of
 # Settings, marking the feature as a Firefox Labs experiment. “LABS” is the

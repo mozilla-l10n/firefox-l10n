@@ -15,7 +15,7 @@ accessibility-logo =
 accessibility-description-general = Inšpektor zjednodušenia ovládania vám umožní pozrieť si strom pre zjednodušenie ovládania danej stránky, ktorý je používaný čítačkami obrazovky a ďalšími asistenčnými technológiami. <a>Ďalšie informácie</a>
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
-accessibility-enable-disabled-by-pref = Službu pre zjednodušenie ovládania nie je možné zapnúť. Je vypnutá pomocou predvoľby na nastaveniach súkromia.
+accessibility-enable-disabled-by-pref = Službu pre zjednodušenie ovládania nie je možné zapnúť. Je vypnutá pomocou predvoľby v nastaveniach súkromia.
 
 ## Toolbar of the Accessibility panel
 

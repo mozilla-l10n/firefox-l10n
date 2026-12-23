@@ -61,7 +61,7 @@ dom-compat-hack-synology-file-station = Do DataTransfer.types bolo pridané appl
 ## Testing-only messages. There's no need to translate them.
 
 dom-deprecated-testing-interface = TestingDeprecatedInterface je testovacie rozhranie a toto je testovacia správa o ukončení podpory.
-dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod () je testovacia metóda a toto je testovacia správa o ukončení podpory.
+dom-deprecated-testing-method = TestingDeprecatedInterface.deprecatedMethod() je testovacia metóda a toto je testovacia správa o ukončení podpory.
 dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribute je testovací atribút a toto je testovacia správa o ukončení podpory.
 
 ## Deprecated web APIs.
@@ -71,7 +71,7 @@ dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerN
 dom-deprecated-node-iterator-detach = Zavolanie detach() na NodeIterator už nemá žiadny efekt.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignoruje sa vlastnosť get alebo set, ktorá má [LenientThis], pretože objekt "this" je nesprávny.
-dom-deprecated-window-controllers = Používanie window.controllers/Controllers je zastarané. Nepoužívajte ju na detekciu UA.
+dom-deprecated-window-controllers = Používanie window.controllers/Controllers je zastarané. Nepoužívajte ho na detekciu UA.
 dom-deprecated-import-xul-into-content = Importovanie uzlov XUL do obsahu dokumentu je zavrhnuté. Táto funkcionalita bude čoskoro odstránená.
 dom-deprecated-install-trigger = Rozhranie InstallTrigger je zastarané a v budúcnosti bude odstránené.
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia bola nahradená funkciou navigator.mediaDevices.getUserMedia

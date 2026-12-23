@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = Rensa automatiskt bort onöd
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Anpassade widgetar
+experimental-features-custom-widgets-description = Skapa widgetar för din hemsida eller ditt sidofält genom att beskriva vad du vill ha, till exempel en vanespårare eller ordräknare. För att skydda din integritet har Mozilla inte åtkomst till dina widgetar.<br/><a data-l10n-name="learn-more">Läs mer</a><br/><a data-l10n-name="connect">Lämna feedback</a>

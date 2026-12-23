@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot s umelou inteligenciou
+menu-view-custom-widgets =
+    .label = Vlastné miniaplikácie
 menu-view-contextual-password-manager =
     .label = Heslá
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Chatbot s umelou inteligenciou
+sidebar-menu-custom-widgets-label =
+    .label = Vlastné miniaplikácie
 sidebar-menu-history-label =
     .label = História
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Karty z ďalších zariadení
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Otvorené karty
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Vlastné miniaplikácie
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Okno { $winID }
 sidebar-bookmarks-title = Záložky
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Zdieľať spätnú väzbu
+# Opens the support page about custom widgets.
+widget-studio-menu-about = O vlastných miniaplikáciách
 
 ## Labels for the synced tabs panel
 

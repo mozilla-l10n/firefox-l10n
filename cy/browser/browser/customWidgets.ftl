@@ -8,8 +8,8 @@ widget-studio-compose-button =
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-move-to-homepage-button =
-    .aria-label = Symud “{ $name }” i'ch cartref
-    .label = Symud i'ch cartref
+    .aria-label = Symud “{ $name }” i'ch tudalen cartref
+    .label = Symud i'ch tudalen cartref
 # Opens the text field to describe changes to the focused widget.
 # Variables:
 #   $name (string) - The name of the widget.
@@ -32,7 +32,7 @@ widget-studio-move-to-sidebar-button =
 widget-studio-card-menu-button =
     .menu-label = Agor ddewislen “{ $name }”.
 widget-studio-card-menu-edit = Golygu
-widget-studio-card-menu-move-to-homepage = Symud i'ch Cartref
+widget-studio-card-menu-move-to-homepage = Symud i'ch Tudalen Cartref
 widget-studio-card-menu-move-to-sidebar = Symud i'r Bar Ochr
 widget-studio-card-menu-change-size = Newid Maint
 widget-studio-card-menu-size-medium = Canolig
@@ -54,7 +54,7 @@ widget-studio-delete-confirm-button =
 ##   $count (number) - Number of widgets in the section.
 
 widget-studio-group-homepage =
-    .heading = Ar gartref ( { $count })
+    .heading = Ar dudalen cartref ( { $count })
 widget-studio-group-sidebar =
     .heading = Yn y bar ochr ( { $count })
 

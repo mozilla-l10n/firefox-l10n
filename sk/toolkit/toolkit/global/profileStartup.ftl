@@ -8,7 +8,7 @@
 
 # Used as the title of the prompt, and as the label of the button closing
 # the running copy of the application.
-profile-locked-title = Reštartovať { -brand-product-name }
+profile-locked-title = Zavrieť { -brand-product-name }
 # Displayed when the running copy of the application can’t be closed
 # automatically.
 profile-locked-message =

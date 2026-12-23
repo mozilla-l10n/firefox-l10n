@@ -18,10 +18,10 @@ html-parser-encoding-meta-utf16 = Pomocou značky meta bolo definované kódovan
 html-parser-encoding-meta-user-defined = Pomocou značky meta bolo definované kódovanie znakov x-user-defined. Kvôli kompatibilite so zámerne zle kódovanými staršími písmami bolo toto interpretované ako deklarácia windows-1252. Stránka by mala byť premigrovaná na Unicode.
 html-parser-encoding-meta-replacement = Značka meta sa použila na deklarovanie kódovania, ktoré predstavuje riziko skriptovania medzi stránkami. Namiesto toho sa použilo náhradné kódovanie.
 html-parser-encoding-protocol-replacement = Na úrovni prenosového protokolu bolo deklarované kódovanie, ktoré predstavuje riziko krížového skriptovania. Namiesto toho sa použilo náhradné kódovanie.
-html-parser-encoding-detector-reload = Kódovanie znakov dokumentu nebolo deklarované a bolo odhadnuteľné z obsahu až príliš neskoro. To spôsobilo opätovné načítanie dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type pomocou značky meta alebo použitím BOM.
+html-parser-encoding-detector-reload = Kódovanie znakov dokumentu nebolo deklarované a bolo odhadnuteľné z obsahu až príliš neskoro. To spôsobilo opätovné načítanie dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type, pomocou značky meta alebo použitím BOM.
 html-parser-encoding-detector-reload-plain = Kódovanie znakov dokumentu nebolo deklarované a bolo odhadnuteľné z obsahu až príliš neskoro. To spôsobilo opätovné načítanie dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type alebo použitím BOM.
 html-parser-encoding-error = Podľa deklarovaného kódovania znakov bol bajtový tok chybný. Deklarácia kódovania znakov môže byť nesprávna.
-html-parser-encoding-error-frame = Bajtový tok bol chybný podľa kódovania znakov, ktoré bolo zdedené z nadradeného dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type pomocou značky meta alebo použitím BOM.
+html-parser-encoding-error-frame = Bajtový tok bol chybný podľa kódovania znakov, ktoré bolo zdedené z nadradeného dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type, pomocou značky meta alebo použitím BOM.
 html-parser-encoding-error-frame-plain = Bajtový tok bol chybný podľa kódovania znakov, ktoré bolo zdedené z nadradeného dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type alebo použitím BOM.
 html-parser-encoding-speculation-fail-meta = Začiatok dokumentu bol spracovaný znova, pretože pred značkou meta, ktorá deklarovala kódovanie, boli znaky iné ako ASCII. Meta by mala byť prvým potomkom hlavičky bez komentárov so znakmi mimo sady ASCII.
 html-parser-encoding-speculation-fail-xml = Začiatok dokumentu bol spracovaný znova, pretože v časti dokumentu, v ktorej sa neúspešne hľadala značka meta, sa pred návratom k syntaxi deklarácie XML nachádzali znaky iné ako ASCII. Namiesto syntaxe deklarácie XML by sa mala použiť značka meta na začiatku hlavičky.
@@ -51,7 +51,7 @@ html-parser-error-unquoted-attribute-quote = V hodnote úvodzovkami neohraničen
 html-parser-error-unquoted-attribute-equals = V hodnote úvodzovkami neohraničeného atribútu bol nájdený znak “=”. Pravdepodobne sú spojené atribúty alebo chybný dotaz v adrese URL.
 html-parser-error-slash-not-followed-by-gt = Nájdená lomka, ktorá nie je bezprostredne nasledovaná znakom “>”.
 html-parser-error-no-space-between-attributes = Medzi atribútmi sa nenachádza žiadna medzera.
-html-parser-error-unquoted-attribute-start-lt = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “<”. Pravdepodobne chýba znak “>” uzatvárací túto značku.
+html-parser-error-unquoted-attribute-start-lt = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “<”. Pravdepodobne chýba znak “>” uzatvárajúci túto značku.
 html-parser-error-unquoted-attribute-start-grave = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “`”. Pravdepodobná príčina: použitie nesprávneho znaku ako úvodzovky.
 html-parser-error-unquoted-attribute-start-equals = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “=”. Pravdepodobne ide o zatúlaný duplicitný znak “=”.
 html-parser-error-attribute-value-missing = Chýbajúca hodnota atribútu.

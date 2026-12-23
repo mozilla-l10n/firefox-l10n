@@ -7,6 +7,11 @@ smart-window-block-title = { -smart-window-brand-name } blokować?
 smart-window-block-description-both = To chaty a dopomnjeća wašich { -smart-window-brand-name } zhaša.
 smart-window-block-description-chats = To chaty wašich { -smart-window-brand-name } zhaša.
 smart-window-block-description-memories = To dopomnjeća wašich { -smart-window-brand-name } zhaša.
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
 ai-window-features-group =
     .description = Stajće prašenja, přirunajće strony a dóstańće personalizowane namjety ze zatwarjenym asistentom.
     .label = { -smart-window-brand-name }

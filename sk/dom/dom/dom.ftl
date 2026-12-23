@@ -59,7 +59,7 @@ dom-fullscreen-denied-container-not-allowed = Požiadavka na spustenie režimu c
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-not-input-driven = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože metóda Element.requestFullscreen() nebola volaná v rámci krátko bežiaceho používateľom vygenerovaného spracovateľa udalosti.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-mouse-event-only-left-button = Žiadosť o zobrazenie na celú obrazovku bola zamietnutá, pretože metóda Element.requestFullscreen() bola volaná z vnútra obslužnej rutiny udalosti myši, ktorá nebola spustená ľavým tlačidlom myši.
+dom-fullscreen-denied-mouse-event-only-left-button = Žiadosť o zobrazenie na celú obrazovku bola zamietnutá, pretože metóda Element.requestFullscreen() bola volaná zvnútra obslužnej rutiny udalosti myši, ktorá nebola spustená ľavým tlačidlom myši.
 # Do not translate "<svg>", "<math>", and "HTML".
 dom-fullscreen-denied-not-html-svg-or-mathml = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože požadovaný prvok nie je <svg>, <math> ani prvok HTML.
 dom-fullscreen-denied-not-in-document = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, sa už v dokumente nenachádza.

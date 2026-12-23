@@ -59,13 +59,13 @@ csp-report-only-script-violation = Content-Security-Policy: (Politika Report-Onl
 csp-worker-violation = Content-Security-Policy: Nastavenia stránky zablokovali spustenie skriptu typu worker ({ $effectiveDirective }) na { $source }, pretože porušuje nasledujúcu direktívu: “{ $directive }”
 csp-report-only-worker-violation = Content-Security-Policy: (Politika Report-Only) Nastavenia stránky by zablokovali spustenie skriptu typu worker ({ $effectiveDirective }) na { $source }, pretože porušuje nasledujúcu direktívu: “{ $directive }”
 csp-generic-violation = Content-Security-Policy: Nastavenia stránky zablokovali načítanie zdroja ({ $effectiveDirective }) z { $source }, pretože porušuje nasledujúcu direktívu: “{ $directive }”
-csp-report-only-generic-violation = Content-Security-Policy: (Politika Report-Only) Nastavenia stránky by blokovali načítanie zdroja ({ $effectiveDirective }) z { $source }, pretože porušuje nasledujúcu direktívu: “{ $directive }“
+csp-report-only-generic-violation = Content-Security-Policy: (Politika Report-Only) Nastavenia stránky by blokovali načítanie zdroja ({ $effectiveDirective }) z { $source }, pretože porušuje nasledujúcu direktívu: “{ $directive }”
 
 ## Violation reports.
 
 # Variables:
 #   $uri (String) - URI the report was sent to.
-csp-report-invalid-uri = Content-Security-Policy: Pokus o odoslanie správy na neplatnú adresu: "{ $uri }"
+csp-report-invalid-uri = Content-Security-Policy: Pokus o odoslanie správy na neplatnú adresu: “{ $uri }”
 csp-too-many-reports = Content-Security-Policy: Zabránilo sa odoslaniu príliš veľkého počtu správ CSP v krátkom časovom období.
 # Variables:
 #   $uri (String) - The report URI that couldn’t be parsed.
@@ -86,7 +86,7 @@ csp-ignoring-invalid-report-group = Content-Security-Policy: Ignoruje sa skupina
 # Variables:
 #   $url (String) - URL of the upgraded request.
 #   $scheme (String) - The upgraded scheme (e.g. “https”).
-csp-upgrade-insecure-request = Content-Security-Policy: Mení sa nebezpečná požiadavka '{ $url }' na '{ $scheme }'
+csp-upgrade-insecure-request = Content-Security-Policy: Mení sa nezabezpečená požiadavka ‘{ $url }’ na ‘{ $scheme }’
 # Variables:
 #   $url (String) - URL of the blocked request.
 csp-block-all-mixed-content = Content-Security-Policy: Blokuje sa nezabezpečená požiadavka '{ $url }'.
@@ -99,7 +99,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Blokuje sa nezabezpečen�
 csp-unknown-directive = Content-Security-Policy: Nebolo možné spracovať neznámu direktívu '{ $directive }'
 csp-unsupported-directive = Content-Security-Policy: Nepodporovaná direktíva ‘{ $directive }’. Direktíva a jej hodnoty budú ignorované.
 csp-duplicate-directive = Content-Security-Policy: Bola zistená duplicitná direktíva { $directive }. Všetky inštancie mimo prvej budú ignorované.
-csp-ignoring-directive-without-values = Content-Security-Policy: Ignorovanie ‘{ $directive }‘ pre nedostatok parametrov.
+csp-ignoring-directive-without-values = Content-Security-Policy: Ignorovanie ‘{ $directive }’ pre nedostatok parametrov.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoruje sa src pre direktívu '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorovanie zdroja ‘{ $directive }’ (Nepodporovaný pri dodaní prostredníctvom prvku meta).

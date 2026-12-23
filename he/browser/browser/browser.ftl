@@ -1953,8 +1953,8 @@ trustpanel-list-label-fingerprinter =
     }
 trustpanel-list-label-social-tracking =
     { $count ->
-        [one] רכיב מעקב אחד של מדיה חברתית
-       *[other] { $count } רכיבי מעקב של מדיה חברתית
+        [one] רכיב מעקב אחד של רשת חברתית
+       *[other] { $count } רכיבי מעקב של רשתות חברתיות
     }
 trustpanel-list-label-cryptominer =
     { $count ->
@@ -1968,8 +1968,8 @@ trustpanel-social-tracking-blocking-tab-header =
     }
 trustpanel-social-tracking-not-blocking-tab-header =
     { $count ->
-        [one] ‏{ -brand-product-name } איפשר רכיב מעקב אחד של מדיה חברתית
-       *[other] ‏{ -brand-product-name } איפשר { $count } רכיבי מעקב של מדיה חברתית
+        [one] ‏{ -brand-product-name } איפשר רכיב מעקב אחד של רשת חברתית
+       *[other] ‏{ -brand-product-name } איפשר { $count } רכיבי מעקב של רשתות חברתיות
     }
 trustpanel-tracking-cookies-blocking-tab-header =
     { $count ->

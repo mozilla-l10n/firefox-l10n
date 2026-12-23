@@ -514,7 +514,7 @@ smartwindow-tasks-panel-new-matches = Nové zhody
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Nedávne
 smartwindow-tasks-panel-empty-title = Venujte menej času kontrole
-smartwindow-tasks-panel-empty-description = Opíšte zmeny, ktoré chcete sledovať na vybraných stránkach. { -smart-window-brand-name } vás upozorní, keď ju zaznamená.
+smartwindow-tasks-panel-empty-description = Opíšte zmenu, ktorú chcete sledovať na vybraných stránkach. { -smart-window-brand-name } vás upozorní, keď ju zaznamená.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Sledovať túto stránku
@@ -600,7 +600,10 @@ smartwindow-tasks-form-name =
 smartwindow-tasks-form-condition =
     .description = Podrobne opíšte zmenu, ktorú chcete sledovať.
     .label = Upozorniť ma, keď
-    .placeholder = Príklady: Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované). Recept na lasagne sa nachádza na domovskej stránke blogu.
+    .placeholder =
+        Príklady:
+        Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované).
+        Recept na lasagne sa nachádza na domovskej stránke blogu.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
