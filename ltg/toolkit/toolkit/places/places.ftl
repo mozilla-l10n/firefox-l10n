@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Gruomotzeimju izvielne
+places-bookmarks-toolbar-folder-title = Gruomotzeimju reikjūsla
+places-other-bookmarks-folder-title = Cytys gruomotzeimes
+places-tags-folder-title = Birkys
+places-mobile-bookmarks-folder-title = Mobiluos gruomotzeimes
+places-organizer-query-history = Viesture
+places-organizer-query-downloads = Lejupīlōdes
+places-organizer-query-all-bookmarks = Vysas grōmotzeimes
 
 ## Containers generated when history is grouped by date
 
