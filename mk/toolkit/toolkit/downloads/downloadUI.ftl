@@ -89,3 +89,6 @@ download-ui-file-executable-security-warning-title = Отворање на из�
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = „{ $executable }“ е извршна датотека. Извршните датотеки можат да содржат вируси или друг зол код кој може да му наштети на вашиот компјутер. Бидете внимателни при отворањето на оваа датотека. Сигурно сакате да ја стартувате „{ $executable }“?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Преземања
