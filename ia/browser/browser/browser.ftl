@@ -547,6 +547,16 @@ identity-description-tls-key-logging-heading = Tu connexion pote non esser priva
 identity-description-tls-key-logging-message = Un application o servicio pote vider tu traffico cryptate ab iste sito.
 identity-more-info-link-text =
     .label = Plus information
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Verificate per: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Certificato emittite a: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Le connexion non es secur
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
