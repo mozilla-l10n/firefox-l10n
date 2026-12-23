@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu de marcadores
+places-bookmarks-toolbar-folder-title = Barra de ferramentas de marcadores
+places-other-bookmarks-folder-title = Outros marcadores
+places-tags-folder-title = Etiquetas
+places-mobile-bookmarks-folder-title = Marcadores de dispositivo móvel
+places-organizer-query-history = Histórico
+places-organizer-query-downloads = Transferências
+places-organizer-query-all-bookmarks = Todos os marcadores
 
 ## Containers generated when history is grouped by date
 
