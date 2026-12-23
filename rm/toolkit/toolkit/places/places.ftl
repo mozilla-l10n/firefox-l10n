@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu da segnapaginas
+places-bookmarks-toolbar-folder-title = Trav da simbols per segnapaginas
+places-other-bookmarks-folder-title = Auters segnapaginas
+places-tags-folder-title = Chavazzins
+places-mobile-bookmarks-folder-title = Segnapaginas mobils
+places-organizer-query-history = Cronologia
+places-organizer-query-downloads = Telechargiadas
+places-organizer-query-all-bookmarks = Tut ils segnapaginas
 
 ## Containers generated when history is grouped by date
 
