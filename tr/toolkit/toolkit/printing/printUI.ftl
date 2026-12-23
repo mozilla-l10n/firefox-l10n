@@ -9,8 +9,8 @@ printui-save-to-pdf-title = Farklı kaydet
 # $sheetCount (integer) - Number of paper sheets
 printui-sheets-count =
     { $sheetCount ->
-        [one] { $sheetCount } sayfa
-       *[other] { $sheetCount } sayfa
+        [one] { $sheetCount } yaprak
+       *[other] { $sheetCount } yaprak
     }
 printui-page-range-all = Tümü
 printui-page-range-current = Geçerli sayfa

@@ -58,7 +58,7 @@ autocomplete-delete-payment-method = Bu ödeme yöntemini sil
 # users know which entry the button deletes.
 # Variables:
 #   $entry (String) - The saved payment method the button would delete.
-autocomplete-delete-payment-method-entry = { $entry } ödeme yöntemini kaldır
+autocomplete-delete-payment-method-entry = { $entry } ödeme yöntemini sil
 # Tooltip for the trash button on a form history entry.
 autocomplete-delete-entry = Sil
 # aria-label for the trash button on a form history entry.

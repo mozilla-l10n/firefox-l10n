@@ -145,11 +145,11 @@ mathml-sub-sup-mismatch = Nederīgs iezīmējums: <mmultiscripts/> ir nepilnīgs
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
 #   $tagName (String) - Tag name of the element.
-mathml-attribute-parsing-error = Kļūda apstrādājot '{ $attribute }' atribūta vērtību '{ $value }' <{ $tagName }/>.  Atribūts tiek ignorēts.
+mathml-attribute-parsing-error = Kļūda <{ $tagName }/> īpašības ‘{ $attribute }’ vērtības ‘{ $value }’ apstrādāšanā.  Īpašība netiek ņemta vērā.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
-mathml-attribute-parsing-error-no-tag = Kļūda apstrādājot '{ $attribute }' atribūta vērtību '{ $value }'.  Atribūts tiek ignorēts.
+mathml-attribute-parsing-error-no-tag = Kļūda īpašības ‘{ $attribute }’ vērtības ‘{ $value }’ apstrādāšanā.  Īpašība netiek ņemta vērā.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
-mathml-length-parsing-error = Kļūda apstrādājot MathML atribūta vērtību '{ $value }' kā garumu.  Atribūts tiek ignorēts.
+mathml-length-parsing-error = Kļūda MathML īpašības vērtības ‘{ $value }’ apstrādāšanā kā garumu.  Īpašība netiek ņemta vērā.
