@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Meniul de marcaje
+places-bookmarks-toolbar-folder-title = Bara de marcaje
+places-other-bookmarks-folder-title = Alte marcaje
+places-tags-folder-title = Etichete
+places-mobile-bookmarks-folder-title = Marcaje mobile
+places-organizer-query-history = Istoric
+places-organizer-query-downloads = Descărcări
+places-organizer-query-all-bookmarks = Toate marcajele
 
 ## Containers generated when history is grouped by date
 
