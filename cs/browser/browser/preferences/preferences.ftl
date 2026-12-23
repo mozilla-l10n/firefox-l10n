@@ -973,7 +973,7 @@ home-homepage-title =
 home-homepage-new-windows =
     .label = Nová okna
 home-homepage-new-tabs =
-    .label = V novém panelu
+    .label = Nové panely
 # This option leads to the "Custom Homepage" subpage
 home-homepage-custom-homepage-button =
     .label = Zvolte konkrétní stránku
@@ -1007,7 +1007,7 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Rozšíření ({ $extension })
-home-custom-homepage-header = Vlastní domovskou stránku
+home-custom-homepage-header = Vlastní domovská stránka
 home-custom-homepage-subpage =
     .heading = Vlastní domovskou stránku
 
@@ -1088,8 +1088,8 @@ search-show-suggestions-private-windows-2 =
 search-suggestions-cant-show-2 =
     .message =
         { -brand-short-name.case-status ->
-            [with-cases] Návrhy vyhledávání se nebudou adresním řádku zobrazovat, protože jste { -brand-short-name(case: "acc") } nastavili, aby si nikdy nepamatoval historii.
-           *[no-cases] Návrhy vyhledávání se nebudou adresním řádku zobrazovat, protože jste aplikaci { -brand-short-name } nastavili, aby si nikdy nepamatovala historii.
+            [with-cases] Návrhy vyhledávání se nebudou v adresním řádku zobrazovat, protože jste { -brand-short-name(case: "acc") } nastavili, aby si nikdy nepamatoval historii.
+           *[no-cases] Návrhy vyhledávání se nebudou v adresním řádku zobrazovat, protože jste aplikaci { -brand-short-name } nastavili, aby si nikdy nepamatovala historii.
         }
 addressbar-header-1 =
     .description = Zvolte, co se bude našeptávat v adresním řádku
@@ -2329,7 +2329,7 @@ certs-view2 =
     .label = Spravovat certifikáty
     .accesskey = c
 certs-devices2 =
-    .label = Spravovat bezpečností zařízení
+    .label = Spravovat bezpečnostní zařízení
     .accesskey = b
 
 ## Privacy Section - HTTPS-Only
@@ -2393,7 +2393,7 @@ preferences-doh-setting-enabled =
     .accesskey = Z
 preferences-doh-enabled-desc = Sami si nastavíte, kdy se zabezpečené DNS použije, a od jakého poskytovatele.
 preferences-doh-enabled-detailed-desc-1 = Použije se poskytovatel, kterého jste si vybrali
-preferences-doh-enabled-detailed-desc-2 = Výchozí překladač DNS se použijte jen v případě problému se zabezpečeným DNS
+preferences-doh-enabled-detailed-desc-2 = Výchozí překladač DNS se použije jen v případě problému se zabezpečeným DNS
 preferences-doh-setting-strict =
     .label = Maximální ochrana
     .accesskey = M
@@ -2756,7 +2756,7 @@ preferences-etp-rfp-warning-message =
     .message = Používáte funkci Resist Fingerprinting (RFP), která nahrazuje některá nastavení ochrany v aplikaci { -brand-short-name } před vytvářením otisku prohlížeče . To může způsobit problémy s některými stránkami.
 preferences-etp-level-warning-message =
     .heading = Pozor! Některé stránky nemusí fungovat podle očekávání.
-    .message = Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste použít „Opravit problém s webem“ nebo na daném webu vypnout ochranu proti sledování.
+    .message = Některé webové stránky zabudovávají sledovače do svých funkcí nebo obsahu. Když je { -brand-short-name } zablokuje, web vypadá nefunkčně. Zkuste použít „Opravit problém se stránkou“ nebo na daném webu vypnout ochranu proti sledování.
 preferences-etp-manage-exceptions-button =
     .description = Správa webových stránek, kde je vypnutá rozšířená ochrana proti sledování.
     .label = Spravovat výjimky
@@ -2809,7 +2809,7 @@ security-privacy-issue-warning-fingerprinters =
     .description = To může umožnit některým sledujícím serverům, aby vás sledovali bez použití cookies.
     .label = Známé vytváření otisku prohlížeče není blokováno
 security-privacy-issue-warning-third-party-cookies =
-    .description = Cookies třetích stran se používají k tomu, aby vás sledovali na různých webových stránkách.
+    .description = Cookies třetích stran se používají k tomu, aby vás sledovaly na různých webových stránkách.
     .label = Cookies třetích stran jsou povoleny
 security-privacy-issue-warning-password-manager =
     .description = Správci hesel vám pomohou ukládat silná hesla pro vaše účty.

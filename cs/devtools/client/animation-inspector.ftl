@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Některé vlastnosti animace
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - CSS Animace
-animation-inspector-css-transition-name = { $name } - CSS Přechod
-animation-inspector-script-animation-name = { $name } - Skript animace
+animation-inspector-css-animation-name = { $name } — CSS animace
+animation-inspector-css-transition-name = { $name } — CSS přechod
+animation-inspector-script-animation-name = { $name } — Skriptovaná animace
 animation-inspector-script-animation-unnamed = Skript animace
 
 ##

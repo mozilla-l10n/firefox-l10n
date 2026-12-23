@@ -49,7 +49,7 @@ appearance-browser-icon-unlocked =
 appearance-browser-icon-set-default-button =
     .label = Nastavit na výchozí
 appearance-browser-icon-pin-button =
-    .label = Připnout na lištu
+    .label = Připnout na hlavní panel
 
 ## Icon names
 

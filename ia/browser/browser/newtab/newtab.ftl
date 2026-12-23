@@ -611,6 +611,9 @@ newtab-widget-manage-first-widget-button =
 # Heading of the section at the end of the “Manage widgets” subpanel of the
 # Customize panel once someone has a custom widget.
 newtab-widget-manage-custom-widgets-title = Widgets personalisate
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Gerer widgets personalisate
 # Button next to the Widgets section heading on New Tab, shown whenever the
 # Custom Widgets feature is available, whether or not the user has created any
 # custom widgets. Opens the Custom Widgets sidebar.
@@ -619,6 +622,8 @@ newtab-widget-section-create-widget-button =
 
 ## “About” dialog showing information on a custom widget.
 
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = A proposito de iste Widget
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Crear
 # Variables:

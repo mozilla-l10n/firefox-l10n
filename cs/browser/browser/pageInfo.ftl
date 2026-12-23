@@ -201,8 +201,8 @@ security-visits-number =
     { $visits ->
         [0] Ne
         [one] Ano, jednou
-        [few] Ano, { $visits } krát
-       *[other] Ano, { $visits } krát
+        [few] Ano, { $visits }krát
+       *[other] Ano, { $visits }krát
     }
 # This string is used to display the size of a media file
 # Variables:

@@ -131,7 +131,7 @@ auto-scan = Automaticky skenováno: dnes
 monitor-emails-tooltip =
     .title = Zobrazit e-mailové adresy sledované { -monitor-brand-short-name(case: "ins") }
 monitor-breaches-tooltip =
-    .title = Zobrazit uniky dat známé { -monitor-brand-short-name(case: "dat") }
+    .title = Zobrazit úniky dat známé { -monitor-brand-short-name(case: "dat") }
 monitor-passwords-tooltip =
     .title = Zobrazit v { -monitor-brand-short-name(case: "loc") } seznam uniklých hesel
 # This string is displayed after a large numeral that indicates the total number
@@ -212,45 +212,45 @@ monitor-resolve-breaches-link = Vyřešit úniky
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Sledující prvky sociálních sítí
     .aria-label =
         { $count ->
             [one] Jeden sledující prvek sociálních sítí  ({ $percentage } %)
             [few] { $count } sledující prvky sociálních sítí  ({ $percentage } %)
            *[other] { $count } sledujících prvků sociálních sítí  ({ $percentage } %)
         }
+    .title = Sledující prvky sociálních sítí
 bar-tooltip-cookie =
-    .title = Sledovací cookies
     .aria-label =
         { $count ->
             [one] Jedna sledovací cookie ({ $percentage } %)
             [few] { $count } sledovacích cookies ({ $percentage } %)
            *[other] { $count } sledovacích cookies ({ $percentage } %)
         }
+    .title = Sledovací cookies
 bar-tooltip-tracker =
-    .title = Sledující obsah
     .aria-label =
         { $count ->
             [one] Jeden prvek sledujícího obsahu ({ $percentage } %)
             [few] { $count } prvky sledujícího obsahu ({ $percentage } %)
            *[other] { $count } prvků sledujícího obsahu ({ $percentage } %)
         }
+    .title = Sledující obsah
 bar-tooltip-fingerprinter =
-    .title = Vytváření otisku prohlížeče
     .aria-label =
         { $count ->
             [one] Jeden pokus o vytvoření otisku prohlížeče  ({ $percentage } %)
             [few] { $count } pokusy o vytvoření otisku prohlížeče  ({ $percentage } %)
            *[other] { $count } pokusů o vytvoření otisku prohlížeče  ({ $percentage } %)
         }
+    .title = Vytváření otisku prohlížeče
 bar-tooltip-cryptominer =
-    .title = Těžba kryptoměn
     .aria-label =
         { $count ->
             [one] Jeden pokus o těžbu kryptoměn ({ $percentage }%)
             [few] { $count } pokusy o těžbu kryptoměn ({ $percentage }%)
            *[other] { $count } pokusů o těžbu kryptoměn ({ $percentage }%)
         }
+    .title = Těžba kryptoměn
 # Privacy Metrics Card
 privacy-metrics-title = Ochrana soukromí
 # Variables:

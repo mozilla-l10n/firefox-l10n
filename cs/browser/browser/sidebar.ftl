@@ -19,7 +19,7 @@ sidebar-options-menu-button =
     .title = Otevřít nabídku
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
-    .aria-label = Změnit velikosti postranní lišty
+    .aria-label = Změnit velikost postranní lišty
 # Label for a tab group that has no name, in the open tabs and synced tabs
 # panels.
 sidebar-tab-group-unnamed =
