@@ -160,8 +160,8 @@ newtab-privacy-menu-learn-more = Zjistit více
 # Tooltip and screen reader label for the icon-only button that opens the
 # widget's menu.
 newtab-privacy-widget-open-menu-button =
-    .aria-label = Otevře nabídku ochrany soukromí
-    .title = Otevře nabídku ochrany soukromí
+    .aria-label = Otevřít nabídku ochrany soukromí
+    .title = Otevřít nabídku ochrany soukromí
 # Accessible name for the Privacy widget container. The widget shows no visible
 # title, so screen readers rely on this label to identify it.
 newtab-privacy-widget-label =

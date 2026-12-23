@@ -251,7 +251,7 @@ about-logins-confirm-remove-all-dialog-title2 =
 about-logins-confirm-remove-all-dialog-message2 =
     { -brand-short-name.case-status ->
         [with-cases] Tímto odstraníte hesla uložená ve { -brand-short-name(case: "loc") } a všechna případná hlášení o jejich únicích. Tuto akci nelze vzít zpět.
-       *[no-cases] Tímto odstraníte hesla uložená v aplikace { -brand-short-name } a všechna případná hlášení o jejich únicích. Tuto akci nelze vzít zpět.
+       *[no-cases] Tímto odstraníte hesla uložená v aplikaci { -brand-short-name } a všechna případná hlášení o jejich únicích. Tuto akci nelze vzít zpět.
     }
 # Title for modal to confirm the removal of all saved passwords when user IS SYNCED
 about-logins-confirm-remove-all-sync-dialog-title2 =
@@ -382,9 +382,9 @@ about-logins-import-dialog-items-added2 =
 about-logins-import-dialog-items-modified2 =
     { $count ->
         [one] <span>Aktualizované heslo:</span><span data-l10n-name="count">{ $count }</span>
-        [few] <span>Aktualizované hesla:</span><span data-l10n-name="count">{ $count }</span>
-        [many] <span>Aktualizované hesla:</span><span data-l10n-name="count">{ $count }</span>
-       *[other] <span>Aktualizované hesla:</span><span data-l10n-name="count">{ $count }</span>
+        [few] <span>Aktualizovaná hesla:</span><span data-l10n-name="count">{ $count }</span>
+        [many] <span>Aktualizovaná hesla:</span><span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Aktualizovaná hesla:</span><span data-l10n-name="count">{ $count }</span>
     }
 about-logins-import-dialog-items-no-change2 =
     { $count ->
@@ -437,14 +437,14 @@ about-logins-import-report-row-description-error-missing-field = Chyba: chyběj�
 about-logins-import-report-added2 =
     { $count ->
         [one] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nové přidané heslo</div>
-        [few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nové přidané hesla</div>
+        [few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nová přidaná hesla</div>
         [many] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nových přidaných hesel</div>
        *[other] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">nových přidaných hesel</div>
     }
 about-logins-import-report-modified2 =
     { $count ->
         [one] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizovaná položka</div>
-        [few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizované položka</div>
+        [few] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizované položky</div>
         [many] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizovaných položek</div>
        *[other] <div data-l10n-name="count">{ $count }</div><div data-l10n-name="details">aktualizovaných položek</div>
     }

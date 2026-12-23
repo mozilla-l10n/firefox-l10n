@@ -43,8 +43,8 @@ ipprotection-feature-introduction-text-summer-promo-1 = Zapněte tuto funkci a z
 ipprotection-feature-introduction-title-summer-promo = Máte nějaké cestovatelské plány? Vezměte si soukromí s sebou.
 ipprotection-feature-introduction-description-summer-promo =
     { -brand-product-name.case-status ->
-        [with-cases] Využijte vestavěnou služby VPN { -brand-product-name(case: "gen") } na maximum: více umístění, neomezená šířka pásma. Platí do 31. srpna.
-       *[no-cases] Využijte vestavěnou služby VPN aplikace { -brand-product-name } na maximum: více umístění, neomezená šířka pásma. Platí do 31. srpna.
+        [with-cases] Využijte vestavěnou službu VPN { -brand-product-name(case: "gen") } na maximum: více umístění, neomezená šířka pásma. Platí do 31. srpna.
+       *[no-cases] Využijte vestavěnou službu VPN aplikace { -brand-product-name } na maximum: více umístění, neomezená šířka pásma. Platí do 31. srpna.
     }
 ipprotection-feature-introduction-link-text-private-browsing-2 = Použijte naši novou <a data-l10n-name="learn-more-vpn">vestavěnou VPN</a>, skryjte svou polohu a chraňte svá data, i když jste v anonymním okně.
 ipprotection-feature-introduction-description-private-browsing = Procházejte internet s větší ochranou díky skrytí vaší polohy, a to i v anonymním okně.
@@ -555,7 +555,7 @@ ipprotection-bandwidth-reset-button = Rozumím
 
 ## IP Protection add-on breakage warnings
 
-ipp-activator-breakage-sign-in-warning = <strong>Tento stránka nemusí fungovat s VPN.</strong> Zkuste se přihlásit nebo VPN během procházení na této stránce vypněte.
+ipp-activator-breakage-sign-in-warning = <strong>Tato stránka nemusí fungovat s VPN.</strong> Zkuste se přihlásit nebo VPN během procházení na této stránce vypněte.
 ipp-activator-breakage-turn-off-warning = <strong>Tato stránka nemusí fungovat se sítí VPN.</strong> Zkuste během prohlížení vypnout VPN.
 
 ## IP Protection alerts

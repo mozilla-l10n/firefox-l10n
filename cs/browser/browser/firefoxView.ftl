@@ -232,7 +232,7 @@ firefoxview-dont-remember-history-empty-header-2 = Vy máte kontrolu nad tím, c
 firefoxview-dont-remember-history-empty-description-one = Nyní si { -brand-short-name } nepamatuje vaši aktivitu při procházení internetu. Chcete-li to změnit, <a data-l10n-name="history-settings-url-two">aktualizujte nastavení historie</a>.
 # “Off the record” is an English phrase journalists use when a conversation will not be recorded or reported on. It’s meant to convey that users’ history activity will not be recorded or shown.
 firefoxview-dont-remember-history-empty-header-3 = Historie vašeho prohlížení nebude zaznamenávána
-firefoxview-dont-remember-history-empty-description-2 = { -brand-short-name } momentálně neukládá vaši historii. Tuto nastavení můžete kdykoli změnit v <a data-l10n-name="history-settings-url-two">nastavení</a>.
+firefoxview-dont-remember-history-empty-description-2 = { -brand-short-name } momentálně neukládá vaši historii. Toto nastavení můžete kdykoli změnit v <a data-l10n-name="history-settings-url-two">nastavení</a>.
 
 ##
 

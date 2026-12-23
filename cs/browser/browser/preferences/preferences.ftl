@@ -2174,6 +2174,9 @@ notifications-option-allow =
 
 notifications-announce-always = { $site }: nastavena na možnost Vždy
 notifications-announce-allow = { $site }: nastavena na možnost Povolit
+notifications-announce-when-open = { $site }: nastavena na možnost Když je { -brand-short-name } otevřen
+notifications-announce-never = { $site }: nastavena na možnost Nikdy
+notifications-announce-removed = { $site } byla odebrána
 
 ## Privacy Section - Data Collection
 
@@ -2446,6 +2449,17 @@ preferences-doh-status-item-off =
 preferences-doh-status-item-off-reasons =
     .heading = DNS over HTTPS je vypnuto
 # Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatické DNS over HTTPS není pro region { $region } zatím dostupné.
+preferences-doh-off-reason-region-unknown =
+    { -brand-short-name.case-status ->
+        [with-cases] { -brand-short-name } nemohl určit vaši oblast.
+       *[no-cases] Aplikace { -brand-short-name } nemohla určit vaši oblast.
+    }
+preferences-doh-off-reason-user = Níže jste vybrali možnost Vypnuto.
+preferences-doh-off-reason-manual = Předvolba v about:config přepisuje automatické nastavení.
+preferences-doh-off-reason-pending = { -brand-short-name } stále kontroluje vaši síť.
+# Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
 preferences-doh-status-item-not-active =
@@ -2482,10 +2496,20 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = Vaše síť vynucuje Google SafeSearch.
+preferences-doh-heuristic-youtube = Vaše síť vynucuje omezený režim YouTube.
 preferences-doh-heuristic-zscaler-canary = Vaše síť používá Zscaler Shift.
+preferences-doh-heuristic-canary =
+    { -brand-short-name.case-status ->
+        [with-cases] Vaše síť požádala { -brand-short-name(case: "acc") }, aby nepoužíval DNS over HTTPS.
+       *[no-cases] Vaše síť požádala aplikaci { -brand-short-name }, aby nepoužívala DNS over HTTPS.
+    }
 preferences-doh-heuristic-browser-parent = Rodičovská kontrola je zapnuta.
+preferences-doh-heuristic-policy = { -brand-short-name } je spravován vaší organizací.
 preferences-doh-heuristic-vpn = Je používána síť VPN.
 preferences-doh-heuristic-proxy = Používá se proxy server.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Váš systém obsahuje pravidla tabulky zásad překladu názvů.
 
 ## Connection and software security section
 

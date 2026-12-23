@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = Vide le uso estimate de mem
 experimental-features-copy-clean-link =
     .label = Stabilir ‘Copiar ligamine nette’ como le option de copia predefinite
 experimental-features-copy-clean-link-description = Automaticamente depurar disordine e traciatores ab tu ligamines dum tu los copia, rendente predefinite le functionalitate Copiar ligamine nette.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widgets personalisate

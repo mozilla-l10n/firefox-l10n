@@ -36,7 +36,7 @@ smartwindow-signin-btn = Přihlásit se
 ## Assistant Message footer
 
 aiwindow-memories-used = Použité vzpomínky
-aiwindow-memories-callout-description = Vzpomínky pomohli přizpůsobit tuto odpověď.
+aiwindow-memories-callout-description = Vzpomínky pomohly přizpůsobit tuto odpověď.
 aiwindow-memories-learn-more = Zjistit více
 aiwindow-manage-memories =
     .label = Nastavení paměti

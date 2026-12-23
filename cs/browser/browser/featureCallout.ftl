@@ -173,7 +173,7 @@ taskbar-tabs-callout-primary-button-v3 = Připnout na hlavní panel
 
 ## Windows 10 EoS Sync messages group 1 callouts
 
-windows-10-eos-sync-urgency-title-1 = Nepřijďe při přechodu na Windows 11 o vše, co jste si uložili,
+windows-10-eos-sync-urgency-title-1 = Nepřijďte při přechodu na Windows 11 o vše, co jste si uložili.
 windows-10-eos-sync-urgency-subtitle-1 =
     { -brand-short-name.case-status ->
         [with-cases] Synchronizujte nyní záložky, hesla a nastavení { -brand-short-name(case: "gen") } v bezpečí a snadno je obnovte.
@@ -286,7 +286,7 @@ pin-tabs-callout-1-title = Mějte důležité panely po ruce
 pin-tabs-callout-1-subtitle = Přetažením panelu na začátek lišty panelů jej připnete. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.
 pin-tabs-callout-cta-1-button = Připnout tento panel
 pin-tabs-callout-2-title = Připněte si nejnavštěvovanější panely
-pin-tabs-callout-2-subtitle = Chcete-li připnout libovolný panel, přetáhněte ji na začátek lišty panelů. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.
+pin-tabs-callout-2-subtitle = Chcete-li připnout libovolný panel, přetáhněte jej na začátek lišty panelů. Nebo klepněte pravým tlačítkem myši a vyberte možnost Připnout panel.
 pin-tabs-callout-cta-2-button = Připnout tento panel
 pin-tabs-callout-3-title = Mějte důležité stránky pořád po ruce
 pin-tabs-callout-4-title = Připněte si nejnavštěvovanější stránky

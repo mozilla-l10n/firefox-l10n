@@ -95,6 +95,15 @@ widget-composer-tip =
 widget-composer-tip-describe = Describe lo que illo deberea facer e monstrar, como “Traciar mi lecturas, comenciante con Dracula. Monstrar mi progresso e valutationes del pagina.”
 widget-composer-tip-refine = Tu pote continuar a perfectionar tu widget post que illo es create.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Un plano de irrigation de plantas
+    .prompt = Facer un plano de irrigation de plantas que comencia con tres plantas a irrigar hodie: un monstera cata 7 dies, basilico cata 2 dies e un cacto cata 3 septimanas.
+
 ##
 
 # Stops making the widget and reopens its prompt.

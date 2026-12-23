@@ -67,7 +67,7 @@ contextual-manager-passwords-import-success-heading =
 #   $modified (number) - Number of modified passwords
 #   $no_change (number) - Number of duplicate passwords
 #   $error (number) - Number of invalid passwords
-contextual-manager-passwords-import-success-message-2 = Nové: { $added }, aktualizováné: { $modified }, duplicity: { $no_change }, chyby: { $error }
+contextual-manager-passwords-import-success-message-2 = Nové: { $added }, aktualizované: { $modified }, duplicity: { $no_change }, chyby: { $error }
 contextual-manager-passwords-import-detailed-report = Zobrazit podrobný report
 contextual-manager-passwords-import-success-button = Hotovo
 contextual-manager-passwords-import-error-heading-and-message =

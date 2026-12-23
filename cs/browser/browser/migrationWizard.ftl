@@ -64,7 +64,7 @@ migration-no-permissions-instructions =
         [masculine] Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte { -brand-short-name(case: "dat") } přístup ke složce jeho profilu.
         [feminine] Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte { -brand-short-name(case: "dat") } přístup ke složce jejího profilu.
         [neuter] Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte { -brand-short-name(case: "dat") } přístup ke složce jeho profilu.
-       *[other] Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte aplikace { -brand-short-name } přístup ke složce jejího profilu.
+       *[other] Pokud chcete pokračovat v importování údajů z jiného prohlížeče, udělte aplikaci { -brand-short-name } přístup ke složce jejího profilu.
     }
 migration-no-permissions-instructions-step1 = Vyberte „Pokračovat“
 # The second step in getting permissions to read data for the selected
