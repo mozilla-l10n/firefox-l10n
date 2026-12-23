@@ -550,6 +550,13 @@ identity-more-info-link-text =
 # Variables:
 #   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
 identity-verified-by = Doğrulayan: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Sertifika sahibi: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Bağlantı güvenli değil
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
