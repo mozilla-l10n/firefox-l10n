@@ -382,6 +382,13 @@ identity-verified-by = සත්‍යාපනය: { $issuer }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = සම්බන්‍ධතාව අනාරක්‍ෂිතයි
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = දිගුව ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = දිගුව මගින් පූරණය කර ඇත: { $extensionName }
 
 ## Window controls
 
