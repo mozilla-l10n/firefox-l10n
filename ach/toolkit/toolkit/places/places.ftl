@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Nying gin ayera me Alam buk
+places-bookmarks-toolbar-folder-title = Gintic me alama buk
+places-other-bookmarks-folder-title = Alamabuk Mukene
+places-tags-folder-title = Coc
+places-mobile-bookmarks-folder-title = Alamabuk me cing
+places-organizer-query-history = Gin mukato
+places-organizer-query-downloads = Gam
+places-organizer-query-all-bookmarks = Alamabuk weng
 
 ## Containers generated when history is grouped by date
 
