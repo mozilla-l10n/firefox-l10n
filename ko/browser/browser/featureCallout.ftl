@@ -89,9 +89,9 @@ bookmarks-toolbar-callout-2b-secondary-button-label = 아니요
 ## Perplexity callout strings
 
 perplexity-callout-theme-1-title = 바로 답변이 필요하세요?
-perplexity-callout-theme-2-title = Perflexity 사용해보기: 검색의 새로운 방법
+perplexity-callout-theme-2-title = Perplexity 사용해보기: 검색의 새로운 방법
 perplexity-callout-theme-1-subtitle-1 = Perplexity를 사용해 보세요. 출처를 포함하여 완전한 답변을 원하시면 검색 버튼에서 선택하세요.
-perplexity-callout-theme-1-subtitle-2 = 질문하세요. 완전하고 잘 인용된 답변을 얻으세요. Perflexity를 사용해 보려면, 검색 버튼에서 선택하세요.
+perplexity-callout-theme-1-subtitle-2 = 질문하세요. 완전하고 잘 인용된 답변을 얻으세요. Perplexity를 사용해 보려면, 검색 버튼에서 선택하세요.
 perplexity-callout-theme-2-subtitle-1 = Perplexity에 질문하세요. 출처를 포함한 완전한 답변을 받게 됩니다.
 perplexity-callout-theme-2-subtitle-2 = 질문하세요. 완전하고 잘 인용된 답변을 얻으세요.
 perplexity-callout-primary-label = Perplexity에 질문
@@ -102,14 +102,14 @@ perplexity-callout-secondary-label-2 = 확인
 ## brand name and should not be translated or transliterated.
 
 start-page-callout-title = 개인 정보 보호에 중점을 둔 새로운 검색을 사용해 보시겠습니까?
-start-page-callout-subtitle = 시작 페이지를 사용해 보세요. 검색에서 처음부터 개인 정보를 더욱 보호하도록 설계되었습니다.
-start-page-callout-primary-label = 시작 페이지 사용해보기
+start-page-callout-subtitle = Startpage를 사용해 보세요. 검색에서 처음부터 개인 정보를 더욱 보호하도록 설계되었습니다.
+start-page-callout-primary-label = Startpage 사용해보기
 start-page-callout-secondary-label = 닫기
 
 ## Account Adoption Passwords callout strings
 
 # Suggestion to backup passwords by signing up for Mozilla account and using sync
-fxa-adoption-passwords-title = 암호가 저장되었습니다. 백업하세요.
+fxa-adoption-passwords-title = 비밀번호가 저장되었습니다. 백업하세요.
 fxa-adoption-passwords-subtitle = 암호화를 통해 비밀번호를 기기에 동기화하여 보호하세요.
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = 가입

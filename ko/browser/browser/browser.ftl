@@ -552,6 +552,9 @@ identity-extension-label = 확장 기능 ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = 확장 기능에 의해 로드됨: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 

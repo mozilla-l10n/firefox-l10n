@@ -371,7 +371,7 @@ sidebar-bookmarks-title = 북마크
 # Opens Mozilla Connect to share feedback about custom widgets.
 widget-studio-menu-share-feedback = 의견 공유
 # Opens the support page about custom widgets.
-widget-studio-menu-about = 사용자 정의 위젯 정보
+widget-studio-menu-about = 사용자 지정 위젯 정보
 
 ## Labels for the synced tabs panel
 

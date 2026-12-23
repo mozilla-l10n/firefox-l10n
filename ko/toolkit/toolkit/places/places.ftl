@@ -18,7 +18,13 @@ places-organizer-query-all-bookmarks = 모든 북마크
 
 places-history-age-today = 오늘
 places-history-age-yesterday = 어제
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days = 지난 { $days }일
 places-history-age-this-month = 이번 달
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months = { $months }개월 이전
 
 ##
 

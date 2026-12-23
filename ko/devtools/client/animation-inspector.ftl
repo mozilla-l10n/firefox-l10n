@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = 일부 애니메이션 속�
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - CSS 애니메이션
-animation-inspector-css-transition-name = { $name } - CSS 트랜지션
-animation-inspector-script-animation-name = { $name } - 스크립트 애니메이션
+animation-inspector-css-animation-name = { $name } — CSS 애니메이션
+animation-inspector-css-transition-name = { $name } — CSS 트랜지션
+animation-inspector-script-animation-name = { $name } — 스크립트 애니메이션
 animation-inspector-script-animation-unnamed = 스크립트 애니메이션
 
 ##

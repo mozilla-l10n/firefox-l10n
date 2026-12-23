@@ -14,7 +14,7 @@ graph-week-summary =
 # earliest date recorded in the database.
 graph-total-tracker-summary =
     { $count ->
-       *[other] { DATETIME($earliestDate, day: "numeric", year: "numeric", month: "long") } 이후 추적기 <b>{ $count }</b>개가 차단됨
+       *[other] { DATETIME($earliestDate, day: "numeric", month: "long", year: "numeric") } 이후 추적기 <b>{ $count }</b>개가 차단됨
     }
 # Text displayed instead of the graph when in Private Mode
 graph-private-window = { -brand-short-name }는 사생활 보호 창에서 추적기를 계속 차단하지만, 차단 된 내용은 기록하지 않습니다.
@@ -79,7 +79,7 @@ lockwise-how-it-works-link = 작동 방식
 monitor-title = 데이터 유출에 주의하세요
 monitor-link = 작동 방식
 monitor-header-content-no-account = { -monitor-brand-name }를 확인하여 사용자가 알려진 데이터 유출 사건의 피해자인지 확인하고 새로운 유출에 대한 알림을 받습니다.
-monitor-header-content-signed-in = 알려진 데이터 유출 사건에 사용의 정보가 있으면 { -monitor-brand-name }가 경고합니다.
+monitor-header-content-signed-in = 알려진 데이터 유출 사건에 사용자의 정보가 있으면 { -monitor-brand-name }가 경고합니다.
 monitor-sign-up-link = 유출 알림 가입하기
     .title = { -monitor-brand-name }에서 유출 알림 가입하기
 auto-scan = 오늘의 자동 스캔
@@ -115,7 +115,7 @@ info-known-breaches-resolved =
 # your localization, because it would result in the number showing twice.
 info-exposed-passwords-found =
     { $count ->
-       *[other] 모든 유출에 걸처 비밀번호가 노출되었습니다.
+       *[other] 모든 유출에 걸쳐 비밀번호가 노출되었습니다.
     }
 # This string is displayed after a large numeral that indicates the total number
 # of exposed passwords that are marked as resolved by the user. Don’t add $count
@@ -159,35 +159,35 @@ monitor-resolve-breaches-link = 유출 해결
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = 소셜 미디어 추적기
     .aria-label =
         { $count ->
            *[other] { $count } 소셜 미디어 추적기 ({ $percentage }%)
         }
+    .title = 소셜 미디어 추적기
 bar-tooltip-cookie =
-    .title = 교차 사이트 추적 쿠키
     .aria-label =
         { $count ->
            *[other] { $count } 교차 사이트 추적 쿠키 ({ $percentage }%)
         }
+    .title = 교차 사이트 추적 쿠키
 bar-tooltip-tracker =
-    .title = 추적 콘텐츠
     .aria-label =
         { $count ->
            *[other] { $count } 추적 콘텐츠 ({ $percentage }%)
         }
+    .title = 추적 콘텐츠
 bar-tooltip-fingerprinter =
-    .title = 디지털 지문
     .aria-label =
         { $count ->
            *[other] { $count } 핑거프린터 ({ $percentage }%)
         }
+    .title = 디지털 지문
 bar-tooltip-cryptominer =
-    .title = 암호화폐 채굴기
     .aria-label =
         { $count ->
            *[other] { $count } 암호화폐 채굴기 ({ $percentage }%)
         }
+    .title = 암호화폐 채굴기
 # Privacy Metrics Card
 privacy-metrics-title = 개인 정보 보호
 # Variables:

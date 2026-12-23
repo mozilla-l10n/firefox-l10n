@@ -472,7 +472,7 @@ ai-smart-form-fill-no-suggestions-description = 이 양식을 읽거나 소스�
 ai-smart-form-fill-error-try-again-heading = 제안이 양식에 추가되지 않았습니다
 ai-smart-form-fill-error-try-again-description = 무언가 잘못되었습니다. 제안 추가를 다시 시도하세요.
 ai-smart-form-fill-error-heading = 제안이 추가되지 않음
-ai-smart-form-fill-error-description = 무언가 잘못되었습니다. 다시 시도하려면, 서식 필드를 선택하고 소스에서 채우기를 선택하세요.
+ai-smart-form-fill-error-description = 무언가 잘못되었습니다. 다시 시도하려면, 양식 필드를 선택하고 소스에서 채우기를 선택하세요.
 ai-smart-form-fill-try-again-button =
     .label = 다시 시도
 
