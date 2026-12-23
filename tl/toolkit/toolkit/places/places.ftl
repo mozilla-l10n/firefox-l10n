@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu ng mga Bookmark
+places-bookmarks-toolbar-folder-title = Toolbar ng mga Bookmark
+places-other-bookmarks-folder-title = Iba pang mga Bookmark
+places-tags-folder-title = Mga Tag
+places-mobile-bookmarks-folder-title = Mga bookmark pang-mobile
+places-organizer-query-history = Kasaysayan
+places-organizer-query-downloads = Mga download
+places-organizer-query-all-bookmarks = Lahat ng Bookmark
 
 ## Containers generated when history is grouped by date
 
