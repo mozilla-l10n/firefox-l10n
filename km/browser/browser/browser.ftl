@@ -194,6 +194,7 @@ identity-weak-encryption = ទំព័រ​នេះ​ប្រើ​កា�
 identity-permissions-reload-hint = អ្នក​ប្រហែល​ត្រូវ​ផ្ទុក​ទំព័រ​ឡើងវិញ​ ដើម្បី​ឲ្យ​ការ​ផ្លាស់ប្ដូរអនុវត្ត។
 identity-clear-site-data =
     .label = សម្អាតខូឃី និងទិន្នន័យគេហទំព័រ…
+identity-cert-exception-overridden = អ្នក​បាន​បន្ថែម​ការ​លើកលែង​សុវត្ថិភាព​សម្រាប់​តំបន់​បណ្ដាញ​នេះ។
 identity-remove-cert-exception =
     .label = យកករណីលើកលែងចេញ
     .accesskey = R
@@ -208,6 +209,13 @@ identity-description-active-loaded = វិបសាយ​នេះ​មាន�
 identity-description-active-loaded-insecure = ព័ត៌មាន​ដែល​អ្នក​ចែករំលែក​ជាមួយ​តំបន់បណ្ដាញ​នេះ​ អ្នក​ផ្សេង​អាច​មើល​ឃើញ​ដែរ (ដូចជា​ពាក្យ​សម្ងាត់ សារ ប័ណ្ណ​ឥណទាន។ល។)។
 identity-more-info-link-text =
     .label = ព័ត៌មាន​បន្ថែម
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = បាន​ផ្ទៀងផ្ទាត់​​ដោយ៖ { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-label = ផ្នែក​បន្ថែម ({ $extensionName })
