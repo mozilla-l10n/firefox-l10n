@@ -106,6 +106,12 @@ widget-composer-example-plants =
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Creante tu widget
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Tu widget non poteva esser create
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Cancellar
@@ -119,7 +125,17 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
+widget-studio-sign-in-title = Accede pro crear widgets personalisate
+widget-studio-sign-in-description = Crea utensiles utile pro tu pagina initial o barra lateral.
 widget-studio-sign-in-button =
     .label = Acceder
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Un traciator de habitudes con un agenda
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Iste mense
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Accede ancora pro crear o modificar widgets.

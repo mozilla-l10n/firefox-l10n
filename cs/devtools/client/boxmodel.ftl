@@ -12,7 +12,7 @@ boxmodel-title = Model boxu
 # in the page.
 boxmodel-geometry-button-title = Upravit pozici
 # Header of the expandable list of properties displayed below the box model.
-boxmodel-properties-label = Vlastnosti box modelu
+boxmodel-properties-label = Vlastnosti modelu boxu
 
 ## Accessible labels for the button that collapses or expands the list of
 ## properties, depending on its current state.

@@ -59,3 +59,6 @@ toolbox-local-mode-notice-always-hide = Non monstrar me isto de novo
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Proceder con cautela
+toolbox-onboarding-page-message = Utensiles de disveloppator deberea esser usate con cautela perque illos pote repercuter se sur tu securitate.
+toolbox-onboarding-page-checkbox-label = Adverte me quando io tenta de aperir utensiles de disveloppator
+toolbox-onboarding-page-accept-button = Acceptar le risco e aperir utensiles de disveloppator
