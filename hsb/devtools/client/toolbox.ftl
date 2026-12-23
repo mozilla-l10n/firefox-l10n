@@ -59,5 +59,6 @@ toolbox-local-mode-notice-always-hide = Hižo so njepokazać
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Pokročujće z kedźbliwosću
+toolbox-onboarding-page-message = Nastroje wuwiwarja měli so z kedźbliwosću wužiwać, dokelž móža wašu wěstotu wobwliwować.
 toolbox-onboarding-page-checkbox-label = Warnować, hdyž so pospytuje, nastroje wuwiwarjow wočinić
 toolbox-onboarding-page-accept-button = Riziko akceptować a nastroje wuwiwarjow wočinić

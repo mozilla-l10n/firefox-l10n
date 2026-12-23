@@ -189,6 +189,9 @@ ip-protection-auto-on-promo-success =
 ip-protection-site-rules-button-2 =
     .description = Nastajće prawidła, zo byšće VPN awtomatisce zmóžnił abo znjemóžnił.
     .label = Prawidła VPN rjadować
+ip-protection-browser-rules-section =
+    .description = Postajće prawidła za to, kak VPN w { -brand-short-name } funguje. Waše websydłowe prawidła so přeco jako prěnje nałožuja.
+    .label = Prawidła wobhladowaka
 ip-protection-auto-on-toggle =
     .label = VPN přeco zmóžnić, hdyž so { -brand-short-name } startuje
 
