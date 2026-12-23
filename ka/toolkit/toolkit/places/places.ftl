@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = სანიშნების მენიუ
+places-bookmarks-toolbar-folder-title = სანიშნების ხელსაწყოთა ზოლი
+places-other-bookmarks-folder-title = სხვა სანიშნები
+places-tags-folder-title = ჭდეები
+places-mobile-bookmarks-folder-title = მობილურის სანიშნები
+places-organizer-query-history = ისტორია
+places-organizer-query-downloads = ჩამოტვირთვები
+places-organizer-query-all-bookmarks = ყველა სანიშნი
 
 ## Containers generated when history is grouped by date
 
