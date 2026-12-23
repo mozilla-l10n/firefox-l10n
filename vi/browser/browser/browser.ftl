@@ -137,7 +137,7 @@ urlbar-result-menu-report-inaccurate-location3 = Báo cáo vị trí không chí
 urlbar-result-menu-show-less-frequently3 = Hiển thị ít thường xuyên hơn
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = Không hiển thị đề xuất về thời tiết
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -830,7 +830,7 @@ urlbar-result-realtime-opt-in-dismiss = Bỏ qua
 urlbar-result-realtime-opt-in-dismiss-all2 = Không hiển thị những đề xuất này
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Không hiển thị đề xuất thị trường
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Không hiển thị những đề xuất này
 # This string is shown in the result menu.
@@ -882,7 +882,7 @@ urlbar-result-dates-ends-today = { $name } · Kết thúc hôm nay
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = Không hiển thị các gợi ý về trạng thái chuyến bay
-    .accesskey = n
+    .accesskey = o
 urlbar-result-flight-status-status-ontime = Đúng giờ
 urlbar-result-flight-status-status-inflight = Trên chuyến bay
 urlbar-result-flight-status-status-arrived = Đã đến nơi
@@ -930,7 +930,7 @@ urlbar-result-sports-game-date-with-time = { $date } lúc { $time }
 urlbar-result-sports-status-live = Trực tiếp
 urlbar-result-sports-status-final = Kết thúc
 urlbar-result-menu-dont-show-sports = Không hiển thị các đề xuất về thể thao
-    .accesskey = n
+    .accesskey = o
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1080,7 +1080,7 @@ urlbar-group-trending =
     .label = Đang thịnh hành trên { $engine }
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Không hiển thị các tìm kiếm thịnh hành
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Không hiển thị các tìm kiếm thịnh hành
