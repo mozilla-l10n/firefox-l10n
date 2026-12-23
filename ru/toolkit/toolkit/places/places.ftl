@@ -18,7 +18,23 @@ places-organizer-query-all-bookmarks = Все закладки
 
 places-history-age-today = Сегодня
 places-history-age-yesterday = Вчера
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Последний { $days } день
+        [few] Последние { $days } дня
+       *[many] Последние { $days } дней
+    }
 places-history-age-this-month = Этот месяц
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Старше { $months } месяца
+        [few] Старше { $months } месяцев
+       *[many] Старше { $months } месяцев
+    }
 
 ##
 

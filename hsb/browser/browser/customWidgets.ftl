@@ -106,6 +106,9 @@ widget-composer-example-plants =
 widget-composer-example-books =
     .label = Čitanski protokol za knihi
     .prompt = Wutworće čitanski protokol za knihi, kotryž z Hordosć a předsudk na stronje 120 z 432 a Hobit jako dokónčeny z 5 hwěžkami startuje. Móžu knihi přidać, wobdźěłać a wotstronić, swoju stronu aktualizować a dokónčene knihi pohódnoćić.
+widget-composer-example-word =
+    .label = Słowo dnja
+    .prompt = Wutworće asistent za słowo dnja, kotryž kóždy dźeń nowe słowo ze zatwarjeneje lisćiny z 30 słowami wuběra jeho woznam a přikładnu sadu pokazuje, ze šipkami, kotrež słowa zańdźeneho tydźenja přelistuja.
 
 ##
 

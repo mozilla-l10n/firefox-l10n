@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = Šmjat a přesćěhowaki awt
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Swójske asistenty
+experimental-features-custom-widgets-description = Wutworće asistenty za swoju startowu stronu abo bóčnicu; wopisujće prosće, štož chceće, na přikład přesćěhowak zwučenosćow abo ličak słowow. Wašeje priwatnosće dla Mozilla k wašim asistentam přistup nima.<br/><a data-l10n-name="learn-more">Dalše informacije</a><br/><a data-l10n-name="connect">Měnjenje zdźělić</a>
