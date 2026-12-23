@@ -1963,8 +1963,8 @@ trustpanel-list-label-cryptominer =
     }
 trustpanel-social-tracking-blocking-tab-header =
     { $count ->
-        [one] ‏{ -brand-product-name } חסם רכיב מעקב אחד של מדיה חברתית
-       *[other] ‏{ -brand-product-name } חסם { $count } רכיבי מעקב של מדיה חברתית
+        [one] ‏{ -brand-product-name } חסם רכיב מעקב אחד של רשת חברתית
+       *[other] ‏{ -brand-product-name } חסם { $count } רכיבי מעקב של רשתות חברתיות
     }
 trustpanel-social-tracking-not-blocking-tab-header =
     { $count ->

@@ -48,7 +48,7 @@ protections-panel-not-blocking-why-etp-off-tooltip-label =
 
 protections-panel-no-trackers-found = לא זוהו רכיבי מעקב המוכרים ל־{ -brand-short-name } בדף זה.
 protections-panel-content-blocking-tracking-protection = תוכן מעקב
-protections-panel-content-blocking-socialblock = רכיבי מעקב של מדיה חברתית
+protections-panel-content-blocking-socialblock = רכיבי מעקב של רשתות חברתיות
 protections-panel-content-blocking-cryptominers-label = כורי מטבעות דיגיטליים
 protections-panel-content-blocking-fingerprinters-label = רכיבי זהות דיגיטלית
 

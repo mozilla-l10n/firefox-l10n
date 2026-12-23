@@ -39,7 +39,7 @@ protection-report-manage-protections = ניהול הגדרות
 graph-today = היום
 # This string is used to describe the graph for screenreader users.
 graph-legend-description = גרף המכיל את המספר הכולל של כל סוג של רכיב מעקב שנחסם השבוע.
-social-tab-title = רכיבי מעקב של מדיה חברתית
+social-tab-title = רכיבי מעקב של רשתות חברתיות
 social-tab-contant = רשתות חברתיות מציבות רכיבי מעקב באתרים אחרים כדי לעקוב אחר מה שהינך עושה ורואה ברשת. זה מאפשר לחברות המדיה החברתית ללמוד עליך מעבר למה שבחרת לשתף בפרופילי המדיה החברתית שלך. <a data-l10n-name="learn-more-link">מידע נוסף</a>
 cookie-tab-title = עוגיות מעקב חוצות אתרים
 cookie-tab-content = עוגיות אלו עוקבות אחריך מאתר לאתר כדי לאסוף נתונים על הפעילויות המקוונות שלך. הן נוצרות על־ידי גורמי צד שלישי כמו מפרסמים וחברות אנליטיות. חסימת עוגיות מעקב חוצות אתרים מפחיתה את מספר הפרסומות שעוקבות אחריך. <a data-l10n-name="learn-more-link">מידע נוסף</a>
@@ -165,33 +165,33 @@ monitor-resolve-breaches-link = טיפול בדליפות
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = רכיבי מעקב של מדיה חברתית
     .aria-label =
         { $count ->
             [one] רכיב מעקב אחד של מדיה חברתית ({ $percentage }%)
            *[other] { $count } רכיבי מעקב של מדיה חברתית ({ $percentage }%)
         }
+    .title = רכיבי מעקב של מדיה חברתית
 bar-tooltip-cookie =
-    .title = עוגיות מעקב חוצות אתרים
     .aria-label =
         { $count ->
             [one] עוגיית מעקב חוצת אתרים אחת ({ $percentage }%)
            *[other] { $count } עוגיות מעקב חוצות אתרים ({ $percentage }%)
         }
+    .title = עוגיות מעקב חוצות אתרים
 bar-tooltip-tracker =
-    .title = תוכן מעקב
     .aria-label =
         { $count ->
             [one] תוכן מעקב אחד ({ $percentage }%)
            *[other] { $count } תכני מעקב ({ $percentage }%)
         }
+    .title = תוכן מעקב
 bar-tooltip-cryptominer =
-    .title = כורי מטבעות דיגיטליים
     .aria-label =
         { $count ->
             [one] כורה מטבעות דיגיטליים אחד ({ $percentage }%)
            *[other] { $count } כורי מטבעות דיגיטליים ({ $percentage }%)
         }
+    .title = כורי מטבעות דיגיטליים
 # Privacy Metrics Card
 privacy-metrics-title = הגנות פרטיות
 # Variables:
