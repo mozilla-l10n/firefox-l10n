@@ -546,6 +546,16 @@ identity-description-tls-key-logging-heading = Din anslutning kanske inte är pr
 identity-description-tls-key-logging-message = En app eller tjänst kan se din krypterade trafik från den här webbplatsen.
 identity-more-info-link-text =
     .label = Mer information
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Verifierat av: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Certifikat utfärdat till: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Anslutningen är inte säker
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
