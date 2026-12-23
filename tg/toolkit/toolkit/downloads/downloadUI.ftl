@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Файли иҷрошава
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = «{ $executable }» файли иҷрошаванда мебошад. Файлҳои иҷрошаванда метавонанд дорои вирусҳо ва рамзҳои нармафзори зараровар бошанд, ки метавонанд ба компютери шумо зарар расонанд. Ҳангоми кушодани ин файл, эҳтиёткор бошед. Шумо мутмаин ҳастед, ки мехоҳед «{ $executable }»-ро оғоз кунед?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Боргириҳо
