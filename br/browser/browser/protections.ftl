@@ -201,13 +201,13 @@ monitor-resolve-breaches-link = Stouvañ fuadennoù roadennoù
 bar-tooltip-social =
     .aria-label =
         { $count ->
-            [one] { $count } heulier media kevredadel ({ $percentage }%)
-            [two] { $count } heulier media kevredadel ({ $percentage }%)
-            [few] { $count } heulier media kevredadel ({ $percentage }%)
-            [many] { $count } heulier media kevredadel ({ $percentage }%)
-           *[other] { $count } heulier media kevredadel ({ $percentage }%)
+            [one] { $count } heulier rouedadoù sokial ({ $percentage }%)
+            [two] { $count } heulier rouedadoù sokial ({ $percentage }%)
+            [few] { $count } heulier rouedadoù sokial ({ $percentage }%)
+            [many] { $count } heulier rouedadoù sokial ({ $percentage }%)
+           *[other] { $count } heulier rouedadoù sokial ({ $percentage }%)
         }
-    .title = Heulierien Media kevredadel
+    .title = Heulierien rouedadoù sokial
 bar-tooltip-cookie =
     .aria-label =
         { $count ->

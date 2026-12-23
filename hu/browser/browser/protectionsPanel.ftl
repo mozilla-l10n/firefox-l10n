@@ -84,9 +84,9 @@ smartblock-placeholder-content-header = Letiltott beágyazásból származó tar
 
 protections-panel-settings-label = Védelmi beállítások
 protections-panel-protectionsdashboard-label = Védelmi vezérlőpult
-protections-panel-cross-site-tracking-cookies = Ezek a sütik követik Ön oldalról oldalra, és adatokat gyűjtenek az online tevékenységéről. Ezeket olyan harmadik felek állítják be, mint a hirdetők és az elemző cégek.
+protections-panel-cross-site-tracking-cookies = Ezek a sütik követik Önt oldalról oldalra, és adatokat gyűjtenek az online tevékenységéről. Ezeket olyan harmadik felek állítják be, mint a hirdetők és az elemző cégek.
 protections-panel-cryptominers = A kriptobányászok az Ön rendszerének erőforrásait használják digitális pénzek bányászatához. A kriptobányászok lemerítik az akkumulátort, lelassítják a számítógépét és növelhetik a villanyszámláját.
-protections-panel-fingerprinters = A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között.
+protections-panel-fingerprinters = Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között.
 protections-panel-tracking-content = A weboldalak külső hirdetéseket, videókat és más követési kódot tartalmazó tartalmakat tölthetnek be. A nyomkövető tartalmak blokkolása az oldalak gyorsabb betöltését eredményezheti, de egyes gombok, űrlapok és bejelentkezési mezők lehet, hogy nem fognak működni.
 protections-panel-social-media-trackers = A közösségi hálózatok nyomkövetőket helyeznek el más weboldalakon, hogy kövessék mit tesz, lát és néz online. Így a közösségi médiával foglalkozó cégek többet tudhatnak meg Önről, mint amit megoszt a közösségimédia-profiljaiban.
 protections-panel-description-shim-allowed = Egyes lent jelzett nyomkövetők részleges feloldásra kerültek, mert interakcióba lépett velük.

@@ -59,6 +59,7 @@ smartbar-placeholder-hint-4 = Klask er web…
 
 ## Mentions
 
+smartbar-mention-typing-placeholder = Tikedennañ un ivinell pe ul lec’hienn
 smartbar-mentions-list-no-results-label = Disoc’h ebet kavet
 smartbar-mentions-list-tab-groups-label = Strolladoù nevesañ
 smartbar-mentions-list-recent-tabs-label = Ivinelloù nevesañ
@@ -71,6 +72,7 @@ smartbar-context-menu-button =
 
 ## Website Chip
 
+aiwindow-website-chip-placeholder = Tikedennañ un ivinell pe ul lec’hienn
 aiwindow-website-chip-history-deleted = Roll istor dilamet
 aiwindow-website-chip-remove-button =
     .aria-label = Dilemel

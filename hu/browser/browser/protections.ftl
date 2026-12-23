@@ -21,7 +21,7 @@ graph-total-tracker-summary =
 # Text displayed instead of the graph when in Private Mode
 graph-private-window = A { -brand-short-name } továbbra is blokkolja a nyomkövetőket a privát ablakokban, de nem tárolja, hogy mi lett blokkolva.
 # Weekly summary of the graph when the graph is empty in Private Mode
-graph-week-summary-private-window = Követők, melyet a { -brand-short-name } blokkolt a héten
+graph-week-summary-private-window = Követők, melyeket a { -brand-short-name } blokkolt a héten
 protection-report-webpage-title = Védelmi vezérlőpult
 protection-report-page-content-title = Védelmi vezérlőpult
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
@@ -46,7 +46,7 @@ cookie-tab-content = Ezek a sütik követik a webhelyek között, és informáci
 tracker-tab-title = Nyomkövető tartalom
 tracker-tab-description = A weboldalak külső hirdetéseket, videókat és más nyomkövető kódot tartalmazó tartalmat tölthetnek be. A nyomkövető tartalmak blokkolása az oldalak gyorsabb betöltését eredményezheti, de egyes gombok, űrlapok és bejelentkezési mezők lehet, hogy nem fognak működni. <a data-l10n-name="learn-more-link">További tudnivalók</a>
 fingerprinter-tab-title = Ujjlenyomat-készítők
-fingerprinter-tab-content = A ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Ön a különböző webhelyek között. <a data-l10n-name="learn-more-link">További tudnivalók</a>
+fingerprinter-tab-content = Az ujjlenyomat-készítők beállításokat gyűjtenek a böngészőjéből és számítógépéből, hogy profilt hozzanak létre Önről. A digitális ujjlenyomat használatával követhetik Önt a különböző webhelyek között. <a data-l10n-name="learn-more-link">További tudnivalók</a>
 cryptominer-tab-title = Kriptobányászok
 cryptominer-tab-content = A kriptobányászok az Ön rendszerének erőforrásait használják digitális pénzek bányászatához. A kriptobányászok lemerítik az akkumulátort, lelassítják a számítógépét és növelhetik a villanyszámláját. <a data-l10n-name="learn-more-link">További tudnivalók</a>
 protections-close-button2 =
@@ -156,7 +156,7 @@ monitor-partial-breaches-percentage = { $percentageResolved }% kész
 monitor-partial-breaches-motivation-title-start = Nagyszerű kezdés!
 monitor-partial-breaches-motivation-title-middle = Csak így tovább!
 monitor-partial-breaches-motivation-title-end = Majdnem kész! Csak így tovább.
-monitor-partial-breaches-motivation-description = Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }.
+monitor-partial-breaches-motivation-description = Oldja meg a többi adatvédelmi incidenst a { -monitor-brand-short-name }on.
 monitor-resolve-breaches-link = Adatvédelmi incidensek megoldása
     .title = Adatvédelmi incidensek megoldása a { -monitor-brand-short-name }on
 
@@ -168,40 +168,40 @@ monitor-resolve-breaches-link = Adatvédelmi incidensek megoldása
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Közösségimédia-követők
     .aria-label =
         { $count ->
             [one] { $count } közösségimédia-követő ({ $percentage }%)
            *[other] { $count } közösségimédia-követő ({ $percentage }%)
         }
+    .title = Közösségimédia-követők
 bar-tooltip-cookie =
-    .title = Webhelyek közötti nyomkövető sütik
     .aria-label =
         { $count ->
             [one] { $count } webhelyek közötti nyomkövető ({ $percentage }%)
            *[other] { $count } webhelyek közötti nyomkövető ({ $percentage }%)
         }
+    .title = Webhelyek közötti nyomkövető sütik
 bar-tooltip-tracker =
-    .title = Nyomkövető tartalom
     .aria-label =
         { $count ->
             [one] { $count } nyomkövető tartalom ({ $percentage }%)
            *[other] { $count } nyomkövető tartalom ({ $percentage }%)
         }
+    .title = Nyomkövető tartalom
 bar-tooltip-fingerprinter =
-    .title = Ujjlenyomat-készítők
     .aria-label =
         { $count ->
             [one] { $count } ujjlenyomat-készítő ({ $percentage }%)
            *[other] { $count } ujjlenyomat-készítő ({ $percentage }%)
         }
+    .title = Ujjlenyomat-készítők
 bar-tooltip-cryptominer =
-    .title = Kriptobányászok
     .aria-label =
         { $count ->
             [one] { $count } kriptobányász ({ $percentage }%)
            *[other] { $count } kriptobányász ({ $percentage }%)
         }
+    .title = Kriptobányászok
 # Privacy Metrics Card
 privacy-metrics-title = Adatvédelem
 # Variables:

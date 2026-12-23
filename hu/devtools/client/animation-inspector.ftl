@@ -106,6 +106,6 @@ animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
-animation-inspector-resume-button-title = Animációkfolytatása
+animation-inspector-resume-button-title = Animációk folytatása
 animation-inspector-pause-button-title = Animációk megállítása
 animation-inspector-rewind-button-title = Animációk visszatekerése

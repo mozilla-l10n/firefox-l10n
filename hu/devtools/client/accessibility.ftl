@@ -103,7 +103,7 @@ accessibility-sidebar-checks-header = Ellenőrzések
 accessibility-sidebar-properties-header = Tulajdonságok
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
-accessibility-checks-empty = Nincs ellenőrzés ennél a pontnál.
+accessibility-checks-empty = Nincs ellenőrzés ennél a csomópontnál.
 # Displayed when there is no accessible object to show.
 accessibility-accessible-not-available = Nem áll rendelkezésre akadálymentesítési információ
 # Tooltip of the button displayed next to accessible objects in the relations
@@ -166,7 +166,7 @@ accessibility-best-practices =
 ## with its text label or accessible name.
 
 accessibility-text-label-issue-area = Használja az <code>alt</code> attribútumot a <span>href</span> attribútummal rendelkező <div>area</div> elemek címkézéséhez. <a>További tudnivalók</a>
-accessibility-text-label-issue-dialog = A párbeszablakokat címkézni kell. <a>További tudnivalók</a>
+accessibility-text-label-issue-dialog = A párbeszédablakokat címkézni kell. <a>További tudnivalók</a>
 accessibility-text-label-issue-document-title = A dokumentumoknak tartalmazni kell egy <code>title</code> címkét. <a>További tudnivalók</a>
 accessibility-text-label-issue-embed = A beágyazott tartalmat címkézni kell. <a>További tudnivalók</a>
 accessibility-text-label-issue-figure = A feltételesen feliratokkal ellátott ábrákat címkézni kell. <a>További tudnivalók</a>

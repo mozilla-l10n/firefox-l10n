@@ -391,7 +391,7 @@ tab-group-overflow-count-tooltip =
 ## recommends that the user create a tab group.
 
 tab-groups-list-empty-header = Tegye rendbe a lapjait
-tab-groups-list-empty-description = Húzzon egy lap egy másikra, vagy kattintson jobb egérgombbal egy lapra a rendszerezés megkezdéséhez. A csoportjait ide fogjuk menteni, hogy később könnyen megtalálja őket.
+tab-groups-list-empty-description = Húzzon egy lapot egy másikra, vagy kattintson jobb egérgombbal egy lapra a rendszerezés megkezdéséhez. A csoportjait ide fogjuk menteni, hogy később könnyen megtalálja őket.
 tab-groups-list-empty-button = Lapcsoport létrehozása
 # Text for a button that, when clicked, creates a new tab group
 tab-groups-list-create-group-button = Új csoport

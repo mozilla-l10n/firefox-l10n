@@ -30,4 +30,4 @@ search-search-in = Klask e-barzh:
 search-bookmarks = Sinedoù
 search-history = Roll istor
 search-opentabs = Ivinelloù digor
-search-tags = Merkoù
+search-tags = Tikedennoù

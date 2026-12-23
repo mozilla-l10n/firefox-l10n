@@ -3,6 +3,19 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Context chips in the chat content
+
+# Variables:
+#   $tags (Number) - Number of context chips added in a chat bubble (only when we have 3 or more chips)
+smart-window-context-chips-tag-count =
+    { $tags ->
+        [one] { $tags } dikedenn
+        [two] { $tags } dikedenn
+        [few] { $tags } zikedenn
+        [many] { $tags } zikedenn
+       *[other] { $tags } a dikedennoù
+    }
+
 ## Error messages in the chat content
 
 smartwindow-retry-btn = Klask en-dro

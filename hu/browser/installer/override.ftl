@@ -60,7 +60,7 @@ nsis-file-error =
     { $FilePath }
     
     A telepítés leállításához kattintson a Megszakítás gombra,
-    az újrapróbálkozáshoz az Ismét gombra és
+    az újrapróbálkozáshoz az Újra gombra és
     a Kihagyás gombra a fájl átugrásához.
 nsis-file-error-no-ignore =
     Hiba a fájl írásra megnyitása közben:

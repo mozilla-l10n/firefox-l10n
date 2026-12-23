@@ -31,7 +31,7 @@ safeb-blocked-unwanted-page-error-desc-override = A(z) <span data-l10n-name='sit
 safeb-blocked-unwanted-page-error-desc-no-override = A(z) <span data-l10n-name='sitename'>{ $sitename }</span> oldal jelentve lett, miszerint <a data-l10n-name='error_desc_link'>kártékony szoftvert tartalmaz</a>.
 safeb-blocked-unwanted-page-learn-more = Tudjon meg többet a káros és kéretlen szoftverekről a <a data-l10n-name='learn_more_link'>Kéretlen szoftverekről szóló irányelvekben</a>. Tudjon meg többet a { -brand-short-name } adathalászat és rosszindulatú szoftver elleni védelméről a <a data-l10n-name='firefox_support'>support.mozilla.org</a> oldalon.
 safeb-blocked-harmful-page-error-desc-override = A(z) <span data-l10n-name='sitename'>{ $sitename }</span> oldal<a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>. <a data-l10n-name='ignore_warning_link'>Figyelmen kívül hagyhatja a kockázatot</a> és továbbmehet erre a nem biztonságos oldalra.
-safeb-blocked-harmful-page-error-desc-no-override = A(z) <span data-l10n-name='sitename'>{ $sitename }</span> oldal<a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>.
+safeb-blocked-harmful-page-error-desc-no-override = A(z) <span data-l10n-name='sitename'>{ $sitename }</span> oldalt <a data-l10n-name='error_desc_link'>ártalmas szoftvert tartalmazóként jelentették</a>.
 safeb-blocked-harmful-page-learn-more = Tudjon meg többet a { -brand-short-name } adathalászat és rosszindulatú szoftver elleni védelméről a <a data-l10n-name='firefox_support'>support.mozilla.org</a> oldalon.
 
 ## Variables:

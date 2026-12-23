@@ -39,7 +39,7 @@ report-broken-site-panel-instructions-other = Írja le részletesen a problémá
 report-broken-site-panel-instructions-optional = Írja le részletesen a problémát (nem kötelező)
 report-broken-site-panel-instructions-other-optional = Írja le részletesen a problémát, hogy segítsen nekünk a probléma kivizsgálásában. (nem kötelező)
 report-broken-site-panel-description2 =
-    .placeholder = Mi történt? Mire számított? Adjon meg a lépéseket a probléma reprodukálásához.
+    .placeholder = Mi történt? Mire számított? Adja meg a lépéseket a probléma reprodukálásához.
 # Opens a website in a new tab to send more details about the problem.
 # $website (String) - The name of the website, for example "webcompat.com".
 report-broken-site-panel-send-info-website-button =

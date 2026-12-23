@@ -478,6 +478,7 @@ create-backup-screen-3-location = Hová szeretné menteni a biztonsági mentést
 create-backup-screen-3-title = Jelszó létrehozása a biztonsági mentéshez
 create-backup-screen-3-subtitle = Az adatai titkosításához szükséges. Tárolja olyan helyen, amelyre emlékezni fog.
 fx-backup-opt-in-header = Válassza ki a fájl helyét
+fx-backup-opt-in-filepath-label = Válasszon egy helyet, amelyet tervez átmásolni egy új eszközre, például a OneDrive-ra.
 fx-backup-opt-in-create-password-label = Adja meg a jelszót
 fx-backup-opt-in-confirm-btn-label = Folytatás
 fx-backup-opt-in-cancel-btn-label = Vissza
@@ -598,9 +599,9 @@ onboarding-refresh-ai-killswitch-block-tooltip =
     .title = Elrejti az MI-funkciókat és az azokat népszerűsítő felugró ablakokat.
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = Elrejti az MI-funkciókat és az azokat népszerűsítő felugró ablakokat.
-onboarding-refresh-ai-killswitch-block-notice = Az MI-vezérlők nincsenek hatással a Google keresési találataira, vagy a felkeresett oldalakon lévő MI-funkciókra.
+onboarding-refresh-ai-killswitch-block-notice = Az MI-vezérlők nincsenek hatással a Google keresési találataira vagy a felkeresett oldalakon lévő MI-funkciókra.
 onboarding-refresh-ai-killswitch-block-notice-link = További információk
-onboarding-refresh-primary-button-save-start = Mentés, és a böngészés megkezdése
+onboarding-refresh-primary-button-save-start = Mentés és a böngészés megkezdése
 
 ## Model choice screen
 

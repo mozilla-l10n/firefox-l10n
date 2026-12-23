@@ -666,7 +666,7 @@ update-setting-write-failure-title2 = Hiba történt a Frissítési beállítás
 # The newlines between the main text and the line containing the path is
 # intentional so the path is easier to identify.
 update-setting-write-failure-message2 =
-    A { -brand-short-name } hibát észlelt, és nem mentette ezt a változtatást. Ne feledje, hogy ezen frissítési beállítás megadásához írási engedély szükségesen a lenti fájlon. Ön vagy a rendszergazdája megoldhatja a hibát azzal, hogy a Felhasználók csoportnak teljes jogosultságot ad a fájlhoz.
+    A { -brand-short-name } hibát észlelt, és nem mentette ezt a változtatást. Ne feledje, hogy ezen frissítési beállítás megadásához írási engedély szükséges a lenti fájlon. Ön vagy a rendszergazdája megoldhatja a hibát azzal, hogy a Felhasználók csoportnak teljes jogosultságot ad a fájlhoz.
     
     Nem sikerült a fájlba írni: { $path }
 update-in-progress-title = Frissítés folyamatban
@@ -2509,7 +2509,7 @@ preferences-etp-rfp-warning-message =
     .message = Az ujjlenyomat-készítés megakadályozása (RFP) funkciót használja, amely lecseréli a { -brand-short-name } ujjlenyomat-készítési védelmének egyes részeit. Ez egyes webhelyek működésképtelenségét okozhatja.
 preferences-etp-level-warning-message =
     .heading = Figyelem! Előfordulhat, hogy egyes webhelyek nem a várt módon működnek.
-    .message = Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az oldal hibásan néz ki. Próbálja meg a „Webhelyproblémák javítása” funkciót, vagy kapcsolja ki a követés elleni védelmet az adott oldalon.
+    .message = Egyes webhelyek a funkcióikba vagy tartalmaikba építik a nyomkövetőket. Ha a { -brand-short-name } blokkolja ezeket, akkor az oldal hibásan néz ki. Próbálja meg a „Webhelyprobléma javítása” funkciót, vagy kapcsolja ki a követés elleni védelmet az adott oldalon.
 preferences-etp-manage-exceptions-button =
     .description = Webhelyek kezelése, ahol a Fokozott követés elleni védelem ki van kapcsolva.
     .label = Kivételek kezelése

@@ -7,6 +7,7 @@ restart-required-heading2 = Digarezit ac’hanomp, ret eo da { -brand-short-name
 window-restoration-info2 = Digeriñ a raimp an holl brenestroù hag ivinelloù nemet ar re brevez.
 restart-required-why-now-question = Perak bremañ?
 restart-required-more-details-heading = Muioc’h a munudoù
+restart-required-unsaved-work-question = Daoust hag-eñ e c’hallfen koll ma labour ha n’eo ket bet enrollet?
 restart-button-label2 = Adloc’hañ
 # Expands the "More details" section below the buttons.
 restart-required-see-more-button = Gwelout muioc’h

@@ -10,12 +10,12 @@ preonboarding-subtitle = A folytatással elfogadja a { -brand-product-name } fel
 preonboarding-primary-cta = Megerősítés és folytatás
 preonboarding-primary-cta-v2 = Folytatás
 # Labels for header style button that toggles showing the terms of use, privacy notice, and data preferences checklist
-preonboarding-manage-and-read-header = Adatgyűjtési beállítások kezelése, valamint a felhasználási feltételeinket és az adatvédelmi nyilatkozat elolvasása
+preonboarding-manage-and-read-header = Adatgyűjtési beállítások kezelése, valamint a felhasználási feltételeink és az adatvédelmi nyilatkozat elolvasása
 preonboarding-manage-and-read-header-v2 = Olvassa el a felhasználási feltételeket és az adatvédelmi nyilatkozatot. Kezeljen további beállításokat.
 # Label for header style button that toggles showing the Terms of Use
 preonboarding-terms-of-use-header-button-title = Felhasználási feltételek elolvasása
 # Label for header style button that toggles showing the Privacy Notice
-preonboarding-privacy-notice-header-button-title = Adatvédelmi nyilatkozat felolvasása
+preonboarding-privacy-notice-header-button-title = Adatvédelmi nyilatkozat elolvasása
 # Label for header style button that toggles showing the data preference checklist
 preonboarding-manage-data-header-button-title = Diagnosztikai és interakciós adatok kezelése
 # Labels for header style button that toggles showing the Terms of Use (Variant B)
