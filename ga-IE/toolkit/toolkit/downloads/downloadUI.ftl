@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = An bhfuil comhad inrite a o
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = Is comhad inrite é “{ $executable }”. B'fhéidir go bhfuil víreas nó cód mailíseach eile le fáil i gcomhaid inrite.  Tá siad in ann dochar a dhéanamh do do ríomhaire. Bí cúramach nuair atá tú ag oscailt an chomhaid seo. An bhfuil tú cinnte gur mian leat “{ $executable }” a chur ar siúl?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Downloads
