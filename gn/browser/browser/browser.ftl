@@ -132,7 +132,7 @@ urlbar-result-menu-report-inaccurate-location3 = Emombe’u tendaite oĩ’ỹha
 urlbar-result-menu-show-less-frequently3 = Ehechauka sa’ive eikóvo
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = Ani ehechauka je’epy arapytu rehegua
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -841,7 +841,7 @@ urlbar-result-realtime-opt-in-dismiss = Mboyke
 urlbar-result-realtime-opt-in-dismiss-all2 = Ani ehechauka ko’ã ñemoñe’ẽ
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Ani ehechauka ñemoñe’ẽ ñemuhagua
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Ani ehechauka ko’ã ñemoñe’ẽ
 # This string is shown in the result menu.
@@ -905,7 +905,7 @@ urlbar-result-dates-ends-today = { $name } · Opa ko árape
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = Ani ehechauka ñemoñe’ẽ ovevehápe
-    .accesskey = n
+    .accesskey = o
 urlbar-result-flight-status-status-ontime = Aravoitépe
 urlbar-result-flight-status-status-inflight = Ovevehápe
 urlbar-result-flight-status-status-arrived = Og̃uahẽ
@@ -953,7 +953,7 @@ urlbar-result-sports-game-date-with-time = { $date } { $time }-pe
 urlbar-result-sports-status-live = Oikovahína
 urlbar-result-sports-status-final = Paha
 urlbar-result-menu-dont-show-sports = Ani ehechauka ñemoñe’ẽ ñembosaraigua
-    .accesskey = n
+    .accesskey = o
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1103,7 +1103,7 @@ urlbar-group-trending =
     .label = Ojehayhuvéva { $engine } pegua
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Anive ehechauka jeheka ojehayhuvéva
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Anive ehechauka jeheka ojehayhuvéva
