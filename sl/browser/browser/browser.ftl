@@ -67,6 +67,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Deli …
     .accesskey = D
+
+##
+
 urlbar-identity-button =
     .aria-label = Poglejte podatke o strani
 
@@ -550,6 +553,23 @@ identity-description-tls-key-logging-heading = Vaša povezava morda ni zasebna
 identity-description-tls-key-logging-message = Aplikacija ali storitev lahko vidi vaš šifriran promet s tega spletnega mesta.
 identity-more-info-link-text =
     .label = Več informacij
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Overil: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Potrdilo izdano: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Povezava ni varna
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Razširitev ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Naložila razširitev: { $extensionName }
 
 ## Window controls
 
@@ -782,6 +802,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature } °{ $unit }</st
 urlbar-result-weather-provider-sponsored = { $provider } · Sponzorirano
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Vprašaj
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -951,6 +976,10 @@ urlbar-result-flight-status-time-left = Še { $timeLeft }
 #   $city (string) - The city of the airport.
 #   $code (string) - The code of the airport.
 urlbar-result-flight-status-airport = { $city } ({ $code })
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
 
 ## Strings used for buttons in the urlbar
 
@@ -1503,6 +1532,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1773,6 +1805,13 @@ file-picker-crashed-open = Okno sistema Windows za izbiro mesta shranjevanja se 
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = Okno sistema Windows za izbiro mesta shranjevanja se je sesulo. Datoteka se bo shranila v { $path }.
 file-picker-crashed-save-nowhere = Okno sistema Windows za izbiro mesta shranjevanja se je sesulo. Privzete mape ni bilo mogoče najti, zato datoteka ne bo shranjena.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Prikaži v mapi
     .accessKey = m
@@ -1848,6 +1887,9 @@ trustpanel-blocker-see-all = Prikaži vse
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Zaščite pred sledenjem za { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1986,6 +2028,17 @@ trustpanel-blocker-section-header2 =
         [few] Na tej strani so bili blokirani <span data-l10n-name="count">{ $count }</span> sledilci
        *[other] Na tej strani je bilo blokiranih <span data-l10n-name="count">{ $count }</span> sledilcev
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

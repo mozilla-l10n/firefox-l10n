@@ -22,14 +22,12 @@ download-ui-dont-quit-button =
         [mac] O se ke wa tswalela
        *[other] O se ke wa tšwa
     }
-
 download-ui-confirm-offline-cancel-downloads =
     { $downloadsCount ->
         [1] Ge o tšwa inthaneteng gona bjale, taollo e 1 e tla khanselwa. Na o kgodišegile gore o nyaka go tšwa inthaneteng?
        *[other] Ge o tšwa inthaneteng gona bjale, ditaollo tše { $downloadsCount } di tla khanselwa. Na o kgodišegile gore o nyaka go tšwa inthaneteng?
     }
 download-ui-dont-go-offline-button = Dula inthaneteng
-
 download-ui-cancel-downloads-ok =
     { $downloadsCount ->
         [1] Khansela taollo e 1
@@ -42,3 +40,6 @@ download-ui-file-executable-security-warning-title = Bula faele e ka fedišwago?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ke faele yeo e ka fedišwago. Difaele tšeo di ka fedišwago di ka ba le ditwatši goba khoutu e nngwe e kotsi yeo e ka senyago khomphutha ya gago. Šomiša temošo ge o bula faele ye. Na o kgodišegile gore o nyaka go hlama "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Ditaollo

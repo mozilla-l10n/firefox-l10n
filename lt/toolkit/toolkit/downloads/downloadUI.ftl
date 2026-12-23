@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Vykdomojo failo atvėrimas
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = „{ $executable }“ yra vykdomasis failas. Tokiuose failuose gali būti virusų ir kitų kenkėjiškų programų, kurios gali pažeisti kompiuteryje laikomus duomenis. Būkite atsargūs atverdami šio tipo failus. Ar tikrai paleisti „{ $executable }“?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Atsiuntimai

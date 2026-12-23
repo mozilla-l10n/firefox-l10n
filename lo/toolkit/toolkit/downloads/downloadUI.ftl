@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = ຕ້ອງການເປ
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” ເປັນໄຟລ໌ Executable. ໄຟລ໌ Executable ອາດຈະປະກອບດ້ວຍໂຄດທີ່ເປັນໄວລັສ ຫລື ອື່ນໆທີ່ອາດເປັນອັນຕະລາຍຕໍ່ຄອມພິວເຕີຂອງທ່ານ. ໃຫ້ມີຄວາມລະມັດລະວັງໃນການເປີດໄຟລ໌ນີ້. ທ່ານແນ່ໃຈແລ້ວບໍ່ວ່າທ່ານຕ້ອງການທີ່ຈະເປີດ “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ດາວໂຫລດ

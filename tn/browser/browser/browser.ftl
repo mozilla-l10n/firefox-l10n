@@ -108,6 +108,7 @@ identity-active-blocked = { -brand-short-name } e kgoreleditse dikarolo tsa tseb
 identity-passive-loaded = Dikarolo tsa tsebe e ga di a sireletsega (jaaka ditshwantsho).
 identity-active-loaded = O thibetse go dira ga tshireletso mo tsebeng e.
 identity-weak-encryption = Tsebe eno e dirisa mokgwatshireletso o bokoa.
+identity-cert-exception-overridden = O tsentse seemo tirafalo thulano ya khoutu tshireletso mo saeteng e.
 identity-description-insecure = Kgolagano ya gago mo saete eno ga e poraefete. Tshedimosetso e o e romelang e ka lebiwa ke batho ba bangwe (jaaka dikhunololamoraba, melaetsa, dikaratamolato, le tse dingwe.).
 identity-description-weak-cipher-intro = Kgolagano ya gago mo saete eno e dirisa mokgwatshireletso o bokoa gape ga e poraefete.
 identity-description-weak-cipher-risk = Batho bangwe ba kgona go leba tshedimosetso ya gago kgotsa go fetola tiro - tsamaiso ya webosaete.
@@ -119,6 +120,13 @@ identity-description-active-loaded = Webosaete eno e tshotse diteng tse di sa si
 identity-description-active-loaded-insecure = Tshedimosetso e o e abelanang le saete eno e ka lebiwa ke batho ba bangwe (jaaka dikhunololamoraba, melaetsa, dikaratamolato , le tse dingwe.).
 identity-more-info-link-text =
     .label = Tshedimosetso e Tletseng
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = E netefaditswe ke: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 
 ## Window controls
 

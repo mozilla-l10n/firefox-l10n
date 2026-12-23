@@ -90,3 +90,6 @@ download-ui-file-executable-security-warning-title = Otevřít spustitelný soub
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = „{ $executable }“ je spustitelný soubor. Ten může obsahovat viry nebo jiný škodlivý kód, který může poškodit váš počítač. Při spuštění buďte opatrní. Chcete opravdu spustit soubor „{ $executable }“?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Stažené soubory

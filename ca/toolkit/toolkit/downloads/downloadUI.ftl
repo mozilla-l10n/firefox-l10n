@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Voleu obrir el fitxer execu
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = «{ $executable }» és un fitxer executable. Els fitxers executables poden contenir virus o altre codi maliciós que pot fer mal al vostre ordinador. Aneu amb compte quan obriu aquest fitxer. Esteu segur que voleu executar «{ $executable }»?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Baixades

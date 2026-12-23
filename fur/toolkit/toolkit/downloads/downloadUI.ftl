@@ -47,3 +47,6 @@ download-ui-file-executable-security-warning-title = Vierzi il file eseguibil?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” al è un file eseguibil. I files eseguibii a puedin contignî virus o altris codiçs pericolôs che a podaressin danegjâ il to computer. Sta atent cuant che tu vierzis chest file. Desideristu pardabon inviâ “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Discjariâts

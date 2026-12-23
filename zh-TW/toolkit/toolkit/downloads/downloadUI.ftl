@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = 啟動可執行檔？
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = 「{ $executable }」是可執行檔。這類檔案可能有病毒、木馬等惡意的程式，請多注意。您確定要執行「{ $executable }」嗎？
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Downloads

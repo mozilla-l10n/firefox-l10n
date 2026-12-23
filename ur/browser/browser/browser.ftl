@@ -2,6 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+##
+
 urlbar-identity-button =
     .aria-label = سائٹ کی معلومات کا نظارہ کریں
 
@@ -111,6 +114,9 @@ clear-search-history =
     .label = تلاش سابقات خالی کریں
     .accesskey = H
 
+## Page Action Context Menu
+
+
 ## Auto-hide Context Menu
 
 full-screen-autohide =
@@ -165,6 +171,11 @@ search-one-offs-tabs =
     .tooltiptext = تبز  ({ $restrict })
 search-one-offs-history =
     .tooltiptext = سابقات ({ $restrict })
+
+## QuickActions are shown in the urlbar as the user types a matching string
+## The -cmd- strings are comma separated list of keywords that will match
+## the action. English commas should be used, i.e. ,
+
 
 ## Bookmark Panel
 
@@ -221,6 +232,7 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = آپ اس سائٹ کے ساتھ غیر محفوظ طریقے سے جڑے ہوئے ہیں۔
 identity-connection-verified = آپ اس سائٹ کے ساتھ محفوظ طریقے سے جڑے ہوئے ہیں۔
 identity-ev-owner-label = تصدیق نامہ جاری کیا گیا:
+identity-cert-exception-overridden = آپ نے اس سائٹ کے لیے سیکیورٹی ایکسپشن ڈالی ہے۔
 identity-remove-cert-exception =
     .label = استثنا ہٹائیں
     .accesskey = R
@@ -235,6 +247,20 @@ identity-description-active-loaded = اس ویب سائٹ میں مواد شام
 identity-description-active-loaded-insecure = وہ معلومات جو آپ اس سائٹ کے ساتھ شیئر کرتے ہیں وہ دیگر لوگ دیکھ سکیں گے (جیسے کے پاس ورڈ، پیغامات، کریڈٹ کارڈ وغیرہ)۔
 identity-more-info-link-text =
     .label = مزید معلومات
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = توثیق کردہ برائے: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }، { $country }
+identity-not-secure-tooltip = کنکشن محفوظ نہیں ہے
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = ایکسٹینشن ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = ایکسٹینشن کی جانب سے لوڈہوا: { $extensionName }
 
 ## Window controls
 
@@ -246,6 +272,9 @@ browser-window-restore-down-button =
     .tooltiptext = نیچے بحال کریں
 browser-window-close-button =
     .tooltiptext = بند کریں
+
+## Bookmarks toolbar items
+
 
 ## WebRTC Pop-up notifications
 
@@ -267,6 +296,9 @@ popup-all-windows-shared = آپ کی سکرین پر نظر آنے والے تم
 
 sharing-warning-proceed-to-tab =
     .label = ٹیب پر آگے بڑھیں
+
+## WebSerial "select a port" popup
+
 
 ## URL Bar
 
@@ -333,6 +365,27 @@ urlbar-result-action-visit = دورہ
 # Action text for copying to clipboard.
 urlbar-result-action-copy-to-clipboard = نقل کریں
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 urlbar-searchmode-bookmarks4 = بک مارک
@@ -346,6 +399,9 @@ urlbar-searchmode-history4 = سابقات
 urlbar-result-action-search-bookmarks = بک مارک تلاش کریں
 urlbar-result-action-search-history = سابقات تلاش کریں
 urlbar-result-action-search-tabs = تلاش ٹیبس
+
+## Used in the menu of a urlbar result.
+
 
 ## Labels shown above groups of urlbar results
 
@@ -368,6 +424,11 @@ reader-view-enter-button =
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
     .aria-label = ناظر نظارہ بند کریں
+
+## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
+
 
 ## Full Screen and Pointer Lock UI
 
@@ -442,6 +503,9 @@ bookmarks-toolbar-placeholder-button =
 
 library-bookmarks-menu =
     .label = بک مارک
+
+## Repair text encoding toolbar button
+
 
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
@@ -563,6 +627,10 @@ dynamic-shortcut-tooltip-zoom-out = زوم باہر ({ $shortcut })
 
 dynamic-shortcut-tooltip-new-tab-always-container = تیا ٹیب کھولنے کے لئے ایک کنٹینر کا انتخاب کریں
 
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing = اس سائٹ پر کچھ آڈیو یا وڈیو DRM سافٹ ویئر استعمال کرتی ہے جس کی وجہ سے جو { -brand-short-name } اس کے ساتھ آپ کو کرنے دے گا، اس پر کچھ حدود ہوں گی۔
@@ -646,13 +714,24 @@ menu-share-more =
 ui-tour-info-panel-close =
     .tooltiptext = بند کریں
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
 
 picture-in-picture-hide-toggle =
     .label = تصویر میں تصویر ٹوگل چھپائیں
     .accesskey = H
 
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -690,9 +769,22 @@ tabs-toolbar-list-all-tabs =
     .label = تمام ٹیب دکھائیں
     .tooltiptext = تمام ٹیب دکھائیں
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 restore-session-startup-suggestion-button = مجھے دکھاؤ کیسے
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -701,6 +793,28 @@ data-reporting-notification-button =
     .label = میرے شیَر کرنے کی اشیاہ چنیں
     .accesskey = چ
 
+## Unified extensions (toolbar) button
+
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Private browsing reset button
+
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = { -brand-short-name } نے اس صفحہ کو خودکار لوڈ ہونے سے روکا۔
@@ -708,6 +822,9 @@ refresh-blocked-redirect-label = { -brand-short-name } نے اس پیج کو خ�
 refresh-blocked-allow =
     .label = اجازت دیں
     .accesskey = A
+
+## Firefox Relay integration
+
 
 ## Add-on Pop-up Notifications
 
@@ -740,6 +857,16 @@ popup-warning-button =
 popup-show-popup-menuitem =
     .label = '{ $popupURI }' دکھائیں
 
+## File-picker crash notification ("FilePickerCrashed.sys.mjs")
+
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
+
 ## Unsigned add-ons notification
 
 unsigned-addons-disabled-message = ایک یا ایک سے زیادہ ایڈ اون کی توثیق نہیں ہو سکی اور انہیں نا اہل بنا دیا گیا ہے۔
@@ -751,3 +878,34 @@ unsigned-addons-disabled-learn-more =
 
 process-hang-addon-learn-more =
     .value = مزید سیکھیں
+
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+# LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
+# Keep this string as short as possible, this is displayed in the URL bar
+# use a synonym for "safe" or "private" if "secure" is too long.
+urlbar-trust-icon-notsecure-label = محفوظ نہیں
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+

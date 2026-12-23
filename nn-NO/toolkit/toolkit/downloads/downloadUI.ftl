@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Opne programfil?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = «{ $executable }» er ei programfil. Programfiler kan innehalde virus eller annan kode som kan skade datamaskina di. Ver varsam med å opne slike filer. Er du sikker på at du vil opne «{ $executable }»?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Nedlastingar

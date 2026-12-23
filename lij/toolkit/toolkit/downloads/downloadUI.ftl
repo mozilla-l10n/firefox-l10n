@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Arvî o schedaio esegoibile
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” o l'é un schedaio ezegoibile. I schedai ezegoibili peuan contegnî di viros ò quarche atro mastrusso che peu aroinâ o teu computer. Stanni atento quande ti arvi sto schedaio. T'ê seguo de lansâ o “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Descaregamenti

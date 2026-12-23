@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = ਚੱਲਣਯੋਗ ਫ�
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ਇੱਕ ਚੱਲਣਯੋਗ ਫਾਈਲ ਹੈ। ਚੱਲਣਯੋਗ ਫਾਈਲਾਂ ਵਿੱਚ ਵਾਇਰਸ ਹੋ ਸਕਦੇ ਹਨ ਜਾਂ ਹੋਰ ਖਰਾਬ ਕੋਡ, ਜੋ ਕਿ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਨੂੰ ਨੁਕਸਾਨ ਪੁਚਾ ਸਕਦੇ ਹਨ। ਇਸ ਫਾਈਲ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਧਿਆਨ ਰੱਖੋ। ਕੀ ਤੁਸੀਂ "{ $executable }" ਨੂੰ ਚਲਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ਡਾਊਨਲੋਡ

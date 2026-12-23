@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = انجام د۪ینئ وا�
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" چھ  اکھ ایکزیکیوٹیبْل فایل۔ ایکزیکیوٹیبْل فایلن منز ہیکن وایرس أسِتھ یا بدل خراب کوڈ یم ذن تُہند کمپیوٹر خراب ہیکن کْرتھ۔ خیال تھأیو ییلہ یہ فایل اوپْن کران أسیو۔ کیاہ توہیہ چھیو پْز پأٹھ یژھان لانچ کرُن"{ $executable }" ؟
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ڈاونلوڈس

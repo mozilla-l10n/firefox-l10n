@@ -5,6 +5,9 @@
 # The non-variable portion of this MUST match the translation of
 # "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } प्राइवेट ब्रॉउजिंग
+
+##
+
 urlbar-identity-button =
     .aria-label = साइट केर जानकारी देखू
 
@@ -195,6 +198,9 @@ quickactions-addons = एड-ऑन देखू
 quickactions-bookmarks2 = पुस्तकचिहन्न प्रबंधित करू
 quickactions-cmd-bookmarks = पुस्तचिह्न
 
+## Bookmark Panel
+
+
 ## Identity Panel
 
 identity-connection-internal = ई एकटा सुरक्षित { -brand-short-name } पेज अछि.
@@ -203,6 +209,7 @@ identity-active-blocked = { -brand-short-name } ,एहि पृष्ठ क �
 identity-passive-loaded = एहि पेज क भाग (एहि तरह क छवि रूप मे) सुरक्षित नहि अछि.
 identity-active-loaded = अहाँ ई पेज पर सुरक्षा निष्क्रिय कए देने छी.
 identity-weak-encryption = इ पृष्ठ कमजोर एन्क्रिप्शन क उपयोग करैत अछि.
+identity-cert-exception-overridden = अहाँ एहि साइट क लेल सुरक्षा अपवाद जोड़ने छी
 identity-description-insecure = एहि साइट पर अहॉंक कनेक्शन निजी नहि‍ अछि. सुचना जे अहॉं जमा करब दोसर लोग देखि‍ सकैत अछि(जेना कूट शब्द,संदेश, क्रेडिट कार्ड, इत्यादि.).
 identity-description-weak-cipher-intro = एहि वेबसाइट स अहॉंक कनेक्शन कमज़ोर एन्क्रिप्शन क उपयोग करैत अछि आओर निजी नहि‍ अछि।
 identity-description-weak-cipher-risk = आन लोग अहॉंक जानकारी देखि‍ सकैत अछि आ वेबसाइट क व्यवहार ब‍दलि सकैत अछि.
@@ -214,6 +221,13 @@ identity-description-active-loaded = ई वेबसाइट ओ सामग�
 identity-description-active-loaded-insecure = सूचना जे अहाँ ई साइट सँग साझा करैत छी दोसर द्वारा भी देखल जाए सकैत अछि (जहिना कूटशब्द, संदेश, क्रेडिट कार्ड, इत्यादि.).
 identity-more-info-link-text =
     .label = बेसी सूचना
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = एकरा द्वारा जाँचल गेल: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 
 ## Window controls
 
@@ -222,9 +236,18 @@ browser-window-minimize-button =
 browser-window-close-button =
     .tooltiptext = बन्न करू
 
+## Bookmarks toolbar items
+
+
 ## WebRTC Pop-up notifications
 
 popup-all-windows-shared = अहाँक स्क्रीन पर सभ दृश्य विंडो साझा कएल जाएत.
+
+## WebRTC window or screen share tab switch warning
+
+
+## WebSerial "select a port" popup
+
 
 ## URL Bar
 
@@ -251,6 +274,27 @@ urlbar-go-button2 =
 urlbar-result-action-search-w-engine = { $engine } केर सँग खोजू
 urlbar-result-action-switch-tab = 'टैब मे स्विच करू
 
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
+
+## These strings are used for Realtime suggestions in the urlbar.
+## Market refers to stocks, indexes, and funds.
+
+
+## These strings are used for suggestions of important dates in the urlbar.
+
+
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 urlbar-searchmode-bookmarks4 = पुस्तकचिह्न
@@ -262,6 +306,17 @@ urlbar-searchmode-history4 = इतिहास
 urlbar-searchmode-popup-add-engine = जोड़ू“{ $engineName }”
     .title = खोज इंजिन जोड़ू “{ $engineName }”
 
+## Action text shown in urlbar results, usually appended after the search
+## string or the url, like "result value - action text".
+## In these actions "Search" is a verb, followed by where the search is performed.
+
+
+## Used in the menu of a urlbar result.
+
+
+## Labels shown above groups of urlbar results
+
+
 ## Reader View toolbar buttons
 
 # This should match menu-view-enter-readerview in menubar.ftl
@@ -270,6 +325,11 @@ reader-view-enter-button =
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
     .aria-label = पाठक व्यू बन्न करू
+
+## Picture-in-Picture urlbar button
+## Variables:
+##   $shortcut (String) - Keyboard shortcut to execute the command.
+
 
 ## Full Screen and Pointer Lock UI
 
@@ -293,6 +353,11 @@ bookmarks-toolbar-chevron =
 bookmarks-sidebar-content =
     .aria-label = पुस्तकचिह्न
 
+## Variables:
+##   $isVisible (boolean): if the specific element (e.g. bookmarks sidebar,
+##                         bookmarks toolbar, etc.) is visible or not.
+
+
 ##
 
 bookmarks-toolbar-menu =
@@ -301,6 +366,12 @@ bookmarks-toolbar-placeholder =
     .title = अओजारपट्टी मद पुस्तकचिह्नित करैता अछि
 bookmarks-toolbar-placeholder-button =
     .label = अओजारपट्टी मद पुस्तकचिह्नित करैता अछि
+
+## Library Panel items
+
+
+## Repair text encoding toolbar button
+
 
 ## Variables:
 ##  $shortcut (String): keyboard shortcut to perform the action
@@ -397,6 +468,14 @@ dynamic-shortcut-tooltip-new-window = नव विंडो खोलू ({ $sh
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = एकटा नव टैब मे खोलू ({ $shortcut })
 
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing = एहि साइट पर किछु ऑडियो या वीडियो DRM सॉफ्टवेयर केर उपयोग करैत छी, जे सीमित कए सकैत अछि जे { -brand-short-name } अहाँक एकरा सँग की करए दिए सकैत अछि.
@@ -429,6 +508,10 @@ safebrowsing-not-an-attack-site-button =
     .label = ई एकटा हमलावर साइट नहि अछि…(a)
     .accesskey = a
 
+## Notification bar shown when a captive portal is blocking network access
+## and requires the user to log in before browsing.
+
+
 ## Notification bar shown when the user tries to visit a local host, but a
 ## search page was already loaded for the given word by the time the DNS
 ## request recognized it.
@@ -452,7 +535,21 @@ panel-save-update-password-2 =
 ui-tour-info-panel-close =
     .tooltiptext = बन्न करू
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
+
+
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
+##
+
+
+# Navigator Toolbox
 
 navbar-downloads =
     .label = डाउनलोड
@@ -477,12 +574,50 @@ tabs-toolbar-list-all-tabs =
     .label = सभटा टैब सूचीबद्ध करू
     .tooltiptext = सभटा टैब सूचीबद्ध करू
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
+## Infobar shown at startup to suggest session-restore
+
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
 data-reporting-notification-message = { -brand-short-name } स्वतः किछु आँकड़ा केँ { -vendor-short-name } मे भेजैछ जाहिसँ हम अहाँ अनुभव केँ बढ़ा सकू.
 data-reporting-notification-button =
     .label = चुनू जकरा हम साझा कएलहुँ (C)
     .accesskey = C
+
+## Unified extensions (toolbar) button
+
+
+## Unified extensions button when permission(s) are needed.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are quarantined.
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+
+## Private browsing reset button
+
+
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
 
 ## Autorefresh blocker
 
@@ -491,6 +626,9 @@ refresh-blocked-redirect-label = { -brand-short-name } ने एहि पृ�
 refresh-blocked-allow =
     .label = स्वीकारू
     .accesskey = A
+
+## Firefox Relay integration
+
 
 ## Add-on Pop-up Notifications
 
@@ -511,6 +649,46 @@ popup-warning-message =
 popup-show-popup-menuitem =
     .label = '{ $popupURI }' देखाउ
 
+## File-picker crash notification ("FilePickerCrashed.sys.mjs")
+
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
+
 ## Unsigned add-ons notification
 
 unsigned-addons-disabled-message = एक या ओकरा सँ अधिक सत्यापित ऐड-ऑन स्थापित नहि कए सकैत छी आओर निष्क्रिय कए देल गेल.
+
+## Process hang notification ("ProcessHangMonitor.sys.mjs")
+
+
+## Onboarding Finish Setup checklist
+
+
+## The urlbar trust icon & panel
+
+
+## The urlbar trust icon & panel
+
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+

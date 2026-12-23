@@ -40,3 +40,6 @@ download-ui-file-executable-security-warning-title = Ubbi dencukaay bu ñu mëna
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }"dencukaay bu ñu mëna doxal la.Dencukaay yi ñu mëna doxal mën nañu am ay wirus walla ay diktal yu mën yax sa ordinatëër. Ndax bëgg deqi "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Yeb yi

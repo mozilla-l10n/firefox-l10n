@@ -81,6 +81,14 @@ full-screen-exit =
 
 ## Identity Panel
 
+identity-cert-exception-overridden = Эн бу ситим-сиргэ анаан куттал суох буолуутун бэлиитикэтиттэн туорааһыны оҥордуҥ.
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Бигэргэтилиннэ: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 
 ## Window controls
 

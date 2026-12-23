@@ -99,3 +99,6 @@ download-ui-file-executable-security-warning-title = Wuwjedźomnu dataju wočini
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" je wuwjedźomna dataja. Wuwjedźomne dataje móža wirusy abo druhi złomyslny kod wobsahować, kotryž móhł wašemu ličakej škodźeć. Bjerće so na kedźbu, hdyž tutu dataju wočinjeće. Chceće woprawdźe "{ $executable }" startować?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Sćehnjenja

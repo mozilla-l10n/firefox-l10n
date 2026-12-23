@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Na'nïnt archibô naninj ma
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” 'ngo archibô naninj ma'an huin. Nej archibô naninj ma'an ni ga'ue si ata nej man yi'ìi 'naj asi a'ngô sa ga'ue rañu'unj sò'. Ga gudadû na'nïnt archibô nan. Huin ruhuâ yangà't dusîjt “{ $executable }” raj?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Nadunínj

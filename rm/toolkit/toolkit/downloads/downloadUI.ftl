@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Avrir la datoteca exequibla
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" è ina datoteca exequibla. Datotecas exequiblas pon cuntegnair virus u in auter code malvulent che po donnegiar tes computer. Es ti segir che ti vuls exequir "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Telechargiadas

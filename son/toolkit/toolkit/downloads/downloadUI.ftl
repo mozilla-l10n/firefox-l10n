@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Goy-še tuku feeri?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ti goy-se tuku. Goy-se tukey ga hin ka bara nda wiirisi wala dabari laalayaŋ kaŋ ga hin ka war ordinateroo hasara. Wa hawgaw waati kaŋ war ga tukoo woo feeri. Alhakiika war ga baa ka "{ $executable }" tunandi?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Zumandey

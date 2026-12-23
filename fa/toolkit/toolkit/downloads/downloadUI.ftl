@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = پروندهٔ اجرایی
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = ‏«{ $executable }» یک پروندهٔ اجرایی است. پرونده‌های اجرایی ممکن است حاوی ویروس یا برنامه‌های بد دیگری باشند که به رایانهٔ شما آسیب برسانند. هنگام باز کردن این پرونده مراقب باشید. آیا مطمئنید که می‌خواهید «{ $executable }» را اجرا کنید؟
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = بارگیری‌ها

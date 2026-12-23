@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = ¿Abrir archivos ejecutable
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" es un archivo ejecutable. Si el origen de los archivos ejecutables no es de confianza, éstos pueden contener virus u otros códigos maliciosos que podrían dañar tu computadora. Ten cuidado al abrir este archivo. ¿Realmente deseas ejecutar "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Descargas

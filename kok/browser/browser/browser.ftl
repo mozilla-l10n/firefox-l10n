@@ -81,6 +81,14 @@ full-screen-exit =
 
 ## Identity Panel
 
+identity-cert-exception-overridden = तुमी हे सायटी खातीर सुरक्षा अपवाद जोडला.
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = सत्यत्वस्थापन केलां: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 
 ## Window controls
 

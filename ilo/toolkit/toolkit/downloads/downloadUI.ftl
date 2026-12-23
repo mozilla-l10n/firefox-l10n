@@ -12,3 +12,9 @@ download-ui-cancel-downloads-ok =
         [1] Ibabawi diay 1 a Panagyulyulog
        *[other] Ibabawi diay { $downloadsCount } a Panagyulyulog
     }
+
+##
+
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Downloads

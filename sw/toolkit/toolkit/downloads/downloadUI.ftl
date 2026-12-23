@@ -40,3 +40,6 @@ download-ui-file-executable-security-warning-title = Fungua Faili ya Kutekelezwa
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ni faili ya kutekelezwa. Faili za kutekelezwa zaweza kuwa na virusi au msimbo hasid nyingei ambayo yaweza kudhuru kompyuta yako. Kuwa mwangalifu wakati wa kufungua faili hii. Una uhakika unataka kuzindua "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Vipakuzi

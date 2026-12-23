@@ -40,3 +40,6 @@ download-ui-file-executable-security-warning-title = खामानियाव
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" आ मोनसे मावफुंजाथाव फाइल। मावफुंजाथाव फाइलाव भाइरास एबा गुबुन खहागोनां क'ड दं जाय नोंथांनि कम्पुटारखौ खहा खालामनो हागौ। बे फाइलखौ खेवनायाव सांग्रां जा। थारैनो नोंथाङा "{ $executable }" खौ जागायनो लुबैयो नामा?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = दावनल'दफोर

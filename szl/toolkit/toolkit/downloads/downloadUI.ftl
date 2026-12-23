@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Ôdewrzić zbiōr sprowiani
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = „{ $executable }” to je zbiōr sprowianio. Zbiory sprowianio mogōm mieć wirusy abo inkszy kod, co poradzi popśnić twōj kōmputer. Dej pozōr przi ôtwiyraniu tego zbioru. Na zicher chcesz sztartnōnć „{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Pobrania

@@ -69,3 +69,6 @@ download-ui-file-executable-security-warning-title = Digeriñ ar restr erounezad
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = Ur restr erounezadus eo "{ $executable }". Restroù erounezadus a c'hall bezañ gant viruz pe arc'hadoù droukrañsus enno hag a c'hallfe mekaat hoc'h urzhiataer. Bezit evezhiek pa vez digoret restroù ar seurt-se ganeoc'h. Ha fellout a ra deoc'h lañsañ "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Pellgargadurioù

@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = اس نفاذ پذیر مس
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ایک نفاذ پذیر مسل ہے۔ نفاذ پذیر مسلیں وائرس یا دیگر مضر ضابطے کی حامل ہو سکتی ہیں جو آپ کے کمپیوٹر کو نقصان پہنچا سکتے ہیں۔ یہ مسل کھولتے ہوئے احتیاط کریں۔ کیا آپ واقعی "{ $executable }" چالو کرنا چاہتے ہیں؟
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ڈاؤن لوڈ
