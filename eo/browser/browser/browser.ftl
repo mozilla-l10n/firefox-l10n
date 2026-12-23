@@ -547,6 +547,16 @@ identity-description-tls-key-logging-heading = Via konekto povas ne esti privata
 identity-description-tls-key-logging-message = Programo aŭ servo povus vidi vian ĉifritan trafikon el tiu ĉi retejo.
 identity-more-info-link-text =
     .label = Pli da informo
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Kontrolita de: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Atestilo eldonita por: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Nesekura konekto
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
