@@ -22,14 +22,12 @@ download-ui-dont-quit-button =
         [mac] Dernekeve
        *[other] Dernekeve
     }
-
 download-ui-confirm-offline-cancel-downloads =
     { $downloadsCount ->
         [1] Heke vêga bibî negirêdayî dê 1 daxistina pelî bê betalkirin. Ji dil dixwazî derkevî?
        *[other] Heke vêga bibî negirêdayî dê daxistina pela { $downloadsCount } bê betalkirin. Ji dil dixwazî derkevî?
     }
 download-ui-dont-go-offline-button = Girêdayî bimîne
-
 download-ui-cancel-downloads-ok =
     { $downloadsCount ->
         [1] Jêbarkirinê betal bike
@@ -42,3 +40,6 @@ download-ui-file-executable-security-warning-title = Bila pela tê xebitandin ve
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" peleke xebatê ye. Pelên wisa dibe ku bi virûs bin û xesarê bidin komputera te. Di vekirina pelên wisa de hişyar be. Ji dil dixwazî vêga pela { $executable } 'ê vekî?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Yên hatine daxistin
