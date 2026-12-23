@@ -7,6 +7,25 @@ smart-window-block-title = Blokkolja az { -smart-window-brand-name }ot?
 smart-window-block-description-both = Ez törli az { -smart-window-brand-name(case: "lower") } csevegéseit és memóriáit.
 smart-window-block-description-chats = Ez törli az { -smart-window-brand-name(case: "lower") } csevegéseit.
 smart-window-block-description-memories = Ez törli az { -smart-window-brand-name(case: "lower") } memóriáit.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Hozzon létre kisalkalmazásokat, amelyeket hozzáadhat a kezdőlaphoz vagy az oldalsávhoz. Adatvédelmi okokból a Mozilla nem férhet hozzá a kisalkalmazásaihoz.
+    .label = Egyéni kisalkalmazások
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Egyéni kisalkalmazások
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Egyéni kisalkalmazások
 ai-window-features-group =
     .description = Tegyen fel kérdéseket, hasonlítson össze lapokat és kapjon személyre szabott javaslatokat egy beépített asszisztenssel.
     .label = { -smart-window-brand-name(case: "upper") }
