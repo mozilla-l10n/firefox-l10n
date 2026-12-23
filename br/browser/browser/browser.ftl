@@ -1537,6 +1537,14 @@ trustpanel-tracking-content-not-blocking-tab-header =
         [many] { -brand-product-name } en deus aotreet { $count } heulier
        *[other] { -brand-product-name } en deus aotreet { $count } heulier
     }
+trustpanel-cryptominer-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
+        [two] { -brand-product-name } en deus stanket { $count } kriptogleuzer
+        [few] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
+        [many] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
+       *[other] { -brand-product-name } en deus stanket { $count } a griptogleuzerien
+    }
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
