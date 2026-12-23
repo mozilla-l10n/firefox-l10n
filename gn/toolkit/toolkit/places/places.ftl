@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Techaukaha Poravorã
+places-bookmarks-toolbar-folder-title = Techaukaha rembiporu renda
+places-other-bookmarks-folder-title = Ambuekuéra Techaukaha
+places-tags-folder-title = Teramoĩ
+places-mobile-bookmarks-folder-title = Pumbyry rechaukaha
+places-organizer-query-history = Tembiasakue
+places-organizer-query-downloads = Ñemboguejy
+places-organizer-query-all-bookmarks = Opaite techaukaha
 
 ## Containers generated when history is grouped by date
 
