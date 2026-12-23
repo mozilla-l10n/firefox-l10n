@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = ເມນູບຸກມາກສ໌
+places-bookmarks-toolbar-folder-title = ແຖບເຄື່ອງມືບຸກມາກສ໌
+places-other-bookmarks-folder-title = ບຸກມາກອື່ນໆ
+places-tags-folder-title = ແທັກ
+places-mobile-bookmarks-folder-title = ບຸກມາກໂທລະສັບ
+places-organizer-query-history = ປະຫວັດ
+places-organizer-query-downloads = ດາວໂຫຼດ
+places-organizer-query-all-bookmarks = ທີ່ຂັ້ນໜ້າທັງໝົດ
 
 ## Containers generated when history is grouped by date
 
