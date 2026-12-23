@@ -45,7 +45,7 @@ memory-toolbar-view-dominators = Nomācēji
 # Aggregate view.
 memory-toolbar-group-by = Apkopot pēc:
 memory-toolbar-group-by-tooltip =
-    .title = Mainīt kā objekti tiek apkopoti
+    .title = Mainīt, kā objekti tiek apkopoti
 memory-census-display-type =
     .title = Apkopot vienumus pēc to veida
 memory-census-display-call-stack =
@@ -58,7 +58,7 @@ memory-toolbar-label-by = Iezīme:
 memory-toolbar-label-by-tooltip =
     .title = Izmaina, kā objekti tiek apzīmēti
 memory-label-display-type =
-    .title = Marķēt objektus pēc to vispārīgajām kategorijām
+    .title = Iezīmēt objektus pēc to vispārīgajām atbilstošajām kategorijām
 memory-label-display-call-stack =
     .title = Label objects by the JavaScript stack recorded when it was allocated
 memory-tree-map-display-type =

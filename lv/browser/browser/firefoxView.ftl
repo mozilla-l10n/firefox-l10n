@@ -16,7 +16,7 @@ firefoxview-page-label =
 # Used instead of the localized relative time when a timestamp is within a minute or so of now
 firefoxview-just-now-timestamp = Tikko
 firefoxview-syncedtabs-signin-header-2 = Jūsu { -brand-product-name } visās jūsu ierīcēs
-firefoxview-syncedtabs-signin-description-2 = Lai skatītu cilnes, kas ir atvērtas jūsu tālrunī un citās ierīcēs, pierakstieties vai reģistrējiet kontu. Izmantojot kontu, varat arī sinhronizēt savas paroles, vēsturi un citu informāciju.
+firefoxview-syncedtabs-signin-description-2 = Lai apskatītu cilnes, kas ir atvērtas Tavā tālrunī un citās ierīcēs, jāpiesakās vai jāizveido konts. Ar kontu vari arī vienādot savas paroles, vēsturi un citus datus.
 # The verb “Go” is implied but omitted from the headline: “[Go] from laptop to phone, seamlessly”
 firefoxview-syncedtabs-signin-header-3 = No klēpjdatora uz tālruni, nemanāmi
 firefoxview-syncedtabs-signin-description-3 = Saglabājiet pārlūkošanas savienojumu dažādās ierīcēs — cilnes, paroles un vēsture — viss vienādots.

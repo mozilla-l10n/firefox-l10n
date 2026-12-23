@@ -12,6 +12,10 @@ smart-window-block-description-memories = Isto delera tu memorias de { -smart-wi
 # uppercase short form of { -firefoxlabs-brand-name }.
 preferences-ai-controls-custom-widgets-badge =
     .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Widgets personalisate
 ai-window-features-group =
     .description = Poner questiones, comparar paginas, e obtener suggestiones personalisate con un assistente integrate.
     .label = { -smart-window-brand-name }

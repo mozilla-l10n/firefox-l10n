@@ -77,7 +77,7 @@ aiwindow-jump-to-bottom =
 smartwindow-nl-retry-tool-button =
     .label = Mēģināt vēlreiz
 smartwindow-nl-retry-message = Ja joprojām vēlaties aizvērt cilnes, izvēlieties <strong>Mēģināt vēlreiz</strong> un veiciet atlasi atvērtajā kartītē.
-smartwindow-nl-retry-group-tabs-message = Ja joprojām vēlaties grupēt cilnes, izvēlieties <strong>Mēģināt vēlreiz</strong> un atvērtajā kartītē atlasiet grupējamās cilnes.
+smartwindow-nl-retry-group-tabs-message = Ja joprojām vēlies kopot cilnes, jāizvēlas <strong>Mēģināt vēlreiz</strong> un atvērtajā kartītē jāatlasa, kuras.
 smartwindow-nl-thinking = Meklējam atbilstošas cilnes…
 smartwindow-loading-assistant-response =
     .aria-label = Notiek palīga atbildes ielāde
@@ -114,13 +114,13 @@ smart-window-restore-success-summary =
     }
 smart-window-cancelled-label = Pieprasījums atcelts.
 # Button label - "Group" is a verb (action to group tabs)
-smart-window-confirm-group-tab = Grupa
+smart-window-confirm-group-tab = Kopa
 # Button label - "Group" is a verb (action to group tabs)
 smart-window-confirm-group-tabs =
     { $count ->
-        [one] Grupas { $count } cilne
-        [zero] Grupēt { $count } cilnes
-       *[other] Grupēt { $count } cilnes
+        [one] Kopot { $count } cilni
+        [zero] Kopot { $count } ciļņu
+       *[other] Kopot { $count } cilnes
     }
 # Button label - "Open" is a verb (action to open, then group, tabs)
 smart-window-confirm-open-tab = Atvērt
@@ -136,9 +136,9 @@ smart-window-confirm-open-tabs =
 #   $count (number) - Number of tabs grouped
 smart-window-grouped-tabs-label =
     { $count ->
-        [one] Grupēta { $count } cilne
-        [zero] Grupētas { $count } cilnes
-       *[other] Grupētas { $count } cilnes
+        [one] Kopota { $count } cilne
+        [zero] Kopotas { $count } ciļņu
+       *[other] Kopotas { $count } cilnes
     }
 # Fallback name used in place of $label above when the model didn't provide
 # one for the tab group.
