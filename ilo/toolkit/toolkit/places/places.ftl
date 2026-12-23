@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu ti Pannanda
+places-bookmarks-toolbar-folder-title = Barras ti Pannanda
+places-other-bookmarks-folder-title = Dadduma Pannanda
+places-tags-folder-title = Etiketa
+places-mobile-bookmarks-folder-title = Maitutugot a Pannanda
+places-organizer-query-history = Pakasaritaan
+places-organizer-query-downloads = Pagipababaan
+places-organizer-query-all-bookmarks = Amin a Pannanda
 
 ## Containers generated when history is grouped by date
 
