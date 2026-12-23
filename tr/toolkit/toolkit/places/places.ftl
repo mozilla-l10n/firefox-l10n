@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Yer imleri menüsü
+places-bookmarks-toolbar-folder-title = Yer imleri araç çubuğu
+places-other-bookmarks-folder-title = Diğer yer imleri
+places-tags-folder-title = Etiketler
+places-mobile-bookmarks-folder-title = Mobil yer imleri
+places-organizer-query-history = Geçmiş
+places-organizer-query-downloads = İndirilenler
+places-organizer-query-all-bookmarks = Tüm yer imleri
 
 ## Containers generated when history is grouped by date
 
