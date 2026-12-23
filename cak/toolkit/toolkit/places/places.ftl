@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Kik'utsamaj taq Yaketal
+places-bookmarks-toolbar-folder-title = Rukajtz'ik samajib'äl
+places-other-bookmarks-folder-title = Ch'aqa' chik taq Yaketal
+places-tags-folder-title = Taq etal
+places-mobile-bookmarks-folder-title = Taq ruyaketal oyonib'äl
+places-organizer-query-history = Natab'äl
+places-organizer-query-downloads = Taq qasanïk
+places-organizer-query-all-bookmarks = Ronojel Yaketal
 
 ## Containers generated when history is grouped by date
 
