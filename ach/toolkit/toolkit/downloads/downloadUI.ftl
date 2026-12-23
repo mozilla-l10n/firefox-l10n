@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Yab Pwail ma Kete?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" obedo pwail ma cwale. Pwail ma cwale romo bedo ki kwidi onyo nyig coc ma rac ma romo balo kompiuta mamegi. Tii ki gwok kace i yabo pwail man. I moko ada ni i mito cako "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Gam
