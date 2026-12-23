@@ -232,6 +232,7 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = آپ اس سائٹ کے ساتھ غیر محفوظ طریقے سے جڑے ہوئے ہیں۔
 identity-connection-verified = آپ اس سائٹ کے ساتھ محفوظ طریقے سے جڑے ہوئے ہیں۔
 identity-ev-owner-label = تصدیق نامہ جاری کیا گیا:
+identity-cert-exception-overridden = آپ نے اس سائٹ کے لیے سیکیورٹی ایکسپشن ڈالی ہے۔
 identity-remove-cert-exception =
     .label = استثنا ہٹائیں
     .accesskey = R
@@ -246,6 +247,13 @@ identity-description-active-loaded = اس ویب سائٹ میں مواد شام
 identity-description-active-loaded-insecure = وہ معلومات جو آپ اس سائٹ کے ساتھ شیئر کرتے ہیں وہ دیگر لوگ دیکھ سکیں گے (جیسے کے پاس ورڈ، پیغامات، کریڈٹ کارڈ وغیرہ)۔
 identity-more-info-link-text =
     .label = مزید معلومات
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = توثیق کردہ برائے: { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }، { $country }
 identity-not-secure-tooltip = کنکشن محفوظ نہیں ہے
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
