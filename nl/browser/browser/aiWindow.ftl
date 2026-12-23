@@ -537,9 +537,9 @@ smartwindow-tasks-notification-match-title = Overeenkomst gevonden
 #   $pageCount (Number) - How many pages the monitor watches
 smartwindow-tasks-notification-match-body =
     { $pageCount ->
-        [1] { -smart-window-brand-name } heeft een overeenkomst gevonden op een pagina die u bekijkt.
-        [one] { -smart-window-brand-name } heeft een overeenkomst gevonden op een pagina die u bekijkt.
-       *[other] { -smart-window-brand-name } heeft een overeenkomst gevonden op pagina’s die u bekijkt.
+        [1] { -smart-window-brand-name } heeft een overeenkomst gevonden op een pagina die u volgt.
+        [one] { -smart-window-brand-name } heeft een overeenkomst gevonden op een pagina die u volgt.
+       *[other] { -smart-window-brand-name } heeft een overeenkomst gevonden op pagina’s die u volgt.
     }
 smartwindow-tasks-notification-snooze = Sluimeren
 smartwindow-tasks-notification-dismiss = Sluiten
