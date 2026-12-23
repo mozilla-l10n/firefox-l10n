@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menú dels marcapaginas
+places-bookmarks-toolbar-folder-title = Barra personala
+places-other-bookmarks-folder-title = Autres marcapaginas
+places-tags-folder-title = Etiquetas
+places-mobile-bookmarks-folder-title = Macapaginas del telefòn
+places-organizer-query-history = Istoric
+places-organizer-query-downloads = Telecargaments
+places-organizer-query-all-bookmarks = Totes los marcapaginas
 
 ## Containers generated when history is grouped by date
 
