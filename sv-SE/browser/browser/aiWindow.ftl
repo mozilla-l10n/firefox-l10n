@@ -546,15 +546,15 @@ smartwindow-tasks-notification-dismiss = Ignorera
 # watches a single page. The notification title is the monitor's name.
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
-smartwindow-tasks-notification-created-single-body = Bevakar { $site }. Du får ett meddelande som det här när det finns en match.
+smartwindow-tasks-notification-created-single-body = Bevakar { $site }. Du får ett meddelande som det här när det finns en matchning.
 # Same as above, for a monitor that watches more than one page.
 # Variables:
 #   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
 #   $extraCount (Number) - How many more pages the monitor watches besides $site
 smartwindow-tasks-notification-created-body =
     { $extraCount ->
-        [one] Bevakar { $site } och { $extraCount } annan sida. Du får ett meddelande som det här när det finns en match.
-       *[other] Bevakar nu { $site } och { $extraCount } andra sidor. Du får ett meddelande som det här när det finns en match.
+        [one] Bevakar { $site } och { $extraCount } annan sida. Du får ett meddelande som det här när det finns en matchning.
+       *[other] Bevakar nu { $site } och { $extraCount } andra sidor. Du får ett meddelande som det här när det finns en matchning.
     }
 # Desktop notification shown when a monitor pauses itself, either because it
 # went a long time without its condition being met or because it reached its
@@ -591,7 +591,7 @@ smartwindow-tasks-form-name =
 smartwindow-tasks-form-condition =
     .description = Beskriv i detalj förändringen du vill bevaka.
     .label = Meddela mig när
-    .placeholder = Exempel: Nya JBL Tune 670NC hörlurar för under $50 (ej renoverade). Recept för lasagne visas på bloggens hemsida.
+    .placeholder = Exempel: Nya JBL Tune 670NC-hörlurar för under $50 (ej renoverade). Recept för lasagne visas på bloggens hemsida.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =

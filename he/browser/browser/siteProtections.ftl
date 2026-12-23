@@ -59,7 +59,7 @@ protections-blocking-cookies-unvisited =
 protections-blocking-tracking-content =
     .title = תוכן מעקב חסום
 protections-blocking-social-media-trackers =
-    .title = רכיבי מעקב של מדיה חברתית חסומים
+    .title = רכיבי מעקב של רשתות חברתיות חסומים
 
 ## Footer and Milestones sections in the Protections Panel
 ## Variables:

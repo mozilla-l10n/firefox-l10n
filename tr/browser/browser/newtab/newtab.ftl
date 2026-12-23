@@ -2009,7 +2009,7 @@ newtab-clock-widget-custom-city-input =
 newtab-clock-widget-custom-timezone-input =
     .aria-label = Saat dilimi
     .label = Saat dilimi
-    .placeholder = Şehre, saat dilimine veya UTC farklılığına göre ara
+    .placeholder = Şehre, saat dilimine veya UTC farkına göre ara
 newtab-clock-widget-custom-zone-results =
     .aria-label = Saat dilimi sonuçları
 # Shown in the time-zone picker when the search matches no time zones.

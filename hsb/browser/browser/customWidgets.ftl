@@ -74,3 +74,14 @@ widget-studio-sign-in-button =
     .label = Přizjewić
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Tutón měsac
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } je hotowy k wužiwanju.
+    .title = Waš asistent je hotowy.

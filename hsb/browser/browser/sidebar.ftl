@@ -359,6 +359,11 @@ sidebar-opentabs-window-header =
     .heading = Wokno { $winID }
 sidebar-bookmarks-title = Zapołožki
 
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Wo swójskich asistentach
+
 ## Labels for the synced tabs panel
 
 # Context menu item that opens a copy of a tab group from another device in

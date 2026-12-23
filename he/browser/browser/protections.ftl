@@ -40,7 +40,7 @@ graph-today = היום
 # This string is used to describe the graph for screenreader users.
 graph-legend-description = גרף המכיל את המספר הכולל של כל סוג של רכיב מעקב שנחסם השבוע.
 social-tab-title = רכיבי מעקב של רשתות חברתיות
-social-tab-contant = רשתות חברתיות מציבות רכיבי מעקב באתרים אחרים כדי לעקוב אחר מה שהינך עושה ורואה ברשת. זה מאפשר לחברות המדיה החברתית ללמוד עליך מעבר למה שבחרת לשתף בפרופילי המדיה החברתית שלך. <a data-l10n-name="learn-more-link">מידע נוסף</a>
+social-tab-contant = רשתות חברתיות מציבות רכיבי מעקב באתרים אחרים כדי לעקוב אחר מה שהינך עושה ורואה ברשת. זה מאפשר לחברות הרשתות החברתיות ללמוד עליך מעבר למה שבחרת לשתף בפרופילי הרשתות החברתיות שלך. <a data-l10n-name="learn-more-link">מידע נוסף</a>
 cookie-tab-title = עוגיות מעקב חוצות אתרים
 cookie-tab-content = עוגיות אלו עוקבות אחריך מאתר לאתר כדי לאסוף נתונים על הפעילויות המקוונות שלך. הן נוצרות על־ידי גורמי צד שלישי כמו מפרסמים וחברות אנליטיות. חסימת עוגיות מעקב חוצות אתרים מפחיתה את מספר הפרסומות שעוקבות אחריך. <a data-l10n-name="learn-more-link">מידע נוסף</a>
 tracker-tab-title = תוכן מעקב
@@ -167,10 +167,10 @@ monitor-resolve-breaches-link = טיפול בדליפות
 bar-tooltip-social =
     .aria-label =
         { $count ->
-            [one] רכיב מעקב אחד של מדיה חברתית ({ $percentage }%)
-           *[other] { $count } רכיבי מעקב של מדיה חברתית ({ $percentage }%)
+            [one] רכיב מעקב אחד של רשת חברתית ({ $percentage }%)
+           *[other] { $count } רכיבי מעקב של רשתות חברתיות ({ $percentage }%)
         }
-    .title = רכיבי מעקב של מדיה חברתית
+    .title = רכיבי מעקב של רשתות חברתיות
 bar-tooltip-cookie =
     .aria-label =
         { $count ->

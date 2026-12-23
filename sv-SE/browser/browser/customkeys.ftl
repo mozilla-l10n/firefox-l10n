@@ -112,10 +112,10 @@ customkeys-key-system-assigned =
 customkeys-conflict-confirm-title = Ta bort en annan genväg?
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
-customkeys-conflict-confirm-body = Den här nyckeln används redan av “{ $conflict }”.
+customkeys-conflict-confirm-body = Den här tangenten används redan av “{ $conflict }”.
 customkeys-conflict-confirm-button-confirm = Använd ändå
 customkeys-conflict-confirm-button-cancel = Avbryt
-customkeys-conflict-unusable-title = Nyckeln kan inte användas
+customkeys-conflict-unusable-title = Tangenten kan inte användas
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
 customkeys-conflict-unusable-body = Den här nyckeln används redan av “{ $conflict }” och kan inte användas.

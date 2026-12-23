@@ -54,3 +54,10 @@ toolbox-local-mode-notice-add-to-settings-button = Nastajenjam přidać
 toolbox-local-mode-notice-try-it-button = Wupruwujće jón
 toolbox-local-mode-notice-navigate-to-existing-mapping = K eksistowacemu přirjadowanju nawigěrować
 toolbox-local-mode-notice-always-hide = Hižo so njepokazać
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Pokročujće z kedźbliwosću
+toolbox-onboarding-page-checkbox-label = Warnować, hdyž so pospytuje, nastroje wuwiwarjow wočinić
+toolbox-onboarding-page-accept-button = Riziko akceptować a nastroje wuwiwarjow wočinić
