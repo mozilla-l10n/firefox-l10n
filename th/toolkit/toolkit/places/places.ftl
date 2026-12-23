@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = เมนูที่คั่นหน้า
+places-bookmarks-toolbar-folder-title = แถบเครื่องมือที่คั่นหน้า
+places-other-bookmarks-folder-title = ที่คั่นหน้าอื่น ๆ
+places-tags-folder-title = ป้ายกำกับ
+places-mobile-bookmarks-folder-title = ที่คั่นหน้าในมือถือ
+places-organizer-query-history = ประวัติ
+places-organizer-query-downloads = การดาวน์โหลด
+places-organizer-query-all-bookmarks = ที่คั่นหน้าทั้งหมด
 
 ## Containers generated when history is grouped by date
 
