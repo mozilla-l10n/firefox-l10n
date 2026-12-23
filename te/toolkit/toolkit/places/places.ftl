@@ -8,6 +8,9 @@
 
 ## Containers generated when history is grouped by date
 
+places-history-age-today = ఈరోజు
+places-history-age-yesterday = నిన్న
+places-history-age-this-month = ఈ నెల
 
 ##
 
