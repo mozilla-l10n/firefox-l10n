@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Yer imleri menüsü
+places-bookmarks-toolbar-folder-title = Yer imleri alet çubuğu dizini
+places-other-bookmarks-folder-title = Diger Saifeimleri
+places-tags-folder-title = Nişanlar
+places-mobile-bookmarks-folder-title = Mobil Saifeimleri
+places-organizer-query-history = Keçmiş
+places-organizer-query-downloads = Endirmeler
+places-organizer-query-all-bookmarks = Saife-imleriniñ Episi
 
 ## Containers generated when history is grouped by date
 
