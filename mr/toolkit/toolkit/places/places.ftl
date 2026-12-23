@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = वाचनखूणा मेनू
+places-bookmarks-toolbar-folder-title = वाचनखूणा साधनपट्टी
+places-other-bookmarks-folder-title = इतर वाचनखूणा
+places-tags-folder-title = टॅग
+places-mobile-bookmarks-folder-title = मोबाईल वाचनखूणा
+places-organizer-query-history = इतिहास
+places-organizer-query-downloads = डाउनलोड
+places-organizer-query-all-bookmarks = सर्व वाचनखूणा
 
 ## Containers generated when history is grouped by date
 
