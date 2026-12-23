@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Nabídka záložek
+places-bookmarks-toolbar-folder-title = Lišta záložek
+places-other-bookmarks-folder-title = Ostatní záložky
+places-tags-folder-title = Štítky
+places-mobile-bookmarks-folder-title = Záložky z mobilu
+places-organizer-query-history = Historie
+places-organizer-query-downloads = Stahování
+places-organizer-query-all-bookmarks = Všechny záložky
 
 ## Containers generated when history is grouped by date
 
