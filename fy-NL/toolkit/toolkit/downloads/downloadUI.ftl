@@ -85,3 +85,6 @@ download-ui-file-executable-security-warning-title = Utfierber bestân iepenje?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = ‘{ $executable }’ is in útfierber bestân. Utfierbere bestannen kinne firussen of oare koade befetsje dy’t skealik wêze kinne foar jo kompjûter. Wês foarsichtich mei it iepenjen fan dit bestân. Binne jo wis dat jo ‘{ $executable }’ starte wolle?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Myn Downloads
