@@ -239,7 +239,7 @@ ipprotection-locations-subview-promo-button = Obter a { -mozilla-vpn-brand-name 
 #   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
 ipprotection-locations-subview-set-default-promo =
     .heading = Mais localizações. Mais proteção.
-    .message = Predefina a { -brand-short-name } e obtenha mais { $count } localizações. As suas ligações abrem aqui, onde a VPN está incorporada.
+    .message = Predefina o { -brand-short-name } e obtenha mais { $count } localizações. As suas ligações abrem aqui, onde a VPN está incorporada.
 ipprotection-locations-subview-set-default-promo-button = Abrir ligações com o { -brand-short-name }
 
 ## VPN paused state
