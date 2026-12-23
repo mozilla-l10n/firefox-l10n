@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Clàr-taice nan comharra-lìn
+places-bookmarks-toolbar-folder-title = Bàr nan comharran-lìn
+places-other-bookmarks-folder-title = Comharran-lìn eile
+places-tags-folder-title = Tagaichean
+places-mobile-bookmarks-folder-title = Comharran-lìn mobile
+places-organizer-query-history = Eachdraidh
+places-organizer-query-downloads = Luchdaidhean a-nuas
+places-organizer-query-all-bookmarks = A h-uile comharra-lìn
 
 ## Containers generated when history is grouped by date
 
