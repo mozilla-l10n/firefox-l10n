@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Cinnteach a thaobh fosgladh
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = 'S e faidhle so-ghnìomhaichte a tha ann an "{ $executable }". Dh'fhaodadh bìorasan no còd droch rùnach eile a bhith ann am faidhlichean so-ghnìomhaichte 's faodaidh iad an coimpiutair agad a mhilleadh. Bi faiceallach le fosgladh an fhaidhle seo. A bheil thu cinnteach gu bheil thu airson "{ $executable }" a chur a dhol?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Luchdaidhean a-nuas
