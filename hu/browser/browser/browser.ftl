@@ -547,6 +547,16 @@ identity-description-tls-key-logging-heading = A kapcsolata nem biztos, hogy pri
 identity-description-tls-key-logging-message = Egy alkalmazás vagy szolgáltatás láthatja a titkosított forgalmát erről az oldalról.
 identity-more-info-link-text =
     .label = További tudnivalók
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Ellenőrizte: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Tanúsítvány kiállítva ennek: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = A kapcsolat nem biztonságos
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
