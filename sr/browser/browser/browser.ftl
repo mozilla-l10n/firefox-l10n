@@ -526,6 +526,16 @@ identity-description-tls-key-logging-heading = Ваша веза можда ни
 identity-description-tls-key-logging-message = Неки програм или услуга можда могу видети ваш шифрован саобраћај са ове странице.
 identity-more-info-link-text =
     .label = Више информација
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Проверио { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Сертификат издан: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Веза није безбедна
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
