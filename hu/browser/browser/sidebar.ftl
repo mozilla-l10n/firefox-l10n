@@ -370,6 +370,8 @@ sidebar-bookmarks-title = Könyvjelzők
 
 # Opens Mozilla Connect to share feedback about custom widgets.
 widget-studio-menu-share-feedback = Visszajelzés megosztása
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Egyéni kisalkalmazások névjegye
 
 ## Labels for the synced tabs panel
 
