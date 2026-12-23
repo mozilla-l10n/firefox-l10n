@@ -111,7 +111,7 @@ policy-Homepage = Ställ in och eventuellt lås startsidan.
 policy-HttpAllowlist = Ursprung som inte kommer att uppgraderas till HTTPS.
 policy-HttpsOnlyMode = Tillåt endast HTTPS-läge.
 policy-InstallAddonsPermission = Tillåt vissa webbplatser att installera tillägg.
-policy-IPProtectionAvailable = Förhindra att inbyggt VPN från att vara tillgängligt för användarna.
+policy-IPProtectionAvailable = Förhindra att inbyggt VPN är tillgängligt för användarna.
 policy-LegacyProfiles = Inaktivera funktionen som framtvingar en separat profil för varje installation
 
 ## Do not translate "SameSite", it's the name of a cookie attribute.
@@ -122,7 +122,7 @@ policy-LegacySameSiteCookieBehaviorEnabledForDomainList = Återgå till föråld
 ##
 
 policy-LocalFileLinks = Tillåt specifika webbplatser att länka till lokala filer.
-policy-LocalNetworkAccess = Aktivera eller inaktivera kontroller av lokala nätverksåtkomst.
+policy-LocalNetworkAccess = Aktivera eller inaktivera kontroller av lokal nätverksåtkomst.
 policy-ManagedBookmarks = Konfigurerar en lista över bokmärken som hanteras av en administratör som inte kan ändras av användaren.
 policy-ManualAppUpdateOnly = Tillåt endast manuella uppdateringar och meddela inte användaren om uppdateringar.
 policy-PrimaryPassword = Kräv eller förhindra användandet av ett huvudlösenord.
@@ -144,7 +144,7 @@ policy-PostQuantumKeyAgreementEnabled = Aktivera post-quantum nyckelöverenskomm
 policy-PDFjs = Inaktivera eller konfigurera PDF.js, den inbyggda PDF-visaren i { -brand-short-name }
 policy-Permissions2 = Konfigurera behörigheter för kamera, mikrofon, plats, aviseringar och autoplay.
 policy-PictureInPicture = Aktivera eller inaktivera bild-i-bild.
-policy-PopupBlocking2 = Tillåt vissa webbplatser visa popup-fönster och omdirigeras av ramar från tredje part.
+policy-PopupBlocking2 = Tillåt vissa webbplatser att visa popup-fönster och omdirigeras av ramar från tredje part.
 policy-Preferences = Ställ in och lås värdet för en delmängd av inställningar.
 policy-PrivateBrowsingModeAvailability = Ange tillgänglighet för privat surfläge.
 policy-PromptForDownloadLocation = Fråga var du ska spara filer när du laddar ner.

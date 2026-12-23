@@ -220,8 +220,8 @@ properties-general-size =
 media-animated-image-type =
     .value =
         { $frames ->
-            [one] { $type } bild (animerad, { $frames } ram)
-           *[other] { $type } bild (animerad, { $frames } ramar)
+            [one] { $type } bild (animerad, { $frames } bildruta)
+           *[other] { $type } bild (animerad, { $frames } bildrutor)
         }
 # This string is used to display the type of
 # an image

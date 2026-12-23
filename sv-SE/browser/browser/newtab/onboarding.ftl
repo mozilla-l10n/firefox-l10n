@@ -368,7 +368,7 @@ onboarding-existing-tabs-subtitle = Prova dina flikar på sidan. Växla när du 
 onboarding-existing-vertical-tabs-label = Prova vertikala flikar
 onboarding-flair-text = Nytt!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
-onboarding-existing-horizontal-tabs-label = Beåll horisontella flikar
+onboarding-existing-horizontal-tabs-label = Behåll horisontella flikar
 # Tooltip displayed on hover for vertical tabs image
 onboarding-vertical-tabs-tooltip =
     .title = Ett webbläsarfönster som visar flikar längs sidan av skärmen som en del av sidofältet i { -brand-shorter-name }.
@@ -382,7 +382,7 @@ onboarding-horizontal-tabs-tooltip =
 onboarding-horizontal-tabs-description =
     .aria-description = Ett webbläsarfönster som visar flikar längst upp.
 # Additional setup card for setting up aichatbot in the sidebar
-onboarding-genai-sidebar-title = Testa en AI chatbot i sidofältet
+onboarding-genai-sidebar-title = Testa en AI-chatbot i sidofältet
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
 onboarding-genai-sidebar-subtitle = Sammanfatta webbinnehåll, brainstorma idéer, skapa utkast — allt när du surfar. Välj bland flera leverantörer. Byt när som helst. <a data-l10n-name="learn-more">Läs mer</a>
 onboarding-genai-sidebar-primary-button = Välj en chatbot
@@ -434,7 +434,7 @@ multi-profile-callout-cta = Skapa en profil
 # If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
 desktop-to-mobile-headline = Ladda ner, synkronisera och kör!
 # The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
-desktop-to-mobile-subtitle = Skanna QR-koden för att ladda ner { -brand-product-name } för mobil. När du har installerat den, välj "Synkronisera till mobil" för att komma åt dina lösenord, bokmärken och mer när du är på språng.
+desktop-to-mobile-subtitle = Skanna QR-koden för att ladda ner { -brand-product-name } för mobil. När du har installerat den, välj "Synka till mobil" för att komma åt dina lösenord, bokmärken och mer när du är på språng.
 dismiss-button-label = Ignorera
 sync-to-mobile-button-label = Synka till mobil
 desktop-to-mobile-qr-code-alt =
@@ -621,7 +621,7 @@ smartwindow-existing-user-fx-tou-go-back = Gå tillbaka
 ## Smart Window about:welcome screen
 
 smartwindow-onboarding-title = Gör { -smart-window-brand-name } till ditt favoritställe
-smartwindow-onboarding-subtitle = Sammanfatta, jämföra och ställ frågor utan problem.
+smartwindow-onboarding-subtitle = Sammanfatta, jämför och ställ frågor utan problem.
 smartwindow-onboarding-primary-button = Fortsätt
 # Kit is referring to the Firefox mascot
 smartwindow-onboarding-image-alt =
