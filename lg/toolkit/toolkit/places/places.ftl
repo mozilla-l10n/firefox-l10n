@@ -5,6 +5,9 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Obulambe Obulondwako
+places-bookmarks-toolbar-folder-title = Akabawo Kebikola
+places-tags-folder-title = Ta'aga
 
 ## Containers generated when history is grouped by date
 
