@@ -8,6 +8,9 @@
 
 ## Containers generated when history is grouped by date
 
+places-history-age-today = අද
+places-history-age-yesterday = ඊයේ
+places-history-age-this-month = මෙම මස
 
 ##
 
