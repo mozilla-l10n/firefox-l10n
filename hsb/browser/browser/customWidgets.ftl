@@ -44,6 +44,7 @@ widget-studio-card-menu-delete = Zhašeć
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-delete-confirm-title = { $name } zhašeć?
+widget-studio-delete-confirm-message = To asistent a jeho daty na přeco z { -brand-short-name } zhaša.
 widget-studio-delete-confirm-button =
     .label = Zhašeć
 

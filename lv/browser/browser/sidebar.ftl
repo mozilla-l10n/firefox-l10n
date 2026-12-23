@@ -369,7 +369,7 @@ sidebar-bookmarks-title = Grāmatzīmes
 ## Menu in the header of the Custom Widgets sidebar.
 
 # Opens Mozilla Connect to share feedback about custom widgets.
-widget-studio-menu-share-feedback = Kopīgot atsauksmi
+widget-studio-menu-share-feedback = Dalīties ar atsauksmi
 # Opens the support page about custom widgets.
 widget-studio-menu-about = Par pielāgotajiem logrīkiem
 

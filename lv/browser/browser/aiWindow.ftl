@@ -804,7 +804,7 @@ smartwindow-tasks-chat-watching-weekly = Es pārbaudīšu { $monitorName } ik ne
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
-smartwindow-tasks-chat-deleted = Esmu pārtraucu vērot { $monitorName } un noņēmu šo uzdevumu.
+smartwindow-tasks-chat-deleted = Es pārtraucu vērot { $monitorName } un noņēmu šo uzdevumu.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = Atcelts. Vai ir vēl kaut kas, ar ko varu palīdzēt?
 # Change-history row on a monitor card in chat when the check did not meet the task.
@@ -836,9 +836,9 @@ smartwindow-tasks-history-could-not-check = Nevarēja pārbaudīt
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
-smartwindow-tasks-history-error-network = { -smart-window-brand-name } neizdevās izveidot savienojumu ar šo lapu, tāpēc salīdzināšana nenotika. Nākamais mēģinājums tiks veikts šī uzdevuma nākamajā ieplānotajā izpildes reizē.
-smartwindow-tasks-history-error-timeout = Lapa neatbildēja laikus. Nākamais šī uzdevuma mēģinājums notiks ieplānotajā laikā.
-smartwindow-tasks-history-error-budget = { -smart-window-brand-name } ir sasniedzis nedēļas pārbaužu limitu. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } neizdevās izveidot savienojumu ar šo lapu, nekas netika salīdzināts. Šis uzdevums mēģinās atkal tā nākamajā paredzētajā izpildīšanas reizē.
+smartwindow-tasks-history-error-timeout = Lapa pārāk ilgi neatbildēja. Šis uzdevums mēģinās atkal tā nākamajā paredzētajā izpildīšanās reizē.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } ir sasniedzis tā nedēļas pārbaužu ierobežojumu. Šis uzdevums mēģinās atkal tā nākamajā paredzētajā izpildīšanās reizē.
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } pašlaik ir sasniedzis pieprasījumu limitu. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.
 smartwindow-tasks-history-error-too-large = Lapas saturs bija pārāk apjomīgs, lai to salīdzinātu vienā pārbaudē. Nākamajā ieplānotajā laikā šis uzdevums mēģinās vēlreiz.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } pašlaik ir pilnībā noslogots. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.

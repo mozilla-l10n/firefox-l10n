@@ -186,6 +186,8 @@ ip-protection-auto-on-promo-button = Tute nastajenje wužiwać
 ip-protection-site-rules-button-2 =
     .description = Nastajće prawidła, zo byšće VPN awtomatisce zmóžnił abo znjemóžnił.
     .label = Prawidła VPN rjadować
+ip-protection-auto-on-toggle =
+    .label = VPN přeco zmóžnić, hdyž so { -brand-short-name } startuje
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

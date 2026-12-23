@@ -1960,8 +1960,8 @@ trustpanel-list-label-tracking-content = Izsekojošs saturs
 trustpanel-list-label-fingerprinter =
     { $count ->
         [zero] { $count } lietotājus nosakošu datu vācēju
-        [one] { $count } lietotājus nosakošu datu vācējs
-       *[other] { $count } lietotājus nosakošu datu vācēji
+        [one] { $count } lietotājus nosakošs datu vācējs
+       *[other] { $count } lietotājus nosakoši datu vācēji
     }
 trustpanel-list-label-social-tracking =
     { $count ->
@@ -2016,13 +2016,13 @@ trustpanel-fingerprinter-blocking-tab-header =
     { $count ->
         [zero] { -brand-product-name } aizturēja { $count } lietotājus nosakošu datu vācēju
         [one] { -brand-product-name } aizturēja { $count } lietotājus nosakošu datu vācēju
-       *[other] { -brand-product-name } aizturēja { $count } lietotājus nosakošu datu vācējus
+       *[other] { -brand-product-name } aizturēja { $count } lietotājus nosakošus datu vācējus
     }
 trustpanel-fingerprinter-not-blocking-tab-header =
     { $count ->
         [zero] { -brand-product-name } atļāva { $count } lietotājus nosakošu datu vācēju
         [one] { -brand-product-name } atļāva { $count } lietotājus nosakošu datu vācēju
-       *[other] { -brand-product-name } atļāva { $count } lietotājus nosakošu datu vācējus
+       *[other] { -brand-product-name } atļāva { $count } lietotājus nosakošus datu vācējus
     }
 trustpanel-fingerprinter-list-header = Šīs vietnes mēģina noņemt jūsu pirkstu nospiedumus:
 trustpanel-cryptominer-blocking-tab-header =

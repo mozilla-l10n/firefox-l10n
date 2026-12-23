@@ -47,7 +47,7 @@ cookie-tab-title = Starpvietņu izsekošanas sīkdatnes
 cookie-tab-content = Šīs sīkdatnes seko Tev no vietnes uz vietni, lai ievāktu datus par to, ko dari tiešsaistē. Tās uzstāda trešās puses, piemēram, reklāmdevēji un izpētes uzņēmumi. Starpvietņu izsekošanas sīkdatņu aizturēšana samazina Tev sekojošo reklāmu skaitu. <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
 tracker-tab-title = Izsekošanas saturs
 tracker-tab-description = Vietnes var ielādēt ārējas reklāmas, videoklipus un citu saturu ar izsekošanas kodu. Izsekošanas satura liegšana var palīdzēt vietnēm ielādēties ātrāk, taču dažas pogas, veidlapas un pieteikšanās lauki var nedarboties. <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
-fingerprinter-tab-title = Ciparnospiedumi
+fingerprinter-tab-title = Lietotājus nosakošu datu vācēji
 fingerprinter-tab-content = Ciparnospiedumi apkopo iestatījumus no pārlūka un datora, lai izveidotu Tevis raksturojumu. Ar šo ciparnospiedumu viņi var izsekot Tevi dažādās tīmekļvietnēs. <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
 cryptominer-tab-title = Kriptovalūtu ieguves rīki
 cryptominer-tab-content = Kriptovalūtu ieguvēji izmanto sistēmas skaitļošanas jaudu, lai iegūtu ciparu naudu. Kriptovalūtu ieguvēju skripti iztukšo akumulatoru, palēnina datora darbību un var palielināt rēķinu par elektrību. <a data-l10n-name="learn-more-link">Uzzināt vairāk</a>
