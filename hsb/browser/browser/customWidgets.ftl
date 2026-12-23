@@ -103,6 +103,9 @@ widget-composer-tip-refine = Móžeće swój asistent dale optimować, po tym zo
 widget-composer-example-plants =
     .label = Plan za powodźowanje rostlinow
     .prompt = Wutworće plan za powodźowanje rostlinow, kotryž z třomi rostlinami, kotrež su na rjedźe: monstera kóžde 7 dnjow, bazilik kóždej 2 dnjej a kaktus kóžde 3 tydźenje. Móžu rostliny přidać, wobdźěłać a wotstronić a te, kotrež powodźuju, wothóčkować.
+widget-composer-example-books =
+    .label = Čitanski protokol za knihi
+    .prompt = Wutworće čitanski protokol za knihi, kotryž z Hordosć a předsudk na stronje 120 z 432 a Hobit jako dokónčeny z 5 hwěžkami startuje. Móžu knihi přidać, wobdźěłać a wotstronić, swoju stronu aktualizować a dokónčene knihi pohódnoćić.
 
 ##
 
