@@ -496,6 +496,16 @@ identity-description-active-loaded = เว็บไซต์นี้ประ�
 identity-description-active-loaded-insecure = ข้อมูลที่คุณแบ่งปันกับไซต์นี้สามารถดูได้โดยผู้อื่น (เช่น รหัสผ่าน, ข้อความ, บัตรเครดิต ฯลฯ)
 identity-more-info-link-text =
     .label = ข้อมูลเพิ่มเติม
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = ยืนยันโดย: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = ออกใบรับรองให้กับ: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = การเชื่อมต่อไม่ปลอดภัย
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
