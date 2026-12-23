@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Könyvjelzők menü
+places-bookmarks-toolbar-folder-title = Könyvjelzők eszköztár
+places-other-bookmarks-folder-title = Más könyvjelzők
+places-tags-folder-title = Címkék
+places-mobile-bookmarks-folder-title = Mobilos könyvjelzők
+places-organizer-query-history = Előzmények
+places-organizer-query-downloads = Letöltések
+places-organizer-query-all-bookmarks = Minden könyvjelző
 
 ## Containers generated when history is grouped by date
 
