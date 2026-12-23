@@ -545,6 +545,16 @@ identity-description-tls-key-logging-heading = Yhteytesi ei välttämättä ole 
 identity-description-tls-key-logging-message = Sovellus tai palvelu saattaa nähdä salatun liikenteesi tältä sivustolta.
 identity-more-info-link-text =
     .label = Lisätietoja
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Todentaja: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Varmenne myönnetty taholle: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Yhteys ei ole suojattu
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
