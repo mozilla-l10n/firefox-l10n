@@ -129,6 +129,8 @@ widget-studio-sign-in-title = Přizjewće so, zo byšće swójske asistenty wutw
 widget-studio-sign-in-description = Wuwiwajće wužitne nastroje za swoju startowu stronu abo bóčnicu.
 widget-studio-sign-in-button =
     .label = Přizjewić
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Přesćěhowak zwučenosćow z protyku
 # Decoration only: a small preview of a habit tracker widget.
 # Variables:
 #   $days (number) - Number of days in a row the habit was completed.

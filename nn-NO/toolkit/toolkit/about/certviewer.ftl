@@ -78,6 +78,12 @@ certificate-viewer-user-id = Brukar-ID
 certificate-viewer-domain-component = Domenekomponent
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Tittel
+# The initials of a person's name.
+certificate-viewer-initials = Initialar
+certificate-viewer-pseudonym = Pseudonym
+certificate-viewer-description = Skildring
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
 # A name in an X.500 directory, used as an alternative name of the certificate subject.
 certificate-viewer-directory-name = Katalognamn
 # An object identifier (OID) registered as an alternative name of the certificate subject.
