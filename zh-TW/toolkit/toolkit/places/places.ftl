@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = 書籤選單
+places-bookmarks-toolbar-folder-title = 書籤工具列
+places-other-bookmarks-folder-title = 其他書籤
+places-tags-folder-title = 標籤
+places-mobile-bookmarks-folder-title = 行動書籤
+places-organizer-query-history = 瀏覽紀錄
+places-organizer-query-downloads = 下載項目
+places-organizer-query-all-bookmarks = 所有書籤
 
 ## Containers generated when history is grouped by date
 
