@@ -16,3 +16,5 @@ places-history-age-this-month = Энэ сард
 
 ##
 
+# Container for local files, used when history is grouped by site.
+places-history-local-files = (дотоод файл)
