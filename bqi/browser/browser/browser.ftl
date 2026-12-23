@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = یک رسۊوی…
     .accesskey = ی
+
+##
+
 urlbar-identity-button =
     .aria-label = نیشتن دووسمندیا وبگه
 
@@ -543,6 +546,17 @@ identity-description-tls-key-logging-heading = گاشڌ منپیز ایسا سی
 identity-description-tls-key-logging-message = گاشڌ ی برنومه یا سرویس ترسته بۊ ترافیک رزم ناهاڌه بیڌه ایسا ز ای وبگه ن بنیره.
 identity-more-info-link-text =
     .label = دووسمندیا قلوه
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = تاییڌ وابیڌه و دست { $issuer }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }، { $country }
+identity-not-secure-tooltip = منپیز ٱمن نؽڌ
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = وردنی ({ $extensionName })
 
 ## Window controls
 
@@ -775,6 +789,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · هؽزگری وابیڌه
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = پۊرسیڌن
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the result is bookmarked. The date will be
 # formatted as an absolute date like: "11 May", "11 May 2026"
 # Variables:
@@ -1307,6 +1326,10 @@ dynamic-shortcut-tooltip-zoom-in = گپ نمایی ({ $shortcut })
 dynamic-shortcut-tooltip-zoom-out = کۊچیر نمایی ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = آلشت وزعیت نما خۊندنی ({ $shortcut })
 
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1430,6 +1453,9 @@ picture-in-picture-move-toggle-left =
     .accesskey = L
 
 ##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1673,6 +1699,13 @@ file-picker-crashed-open = نیمدری پسند فایل ویندووز کرش 
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = نیمدری پسند فایل ویندووز کرش کرد. فایل من تور { $path } زفت ابۊ.
 file-picker-crashed-save-nowhere = نیمدری پسند فایل ویندووز کرش کرد. دوبلگه پؽش فرز ن نجوست؛ فایل زفت نؽبۊ.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = نشووݩ داڌن من دوبلگه
     .accessKey = F
@@ -1748,6 +1781,9 @@ trustpanel-blocker-see-trackers-button = سیل کردن رڌجۊرا
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = زفت وابیڌنا جلاو رڌجۊری سی { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1856,6 +1892,9 @@ trustpanel-blocker-section-header2 =
        *[other] <span data-l10n-name="count">{ $count }</span> رڌجۊر من ای وبگه مسدۊد وابین
     }
 
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
@@ -1863,6 +1902,9 @@ trustpanel-blocker-section-header2 =
 trustpanel-site-issue-step-extensions = وردنی یل
 trustpanel-site-issue-step-vpn = VPN منی
 trustpanel-site-issue-step-etp = زفت وابیڌن پؽش رئڌه جلاو رڌجۊری
+
+##  $count (String): the number of trackers blocked.
+
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
