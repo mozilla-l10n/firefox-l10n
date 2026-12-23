@@ -92,6 +92,7 @@ widget-composer-examples-intro = Započńće z tutymi přikładami abo pisajće 
 
 widget-composer-tip =
     .heading = Wjace podrobnosćow za lěpše asistenty
+widget-composer-tip-describe = Wopisujće, štož ma činić a pokazać, na přikład „Slěduj mojemu čitanju, započinajo z Drakulu. Pokazaj čitanski pokrok a pohódnoćenja.“
 
 ##
 
