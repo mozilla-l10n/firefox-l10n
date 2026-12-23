@@ -18,13 +18,13 @@ browser-neterror-short-desc-proxy-connect-failure = Konfigurācija liek { -brand
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
-browser-neterror-short-desc-file-not-found = { -brand-short-name } nevar atrast datni { $url }.
+browser-neterror-short-desc-file-not-found = { -brand-short-name } nevar { $url } atrast datni.
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $hostname (String) - The host name of the server, e.g. "example.com".
 
-browser-neterror-short-desc-dns-not-found = Nevar savienoties ar serveri { $hostname }.
+browser-neterror-short-desc-dns-not-found = Nevar izveidot savienojumu ar serveri { $hostname }.
 browser-neterror-short-desc-net-timeout = Serveris { $hostname } pārāk ilgi neatbild.
 
 ## Short descriptions of page load errors
@@ -32,7 +32,7 @@ browser-neterror-short-desc-net-timeout = Serveris { $hostname } pārāk ilgi ne
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } nevar izveidot savienojumu ar serveri { $hostAndPort }.
-browser-neterror-short-desc-net-interrupt = Savienojums ar { $hostAndPort } tika pārtraukts lapas ielādes laikā.
+browser-neterror-short-desc-net-interrupt = Savienojums ar { $hostAndPort } tika pārtraukts lapas ielādēšanas laikā.
 
 ## Short descriptions of page load errors
 ## Variables:

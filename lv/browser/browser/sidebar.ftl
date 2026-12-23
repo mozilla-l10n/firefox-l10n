@@ -378,7 +378,7 @@ widget-studio-menu-about = Par pielāgotajiem logrīkiem
 # Context menu item that opens a copy of a tab group from another device in
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
-    .label = Dublēt šajā ierīcē
+    .label = Pavairot šajā ierīcē
 # Variables:
 #   $linkCount (Number) - The number of links in the tab group.
 sidebar-syncedtabs-context-copy-tab-group-links =

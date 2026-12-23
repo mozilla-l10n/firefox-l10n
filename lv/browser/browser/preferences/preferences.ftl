@@ -1113,11 +1113,11 @@ containers-site-row-with-subdomains = Ieskaitot apakšdomēnus
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =
-    .title = Mainīt { $site }
+    .title = Labot { $site }
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-remove-button2 =
-    .title = Dzēst { $site }
+    .title = Izdzēst { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
