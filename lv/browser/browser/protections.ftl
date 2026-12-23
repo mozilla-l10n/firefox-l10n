@@ -23,7 +23,7 @@ graph-total-tracker-summary =
 # Text displayed instead of the graph when in Private Mode
 graph-private-window = { -brand-short-name } turpina aizturēt izsekotājus privātajos logos, taču nesaglabā ierakstus par to, kas tika aizturēts.
 # Weekly summary of the graph when the graph is empty in Private Mode
-graph-week-summary-private-window = Izsekotāji, ko šonedēļ bloķēja { -brand-short-name }
+graph-week-summary-private-window = { -brand-short-name } šonedēļ aizturētie izsekotāji
 protection-report-webpage-title = Aizsardzības informācijas panelis
 protection-report-page-content-title = Aizsardzības informācijas panelis
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.

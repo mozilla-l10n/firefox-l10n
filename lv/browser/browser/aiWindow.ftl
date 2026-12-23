@@ -843,8 +843,8 @@ smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } pašla
 smartwindow-tasks-history-error-too-large = Lapas saturs bija pārāk apjomīgs, lai to salīdzinātu vienā pārbaudē. Nākamajā ieplānotajā laikā šis uzdevums mēģinās vēlreiz.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } pašlaik ir pilnībā noslogots. Šo uzdevumu mēģinās izpildīt vēlreiz nākamajā ieplānotajā laikā.
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } īslaicīgi apstrādā pārāk daudz pieprasījumu. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
-smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } īslaicīgi bloķēja pieprasījumus no jūsu savienojuma. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
-smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } bloķēja šo pieprasījumu drošības apsvērumu dēļ. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } īslaicīgi liedza pieprasījumus no pašreizējā savienojuma. Šis uzdevums mēģinās atkal nākamajā paredzētajā izpildīšanās reizē.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } liedza šo pieprasījumu drošības apsvērumu dēļ. Šis uzdevums mēģinās atkal nākamajā paredzētajā izpildīšanās reizē.
 smartwindow-tasks-history-error-request = { -smart-window-brand-name } nevarēja apstrādāt šo pieprasījumu. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } ir sasniedzis lietošanas ierobežojumu. Šis uzdevums tiks mēģināts vēlreiz nākamajā plānotajā laikā.
 # The service rejected the user's Mozilla account sign-in. This is not about a

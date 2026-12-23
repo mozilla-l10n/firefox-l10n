@@ -1813,7 +1813,7 @@ enhanced-tracking-protection-setting-custom =
 content-blocking-etp-standard-desc = Līdzsvarots aizsardzībai un veiktspējai. Lapas tiks ielādētas kā parasti.
 content-blocking-etp-strict-desc = Spēcīgāka aizsardzība, bet var salauzt dažas vietnes vai saturu.
 content-blocking-etp-custom-desc = Izvēlies, kurus izsekotājus un skriptus aizturēt!
-content-blocking-etp-blocking-desc = { -brand-short-name } bloķē sekojošo:
+content-blocking-etp-blocking-desc = { -brand-short-name } aiztur sekojošo:
 content-blocking-private-windows = Izsekojošs saturs privātajos logos
 content-blocking-cross-site-cookies-in-all-windows2 = Starpvietņu sīkdatnes visos logos
 content-blocking-cross-site-tracking-cookies = Starpvietņu izsekošanas sīkdatnes
@@ -1825,11 +1825,11 @@ content-blocking-unvisited-cookies = Sīkdatnes no neapmeklētām vietnēm
 content-blocking-all-windows-tracking-content = Izsekojošs saturs visos logos
 content-blocking-all-cross-site-cookies = Visas starpvietņu sīkdatnes
 content-blocking-cryptominers = Kriptovalūtu ieguves rīki
-content-blocking-fingerprinters = Lietotājus nosakoši datu vācēji
+content-blocking-fingerprinters = Lietotājus nosakošu datu vācēji
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
 # the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
-content-blocking-known-and-suspected-fingerprinters = Zināmi un varbūtēji lietotājus nosakoši datu vācēji
+content-blocking-known-and-suspected-fingerprinters = Zināmi un varbūtēji lietotājus nosakošu datu vācēji
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Totālā Sīkdatņu Aizsardzība neļauj sīkdatnēm izkļūt ārpus vietnes, kurā atrodaties, tāpēc izsekotāji nevar tos izmantot, lai sekotu jums starp vietnēm.
 content-blocking-etp-standard-tcp-rollout-learn-more = Uzzināt vairāk
@@ -1877,7 +1877,7 @@ content-blocking-cryptominers-label =
 #
 # The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
 content-blocking-known-fingerprinters-label =
-    .label = Zināmi lietotājus nosakoši datu vācēji
+    .label = Zināmi lietotājus nosakošu datu vācēji
     .accesskey = Z
 # The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
@@ -2431,7 +2431,7 @@ preferences-ai-controls-block-confirmation-tab-group-suggestions = Cilņu grupu 
 preferences-ai-controls-block-confirmation-key-points = Galvenie punkti saišu priekšskatījumos
 preferences-ai-controls-block-confirmation-sidebar-chatbot = Tērzēšanas robotu pakalpojumu sniedzēji sānjoslā
 preferences-ai-controls-block-confirmation-speech-recognition = Runas atpazīšana
-preferences-ai-controls-block-confirmation-features-after = Bloķēšana ietekmē arī paplašinājumus, kas izmanto { -brand-short-name } nodrošināto mākslīgo intelektu.
+preferences-ai-controls-block-confirmation-features-after = Liegšana ietekmē arī paplašinājumus, kas izmanto { -brand-short-name } nodrošināto MI.
 preferences-ai-controls-block-confirmation-cancel =
     .label = Atcelt
 preferences-ai-controls-block-confirmation-confirm =
@@ -2501,8 +2501,8 @@ preferences-etp-status-advanced-button =
 preferences-etp-tracker-count-enabled =
     .label = Rādīt liegtos izsekotājus adreses joslā
 preferences-etp-status-protections-dashboard-link =
-    .description = Apskatiet, cik daudz viltīgu izsekotāju { -brand-short-name } ir bloķējis jūsu vietā, tostarp sociālo mediju izsekotājus, pirkstu nospiedumu lasītājus un kriptovalūtu ieguves rīkus.
-    .label = Skatiet savu personalizēto aizsardzības informācijas paneli
+    .description = Apskati, cik daudz viltīgu izsekotāju { -brand-short-name } ir aizturējis, tajā skaitā sabiedrisko mediju izsekotājus, lietotājus nosakošu datu vācējus un kriptovalūtu ieguvējus.
+    .label = Apskati savu pielāgoto aizsardzības informācijas paneli
 preferences-etp-header =
     .heading = Uzlabota izsekošanas aizsardzība
 preferences-etp-advanced-settings-group =

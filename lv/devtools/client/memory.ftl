@@ -51,12 +51,12 @@ memory-census-display-type =
 memory-census-display-call-stack =
     .title = Apkopot vienumus pēc JavaScript grēdas ieraksta, kad objekts tika izdalīts
 memory-census-display-inverted-call-stack =
-    .title = Grupēt vienības pēc invertēta JavaScript izsaukumu steka ieraksta objekta izdalīšanai
+    .title = Apkopot vienumus pēc apvērstas JavaScript izsaukumu grēdas, kas ierakstīta, kad objekts tika izveidots
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
 memory-toolbar-label-by = Iezīme:
 memory-toolbar-label-by-tooltip =
-    .title = Izmainiet kā apzīmē objektus
+    .title = Izmaina, kā objekti tiek apzīmēti
 memory-label-display-type =
     .title = Marķēt objektus pēc to vispārīgajām kategorijām
 memory-label-display-call-stack =

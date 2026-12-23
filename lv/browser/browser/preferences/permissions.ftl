@@ -225,7 +225,7 @@ permissions-site-microphone-window2 =
 permissions-site-microphone-desc = Šīs tīmekļvietnes ir pieprasījušas piekļuvi mikrofonam. Var norādīt, kurām vietnēm ir atļauts tam piekļūt. Var arī liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt mikrofonam.
 permissions-site-microphone-disable-label =
     .label = Liegt jaunus pieprasījumus, kuros tiek lūgts piekļūt mikrofonam
-permissions-site-microphone-disable-desc = Tas liegs jebkurām lapām, kas nav uzskaitītas zemāk, iesniedzēju lūgt piekļuvi mikrofonam. Paziņojumu bloķēšana var kaitēt daļai no konkrētās lapas lapas funkcionalitātes.
+permissions-site-microphone-disable-desc = Tas liegs jebkurām tīmekļvietnēm, kas nav uzskaitītas augstāk, iesniedzēju lūgt piekļuvi mikrofonam. Piekļuves liegšana mikrofonam var kaitēt atsevišķām tīmekļvietnes iespējām.
 
 ## Site Permissions - Speaker
 ##
