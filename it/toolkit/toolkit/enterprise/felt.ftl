@@ -40,6 +40,8 @@ felt-version = Versione { $version }
 # in our felt.xhtml
 felt-urlbar-web-authn-anchor =
     .tooltiptext = Apri pannello autenticazione web
+felt-signing-out-status = Disconnessione in corso…
+felt-signing-out-details = Questa operazione potrebbe richiedere più tempo in caso di connessione lenta. Una volta terminata, potrai accedere di nuovo.
 
 ## Error details when launching the browser crashes
 
