@@ -1095,6 +1095,10 @@ content-blocking-unvisited-cookies = Toupinoù al lec'hiennoù n'int ket bet gwe
 content-blocking-all-windows-tracking-content = Endalc'had heuliañ en holl brenestroù
 content-blocking-cryptominers = Kriptogleuzerien
 content-blocking-fingerprinters = Dinoerien roudoù niverel
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices. And
+# the suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-known-and-suspected-fingerprinters = Dinoerien roudoù niverel anavezet ha suspedet
 # "Contains" here means "isolates", "limits".
 content-blocking-etp-standard-tcp-rollout-description = Ar gwarez toupinoù klok a endalc'h toupinoù al lec'hienn m'emaoc'h warni, evel-se n’hall ket an heulierien ober ganto evit heuliañ ac'hanoc'h etre al lec'hiennoù.
 content-blocking-etp-standard-tcp-rollout-learn-more = Gouzout hiroc’h
@@ -1128,6 +1132,11 @@ content-blocking-cryptominers-label =
 content-blocking-known-fingerprinters-label =
     .label = Dastumerien roudoù niverel anavezet
     .accesskey = v
+# The suspected fingerprinters are those that we are uncertain about browser fingerprinting activities. But they could
+# possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
+content-blocking-suspected-fingerprinters-label =
+    .label = Dinoerien roudoù niverel suspedet
+    .accesskey = s
 
 ## Privacy Section - Tracking
 
@@ -1257,6 +1266,12 @@ preferences-ai-controls-block-confirmation-cancel =
 
 preferences-etp-status-advanced-button =
     .label = Arventennoù kempleshoc’h
+preferences-etp-custom-known-fingerprinting-protection-enabled =
+    .label = Dinoerien roudoù niverel anavezet
+preferences-etp-custom-suspect-fingerprinting-protection-enabled =
+    .label = Dinoerien roudoù niverel suspedet
+preferences-etp-custom-suspect-fingerprinting-protection-enabled-context =
+    .aria-label = Dinoerien roudoù niverel suspedet
 
 ## Referrals Section
 

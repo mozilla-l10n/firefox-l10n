@@ -275,6 +275,7 @@ windows-10-eos-sync-toast-secondary-label = Degas da soñj din diwezhatoc’h
 
 ## Windows 10 EoS sync messages group 2 feature callouts
 
+windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } a stank ar griptogleuzerien, heulierien ar rouedadoù sokial hag an dinoerien roudoù niverel.
 windows-10-eos-sync-callout-get-started-button = Kregiñ ganti
 
 ## Windows 10 EoS Sync messages group 2 toast notification

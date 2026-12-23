@@ -1513,13 +1513,37 @@ urlbar-trust-icon-no-trackers-found-tooltip = Heulier ebet kavet el lec’hienn-
 ##  $count (String): the number of trackers blocked.
 
 trustpanel-report-broken-site-button = Danevelliñ ul lec’hienn torret
+trustpanel-list-label-fingerprinter =
+    { $count ->
+        [one] { $count } dinoer roudoù niverel
+        [two] { $count } zinoer roudoù niverel
+        [few] { $count } dinoer roudoù niverel
+        [many] { $count } dinoer roudoù niverel
+       *[other] { $count } a zinoerien roudoù niverel
+    }
 trustpanel-list-label-social-tracking =
     { $count ->
-        [one] { $count } heulier ar mediaoù sokial
-        [two] { $count } heulier ar mediaoù sokial
-        [few] { $count } heulier ar mediaoù sokial
-        [many] { $count } heulier ar mediaoù sokial
-       *[other] { $count } heulier ar mediaoù sokial
+        [one] { $count } heulier ar rouedadoù sokial
+        [two] { $count } heulier ar rouedadoù sokial
+        [few] { $count } heulier ar rouedadoù sokial
+        [many] { $count } heulier ar rouedadoù sokial
+       *[other] { $count } heulier ar rouedadoù sokial
+    }
+trustpanel-social-tracking-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus stanket { $count } heulier ar rouedadoù sokial
+        [two] { -brand-product-name } en deus stanket { $count } heulier ar rouedadoù sokial
+        [few] { -brand-product-name } en deus stanket { $count } heulier ar rouedadoù sokial
+        [many] { -brand-product-name } en deus stanket { $count } heulier ar rouedadoù sokial
+       *[other] { -brand-product-name } en deus stanket { $count } heulier ar rouedadoù sokial
+    }
+trustpanel-social-tracking-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus aotreet { $count } heulier ar rouedadoù sokial
+        [two] { -brand-product-name } en deus aotreet { $count } heulier ar rouedadoù sokial
+        [few] { -brand-product-name } en deus aotreet { $count } heulier ar rouedadoù sokial
+        [many] { -brand-product-name } en deus aotreet { $count } heulier ar rouedadoù sokial
+       *[other] { -brand-product-name } en deus aotreet { $count } heulier ar rouedadoù sokial
     }
 trustpanel-tracking-content-blocking-tab-header =
     { $count ->
@@ -1537,6 +1561,23 @@ trustpanel-tracking-content-not-blocking-tab-header =
         [many] { -brand-product-name } en deus aotreet { $count } heulier
        *[other] { -brand-product-name } en deus aotreet { $count } heulier
     }
+trustpanel-fingerprinter-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus stanket { $count } dinoer roudoù niverel
+        [two] { -brand-product-name } en deus stanket { $count } zinoer roudoù niverel
+        [few] { -brand-product-name } en deus stanket { $count } dinoer roudoù niverel
+        [many] { -brand-product-name } en deus stanket { $count } dinoer roudoù niverel
+       *[other] { -brand-product-name } en deus stanket { $count } a zinoerien roudoù niverel
+    }
+trustpanel-fingerprinter-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus aotreet { $count } dinoer roudoù niverel
+        [two] { -brand-product-name } en deus aotreet { $count } zinoer roudoù niverel
+        [few] { -brand-product-name } en deus aotreet { $count } dinoer roudoù niverel
+        [many] { -brand-product-name } en deus aotreet { $count } dinoer roudoù niverel
+       *[other] { -brand-product-name } en deus aotreet { $count } a zinoerien roudoù niverel
+    }
+trustpanel-fingerprinter-list-header = Emañ al lec’hiennoù-mañ o klask dinoiñ ho roudoù niverel:
 trustpanel-cryptominer-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
