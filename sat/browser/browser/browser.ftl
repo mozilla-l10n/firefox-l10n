@@ -411,6 +411,7 @@ identity-connection-not-secure-security-view = ᱟᱢ ᱫᱚ ᱱᱚᱶᱟ ᱥᱟ
 identity-connection-verified = ᱟᱢ ᱫᱚ ᱱᱚᱶᱟ ᱥᱟᱭᱤᱴ ᱛᱮ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱦᱤᱸ ᱡᱩᱲᱟᱹᱣ ᱠᱟᱱᱟᱢ ᱾
 identity-ev-owner-label = ᱯᱚᱨᱢᱟᱱ ᱥᱟᱠᱟᱢ ᱫᱚ ᱮᱢ ᱠᱟᱱᱟ :
 identity-description-custom-root2 = Mozilla ᱫᱚ ᱱᱩᱭ ᱯᱚᱨᱢᱟᱱ ᱥᱟᱠᱟᱢ ᱛᱮᱭᱟᱨᱤᱡ ᱵᱭ ᱪᱤᱱᱦᱟᱹᱯ ᱠᱟᱫᱮᱭᱟᱭ ᱾ ᱱᱚᱶᱟ ᱫᱚ ᱟᱢᱟᱜ ᱚᱯᱨᱮᱴᱤᱝ ᱥᱭᱥᱴᱚᱢ ᱟᱨᱵᱟᱝᱠᱷᱟᱱ ᱢᱤᱫ ᱥᱟᱥᱚᱱ ᱵᱟᱞᱟ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ ᱾
+identity-cert-exception-overridden = ᱟᱢ ᱱᱚᱣᱟ ᱥᱟᱭᱤᱴ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱡᱟᱹᱯᱛᱤ ᱵᱟᱫᱟᱠ ᱮᱢ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱫ ᱟ ᱾
 identity-remove-cert-exception =
     .label = ᱟᱯᱚᱛ ᱚᱪᱚᱜᱽ ᱢᱮ
     .accesskey = R
@@ -428,6 +429,20 @@ identity-more-info-link-text =
 # Variables:
 #   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
 identity-verified-by = ᱫᱟᱨᱟᱭ ᱛᱮ ᱧᱮᱞ ᱢᱮᱲᱟᱣ : { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = ᱯᱚᱨᱢᱟᱱ ᱥᱟᱠᱟᱢ ᱮᱢ: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = ᱡᱩᱲᱟᱹᱣ ᱫᱚ ᱵᱟᱭ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱜᱮᱭᱟ
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = ᱯᱟᱥᱱᱟᱣ ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = ᱯᱟᱥᱱᱟᱣ ᱛᱮ ᱞᱟᱫᱮ ᱠᱟᱱᱟ : { $extensionName }
 
 ## Window controls
 
@@ -1369,6 +1384,10 @@ onboarding-aw-finish-setup-button =
 
 ## The urlbar trust icon & panel
 
+# LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
+# Keep this string as short as possible, this is displayed in the URL bar
+# use a synonym for "safe" or "private" if "secure" is too long.
+urlbar-trust-icon-notsecure-label = ᱵᱟᱝ ᱨᱩᱠᱷᱤᱭᱟᱹ
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
