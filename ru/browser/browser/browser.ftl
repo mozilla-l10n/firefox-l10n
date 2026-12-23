@@ -1883,7 +1883,7 @@ trustpanel-manage-settings-button = Управление настройками
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
     .title = Удалить куки и данные сайта для { $host }
-trustpanel-clear-cookies-description = Удаление кук и данных сайтов может привести к разлогину на веб-сайтах и очищению корзины покупок.
+trustpanel-clear-cookies-description = Удаление кук и данных сайтов может привести к выходу из аккаунтов на веб-сайтах и очищению корзины покупок.
 trustpanel-clear-cookies-subview-button-clear = Очистить
 trustpanel-clear-cookies-subview-button-cancel = Отмена
 # Variables

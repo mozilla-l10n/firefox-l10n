@@ -619,7 +619,7 @@ newtab-widget-manage-first-widget-button =
     .label = Создать виджет
 # Heading of the section at the end of the “Manage widgets” subpanel of the
 # Customize panel once someone has a custom widget.
-newtab-widget-manage-custom-widgets-title = Настраиваемые виджеты
+newtab-widget-manage-custom-widgets-title = Пользовательские виджеты
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-custom-widgets-button =
     .label = Управление пользовательскими виджетами
@@ -1026,7 +1026,7 @@ newtab-wallpaper-category-list =
     .aria-label = Категории обоев
 # Variables
 #   $file_size (number) - The number of the maximum image file size (in MB) that may be uploaded
-newtab-wallpaper-error-max-file-size = Размер файла изображения превысил лимит в { $file_size }МБ. Пожалуйста, попробуйте загрузить файл меньшего размера.
+newtab-wallpaper-error-max-file-size = Размер файла изображения превысил лимит в { $file_size } МБ. Пожалуйста, попробуйте загрузить файл меньшего размера.
 newtab-wallpaper-error-upload-file-type = Мы не смогли загрузить ваш файл. Пожалуйста, попробуйте ещё раз с файлом изображения.
 newtab-wallpaper-light-red-panda = Красная панда
 newtab-wallpaper-light-mountain = Белая гора
@@ -1324,7 +1324,7 @@ newtab-section-unfollow-button = Отписаться
 # Variables:
 #   $topic (string) - Topic that the user is following and can unfollow
 newtab-section-unfollow-button-label =
-    .aria-label = В подписках – отписаться от: { $topic }
+    .aria-label = В подписках — отписаться от: { $topic }
 # A modal may appear next to the Follow button, directing users to try out the feature
 newtab-section-follow-highlight-title = Настройте вашу ленту новостей
 newtab-section-follow-highlight-subtitle = Подпишитесь на свои интересы, чтобы увидеть больше того, что вам нравится.
@@ -1376,7 +1376,7 @@ newtab-section-mangage-topics-title = Темы
 newtab-section-manage-topics-button-v2 =
     .label = Управление темами
 newtab-section-mangage-topics-followed-topics = Подписки
-newtab-section-mangage-topics-followed-topics-empty-state = Вы пока не отслеживаете ни одну тему.
+newtab-section-mangage-topics-followed-topics-empty-state = Вы пока не отслеживаете ни одной темы.
 newtab-section-mangage-topics-blocked-topics = Заблокированы
 newtab-section-mangage-topics-blocked-topics-empty-state = Вы пока не заблокировали ни одной темы.
 newtab-custom-wallpaper-title = Пользовательские обои здесь
@@ -1423,7 +1423,7 @@ newtab-report-ads-reason-inappropriate =
 newtab-report-ads-reason-seen-it-too-many-times =
     .label = Я вижу это слишком много раз
 newtab-report-ads-reason-scam =
-    .label = Скам или мошенничество
+    .label = Мошенничество или обман
 newtab-report-ads-reason-misleading =
     .label = Вводящие в заблуждение или ложные утверждения
 newtab-report-ads-reason-offensive =
@@ -1452,7 +1452,7 @@ newtab-toast-widgets-hidden =
 # Variables:
 #   $topic (string) - Topic that the user has followed
 newtab-section-toast-follow =
-    .message = Теперь вы читаете { $topic }.
+    .message = Теперь вы подписаны на { $topic }.
 # Variables:
 #   $topic (string) - Topic that the user has unfollowed
 newtab-section-toast-unfollow =
@@ -1614,7 +1614,7 @@ newtab-daily-briefing-card-menu-dismiss = Скрыть
 newtab-daily-briefing-card-timestamp = Обновлено { $minutes } мин. назад
 newtab-widget-message-title = Оставайтесь в фокусе с помощью списков и встроенного таймера
 # to-dos stands for "things to do".
-newtab-widget-message-copy = От быстрых напоминаний до ежедневных задач, от фокус-сессий до длительных перерывов - выполняйте задачи вовремя.
+newtab-widget-message-copy = От быстрых напоминаний до ежедневных задач, от фокус-сессий до длительных перерывов — выполняйте задачи вовремя.
 # One spot refers to a dedicated section on new tab to manage and use widgets
 newtab-widget-message-focus-forecasts-title = Единое место для фокусировки, прогнозов погоды и пр.
 newtab-widget-message-focus-forecasts-body = Пусть ваш день течёт с виджетами { -brand-product-name }. Проверяйте прогноз погоды, не отвлекайтесь от задачи или отслеживайте время в любой точке земного шара.

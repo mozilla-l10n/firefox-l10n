@@ -84,7 +84,7 @@ widget-composer-submit-button =
 widget-composer-disclaimer = Виджеты созданы с помощью ИИ. Убедитесь, что у вас работает так, как ожидалось.
 # Line above the prompt examples, shown in the Custom Widgets sidebar while the
 # text field for describing a widget is empty.
-widget-composer-examples-intro = Начните с этих примеров, или напишите свои собственные…
+widget-composer-examples-intro = Начните с этих примеров или напишите свои собственные…
 
 ## Tip shown once, above the text field for describing a widget, the first
 ## time someone types in it or picks an example. It can be dismissed. The
@@ -92,7 +92,7 @@ widget-composer-examples-intro = Начните с этих примеров, и
 
 widget-composer-tip =
     .heading = Чем больше деталей, тем лучше виджет
-widget-composer-tip-describe = Опишите, что он должен делать и показывать, например, "Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги".
+widget-composer-tip-describe = Опишите, что он должен делать и показывать, например, «Отслеживать моё чтение, начиная с Дракулы. Показывать прогресс страницы и рейтинги».
 widget-composer-tip-refine = Вы можете продолжать улучшать ваш виджет после его создания.
 
 ## Each message is a starter for a widget, shown as a button above the empty
@@ -105,7 +105,7 @@ widget-composer-example-plants =
     .prompt = Составьте список поливов, начните с 3-х культур на сегодня: монстера каждые 7 дней, базилик каждые 2 дня и кактус каждые 3 недели. Я могу добавлять, редактировать и удалять цветы и отмечать флажками те, которые поливаю.
 widget-composer-example-books =
     .label = Журнал чтения книг
-    .prompt = Сделать журнал чтения книг, который начинается с "Гордости и предубеждения" на странице 120 из 432 и заканчивая "Хоббитом" с 5 звездами. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оценивать прочитанные книги.
+    .prompt = Сделать журнал чтения книг, который начинается с «Гордости и предубеждения» на странице 120 из 432 и «Хоббита», прочитанного и оценённого на 5 звёзд. Я могу добавлять, редактировать и удалять книги, обновлять мою страницу и оценивать прочитанные книги.
 widget-composer-example-word =
     .label = Слово дня
     .prompt = Виджет дня, который каждый день выбирает новое слово из встроенного списка в 30 слов и показывает его значение и пример предложения со стрелками для перехода к словам за последнюю неделю.

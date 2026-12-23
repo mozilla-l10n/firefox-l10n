@@ -303,6 +303,7 @@ quickactions-help = Skoazell { -brand-product-name }
 quickactions-cmd-help = skoazell, sikour, skor
 # Opens the devtools web inspector
 quickactions-inspector2 = Digeriñ Developer Tools
+quickactions-cmd-inspector2 = enseller, ostilhoù diorren, binviji diorren, devtools, dev tools
 # Opens about:logins
 quickactions-logins2 = Merañ ar gerioù-tremen
 quickactions-cmd-logins = titouroù kennaskañ, gerioù-tremen

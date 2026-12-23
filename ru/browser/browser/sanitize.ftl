@@ -88,7 +88,7 @@ item-cookies-site-data =
     .accesskey = у
 # Description for the "Cookies and site data" item, which can be selected for deletion
 item-cookies-site-data-description2 = Производит выход из-под пользователя и может очищать корзины покупок
-item-cookies-site-data-description = Может привести к разлогину из сайтов или опустошению корзины покупок
+item-cookies-site-data-description = Может привести к выходу из аккаунтов на сайтах или опустошению корзины покупок
 item-active-logins =
     .label = Текущие сеансы
     .accesskey = с

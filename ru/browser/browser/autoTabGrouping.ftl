@@ -6,8 +6,8 @@
 ## Organize Tabs Toolbar Button
 
 smartwindow-organize-tabs-button =
-    .label = Организуйте вкладки
-    .tooltiptext = Организуйте вкладки
+    .label = Организовать вкладки
+    .tooltiptext = Организовать вкладки
 
 ## Organize Tabs Panel
 ## The panel opened from the "Organize Tabs" toolbar button, which suggests

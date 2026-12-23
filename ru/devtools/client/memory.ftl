@@ -161,7 +161,7 @@ memory-heap-field-retained-size = Общий объём памяти (байт)
     .title = Сумма объёма памяти самого объекта, а также объемов памяти всех других поддерживаемых им объектов
 # The shallow size of an object only includes the object itself.
 memory-heap-field-shallow-size = Чистый объём памяти (байт)
-    .title = Объём памяти занимаемый самим объектом
+    .title = Объём памяти, занимаемый самим объектом
 memory-dominator-tree-field-label = Доминатор
     .title = Метка для объекта в памяти
 memory-individuals-field-node = Узел

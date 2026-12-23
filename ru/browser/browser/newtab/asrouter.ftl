@@ -446,7 +446,7 @@ set-default-menu-message-split-layout-title =
     }
 set-default-menu-message-split-layout-subtitle =
     { PLATFORM() ->
-        [macos] Сделайте его браузером по умолчанию и сохраните в свой Dock
+        [macos] Сделайте его браузером по умолчанию и сохраните в свой Dock.
        *[other] Получите более быстрый веб-сёрфинг и автоматическую защиту приватности.
     }
 set-default-menu-message-primary-button = Установить по умолчанию
@@ -529,7 +529,7 @@ refresh-profile-infobar-button = Очистить { -brand-short-name }…
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>Открыть предыдущие вкладки?</strong> Вы можете восстановить предыдущий сеанс из меню { -brand-short-name } <img data-l10n-name="icon"/> в разделе «История».
-restore-session-startup-suggestion-button = Показать мне как
+restore-session-startup-suggestion-button = Показать мне, как
 
 ## Taskbar Tabs Spotlight
 ##

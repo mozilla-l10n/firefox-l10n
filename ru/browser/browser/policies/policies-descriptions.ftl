@@ -17,7 +17,7 @@ policy-AllowFileSelectionDialogs = Разрешить диалоговые ок�
 policy-AppAutoUpdate = Включает или отключает автообновление приложения.
 policy-AppUpdatePin = Не позволяет { -brand-short-name } обновляться выше указанной версии.
 policy-AppUpdateURL = Устанавливает собственный URL обновления приложения.
-policy-Authentication2 = Настраивает интегрированную авторизацию для веб-сайтов, которые это поддерживают, и какие схемы HTTP-аутентификации отключены.
+policy-Authentication2 = Настраивает интегрированную аутентификацию для веб-сайтов, которые это поддерживают, и какие схемы HTTP-аутентификации отключены.
 policy-Authentication = Настраивает интегрированную авторизацию для поддерживающих это веб-сайтов.
 policy-AutofillAddressEnabled = Включить автозаполнение адресов.
 policy-AutofillCreditCardEnabled = Включить автозаполнение для способов оплаты.
@@ -38,7 +38,7 @@ policy-ClearOnShutdown = Удалять данные веб-сёрфинга п�
 # CNSA 2.0 is the United States National Security Agency's Commercial National
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
-policy-CNSA2KeyAgreementEnabled = Включить соглашение о ключе CNSA 2.0 ML-KEM-1024 для TLS.
+policy-CNSA2KeyAgreementEnabled = Включить согласование ключей CNSA 2.0 ML-KEM-1024 для TLS.
 policy-CompressionDictionaryTransportEnabled = Включает или отключает словари HTTP-сжатия.
 policy-ContentAnalysis = Включает или отключает соединение с агентом системы предотвращения утечек данных (DLP).
 policy-Cookies = Разрешает или запрещает веб-сайтам устанавливать куки.

@@ -79,7 +79,7 @@ customkeys-shortcut-unassigned =
     .placeholder = Добавить сочетание
 # Variables:
 # $keyLabel (string) - The name of the shortcut, e.g. “New Tab”.
-customkeys-shortcut-input = Ярлык для: { $keyLabel }
+customkeys-shortcut-input = Сочетание клавиш для: { $keyLabel }
 customkeys-key-edit =
     .aria-label = Изменить
     .tooltiptext = Изменить
@@ -109,7 +109,7 @@ customkeys-key-system-assigned =
 
 ## Confirmation dialogs
 
-customkeys-conflict-confirm-title = Удалить другой ярлык?
+customkeys-conflict-confirm-title = Удалить другое сочетание клавиш?
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
 customkeys-conflict-confirm-body = Этот ключ уже используется «{ $conflict }».
@@ -120,7 +120,7 @@ customkeys-conflict-unusable-title = Ключ не может быть испо�
 # $conflict (string) - The title of the conflicting shortcut.
 customkeys-conflict-unusable-body = Этот ключ уже используется «{ $conflict }» и не может быть использован.
 customkeys-reset-all-confirm-title = Восстановить по умолчанию?
-customkeys-reset-all-confirm-body = Все созданные вами ярлыки будут удалены.
+customkeys-reset-all-confirm-body = Все созданные вами сочетания клавиш будут удалены.
 customkeys-reset-all-confirm-button-confirm = Восстановить по умолчанию
 customkeys-reset-all-confirm-button-cancel = Отменить
 

@@ -296,7 +296,7 @@ downloads-state-completed = Завершена
 # Indicates that the download was blocked by the Parental Controls feature of
 # Windows. "Parental Controls" should be consistently named and capitalized
 # with the display of this feature in Windows.
-downloads-state-blocked-parental-controls = Заблокирована Родительским Контролем
+downloads-state-blocked-parental-controls = Заблокирована Родительским контролем
 
 ## These strings are shown in the status line and in the details sub-panel
 ## for some types of blocked downloads.

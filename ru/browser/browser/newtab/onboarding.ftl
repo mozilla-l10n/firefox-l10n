@@ -445,7 +445,7 @@ desktop-to-mobile-qr-code-alt =
 create-backup-screen-1-title =
     Переходите на Windows 11?
     Давайте создадим резервную копию ваших данных { -brand-product-name }.
-create-backup-screen-1-subtitle = Автоматически защитите свои пароли, закладки и другое за 1-2 минуты.
+create-backup-screen-1-subtitle = Автоматически защитите свои пароли, закладки и другое за 1–2 минуты.
 create-backup-screen-1-flair = Рекомендуемые
 create-backup-learn-more-link = <a data-l10n-name="learn-more-label">Подробнее</a>
 create-backup-screen-1-sync-label = Синхронизировать с { -brand-product-name }
@@ -461,7 +461,7 @@ create-backup-screen-2-subtitle = Займет лишь минуту. Резер
 # Label for the "Easy setup" backup option
 create-backup-screen-2-easy-label = Простая настройка
 # Preceded by a green check mark indicating that these are included in "Easy setup" backup
-create-backup-screen-2-easy-list-1 = Закладки, история, настройки и многое другое
+create-backup-screen-2-easy-list-1 = Закладки, журнал, настройки и многое другое
 # Preceded by a red X indicating that these are not included in the "Easy setup" backup
 create-backup-screen-2-easy-list-2 = Не включает пароли и способы оплаты
 # Preceded by a red X indicating that "Easy setup" backups are not encrypted
@@ -587,7 +587,7 @@ onboarding-minimal-tabs-description =
     .aria-description = Окно браузера, отображающее вкладки в виде небольших значков сбоку экрана, в свёрнутой боковой панели.
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = ИИ — всегда ваш выбор
-onboarding-refresh-ai-killswitch-use-label = Используйте функции ИИ { -brand-short-name }
+onboarding-refresh-ai-killswitch-use-label = Использовать функции ИИ { -brand-short-name }
 onboarding-refresh-ai-killswitch-use-body = Встроенные переводы, помощь в организации вкладок и многое другое.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Встроенные переводы, помощь в организации вкладок и многое другое.

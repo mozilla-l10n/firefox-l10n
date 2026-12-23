@@ -1048,7 +1048,7 @@ search-edit-engine =
     .label = Изменить
     .accesskey = У
 search-find-more-link = Найти другие поисковые системы
-search-filtering-for-add-engine = Добавить поисковик
+search-filtering-for-add-engine = Добавить поисковую систему
 # This warning is displayed when the chosen keyword is already in use
 # ('Duplicate' is an adjective)
 search-keyword-warning-title = Ключевое слово уже используется
