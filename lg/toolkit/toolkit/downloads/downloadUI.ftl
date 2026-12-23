@@ -40,3 +40,6 @@ download-ui-file-executable-security-warning-title = Ggalawo Fayiro Enkola?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" eno fayiro ekolebwa. Fayiro ezikolebwa ziyinza okuba ne biwuka oba enamba embi ezisobola okukosa kompyuuta yo. Kozesa obwegendereza bwo ba ogulawo fayiro eno. Omaliridde okutandika "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Ebiwannulwa
