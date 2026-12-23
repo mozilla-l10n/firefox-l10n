@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Меню с отметки
+places-bookmarks-toolbar-folder-title = Лента с отметки
+places-other-bookmarks-folder-title = Други отметки
+places-tags-folder-title = Етикети
+places-mobile-bookmarks-folder-title = Мобилни отметки
+places-organizer-query-history = История
+places-organizer-query-downloads = Изтегляния
+places-organizer-query-all-bookmarks = Всички отметки
 
 ## Containers generated when history is grouped by date
 
