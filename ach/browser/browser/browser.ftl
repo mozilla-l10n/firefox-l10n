@@ -248,6 +248,13 @@ identity-ev-content-owner = Kimiyo catibiket bot: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Kube pe tye ki ber bedo
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Lamed ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Lamed ma ocano aye: { $extensionName }
 
 ## Window controls
 
@@ -826,6 +833,10 @@ process-hang-addon-learn-more =
 
 ## The urlbar trust icon & panel
 
+# LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
+# Keep this string as short as possible, this is displayed in the URL bar
+# use a synonym for "safe" or "private" if "secure" is too long.
+urlbar-trust-icon-notsecure-label = Pe ki ber bedo
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
