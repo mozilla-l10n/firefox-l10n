@@ -5,11 +5,22 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Бетбелгілер мәзірі
+places-bookmarks-toolbar-folder-title = Бетбелгілер панелі
+places-other-bookmarks-folder-title = Басқа бетбелгілер
+places-tags-folder-title = Белгілер
+places-mobile-bookmarks-folder-title = Мобильді бетбелгілер
+places-organizer-query-history = Тарих
+places-organizer-query-downloads = Жүктемелер
+places-organizer-query-all-bookmarks = Барлық бетбелгілер
 
 ## Containers generated when history is grouped by date
 
 places-history-age-today = Бүгін
 places-history-age-yesterday = Кеше
+places-history-age-this-month = Осы ай
 
 ##
 
+# Container for local files, used when history is grouped by site.
+places-history-local-files = (жергілікті файлдар)
