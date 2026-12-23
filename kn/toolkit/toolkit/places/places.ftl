@@ -5,6 +5,11 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = ಬುಕ್‌ಮಾರ್ಕುಗಳ ಪರಿವಿಡಿ
+places-bookmarks-toolbar-folder-title = ಬುಕ್‌ಮಾರ್ಕುಗಳ ಉಪಕರಣಪಟ್ಟಿ
+places-other-bookmarks-folder-title = ಇತರೆ ಪುಟಗುರುತುಗಳು
+places-tags-folder-title = ಟ್ಯಾಗ್‌ಗಳು
+places-mobile-bookmarks-folder-title = ಮೊಬೈಲ್ ಪುಟಗುರುತುಗಳು‍
 
 ## Containers generated when history is grouped by date
 
