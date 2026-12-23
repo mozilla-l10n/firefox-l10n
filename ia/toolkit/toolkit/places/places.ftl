@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu de marcapaginas
+places-bookmarks-toolbar-folder-title = Barra de marcapaginas
+places-other-bookmarks-folder-title = Altere marcapaginas
+places-tags-folder-title = Etiquettas
+places-mobile-bookmarks-folder-title = Marcapaginas mobile
+places-organizer-query-history = Chronologia
+places-organizer-query-downloads = Discargamentos
+places-organizer-query-all-bookmarks = Tote le marcapaginas
 
 ## Containers generated when history is grouped by date
 
