@@ -5,6 +5,9 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = পত্ৰচিহ্নসমূহ মেনু
+places-bookmarks-toolbar-folder-title = পত্ৰচিহ্নসমূহ টুলবাৰ
+places-tags-folder-title = টেগসমূহ
 
 ## Containers generated when history is grouped by date
 
