@@ -48,3 +48,6 @@ download-ui-file-executable-security-warning-title = ᱪᱮᱛ ᱠᱟᱹᱢᱤ �
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ᱢᱤᱫ ᱠᱟᱹᱢᱤ ᱦᱚᱪᱚᱣᱟᱜ ᱨᱮᱫ ᱠᱟᱱᱟ ᱠᱟᱹᱢᱤ ᱦᱚᱪᱚᱭ ᱨᱮᱫ ᱠᱚᱨᱮ ᱵᱷᱟᱭᱨᱚᱥ ᱠᱚ ᱟᱨ ᱵᱟᱝ ᱮᱴᱟᱜ ᱵᱟᱝ ᱴᱷᱤᱠ ᱠᱳᱰ ᱠᱚ ᱛᱟᱦᱮᱸ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱚᱠᱟ ᱛᱮ ᱟᱢᱟᱜ ᱠᱚᱢᱯᱭᱩᱴᱚᱨ ᱵᱟᱹᱲᱤᱡ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱦᱮᱸᱥᱤᱭᱟᱹᱨ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱛᱤᱱ ᱨᱮ ᱱᱚᱶᱟ ᱨᱮᱫ ᱮᱢ ᱡᱷᱤᱡᱟ, ᱪᱮᱛ ᱟᱢᱮᱢ ᱜᱚᱴᱟ ᱟᱠᱟᱫᱼᱟ ᱟᱢ ᱩᱪᱷᱟᱹᱱ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ "{ $executable }" ?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ᱰᱟᱣᱱᱞᱚᱰ ᱠᱚ
