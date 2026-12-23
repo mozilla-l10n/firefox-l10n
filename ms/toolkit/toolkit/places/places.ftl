@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu Tandabuku
+places-bookmarks-toolbar-folder-title = Bar alatan Tandabuku
+places-other-bookmarks-folder-title = Tandabuku Lain
+places-tags-folder-title = Tag
+places-mobile-bookmarks-folder-title = Tandabuku Telefon
+places-organizer-query-history = Sejarah
+places-organizer-query-downloads = Muat turun
+places-organizer-query-all-bookmarks = Semua Tandabuku
 
 ## Containers generated when history is grouped by date
 
