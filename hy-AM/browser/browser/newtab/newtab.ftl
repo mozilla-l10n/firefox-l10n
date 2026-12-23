@@ -547,6 +547,10 @@ newtab-widget-wrexhamafc-view-table = Աղյուսակ
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Պաստառներ
 
+## “About” dialog showing information on a custom widget.
+
+newtab-widget-about-close-button = Փակել
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 
@@ -1062,10 +1066,19 @@ newtab-wallpaper-celestial-river = Գետի արբանյակային պատկե�
 # Variables:
 #   $provider (string) - Service provider for weather data
 newtab-weather-sponsored = { $provider } ∙ Հովանավորվում է
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-weather-widget-open-menu-button =
+    .aria-label = Բացել եղանակի ցանկը
+    .title = Բացել եղանակի ցանկը
 newtab-weather-menu-change-location = Փոխել տեղադրությունը
 newtab-weather-change-location-search-input-placeholder =
     .aria-label = Որոնել տեղադրությունը
     .placeholder = Որոնել տեղադրությունը
+# "Back" is an icon-only button next to the location search field that returns to the widget.
+newtab-weather-search-back-button =
+    .aria-label = Նախորդը
+    .title = Նախորդը
 # Screen reader label for the dropdown below the location search field that
 # lists matching locations as the user types.
 newtab-weather-location-search-results =

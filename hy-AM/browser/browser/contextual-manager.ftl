@@ -114,6 +114,14 @@ contextual-manager-passwords-remove-all-confirm-button =
         [one] Հեռացնել բոլորը
        *[other] Հեռացնել բոլորը
     }
+# Button label to confirm deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-confirm-button =
+    { $total ->
+        [1] Ջնջել
+        [one] Ջնջել բոլորը
+       *[other] Ջնջել բոլորը
+    }
 contextual-manager-passwords-origin-label = Կայք
 # The attribute .data-after describes the text that should be displayed for the ::after pseudo-selector
 contextual-manager-passwords-username-label = Օգտվողի անուն
@@ -163,6 +171,8 @@ contextual-manager-passwords-remove-login-card-message = Դուք չեք կար�
 contextual-manager-passwords-remove-login-card-back-message = Ետ
 # This message confirms that the user wants to remove an existing login.
 contextual-manager-passwords-remove-login-card-remove-button = Հեռացնել
+# This message confirms that the user wants to delete an existing login when per-device sync is enabled.
+contextual-manager-passwords-delete-login-card-delete-button = Ջնջել
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Չեղարկել
 contextual-manager-passwords-alert-card =
@@ -174,6 +184,7 @@ contextual-manager-passwords-alert-list =
 contextual-manager-passwords-breached-origin-heading-and-message =
     .heading = Գաղտնաբառի փոփոխությունը խորհուրդ է տրվում
     .message = Այս կայքի գաղտնաբառերը գողացված կամ արտահոսած են եղել։ Փոխեք ձեր գաղտնաբառը՝ ձեր հաշիվը պաշտպանելու համար։
+contextual-manager-passwords-breached-origin-link-message = Ինչպե՞ս է { -brand-product-name }-ը տեղյակ խախտումների մասին։
 contextual-manager-passwords-change-password-button = Փոխել գաղտնաբառը
 contextual-manager-passwords-vulnerable-password-heading-and-message =
     .heading = Գաղտնաբառի փոփոխությունը խորհուրդ է տրվում
@@ -193,6 +204,9 @@ contextual-manager-passwords-update-label =
     .label = Թարմացնել գաղտնաբառը
 contextual-manager-passwords-remove-label =
     .title = Հեռացնել գաղտնաբառը
+# Tooltip for the delete button in the edit password form when per-device sync is enabled
+contextual-manager-passwords-delete-label =
+    .title = Ջնջել գաղտնաբառը
 contextual-manager-passwords-origin-field =
     .label = Կայքի հասցեն
     .placeholder = https://www.example.com
@@ -308,6 +322,14 @@ contextual-manager-passwords-remove-all-passwords-checkbox =
         [1] Այո, հեռացնել գաղտնաբառը
         [one] Այո, հեռացնել գաղտնաբառը
        *[other] Այո, հեռացնել գաղտնաբառերը
+    }
+# Checkbox label to confirm the deletion of saved passwords when per-device sync is enabled
+#   $total (number) - Total number of passwords
+contextual-manager-passwords-delete-all-passwords-checkbox =
+    { $total ->
+        [1] Այո, ջնջել գաղտնաբառը
+        [one] Այո, ջնջել գաղտնաբառերը
+       *[other] Այո, ջնջել գաղտնաբառերը
     }
 # This string informs the user they need to provide their primary password for FireFox to access their saved passwords in Firefox.
 contextual-manager-primary-password-reauth-header = Ձեր պահպանված գաղտնաբառերը տեսնելու համար մուտքագրեք ձեր հիմնական գաղտնաբառը։

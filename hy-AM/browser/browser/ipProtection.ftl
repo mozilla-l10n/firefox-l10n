@@ -154,6 +154,15 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Կարգավորումներ
 
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Սահմանեք կանոններ՝ VPN-ը ավտոմատ կերպով միացնելու կամ անջատելու համար։
+    .label = Կառավարել VPN կանոնները
+ip-protection-browser-rules-section =
+    .description = Սահմանեք VPN-ի աշխատանքի կանոններ { -brand-short-name } տարածքում: Ձեր կայքի կանոնները միշտ կիրառվում են առաջին հերթին:
+    .label = Դիտարկիչի կանոններ
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN-ը կապակցված է

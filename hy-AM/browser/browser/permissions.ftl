@@ -87,6 +87,11 @@ perm-web-notifications-allow =
 perm-web-notifications-always-block =
     .label = Միշտ արգելափակել
     .accesskey = B
+# “Block” is shown in private windows, where the choice only lasts for the
+# session.
+perm-web-notifications-block =
+    .label = Արգելափակել
+    .accesskey = Ա
 
 ## Fullscreen permission request warnings
 ## Warnings shown in the web console when a website requests a permission
@@ -105,6 +110,12 @@ perm-fullscreen-exited = DOM-ի ամբողջ էկրանից դուրս ելած�
 perm-localhost-allow-with-site = { $host }-ը ցանկանում է մատչել այս սարքի այլ հավելվածներ և ծառայություններ։
 # Label of the checkbox used to make the user’s choice permanent.
 perm-localhost-remember = Հիշել իմ ընտրությունը այս կայքի համար
+perm-localhost-allow =
+    .label = Թույլատրել
+    .accesskey = Թ
+perm-localhost-block =
+    .label = Արգելափակել
+    .accesskey = Ա
 perm-local-network-allow-with-site = { $host }-ը ցանկանում է մատչել ձեր տեղային ցանցին միացված սարքերի հավելվածներին և ծառայություններին։
 # Label of the checkbox used to make the user’s choice permanent.
 perm-local-network-remember = Հիշել իմ ընտրությունը այս կայքի համար
@@ -129,6 +140,17 @@ perm-midi-allow =
 perm-midi-block =
     .label = Արգելել
     .accesskey = B
+
+## Serial port permission prompt
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
+
+perm-serial-allow =
+    .label = Թույլատրել
+    .accesskey = Թ
+perm-serial-block =
+    .label = Արգելափակել
+    .accesskey = Ա
 
 ## Storage access permission prompt
 ## Shown when a website embedded in the page asks to use its cookies, which
