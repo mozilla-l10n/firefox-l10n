@@ -54,3 +54,6 @@ download-ui-file-executable-security-warning-title = ¿Marandurenda ojeporukuaá
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” ha’e marandurenda ojeporukuaáva. marandurenda ojeporukuaáva oguereko mba’echu’i térã ambue ayvu iñañáva ombikuaáva ne mohendaha. Eñangarekóke eikévo marandurendápe. ¿Añetetépa eiporuse “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Ñemboguejy
