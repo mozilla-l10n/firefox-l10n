@@ -559,6 +559,16 @@ identity-description-tls-key-logging-heading = Mae'n bosibl nad yw eich cysyllti
 identity-description-tls-key-logging-message = Mae'n bosibl y bydd ap neu wasanaeth yn gweld eich traffig wedi'i amgryptio o'r wefan hon.
 identity-more-info-link-text =
     .label = Rhagor o wybodaeth
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Dilyswyd gan: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Tystysgrif wedi'i ryddhau i: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Nid yw'r cysylltiad yn ddiogel
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
