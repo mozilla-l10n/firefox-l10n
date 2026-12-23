@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = Automaticamente depurar diso
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Widgets personalisate
+experimental-features-custom-widgets-description = Crea widgets pro tu pagina initial o barra lateral simplemente describente lo que tu vole, como un traciator de habitudes o contator de parolas. Pro tu confidentialitate, Mozilla non pote acceder a tu widgets.<br/><a data-l10n-name="learn-more">Pro saper plus</a><a data-l10n-name="connect">Condivide commentos</a>

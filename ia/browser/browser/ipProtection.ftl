@@ -186,6 +186,11 @@ ip-protection-auto-on-promo-button = Usar iste preferentia
 ip-protection-site-rules-button-2 =
     .description = Stabili le regulas pro automaticamente automaticamente activar o disactivar le VPN.
     .label = Gerer regulas de VPN
+ip-protection-browser-rules-section =
+    .description = Stabilir regulas pro como VPN functiona trans { -brand-short-name }. Le regulas de tu sito web sempre se applica primo.
+    .label = Regulas del navigator
+ip-protection-auto-on-toggle =
+    .label = Sempre activar le VPN quando io lancea { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
