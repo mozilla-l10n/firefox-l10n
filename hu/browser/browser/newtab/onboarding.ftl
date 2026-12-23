@@ -317,7 +317,7 @@ onboarding-gratitude-security-and-privacy-title = Számíthat a { -brand-short-n
 onboarding-gratitude-security-and-privacy-subtitle = Köszönjük, hogy a { -brand-short-name }ot használja, amelyet a Mozilla Alapítvány támogat. Az Ön támogatásával azon dolgozunk, hogy az internetet mindenki számára biztonságosabbá, és mindenki számára hozzáférhetőbbé tegyük.
 # Sign up or Sign in screen
 onboarding-sign-up-title = Adatok szinkronizálása az eszközök közt
-onboarding-sign-up-description = Regisztráljon egy fiókot, és minden fontos információja – jelszavak, könyvjelzők és egyeket – biztonságosan lesz tárolva, és elérhető lesz, ha bejelentkezik bármely eszközön.
+onboarding-sign-up-description = Regisztráljon egy fiókot, és minden fontos információja – jelszavak, könyvjelzők és egyebek – biztonságosan lesz tárolva, és elérhető lesz, ha bejelentkezik bármely eszközön.
 onboarding-sign-up-button = Regisztráljon vagy jelentkezzen be
 onboarding-sign-up-secondary-button = Böngészés megkezdése
 
@@ -384,7 +384,7 @@ onboarding-horizontal-tabs-description =
 # Additional setup card for setting up aichatbot in the sidebar
 onboarding-genai-sidebar-title = Próbáljon ki egy MI csevegőbotot az oldalsávban
 # Setup card for setting up AI chatbot in the sidebar; "Providers" refers to AI chatbot providers (e.g. OpenAI, etc). "Switch anytime" refers to allowing the user to switch to a different chatbot.
-onboarding-genai-sidebar-subtitle = Foglalja össze a webes tartalmakat, ötleteljen, írjon összes piszkozatokat – mindezt böngészés közben. Válasszon több szolgáltató közül. Váltson bármikor. <a data-l10n-name="learn-more">További információk</a>
+onboarding-genai-sidebar-subtitle = Foglalja össze a webes tartalmakat, ötleteljen, írjon piszkozatokat – mindezt böngészés közben. Válasszon több szolgáltató közül. Váltson bármikor. <a data-l10n-name="learn-more">További információk</a>
 onboarding-genai-sidebar-primary-button = Válasszon csevegőbotot
 onboarding-genai-sidebar-secondary-button = Böngészés megkezdése
 
@@ -478,7 +478,6 @@ create-backup-screen-3-location = Hová szeretné menteni a biztonsági mentést
 create-backup-screen-3-title = Jelszó létrehozása a biztonsági mentéshez
 create-backup-screen-3-subtitle = Az adatai titkosításához szükséges. Tárolja olyan helyen, amelyre emlékezni fog.
 fx-backup-opt-in-header = Válassza ki a fájl helyét
-fx-backup-opt-in-filepath-label = Válasszon egy helyet, amelyet tervez átmásolni egy új eszközre, például a OneDrive-re.
 fx-backup-opt-in-create-password-label = Adja meg a jelszót
 fx-backup-opt-in-confirm-btn-label = Folytatás
 fx-backup-opt-in-cancel-btn-label = Vissza

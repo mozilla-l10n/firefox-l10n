@@ -4,6 +4,7 @@
 
 restart-required-title = Adloc’hañ dleet
 restart-required-heading2 = Digarezit ac’hanomp, ret eo da { -brand-short-name } adloc’hañ
+window-restoration-info2 = Digeriñ a raimp an holl brenestroù hag ivinelloù nemet ar re brevez.
 restart-required-why-now-question = Perak bremañ?
 restart-required-more-details-heading = Muioc’h a munudoù
 restart-button-label2 = Adloc’hañ
