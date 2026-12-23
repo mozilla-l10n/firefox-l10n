@@ -109,3 +109,6 @@ download-ui-file-executable-security-warning-title = Agor Ffeil Gweithredadwy?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = Mae "{ $executable }" yn ffeil weithredadwy. Gall ffeiliau gweithredadwy gynnwys firysau neu god maleisus arall gall ddifrodi eich cyfrifiadur. Byddwch ofalus wrth agor y ffeil. Ydych chi'n siŵr eich bod am agor "{ $executable }"?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Llwythi i lawr
