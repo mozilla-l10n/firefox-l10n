@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Lesezeichen-Menü
+places-bookmarks-toolbar-folder-title = Lesezeichen-Symbolleiste
+places-other-bookmarks-folder-title = Weitere Lesezeichen
+places-tags-folder-title = Schlagwörter
+places-mobile-bookmarks-folder-title = Mobile Lesezeichen
+places-organizer-query-history = Chronik
+places-organizer-query-downloads = Downloads
+places-organizer-query-all-bookmarks = Alle Lesezeichen
 
 ## Containers generated when history is grouped by date
 
