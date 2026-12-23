@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Adresyno meniu
+places-bookmarks-toolbar-folder-title = Adresyno juosta
+places-other-bookmarks-folder-title = Kiti adresai
+places-tags-folder-title = Gairės
+places-mobile-bookmarks-folder-title = Mobilusis adresynas
+places-organizer-query-history = Žurnalas
+places-organizer-query-downloads = Atsiuntimai
+places-organizer-query-all-bookmarks = Visi adresai
 
 ## Containers generated when history is grouped by date
 
