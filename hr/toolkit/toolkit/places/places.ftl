@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Izbornik zabilješki
+places-bookmarks-toolbar-folder-title = Alatna traka zabilješki
+places-other-bookmarks-folder-title = Druge zabilješke
+places-tags-folder-title = Oznake
+places-mobile-bookmarks-folder-title = Mobilne zabilješke
+places-organizer-query-history = Povijest
+places-organizer-query-downloads = Preuzimanja
+places-organizer-query-all-bookmarks = Sve zabilješke
 
 ## Containers generated when history is grouped by date
 
