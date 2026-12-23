@@ -639,6 +639,38 @@ smartwindow-tasks-form-weekday-saturday =
 smartwindow-tasks-form-create-button = Criar
 smartwindow-tasks-form-cancel-button = Cancelar
 smartwindow-tasks-form-save-button = Guardar alterações
+smartwindow-tasks-delete-button =
+    .aria-label = Apagar tarefa
+smartwindow-tasks-edit-button = Editar
+smartwindow-tasks-pause-button = Pausar
+smartwindow-tasks-resume-button = Retomar
+smartwindow-tasks-check-now-button =
+    .label = Verificar agora
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Escreve-o para mim
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = A gerar…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Tentar novamente
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Criar uma tarefa
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Obrigatório
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Tarefas
+smartwindow-tasks-page-create-button = Criar tarefa
+smartwindow-tasks-page-description = O { -smart-window-brand-name } pode monitorizar os preços e o conteúdo nas páginas que escolher. Receberá uma notificação quando for encontrada uma correspondência.
+smartwindow-tasks-page-unavailable-title = As tarefas do { -smart-window-brand-name } não estão disponíveis na sua região
+smartwindow-tasks-page-unavailable-message = Saiba mais <a data-l10n-name="smart-window-link">sobre o { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = As tarefas do { -smart-window-brand-name } estão bloqueadas nos controlos de IA
 
 ## Error Messages - Validation and error messages for task alert creation
 
