@@ -5,6 +5,11 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Roghchlár na Leabharmharcanna
+places-bookmarks-toolbar-folder-title = Barra Leabharmharc
+places-other-bookmarks-folder-title = Leabharmharcanna Eile
+places-tags-folder-title = Clibeanna
+places-mobile-bookmarks-folder-title = Leabharmharcanna Soghluaiste
 
 ## Containers generated when history is grouped by date
 
