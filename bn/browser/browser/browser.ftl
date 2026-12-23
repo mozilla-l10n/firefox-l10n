@@ -404,6 +404,7 @@ identity-connection-not-secure-security-view = এই সাইটে আপন�
 identity-connection-verified = আপনি সুরক্ষিতভাবে এই সাইটে সংযুক্ত হয়েছেন।
 identity-ev-owner-label = সার্টিফিকেট দেওয়া হয়েছে:
 identity-description-custom-root2 = Mozilla এই সার্টিফিকেট আনুমোদনকারীকে চিনতে পারছে না। এটি আপনার অপারেটিং সিস্টেম বা প্রশাসক দ্বারা যুক্ত করা হতে পারে।
+identity-cert-exception-overridden = এই সাইটের জন্য আপনি নিরাপত্তার ব্যতিক্রম যোগ করেছেন
 identity-remove-cert-exception =
     .label = ব্যাতিক্রম সরিয়ে ফেলুন
     .accesskey = R
@@ -418,6 +419,16 @@ identity-description-active-loaded = এই ওয়েবসাইটে য�
 identity-description-active-loaded-insecure = আপনার এই সাইটে শেয়ার করা তথ্য অন্যরা দেখতে পারেন (যেমন পাসওয়ার্ড, বার্তা, ক্রেডিট কার্ড, ইত্যাদি।)।
 identity-more-info-link-text =
     .label = আরও তথ্য
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = যাচাইকারী: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = সার্টিফিকেট ইস্যু করা হয়েছে: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = সংযোগ নিরাপদ নয়
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
