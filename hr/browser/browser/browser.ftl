@@ -516,6 +516,7 @@ identity-verifier-label = Potvrđuje:
 # "qualified" here refers to the qualified website authentication certificate presented by the site.
 identity-etsi = Kvalificirano prema Uredbi (EU) 2024/1183.
 identity-description-custom-root2 = Mozilla ne prepoznaje ovog izdavatelja certifikata. Možda ga je dodao tvoj operacijski sustav ili administrator.
+identity-cert-exception-overridden = Dodali ste sigurnosnu iznimku za ovu stranicu
 identity-remove-cert-exception =
     .label = Ukloni iznimku
     .accesskey = U
@@ -530,6 +531,16 @@ identity-description-active-loaded = Ova stranica ima nesiguran sadržaj (poput 
 identity-description-active-loaded-insecure = Informacije koje dijelite s ovom stranicom (npr. lozinke, poruke, broj kreditne kartice itd.) može vidjeti treća strana.
 identity-more-info-link-text =
     .label = Više informacija
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Potvrđeno od: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Certifikat izdan za: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Veza nije sigurna
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
