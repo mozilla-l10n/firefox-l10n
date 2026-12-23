@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = निष्पादनी
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" एक निष्पादनीय फाइल है. निष्पादनीय फाइल वायरस या दूसरे निष्पादनीय कोड रख सकता है जो आपके कंप्यूटर को नुकसान पहुंचा सकता है. इस फाइल को खोलने के दौरान सावधानी बरतें है. क्या आप "{ $executable }" को लांच करने के लिए निश्चित हैं?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = डाउनलोड
