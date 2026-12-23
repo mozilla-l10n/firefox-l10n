@@ -55,6 +55,6 @@ site-data-removing-table = Kakor och webbplatsdata för följande webbplatser ko
 
 ## Clear all site data prompt
 
-site-data-clear-all-prompt-title = Rensa all kakor och webbplatsdata
+site-data-clear-all-prompt-title = Rensa alla kakor och webbplatsdata
 site-data-clear-all-prompt-text = Om du väljer ‘Rensa nu’ raderas alla kakor och webbplatsdata som lagras av { -brand-short-name }. Detta kan logga ut dig från webbplatser och ta bort offline-webbinnehåll.
 site-data-clear-all-prompt-button = Rensa nu

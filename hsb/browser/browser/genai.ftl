@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Njebudźeće tutón meni widźeć, hdyž tekst wuběraće. Přeńdźće k Nastajenja <span data-l10n-name="chevron"></span> Rajtarki a přehladowanje, zo byšće jón zaso pokazał.
 genai-more-actions-manage-settings =
     .label = Nastajenja rjadować
+genai-more-actions-turn-off =
+    .label = Meni Akcije znjemóžnić
 genai-selection-callout-title = Wuzběhńće tekst, zo byšće akciju wubrał
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Pytajće abo kopěrujće, hdyž tekst wuběraće. Wubjerće, kotre akcije maja so w meniju <span data-l10n-name="more-actions">•••</span> zjewić.

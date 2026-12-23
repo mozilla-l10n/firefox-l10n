@@ -53,7 +53,7 @@ options-inspector-simplified-highlighters-tooltip =
     .title = Möjliggör förenklade markering när prefers-reduced-motion är aktiverat. Ritar linjer istället för fyllda rektanglar runt markerade element för att undvika blinkande effekter.
 # The label for the checkbox option to make the Enter key move the focus to the next input
 # when editing a property name or value in the Inspector rules view
-options-inspector-rules-focus-next-on-enter-label = Focusera nästa inmatning på <kbd>Enter</kbd>
+options-inspector-rules-focus-next-on-enter-label = Fokusera nästa inmatning på <kbd>Enter</kbd>
 options-inspector-rules-focus-next-on-enter-tooltip =
     .title = När denna är aktiverad, kommer ett egenskapsnamn eller värde att flytta fokus till nästa inmatning genom att trycka på Retur-tangenten när du redigerar en selektor.
 

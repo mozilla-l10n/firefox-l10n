@@ -22,7 +22,7 @@ places-history-age-yesterday = Igår
 #   $days (Number) - Number of days included in the container.
 places-history-age-last-days =
     { $days ->
-        [one] Senaste { $days } dagen
+        [one] Senaste dagen
        *[other] Senaste { $days } dagarna
     }
 places-history-age-this-month = Den här månaden

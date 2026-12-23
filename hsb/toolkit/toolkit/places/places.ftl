@@ -18,7 +18,25 @@ places-organizer-query-all-bookmarks = Wšě zapołožki
 
 places-history-age-today = Dźensa
 places-history-age-yesterday = Wčera
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Zańdźeny { $days } dźeń
+        [two] Zańdźenej { $days } dnjej
+        [few] Zańdźene { $days } dny
+       *[other] Zańdźene { $days } dnjow
+    }
 places-history-age-this-month = Tutón měsac
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Starši hač { $months } měsac
+        [two] Starši hač { $months } měsacaj
+        [few] Starši hač { $months } měsacy
+       *[other] Starši hač { $months } měsacow
+    }
 
 ##
 

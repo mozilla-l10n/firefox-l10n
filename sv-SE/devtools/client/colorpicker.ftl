@@ -28,7 +28,7 @@ colorpicker-tooltip-contrast-label = Kontrast:
 # one for large text.
 # Variables:
 #   $largeText (String) - The text of colorpicker-tooltip-contrast-large-text, displayed as a tag.
-colorpicker-tooltip-contrast-label-large-text = Kontrast: { $largeText }:
+colorpicker-tooltip-contrast-label-large-text = Kontrast { $largeText }:
 # This is lowercase because it’s displayed as a tag.
 colorpicker-tooltip-contrast-large-text = stor text
     .title = Texten är 14 punkter och fet eller större, eller 18 punkter eller större.
@@ -44,6 +44,6 @@ colorpicker-tooltip-contrast-learn-more = Läs mer
 ## Variables:
 ##   $backgroundColor (String) - The background color the contrast ratio is calculated against (e.g. "rgba(255,255,255,1)").
 
-colorpicker-tooltip-contrast-aa = Uppfyller WCAG AA-standarder för hjälpmedelstext. Beräknat mot bakgrund: { $backgroundColor }
-colorpicker-tooltip-contrast-aaa = Uppfyller WCAG AAA-standarder för hjälpmedelstext. Beräknat mot bakgrund: { $backgroundColor }
+colorpicker-tooltip-contrast-aa = Uppfyller WCAG AA-standarder för tillgänglig text. Beräknat mot bakgrund: { $backgroundColor }
+colorpicker-tooltip-contrast-aaa = Uppfyller WCAG AAA-standarder för tillgänglig text. Beräknat mot bakgrund: { $backgroundColor }
 colorpicker-tooltip-contrast-fail = Uppfyller inte WCAG-standarderna för tillgänglig text. Beräknat mot bakgrund: { $backgroundColor }

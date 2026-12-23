@@ -146,7 +146,7 @@ accessibility-progress-initializing = Initierar…
 #   $nodeCount (Integer) - The number of nodes for which the audit was run so far.
 accessibility-progress-progressbar =
     { $nodeCount ->
-        [one] Kontrollera { $nodeCount } nod
+        [one] Kontrollerar { $nodeCount } nod
        *[other] Kontrollerar { $nodeCount } noder
     }
 accessibility-progress-finishing = Avslutar…
@@ -193,4 +193,4 @@ accessibility-keyboard-issue-tabindex = Undvik att använda attribut <code>tabin
 accessibility-keyboard-issue-action = Interaktiva element måste kunna aktiveras med ett tangentbord. <a>Läs mer</a>
 accessibility-keyboard-issue-focusable = Interaktiva element måste vara fokuserbara. <a>Läs mer</a>
 accessibility-keyboard-issue-focus-visible = Fokuserbara element kan sakna fokus-styling. <a>Läs mer</a>
-accessibility-keyboard-issue-mouse-only = Klickabara element måste vara fokuserbara och ska ha interaktiv semantik. <a>Läs mer</a>
+accessibility-keyboard-issue-mouse-only = Klickbara element måste vara fokuserbara och ska ha interaktiv semantik. <a>Läs mer</a>

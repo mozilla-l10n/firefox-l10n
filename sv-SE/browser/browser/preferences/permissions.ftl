@@ -150,7 +150,7 @@ permissions-site-notification-window2 =
 permissions-site-notification-desc = Följande webbplatser har begärt att skicka meddelanden. Du kan ange vilka webbplatser som får skicka aviseringar. Du kan också blockera nya förfrågningar om att tillåta meddelanden.
 permissions-site-notification-disable-label =
     .label = Blockera nya förfrågningar om att tillåta meddelanden
-permissions-site-notification-disable-desc = Detta kommer att förhindra att webbplatser som inte listas ovan från att begära tillstånd att skicka meddelanden. Blockering av meddelanden kan störa vissa webbplatsfunktioner.
+permissions-site-notification-disable-desc = Detta kommer att förhindra att webbplatser som inte listas ovan begär tillstånd att skicka meddelanden. Blockering av meddelanden kan störa vissa webbplatsfunktioner.
 # Shown only where notifications can be delivered while the browser is closed.
 permissions-site-notification-closed-delivery-label =
     .label = Tillåt aviseringar från webbplatser när { -brand-short-name } är stängd
