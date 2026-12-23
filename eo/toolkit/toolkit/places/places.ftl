@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menuo de legosignoj
+places-bookmarks-toolbar-folder-title = Ilaro de legosignoj
+places-other-bookmarks-folder-title = Aliaj legosignoj
+places-tags-folder-title = Etikedoj
+places-mobile-bookmarks-folder-title = Poŝtelefonaj legosignoj
+places-organizer-query-history = Historio
+places-organizer-query-downloads = Elŝutoj
+places-organizer-query-all-bookmarks = Ĉiuj legosignoj
 
 ## Containers generated when history is grouped by date
 
