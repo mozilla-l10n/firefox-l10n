@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = ᱯᱩᱛᱷᱤ ᱪᱤᱱᱦᱟᱹ ᱢᱤᱱᱩ
+places-bookmarks-toolbar-folder-title = ᱯᱩᱛᱷᱤ ᱪᱤᱱᱦᱟᱹ ᱴᱩᱞ ᱵᱟᱨ
+places-other-bookmarks-folder-title = ᱮᱴᱟᱜᱟ ᱵᱩᱠᱢᱟᱨᱠ ᱠᱚ
+places-tags-folder-title = ᱛᱚᱞ ᱠᱚ:
+places-mobile-bookmarks-folder-title = ᱢᱚᱵᱟᱤᱞ ᱵᱩᱠᱢᱟᱨᱠ
+places-organizer-query-history = ᱱᱟᱜᱟᱢ
+places-organizer-query-downloads = ᱰᱟᱣᱱᱞᱚᱰ ᱠᱚ
+places-organizer-query-all-bookmarks = ᱡᱷᱚᱛᱚ ᱵᱩᱠᱢᱟᱨᱠ ᱠᱚ
 
 ## Containers generated when history is grouped by date
 
