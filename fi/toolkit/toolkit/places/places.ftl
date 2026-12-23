@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Kirjanmerkit-valikko
+places-bookmarks-toolbar-folder-title = Kirjanmerkkipalkki
+places-other-bookmarks-folder-title = Muut kirjanmerkit
+places-tags-folder-title = Avainsanat
+places-mobile-bookmarks-folder-title = Kannettavan laitteen kirjanmerkit
+places-organizer-query-history = Historia
+places-organizer-query-downloads = Lataukset
+places-organizer-query-all-bookmarks = Kaikki kirjanmerkit
 
 ## Containers generated when history is grouped by date
 
