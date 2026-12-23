@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Mở tập tin thực thi?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" là một tập tin thực thi. Các tập tin này có khả năng chứa virus hoặc mã độc và có thể làm tổn hại máy tính của bạn. Hãy thận trọng khi mở tập tin này. Bạn có chắc chắn muốn chạy "{ $executable }" không?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Trang tải xuống
