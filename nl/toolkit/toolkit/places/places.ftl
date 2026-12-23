@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Bladwijzermenu
+places-bookmarks-toolbar-folder-title = Bladwijzerwerkbalk
+places-other-bookmarks-folder-title = Andere bladwijzers
+places-tags-folder-title = Labels
+places-mobile-bookmarks-folder-title = Mobiel-bladwijzers
+places-organizer-query-history = Geschiedenis
+places-organizer-query-downloads = Downloads
+places-organizer-query-all-bookmarks = Alle bladwijzers
 
 ## Containers generated when history is grouped by date
 
