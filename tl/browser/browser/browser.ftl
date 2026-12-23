@@ -317,6 +317,13 @@ identity-ev-content-owner = Certificate issued to: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Ang Koneksyon ay hindi ligtas
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Extension ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Ni-load ng extension: { $extensionName }
 
 ## Window controls
 
@@ -1057,6 +1064,10 @@ process-hang-addon-learn-more =
 
 ## The urlbar trust icon & panel
 
+# LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
+# Keep this string as short as possible, this is displayed in the URL bar
+# use a synonym for "safe" or "private" if "secure" is too long.
+urlbar-trust-icon-notsecure-label = Hindi Ligtas
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
