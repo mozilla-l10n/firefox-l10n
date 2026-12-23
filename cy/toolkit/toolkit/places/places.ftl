@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Dewislen Nodau Tudalen
+places-bookmarks-toolbar-folder-title = Bar Offer Nodau Tudalen
+places-other-bookmarks-folder-title = Nodau Tudalen Eraill
+places-tags-folder-title = Tagiau
+places-mobile-bookmarks-folder-title = Nodau Tudalen Symudol
+places-organizer-query-history = Hanes
+places-organizer-query-downloads = Llwythi i lawr
+places-organizer-query-all-bookmarks = Pob Nod Tudalen
 
 ## Containers generated when history is grouped by date
 
