@@ -5,6 +5,12 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = စာမှတ် မီနူး
+places-bookmarks-toolbar-folder-title = စာမှတ် တူးဘား
+places-other-bookmarks-folder-title = အခြား စာမှတ်များ
+places-tags-folder-title = စာအမှတ်များ
+places-mobile-bookmarks-folder-title = မိုဘိုင်း စာမှတ်များ
+places-organizer-query-all-bookmarks = စာမှတ်များ အားလုံး
 
 ## Containers generated when history is grouped by date
 
