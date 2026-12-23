@@ -15,6 +15,7 @@ places-organizer-query-all-bookmarks = Tutti i nzingalibbra
 
 places-history-age-today = Oji
 places-history-age-yesterday = Ajeri
+places-history-age-this-month = Stu misi
 
 ##
 
