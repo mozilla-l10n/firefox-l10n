@@ -742,6 +742,7 @@ smartwindow-tasks-status-paused = E ndalur
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+smartwindow-tasks-chat-setup = Le të krijojmë një punë për vëzhgimin e kësaj faqeje. Sa më tepër hollësi përfshini rreth se për çfarë po shihni, aq më mirë.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = U anulua. Ka gjë tjetër për të cilën mund t’ju ndihmoj?
 

@@ -174,6 +174,22 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Beállítások
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Automatikusan bekapcsolja a VPN-t?
+    .message = A VPN bekapcsol a { -brand-short-name } minden indításakor.
+ip-protection-auto-on-promo-button = Beállítás használata
+ip-protection-auto-on-promo-success =
+    .heading = Mentve. A VPN bekapcsol a { -brand-short-name } indításakor.
+    .message = Ezt bármikor módosíthatja a beállításokban.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Állítson be szabályokat a VPN automatikus be- vagy kikapcsolásához.
+    .label = VPN-szabályok kezelése
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = A VPN be van kapcsolva
