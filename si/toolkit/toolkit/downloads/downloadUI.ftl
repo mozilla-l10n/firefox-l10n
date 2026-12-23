@@ -39,3 +39,9 @@ download-ui-cancel-downloads-ok =
         [1] බාගැනීමක් අවලංගු කරන්න
        *[other] බාගැනීම් { $downloadsCount } ක් අවලංගු කරන්න
     }
+
+##
+
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = බාගැනීම්
