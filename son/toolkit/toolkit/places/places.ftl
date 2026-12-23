@@ -5,6 +5,11 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Doo-šilbawey šilbayboŋ
+places-bookmarks-toolbar-folder-title = Doo-šilbawey goyjinay žeeri
+places-other-bookmarks-folder-title = Doo-šilbawey taney
+places-tags-folder-title = Kanjey
+places-mobile-bookmarks-folder-title = Doo-šilbay dirantey
 
 ## Containers generated when history is grouped by date
 
