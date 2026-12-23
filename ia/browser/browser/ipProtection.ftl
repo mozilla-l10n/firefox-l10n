@@ -174,6 +174,12 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Parametros
 
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Stabili le regulas pro automaticamente automaticamente activar o disactivar le VPN.
+    .label = Gerer regulas de VPN
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = Le VPN es active
