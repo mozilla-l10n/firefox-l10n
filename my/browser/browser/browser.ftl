@@ -195,6 +195,7 @@ identity-permissions-reload-hint = ပြောင်းလဲထားသည့
 identity-clear-site-data =
     .label = ကွတ်ကီးများနှင့် ဝဘ်ဆိုက် အချက်အလက်အားလုံးကို ရှင်းလင်းပါ…
 identity-ev-owner-label = ထုတ်ပေးသောလက်မှတ် -
+identity-cert-exception-overridden = ယခုဝဘ်ဆိုက်အတွက် လုံခြုံရေးဆိုင်ရာခြွင်းချက်တစ်ခု ထည့်ပြီးဖြစ်သည်။
 identity-remove-cert-exception =
     .label = ခြွင်းချက်သတ်မှတ်ထားခြင်းမှ ဖယ်ရှားရန်
     .accesskey = R
@@ -209,6 +210,13 @@ identity-description-active-loaded = ဒီဝဘ်ဆိုဒ်သည် စ
 identity-description-active-loaded-insecure = ဒီဆိုက်နှင့် သင်မျှဝေထားသည့် အချက်အလက်များ (စကားဝှက်များ၊ စာတိုများ၊ အကြွေးကတ်များ စသည်) ကို အခြားသူများက မြင်နိုင်ပါသည်။
 identity-more-info-link-text =
     .label = နောက်ထပ်အချက်အလက်များ
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = { $issuer } မှစစ်ဆေးပြီး။
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-label = တိုးချဲ့ဆော့ဖ်ဝဲများ ({ $extensionName })
