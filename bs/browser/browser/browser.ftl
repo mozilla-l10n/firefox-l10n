@@ -457,6 +457,13 @@ identity-ev-content-owner = Certifikat izdat za: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Veza nije sigurna
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Ekstenzije ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Učitano od ekstenzije: { $extensionName }
 
 ## Window controls
 
@@ -1471,6 +1478,10 @@ trustpanel-blocker-header =
 
 ## The urlbar trust icon & panel
 
+# LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
+# Keep this string as short as possible, this is displayed in the URL bar
+# use a synonym for "safe" or "private" if "secure" is too long.
+urlbar-trust-icon-notsecure-label = Nije sigurno
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
