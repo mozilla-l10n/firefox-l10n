@@ -12,9 +12,7 @@ download-ui-dont-quit-button =
         [mac] Бүү гар
        *[other] Бүү гар
     }
-
 download-ui-dont-go-offline-button = Холбоотой үлд
-
 download-ui-cancel-downloads-ok =
     { $downloadsCount ->
         [1] 1 татаж авалтыг цуцал
@@ -27,3 +25,6 @@ download-ui-file-executable-security-warning-title = Ачаалагддаг фа
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" нь ачаалагддаг файл байна. Ачаалагддаг файлууд нь вирус эсвэл бусад таны компьютерийг эвдэх код агуулсан байж болзошгүй. Нээх үедээ тун болгоомжтой хэрэглэнэ үү. Та "{ $executable }"-г ачаалахдаа итгэлтэй байна уу?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Татаж авсан сан
