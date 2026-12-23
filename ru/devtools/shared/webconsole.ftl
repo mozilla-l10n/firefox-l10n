@@ -104,7 +104,7 @@ webconsole-selfxss-message = Предупреждение о возможном 
 # isn’t pretty printed, and original variable mapping is disabled.
 # `Show original variables` should match the checkbox label in the Scopes panel
 # of the debugger.
-webconsole-evaluation-notification-no-original-variable-mapping = Сопоставление имён исходных переменных в отладчике отключено. Результаты оценки могут быть неточными. Установите флажок «Показать исходные переменные» на панели областей отладчика, чтобы включить его.
+webconsole-evaluation-notification-no-original-variable-mapping = Сопоставление имён исходных переменных в отладчике отключено. Результаты вычисления могут быть неточными. Установите флажок «Показать исходные переменные» на панели областей отладчика, чтобы включить его.
 # Tooltip of the arrow used to expand or collapse the details of a message
 # (e.g. the stack trace of console.error()).
 webconsole-message-toggle-details = Показать/скрыть детали сообщения.

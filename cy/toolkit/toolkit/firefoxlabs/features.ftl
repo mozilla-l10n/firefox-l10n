@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Dyma amcangyfrif o gof a de
 experimental-features-copy-clean-link =
     .label = Gosod ‘Copïo Dolen Lân’ fel yr dewis copïo arferol
 experimental-features-copy-clean-link-description = Yn sgwrio blerwch a thracwyr yn awtomatig o'ch dolenni wrth i chi eu copïo, gan wneud y nodwedd Copïo Dolen Lân y copïo arferol.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Teclynnau personol
+experimental-features-custom-widgets-description = Adeiladwch teclynnau ar gyfer eich tudalen cartref neu'ch bar ochr trwy ddisgrifio'r hyn rydych chi ei eisiau, fel olrheiniwr arferion neu rifydd geiriau. Er mwyn eich preifatrwydd, does gan Mozilla ddim  mynediad i'ch teclynnau.<br/><a data-l10n-name="learn-more">Dysgu rhagor</a><br/><a data-l10n-name="connect ">Rhannu adborth</a>

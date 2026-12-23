@@ -38,7 +38,7 @@ about-sync-log-refresh-button =
 about-sync-log-download-button =
     .label = Загрузить видимые логи (.zip)
 about-sync-log-clear-button =
-    .label = Удалить логи
+    .label = Удалить журналы
 
 ## Log list
 

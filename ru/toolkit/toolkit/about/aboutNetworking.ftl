@@ -241,7 +241,7 @@ about-networking-ssl-tokens-capacity-other-details =
 # $bytes (Number) - Cache space taken by those certificates, in bytes
 # $percent (Number) - Percentage of the cache capacity taken by this segment
 about-networking-ssl-tokens-capacity-certs-details =
-    .title = Сертификаты: { $count }, { $bytes } B ({ $percent }% от вместимости)
+    .title = Сертификаты: { $count }, { $bytes } Б ({ $percent }% от вместимости)
 # Tooltip on the cache capacity bar's expired tokens segment.
 # $count (Number) - Number of expired tokens
 # $bytes (Number) - Cache space taken by those tokens, in bytes

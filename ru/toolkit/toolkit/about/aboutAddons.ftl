@@ -221,7 +221,7 @@ shortcuts-input =
     .placeholder = Введите гор. клавишу
 # Accessible name for a trashcan icon button that removes an existent shortcut
 shortcuts-remove-button =
-    .aria-label = Удалить ярлык
+    .aria-label = Удалить сочетание клавиш
 shortcuts-browserAction2 = Активировать кнопку панели инструментов
 shortcuts-pageAction = Активировать действие на странице
 shortcuts-sidebarAction = Показать/скрыть боковую панель

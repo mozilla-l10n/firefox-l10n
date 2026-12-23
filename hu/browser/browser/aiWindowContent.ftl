@@ -59,7 +59,7 @@ aiwindow-thumbs-down =
 aiwindow-applied-memories-popover =
     .aria-label = Memóriák panel
 aiwindow-applied-memories-list =
-    .aria-label = Emlékek
+    .aria-label = Memóriák
 # Variables:
 #   $summary (String) - The memory text that will be deleted
 aiwindow-delete-memory-button =

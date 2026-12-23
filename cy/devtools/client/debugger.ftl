@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Peidio anwybyddu ffeiliau y tu allan i'r cyfeiriadur hwn
     .accesskey = P
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Darllen-yn-unig yw'r ddalen arddull hon a does dim modd toglo ei gwelededd.

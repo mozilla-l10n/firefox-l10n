@@ -41,7 +41,7 @@ profile-selection-list-item =
 ## a profile.
 
 profile-selection-no-profile-selected-title = Выбор профиля
-profile-selection-no-profile-selected-message = Выберите профиль для запуска { -brand-short-name }, или создайте новый.
+profile-selection-no-profile-selected-message = Выберите профиль для запуска { -brand-short-name } или создайте новый.
 
 ## Prompts displayed when renaming a profile.
 

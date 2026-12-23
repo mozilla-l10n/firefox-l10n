@@ -164,7 +164,7 @@ extension-controlling-feature = A(z) <strong>{ $name }</strong> vezérli ezt a b
 
 search-results-header = Találatok
 # `<span data-l10n-name="query"></span>` will be replaced by the search term.
-search-results-empty-message2 = Elnézését, nincs találat a Beállítások közt erre: „<span data-l10n-name="query"></span>”.
+search-results-empty-message2 = Elnézést, nincs találat a Beállítások közt erre: „<span data-l10n-name="query"></span>”.
 search-results-help-link = Segítségre van szüksége? Látogasson el ide: <a data-l10n-name="url">{ -brand-short-name } támogatás</a>
 
 ## Tabs and browsing page
@@ -188,7 +188,7 @@ windows-launch-on-login-open-new-tab =
 disable-extension =
     .label = Kiegészítő letiltása
 preferences-data-migration-group =
-    .description = Hozzá át a könyvjelzőit, jelszavait, előzményeit, kiegészítőit és automatikus kitöltési adatait egy másik böngészőből.
+    .description = Hozza át a könyvjelzőit, jelszavait, előzményeit, kiegészítőit és automatikus kitöltési adatait egy másik böngészőből.
     .label = Böngészőadatok importálása
 preferences-data-migration-button =
     .label = Adatok importálása
@@ -326,9 +326,6 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Konténer eltávolítása
 containers-remove-cancel-button = Ne távolítsa el a konténert
-settings-tabs-show-image-in-preview =
-    .label = Előnézeti kép megjelenítése, ha az egérmutatót egy lap fülé húzza
-    .accessKey = E
 settings-tabs-drag-to-create-tab-groups =
     .label = Húzzon össze lapokat a lapcsoportok létrehozásához
 browser-layout-header2 =

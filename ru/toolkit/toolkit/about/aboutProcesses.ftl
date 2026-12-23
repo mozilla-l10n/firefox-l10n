@@ -11,7 +11,7 @@ about-processes-column-action =
 ## Search
 
 about-processes-shutdown-process =
-    .title = Выгрузить вкладки и убить процесс
+    .title = Выгрузить вкладки и завершить процесс
 about-processes-kill-process =
     .title = Завершить процесс
 about-processes-shutdown-tab =

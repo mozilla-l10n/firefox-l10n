@@ -101,7 +101,7 @@ places-delete-page =
     .accesskey = t
 # Managed bookmarks are created by enterprise policy and cannot be changed by the user.
 managed-bookmarks =
-    .label = Menedzsel könyvjelzők
+    .label = Menedzselt könyvjelzők
 # This label is used when a managed bookmarks folder doesn't have a name.
 managed-bookmarks-subfolder =
     .label = Almappa

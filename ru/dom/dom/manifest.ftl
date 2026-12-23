@@ -7,8 +7,8 @@
 ## Manifest. "id", "scope", "start_url" and "src" are manifest member names
 ## and should not be translated.
 
-dom-manifest-id-is-invalid = Участника id не удалось разрешить в действительный URL-адрес.
-dom-manifest-id-not-same-origin = Источник участника id должен совпадать с источником участника start_url.
+dom-manifest-id-is-invalid = Свойство id не удалось разрешить в действительный URL-адрес.
+dom-manifest-id-not-same-origin = Источник свойства id должен совпадать с источником свойства start_url.
 dom-manifest-should-be-object = Манифест должен быть объектом.
 dom-manifest-scope-url-invalid = URL диапазона недействителен.
 dom-manifest-scope-not-same-origin = Источник URL диапазона должен совпадать с источником документа.

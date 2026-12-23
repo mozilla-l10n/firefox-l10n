@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Sgwrsfot AI
+menu-view-custom-widgets =
+    .label = Teclynnau Personol
 menu-view-contextual-password-manager =
     .label = Cyfrineiriau
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Sgwrsfot AI
+sidebar-menu-custom-widgets-label =
+    .label = Teclynnau personol
 sidebar-menu-history-label =
     .label = Hanes
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Tabiau o ddyfeisiau eraill
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Tabiau agored
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Teclynnau personol
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Ffenest { $winID }
 sidebar-bookmarks-title = Nodau Tudalen
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Rhannu adborth
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Ynghylch Teclynnau Personol
 
 ## Labels for the synced tabs panel
 

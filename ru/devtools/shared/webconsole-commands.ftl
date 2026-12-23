@@ -45,7 +45,7 @@ webconsole-commands-block-arg-missing = Ни одного фильтра не б
 webconsole-commands-start-tracing-to-web-console = Запущена трассировка в Веб-консоль
 webconsole-commands-start-tracing-to-debugger-sidebar = Запущена трассировка в Боковую панель Отладчика
 webconsole-commands-start-tracing-to-stdout = Запущена трассировка в stdout
-webconsole-commands-start-tracing-to-profiler = Началась трассировка в Profiler. Трассировки будут отображаться в профайлере при остановке.
+webconsole-commands-start-tracing-to-profiler = Началась трассировка в профайлер. Трассировки будут отображаться в профайлере при остановке.
 webconsole-commands-stop-tracing = Трассировка остановлена
 # Displayed when the tracer stops for a reason other than the user request,
 # for example reaching the max-depth option, or an infinite loop.

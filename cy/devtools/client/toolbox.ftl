@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Ychwanegu at y gosodiadau
 toolbox-local-mode-notice-try-it-button = Rhowch gynnig arni
 toolbox-local-mode-notice-navigate-to-existing-mapping = Llywiwch i'r mapio presennol
 toolbox-local-mode-notice-always-hide = Peidio â dangos hwn i mi eto
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Byddwch yn Ofalus
+toolbox-onboarding-page-message = Mae angen defnyddio Offer Datblygwr yn ofalus oherwydd mae modd iddyn nhw effeithio ar eich diogelwch.
+toolbox-onboarding-page-checkbox-label = Rhybuddio fi pan fyddaf yn ceisio agor Offer Datblygwr
+toolbox-onboarding-page-accept-button = Derbyn y risg ac agor Offer Datblygwr

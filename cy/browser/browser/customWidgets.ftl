@@ -131,7 +131,7 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
-widget-studio-sign-in-title = Mewngofnodwch i greu teclynnau cyfaddas
+widget-studio-sign-in-title = Mewngofnodwch i greu teclynnau personol
 widget-studio-sign-in-description = Crëwch offer defnyddiol ar gyfer eich tudalen cartref neu'ch bar ochr.
 widget-studio-sign-in-button =
     .label = Mewngofnodi
@@ -168,6 +168,3 @@ widget-studio-signed-out-message = Mewngofnodwch eto i greu neu olygu teclynnau.
 custom-widgets-notification-created =
     .body = Mae { $name } yn barod i'w ddefnyddio.
     .title = Mae eich teclyn yn barod
-custom-widgets-notification-failed =
-    .body = Agor teclynnau cyfaddas i weld beth ddigwyddodd.
-    .title = Doedd dim modd creu eich teclyn

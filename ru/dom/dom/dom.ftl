@@ -36,7 +36,7 @@ dom-svg-attribute-parse-warning = Неожиданное значение { $val
 # of an XML document before its root element.
 # Variables:
 #   $target (String) - Target of the processing instruction, e.g. “csp”.
-dom-xul-processing-instruction-not-in-prolog = Инструкция обработки <?{ $target }?> не действует за пределами prolog.
+dom-xul-processing-instruction-not-in-prolog = Инструкция обработки <?{ $target }?> не действует за пределами пролога.
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
