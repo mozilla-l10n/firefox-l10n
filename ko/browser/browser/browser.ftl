@@ -538,6 +538,16 @@ identity-description-tls-key-logging-heading = 연결의 보안이 유지되지 
 identity-description-tls-key-logging-message = 앱이나 서비스가 이 사이트에서 들어오는 암호화된 트래픽을 볼 수 있습니다.
 identity-more-info-link-text =
     .label = 자세한 정보
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = 인증 기관: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = 인증서 발급 대상: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = 연결이 안전하지 않음
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
