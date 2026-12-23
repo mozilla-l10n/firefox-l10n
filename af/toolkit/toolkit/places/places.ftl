@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Boekmerke-kieslys
+places-bookmarks-toolbar-folder-title = Boekmerknutsbalk
+places-other-bookmarks-folder-title = Ander boekmerke
+places-tags-folder-title = Merkers
+places-mobile-bookmarks-folder-title = Selfoonboekmerke
+places-organizer-query-history = Geskiedenis
+places-organizer-query-downloads = Afgelaaide items
+places-organizer-query-all-bookmarks = Alle boekmerke
 
 ## Containers generated when history is grouped by date
 
