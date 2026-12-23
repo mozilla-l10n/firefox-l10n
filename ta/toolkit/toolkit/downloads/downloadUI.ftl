@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = இயங்கக்கூ
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ஒரு இயக்ககூடிய கோப்பு. இயங்கக்கூடிய கோப்புகள் வைரஸ் அல்லது வேறு முறையற்ற குறியீடுகளை கொண்டு உங்கள் கணினியை சேதப்படுத்தலாம். அதனை திறக்கும் போது பாதுகாப்பாக இருக்கவும். "{ $executable }"ஐ திறக்க வேண்டுமா?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = பதிவிறக்கங்கள்
