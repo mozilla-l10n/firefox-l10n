@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Laster-marken menua
+places-bookmarks-toolbar-folder-title = Laster-marken tresna-barra
+places-other-bookmarks-folder-title = Beste laster-markak
+places-tags-folder-title = Etiketak
+places-mobile-bookmarks-folder-title = Mugikorreko laster-markak
+places-organizer-query-history = Historia
+places-organizer-query-downloads = Deskargak
+places-organizer-query-all-bookmarks = Laster-markak guztiak
 
 ## Containers generated when history is grouped by date
 
