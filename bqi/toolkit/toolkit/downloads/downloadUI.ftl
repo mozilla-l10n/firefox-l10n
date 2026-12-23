@@ -14,3 +14,9 @@ download-ui-cancel-downloads-ok =
         [one] لقو 1 دانلود
        *[other] لقو { $downloadsCount } دانلود
     }
+
+##
+
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = دانلودا
