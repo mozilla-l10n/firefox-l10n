@@ -671,9 +671,42 @@ smartwindow-tasks-page-description = O { -smart-window-brand-name } pode monitor
 smartwindow-tasks-page-unavailable-title = As tarefas do { -smart-window-brand-name } não estão disponíveis na sua região
 smartwindow-tasks-page-unavailable-message = Saiba mais <a data-l10n-name="smart-window-link">sobre o { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = As tarefas do { -smart-window-brand-name } estão bloqueadas nos controlos de IA
+smartwindow-tasks-page-empty-description = Crie uma tarefa para monitorizar preços ou conteúdos nas páginas que escolher. Receberá uma notificação quando o { -smart-window-brand-name } encontrar uma correspondência.
+smartwindow-tasks-page-empty-title = Veja o que importa
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Ativo
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Em pausa
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } de { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Mostrar mais { $count }
+       *[other] Mostrar mais { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Mostrar menos
 
 ## Error Messages - Validation and error messages for task alert creation
 
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Introduza um nome para esta tarefa.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Introduza o que quer monitorizar.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Insira um URL válido.
 smartwindow-tasks-form-error-duplicate-url = Este URL já foi adicionado.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Adicione pelo menos uma página a monitorizar.
