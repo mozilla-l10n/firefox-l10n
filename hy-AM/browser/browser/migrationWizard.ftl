@@ -143,6 +143,7 @@ migration-import-from-file-button-label = Ընտրեք Ֆայլ
 migration-cancel-button-label = Չեղարկել
 migration-done-button-label = Պատրաստ է
 migration-continue-button-label = Շարունակել
+migration-wizard-import-browser-no-resources = Սխալ տեղի ունեցավ։ { -brand-short-name }-ը չի կարողանում գտնել որևէ տվյալ այդ դիտարկիչի պրոֆիլից ներմուծելու համար։
 
 ## These strings will be used to create a dynamic list of items that can be
 ## imported. The list will be created using Intl.ListFormat(), so it will

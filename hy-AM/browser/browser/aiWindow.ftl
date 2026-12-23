@@ -483,3 +483,106 @@ ai-smart-form-fill-error-heading = Առաջարկները չեն ավելացվ�
 ai-smart-form-fill-error-description = Ինչ-որ բան սխալ է գնացել։ Կրկին փորձելու համար ընտրեք ձևի դաշտ և ընտրեք «Լրացնել աղբյուրներից»։
 ai-smart-form-fill-try-again-button =
     .label = Կրկին փորձել
+
+## AI Tasks Toolbar Panel
+
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Դիտեք այս էջը
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Համապատասխանում
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Չհաջողվեց ստուգել
+smartwindow-tasks-panel-create = Ստեղծել առաջադրանք
+
+## AI Tasks
+
+smartwindow-tasks-notification-snooze = Հետաձգել
+smartwindow-tasks-notification-dismiss = Փակել
+smartwindow-tasks-notification-resume = Շարունակել
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Այս առաջադրանքը չկարողացավ կատարել։ Խնդրում ենք ստուգել։
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Առաջադրանքի անվանումը
+smartwindow-tasks-form-day-label = Օր
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Օրական
+smartwindow-tasks-form-schedule-weekly =
+    .label = Շաբաթական
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Կիրակի
+smartwindow-tasks-form-weekday-monday =
+    .label = Երկուշաբթի
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Երեքշաբթի
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Չորեքշաբթի
+smartwindow-tasks-form-weekday-thursday =
+    .label = Հինգշաբթի
+smartwindow-tasks-form-weekday-friday =
+    .label = Ուրբաթ
+smartwindow-tasks-form-weekday-saturday =
+    .label = Շաբաթ
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Ստեղծել
+smartwindow-tasks-form-cancel-button = Չեղարկել
+smartwindow-tasks-form-save-button = Պահել փոփոխությունները
+smartwindow-tasks-delete-button =
+    .aria-label = Ջնջել առաջադրանքը
+smartwindow-tasks-edit-button = Խմբագրել
+smartwindow-tasks-pause-button = Ընդմիջել
+smartwindow-tasks-resume-button = Շարունակել
+smartwindow-tasks-check-now-button =
+    .label = Ստուգիր հիմա
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Գրիր այն ինձ համար
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Ստեղծվում է…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Կրկնել
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Ստեղծել առաջադրանք
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Պարտադիր է
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Առաջադրանքներ
+smartwindow-tasks-page-create-button = Ստեղծել առաջադրանք
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Ակտիվ
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Ընդմիջված
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Ցուցադրել ավելի քիչ
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Առաջադրանքներ
