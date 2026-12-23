@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Trình đơn dấu trang
+places-bookmarks-toolbar-folder-title = Thanh dấu trang
+places-other-bookmarks-folder-title = Dấu trang khác
+places-tags-folder-title = Nhãn
+places-mobile-bookmarks-folder-title = Dấu trang trên di động
+places-organizer-query-history = Lịch sử
+places-organizer-query-downloads = Tải xuống
+places-organizer-query-all-bookmarks = Tất cả dấu trang
 
 ## Containers generated when history is grouped by date
 
