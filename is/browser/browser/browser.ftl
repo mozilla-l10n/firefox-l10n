@@ -539,6 +539,13 @@ identity-ev-content-owner = Skilríki útgefið til: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Tenging er ekki örugg
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Forritsauki ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Hlaðið inn af forritsauka: { $extensionName }
 
 ## Window controls
 
