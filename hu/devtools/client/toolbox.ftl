@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Hozzáadás a beállításokh
 toolbox-local-mode-notice-try-it-button = Kipróbálás
 toolbox-local-mode-notice-navigate-to-existing-mapping = Navigálás a meglévő hozzárendeléshez
 toolbox-local-mode-notice-always-hide = Ne jelenjen meg ez újra
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Körültekintően folytassa
+toolbox-onboarding-page-message = A fejlesztői eszközöket körültekintően kell használni, mert hatással lehetnek a biztonságára.
+toolbox-onboarding-page-checkbox-label = Figyelmeztetés, ha megpróbálom megnyitni a Fejlesztői eszközöket
+toolbox-onboarding-page-accept-button = Kockázat elfogadása, és a fejlesztői eszközök megnyitása

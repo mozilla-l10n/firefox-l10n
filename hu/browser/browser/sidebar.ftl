@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = MI csevegőbot
+menu-view-custom-widgets =
+    .label = Egyéni kisalkalmazások
 menu-view-contextual-password-manager =
     .label = Jelszavak
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = MI csevegőbot
+sidebar-menu-custom-widgets-label =
+    .label = Egyéni kisalkalmazások
 sidebar-menu-history-label =
     .label = Előzmények
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Lapok más eszközökről
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Nyitott lapok
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Egyéni kisalkalmazások
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,11 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = { $winID }. ablak
 sidebar-bookmarks-title = Könyvjelzők
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Visszajelzés megosztása
 
 ## Labels for the synced tabs panel
 

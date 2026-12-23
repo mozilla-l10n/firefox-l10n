@@ -189,6 +189,11 @@ ip-protection-auto-on-promo-success =
 ip-protection-site-rules-button-2 =
     .description = Állítson be szabályokat a VPN automatikus be- vagy kikapcsolásához.
     .label = VPN-szabályok kezelése
+ip-protection-browser-rules-section =
+    .description = Állítsa be a VPN működési szabályait a { -brand-short-name }ban. Először mindig a webhely szabályai érvényesülnek.
+    .label = Böngészőszabályok
+ip-protection-auto-on-toggle =
+    .label = A VPN bekapcsolása mindig a { -brand-short-name } indításakor
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

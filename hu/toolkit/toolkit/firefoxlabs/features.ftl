@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Tekintse meg a becsült mem
 experimental-features-copy-clean-link =
     .label = A „Tiszta hivatkozás másolása” beállítása alapértelmezett másolási lehetőségként
 experimental-features-copy-clean-link-description = Automatikusan távolítsa el a zavaró elemeket és a nyomkövetőket a hivatkozásokból, amikor másolja azokat, így a Tiszta hivatkozás másolása lesz az alapértelmezett másolási funkció.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Egyéni kisalkalmazások
+experimental-features-custom-widgets-description = Készítsen kisalkalmazásokat a kezdőlapjához vagy az oldalsávjához egyszerűen az igényei leírásával, például szokáskövetőt vagy szószámlálót. Az adatvédelme érdekében a Mozilla nem fér hozzá a kisalkalmazásaihoz.<br/><a data-l10n-name="learn-more">További tudnivalók</a><br/><a data-l10n-name="connect">Visszajelzés küldése</a>
