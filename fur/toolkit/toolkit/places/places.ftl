@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menù segnelibris
+places-bookmarks-toolbar-folder-title = Sbare dai segnelibris
+places-other-bookmarks-folder-title = Altris segnelibris
+places-tags-folder-title = Etichetis
+places-mobile-bookmarks-folder-title = Segnelibris di dispositîfs mobii
+places-organizer-query-history = Cronologjie
+places-organizer-query-downloads = Discjamâts
+places-organizer-query-all-bookmarks = Ducj i segnelibris
 
 ## Containers generated when history is grouped by date
 
