@@ -5,6 +5,9 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Njëlu mandarga xët yi
+places-bookmarks-toolbar-folder-title = Sa Banqaas
+places-tags-folder-title = Etiket
 
 ## Containers generated when history is grouped by date
 
