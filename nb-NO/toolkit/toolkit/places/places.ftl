@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Bokmerkemeny
+places-bookmarks-toolbar-folder-title = Bokmerkelinje
+places-other-bookmarks-folder-title = Andre bokmerker
+places-tags-folder-title = Etiketter
+places-mobile-bookmarks-folder-title = Mobile bokmerker
+places-organizer-query-history = Historikk
+places-organizer-query-downloads = Nedlastinger
+places-organizer-query-all-bookmarks = Alle bokmerker
 
 ## Containers generated when history is grouped by date
 
