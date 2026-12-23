@@ -345,7 +345,29 @@ containers-disable-alert-cancel-button = Nechat povolené
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Smazat kontejner { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } zavře panel otevřený v tomto kontejneru a smaže jeho cookies a data stránek. Budete odhlášeni ze stránek, které jste tam právě používali.
+        [few] { -brand-short-name } zavře { $tabCount } panely otevřených v tomto kontejneru a smaže jejich cookies a data stránek. Budete odhlášeni ze stránek, které jste tam právě používali.
+       *[other] { -brand-short-name } zavře { $tabCount } panelů otevřených v tomto kontejneru a smaže jejich cookies a data stránek. Budete odhlášeni ze stránek, které jste tam právě používali.
+    }
+containers-delete-alert-msg = { -brand-short-name } vymaže cookies a údaje stránek v tomto kontejneru. Ze stránek, které jste v něm používali, budete odhlášeni.
 containers-delete-alert-ok-button = Smazat
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Pokud se ji nerozhodnete smazat, historie prohlížení z tohoto kontejneru zůstane zachována i mimo kontejnery.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Smazat také historii prohlížení z tohoto kontejneru ({ $pageCount } stránka)
+        [few] Smazat také historii prohlížení z tohoto kontejneru ({ $pageCount } stránky)
+       *[other] Smazat také historii prohlížení z tohoto kontejneru ({ $pageCount } stránek)
+    }
 containers-remove-alert-title = Odstranit tento kontejner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -2133,6 +2155,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Vždy
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Když je { -brand-short-name } otevřen
 notifications-option-never =
     .label = Nikdy
 # The website can send notifications. Used when notifications cannot be
@@ -2140,6 +2165,15 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Povolit
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site }: nastavena na možnost Vždy
+notifications-announce-allow = { $site }: nastavena na možnost Povolit
 
 ## Privacy Section - Data Collection
 
