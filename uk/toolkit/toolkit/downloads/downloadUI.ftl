@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = Відкрити викон
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” є виконуваним файлом. Виконувані файли можуть містити віруси або інший небезпечний код, що може нашкодити вашому комп'ютеру. Будьте обережні, відкриваючи цей файл. Ви справді хочете запустити файл “{ $executable }”?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Завантаження
