@@ -5,6 +5,9 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menyu ya Vialamisho
+places-bookmarks-toolbar-folder-title = Mwambaa zana wa Vialamisho
+places-tags-folder-title = Lebo
 
 ## Containers generated when history is grouped by date
 
