@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Umuɣ n tecraḍ n isebtar
+places-bookmarks-toolbar-folder-title = Afeggag n tecraḍ
+places-other-bookmarks-folder-title = Ticrad nniḍen
+places-tags-folder-title = Tibzimin
+places-mobile-bookmarks-folder-title = Ticraḍ n isebtar tizirazin
+places-organizer-query-history = Azray
+places-organizer-query-downloads = Isadaren
+places-organizer-query-all-bookmarks = Akk ticraḍ n isebtar
 
 ## Containers generated when history is grouped by date
 
