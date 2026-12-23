@@ -62,9 +62,6 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = هم‌رسانی…
     .accesskey = ه
-
-##
-
 urlbar-identity-button =
     .aria-label = مشاهدهٔ اطلاعات سایت
 
@@ -795,11 +792,6 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · با حمایت مالی
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = پرسش
-
-## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
-## results with last-visited dates like history and top sites, these strings
-## explain why the result is shown.
-
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1556,9 +1548,6 @@ picture-in-picture-move-toggle-left =
 
 ##
 
-
-# Navigator Toolbox
-
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1824,13 +1813,6 @@ file-picker-crashed-open = پنجرهٔ انتخاب فایل ویندوز کر�
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = پنجرهٔ انتخاب فایل ویندوز کرش کرد. فایل در مسیر { $path } ذخیره خواهد شد.
 file-picker-crashed-save-nowhere = پنجرهٔ انتخاب فایل ویندوز کرش کرد. پوشهٔ پیش‌فرضی یافت نشد؛ پرونده ذخیره نمی‌شود.
-
-# Button used with file-picker-crashed-save-default. Opens the folder in Windows
-# Explorer, with the saved file selected and in focus.
-#
-# The wording here should be consistent with the Windows variant of
-# `downloads-cmd-show-menuitem-2` and similar messages.
-
 file-picker-crashed-show-in-folder =
     .label = نمایش در پوشه
     .accessKey = F
@@ -1926,9 +1908,6 @@ trustpanel-blocker-see-trackers-button = دیدن ردیاب‌ها
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = حفاظت در برابر ردیابی برای { $host }
-
-## The urlbar trust icon & panel
-
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.

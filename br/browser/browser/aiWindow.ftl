@@ -420,6 +420,12 @@ smartwindow-tasks-page-group-show-more =
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Diskouez nebeutoc’h
 
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Enankañ un URL reizh.
+
 ## Accessibility - ARIA labels and accessibility text
 
 smartwindow-tasks-form-add-page =
@@ -428,6 +434,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Disoc’h
+smartwindow-tasks-details-pages = Pajennoù da evezhiañ
 
 ## Status chip shown on a task
 

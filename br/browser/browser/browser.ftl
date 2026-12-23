@@ -50,9 +50,6 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Rannañ…
     .accesskey = R
-
-##
-
 urlbar-identity-button =
     .aria-label = Gwelout titouroù al lec'hienn
 
@@ -502,9 +499,6 @@ sharing-warning-proceed-to-tab =
 sharing-warning-disable-for-session =
     .label = Diweredekaat ar gwarez rannañ evit an estez-mañ
 
-## WebSerial "select a port" popup
-
-
 ## URL Bar
 
 # This string is used as an accessible name to the "X" button that cancels a custom search mode (i.e. exits the Amazon.com search mode).
@@ -679,11 +673,6 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Paeroniet
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Goulenn
-
-## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
-## results with last-visited dates like history and top sites, these strings
-## explain why the result is shown.
-
 # This explanation is used when the result is bookmarked. The date will be
 # formatted as an absolute date like: "11 May", "11 May 2026"
 # Variables:
@@ -754,10 +743,6 @@ urlbar-result-flight-status-status-cancelled = Nullet
 #   $flightNumber (string) - The flight number.
 #   $airlineName (string) - The airline name.
 urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
-
-## These strings are used for sports suggestions in the urlbar. Sports
-## suggestions show team names, scores, game times, etc.
-
 
 ## Strings used for buttons in the urlbar
 
@@ -1273,10 +1258,6 @@ menu-share-windows2 =
 ui-tour-info-panel-close =
     .tooltiptext = Serriñ
 
-## Variables:
-##  $uriHost (String): URI host for which the popup was allowed or blocked.
-
-
 ##
 
 picture-in-picture-hide-toggle =
@@ -1294,9 +1275,6 @@ picture-in-picture-move-toggle-left =
     .accesskey = D
 
 ##
-
-
-# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1339,17 +1317,11 @@ tabs-toolbar-list-all-tabs =
     .label = Roll an holl ivinelloù
     .tooltiptext = Roll an holl ivinelloù
 
-## Drop indicator text for pinned tabs when no tabs are pinned.
-
-
 ## Infobar shown at startup to suggest session-restore
 
 # <img data-l10n-name="icon"/> will be replaced by the application menu icon
 restore-session-startup-suggestion-message = <strong>Digeriñ an ivinelloù kent?</strong> Gallout a rit assav hoc'h estez kent adalek al lañser arload { -brand-short-name } <img data-l10n-name="icon"/>, dindan Roll istor
 restore-session-startup-suggestion-button = Diskouez din penaos ober
-
-## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
-
 
 ## Address bar result shown when someone who used the Extensions and Themes
 ## keyboard shortcut presses that shortcut after it moved to Search Tabs.
@@ -1401,10 +1373,6 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Askouezhioù
         Ul lodenn eus an askouezhioù n'int ket aotreet
-
-## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
-## Note that the new line is intentionally part of the tooltip.
-
 
 ## Private browsing reset button
 
@@ -1495,13 +1463,6 @@ popup-show-popup-menuitem =
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
-
-# Button used with file-picker-crashed-save-default. Opens the folder in Windows
-# Explorer, with the saved file selected and in focus.
-#
-# The wording here should be consistent with the Windows variant of
-# `downloads-cmd-show-menuitem-2` and similar messages.
-
 file-picker-crashed-show-in-folder =
     .label = Diskouez en teuliad
     .accessKey = t
@@ -1529,9 +1490,6 @@ process-hang-stop-button =
     .label = Paouez
     .accesskey = P
 
-## Onboarding Finish Setup checklist
-
-
 ## The urlbar trust icon & panel
 
 trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
@@ -1546,9 +1504,6 @@ trustpanel-clear-cookies-header-redesign =
 trustpanel-siteinformation-morelink = Muioc’h a ditouroù diwar-benn al lec’hienn
 trustpanel-blocker-see-all = Gwelet pep tra
 trustpanel-blocker-see-trackers-button = Gwelout an heulierien
-
-## The urlbar trust icon & panel
-
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
@@ -1653,9 +1608,6 @@ trustpanel-cryptominer-blocking-tab-header =
         [many] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
        *[other] { -brand-product-name } en deus stanket { $count } a griptogleuzerien
     }
-
-## Feature callout shown the first time the tracker count appears in the URL bar
-
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

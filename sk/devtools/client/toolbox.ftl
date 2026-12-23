@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Pridať do nastavení
 toolbox-local-mode-notice-try-it-button = Vyskúšajte to
 toolbox-local-mode-notice-navigate-to-existing-mapping = Prejsť na existujúce mapovanie
 toolbox-local-mode-notice-always-hide = Nabudúce nezobrazovať
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Buďte obozretní
+toolbox-onboarding-page-message = Vývojárske nástroje používajte obozretne, pretože môžu ohroziť vašu bezpečnosť.
+toolbox-onboarding-page-checkbox-label = Upozorniť ma pri pokuse o otvorenie vývojárskych nástrojov
+toolbox-onboarding-page-accept-button = Prijať riziko a otvoriť vývojárske nástroje

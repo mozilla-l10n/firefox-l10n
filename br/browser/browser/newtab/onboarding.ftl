@@ -296,6 +296,7 @@ desktop-to-mobile-qr-code-alt =
 create-backup-screen-1-flair = Erbedet
 # Preceded by a green check mark indicating that these are included in "Easy setup" backup
 create-backup-screen-2-easy-list-1 = Sinedoù, roll istor, arventennoù hag all
+fx-backup-opt-in-create-password-label = Enankit ur ger-tremen
 
 ## Fx Backup confirmation screen strings
 

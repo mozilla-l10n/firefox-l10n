@@ -13,7 +13,7 @@ about-glean-page-title2 = A { -glean-brand-name } névjegye
 about-glean-header = A { -glean-brand-name } névjegye
 about-glean-interface-description =
     A <a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name }</a>
-    egy a { -vendor-short-name } projekjeiben használt adatgyűjtő programkönyvtár.
+    egy a { -vendor-short-name } projektjeiben használt adatgyűjtő programkönyvtár.
     Ez a felület arra lett tervezve, hogy a fejlesztők és tesztelők kézileg
     <a data-l10n-name="fog-link">teszteljék a mérőeszközöket</a>.
 about-glean-category-about-glean = A { -glean-brand-name } névjegye
@@ -57,7 +57,7 @@ about-glean-manual-testing =
     A teljes utasítások a
     <a data-l10n-name="fog-instrumentation-test-doc-link">{ -fog-brand-name } műszertesztelési dokumentációjában</a>
     és a <a data-l10n-name="glean-sdk-doc-link">{ glean-sdk-brand-name } dokumentációjában</a> találhatók,
-    de röviden ezeket kell tennie az mérőeszközök kézi teszteléséhez:
+    de röviden ezeket kell tennie a mérőeszközök kézi teszteléséhez:
 # This message is an option in a dropdown filled with untranslated names of pings.
 about-glean-no-ping-label = (egyáltalán ne küldjön pinget)
 # An in-line text input field precedes this string.

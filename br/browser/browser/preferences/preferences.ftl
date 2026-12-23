@@ -835,10 +835,16 @@ privacy-header = Prevezted ar merdeer
 # by searching for the former term "logins". It's not displayed in the UI.
 pane-privacy-passwords-header = Gerioù-tremen
     .searchkeywords = titouroù kennaskañ
+forms-passwords-header =
+    .aria-label = Gerioù-tremen
+    .label = Gerioù-tremen
 # Checkbox to control whether UI is shown to users to save or fill logins/passwords.
 forms-ask-to-save-passwords =
     .label = Goulenn ma vo enrollet ar gerioù-tremen
     .accesskey = G
+forms-manage-password-exceptions =
+    .label = Merañ nemedennoù ar gerioù-tremen
+    .accesskey = M
 forms-exceptions =
     .label = Nemedennoù…
     .accesskey = m

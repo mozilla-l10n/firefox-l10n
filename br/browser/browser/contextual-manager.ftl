@@ -192,6 +192,8 @@ contextual-manager-passwords-remove-login-card-remove-button = Dilemel
 contextual-manager-passwords-delete-login-card-delete-button = Dilemel
 # This message gives the user the option to cancel their attempt to remove a login.
 contextual-manager-passwords-remove-login-card-cancel-button = Nullañ
+contextual-manager-passwords-alert-card =
+    .aria-label = Galvoù-diwall ar gerioù-tremen
 contextual-manager-passwords-alert-back-button =
     .label = Distreiñ
 contextual-manager-passwords-alert-list =

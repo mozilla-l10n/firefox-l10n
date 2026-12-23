@@ -607,6 +607,10 @@ newtab-widget-wrexhamafc-view-fixtures = Program zápasov
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Tapety
 
+## “About” dialog showing information on a custom widget.
+
+newtab-widget-about-close-button = Zavrieť
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 

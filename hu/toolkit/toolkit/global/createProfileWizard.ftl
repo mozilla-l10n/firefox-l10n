@@ -49,7 +49,7 @@ create-profile-choose-folder-title = Profilmappa kiválasztása
 
 create-profile-finish-text =
     { PLATFORM() ->
-        [macos] A profil létrehozásához kattintson a Done gombra.
+        [macos] A profil létrehozásához kattintson a Kész gombra.
        *[other] A profil létrehozásához kattintson a Befejezés gombra.
     }
 create-profile-name-empty = Üres profilnév nem használható.

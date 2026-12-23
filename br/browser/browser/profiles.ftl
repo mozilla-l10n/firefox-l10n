@@ -40,6 +40,7 @@ delete-profile-header = Dilemel ar profil { $profilename }?
 # Open is an adjective, as in "browser tabs currently open".
 delete-profile-tabs = Ivinelloù digor
 delete-profile-bookmarks = Sinedoù
+delete-profile-logins = Gerioù-tremen
 # Variables
 #   $profilename (String) - The name of the profile.
 delete-profile-page-title-2 = Dilemel ar profil “{ $profilename }”

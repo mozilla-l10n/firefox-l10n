@@ -68,3 +68,7 @@ extension-classic-pink-name = Roz
 extension-classic-yellow-name = Melen
 # Name for a red theme.
 extension-classic-red-name = Ruz
+# Name for an orange theme.
+extension-classic-orange-name = Orañjez
+# Name for a pure black theme, optimized for OLED screens.
+extension-classic-oled-name = Du OLED

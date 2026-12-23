@@ -15,6 +15,7 @@ appmenuitem-banner-update-unsupported =
     .label = Ne c'haller ket hizivaat — reizhiad digenglotus
 appmenuitem-banner-update-restart =
     .label = Hizivadenn hegerz — Adloc'hañ diouzhtu
+appmenu-nova-update-title = Adloc’hit evit hizivaat { -brand-short-name }
 appmenu-nova-fxa-sign-in = Kennaskañ
 appmenuitem-new-tab =
     .label = Ivinell nevez
@@ -338,7 +339,22 @@ fxa-menu-create-profile-learn-more =
     .label = Petra eo ar profiloù?
 appmenu-profiles-2 =
     .label = Profiloù
+appmenu-profiles-header = Profiloù
+appmenu-all-profiles =
+    .label = An holl brofiloù
 # Panel shown when clicking a synced device in the Mozilla account menu.
 # The .title attribute sets the panel header text.
 fxa-menu-device-recent-tabs-panel =
     .title = Ivinelloù nevesañ
+# Button at the bottom of the per-device recent tabs subpanel.
+# Variables:
+#   $tabCount (Number): Total number of synced tabs on the device.
+fxa-menu-device-view-all-synced-tabs =
+    .label =
+        { $tabCount ->
+            [one] Diskouez { $tabCount } ivinell goubredet
+            [two] Diskouez an { $tabCount } ivinell goubredet
+            [few] Diskouez an { $tabCount } ivinell goubredet
+            [many] Diskouez { $tabCount } ivinell goubredet
+           *[other] Diskouez { $tabCount } ivinell goubredet
+        }

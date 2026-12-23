@@ -7,9 +7,3 @@
 
 places-bookmarks-toolbar-folder-title = Koo doo lash naa
 places-other-bookmarks-folder-title = Tá thíb ko ndó~làz=ná
-
-## Containers generated when history is grouped by date
-
-
-##
-

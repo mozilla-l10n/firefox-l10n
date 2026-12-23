@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Sledujte odhadované využi
 experimental-features-copy-clean-link =
     .label = Nastaviť ‘Kopírovať čistý odkaz’ ako predvolenú voľbu kopírovania
 experimental-features-copy-clean-link-description = Pri kopírovaní odkazov z nich automaticky odstráni nadbytočné a sledovacie prvky, čím sa funkcia Kopírovať čistý odkaz použije predvolene.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Vlastné miniaplikácie
+experimental-features-custom-widgets-description = Jednoducho opíšte, čo potrebujete, a vytvorte si miniaplikácie pre domovskú stránku alebo bočný panel, napríklad na sledovanie návykov či počítanie slov. V záujme ochrany vášho súkromia nemá Mozilla k vašim miniaplikáciám prístup.<br/><a data-l10n-name="learn-more">Ďalšie informácie</a><br/><a data-l10n-name="connect">Zdieľať spätnú väzbu</a>

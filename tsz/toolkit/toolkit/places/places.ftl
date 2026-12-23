@@ -3,13 +3,7 @@
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 
-## Built-in bookmark folders and Library queries
-
-
 ## Containers generated when history is grouped by date
 
 places-history-age-today = Iásï
 places-history-age-yesterday = Uitsindekua
-
-##
-

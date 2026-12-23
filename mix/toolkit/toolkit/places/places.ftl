@@ -6,9 +6,3 @@
 ## Built-in bookmark folders and Library queries
 
 places-organizer-query-downloads = Snuù
-
-## Containers generated when history is grouped by date
-
-
-##
-

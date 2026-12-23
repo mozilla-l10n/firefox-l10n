@@ -15,6 +15,3 @@ places-organizer-query-all-bookmarks = All Lieszeechen
 places-history-age-today = Haut
 places-history-age-yesterday = Gëschter
 places-history-age-this-month = Dëse Mount
-
-##
-

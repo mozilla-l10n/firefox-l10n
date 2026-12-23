@@ -13,6 +13,3 @@ places-organizer-query-history = Istorico
 ## Containers generated when history is grouped by date
 
 places-history-age-this-month = Cèti mês
-
-##
-

@@ -10,6 +10,3 @@ places-organizer-query-downloads = Eq'omal ku'tzan
 ## Containers generated when history is grouped by date
 
 places-history-age-yesterday = E'te
-
-##
-

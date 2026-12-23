@@ -13,6 +13,3 @@ places-organizer-query-downloads = Beureukaih teukeubah
 
 places-history-age-today = Uroë Nyoë
 places-history-age-yesterday = Baroë
-
-##
-

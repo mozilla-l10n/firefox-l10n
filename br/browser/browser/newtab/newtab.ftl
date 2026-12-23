@@ -116,6 +116,14 @@ newtab-privacy-trackers-blocked-today =
        *[other] Heulierien stanket hiziv
     }
 
+## Privacy widget — informational messages
+##
+## Rotating "info" secondary messages. Each message has a body plus a matched
+## "-cta" button label sharing the same id stem (the CTA button isn't rendered
+## yet; the labels are authored so the pairing is ready).
+
+newtab-privacy-message-info-10-cta = Mont d’ar gerioù-tremen
+
 ## Privacy widget — promotional messages
 ##
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each

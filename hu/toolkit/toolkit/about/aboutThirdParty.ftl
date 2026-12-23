@@ -6,7 +6,7 @@ third-party-page-title = Harmadik féltől származó modulok információi
 third-party-section-title = Harmadik féltől származó modulok a { -brand-short-name }ban
 third-party-intro =
     Az oldal azokat a harmadik féltől származó modulokat mutatja, melyek
-    a { -brand-short-name } épültek. Minden olyan modul, amelyet nem a
+    a { -brand-short-name }ba épültek. Minden olyan modul, amelyet nem a
     Microsoft vagy a { -vendor-short-name } írt alá, harmadik féltől
     származónak számít.
 third-party-message-empty = Nem észlelhetők harmadik féltől származó modulok.

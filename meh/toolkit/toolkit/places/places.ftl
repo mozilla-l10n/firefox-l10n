@@ -11,6 +11,3 @@ places-organizer-query-history = Sɨ´ɨ
 
 places-history-age-today = Ki̱vɨ̱ vitá
 places-history-age-yesterday = Ki̱vɨ̱ iku
-
-##
-

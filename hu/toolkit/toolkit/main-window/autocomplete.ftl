@@ -66,7 +66,7 @@ autocomplete-delete-entry = Törlés
 #   $entry (String) - The text of the saved form history entry that would be deleted.
 autocomplete-delete-form-history-entry2 = A(z) { $entry } törlése az űrlapelőzményekből
 # Tooltip for the button that opens the edit/delete menu.
-autocomplete-more-options = További beállítások
+autocomplete-more-options = További lehetőségek
 # Accessible name for the button that opens the edit/delete menu. It names the
 # row so screen reader users know which entry the menu belongs to.
 # Variables:

@@ -9,6 +9,8 @@ settings-data-backup-last-backup-filename = Anv ar restr: { $fileName }
 settings-sensitive-data =
     .label = Roadennoù kizidik
 settings-data-toggle-encryption-support-link = Gouzout hiroc’h
+settings-data-change-password2 =
+    .label = Kemmañ ar ger-tremen
 
 ## These strings are displayed in a modal when users want to turn on scheduled backups.
 
@@ -20,6 +22,14 @@ turn-on-scheduled-backups-location-default-folder =
     .value = { $recommendedFolder } (erbedet)
 turn-on-scheduled-backups-location-choose-folder =
     .value = Dibab ul lec’hiadur
+turn-on-scheduled-backups-location-choose-button =
+    { PLATFORM() ->
+        [macos] Dibab…
+       *[other] Furchal…
+    }
+turn-on-scheduled-backups-encryption-create-password-label = Ger-tremen
+# Users will be prompted to re-type a password, to ensure that the password is entered correctly.
+turn-on-scheduled-backups-encryption-repeat-password-label = Adskrivit ar ger-tremen
 turn-on-scheduled-backups-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want to turn off scheduled backups.
@@ -28,6 +38,7 @@ turn-off-scheduled-backups-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want restore from a backup.
 
+restore-from-backup-password-label = Ger-tremen
 restore-from-backup-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want to enable encryption or change the password for an existing backup.
@@ -41,6 +52,7 @@ enable-backup-encryption-confirm-button = Enrollañ
 
 ## These strings are displayed in a tooltip showing what requirements are met while creating a password.
 
+password-rules-header = Redioù ar ger-tremen
 password-rules-length-description = 8 arouezenn d’an nebeutañ
 password-rules-email-description2 = N’eo ket ur chomlec’h postel
 password-rules-email-description = N’eo ket ho chomlec’h postel

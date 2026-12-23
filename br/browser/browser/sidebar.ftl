@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot IA
+menu-view-contextual-password-manager =
+    .label = Gerioù-tremen
 # Label for the Open Tabs entry in the View > Sidebars menu bar menu.
 # "Open Tabs" is a noun phrase referring to the tabs currently open in
 # the browser, not an instruction to open tabs.
@@ -176,6 +178,8 @@ sidebar-menu-bookmarks-label =
     .label = Sinedoù
 sidebar-menu-customize-label =
     .label = Personelaat ar varrenn gostez
+sidebar-menu-contextual-password-manager-label =
+    .label = Gerioù-tremen
 
 ## Tooltips for sidebar menu items.
 
@@ -218,6 +222,8 @@ sidebar-menu-syncedtabs-header =
 # refers to the tabs currently open in the browser.
 sidebar-menu-open-tabs-header =
     .heading = Ivinelloù digor
+sidebar-menu-cpm-header =
+    .heading = Gerioù-tremen
 sidebar-menu-bookmarks-header =
     .heading = Sinedoù
 sidebar-panel-header-close-button =
