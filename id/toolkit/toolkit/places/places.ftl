@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Menu Markah
+places-bookmarks-toolbar-folder-title = Bilah Alat Markah
+places-other-bookmarks-folder-title = Markah Lain
+places-tags-folder-title = Tag
+places-mobile-bookmarks-folder-title = Markah Seluler
+places-organizer-query-history = Riwayat
+places-organizer-query-downloads = Unduhan
+places-organizer-query-all-bookmarks = Semua Markah
 
 ## Containers generated when history is grouped by date
 
