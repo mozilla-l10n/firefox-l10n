@@ -66,7 +66,7 @@ user-context-color-purple =
 ## creation/edit dialog.
 
 user-context-icon-fingerprint =
-    .label = Roudoù biz
+    .label = Roud niverel
 user-context-icon-briefcase =
     .label = Malizenn
 # String represents a money sign but currently uses a dollar sign

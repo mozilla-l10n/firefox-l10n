@@ -258,6 +258,16 @@ privacy-metrics-trackers =
         [many] { $count } heulier
        *[other] { $count } heulier
     }
+# Variables:
+#   $count (Number) - Number of fingerprinters blocked
+privacy-metrics-fingerprinters =
+    { $count ->
+        [one] { $count } dinoer roudoù niverel
+        [two] { $count } zinoer roudoù niverel
+        [few] { $count } dinoer roudoù niverel
+        [many] { $count } dinoer roudoù niverel
+       *[other] { $count } a zinoerien roudoù niverel
+    }
 
 ## VPN promo card and banner
 

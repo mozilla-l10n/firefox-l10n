@@ -1959,9 +1959,9 @@ trustpanel-list-label-tracking-cookies =
 trustpanel-list-label-tracking-content = Izsekojošs saturs
 trustpanel-list-label-fingerprinter =
     { $count ->
-        [zero] { $count } ciparnosdpiedumu
-        [one] { $count } ciparnosdpiedums
-       *[other] { $count } ciparnosdpiedumi
+        [zero] { $count } lietotājus nosakošu datu vācēju
+        [one] { $count } lietotājus nosakošu datu vācējs
+       *[other] { $count } lietotājus nosakošu datu vācēji
     }
 trustpanel-list-label-social-tracking =
     { $count ->
@@ -2014,15 +2014,15 @@ trustpanel-tracking-content-not-blocking-tab-header =
 trustpanel-tracking-content-tab-list-header = Šīs vietnes mēģina Tevi izsekot:
 trustpanel-fingerprinter-blocking-tab-header =
     { $count ->
-        [zero] { -brand-product-name } aizturēja { $count } pirkstu nospiedumu noteicējus
-        [one] { -brand-product-name } aizturēja { $count } pirkstu nospiedumu noteicēju
-       *[other] { -brand-product-name } aizturēja { $count } pirkstu nospiedumu noteicējus
+        [zero] { -brand-product-name } aizturēja { $count } lietotājus nosakošu datu vācēju
+        [one] { -brand-product-name } aizturēja { $count } lietotājus nosakošu datu vācēju
+       *[other] { -brand-product-name } aizturēja { $count } lietotājus nosakošu datu vācējus
     }
 trustpanel-fingerprinter-not-blocking-tab-header =
     { $count ->
-        [zero] { -brand-product-name } atļāva { $count } pirkstu nospiedumu noteicējus
-        [one] { -brand-product-name } atļāva { $count } pirkstu nospiedumu noteicēju
-       *[other] { -brand-product-name } atļāva { $count } pirkstu nospiedumu noteicējus
+        [zero] { -brand-product-name } atļāva { $count } lietotājus nosakošu datu vācēju
+        [one] { -brand-product-name } atļāva { $count } lietotājus nosakošu datu vācēju
+       *[other] { -brand-product-name } atļāva { $count } lietotājus nosakošu datu vācējus
     }
 trustpanel-fingerprinter-list-header = Šīs vietnes mēģina noņemt jūsu pirkstu nospiedumus:
 trustpanel-cryptominer-blocking-tab-header =

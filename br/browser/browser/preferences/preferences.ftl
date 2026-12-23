@@ -1121,6 +1121,13 @@ content-blocking-expand-section =
 content-blocking-cryptominers-label =
     .label = Kriptogleuzerien
     .accesskey = K
+# Browser fingerprinting is a method of tracking users by the configuration and settings information (their "digital fingerprint")
+# that is visible to websites they browse, rather than traditional tracking methods such as IP addresses and unique cookies.
+#
+# The known fingerprinters are those that are known for collecting browser fingerprints from user devices.
+content-blocking-known-fingerprinters-label =
+    .label = Dastumerien roudoù niverel anavezet
+    .accesskey = v
 
 ## Privacy Section - Tracking
 
