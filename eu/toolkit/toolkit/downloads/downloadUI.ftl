@@ -84,3 +84,6 @@ download-ui-file-executable-security-warning-title = Fitxategi exekutagarria ire
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" fitxategi exekutagarria da. Fitxategi mota hauek birusak eta bestelako kode-maltzurra izan dezakete. Kontuz ibili fitxategi hau exekutatzean. Ziur "{ $executable }" abiarazi nahi duzula?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Deskargak
