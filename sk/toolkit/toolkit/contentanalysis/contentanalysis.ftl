@@ -23,14 +23,14 @@ contentanalysis-slow-agent-dialog-body-file-and-more =
     }
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
-contentanalysis-slow-agent-dialog-body-clipboard = { $agent } kontroluje kopírovaný obsah v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
+contentanalysis-slow-agent-dialog-body-clipboard = { $agent } kontroluje obsah, ktorý ste prilepili, v súlade s pravidlami správy údajov vo vašej organizácii.
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
-contentanalysis-slow-agent-dialog-body-clipboard-copy = { $agent } kontroluje skopírovaný obsah podľa pravidiel ochrany údajov vašej organizácie. Môže to chvíľu trvať.
+contentanalysis-slow-agent-dialog-body-clipboard-copy = { $agent } kontroluje obsah, ktorý ste prilepili, v súlade s pravidlami správy údajov vo vašej organizácii.
 # Note that this is shown when the user drag and drops text into the browser.
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
-contentanalysis-slow-agent-dialog-body-dropped-text = { $agent } kontroluje kopírovaný obsah v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
+contentanalysis-slow-agent-dialog-body-dropped-text = { $agent } kontroluje text, ktorý ste pretiahli, v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.
 # Variables:
 #   $agent - The name of the DLP agent doing the analysis
 contentanalysis-slow-agent-dialog-body-print = { $agent } kontroluje tlačený obsah v súlade s pravidlami správy údajov vo vašej organizácii. Môže to chvíľu trvať.

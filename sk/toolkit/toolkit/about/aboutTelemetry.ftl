@@ -15,7 +15,7 @@ about-telemetry-option-group-older = Staršie
 about-telemetry-previous-ping = <<
 about-telemetry-next-ping = >>
 about-telemetry-page-title = Údaje telemetrie
-about-telemetry-current-store = Aktuálne údaje:
+about-telemetry-current-store = Aktuálne úložisko:
 about-telemetry-more-information = Hľadáte ďalšie informácie?
 about-telemetry-firefox-data-doc = <a data-l10n-name="data-doc-link">Dokumentácia údajov Firefoxu</a> obsahuje návody pre prácu s našimi nástrojmi.
 about-telemetry-telemetry-client-doc = <a data-l10n-name="client-doc-link">Dokumentácia klienta telemetrie Firefoxu</a> obsahuje definície pojmov, dokumentáciu API a popisy údajov.
@@ -27,7 +27,7 @@ about-telemetry-general-data-section = Všeobecné údaje
 about-telemetry-environment-data-section = Údaje prostredia
 about-telemetry-session-info-section = Informácia o relácii
 about-telemetry-scalar-section = Skaláre
-about-telemetry-keyed-scalar-section = Kľúčové skaláre
+about-telemetry-keyed-scalar-section = Skaláre s kľúčom
 about-telemetry-histograms-section = Histogramy
 about-telemetry-keyed-histogram-section = Histogramy s kľúčom
 about-telemetry-events-section = Udalosti
@@ -69,7 +69,7 @@ about-telemetry-histogram-stats =
     }
 # Variables:
 #   $telemetryServerOwner (string) - the value of the toolkit.telemetry.server_owner preference. Typically "Mozilla"
-about-telemetry-page-subtitle = Táto stránka zobrazuje údaje o výkonnosti a využívaní funkcií zozbierané pomocou telemetrie. Informácie sú anonymne odosielané spoločnosti { $telemetryServerOwner } s cieľom vylepšiť program { -brand-full-name }.
+about-telemetry-page-subtitle = Táto stránka zobrazuje informácie o výkone, hardvéri, používaní a prispôsobeniach zhromaždené pomocou telemetrie. Informácie sú odosielané spoločnosti { $telemetryServerOwner } s cieľom vylepšiť program { -brand-full-name }.
 about-telemetry-settings-explanation = Telemetria zbiera { about-telemetry-data-type } a odosielanie je <a data-l10n-name="upload-link">{ about-telemetry-upload-type }</a>.
 # Variables:
 #   $name (string) - Ping name, e.g. “saved-session”
@@ -118,7 +118,7 @@ about-telemetry-addon-table-details = Podrobnosti
 # Variables:
 #   $addonProvider (string) - The name of an Add-on Provider (e.g. “XPI”, “Plugin”)
 about-telemetry-addon-provider = Poskytovateľ { $addonProvider }
-about-telemetry-keys-header = Kľúč
+about-telemetry-keys-header = Vlastnosť
 about-telemetry-names-header = Názov
 about-telemetry-values-header = Hodnota
 # Variables:

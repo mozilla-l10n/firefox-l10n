@@ -14,7 +14,7 @@ permission-dialog-description = Chcete povoliť tejto stránke otvoriť odkaz { 
 permission-dialog-description-file = Chcete povoliť tomuto súboru otvoriť odkaz { $scheme }?
 permission-dialog-description-host = Chcete povoliť stránke { $host } otvoriť odkaz { $scheme }?
 permission-dialog-description-extension = Povoliť rozšíreniu { $extension } otvoriť odkaz { $scheme }?
-permission-dialog-description-app = Chcete povoliť tomuto súboru otvoriť odkaz { $scheme } pomocou aplikácie { $appName }?
+permission-dialog-description-app = Chcete povoliť tejto stránke otvoriť odkaz { $scheme } pomocou aplikácie { $appName }?
 permission-dialog-description-host-app = Chcete povoliť stránke { $host } otvoriť odkaz { $scheme } pomocou aplikácie { $appName }?
 permission-dialog-description-file-app = Chcete povoliť tomuto súboru otvoriť odkaz { $scheme } pomocou aplikácie { $appName }?
 permission-dialog-description-extension-app = Povoliť rozšíreniu { $extension } otvoriť odkaz { $scheme } pomocou aplikácie { $appName }?
@@ -59,8 +59,8 @@ permission-dialog-set-change-app-link = Vybrať inú aplikáciu.
 ##  $scheme (string) - The type of link that's being opened.
 
 chooser-window =
-    .title = Výber aplikácie
     .style = min-width: 26em; min-height: 26em;
+    .title = Výber aplikácie
 chooser-dialog =
     .buttonlabelaccept = Otvoriť odkaz
     .buttonaccesskeyaccept = O
@@ -85,8 +85,8 @@ choose-dialog-privatebrowsing-disabled = Vypnuté v súkromných oknách
 ## web mail service (or the OS default app) should handle email links.
 
 mailto-handler-picker-window =
-    .title = Zvoľte svoju e‑mailovú aplikáciu
     .style = min-width: 26em; min-height: 26em;
+    .title = Zvoľte svoju e‑mailovú aplikáciu
 mailto-handler-picker-subtitle = Vyberte aplikáciu, ktorú chcete použiť na odosielanie odkazov do e‑mailov. Toto nastavenie môžete neskôr zmeniť v Nastaveniach.
 # Checkbox letting the user keep being prompted with this picker each time they
 # click an email link, instead of remembering the chosen handler.

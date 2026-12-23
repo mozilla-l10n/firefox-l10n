@@ -45,8 +45,8 @@ app-basics-update-channel = Kanál aktualizácií
 # as in "Folder for updates". "Update" is a noun, not a verb.
 app-basics-update-dir =
     { PLATFORM() ->
-        [linux] Priečinok, kde je aplikácia nainštalovaná
-       *[other] Priečinok, kde je aplikácia nainštalovaná
+        [linux] Priečinok aktualizácií
+       *[other] Priečinok aktualizácií
     }
 app-basics-update-history = História aktualizácií
 app-basics-show-update-history = Zobraziť históriu aktualizácií
@@ -109,7 +109,7 @@ graphics-failure-log-title = Záznam chýb
 graphics-gpu1-title = GPU #1
 graphics-gpu2-title = GPU #2
 graphics-decision-log-title = Protokol rozhodovania
-graphics-crash-guards-title = Zakázať funkcie Crash Guard
+graphics-crash-guards-title = Funkcie zakázané ochranou Crash Guard
 graphics-workarounds-title = Možné riešenia
 graphics-device-pixel-ratios = Pomery Window Device Pixel Ratios
 # Windowing system in use on Linux (e.g. X11, Wayland).
@@ -153,7 +153,7 @@ copy-raw-data-to-clipboard-label = Kopírovať nespracované údaje do schránky
 sandbox-title = Sandbox
 sandbox-sys-call-log-title = Odmietnuté systémové volania
 sandbox-sys-call-index = #
-sandbox-sys-call-age = Pred pár sekundami
+sandbox-sys-call-age = Pred (sekúnd)
 sandbox-sys-call-pid = PID
 sandbox-sys-call-tid = TID
 sandbox-sys-call-proc-type = Typ procesu
@@ -172,7 +172,7 @@ restart-button-label = Reštartovať
 audio-backend = Audio Backend
 max-audio-channels = Maximálny počet kanálov
 sample-rate = Preferovaný Sample Rate
-roundtrip-latency = Obojsmerné oneskorenie (odchýľka od štandardu)
+roundtrip-latency = Obojsmerné oneskorenie (smerodajná odchýlka)
 media-title = Médium
 media-output-devices-title = Výstupné zariadenia
 media-input-devices-title = Vstupné zariadenia
@@ -395,7 +395,7 @@ fission-windows = { $fissionWindows }/{ $totalWindows }
 fission-status-disabled-by-e10s-env = Zakázané prostredím
 fission-status-enabled-by-env = Povolené prostredím
 fission-status-disabled-by-env = Zakázané prostredím
-fission-status-enabled-by-default = Povolené v núdzovom režime
+fission-status-enabled-by-default = Predvolene povolené
 fission-status-disabled-by-default = Predvolene zakázané
 fission-status-enabled-by-user-pref = Povolené používateľom
 fission-status-disabled-by-user-pref = Zakázané používateľom

@@ -20,11 +20,11 @@ certificate-viewer-email-address = E‑mailová adresa
 #   $firstCertName (String) - Common Name for the displayed certificate
 certificate-viewer-tab-title = Certifikát pre { $firstCertName }
 # Inc. means Incorporated, e.g GitHub is incorporated in Delaware
-certificate-viewer-inc-country = Krajina
+certificate-viewer-inc-country = Krajina zápisu spoločnosti
 certificate-viewer-country = Krajina
 certificate-viewer-curve = Krivka
 certificate-viewer-distribution-point = Distribučný bod
-certificate-viewer-dns-name = Záznam DNS
+certificate-viewer-dns-name = Názov DNS
 certificate-viewer-ip-address = IP adresa
 certificate-viewer-other-name = Iný názov
 certificate-viewer-exponent = Exponent

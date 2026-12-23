@@ -22,7 +22,7 @@ url-classifier-provider-title = Poskytovateľ
 url-classifier-provider = Poskytovateľ
 url-classifier-provider-last-update-time = Čas poslednej aktualizácie
 url-classifier-provider-next-update-time = Čas ďalšej aktualizácie
-url-classifier-provider-back-off-time = Čas návratu
+url-classifier-provider-back-off-time = Čas čakania pred ďalším pokusom
 url-classifier-provider-last-update-status = Stav poslednej aktualizácie
 url-classifier-provider-update-btn = Aktualizovať
 url-classifier-cache-title = Vyrovnávacia pamäť
@@ -68,7 +68,7 @@ url-classifier-content-classifier-results = Výsledky
 url-classifier-content-classifier-pbm = Súkromné prehliadanie
 # Checkbox: force the request to be treated as third-party relative to the
 # top-level page, regardless of the URLs entered above.
-url-classifier-content-classifier-force-third-party = Vynútiť zobrazenie tretej strany na hlavnom rámci
+url-classifier-content-classifier-force-third-party = Vynútiť vyhodnotenie ako tretej strany voči hlavnému rámcu
 # Checkbox: classify the request as if it originated from an add-on that is not
 # on Mozilla's recommended list.
 url-classifier-content-classifier-non-recommended-addon = Neodporúčaný doplnok

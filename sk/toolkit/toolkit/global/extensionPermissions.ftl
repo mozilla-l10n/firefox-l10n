@@ -8,7 +8,7 @@
 
 webext-perms-description-bookmarks = Čítať a upravovať záložky
 webext-perms-description-browserSettings = Čítať a upravovať nastavenia prehliadača
-webext-perms-description-browsingData = Čítať nedávnu históriu prehliadania, cookies a súvisiace údaje
+webext-perms-description-browsingData = Vymazať nedávnu históriu prehliadania, cookies a súvisiace údaje
 webext-perms-description-clipboardRead = Získavať údaje zo schránky
 webext-perms-description-clipboardWrite = Vkladať údaje do schránky
 webext-perms-description-declarativeNetRequest = Blokovať obsah na ľubovoľnej stránke

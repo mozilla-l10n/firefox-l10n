@@ -18,4 +18,4 @@ btp-warning-tracker-classified =
 # cookies, storage and caches. Do not translate "bounce tracker".
 # Variables:
 #   $siteHost (string): The host portion of the site which has been purged.
-btp-warning-tracker-purged = Server “{ $siteHost }” bol nedávno vymazaný, pretože bol klasifikovaný ako sledovač odchodov.
+btp-warning-tracker-purged = Stav servera “{ $siteHost }” bol nedávno vymazaný, pretože bol klasifikovaný ako sledovač odchodov.
