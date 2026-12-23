@@ -524,6 +524,16 @@ identity-description-tls-key-logging-heading = قد لا يكون اتصالك �
 identity-description-tls-key-logging-message = قد يتمكن تطبيق أو خدمة ما من رؤية حركة البيانات المُعمّاة الخاصة بك من هذا الموقع.
 identity-more-info-link-text =
     .label = المزيد من المعلومات
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = تحققَ منها: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = أُصدرت الشّهادة إلى: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }، { $country }
 identity-not-secure-tooltip = الاتصال غير آمن
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
