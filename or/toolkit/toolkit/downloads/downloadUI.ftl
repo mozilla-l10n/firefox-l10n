@@ -40,3 +40,6 @@ download-ui-file-executable-security-warning-title = ନିଷ୍ପାଦ୍ୟ
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ଟି ଗୋଟିଏ ନିଷ୍ପାଦ୍ୟ ଫାଇଲ. ନିଷ୍ପାଦ୍ୟ ଫାଇଲ ଭାଇରସ କିମ୍ବା ଅନ୍ୟ ତ୍ରୁଟିଯୁକ୍ତ ସଂକେତ ଧାରଣ କରିଥାଇପାରେ ଯାହାକି ଆପଣଙ୍କ କମ୍ପୁଟରକୁ କ୍ଷତି କରିପାରେ. ଏହି ଫାଇଲକୁ ଖୋଲିବା ସମୟରେ ସତର୍କତା ଅବଲମ୍ବନ କରନ୍ତୁ. ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ "{ $executable }"କୁ ଆରମ୍ଭ କରିବାକୁ ଯାଉଛନ୍ତି?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ଆହରଣ
