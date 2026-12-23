@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = बुकमार्कफोरनि मेनु
+places-bookmarks-toolbar-folder-title = बुकमार्कफोरनि टुलबार
+places-other-bookmarks-folder-title = गुबुन बुकमाकॅफोर
+places-tags-folder-title = टेगफोर
+places-mobile-bookmarks-folder-title = मबाइल बुकमार्कफोर
+places-organizer-query-history = जारिमिन
+places-organizer-query-downloads = दावनल'दफोर
+places-organizer-query-all-bookmarks = गासैबो बुकमाकॅफोर
 
 ## Containers generated when history is grouped by date
 
