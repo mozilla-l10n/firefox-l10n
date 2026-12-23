@@ -471,6 +471,13 @@ identity-ev-content-owner = Chaidh an teisteanas fhoillseachadh dha: { $owner }
 #   $state (String) - The state or province of the organization the site’s certificate was issued to.
 #   $country (String) - The country of the organization the site’s certificate was issued to.
 identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = Chan eil an ceangal tèarainte
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Leudachan ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Air a luchdadh leis an leudachan { $extensionName }
 
 ## Window controls
 
