@@ -18,6 +18,9 @@ browser-main-private-window-title =
 # This is only used on macOS; on other OSes we use the full private window
 # title (so including the brand name) as a suffix
 browser-main-private-suffix-for-content = സ്വകാര്യ തിരച്ചിൽ
+
+##
+
 urlbar-identity-button =
     .aria-label = സൈറ്റ് വിവരങ്ങൾ കാണുക
 
@@ -393,6 +396,7 @@ identity-clear-site-data =
 identity-connection-not-secure-security-view = താങ്ങൾ ഈ വെബിടത്തുമായി സുരക്ഷിതമായി ചേൎന്നിട്ടില്ല.
 identity-connection-verified = താങ്ങൾ ഈ വെബിടത്തുമായി സുരക്ഷിതമായി ചേൎന്നിട്ടുണ്ടു്.
 identity-ev-owner-label = പ്രമാണപത്രം ഇവൎക്കുയാണു് നല്കിയതു്:
+identity-cert-exception-overridden = ഈ സൈറ്റിനു് നിങ്ങള്‍ ഒരു സെക്യൂരിറ്റി എക്സെപ്ഷന്‍ ചേര്‍ത്തിരിക്കുന്നു
 identity-remove-cert-exception =
     .label = എക്സപ്ഷൻ നീക്കം ചെയ്യുക
     .accesskey = R
@@ -407,6 +411,23 @@ identity-description-active-loaded = ഈ വെബ്സൈറ്റില്‍
 identity-description-active-loaded-insecure = ഈ വെബ്‌ സൈറ്റുമായി താങ്കള്‍ പങ്കിടുന്ന വിവരങ്ങള്‍ (ഒളിവാക്കുകള്‍, സന്ദേശങ്ങള്‍, ക്രെഡിറ്റ് ചീട്ടുകൾ മുതലായവ) മറ്റുള്ളവര്‍ക്ക് കാണാന്‍ സാധിച്ചേക്കാം.
 identity-more-info-link-text =
     .label = കൂടുതല്‍ വിവരങ്ങള്‍
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = { $issuer } ഉറപ്പാക്കിയിരിക്കുന്നു
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = പ്രമാണപത്രം ഇവൎക്കുയാണു് നല്കിയതു്: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = സമ്പൎക്കം സുരക്ഷിതമല്ല
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = വിവിപുലീകരണം ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = വിപുലീകരണം വഴി ലഭ്യമാക്കിയതു്: { $extensionName }
 
 ## Window controls
 
@@ -451,6 +472,9 @@ sharing-warning-window = താങ്ങൾ { -brand-short-name } പങ്ക�
 sharing-warning-screen = താങ്ങളുടെ പ്രലമാകെ പങ്കിടപ്പെടുന്നു. താങ്ങൾ ടാബുമാറുമ്പോഴു് അതു മറ്റെല്ലാൎക്കും കാണാൻ പറ്റും.
 sharing-warning-proceed-to-tab =
     .label = ടാബിലേക്ക് ചെല്ലുക
+
+## WebSerial "select a port" popup
+
 
 ## URL Bar
 
@@ -579,6 +603,11 @@ urlbar-result-yelp-subtitle = { -yelp-brand-name }
 #   $provider (String) - The name of the weather-data provider. It will be the
 #       name of a company, organization, or service.
 urlbar-result-weather-provider-sponsored = { $provider } ∙ പണമടച്ചുപ്രചരിപ്പിച്ചതു്
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -672,6 +701,15 @@ urlbar-result-dates-today = { $name } · ഇന്നു്
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · ഇന്നു തീരുന്നു
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -724,6 +762,9 @@ urlbar-result-action-switch-to-tabgroup = { $group }-ലേക്കു് മ�
 # Label for a quickaction result used to re-opan a saved tab group.
 #  $group (String): the name of the tab group to re-open
 urlbar-result-action-open-saved-tabgroup = { $group } തുറക്കുക
+
+## Used in the menu of a urlbar result.
+
 
 ## Labels shown above groups of urlbar results
 
@@ -991,6 +1032,14 @@ dynamic-shortcut-tooltip-zoom-in = വലുതാക്കുക ({ $shortcut }
 dynamic-shortcut-tooltip-zoom-out = വലുതാക്കുക ({ $shortcut })
 dynamic-shortcut-tooltip-reader-mode = വായന കാഴ്ച ടോഗിൾ ചെയ്യുക ({ $shortcut })
 
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+
+## Default filenames used when saving a QR code. The file extension (.png)
+## is added automatically.
+
+
 ## EME notification panel
 
 eme-notifications-drm-content-playing = ഈ സൈറ്റിലുള്ള ചില ഓഡിയോ അല്ലെങ്കില്‍ വീഡിയോ ഡിആര്‍എം സോഫ്റ്റ്‌വെയര്‍ ഉപയോഗിയ്ക്കുന്നു. ഇതു് { -brand-short-name } ചെയ്യുന്നതിനു് പരിധി കല്‍പിയ്ക്കുന്നു.
@@ -1076,7 +1125,21 @@ menu-share-more =
 ui-tour-info-panel-close =
     .tooltiptext = അടയ്ക്കുക
 
+## Variables:
+##  $uriHost (String): URI host for which the popup was allowed or blocked.
+
+
 ##
+
+
+## Since the default position for PiP controls does not change for RTL layout,
+## right-to-left languages should use "Left" and "Right" as in the English strings,
+
+
+##
+
+
+# Navigator Toolbox
 
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
@@ -1116,9 +1179,22 @@ tabs-toolbar-list-all-tabs =
     .label = എല്ലാ റ്റാബുകളും ലഭ്യമാക്കുക
     .tooltiptext = എല്ലാ റ്റാബുകളും ലഭ്യമാക്കുക
 
+## Drop indicator text for pinned tabs when no tabs are pinned.
+
+
 ## Infobar shown at startup to suggest session-restore
 
 restore-session-startup-suggestion-button = എങ്ങനെയെന്നു് കാണിയ്ക്കുക.
+
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
@@ -1176,6 +1252,10 @@ reset-pbm-panel-cancel-button =
     .accesskey = റ
 reset-pbm-panel-complete = സ്വകാര്യ ഘട്ടത്തിന്റെ ദത്ത മായച്ചു
 
+## Fire button. Clears the whole browsing session, then closes every window and
+## opens a new one.
+
+
 ## Autorefresh blocker
 
 refresh-blocked-refresh-label = ഈ താള്‍ സ്വയമായി ലഭ്യമാകുന്നതു് { -brand-short-name } തടഞ്ഞിരിക്കുന്നു.
@@ -1183,6 +1263,9 @@ refresh-blocked-redirect-label = മറ്റൊരു താളിലേക്�
 refresh-blocked-allow =
     .label = അനുവദിക്കുക
     .accesskey = A
+
+## Firefox Relay integration
+
 
 ## Add-on Pop-up Notifications
 
@@ -1239,6 +1322,13 @@ file-picker-crashed-open = വിണ്ടോസു് ഫയൽ സന്ദേ
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = വിണ്ടോസു് ഫയൽ സന്ദേശപ്പെട്ടി തകർന്നിരിക്കുന്നു. ഫയൽ { $path }-ലേക്കു് കരുതിവയ്ക്കപ്പെടും
 file-picker-crashed-save-nowhere = വിണ്ടോസു് ഫയൽ സന്ദേശപ്പെട്ടി തകർന്നിരിക്കുന്നു.  തനതു അറ കണ്ടുപ്പിടിക്കാൻ കഴിഞ്ഞില്ല; അതുകൊണ്ടു ഈ ഫയൽ കരുതിവയ്ക്കപ്പെടില്ല
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = അറയിൽ കാണിക്കുക
     .accessKey = ക
@@ -1278,7 +1368,28 @@ trustpanel-clear-cookies-subview-button-clear = മായ്ക്കുക
 trustpanel-clear-cookies-subview-button-cancel = റദ്ദാക്കുക
 trustpanel-siteinformation-morelink = കൂടുതൽ വെബ്ബിടവിവരങ്ങൾ
 trustpanel-blocker-see-all = മുഴുവന്‍ കാണുക
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
 urlbar-trust-icon-notsecure-label = സുരക്ഷിതമല്ല
+
+## Variables
+##  $count (String): the number of trackers blocked.
+
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+
+##  $count (String): the number of trackers blocked.
+
+
+## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
+
