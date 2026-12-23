@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Xatchoʻplar menyusi
+places-bookmarks-toolbar-folder-title = Xatchoʻplar paneli
+places-other-bookmarks-folder-title = Boshqa xatcho‘plar
+places-tags-folder-title = Teglar
+places-mobile-bookmarks-folder-title = Mobil xatcho‘plar
+places-organizer-query-history = Tarix
+places-organizer-query-downloads = Yuklanmalar
+places-organizer-query-all-bookmarks = Barcha xatcho‘plar
 
 ## Containers generated when history is grouped by date
 
