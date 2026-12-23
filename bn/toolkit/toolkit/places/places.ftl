@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = বুকমার্ক মেনু
+places-bookmarks-toolbar-folder-title = বুকমার্ক টুলবার
+places-other-bookmarks-folder-title = অন্য বুকমার্কগুলো
+places-tags-folder-title = ট্যাগ
+places-mobile-bookmarks-folder-title = মোবাইল বুকমার্ক
+places-organizer-query-history = ইতিহাস
+places-organizer-query-downloads = ডাউনলোড
+places-organizer-query-all-bookmarks = সব বুকমার্ক
 
 ## Containers generated when history is grouped by date
 
