@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = İfa-etilebilir Dosye Açı
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = “{ $executable }” ifa-etilebilir bir dosyedir. İfa-etilebilir dosyeler viruslar ya da bilgisayarıñızğa zarar berebilecek diger fena-niyetli kod ihtiva etebilir. Bu dosyeni açqanda ihtiyat qullanıñız. “{ $executable }” dosyesini fırlatmağa istegeniñizden eminsiñizmi?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Endirmeler
