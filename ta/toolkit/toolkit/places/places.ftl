@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = புத்தகக்குறிகள் பட்டியல்
+places-bookmarks-toolbar-folder-title = புத்தகக்குறிகள் கருவிப்பட்டை
+places-other-bookmarks-folder-title = பிற புத்தகக்குறிகள்
+places-tags-folder-title = ஒட்டுகள்
+places-mobile-bookmarks-folder-title = செல்பேசி புத்தகக்குறிகள்
+places-organizer-query-history = வரலாறு
+places-organizer-query-downloads = பதிவிறக்கங்கள்
+places-organizer-query-all-bookmarks = அனைத்து புத்தகக்குறிகள்
 
 ## Containers generated when history is grouped by date
 
