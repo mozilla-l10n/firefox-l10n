@@ -714,8 +714,8 @@ smartwindow-tasks-form-error-no-pages = Voeg ten minste één pagina toe om te v
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls =
     { $maxUrls ->
-        [one] U kunt maximaal { $maxUrls } pagina bekijken. Verwijder deze om een andere toe te voegen.
-       *[other] U kunt maximaal { $maxUrls } pagina’s bekijken. Verwijder er een om een andere toe te voegen.
+        [one] U kunt maximaal { $maxUrls } pagina volgen. Verwijder deze om een andere toe te voegen.
+       *[other] U kunt maximaal { $maxUrls } pagina’s volgen. Verwijder er een om een andere toe te voegen.
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.

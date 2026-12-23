@@ -23,7 +23,7 @@ menu-application-hide-this =
 menu-application-hide-other =
     .label = Verberg andere
 menu-application-show-all =
-    .label = Toon alles
+    .label = Alles tonen
 menu-application-touch-bar =
     .label = Aanraakbalk aanpassen…
 

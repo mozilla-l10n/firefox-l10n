@@ -19,7 +19,7 @@ smartwindow-group-tabs-panel-heading = Tabbladen ordenen
 # exist.
 smartwindow-group-tabs-loading = Tabbladen controleren op nuttige groepen…
 # Shown when clustering produced no group worth suggesting.
-smartwindow-group-tabs-empty = Er zijn nu geen tabbladengroepen om voor te stellen. Probeer het later opnieuw.
+smartwindow-group-tabs-empty = Er zijn nu geen tabbladgroepen om voor te stellen. Probeer het later opnieuw.
 # Shown in place of suggestions when every group the model found has already
 # been created.
 smartwindow-group-tabs-all-sorted = Uw tabbladen zijn netjes geordend

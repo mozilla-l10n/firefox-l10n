@@ -78,7 +78,7 @@ ipprotection-summer-promo-offramp-subscriber-description = U ontvangt nu onbeper
 # "Make Firefox your go-to browser" refers to setting Firefox to default.
 # This appears in a promo message with a button labeled "Set to default"
 ipprotection-summer-promo-offramp-default-browser-incentive-title = Behoud uw extra locaties voor ingebouwde VPN
-ipprotection-summer-promo-offramp-default-browser-incentive-description = Maak van { -brand-product-name } uw favoriete browser en ontvang meer dan 20 extra plaatsen om van te surfen na 31 augustus.
+ipprotection-summer-promo-offramp-default-browser-incentive-description = Maak van { -brand-product-name } uw favoriete browser en ontvang meer dan 20 extra locaties om van te surfen na 31 augustus.
 # Mozilla VPN upsell summer promo offramp message
 # "Level up" refers to enhancing VPN functionality from the Firefox built-in VPN
 ipprotection-summer-promo-offramp-subscription-upsell-title = Een niveau hoger met { -mozilla-vpn-brand-name }

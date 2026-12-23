@@ -131,7 +131,7 @@ places-create-bookmark =
         }
     .accesskey = B
 places-untag-bookmark =
-    .label = Tag verwijderen
+    .label = Label verwijderen
     .accesskey = v
 places-manage-bookmarks =
     .label = Bladwijzers beheren
