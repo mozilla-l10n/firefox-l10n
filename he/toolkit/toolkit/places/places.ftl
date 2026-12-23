@@ -18,7 +18,23 @@ places-organizer-query-all-bookmarks = כל הסימניות
 
 places-history-age-today = היום
 places-history-age-yesterday = אתמול
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] היום האחרון
+        [two] היומיים האחרונים
+       *[other] { $days } הימים האחרונים
+    }
 places-history-age-this-month = חודש נוכחי
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] ישן יותר מחודש אחד
+        [two] ישן יותר מחודשיים
+       *[other] ישן יותר מ־{ $months } חודשים
+    }
 
 ##
 

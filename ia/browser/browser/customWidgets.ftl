@@ -103,6 +103,12 @@ widget-composer-tip-refine = Tu pote continuar a perfectionar tu widget post que
 widget-composer-example-plants =
     .label = Un plano de irrigation de plantas
     .prompt = Facer un plano de irrigation de plantas que comencia con tres plantas a irrigar hodie: un monstera cata 7 dies, basilico cata 2 dies e un cacto cata 3 septimanas.
+widget-composer-example-books =
+    .label = Un registro de lectura de libros
+    .prompt = Crea un registro de lectura de libros que comencia con Orgolio e Prejudicio a pagina 120 de 432 e Le Hobbit finite con 5 stellas. Io vole poter adder, modificar e remover libros, actualisar mi pagina e valutar le libros completate.
+widget-composer-example-word =
+    .label = Un parola del die
+    .prompt = Crea un widget de parola del die que elige un nove parola cata die ab un lista integrate de 30 parolas e monstra su significato e un phrase de exemplo, con flechas pro receder per le parolas del septimana precedente.
 
 ##
 

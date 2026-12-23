@@ -72,6 +72,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = תפריט זה לא יוצג בעת בחירת טקסט. יש לעבור להגדרות <span data-l10n-name="chevron"></span> לשוניות וגלישה כדי להציג אותו שוב.
 genai-more-actions-manage-settings =
     .label = ניהול הגדרות
+genai-more-actions-turn-off =
+    .label = כיבוי תפריט הפעולות
 genai-selection-callout-title = יש לסמן טקסט כדי לבחור בפעולה
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = חיפוש או העתקה בעת בחירת טקסט. ניתן לבחור אילו פעולות יופיעו יחד עם התפריט <span data-l10n-name="more-actions">•••</span>.
