@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = منوی نشانک‌ها
+places-bookmarks-toolbar-folder-title = نوار ابزار نشانک‌ها
+places-other-bookmarks-folder-title = نشانک‌‌های دیگر
+places-tags-folder-title = برچسب‌ها
+places-mobile-bookmarks-folder-title = نشانک‌های همراه
+places-organizer-query-history = تاریخچه
+places-organizer-query-downloads = دریافت‌ها
+places-organizer-query-all-bookmarks = تمام نشانک‌ها
 
 ## Containers generated when history is grouped by date
 
