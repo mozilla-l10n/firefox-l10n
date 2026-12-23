@@ -22,14 +22,12 @@ download-ui-dont-quit-button =
         [mac] Бүтэримэ
        *[other] Тахсыма
     }
-
 download-ui-confirm-offline-cancel-downloads =
     { $downloadsCount ->
         [1] Холбоммокко үлэлиир буоллаххына биир хачайдааһын тохтотуллуо. Кырдьык инньэ гынаҕын дуо?
        *[other] Холбоммокко үлэлиир буоллаххына { $downloadsCount } хачайдааһын тохтотуллуо. Кырдьык инньэ гынаҕын дуо?
     }
 download-ui-dont-go-offline-button = Холбонууну хааллар
-
 download-ui-cancel-downloads-ok =
     { $downloadsCount ->
         [1] Хачайдааһыны тохтот
@@ -42,3 +40,6 @@ download-ui-file-executable-security-warning-title = Толоруллар бил
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = «{ $executable }» толоруллар билэ эбит. Толоруллар билэлэр вирустаах эбэтэр атын хоромньуну аҕалар куодтаах буолуохтарын сөп. Бу билэни арыйарга сэрэхтээх буол. Кырдьык «{ $executable }» билэни арыйаары гынаҕын дуо?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Хачайдааһын
