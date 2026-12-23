@@ -46,3 +46,6 @@ download-ui-file-executable-security-warning-title = ಕಾರ್ಯಗತಗೊ
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" ಯು ಒಂದು ಕಾರ್ಯಗತಗೊಳಿಸಬಹುದಾದ ಕಡತವಾಗಿದೆ. ಈ ಬಗೆಯ ಕಡತಗಳು ನಿಮ್ಮ ಗಣಕವನ್ನು ಹಾಳು ಗೆಡವಬಲ್ಲಂತಹ ವೈರಸ್‌ಗಳು ಅಥವ ಇತರೆ ಇನ್ಯಾವುದೆ ಅಪಾಯಕಾರಿ ಕೋಡ್‌ಗಳು ಇರಬಹುದು "{ $executable }" ಅನ್ನು ಆರಂಭಿಸಲು ನೀವು ಇಚ್ಚಿಸಿರುವುದು ಖಚಿತವೆ?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = ಡೌನ್‌ಲೋಡ್‌ಗಳು
