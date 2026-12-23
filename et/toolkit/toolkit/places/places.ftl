@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Järjehoidjate menüü
+places-bookmarks-toolbar-folder-title = Järjehoidjate riba
+places-other-bookmarks-folder-title = Muud järjehoidjad
+places-tags-folder-title = Sildid
+places-mobile-bookmarks-folder-title = Mobiilsed järjehoidjad
+places-organizer-query-history = Ajalugu
+places-organizer-query-downloads = Allalaadimised
+places-organizer-query-all-bookmarks = Kõik järjehoidjad
 
 ## Containers generated when history is grouped by date
 
