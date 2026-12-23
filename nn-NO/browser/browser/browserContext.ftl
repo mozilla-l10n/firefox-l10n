@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Trekk ned for å vise historikk
            *[other] Høgreklikk eller trekk ned for å vise historikk
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kopier utval
+    .accesskey = K
 
 ## Back
 

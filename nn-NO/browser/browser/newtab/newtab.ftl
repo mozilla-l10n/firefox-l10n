@@ -598,6 +598,24 @@ newtab-widget-wrexhamafc-view-fixtures = Speleplan
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Bakgrunnsbilde
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Opprett ein widget
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Tilpassa widgetar
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Handsam tilpassa widgetar
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Opprett ein widget
+
 ## “About” dialog showing information on a custom widget.
 
 # Context menu item that opens the About dialog for a custom widget.

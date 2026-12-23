@@ -51,6 +51,16 @@ about-networking-ssl-tokens-partition-key = Partisjonsnøkkel
 about-networking-ssl-tokens-tokens-column = Symbol
 about-networking-ssl-tokens-expires = Går ut
 about-networking-ssl-tokens-certificate = Sertifikat
+# $count (Number) - Number of unexpired tokens sharing this row's host and certificate
+about-networking-ssl-tokens-unexpired-count =
+    { $count ->
+        [one] { $count } symbol
+       *[other] { $count } symbol
+    }
+# $tokenLength (Number) - Total size in bytes of this row's raw TLS resumption tokens
+# $payloadLength (Number) - Total size in bytes of this row's tokens as stored, without their certificates
+about-networking-ssl-tokens-tokens-stored = { $payloadLength } B lagra
+    .title = Symbol: { $tokenLength } B.
 # $count (Number) - Number of tokens sharing this row's host and certificate
 about-networking-ssl-tokens-token-list =
     { $count ->

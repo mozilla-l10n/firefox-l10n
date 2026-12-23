@@ -1984,6 +1984,9 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
+notifications-announce-always = { $site } sett til «Alltid»
+notifications-announce-allow = { $site } sett til «Tillat»
+notifications-announce-never = { $site } sett til «Aldri»
 notifications-announce-removed = { $site } fjerna
 
 ## Privacy Section - Data Collection

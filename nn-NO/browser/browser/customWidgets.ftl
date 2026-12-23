@@ -2,6 +2,26 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+widget-studio-compose-button =
+    .label = Opprett ein widget
+# Moves the focused widget to the homepage.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-homepage-button =
+    .aria-label = Flytt «{ $name }» til startsida
+    .label = Flytt til startsida
+# Opens the text field to describe changes to the focused widget.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-edit-widget-button =
+    .aria-label = Rediger «{ $name }»
+    .title = Rediger widget
+# Moves a widget off the homepage and shows it in full in the sidebar.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-sidebar-button =
+    .aria-label = Flytt «{ $name }» til sidestolpen
+    .label = Flytt til sidestolpen
 
 ## Menu of a widget card in the Custom Widgets sidebar.
 
@@ -27,6 +47,16 @@ widget-studio-delete-confirm-title = Slett { $name }?
 widget-studio-delete-confirm-button =
     .label = Slett
 
+## Headings of the two collapsible sections of the Custom Widgets sidebar:
+## widgets that are on the homepage, and widgets that are only in the sidebar.
+## Variables:
+##   $count (number) - Number of widgets in the section.
+
+widget-studio-group-homepage =
+    .heading = På startsida ({ $count })
+widget-studio-group-sidebar =
+    .heading = I sidestolpen ({ $count })
+
 ##
 
 # Makes the widget the prompt describes.
@@ -48,5 +78,7 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
+widget-studio-sign-in-button =
+    .label = Logg inn
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Denne månaden
