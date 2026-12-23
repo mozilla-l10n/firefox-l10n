@@ -22,14 +22,12 @@ download-ui-dont-quit-button =
         [mac] Mma Nngyae
        *[other] Mma Mmpue
     }
-
 download-ui-confirm-offline-cancel-downloads =
     { $downloadsCount ->
         [1] Sɛ wo kɔ ɔflaen seiseiara a, wɔbetwa ntwe baako. Wo gye di sɛ wo pɛ sɛ wo kɔ ɔflaen?
        *[other] Sɛ wo kɔ ɔflaen seiseiara a, wɔbetwa ntwe { $downloadsCount } mu. Wo gye di sɛ wo pɛ sɛ wo kɔ ɔflaen?
     }
 download-ui-dont-go-offline-button = Gyina Ɔnlaen hɔ ara
-
 download-ui-cancel-downloads-ok =
     { $downloadsCount ->
         [1] Twa Ntwe baako so
@@ -42,3 +40,6 @@ download-ui-file-executable-security-warning-title = Bue Fael Ɛksɛkutabel?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = "{ $executable }" yɛ fael eksɛkutabel. Mfael eksɛkutabel tumi wɔ vaerɔs ne sɔftwɛɛ a wɔhaw adwen na wotumi haw wo kɔmputa. Hwɛ fael a worebue no yie. Wo gyi di sɛ wo pɛ sɛ wo hyɛ "{ $executable }" ase?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Ntwe
