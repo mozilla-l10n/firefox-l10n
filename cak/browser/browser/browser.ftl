@@ -397,6 +397,16 @@ identity-description-active-loaded = Re ruxaq k'amaya'l re' k'o itzel taq na'oj 
 identity-description-active-loaded-insecure = Ri taq etamab'äl xke'akomonij rik'in re ruxaq k'amaya'l re', tikirel nikitz'ët juley chik winaqi' (achi'el ewan taq tzij, taq rutzijol, t'im pwäq, ch'aqa' chik).
 identity-more-info-link-text =
     .label = Ch'aqa' chik rutzijol
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = Jikib'an ruma: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = Iqitzijib'äl talun richin: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
 identity-not-secure-tooltip = Man ütz ta chi okem
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
