@@ -63,6 +63,9 @@ menu-share-mac-picker-multiple =
 urlbar-share-url =
     .label = Dividi…
     .accesskey = D
+
+##
+
 urlbar-identity-button =
     .aria-label = Vidi informon de la retejo
 
@@ -544,6 +547,13 @@ identity-description-tls-key-logging-heading = Via konekto povas ne esti privata
 identity-description-tls-key-logging-message = Programo aŭ servo povus vidi vian ĉifritan trafikon el tiu ĉi retejo.
 identity-more-info-link-text =
     .label = Pli da informo
+identity-not-secure-tooltip = Nesekura konekto
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = Etendaĵo ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = Ŝargita de etendaĵo: { $extensionName }
 
 ## Window controls
 
@@ -776,6 +786,11 @@ urlbar-result-weather-title-city-only = <strong>{ $temperature }°{ $unit }</str
 urlbar-result-weather-provider-sponsored = { $provider } · Patronita
 # Used for asking AI assistant chat.
 urlbar-result-action-ai-chat = Demandi
+
+## "Last visited" and "bookmarked" explanation strings. For bookmarks and urlbar
+## results with last-visited dates like history and top sites, these strings
+## explain why the result is shown.
+
 # This explanation is used when the last-visited date is formatted as one of the
 # following relative dates: "yesterday", "today"
 # Variables:
@@ -1532,6 +1547,9 @@ picture-in-picture-move-toggle-left =
 
 ##
 
+
+# Navigator Toolbox
+
 # This string is a spoken label that should not include
 # the word "toolbar" or such, because screen readers already know that
 # this container is a toolbar. This avoids double-speaking.
@@ -1795,6 +1813,13 @@ file-picker-crashed-open = La dosiera dialogo de Windows paneis. Neniu dosierujo
 #   $path (string): The full path to which the file will be saved (e.g., 'C:\Users\Default User\Downloads\readme.txt').
 file-picker-crashed-save-somewhere = La dosiera dialogo de Windows paneis. La dosiero estos konservita en { $path }.
 file-picker-crashed-save-nowhere = La dosiera dialogo de Windows paneis. Neniu norma dosierujo estis trovita do la dosiero ne estos konservita.
+
+# Button used with file-picker-crashed-save-default. Opens the folder in Windows
+# Explorer, with the saved file selected and in focus.
+#
+# The wording here should be consistent with the Windows variant of
+# `downloads-cmd-show-menuitem-2` and similar messages.
+
 file-picker-crashed-show-in-folder =
     .label = Montri en dosierujo
     .accessKey = d
@@ -1890,6 +1915,9 @@ trustpanel-blocker-see-trackers-button = Montri spurilojn
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
     .title = Protektoj kontraŭ spuriloj por { $host }
+
+## The urlbar trust icon & panel
+
 # LOCALIZATION NOTE (trustpanel-urlbar-notsecure-label):
 # Keep this string as short as possible, this is displayed in the URL bar
 # use a synonym for "safe" or "private" if "secure" is too long.
