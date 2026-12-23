@@ -85,3 +85,6 @@ download-ui-file-executable-security-warning-title = Uitvoerbaar bestand openen?
 # Variables:
 #   $executable (String): The executable file to be opened.
 download-ui-file-executable-security-warning = ‘{ $executable }’ is een uitvoerbaar bestand. Uitvoerbare bestanden kunnen virussen of andere code bevatten die schadelijk kan zijn voor uw computer. Wees voorzichtig met het openen van dit bestand. Weet u zeker dat u ‘{ $executable }’ wilt starten?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Downloads
