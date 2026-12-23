@@ -676,7 +676,7 @@ smartwindow-tasks-page-create-button = Vytvoriť úlohu
 smartwindow-tasks-page-description = { -smart-window-brand-name } môže sledovať ceny a obsah na vybraných stránkach. Keď nájde zhodu, upozorní vás.
 smartwindow-tasks-page-unavailable-title = Úlohy v { -smart-window-brand-name(case: "loc", plural-form: "true") } nie sú vo vašom regióne k dispozícii
 smartwindow-tasks-page-unavailable-message = Ďalšie informácie <a data-l10n-name="smart-window-link">o { -smart-window-brand-name(case: "loc", plural-form: "true") }</a>.
-smartwindow-tasks-page-blocked-title = { -smart-window-brand-name(plural-form: "true") } sú blokované v nastaveniach prehliadača, v časti Umelá inteligencia
+smartwindow-tasks-page-blocked-title = Úlohy v { -smart-window-brand-name(case: "loc", plural-form: "true") } sú blokované v nastaveniach prehliadača, v časti Umelá inteligencia
 smartwindow-tasks-page-empty-description = Vytvorte úlohu a sledujte ceny alebo obsah na vybraných stránkach. Keď { -smart-window-brand-name } nájde zhodu, upozorní vás.
 smartwindow-tasks-page-empty-title = Majte prehľad o tom, čo je dôležité
 # Heading for the group of active tasks on the Tasks page.
@@ -721,9 +721,9 @@ smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú c
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls =
     { $maxUrls ->
-        [one] Môžete si pozrieť maximálne { $maxUrls } stránku. Ak chcete pridať ďalšiu, odstráňte ju.
-        [few] Môžete si pozrieť maximálne { $maxUrls } stránky. Ak chcete pridať ďalšiu, jednu odstráňte.
-       *[other] Môžete si pozrieť maximálne { $maxUrls } stránok. Ak chcete pridať ďalšiu, jednu odstráňte.
+        [one] Môžete sledovať maximálne maximálne { $maxUrls } stránku. Ak chcete pridať ďalšiu, odstráňte ju.
+        [few] Môžete sledovať maximálne maximálne { $maxUrls } stránky. Ak chcete pridať ďalšiu, jednu odstráňte.
+       *[other] Môžete sledovať maximálne maximálne { $maxUrls } stránok. Ak chcete pridať ďalšiu, jednu odstráňte.
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.

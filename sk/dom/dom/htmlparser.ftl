@@ -23,8 +23,8 @@ html-parser-encoding-detector-reload-plain = Kódovanie znakov dokumentu nebolo 
 html-parser-encoding-error = Podľa deklarovaného kódovania znakov bol bajtový tok chybný. Deklarácia kódovania znakov môže byť nesprávna.
 html-parser-encoding-error-frame = Bajtový tok bol chybný podľa kódovania znakov, ktoré bolo zdedené z nadradeného dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type pomocou značky meta alebo použitím BOM.
 html-parser-encoding-error-frame-plain = Bajtový tok bol chybný podľa kódovania znakov, ktoré bolo zdedené z nadradeného dokumentu. Kódovanie znakov musí byť deklarované v hlavičke HTTP Content-Type alebo použitím BOM.
-html-parser-encoding-speculation-fail-meta = Začiatok dokumentu bol upravený, pretože pred značkou meta, ktorá deklarovala kódovanie, boli znaky iné ako ASCII. Meta by mala byť prvým potomkom hlavičky bez komentárov so znakmi mimo sady ASCII.
-html-parser-encoding-speculation-fail-xml = Začiatok dokumentu bol upravený, pretože v časti dokumentu, v ktorej sa neúspešne hľadala značka meta, sa pred návratom k syntaxi deklarácie XML nachádzali znaky iné ako ASCII. Namiesto syntaxe deklarácie XML by sa mala použiť značka meta na začiatku hlavičky.
+html-parser-encoding-speculation-fail-meta = Začiatok dokumentu bol spracovaný znova, pretože pred značkou meta, ktorá deklarovala kódovanie, boli znaky iné ako ASCII. Meta by mala byť prvým potomkom hlavičky bez komentárov so znakmi mimo sady ASCII.
+html-parser-encoding-speculation-fail-xml = Začiatok dokumentu bol spracovaný znova, pretože v časti dokumentu, v ktorej sa neúspešne hľadala značka meta, sa pred návratom k syntaxi deklarácie XML nachádzali znaky iné ako ASCII. Namiesto syntaxe deklarácie XML by sa mala použiť značka meta na začiatku hlavičky.
 # The audience of the following message isn't the author of the document but other people debugging browser behavior.
 html-parser-encoding-speculation-fail-2022 = Začiatok dokumentu bol spracovaný znova, pretože ISO-2022-JP je kódovanie nekompatibilné s ASCII.
 
@@ -53,7 +53,7 @@ html-parser-error-slash-not-followed-by-gt = Nájdená lomka, ktorá nie je bezp
 html-parser-error-no-space-between-attributes = Medzi atribútmi sa nenachádza žiadna medzera.
 html-parser-error-unquoted-attribute-start-lt = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “<”. Pravdepodobne chýba znak “>” uzatvárací túto značku.
 html-parser-error-unquoted-attribute-start-grave = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “`”. Pravdepodobná príčina: použitie nesprávneho znaku ako úvodzovky.
-html-parser-error-unquoted-attribute-start-equals = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “=”. Pravdepodobne ide o zatúlaný znak 'rovná sa'.
+html-parser-error-unquoted-attribute-start-equals = Na začiatku úvodzovkami neohraničeného atribútu bol nájdený znak “=”. Pravdepodobne ide o zatúlaný duplicitný znak “=”.
 html-parser-error-attribute-value-missing = Chýbajúca hodnota atribútu.
 html-parser-error-bad-char-before-attribute-name-lt = Očakávaný názov atribútu, ale bol nájdený znak “<”. Pravdepodobne o niečo vyššie chýba znak “>”.
 html-parser-error-equals-sign-before-attribute-name = Očakávaný názov atribútu, ale bol nájdený znak “=”. Pravdepodobne chýba názov atribútu.
@@ -65,7 +65,7 @@ html-parser-error-invalid-first-character-of-processing-instruction-target = Prv
 html-parser-error-invalid-processing-instruction-target = Cieľ inštrukcie na spracovanie obsahuje neplatný znak. Inštrukcia na spracovanie sa bude považovať za komentár.
 html-parser-error-disallowed-processing-instruction-target = Ciele spracovateľských inštrukcií “xml” a “xml-stylesheet” nie sú povolené. Spracovateľská inštrukcia sa preto spracuje ako komentár.
 html-parser-error-unescaped-ampersand-interpreted-as-character-reference = Reťazec nasledujúci za “&” bol interpretovaný ako referencia znaku (znak “&” by mal byť správne escapovaný ako “&amp;”).
-html-parser-error-not-semicolon-terminated = Menná referencia znaku nebola ukončená dvojbodkou (alebo by znak “&” mal byť escapovaný ako “&amp;”).
+html-parser-error-not-semicolon-terminated = Menná referencia znaku nebola ukončená bodkočiarkou (alebo by znak “&” mal byť escapovaný ako “&amp;”).
 html-parser-error-no-named-character-match = Znak “&” nie je počiatkom referencie znaku (Znak “&” by mal byť správne escapovaný ako “&amp;”).
 html-parser-error-quote-before-attribute-name = Očakávaný názov atribútu, ale bola nájdená úvodzovka. Pravdepodobne chýba znak “=”.
 html-parser-error-lt-in-attribute-name = Nájdený znak “<” v názve atribútu. Pravdepodobne chýba znak “>”.
@@ -104,7 +104,7 @@ html-parser-error-no-space-between-doctype-public-keyword-and-quote = Medzi kľ�
 ##   $name (String) - The name of an element, e.g. “div”.
 ##   $otherName (String) - The name of another element, e.g. “p”.
 
-html-parser-error-deep-tree = Strom dokumentu zasahuje príliš hlboko. Bude zúžený na 513 prvkov.
+html-parser-error-deep-tree = Strom dokumentu zasahuje príliš hlboko. Bude sploštený na hĺbku 513 prvkov.
 html-parser-error-stray-start-tag = Zblúdilá počiatočná značka “{ $name }”.
 html-parser-error-stray-end-tag = Zblúdilá koncová značka “{ $name }”.
 html-parser-error-unclosed-elements = Nájdená koncová značka “{ $name }”, ale ďalšie prvky sú stále otvorené.
@@ -123,13 +123,13 @@ html-parser-error-non-space-in-colgroup-in-fragment = Nájdený neprázdny znak 
 html-parser-error-non-space-in-noscript-in-head = Nájdený neprázdny znak v prvku “noscript” v prvku “head”.
 html-parser-error-foo-between-head-and-body = Nájdený prvok “{ $name }” medzi prvkami “head” a “body”.
 html-parser-error-start-tag-without-doctype = Bola nájdená počiatočná značka bez uvedenia doctype. Očakáva sa “<!DOCTYPE html>”.
-html-parser-error-no-select-in-table-scope = Prvok “select” nie je povolený v prvku tabuľky.
+html-parser-error-no-select-in-table-scope = V rozsahu tabuľky sa nenachádza žiadny prvok “select”.
 html-parser-error-start-select-where-end-select-expected = Bola nájdená počiatočná značka “select”, ale očakáva sa koncová značka.
 html-parser-error-start-tag-with-select-open = Bola nájdená počiatočná značka “{ $name }”, ale prvok “select” je stále otvorený.
 html-parser-error-bad-start-tag-in-noscript-in-head = Neplatná počiatočná značka “{ $name }” v kóde “noscript” v časti “head”.
 html-parser-error-image = Nájdená počiatočná značka “image”.
 html-parser-error-foo-seen-when-foo-open = Bola nájdená počiatočná značka “{ $name }”, ale predchádzajúci prvok rovnakého typu je stále otvorený.
-html-parser-error-heading-when-heading-open = Hlavička nemôže byť potomkom inej hlavičky.
+html-parser-error-heading-when-heading-open = Nadpis nemôže byť potomkom iného nadpisu.
 html-parser-error-frameset-start = Nájdená počiatočná značka “frameset”.
 html-parser-error-no-cell-to-close = Nebola nájdená žiadna bunka tabuľky, ktorú je možné zavrieť.
 html-parser-error-start-tag-in-table = Počiatočná značka “{ $name }” sa nachádza v prvku “table”.

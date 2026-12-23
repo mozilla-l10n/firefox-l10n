@@ -10,7 +10,7 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
-security-check-load-uri-error = Chyba zabezpečenia: obsah na stránke { $source } nemožno načítať alebo odkazovať na { $target }.
+security-check-load-uri-error = Chyba zabezpečenia: obsah na stránke { $source } nemôže načítať alebo odkazovať na { $target }.
 security-check-same-origin-error = Chyba zabezpečenia: obsah na stránke { $source } nemôže načítať údaje z { $target }.
 security-external-data-error = Bezpečnostná chyba: obsah na stránke { $source } sa pokúsil načítať { $target }, avšak tento obsah nesmie načítavať externé údaje, ak je používaný ako obrázok.
 

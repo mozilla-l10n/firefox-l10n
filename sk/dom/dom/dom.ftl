@@ -55,7 +55,7 @@ dom-fullscreen-denied-hidden = Požiadavka na spustenie režimu celej obrazovky 
 # Do not translate "<dialog>".
 dom-fullscreen-denied-html-dialog = Žiadosť o zobrazenie na celú obrazovku bola zamietnutá, pretože žiadajúcim prvkom je prvok <dialog>.
 # Do not translate "iframe" and "allowfullscreen".
-dom-fullscreen-denied-container-not-allowed = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože minimálne jeden prvok dokumentu nie je iframe alebo nemá nastavený atribút “allowfullscreen”.
+dom-fullscreen-denied-container-not-allowed = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože minimálne jeden z prvkov obsahujúcich dokument nie je iframe alebo nemá nastavený atribút “allowfullscreen”.
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-not-input-driven = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože metóda Element.requestFullscreen() nebola volaná v rámci krátko bežiaceho používateľom vygenerovaného spracovateľa udalosti.
 # Do not translate "Element.requestFullscreen()".
@@ -63,11 +63,11 @@ dom-fullscreen-denied-mouse-event-only-left-button = Žiadosť o zobrazenie na c
 # Do not translate "<svg>", "<math>", and "HTML".
 dom-fullscreen-denied-not-html-svg-or-mathml = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože požadovaný prvok nie je <svg>, <math> ani prvok HTML.
 dom-fullscreen-denied-not-in-document = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, sa už v dokumente nenachádza.
-dom-fullscreen-denied-moved-document = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, presunul dokument.
+dom-fullscreen-denied-moved-document = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, bol presunutý do iného dokumentu.
 dom-fullscreen-denied-lost-window = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože nie je aktívne žiadne okno.
 dom-fullscreen-denied-popover-open = Požiadavka na spustenie režimu Na celú obrazovku bola zamietnutá, pretože prvok je už otvorený ako kontextové okno.
 dom-fullscreen-denied-subdocument-fullscreen = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože poddokument dokumentu, ktorý o to požiadal, už je v režime celej obrazovky.
 dom-fullscreen-denied-not-focused-tab = Požiadavka na spustenie režimu celej obrazovky bola zamietnutá, pretože prvok, ktorý o to požiadal, sa nenachádza na práve aktívnej karte.
 dom-fullscreen-denied-permissions-policy = Žiadosť o režim celej obrazovky bola zamietnutá na základe direktív politiky oprávnení.
-dom-fullscreen-exit-window-focus = Režim Na celú obrazovku bol ukončený, preto v popredí je práve okno.
+dom-fullscreen-exit-window-focus = Režim Na celú obrazovku bol ukončený, pretože v popredí je práve okno.
 dom-fullscreen-element-removed = Režim celej obrazovky bol ukončený, pretože prvok režimu bol odstránený z dokumentu.

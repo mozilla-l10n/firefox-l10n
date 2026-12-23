@@ -64,7 +64,7 @@ cert-error-details-key-pinning-label = HTTP Public Key Pinning: { $hasHPKP }
 cert-error-details-cert-chain-label = Certifikačná reťaz:
 # Variables:
 #   $hostname (string) - Hostname of the website blocked by csp or xfo error.
-csp-xfo-blocked-long-desc = Kvôli ochrane vašej bezpečnosti nemôže { -brand-short-name } zobraziť stránku zo servera { $hostname }, pretože táto je vložená do inej stránky. Ak ju chcete zobraziť, musíte ju otvoriť v novom okne.
+csp-xfo-blocked-long-desc = Kvôli ochrane vašej bezpečnosti server { $hostname } nedovolí aplikácii { -brand-short-name } zobraziť túto stránku, ak ju vložila iná stránka. Ak ju chcete zobraziť, musíte ju otvoriť v novom okne.
 fp-certerror-view-certificate-link = Zobraziť certifikát stránky
 fp-certerror-return-to-previous-page-recommended-button-2 = Prejsť naspäť (odporúča sa)
     .accesskey = P
@@ -84,7 +84,7 @@ fp-certerror-bad-domain-what-can-you-do-body = Pravdepodobne nič, pretože je p
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 # Variables:
 #   $hostname (String) - Hostname of the website to which the user was trying to connect.
-fp-certerror-untrusted-issuer-why-dangerous-body = { -brand-short-name } vás upozorňuje na túto stránku, pretože certifikát poskytnutý pre server { $hostname } bol vydaný certifikačnou autoritou, ktorá už nie je nedôveryhodná.
+fp-certerror-untrusted-issuer-why-dangerous-body = { -brand-short-name } vás upozorňuje na túto stránku, pretože certifikát poskytnutý pre server { $hostname } bol vydaný certifikačnou autoritou, ktorá už nie je dôveryhodná.
 # This string appears after the following string: "What can you do about it?" (fp-certerror-what-can-you-do)
 fp-certerror-untrusted-issuer-what-can-you-do-body = Pravdepodobne nič, pretože je pravdepodobný problém so samotnou stránkou. Môžete sa obrátiť na vlastníka webovej stránky, aby ste zistili, či na probléme pracuje.
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
@@ -157,7 +157,7 @@ cert-error-path-len-constraint-invalid = { -brand-short-name } zablokoval vašu 
 cert-error-invalid-key = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } má neplatný kľúč. S najväčšou pravdepodobnosťou je príliš malý na to, aby bol bezpečný.
 cert-error-unknown-critical-extension = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } obsahuje nepodporované kritické rozšírenie.
 cert-error-extension-value-invalid = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } obsahuje neplatnú príponu.
-cert-error-untrusted-issuer = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } bol vydaný certifikačnou autoritou, ktorá už nie je nedôveryhodná.
+cert-error-untrusted-issuer = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } bol vydaný certifikačnou autoritou, ktorá už nie je dôveryhodná.
 cert-error-untrusted-cert = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } je označený ako nedôveryhodný.
 cert-error-invalid-integer-encoding = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } obsahuje neplatné kódovanie celého čísla. Medzi bežné príčiny patria záporné sériové čísla, záporné RSA moduly a kódovania, ktoré sú dlhšie, ako je potrebné.
 cert-error-unsupported-keyalg = { -brand-short-name } zablokoval vašu návštevu tejto stránky, pretože certifikát poskytnutý pre { $hostname } má nepodporovaný typ kľúča.
@@ -203,7 +203,7 @@ clockSkewError-title = Hodiny vo vašom počítači sú zle nastavené
 networkProtocolError-title = Chyba sieťového protokolu
 nssBadCert-title = Varovanie: možné bezpečnostné riziko
 nssBadCert-sts-title = Nepripojené: možné bezpečnostné riziko
-certerror-mitm-title = { -brand-short-name } nemôže nadviazať zabezpečené pripojenie s touto stránkou
+certerror-mitm-title = Softvér bráni aplikácii { -brand-short-name } v bezpečnom pripojení k tejto stránke
 
 ## Felt Privacy V1 Strings
 

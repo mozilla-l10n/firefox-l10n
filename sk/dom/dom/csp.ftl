@@ -69,7 +69,7 @@ csp-report-invalid-uri = Content-Security-Policy: Pokus o odoslanie správy na n
 csp-too-many-reports = Content-Security-Policy: Zabránilo sa odoslaniu príliš veľkého počtu správ CSP v krátkom časovom období.
 # Variables:
 #   $uri (String) - The report URI that couldn’t be parsed.
-csp-report-uri-parse-error = Content-Security-Policy: Nebolo možné spracovať správu: { $uri }
+csp-report-uri-parse-error = Content-Security-Policy: Nebolo možné spracovať URI správy: { $uri }
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: URI správy ({ $uri }) musí používať HTTP alebo HTTPS.
@@ -79,7 +79,7 @@ csp-report-only-without-reporting = Content-Security-Policy: Táto stránka ({ $
 # Variables:
 #   $group (String) - Name of the report group.
 #   $character (String) - The invalid character (e.g. “/” or “$”).
-csp-ignoring-invalid-report-group = Content-Security-Policy: Ignoruje sa skupina príkazov ‘{ $group }’ s neplatným tokenom ‘{ $character }’.
+csp-ignoring-invalid-report-group = Content-Security-Policy: Ignoruje sa skupina ‘{ $group }’ direktívy report-to s neplatným tokenom ‘{ $character }’.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -104,7 +104,7 @@ csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoruje sa src pr
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorovanie zdroja ‘{ $directive }’ (Nepodporovaný pri dodaní prostredníctvom prvku meta).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorujú sa hodnoty ‘unsafe-eval’ alebo ‘wasm-unsafe-eval’ v direktíve “{ $directive }”.
-csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Kľúčové slovo ‘strict-dynamic’ obsiahnuté v “{ $directive }” s neplatným nonce a hash môže zablokovať načítanie všetkých skriptov
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Kľúčové slovo ‘strict-dynamic’ obsiahnuté v “{ $directive }” bez platného nonce alebo hashu môže zablokovať načítanie všetkých skriptov
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoruje sa ‘{ $directive }’, pretože inováciou spôsobu zobrazenia zmiešaného obsahu sa stala direktíva block-all-mixed-content zastaranou.
 # Variables:
 #   $token (String) - The token containing invalid characters.

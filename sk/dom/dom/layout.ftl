@@ -46,7 +46,7 @@ layout-compositor-animation-warning-content-too-large-area = Animáciu nie je mo
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
 layout-compositor-animation-warning-content-too-large = Animáciu nie je možné v kompozitore spustiť, pretože veľkosť rámca ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) je príliš veľká vzhľadom k zobrazeniu (väčšia ako ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) alebo je väčšia ako najväčšia povolená hodnota ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
-layout-compositor-animation-warning-non-scaling-stroke = Animácie ‘transform’ v obsahu, ktorý obsahuje prvky bez zmeny mierky, nie sú na kompozitore podporované
+layout-compositor-animation-warning-non-scaling-stroke = Animácie ‘transform’ v obsahu, ktorý obsahuje prvky s ťahom bez zmeny mierky (non-scaling-stroke), nie sú na kompozitore podporované
 layout-compositor-animation-warning-transform-svg = Animácie vlastnosti 'transform' na prvkoch s SVG transformáciami nie sú na kompozitore podporované
 layout-compositor-animation-warning-transform-frame-inactive = Animáciu nie je možné v kompozitore spustiť, pretože rámec nebol označený ako aktívny pre animácie vlastnosti ‘transform’
 layout-compositor-animation-warning-transform-blocked-by-important-rules = Animáciu vlastnosti 'transform' nie je možné v kompozitore spustiť, pretože vlastnosti súvisiace s transformáciou sú prepísané pravidlom !important
