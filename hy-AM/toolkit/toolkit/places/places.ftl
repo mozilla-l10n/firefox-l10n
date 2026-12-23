@@ -5,6 +5,14 @@
 
 ## Built-in bookmark folders and Library queries
 
+places-bookmarks-menu-folder-title = Էջանիշերի ցանկ
+places-bookmarks-toolbar-folder-title = Էջանիշների Վահանակ
+places-other-bookmarks-folder-title = Այլ Էջանիշեր
+places-tags-folder-title = Կցապիտակներ
+places-mobile-bookmarks-folder-title = Բջջային էջանիշեր
+places-organizer-query-history = Պատմություն
+places-organizer-query-downloads = Ներբեռնումներ
+places-organizer-query-all-bookmarks = Բոլոր էջանիշերը
 
 ## Containers generated when history is grouped by date
 
