@@ -28,8 +28,7 @@ third-party-tag-shellex = Shell-tillägg
 third-party-tag-background = Bakgrund
     .title =
         Den här modulen blockerade inte applikationen eftersom den
-        laddades i bakgrunden. 
-        i bakgrunden.
+        laddades i bakgrunden.
 third-party-icon-unsigned =
     .alt = Denna modul är inte signerad
     .title = Denna modul är inte signerad

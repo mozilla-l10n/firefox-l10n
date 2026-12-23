@@ -87,7 +87,7 @@ about-glean-li-for-visit-gdpv =
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-explanation2 =
     För mer <i>ad hoc</i>-tester,
-    Du kan också bestämma det aktuella värdet för en viss instrumentering
+    du kan också bestämma det aktuella värdet för en viss instrumentering
     genom att öppna en devtools-konsol här på <code>about:glean</code>
     och använda <code>testGetValue()</code> API som
     <code>Glean.metricCategory.metricName.testGetValue()</code>

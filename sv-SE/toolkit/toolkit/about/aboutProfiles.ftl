@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 profiles-title = Om Profiler
-profiles-subtitle = Denna sida hjälper dig att hantera dina profiler. Varje profil är separata och innehåller separat historik, bokmärken, inställningar och tillägg.
+profiles-subtitle = Denna sida hjälper dig att hantera dina profiler. Varje profil är separat och innehåller separat historik, bokmärken, inställningar och tillägg.
 profiles-create = Skapa en ny profil
 profiles-restart-title = Starta om
 profiles-restart-in-safe-mode = Starta om utan tillägg…

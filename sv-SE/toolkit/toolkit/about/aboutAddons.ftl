@@ -152,7 +152,7 @@ addon-sitepermission-host = Webbplatsbehörigheter för { $host }
 ## These are global warnings
 
 extensions-warning-check-compatibility2 =
-    .message = Kompatibilitetskontroll av tillägg är inaktiverat. Du kan ha inkompatibla tillägg.
+    .message = Kompatibilitetskontroll av tillägg är inaktiverad. Du kan ha inkompatibla tillägg.
 extensions-warning-check-compatibility-button = Aktivera
     .title = Aktiverar kompatibilitetskontroll av tillägg
 extensions-warning-update-security2 =
@@ -443,7 +443,7 @@ recommended-themes-heading = Rekommenderade teman
 addon-sitepermissions-required = Ger följande funktioner till <span data-l10n-name="hostname">{ $hostname }</span>:
 # A recommendation for the Firefox Color theme shown at the bottom of the theme
 # list view. The "Firefox Color" name itself should not be translated.
-recommended-theme-1 = Känner du dig kreativ? <a data-l10n-name="link">Skapa ditt egna tema med Firefox Color.</a>
+recommended-theme-1 = Känner du dig kreativ? <a data-l10n-name="link">Skapa ett eget tema med Firefox Color.</a>
 
 ## Page headings
 

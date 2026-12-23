@@ -30,8 +30,8 @@ download-ui-confirm-offline-cancel-downloads =
 download-ui-dont-go-offline-button = Fortsätt uppkopplad
 download-ui-confirm-leave-private-browsing-windows-cancel-downloads =
     { $downloadsCount ->
-        [1] Om du stänger alla fönster med privat surfning nu, kommer 1 filhämtning avbryts. Är du säker på att du vill lämna privat surfning?
-       *[other] Om du stänger alla fönster med privat surfning nu, kommer  { $downloadsCount } filhämtningar avbryts. Är du säker på att du vill lämna privat surfning?
+        [1] Om du stänger alla fönster med privat surfning nu, kommer 1 filhämtning att avbrytas. Är du säker på att du vill lämna privat surfning?
+       *[other] Om du stänger alla fönster med privat surfning nu, kommer  { $downloadsCount } filhämtningar att avbrytas. Är du säker på att du vill lämna privat surfning?
     }
 download-ui-dont-leave-private-browsing-button = Fortsätt med privat surfning
 download-ui-cancel-downloads-ok =

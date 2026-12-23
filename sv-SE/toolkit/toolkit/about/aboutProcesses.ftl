@@ -93,7 +93,7 @@ about-processes-privilegedmozilla-process = { -vendor-short-name }-webbplatser (
 about-processes-gmp-plugin-process = Gecko mediainsticksmoduler ({ $pid })
 about-processes-gpu-process = GPU ({ $pid })
 about-processes-vr-process = VR ({ $pid })
-about-processes-rdd-process = Datavkodare ({ $pid })
+about-processes-rdd-process = Dataavkodare ({ $pid })
 about-processes-socket-process = Nätverk ({ $pid })
 about-processes-fork-server-process = Forkserver ({ $pid })
 about-processes-preallocated-process = Förallokerad ({ $pid })
@@ -230,7 +230,7 @@ about-processes-utility-actor-hw-inference = Hårdvaruaccelererad inferens
 
 # Common case.
 about-processes-cpu = { NUMBER($percent, maximumSignificantDigits: 2, style: "percent") }
-    .title = Total processor tid: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
+    .title = Total CPU-tid: { NUMBER($total, maximumFractionDigits: 0) }{ $unit }
 # Special case: data is not available yet.
 about-processes-cpu-user-and-kernel-not-ready = (mätning)
 # Special case: process or thread is almost idle (using less than 0.1% of a CPU core).

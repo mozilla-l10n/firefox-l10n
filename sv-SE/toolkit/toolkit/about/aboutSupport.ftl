@@ -275,7 +275,7 @@ pending-reports =
         [one] Alla kraschrapporter (inklusive { $reports } ej inskickad krasch i givet tidsintervall)
        *[other] Alla kraschrapporter (inklusive { $reports } ej inskickade krascher i givet tidsintervall)
     }
-raw-data-copied = Rådatan är kopierat till urklipp
+raw-data-copied = Rådatan är kopierad till urklipp
 text-copied = Texten är kopierad till urklipp
 
 ## The verb "blocked" here refers to a graphics feature such as "Direct2D" or "OpenGL layers".
@@ -397,7 +397,7 @@ apz-none = ingen
 wheel-enabled = hjulinmatning aktiverad
 touch-enabled = tryckinmatning aktiverad
 drag-enabled = rullningslist är dragaktiverad
-keyboard-enabled = tangentbord aktiverad
+keyboard-enabled = tangentbord aktiverat
 autoscroll-enabled = autoscroll aktiverad
 zooming-enabled = mjuk pinch-zoom aktiverad
 

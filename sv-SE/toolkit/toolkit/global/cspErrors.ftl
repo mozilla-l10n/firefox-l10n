@@ -4,11 +4,11 @@
 
 # Variables:
 #   $directive (String): the name of a CSP directive, such as "script-src".
-csp-error-missing-directive = Policy saknar ett obligatorisk '{ $directive }' direktiv
+csp-error-missing-directive = Policy saknar ett obligatoriskt '{ $directive }' direktiv
 # Variables:
 #   $directive (String): the name of a CSP directive, such as "script-src".
 #   $keyword (String): the name of a CSP keyword, usually 'unsafe-inline'.
-csp-error-illegal-keyword = '{ $directive }' direktivet innehåller en förbjudet sökord { $keyword }
+csp-error-illegal-keyword = '{ $directive }' direktivet innehåller ett förbjudet sökord { $keyword }
 # Variables:
 #   $directive (String): the name of a CSP directive, such as "script-src".
 #   $scheme (String): a protocol name, such as "http", which appears as "http:", as it would in a URL.

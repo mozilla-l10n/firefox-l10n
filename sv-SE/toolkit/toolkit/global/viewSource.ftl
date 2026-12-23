@@ -20,7 +20,7 @@ view-source-selection-title = DOM-källan för markering
 ## Context menu items, only visible when viewing the source of a page
 
 view-source-context-go-to-line =
-    .label = Gå till linje…
+    .label = Gå till rad…
     .accesskey = L
 view-source-context-wrap-long-lines-2 =
     .label = Radbryt text

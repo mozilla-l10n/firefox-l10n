@@ -35,7 +35,7 @@ profile-has-selectable-profiles-message = För att ta bort den här profilen, ö
 #   $name (String) - Name of the profile.
 #   $path (String) - Path to the profile folder.
 profile-selection-list-item =
-    .tooltiptext = Profil: ‘{ $name }’ - Sökväg: ‘{ $path }’
+    .tooltiptext = Profil: ‘{ $name }’ — Sökväg: ‘{ $path }’
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.

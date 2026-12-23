@@ -106,7 +106,7 @@ about-webauthn-auth-option-ep = Företagsintyg
 about-webauthn-auth-option-bioenroll = Biometrisk registrering
 # FIDO_2_1_PRE should not be translated.
 about-webauthn-auth-option-userverificationmgmtpreview = Prototyp för biometrisk registrering (FIDO_2_1_PRE)
-about-webauthn-auth-option-uvbioenroll = Biometrisk registreringstillstånd
+about-webauthn-auth-option-uvbioenroll = Biometriskt registreringstillstånd
 about-webauthn-auth-option-authnrcfg = Autentiseringskonfiguration
 about-webauthn-auth-option-uvacfg = Autentiseringsbehörighet för konfiguration
 about-webauthn-auth-option-credmgmt = Behörighetshantering

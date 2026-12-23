@@ -112,7 +112,7 @@ neterror-short-desc-file-not-found = Filen { $url } kan inte hittas. Kontrollera
 neterror-short-desc-file-access-denied = Filen på { $url } är inte läsbar.
 neterror-short-desc-http-error-page = { $url } skickade tillbaka ett fel.
 neterror-short-desc-server-error = { $url } kan ha ett tillfälligt problem eller den kan ha flyttats.
-neterror-short-desc-corrupted-content = Webbplatsen { $url } har upplevt en kränkning av nätverksprotokollet som inte kan repareras.
+neterror-short-desc-corrupted-content = Webbplatsen { $url } har upplevt en överträdelse av nätverksprotokollet som inte kan repareras.
 neterror-short-desc-invalid-header-value = { $url } skickade tillbaka ett huvud med tomma tecken som inte tillåts av webbsäkerhetsstandarder.
 
 ## Short descriptions of page load errors
@@ -273,7 +273,7 @@ certerror-mitm-what-can-you-do-about-it-attack = Om du inte känner till <b>{ $m
 certerror-mitm-what-can-you-do-about-it-attack-sts = Om du inte känner till <b>{ $mitm }</b>, kan det här vara en attack och det finns inget du kan göra för att komma åt webbplatsen.
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
-certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> har en säkerhetspolicy som heter HTTP Strict Transport Security (HSTS), vilket innebär att { -brand-short-name } kan endast anslutas säkert till den. Du kan inte lägga till ett undantag för att besöka denna webbplats.
+certerror-what-should-i-do-bad-sts-cert-explanation = <b>{ $hostname }</b> har en säkerhetspolicy som heter HTTP Strict Transport Security (HSTS), vilket innebär att { -brand-short-name } endast kan ansluta säkert till den. Du kan inte lägga till ett undantag för att besöka denna webbplats.
 cert-error-trust-certificate-transparency-what-can-you-do-about-it = Förmodligen ingenting, eftersom det troligtvis finns ett problem med själva webbplatsen.
 certerror-blocked-by-corp-headers-description = Ibland sätter webbplatser upp skydd för sig själva och människor som dig från oönskade interaktioner med andra webbplatser.
 certerror-coop-learn-more = Läs mer om Cross Origin Opener Policyer (COOP)

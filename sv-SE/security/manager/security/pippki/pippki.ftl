@@ -40,7 +40,7 @@ pippki-reset-password-confirmation-message = Ditt huvudlösenord har återställ
 download-cert-window2 =
     .style = min-width: 46em
     .title = Hämtar certifikat
-download-cert-message = En ny Certifikatutfärdare(CA) vill ha ditt godkännande.
+download-cert-message = En ny certifikatutfärdare (CA) vill ha ditt godkännande.
 # Variables:
 #   $caName (string) - The name of the Certificate Authority
 download-cert-trust-header = Vill du lita på “{ $caName }” för följande syften?

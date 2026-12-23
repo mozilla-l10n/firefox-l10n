@@ -120,6 +120,16 @@ widget-studio-sign-in-title = Přizjewće so, zo byšće swójske asistenty wutw
 widget-studio-sign-in-description = Wuwiwajće wužitne nastroje za swoju startowu stronu abo bóčnicu.
 widget-studio-sign-in-button =
     .label = Přizjewić
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Rańši treningowa serija: { $days } dźeń
+        [two] Rańši treningowa serija: { $days } dnjej
+        [few] Rańši treningowa serija: { $days } dny
+       *[other] Rańši treningowa serija: { $days } dnjow
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Tutón měsac
 
