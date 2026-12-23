@@ -55,7 +55,7 @@ webconsole-time-end = { $name }: { $duration }ms - 타이머 종료됨
 webconsole-console-cleared = 콘솔 내용을 지웠습니다.
 # Displayed when console.clear() is ignored because the “Persist Logs” setting
 # is enabled. “Persist Logs” should match webconsole-settings-persistent-logs.label.
-webconsole-console-clear-prevented = console.clear()는 "Persist Logs"로 인해 차단되었습니다.
+webconsole-console-clear-prevented = console.clear()는 "로그 유지"로 인해 차단되었습니다.
 # Displayed for console.count() calls without a label.
 webconsole-no-counter-label = <레이블 없음>
 # Displayed when console.countReset() is called with a counter that doesn’t exist.
@@ -296,7 +296,7 @@ webconsole-message-render-error-copy-button = 클립보드에 메시지 메타�
 
 webconsole-editor-toolbar-execute-button-label = 실행
 webconsole-editor-toolbar-execute-button-tooltip = 식을 실행합니다({ $shortcut }). 입력 내용이 지워지지 않습니다.
-webconsole-editor-toolbar-pretty-print-button-tooltip = 예쁜 출력 표현
+webconsole-editor-toolbar-pretty-print-button-tooltip = 표현식 예쁜 출력
 webconsole-editor-toolbar-prev-expression-button-tooltip = 이전 식
 webconsole-editor-toolbar-next-expression-button-tooltip = 다음 식
 # The reverse search mimics the bash-like reverse search of command history,

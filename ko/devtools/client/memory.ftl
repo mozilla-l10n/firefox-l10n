@@ -69,7 +69,7 @@ memory-toolbar-filter =
 # Button used to go back from the list of individual objects in a group to the
 # Aggregate view. The arrow should point backwards in right-to-left languages.
 memory-toolbar-pop-view = ←
-memory-toolbar-pop-view-label = 집합체로 가기
+memory-toolbar-pop-view-label = 집계로 돌아가기
 memory-toolbar-viewing-individuals = ⁂ 그룹 안의 개별 항목 보기
 
 ## Snapshot list
@@ -138,7 +138,7 @@ memory-individuals-state-fetching-full = 그룹의 각각을 붙이는 중…
 ## Heap view
 
 memory-heap-take-snapshot = 스냅샷 만들기
-memory-heap-no-difference = 기준점과 비교사이에 차이가 없습니다.
+memory-heap-no-difference = 기준점과 비교 사이에 차이가 없습니다.
 # Displayed when no objects match the filter.
 memory-heap-none-match = 일치하는 것이 없습니다.
 memory-heap-empty = 비어있습니다.

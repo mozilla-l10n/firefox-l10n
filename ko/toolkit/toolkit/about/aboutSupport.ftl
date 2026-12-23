@@ -266,7 +266,7 @@ blocked-os-version = 운영 체제 버전에서 지원하지 않기 때문에 �
 blocked-mismatched-version = 레지스트리와 DLL간의 그래픽 드라이버 버전이 일치하지 않아서 차단했습니다.
 # Variables
 # $driverVersion - The graphics driver version string
-try-newer-driver = 그래픽 드라이버는 그리기 지원이 차단되었습니다.  그래픽 드라이버를 버전 { $driverVersion } 이상으로 업데이트해 보세요.
+try-newer-driver = 그래픽 드라이버는 그리기 지원이 차단되었습니다. 그래픽 드라이버를 버전 { $driverVersion } 이상으로 업데이트해 보세요.
 # "ClearType" is a proper noun and should not be translated. Feel free to leave English strings if
 # there are no good translations, these are only used in about:support
 clear-type-parameters = ClearType 매개 변수
@@ -303,7 +303,7 @@ webgl1-version = WebGL 1 드라이버 버전
 webgl1-driver-extensions = WebGL 1 드라이버 확장 기능
 webgl1-extensions = WebGL 1 확장 기능
 webgl2-wsiinfo = WebGL 2 드라이버 WSI 정보
-webgl2-renderer = WebGL2 드라이버 랜더러
+webgl2-renderer = WebGL2 드라이버 렌더러
 webgl2-version = WebGL 2 드라이버 버전
 webgl2-driver-extensions = WebGL 2 드라이버 확장 기능
 webgl2-extensions = WebGL 2 확장 기능

@@ -31,7 +31,7 @@ dom-svg-reference-chain-length-exceeded = ID가 “{ $tagName }”인 요소에�
 # Variables:
 #   $attribute (String) - Name of the SVG attribute.
 #   $value (String) - Value of the attribute that could not be parsed.
-dom-svg-attribute-parse-warning = { $attribute } 속성  파싱 중 알 수 없는 { $value } 값이 발생했습니다.
+dom-svg-attribute-parse-warning = { $attribute } 속성 파싱 중 알 수 없는 { $value } 값이 발생했습니다.
 # “<?{ $target }?>” is an XML processing instruction, and the prolog is the part
 # of an XML document before its root element.
 # Variables:

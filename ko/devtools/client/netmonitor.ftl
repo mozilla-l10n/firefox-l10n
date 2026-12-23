@@ -106,7 +106,7 @@ network-request-list-save-all-as-har =
     .label = HAR로 저장
     .accesskey = H
 network-request-list-save-response-as =
-    .label = 다른 이름으로 답변 저장
+    .label = 다른 이름으로 응답 저장
     .accesskey = v
 # Resends the request immediately.
 network-request-list-resend =
@@ -150,5 +150,5 @@ network-request-list-use-as-fetch-in-console =
 ## when the HTTP request or response bodies are not included in the exported
 ## data.
 
-network-har-request-bodies-not-included = 요청 전문이 들어있지 않습니다.
+network-har-request-bodies-not-included = 요청 본문이 들어있지 않습니다.
 network-har-response-bodies-not-included = 응답 본문이 포함되지 않습니다.

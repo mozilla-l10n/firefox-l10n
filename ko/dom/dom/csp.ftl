@@ -99,7 +99,7 @@ csp-block-all-mixed-content = Content-Security-Policy: 안전하지 않은 '{ $u
 csp-unknown-directive = Content-Security-Policy: 알 수 없는 지시자 '{ $directive }'를 처리하지 못함
 csp-unsupported-directive = Content-Security-Policy: 지원하지 않는 '{ $directive }' 지시자 입니다. 지시자와 값이 무시됩니다.
 csp-duplicate-directive = Content-Security-Policy: 중복된 { $directive } 지시자가 감지되었습니다. 첫 인스턴스 말고는 모두 무시될 것입니다.
-csp-ignoring-directive-without-values = Content-Security-Policy: 매개 변수를 포함하고 있지 않아서 ‘{ $directive }‘ 사이트를 무시합니다.
+csp-ignoring-directive-without-values = Content-Security-Policy: 매개 변수를 포함하고 있지 않아서 ‘{ $directive }’ 지시자를 무시합니다.
 csp-ignoring-sources-for-directive = Content-Security-Policy: ‘{ $directive }’ 지시자에 대한 소스를 무시
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: '{ $directive }' 소스 무시(메타 요소로 전달되면 지원하지 않음).

@@ -108,7 +108,7 @@ disabled-unsigned-heading =
     .value = 몇몇 부가 기능이 비활성화 됨
 disabled-unsigned-description = 다음 부가 기능은 { -brand-short-name }에서의 사용이 확인되지 않았습니다. <label data-l10n-name="find-addons">대체제를 검색</label>하거나 개발자가 확인을 받도록 요청할 수 있습니다.
 disabled-unsigned-learn-more = 사용자가 온라인에서 안전할 수 있게 노력하는 내용에 대해서 더 알아보세요.
-disabled-unsigned-devinfo = 부가 기능을 확인하는 데 관심이 있는 개발자는 <label data-l10n-name="learn-more">메뉴얼</label>을 읽어보세요.
+disabled-unsigned-devinfo = 부가 기능을 확인하는 데 관심이 있는 개발자는 <label data-l10n-name="learn-more">매뉴얼</label>을 읽어보세요.
 plugin-deprecation-description = 빠진게 있습니까? 어떤 플러그인은 { -brand-short-name }에서 더 이상 지원하지 않습니다. <label data-l10n-name="learn-more">더 알아보기.</label>
 legacy-warning-show-legacy = 레거시 확장 기능 보기
 legacy-extensions =
@@ -164,7 +164,7 @@ extensions-warning-update-security2 =
 extensions-warning-update-security-button = 사용
     .title = 부가 기능 업데이트 보안 확인 기능 사용
 extensions-warning-imported-addons2 =
-    .message = { -brand-short-name }로 가져온 확장  기능의 설치를 완료하세요.
+    .message = { -brand-short-name }로 가져온 확장 기능의 설치를 완료하세요.
 extensions-warning-imported-addons-button = 확장 기능 설치
 extensions-warning-safe-mode3 =
     .message = 모든 부가 기능이 문제해결 모드에 의해 비활성화되었습니다.

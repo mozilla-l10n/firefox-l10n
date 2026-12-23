@@ -5,7 +5,7 @@
 
 ## Encoding warnings and errors
 
-html-parser-encoding-no-declaration-frame = 프레임내 문서의 문자 인코딩이 선언되어 있지 않습니다.프레임 없이 읽어들이는 경우와 표시가 다를수도 있습니다.
+html-parser-encoding-no-declaration-frame = 프레임내 문서의 문자 인코딩이 선언되어 있지 않습니다. 프레임 없이 읽어들이는 경우와 표시가 다를 수도 있습니다.
 html-parser-encoding-xml-decl = HTML 문서의 문자 인코딩은 XML 선언 구문을 사용하여 선언되었습니다. 이는 부적합하며 헤드 부분의 시작 부분에 메타 태그를 사용하여 인코딩을 선언하는 것이 더 효율적입니다.
 html-parser-encoding-meta-too-late = 문자 인코딩 선언을 선언하려고 시도하는 메타 태그가 너무 늦게 발견되었으며 인코딩이 대신 콘텐츠에서 추측되었습니다. 메타 태그는 문서의 헤드 부분의 시작 부분으로 이동해야 합니다.
 html-parser-encoding-meta-too-late-frame = 문자 인코딩 선언을 선언하려는 메타 태그가 너무 늦게 발견되어 상위 문서의 인코딩이 대신 사용되었습니다. 메타 태그는 문서의 헤드 부분의 시작 부분으로 이동해야 합니다.
@@ -49,15 +49,15 @@ html-parser-error-unquoted-attribute-lt = 인용 부호 없음 속성값  중에
 html-parser-error-unquoted-attribute-grave = 인용 부호 없음 속성값  중에 "`"가 포함되어 있습니다. 인용 부호에 다른 문자를 사용하고 있을 가능성이 있습니다.
 html-parser-error-unquoted-attribute-quote = 인용 부호 없음 속성값 중에 인용 부호가 포함되어 있습니다. 복수의 속성이 함께 실행되거나 URL 쿼리 문자열이 인용 부호 없음의 속성에 포함되어 있을 가능성이 있습니다.
 html-parser-error-unquoted-attribute-equals = 인용 부호 없음의 속성값 중에 "="가 포함되어 있습니다. 복수의 속성이 함께 실행되거나, URL 쿼리 문자열이 인용 부호 없음의 속성에 포함되어 있을 가능성이 있습니다.
-html-parser-error-slash-not-followed-by-gt = slash 직후에 ">"가 계속 있지 않습니다.
+html-parser-error-slash-not-followed-by-gt = 슬래시 직후에 ">"가 계속 있지 않습니다.
 html-parser-error-no-space-between-attributes = 속성 사이에 공백이 있습니다.
-html-parser-error-unquoted-attribute-start-lt = 인용 부호 없음 속성값이 "<" 로 시작하고 있습니다.이전의 ">"이 누락되어 있을 가능성이 있습니다.
+html-parser-error-unquoted-attribute-start-lt = 인용 부호 없음 속성값이 "<" 로 시작하고 있습니다. 이전의 ">"이 누락되어 있을 가능성이 있습니다.
 html-parser-error-unquoted-attribute-start-grave = 인용 부호 없음의 속성값이 "`" 로 시작되고 있습니다. 인용 부호에 다른 문자를 사용하고 있을 가능성이 있습니다.
 html-parser-error-unquoted-attribute-start-equals = 인용 부호 없음의 속성값이 "="로 시작되고 있습니다. 잘못된 인용 부호를 중복하고 있을 가능성이 있습니다.
 html-parser-error-attribute-value-missing = 속성값이 없습니다.
 html-parser-error-bad-char-before-attribute-name-lt = 속성명이어야 할 것에 "<"가 발견되었습니다. 이전의 ">"이 누락되어 있을 가능성이 있습니다.
 html-parser-error-equals-sign-before-attribute-name = 속성명이어야 할 것에 "="가 발견되었습니다. 속성명이 누락되어 있을 가능성이 있습니다.
-html-parser-error-bad-char-after-lt = "<"의 뒤에 부정한 문자가 발견되었습니다. "<"을 "&lt;"에 이스케이프 해야함을  잊고 있을 가능성이 있습니다.
+html-parser-error-bad-char-after-lt = "<"의 뒤에 잘못된 문자가 발견되었습니다. "<"을 "&lt;"로 이스케이프 해야함을  잊고 있을 가능성이 있습니다.
 html-parser-error-lt-gt = "<>"가 발견되었습니다. "<"을 "&lt;"와 같이 이스케이프 되어 있지 않거나, 시작 태그 타입 오류일 가능성이 있습니다.
 html-parser-error-processing-instruction = "<?" 발견되었습니다. XML 처리 명령을 HTML로 사용 하고 있을 가능성이 있습니다. HTML에서는 XML처리 명령은 기술 지원되지 않습니다.
 html-parser-error-eof-in-processing-instruction = 처리 명령어 내부에서 파일 끝에 도달했습니다.
@@ -84,7 +84,7 @@ html-parser-error-eof-in-attribute-name = 속성명 도중에 파일 끝에 이�
 html-parser-error-eof-without-gt = 태그가 ">" 로 닫혀지기 전에 파일 끝에 이르렀습니다. 태그는 무시됩니다.
 html-parser-error-eof-in-tag-name = 태그 이름의 도중에 파일 끝에 이르렀습니다. 태그는 무시됩니다.
 html-parser-error-eof-in-end-tag = 종료 태그 전에 파일 끝에 이르렀습니다. 태그는 무시됩니다.
-html-parser-error-eof-after-lt = 태그가 "<" 로 열린 다음에 파일 끝에 이르렀습니다.태그는 무시됩니다.
+html-parser-error-eof-after-lt = 태그가 "<" 로 열린 다음에 파일 끝에 이르렀습니다.
 html-parser-error-ncr-out-of-range = Unicode로 허가되어 있는 범위외 문자 참조가 발견되었습니다.
 html-parser-error-ncr-unassigned = 문자를 할당할 수 없는 코드 포인트에 전개되는 문자 참조가 발견되었습니다.
 html-parser-error-duplicate-attribute = 속성이 중복 하고 있습니다.
