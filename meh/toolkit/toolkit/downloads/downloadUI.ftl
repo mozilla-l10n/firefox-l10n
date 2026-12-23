@@ -4,6 +4,13 @@
 
 download-ui-confirm-title = ¿A kuvinu siankuiñɨ kuaiyo da nxinuu?
 
+## Variables:
+##   $downloadsCount (Number): The current downloads count.
+
+
 ##
 
 download-ui-file-executable-security-warning-title = ¿Síne da archivos ejecutables?
+# Name of the folder where downloaded files are saved, used when the operating
+# system doesn't provide a default downloads folder.
+download-ui-downloads-folder-name = Da a xinuun
