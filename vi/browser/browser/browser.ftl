@@ -347,7 +347,7 @@ search-one-offs-actions =
 ## the action. English commas should be used, i.e. ,
 
 # Opens the about:addons page in the home / recommendations section
-quickactions-addons = Xem tiện tích
+quickactions-addons = Xem tiện ích
 # In English we provide multiple spellings for "add-ons". If that's not
 # applicable to your language, only use the correct spelling (don't repeat the
 # same word).
@@ -489,7 +489,7 @@ identity-connection-associated = Trang này được tải từ một trang khá
 identity-extension-page = Trang này được tải từ một tiện ích mở rộng.
 identity-active-blocked = { -brand-short-name } đã chặn những phần không an toàn của trang này.
 identity-custom-root = Kết nối được xác minh bởi nhà phát hành chứng chỉ không được Mozilla công nhận.
-identity-passive-loaded = Có nhiều thành phân của trang không an toàn (ví dụ như ảnh).
+identity-passive-loaded = Có nhiều thành phần của trang không an toàn (ví dụ như ảnh).
 identity-active-loaded = Bạn đã tắt tính năng bảo vệ trên trang này.
 identity-weak-encryption = Trang này sử dụng mã hóa yếu.
 identity-https-only-connection-upgraded = (đã nâng cấp lên HTTPS)
@@ -530,7 +530,7 @@ identity-description-passive-loaded = Kết nối không được bảo mật v�
 identity-description-passive-loaded-insecure2 = Trang web này chứa nội dung không an toàn (ví dụ: ảnh).
 identity-description-passive-loaded-mixed2 = Dù { -brand-short-name } đã chặn một số nội dung, vẫn có những nội dung trên trang không an toàn (ví dụ: ảnh).
 identity-description-active-loaded = Trang web này chứa nội dung không an toàn (ví dụ: các đoạn mã) và kết nối tới nội dung này không bảo mật.
-identity-description-active-loaded-insecure = Thông tin bạn chia sẻ với trang này có thể bị thấy bởi người khác (ví dụ: mật khẩu, tin nhắn, thẻ tín dụng, vâng vâng).
+identity-description-active-loaded-insecure = Thông tin bạn chia sẻ với trang này có thể bị thấy bởi người khác (ví dụ: mật khẩu, tin nhắn, thẻ tín dụng, vân vân).
 identity-description-tls-key-logging-heading = Kết nối của bạn có thể không riêng tư
 identity-description-tls-key-logging-message = Một ứng dụng hoặc dịch vụ nào đó có thể xem lưu lượng truy cập được mã hóa của bạn từ trang web này.
 identity-more-info-link-text =

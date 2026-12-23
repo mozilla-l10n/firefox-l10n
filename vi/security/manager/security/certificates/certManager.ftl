@@ -14,11 +14,11 @@ certmgr-tab-servers =
     .label = Máy chủ
 certmgr-tab-ca =
     .label = Nhà thẩm định
-certmgr-mine = Bạn có các chứng thực từ các tổ chức để nhận biết bạn
+certmgr-mine = Bạn có các chứng chỉ từ các tổ chức để nhận biết bạn
 certmgr-remembered = Những chứng nhận này được sử dụng để nhận dạng bạn với các trang web
-certmgr-people = Bạn có các tập tin chứng thực để nhận biết những người này
+certmgr-people = Bạn có các tập tin chứng chỉ để nhận biết những người này
 certmgr-server = Các mục này xác định các ngoại lệ lỗi chứng chỉ máy chủ
-certmgr-ca = Bạn có những tập tin chứng thực để nhận biết các nhà thẩm định chứng thực này
+certmgr-ca = Bạn có những tập tin chứng chỉ để nhận biết các nhà thẩm định chứng chỉ này
 certmgr-edit-ca-cert2 =
     .style = min-width: 48em;
     .title = Chỉnh thiết lập độ tin cậy chứng chỉ CA
@@ -84,7 +84,7 @@ exception-mgr-supplemental-warning = Ngân hàng, cửa hiệu và trang công c
 exception-mgr-cert-location-url =
     .value = Địa chỉ:
 exception-mgr-cert-location-download =
-    .label = Nhận chứng nhận
+    .label = Nhận chứng chỉ
     .accesskey = G
 exception-mgr-cert-status-view-cert =
     .label = Xem…
@@ -135,7 +135,7 @@ delete-ca-cert-impact = Nếu bạn xóa hoặc không tin tưởng một chứn
 delete-email-cert-title =
     .title = Xóa các chứng chỉ email
 delete-email-cert-confirm = Bạn có muốn xóa các chứng chỉ email của những người này không?
-delete-email-cert-impact = Nếu bạn xóa chứng chỉ email của một người, bạn sẽ không thể gửi e-mail mật hóa tới người đó được nữa.
+delete-email-cert-impact = Nếu bạn xóa chứng chỉ email của một người, bạn sẽ không thể gửi email mã hóa tới người đó được nữa.
 # Used for semi-uniquely representing a cert.
 #
 # Variables:

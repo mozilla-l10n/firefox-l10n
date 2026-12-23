@@ -14,7 +14,7 @@ profile-locked-title = Đóng { -brand-product-name }
 profile-locked-message =
     { PLATFORM() ->
         [macos] Một bản sao của { -brand-product-name } đã được mở. Chỉ có thể mở một bản sao của { -brand-product-name } trong cùng một thời điểm.
-       *[other] { -brand-product-name } đang chạy, nhưng không phản hồi. Để sử dụng { -brand-product-name }, trước tiên bạn phải đóng tiến trình { -brand-product-name } hiện có, khởi động lại thiết bị của bạn hoặc sử dụng cấu hình khác.
+       *[other] { -brand-product-name } đang chạy, nhưng không phản hồi. Để sử dụng { -brand-product-name }, trước tiên bạn phải đóng tiến trình { -brand-product-name } hiện có, khởi động lại thiết bị của bạn hoặc sử dụng hồ sơ khác.
     }
 # Displayed when the running copy of the application can be closed
 # automatically.

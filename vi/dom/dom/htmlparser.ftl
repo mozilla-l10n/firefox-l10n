@@ -32,7 +32,7 @@ html-parser-error-bogus-comment = Ghi chú giả.
 html-parser-error-unquoted-attribute-lt = "<" là một giá trị chưa được quoted; có thể nguyên nhân là do thiếu ">" ngay trước đó.
 html-parser-error-unquoted-attribute-grave = "`" là một giá trị chưa được quoted; có thể nguyên nhân là do sử dụng sai ký tự dùng để quote.
 html-parser-error-unquoted-attribute-quote = Dấu nháy (quote) xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.
-html-parser-error-unquoted-attribute-equals = “=Ký tự " xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.
+html-parser-error-unquoted-attribute-equals = Ký tự “=” xuất hiện trong thuộc tính unquoted. Nguyên nhân có thể: Hai hay nhiều thuộc tính được truyền cùng nhau hoặc một chuỗi truy vấn URL (URL query string) xuất hiện trong giá trị của một thuộc tính unquote.
 html-parser-error-slash-not-followed-by-gt = A slash was not immediate followed by “>”.
 html-parser-error-no-space-between-attributes = Không có khoảng trắng giữa các thuộc tính.
 html-parser-error-unquoted-attribute-start-lt = “<” at the start of an unquoted attribute value. Probable cause: Missing “>” immediately before
@@ -61,7 +61,7 @@ html-parser-error-eof-in-comment = Cuối tập tin bên trong lời chú thích
 html-parser-error-eof-in-doctype = Cuối tập tin bên trong doctype.
 html-parser-error-eof-in-attribute-value = Kết thúc tập tin khi đang bên trong một giá trị thuộc tính. Loại bỏ thẻ.
 html-parser-error-eof-in-attribute-name = Kết thúc tập tin xảy ra bên trong một tên thuộc tính. Loại bỏ thẻ.
-html-parser-error-eof-without-gt = Kết thúc tập tin trong khi thẻ trước đó không được kết thúc bởi ">". Loại bỏ thẻ.
+html-parser-error-eof-without-gt = Kết thúc tập tin trong khi thẻ trước đó không được kết thúc bởi “>”. Loại bỏ thẻ.
 html-parser-error-eof-in-tag-name = Thấy dấu hiệu kết thúc tập tin khi tìm kiếm tên thẻ. Bỏ qua thẻ.
 html-parser-error-eof-in-end-tag = Cuối tập tin bên trong thẻ đóng. Bỏ qua thẻ.
 html-parser-error-eof-after-lt = Cuối tập tin sau ký tự “<”.
@@ -73,9 +73,9 @@ html-parser-error-expected-system-id = Thay vì một system identifier (định
 html-parser-error-missing-space-before-doctype-name = Thiếu khoảng trắng trước tên doctype.
 html-parser-error-nested-comment = Đã thấy “<!--” trong một bình luận. Nguyên nhân có thể xảy ra: Nhận xét lồng nhau (không được phép).
 html-parser-error-ncr-zero = Character reference (tham chiếu ký tự) biến đổi số 0.
-html-parser-error-no-space-between-doctype-system-keyword-and-quote = Không có khoảng trắng giữa từ khóa doctype "SYSTEM" và dấu nháy.
+html-parser-error-no-space-between-doctype-system-keyword-and-quote = Không có khoảng trắng giữa từ khóa doctype “SYSTEM” và dấu nháy.
 html-parser-error-no-space-between-public-and-system-ids = Không có khoảng trắng giữa doctype public và system identifier (định dang hệ thống).
-html-parser-error-no-space-between-doctype-public-keyword-and-quote = Không có khoảng trắng giữa từ khóa doctype "PUBLIC" và dấu nháy.
+html-parser-error-no-space-between-doctype-public-keyword-and-quote = Không có khoảng trắng giữa từ khóa doctype “PUBLIC” và dấu nháy.
 
 ## Tree builder errors
 ## Element names, attribute names, keywords and markup between quotes,
@@ -84,7 +84,7 @@ html-parser-error-no-space-between-doctype-public-keyword-and-quote = Không có
 ##   $name (String) - The name of an element, e.g. “div”.
 ##   $otherName (String) - The name of another element, e.g. “p”.
 
-html-parser-error-deep-tree = Cây tài liệu quá sâu. Cây được làm phẳng đến độ sâu 513 yếu tố.
+html-parser-error-deep-tree = Cây tài liệu quá sâu. Cây được làm phẳng đến độ sâu 513 phần tử.
 html-parser-error-stray-start-tag = Thẻ bắt đầu thừa “{ $name }”.
 html-parser-error-stray-end-tag = Thẻ kết thúc thừa “{ $name }”.
 html-parser-error-unclosed-elements = Tìm thấy thẻ kết thúc “{ $name }” nhưng vẫn còn phần tử đang mở.
@@ -92,7 +92,7 @@ html-parser-error-unclosed-elements-implied = Thẻ kết thúc “{ $name }” 
 html-parser-error-unclosed-elements-cell = Ô bảng được ngầm định hiểu là kết thúc nhưng vẫn còn phần tử đang mở.
 html-parser-error-stray-doctype = doctype thừa.
 html-parser-error-almost-standards-doctype = Doctype gần đặt chuẩn. Lẽ ra nên là “<!DOCTYPE html>”.
-html-parser-error-quirky-doctype = Doctype què quặt. Lẽ ra nên là “<!DOCTYPE html>”.
+html-parser-error-quirky-doctype = Doctype ở chế độ Quirks. Lẽ ra nên là “<!DOCTYPE html>”.
 html-parser-error-almost-standards-doctype-verbose = Trang này gần như đang ở chế độ tiêu chuẩn. Bố cục trang có thể bị ảnh hưởng. Đối với chế độ tiêu chuẩn, hãy sử dụng “<!DOCTYPE html>”.
 html-parser-error-quirky-doctype-verbose = Trang này đang ở chế độ Quirks. Bố cục trang có thể bị ảnh hưởng. Đối với chế độ tiêu chuẩn, hãy sử dụng “<!DOCTYPE html>”.
 html-parser-error-non-space-in-trailer = Phát hiện ký tự không phải là khoảng trắng tại cuối trang.

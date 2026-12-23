@@ -13,7 +13,7 @@ crashreporter-no-run-message = Ứng dụng này được chạy sau khi gặp l
 crashreporter-button-details = Chi tiết…
 crashreporter-loading-details = Đang tải…
 crashreporter-view-report-title = Báo cáo nội dung
-crashreporter-comment-prompt = Thêm bình luận (bình luận sễ được hiển thị công khai)
+crashreporter-comment-prompt = Thêm bình luận (bình luận sẽ được hiển thị công khai)
 crashreporter-report-info = Báo cáo cũng bao gồm thông tin kĩ thuật về trạng thái ứng dụng lúc bị lỗi.
 crashreporter-checkbox-test-hardware = Kiểm tra các vấn đề về phần cứng và cấu hình trên thiết bị của tôi.
 crashreporter-checkbox-send-report = Hãy cho { -vendor-short-name } biết về sự cố này để họ có thể khắc phục nó.
@@ -32,9 +32,6 @@ crashreporter-button-close = Đóng
 crashreporter-crash-identifier = ID lỗi: { $id }
 # $url (String) - the url which the user can use to view the submitted crash report
 crashreporter-crash-details = Bạn có thể xem chi tiết về sự cố này tại { $url }.
-
-# Error strings
-
 # $path (String) - the file path
 crashreporter-error-opening-file = Không thể mở tập tin ({ $path })
 # $path (String) - the file path

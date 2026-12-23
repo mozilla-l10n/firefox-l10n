@@ -803,7 +803,7 @@ newtab-carousel-pause =
     .aria-label = Tạm dừng tự động phát
 # Button that resumes autoplay on the carousel.
 newtab-carousel-play =
-    .aria-label = Tiêp tục tự động phát
+    .aria-label = Tiếp tục tự động phát
 
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
@@ -1214,7 +1214,7 @@ newtab-topic-label-home = Nhà & vườn
 newtab-topic-selection-title = Chọn chủ đề để tinh chỉnh nguồn cấp dữ liệu của bạn
 # “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
 # In other words, “Our expert curators prioritize stories to fit your selected interests”
-newtab-topic-selection-subtitle = Chọn hai hoặc nhiều chủ đề. Các người chuyên gia giám tuyển của chúng tôi sẽ ưu tiên những câu chuyện phù hợp với sở thích của bạn. Cập nhật bất cứ lúc nào.
+newtab-topic-selection-subtitle = Chọn hai hoặc nhiều chủ đề. Các chuyên gia giám tuyển của chúng tôi sẽ ưu tiên những câu chuyện phù hợp với sở thích của bạn. Cập nhật bất cứ lúc nào.
 newtab-topic-selection-save-button = Lưu
 newtab-topic-selection-cancel-button = Hủy bỏ
 newtab-topic-selection-button-maybe-later = Có lẽ để sau
@@ -1487,7 +1487,7 @@ newtab-widget-section-show-more =
 # Button shown when the widgets row is expanded to multiple rows,
 # allowing users to collapse it back to one row.
 newtab-widget-section-show-less =
-    .label = Hiện ích widget hơn
+    .label = Hiện ít widget hơn
 # Shown in place of a widget's content when the widget could not be loaded.
 # The widget's name is shown and read out separately, just before this message,
 # so this message names no widget.

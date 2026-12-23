@@ -373,7 +373,7 @@ windows-10-eos-sync-toast-secondary-label = Nhắc tôi sau
 
 ## Windows 10 EoS sync messages group 2 feature callouts
 
-windows-10-eos-challenger-callout-title = { -brand-product-name } không tải sẵn như các trình duyệt Big Tech khác. Đó chính là điểm nhắn.
+windows-10-eos-challenger-callout-title = { -brand-product-name } không tải sẵn như các trình duyệt Big Tech khác. Đó chính là điểm nhấn.
 windows-10-eos-challenger-sync-callout-subtitle = Khi bạn sao lưu dấu trang và mật khẩu { -brand-product-name }, bạn có thể dễ dàng chuyển trình duyệt đã chọn sang thiết bị tiếp theo.
 windows-10-eos-challenger-pin-callout-subtitle = Ghim { -brand-shorter-name } vào thanh tác vụ để trình duyệt bạn chọn luôn ở đó khi bạn cần.
 windows-10-eos-challenger-sync-primary-button = Sao lưu { -brand-shorter-name }

@@ -48,11 +48,11 @@ profile-selection-no-profile-selected-message = Hãy chọn một hồ sơ để
 profile-selection-rename-title = Đổi tên hồ sơ
 # Variables:
 #   $name (String) - Current name of the profile.
-profile-selection-rename-prompt = Đổi tên hồ sơ "{ $name }" thành:
+profile-selection-rename-prompt = Đổi tên hồ sơ “{ $name }” thành:
 profile-selection-invalid-name-title = Tên hồ sơ không hợp lệ
 # Variables:
 #   $name (String) - Profile name entered by the user.
-profile-selection-invalid-name-message = Không được phép đặt tên hồ sơ là "{ $name }".
+profile-selection-invalid-name-message = Không được phép đặt tên hồ sơ là “{ $name }”.
 
 ## Prompts displayed when deleting a profile.
 
@@ -61,7 +61,7 @@ profile-selection-delete-title = Xóa hồ sơ
 #   $path (String) - Path to the profile folder.
 profile-selection-delete-message =
     Xóa một hồ sơ cũng sẽ gỡ bỏ nó ra khỏi danh sách các hồ sơ hiện tại, và không thể hoàn tác được.
-    Bạn có thể chọn xóa dữ liệu của hồ sơ, bao gồm thiết lập, chứng chỉ và các dữ liệu người dùng khác. Tùy chọn này sẽ xóa thư mục "{ $path }", và không thể hoàn tác được.
+    Bạn có thể chọn xóa dữ liệu của hồ sơ, bao gồm thiết lập, chứng chỉ và các dữ liệu người dùng khác. Tùy chọn này sẽ xóa thư mục “{ $path }”, và không thể hoàn tác được.
     Bạn có muốn xóa các tập tin dữ liệu của hồ sơ không?
 profile-selection-delete-files-button = Xóa các tập tin
 profile-selection-dont-delete-files-button = Không xóa các tập tin

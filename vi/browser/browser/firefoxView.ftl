@@ -61,7 +61,7 @@ firefoxview-tabpickup-password-locked-link = Tìm hiểu thêm
 firefoxview-tabpickup-password-locked-primarybutton = Nhập mật khẩu chính
 firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-password-locked-link">Tìm hiểu thêm</a>
 firefoxview-tabpickup-password-locked-header-2 = Mở khóa thẻ bằng mật khẩu chính của bạn
-firefoxview-tabpickup-password-locked-description-2 = Để bảo vệ quyền riêng tư của bạn, các ther đã đồng bộ hóa được bảo vệ. Nhập mật khẩu chính { -brand-short-name } của bạn để xem các thẻ từ các thiết bị khác.
+firefoxview-tabpickup-password-locked-description-2 = Để bảo vệ quyền riêng tư của bạn, các thẻ đã đồng bộ hóa được bảo vệ. Nhập mật khẩu chính { -brand-short-name } của bạn để xem các thẻ từ các thiết bị khác.
 firefoxview-tabpickup-signed-out-header = Đăng nhập để kết nối lại
 firefoxview-tabpickup-signed-out-description2 = Để kết nối lại và lấy các thẻ của bạn, hãy đăng nhập vào tài khoản của bạn.
 firefoxview-tabpickup-signed-out-primarybutton = Đăng nhập

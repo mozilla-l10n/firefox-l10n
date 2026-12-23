@@ -600,13 +600,13 @@ onboarding-refresh-dont-use-model-choice = Không sử dụng AI trong thanh l�
 
 ## Smart window switcher callout
 
-smartwindow-switcher-callout = Chuyển đổi giữa cửa sổ thông mình và thông thường bất cứ lúc nào.
+smartwindow-switcher-callout = Chuyển đổi giữa cửa sổ thông minh và thông thường bất cứ lúc nào.
 
 ## Smart Window ToU modal
 
 # Existing users
 smartwindow-existing-user-fx-tou-title = Điều khoản sử dụng { -brand-product-name }
-smartwindow-existing-user-fx-tou-body = Để sử dụng { -smart-window-brand-name }, vui lòng chấp nhận <a data-l10n-name="terms_of_use">diều khoản sử dụng</a> và <a data-l10n-name="privacy_notice">thông báo về quyền riêng tư</a> được cập nhật.
+smartwindow-existing-user-fx-tou-body = Để sử dụng { -smart-window-brand-name }, vui lòng chấp nhận <a data-l10n-name="terms_of_use">điều khoản sử dụng</a> và <a data-l10n-name="privacy_notice">thông báo về quyền riêng tư</a> được cập nhật.
 smartwindow-existing-user-fx-tou-accept = Chấp nhận
 smartwindow-existing-user-fx-tou-go-back = Quay lại
 

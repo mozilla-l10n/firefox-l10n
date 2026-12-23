@@ -15,7 +15,7 @@ firefox-relay-get-reusable-masks-failed = { -relay-brand-name } không thể tì
 
 firefox-relay-must-login-to-account = Đăng nhập vào tài khoản của bạn để sử dụng email ẩn danh { -relay-brand-name } của bạn.
 firefox-relay-get-unlimited-masks =
-    .label = Muản lý mặt nạ
+    .label = Quản lý mặt nạ
     .accesskey = M
 # $count (Number) - The number of free email masks the user has used
 firefox-relay-reuse-masks-header =

@@ -31,7 +31,7 @@ about-webauthn-text-non-ctap2-device = Không thể quản lý các tùy chọn 
 about-webauthn-text-not-available = Không có sẵn trên nền tảng này.
 about-webauthn-logging-warning = Nhật ký này có thể chứa thông tin cá nhân, chẳng hạn như tên người dùng, mã định danh tài khoản và địa chỉ trang web. Vui lòng xem xét kỹ trước khi chia sẻ.
 # CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
-about-webauthn-logging-scope-note = Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP native của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.
+about-webauthn-logging-scope-note = Chức năng này chỉ ghi nhật ký các yêu cầu đến triển khai CTAP gốc của { -brand-short-name }. Nó không ghi nhật ký các yêu cầu đến API WebAuthn của nền tảng hoặc các tiện ích mở rộng trình duyệt.
 
 ## Results label
 

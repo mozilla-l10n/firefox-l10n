@@ -57,7 +57,7 @@ main-context-menu-back-3 =
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the Go Forward command.
 main-context-menu-forward-2 =
-    .aria-label = Tiếc tục
+    .aria-label = Tiến
     .tooltiptext = Tiến đến một trang ({ $shortcut })
     .accesskey = F
 # This menuitem is only visible on macOS
@@ -69,7 +69,7 @@ main-context-menu-forward-mac =
 navbar-tooltip-forward-3 =
     .value = Tiến đến một trang ({ $shortcut })
 toolbar-button-forward-3 =
-    .label = Tiếc tục
+    .label = Tiến
 # Used instead of main-context-menu-forward-3 while the Go Forward command has
 # no keyboard shortcut, for example after it was removed in about:keyboard.
 main-context-menu-forward-without-shortcut =
@@ -86,7 +86,7 @@ toolbar-button-forward-2 =
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the Go Forward command.
 main-context-menu-forward-3 =
-    .aria-label = Tiếc tục
+    .aria-label = Tiến
     .tooltiptext = Tiến đến một trang ({ $shortcut })
 
 ## Reload

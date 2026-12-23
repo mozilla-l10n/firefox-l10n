@@ -24,7 +24,7 @@ memory-toolbar-import-snapshot-button =
     .title = Nhập…
 memory-toolbar-record-call-stacks = Ghi lại
 memory-toolbar-record-call-stacks-tooltip =
-    .title = Chuyển đổi bản ghi của ngăn xếp cuộc gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.
+    .title = Chuyển đổi bản ghi của ngăn xếp lệnh gọi khi một đối tượng được phân bổ. Ảnh chụp nhanh sau đó sẽ có thể nhóm và gắn nhãn các đối tượng bằng các ngăn xếp lệnh gọi, nhưng chỉ với các đối tượng được tạo sau khi bật tùy chọn này. Bản ghi ngăn xếp lệnh gọi có ảnh hưởng đến hiệu suất.
 # Label of the selector used to switch between the Tree Map, Aggregate and
 # Dominators views.
 memory-toolbar-view = Xem:
@@ -60,7 +60,7 @@ memory-toolbar-label-by-tooltip =
 memory-label-display-type =
     .title = Dán nhãn các đối tượng theo các danh mục mà chúng phù hợp
 memory-label-display-call-stack =
-    .title = Dán nhãn các đối tượng theo JavaScript stack được ghi lại khi nó được phân bổ
+    .title = Dán nhãn các đối tượng theo ngăn xếp JavaScript được ghi lại khi nó được phân bổ
 memory-tree-map-display-type =
     .title = Dán nhãn các đối tượng theo các danh mục mà chúng phù hợp
 memory-toolbar-filter =
@@ -133,7 +133,7 @@ memory-dominator-tree-state-error-full = Đã có một lỗi khi xử lý cây 
 memory-individuals-state-error = Lỗi
 memory-individuals-state-error-full = Đã có một lỗi khi lấy các cá thể trong nhóm
 memory-individuals-state-fetching = Đang nạp…
-memory-individuals-state-fetching-full = Đang nạp các cá nhân trong nhóm…
+memory-individuals-state-fetching-full = Đang nạp các cá thể trong nhóm…
 
 ## Heap view
 

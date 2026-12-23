@@ -279,8 +279,8 @@ webconsole-message-render-error-copy-button = Sao chép metadata thông báo và
 webconsole-editor-toolbar-execute-button-label = Chạy
 webconsole-editor-toolbar-execute-button-tooltip = Chạy biểu thức ({ $shortcut }). Điều này sẽ không xóa input.
 webconsole-editor-toolbar-pretty-print-button-tooltip = In đẹp mã nguồn
-webconsole-editor-toolbar-prev-expression-button-tooltip = Biểu hiện trước đó
-webconsole-editor-toolbar-next-expression-button-tooltip = Biểu hiện tiếp theo
+webconsole-editor-toolbar-prev-expression-button-tooltip = Biểu thức trước đó
+webconsole-editor-toolbar-next-expression-button-tooltip = Biểu thức tiếp theo
 # The reverse search mimics the bash-like reverse search of command history,
 # searching commands from the last item backwards.
 webconsole-editor-toolbar-open-reverse-search-tooltip = Mở trình tìm kiếm ngược lịch sử ({ $shortcut })

@@ -139,7 +139,7 @@ aiwindow-input-model-select-settings-link = Cài đặt mô hình
 ## Descriptions shown under each model in the smartbar model select when the
 ## Auto model is offered.
 
-aiwindow-input-model-select-auto-description = { -smart-window-brand-name } chọn mẫu phù hợp nhất cho tác vụ của bạn
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } chọn mô hình phù hợp nhất cho tác vụ của bạn
 aiwindow-input-model-select-fast-description = Câu trả lời nhanh khi bạn đang di chuyển nhanh
 aiwindow-input-model-select-flexible-description = Sẵn sàng cho nhiều tác vụ khác nhau
 aiwindow-input-model-select-personal-description = Sẽ rất tốt nếu bạn trò chuyện và duyệt web bằng nhiều ngôn ngữ

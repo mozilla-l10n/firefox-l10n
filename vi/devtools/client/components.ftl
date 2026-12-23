@@ -18,7 +18,7 @@ frame-unknown-source = (không xác định)
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
 frame-view-source-in-debugger = Xem nguồn trong trình gỡ lỗi → { $url }
-frame-view-source-in-style-editor = Xem nguồn trong trình chỉnh sửa kiểu mẫu →{ $url }
+frame-view-source-in-style-editor = Xem nguồn trong trình chỉnh sửa kiểu mẫu → { $url }
 
 ## Notification box, displayed at the top of some panels.
 

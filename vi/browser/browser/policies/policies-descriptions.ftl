@@ -71,7 +71,7 @@ policy-DisableProfileImport = Vô hiệu hóa lệnh nhập dữ liệu từ tr�
 policy-DisableProfileRefresh2 = Vô hiệu hóa nút Làm mới { -brand-short-name } trong Thông tin xử lý sự cố (about:support) và trên support.mozilla.org, cũng như lời nhắc đề nghị làm mới { -brand-short-name } khi nó không được sử dụng trong một thời gian.
 policy-DisableProfileRefresh = Vô hiệu hóa nút khôi phục { -brand-short-name } trong trang about:support.
 policy-DisableRemoteImprovements = Ngăn chặn { -brand-short-name } áp dụng các thay đổi về hiệu năng, độ ổn định và tính năng giữa các bản cập nhật.
-policy-DisableRemoteSettingsAndAcceptSecurityConsequences = Vô hiệu hoá cài đặt tự xa.
+policy-DisableRemoteSettingsAndAcceptSecurityConsequences = Vô hiệu hoá cài đặt từ xa.
 policy-DisableSafeMode2 = Vô hiệu hóa chức năng khởi động lại trong Chế độ xử lý sự cố (Chế độ an toàn).
 policy-DisableSafeMode = Tắt tính năng này để khởi động lại ở chế độ an toàn. Lưu ý: phím Shift để vào chế độ an toàn chỉ có thể tắt trên Windows bằng Group Policy.
 policy-DisableSecurityBypass = Ngăn người dùng bỏ qua một số cảnh báo bảo mật nhất định.
@@ -160,7 +160,7 @@ policy-SecurityDevices2 = Thêm hoặc xóa module PKCS #11.
 policy-ShowHomeButton = Hiển thị nút trang chủ trên thanh công cụ.
 policy-SitePolicies = Các chính sách riêng biệt của từng trang web.
 # ”You represent that...” means ”You confirm/declare that...”
-policy-SkipTermsOfUse2 = Không hiển thị điều khoản sử dụng và thông báo về quyền riêng tư khi khởi động. Bạn tuyên bố rằng bạn chấp nhận và có thẩm quyền chấp nhận diều khoản sử dụng thay mặt cho tất cả các cá nhân mà bạn cung cấp quyền truy cập vào trình duyệt này.
+policy-SkipTermsOfUse2 = Không hiển thị điều khoản sử dụng và thông báo về quyền riêng tư khi khởi động. Bạn tuyên bố rằng bạn chấp nhận và có thẩm quyền chấp nhận điều khoản sử dụng thay mặt cho tất cả các cá nhân mà bạn cung cấp quyền truy cập vào trình duyệt này.
 policy-SSLVersionMax = Chỉnh phiên bản SSL tối đa.
 policy-SSLVersionMin = Chỉnh phiên bản SSL tối thiểu.
 policy-StartDownloadsInTempDirectory = Buộc bắt đầu tải xuống ở một vị trí cục bộ, tạm thời thay vì thư mục tải xuống mặc định.

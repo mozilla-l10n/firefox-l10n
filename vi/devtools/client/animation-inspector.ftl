@@ -55,7 +55,7 @@ animation-inspector-tooltip-direction = Hướng: { $direction }
 #   $iterationStart (Number) - The original iteration start value (e.g. 0.5).
 #   $time (String) - The time of the iteration start, formatted with
 #   animation-inspector-time-seconds (e.g. 0.5s), or animation-inspector-infinity.
-animation-inspector-tooltip-iteration-start = Vòng lặp bắt đầu: { $iterationStart }({ $time })
+animation-inspector-tooltip-iteration-start = Vòng lặp bắt đầu: { $iterationStart } ({ $time })
 
 ## Notes displayed at the end of the tooltip, when the animation is running on
 ## the compositor thread.
@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Một số thuộc tính hi�
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - Hiệu ứng CSS
-animation-inspector-css-transition-name = { $name } - Chuyển hình CSS
-animation-inspector-script-animation-name = { $name } - Hiệu ứng Script
+animation-inspector-css-animation-name = { $name } — Hiệu ứng CSS
+animation-inspector-css-transition-name = { $name } — Chuyển hình CSS
+animation-inspector-script-animation-name = { $name } — Hiệu ứng Script
 animation-inspector-script-animation-unnamed = Đoạn mã hoạt hình
 
 ##

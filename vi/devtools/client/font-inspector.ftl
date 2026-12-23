@@ -9,7 +9,7 @@
 # Displayed in place of the font URL when the font is installed locally on the
 # system.
 font-inspector-system = hệ thống
-font-inspector-no-fonts-used = Không có phông chữ được sử dụng trên các yếu tố hiện tại.
+font-inspector-no-fonts-used = Không có phông chữ được sử dụng trên phần tử hiện tại.
 # Tooltip for the button that copies the font URL to the clipboard.
 font-inspector-copy-url-title = Sao chép URL
 # An "instance" is the term used by font authors for a named group of

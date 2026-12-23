@@ -42,7 +42,7 @@ videocontrols-error-aborted = Đã dừng nạp video.
 videocontrols-error-network = Không thể xem video vì lỗi kết nối.
 videocontrols-error-decode = Không thể xem video vì tập tin bị hỏng.
 videocontrols-error-src-not-supported = Định dạng video hoặc kiểu MIME không được hỗ trợ.
-videocontrols-error-no-source = Không có video với định đạng được hỗ trợ.
+videocontrols-error-no-source = Không có video với định dạng được hỗ trợ.
 videocontrols-error-generic = Không thể xem video vì một lỗi chưa biết.
 videocontrols-status-picture-in-picture = Video này đang phát ở chế độ hình trong hình.
 # Android counterpart of videocontrols-status-picture-in-picture.

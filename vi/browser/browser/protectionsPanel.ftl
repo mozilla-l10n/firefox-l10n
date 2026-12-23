@@ -8,8 +8,8 @@
 
 protections-popup-footer-protection-label-strict = Nghiêm ngặt
     .label = Nghiêm ngặt
-protections-popup-footer-protection-label-custom = Tùy chọn
-    .label = Tùy chọn
+protections-popup-footer-protection-label-custom = Tùy chỉnh
+    .label = Tùy chỉnh
 protections-popup-footer-protection-label-standard = Tiêu chuẩn
     .label = Tiêu chuẩn
 

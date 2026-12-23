@@ -55,7 +55,7 @@ create-profile-finish-text =
 create-profile-name-empty = Không được phép để trống tên hồ sơ.
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
-create-profile-name-invalid-character = Kí tự "{ $character }" không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.
+create-profile-name-invalid-character = Kí tự “{ $character }” không được phép dùng trong tên hồ sơ. Vui lòng chọn một tên khác.
 create-profile-name-exists = Một hồ sơ có cùng tên này đã tồn tại. Vui lòng chọn một tên khác.
 
 ## Prompt displayed when the profile couldn’t be created.

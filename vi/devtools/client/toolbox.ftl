@@ -49,7 +49,7 @@ toolbox-always-on-top-disabled2 = Bật luôn ở trên cùng
 
 # Variables:
 #   $url (String): The local mode URL
-toolbox-local-mode-notice = Document này cũng có thể được tải từ “{ $url }” bằng “Local Mode” của DevTools, có thể bật trong bảng cài đặt.
+toolbox-local-mode-notice = Document này cũng có thể được tải từ “{ $url }” bằng “Chế độ cục bộ (local mode)” của DevTools, có thể bật trong bảng cài đặt.
 toolbox-local-mode-notice-add-to-settings-button = Thêm vào cài đặt
 toolbox-local-mode-notice-try-it-button = Thử ngay
 toolbox-local-mode-notice-always-hide = Đừng hỏi lại tôi điều này

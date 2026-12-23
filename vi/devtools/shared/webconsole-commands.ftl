@@ -31,7 +31,7 @@ webconsole-commands-copy-error = Lệnh `copy` không thành công, không thể
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.
-webconsole-commands-blocked-url = Các yêu cầu gửi đến đường dẫn chứa “{ $url }” hiện đã bị khóa
+webconsole-commands-blocked-url = Các yêu cầu gửi đến đường dẫn chứa “{ $url }” hiện đã bị chặn
 # Displayed when the :unblock command is successful.
 # Variables:
 #   $url (String) - The URL filter.

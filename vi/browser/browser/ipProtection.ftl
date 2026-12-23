@@ -412,7 +412,7 @@ ip-protection-site-rule-status-off =
 # Shown below the website field when what was typed is not a website address.
 ip-protection-site-rule-invalid-error = Nhập địa chỉ trang web hợp lệ.
 # Shown below the website field when the typed website already has a rule.
-ip-protection-site-rule-duplicate-error = Trạng này đã có quy tắc.
+ip-protection-site-rule-duplicate-error = Trang này đã có quy tắc.
 # Shown at the top of the dialog when the rule could not be saved.
 ip-protection-site-rule-save-error =
     .message = Lỗi khi tạo quy tắc. Vui lòng thử lại.
@@ -438,7 +438,7 @@ ip-protection-delete-site-rule-retry =
 # Variables
 #   $usageLeft (string) - The amount of data a user has left in a month (in GB)
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ip-protection-bandwidth-left-this-month-gb = { $usageLeft } GB còn lại trong tổng só { $maxUsage } GB trong tháng này
+ip-protection-bandwidth-left-this-month-gb = { $usageLeft } GB còn lại trong tổng số { $maxUsage } GB trong tháng này
 # The text inside the <span> is emphasized to highlight the amount of data left.
 # Variables
 #   $usageLeft (string) - The amount of data a user has left in a month (in GB)

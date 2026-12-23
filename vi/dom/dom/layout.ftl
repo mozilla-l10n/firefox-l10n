@@ -64,11 +64,11 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Không thể c
 css-declaration-dropped = Khai báo bị bỏ.
 css-declaration-skipped = Nhảy sang khai báo kế tiếp.
 css-declaration-expected = Cần declaration nhưng lại thấy ‘{ $snippet }’.
-css-unknown-property = Không rõ thuộc tính '{ $snippet }'.
-css-value-parsing-error = Lỗi trong khi phân tích giá trị cho '{ $snippet }'.
+css-unknown-property = Không rõ thuộc tính ‘{ $snippet }’.
+css-value-parsing-error = Lỗi trong khi phân tích giá trị cho ‘{ $snippet }’.
 css-important-declaration-error = Thuộc tính không thể được khai báo là !important trong ngữ cảnh này.
-css-unknown-at-rule = Không nhận dạng at-rule hoặc lỗi phân tích at-rule '{ $snippet }'.
-css-namespace-unexpected-token = Token lỗi trong @namespace: '{ $snippet }'.
+css-unknown-at-rule = Không nhận dạng at-rule hoặc lỗi phân tích at-rule ‘{ $snippet }’.
+css-namespace-unexpected-token = Token lỗi trong @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = Cần định danh cho tên của quy tắc @keyframes.
 css-import-rule-disallowed = Quy tắc @import hiện chưa hợp lệ trong stylesheets được xây dựng.
 css-unknown-font-face-descriptor = Không rõ descriptor ‘{ $snippet }’ trong quy tắc @font-face.
@@ -91,15 +91,15 @@ css-property-syntax-unknown-data-type-name = Bộ mô tả cú pháp @property �
 css-ruleset-ignored-bad-selector = Bộ quy tắc bị bỏ qua do bộ chọn tồi.
 css-selector-expected = Cần selector.
 css-selector-dangling-combinator = Kết hợp Dangling
-css-class-selector-not-identifier = Cần định danh cho lớp selector nhưng lại thấy '{ $snippet }'.
-css-type-selector-not-type = Cần tên thành phần hoặc '*' nhưng lại thấy '{ $snippet }'.
-css-unknown-namespace-prefix = Không rõ tiền tố namespace '{ $snippet }'.
-css-attribute-name-expected = Cần định danh cho tên thuộc tính nhưng lại thấy '{ $snippet }'.
-css-attribute-name-or-namespace-expected = Cần tên thuộc tính hoặc namespace nhưng lại thấy '{ $snippet }'.
-css-attribute-selector-no-bar = Cần '|' nhưng lại thấy '{ $snippet }'.
-css-attribute-selector-unexpected-token = Dấu thừa trong thuộc tính selector: '{ $snippet }'.
-css-attribute-selector-bad-value = Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy '{ $snippet }'.
-css-pseudo-selector-bad-name = Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy '{ $snippet }'.
+css-class-selector-not-identifier = Cần định danh cho selector lớp nhưng lại thấy ‘{ $snippet }’.
+css-type-selector-not-type = Cần tên thành phần hoặc ‘*’ nhưng lại thấy ‘{ $snippet }’.
+css-unknown-namespace-prefix = Không rõ tiền tố namespace ‘{ $snippet }’.
+css-attribute-name-expected = Cần định danh cho tên thuộc tính nhưng lại thấy ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Cần tên thuộc tính hoặc namespace nhưng lại thấy ‘{ $snippet }’.
+css-attribute-selector-no-bar = Cần ‘|’ nhưng lại thấy ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Dấu thừa trong selector thuộc tính: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Cần định danh hoặc chuỗi cho giá trị trong attribute selector nhưng lại thấy ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Cần định danh cho pseudo-class hoặc pseudo-element nhưng lại thấy ‘{ $snippet }’.
 css-pseudo-selector-end-or-user-action = Yêu cầu kết thúc bộ chọn hoặc hành động người dùng pseudo-class sau pseudo-element nhưng lại thấy ‘{ $snippet }’.
 css-pseudo-selector-unknown = Không rõ pseudo-class hoặc pseudo-element ‘{ $snippet }’.
 css-pseudo-class-argument-not-identifier = Cần định danh cho tham số pseudo-class nhưng lại thấy ‘{ $snippet }’.
@@ -142,7 +142,7 @@ mathml-attribute-parsing-error = Lỗi phân tích giá trị ‘{ $value }’ c
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
-mathml-attribute-parsing-error-no-tag = Lỗi phân tích giá trị '{ $value }' cho thuộc tính '{ $attribute }'. Thuộc tính bị bỏ qua.
+mathml-attribute-parsing-error-no-tag = Lỗi phân tích giá trị ‘{ $value }’ cho thuộc tính ‘{ $attribute }’. Thuộc tính bị bỏ qua.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 mathml-length-parsing-error = Lỗi phân tích '{ $value }' giá trị thuộc tính MathML chẳng hạn như lỗi độ dài. Thuộc tính bị bỏ qua.

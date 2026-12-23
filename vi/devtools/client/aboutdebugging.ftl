@@ -318,7 +318,7 @@ about-debugging-zombie-tab-inspect-action-disabled =
 about-debugging-multiprocess-toolbox-name = Hộp công cụ đa xử lý
 # Displayed as description for the Main Process debug target in the Processes category.
 # Only for remote browsers, if `devtools.aboutdebugging.process-debugging` is true.
-about-debugging-multiprocess-toolbox-description = Quy trình chính và quy trình nội dung cho trình duyệt đích
+about-debugging-multiprocess-toolbox-description = Tiến trình chính và tiến trình nội dung cho trình duyệt đích
 about-debugging-message-error-icon =
     .alt = Biểu tượng lỗi
 about-debugging-message-info-icon =
