@@ -569,7 +569,7 @@ identity-verifier-label2 = Ověřil
 identity-ev-owner-label = Certifikát vydán pro:
 identity-verifier-label = Ověřil:
 # "qualified" here refers to the qualified website authentication certificate presented by the site.
-identity-etsi = Klasifikovaný podle nařízení (EÚ) 2024/1183.
+identity-etsi = Klasifikovaný podle nařízení (EU) 2024/1183.
 identity-description-custom-root2 = Mozilla tohoto vydavatele certifikátů nezná. Mohl být přidán operačním systémem nebo správcem vašeho počítače.
 identity-cert-exception-overridden = Tomuto serveru jste udělili bezpečnostní výjimku
 identity-remove-cert-exception =
@@ -617,6 +617,9 @@ identity-extension-label = Rozšíření ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = Načteno doplňkem: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 
@@ -2136,7 +2139,7 @@ trustpanel-report-broken-site-description =
     }
 trustpanel-list-label-tracking-cookies =
     { $count ->
-        [one] { $count } sledovací cookie třetí stran
+        [one] { $count } sledovací cookie třetí strany
         [few] { $count } sledovací cookies třetích stran
         [many] { $count } sledovacích cookies třetích stran
        *[other] { $count } sledovacích cookies třetích stran

@@ -54,3 +54,9 @@ toolbox-local-mode-notice-add-to-settings-button = Přidat do nastavení
 toolbox-local-mode-notice-try-it-button = Vyzkoušejte ho
 toolbox-local-mode-notice-navigate-to-existing-mapping = Přejít na existující mapování
 toolbox-local-mode-notice-always-hide = Příště už nezobrazovat
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Tady pozor
+toolbox-onboarding-page-message = Nástroje pro vývojáře byste měli používat s opatrností, protože mohou ovlivnit vaši bezpečnost.
