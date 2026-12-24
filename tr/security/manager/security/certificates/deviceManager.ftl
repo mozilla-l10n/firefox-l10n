@@ -6,10 +6,10 @@
 ## Strings used for device manager
 
 devmgr-window =
-    .title = Aygıt yöneticisi
     .style = min-width: 67em; min-height: 32em;
+    .title = Aygıt yöneticisi
 devmgr-devlist =
-    .label = Güvenlik Modülleri ve Aygıtları
+    .label = Güvenlik Modülleri ve Cihazları
 devmgr-header-details =
     .label = Ayrıntılar
 devmgr-header-value =
@@ -87,8 +87,8 @@ devinfo-label =
 devinfo-serialnum =
     .label = Seri numarası
 fips-nonempty-primary-password-required = FIPS kipinde her güvenlik cihazınızın ana parolasının ayarlanmış olması gerekir. FIPS kipini etkinleştirmeden önce lütfen parolayı ayarlayın.
-unable-to-toggle-fips = FIPS kipi güvenlik aygıtı için değiştirilemiyor. Bu uygulamadan çıkıp uygulamayı yeniden başlatmanız tavsiye edilir.
-load-pk11-module-file-picker-title = Yüklemek için bir PKCS#11 aygıt sürücüsü seçin
+unable-to-toggle-fips = FIPS kipi güvenlik cihazı için değiştirilemiyor. Bu uygulamadan çıkıp uygulamayı yeniden başlatmanız önerilir.
+load-pk11-module-file-picker-title = Yüklemek için bir PKCS#11 cihaz sürücüsü seçin
 # Load Module Dialog
 load-module-help-empty-module-name =
     .value = Modül adı boş olamaz.

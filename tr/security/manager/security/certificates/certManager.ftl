@@ -37,7 +37,7 @@ certmgr-cert-name =
 certmgr-cert-server =
     .label = Sunucu
 certmgr-token-name =
-    .label = Güvenlik aygıtı
+    .label = Güvenlik Cihazı
 certmgr-begins-label =
     .label = Başlangıç tarihi
 certmgr-expires-label =
@@ -97,8 +97,8 @@ pkcs12-decode-err = Dosya çözülemedi. Ya dosya PKCS #12 biçiminde değil, ya
 pkcs12-unknown-err-restore = PKCS #12 dosyası bilinmeyen sebeplerden dolayı geri yüklenemedi.
 pkcs12-unknown-err-backup = Bilinmeyen nedenlerden dolayı PKCS #12 yedekleme dosyası oluşturulamadı.
 pkcs12-unknown-err = PKCS #12 işlemi bilinmeyen sebeplerden dolayı başarısız oldu.
-pkcs12-info-no-smartcard-backup = Akıllı kart gibi bir donanım güvenlik aygıtından sertifika yedeklemek mümkün değildir.
-pkcs12-dup-data = Sertifika ve özel anahtar zaten güvenlik aygıtında mevcut.
+pkcs12-info-no-smartcard-backup = Akıllı kart gibi bir donanım güvenlik cihazından sertifika yedeklemek mümkün değildir.
+pkcs12-dup-data = Sertifika ve özel anahtar zaten güvenlik cihazında mevcut.
 
 ## PKCS#12 file dialogs
 
