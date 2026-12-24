@@ -95,8 +95,23 @@ widget-composer-tip =
 widget-composer-tip-describe = Wopisujśo, což ma cyniś a pokazaś, na pśikład „Slěduj mójomu cytanjeju, zachopinajucy z Drakulu. Pokaž cytański póstup a pógódnośenja.“
 widget-composer-tip-refine = Móžośo swój asistent dalej optiměrowaś, za tym až sćo jen napórał.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Plan za pówóźowanje rostlinow
+    .prompt = Napórajśo plan za pówóźowanje rostlinow, kótaryž z tśimi rostlinami zachopina, kótarež su na rěźe: monstera kužde 7 dnjow, bazilikum kuždej 2 dnja a kaktus kužde 3 tyźenje. Móžom rostliny pśidaś, wobźěłaś a wótwónoźeś a te, kótarež pówóźujom, z kokulku wóznamjeniś.
+
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Waš asistent se napórajo
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Waš asistent njedajo se napóraś
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Pśetergnuś
@@ -110,8 +125,12 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
+widget-studio-sign-in-title = Pśizjawśo se, aby swójske asistenty napórał
+widget-studio-sign-in-description = Wuwijajśo wužytne rědy za swój startowy bok abo bocnicu.
 widget-studio-sign-in-button =
     .label = Pśizjawiś
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Pśeslědowak zwuconosćow z kalendarom
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Toś ten mjasec
 

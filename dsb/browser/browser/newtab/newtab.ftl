@@ -654,6 +654,7 @@ newtab-widget-about-updated-label = Zaktualizěrowany
 # Variables:
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = KI móžo zmólki cyniś. Kontrolěrujśo, lěc waš asistent kaž wótcakany funkcioněrujo.
 newtab-widget-about-close-button = Zacyniś
 
 ## Strings for the navigable panels that new tab content area can be
