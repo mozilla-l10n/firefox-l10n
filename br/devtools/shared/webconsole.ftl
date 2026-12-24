@@ -260,7 +260,7 @@ webconsole-reverse-search-results =
         [many] { $index } of { $total } results
        *[other] { $index } of { $total } results
     }
-webconsole-reverse-search-no-result = No results
+webconsole-reverse-search-no-result = Disoc’h ebet
 webconsole-reverse-search-previous-button-tooltip = Previous result ({ $shortcut })
 webconsole-reverse-search-next-button-tooltip = Next result ({ $shortcut })
 

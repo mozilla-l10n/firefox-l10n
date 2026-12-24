@@ -44,6 +44,7 @@ reset-search-settings-button = Mat eo
 ## $engineName (String) - the name of the search engine to install.
 
 install-search-engine-add = Ouzhpennañ
+install-search-engine-no = Ket
 
 ## The following strings are used as input labels.
 

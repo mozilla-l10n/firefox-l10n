@@ -9,6 +9,7 @@ report-broken-site-panel-header =
 # Label above the address of the page being reported.
 report-broken-site-panel-site-address-label = Chomlec’h al lec’hienn
 report-broken-site-panel-url-label = URL al lec’hienn torret
+report-broken-site-panel-reason-intro-text = Petra ne ya ket en-dro?
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Un dra bennak all
 report-broken-site-panel-send-more-info-button =

@@ -38,5 +38,6 @@ tree-node-expand-button-title = Dispakañ
 ## Search bar used to find text in the source editor, e.g. in the Debugger or
 ## in the response of a request in the Network Monitor.
 
+source-search-no-results = Disoc’h ebet kavet
 # Tooltip of the button used to close the search bar.
 source-search-close = Serriñ ar c’hlask

@@ -12,6 +12,7 @@ about-translations-language-load-error-message-2 =
 about-translations-language-load-error-button = Klask en-dro
 about-translations-translation-error-subtext = Klaskit en-dro mar plij.
 about-translations-translation-error-button = Klask en-dro
+about-translations-detected-language-unsupported-subtext = Dibabit ur yezh all mar plij.
 # Button label for copying the translated output to the clipboard.
 about-translations-copy-button-default =
     .label = Eilañ

@@ -435,12 +435,17 @@ tab-group-context-open-saved-group-in-new-window =
 
 ## Tab Notes
 
+tab-context-add-note =
+    .label = Ouzhpennañ un notenn
+    .accesskey = O
 tab-context-edit-note =
     .label = Kemmañ an notenn
     .accesskey = K
 tab-context-delete-note =
     .label = Dilemel an notenn
     .accesskey = D
+tab-note-editor-title-create = Ouzhpennañ un notenn
+tab-note-editor-title-edit = Kemmañ an notenn
 tab-note-editor-button-cancel =
     .label = Nullañ
     .accesskey = N
@@ -451,6 +456,8 @@ tab-note-editor-button-delete =
     .aria-label = Dilemel an notenn
     .title = Dilemel an notenn
     .accesskey = D
+tab-note-preview-edit-icon =
+    .alt = Kemmañ an notenn
 tab-note-panel-add-note-new-badge =
     .label = Nevez
 

@@ -138,7 +138,7 @@ firefoxview-search-results-count =
 # Message displayed when a search is performed and no matching results were found.
 # Variables:
 #   $query (String) - The search query.
-firefoxview-search-results-empty = N'ez eus bet kavet disoc'h ebet evit "{ $query }"
+firefoxview-search-results-empty = Disoc’h ebet evit “{ $query }”
 firefoxview-sort-history-by-date-label = Rummañ dre zeiziad
 firefoxview-sort-history-by-site-label = Rummañ dre lec'hienn
 

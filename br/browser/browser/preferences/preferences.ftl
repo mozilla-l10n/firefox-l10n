@@ -927,7 +927,7 @@ payments-edit-payment-button-label =
     .aria-label = Kemmañ
 # This message is displayed when no payment methods such as credit card are stored in Firefox
 payments-no-payments-stored-message =
-    .label = Doare paeañ ebet ouzhpennet
+    .label = N’eus bet ouzhpennet doare paeañ ebet
 autofill-addresses-checkbox-message =
     .label = Enrollañ ha leuniañ ar chomlec’hioù en un doare emgefreek
     .accesskey = E
@@ -943,6 +943,9 @@ addresses-delete-address-prompt-cancel-button = Nullañ
 autofill-addresses-add-button = Ouzhpennañ ur chomlec’h nevez
 autofill-addresses-manage-addresses-title =
     .heading = Merañ ar chomlec’hioù hag all
+# This message is displayed when no addresses are stored in Firefox
+addresses-no-addresses-stored-message =
+    .label = N’eus bet ouzhpennet chomlec’h ebet
 autofill-personal-info-checkbox-message =
     .label = Enrollañ ha leuniañ an titouroù personel en un doare emgefreek
 autofill-personal-info-manage-button =
