@@ -91,7 +91,7 @@ options-netmonitor-body-limit-button =
 options-netmonitor-body-limit-restore-default =
     .title = Obnovit výchozí hodnotu maximální velikosti těla požadavku/odpovědi.
 options-netmonitor-body-limit-set =
-    .title = Nastavení aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.
+    .title = Nastavit aktuální vstupní hodnotu jako maximální velikost těla požadavku/odpovědi.
 
 ## Experimental section
 

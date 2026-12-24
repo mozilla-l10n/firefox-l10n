@@ -88,7 +88,7 @@ dom-deprecated-mouse-event-moz-input-source = Událost MouseEvent.mozInputSource
 dom-deprecated-init-mouse-event = Metoda initMouseEvent() je zastaralá. Místo toho použijte konstruktor MouseEvent().
 dom-deprecated-init-ns-mouse-event = Metoda initNSMouseEvent() je zastaralá. Místo toho použijte konstruktor MouseEvent().
 dom-deprecated-form-submission-untrusted-event = Odeslání formuláře prostřednictvím nedůvěryhodné události odeslání je zastaralé a bude v budoucnu odstraněno.
-dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastaralé. Použijte místo toho OffscreenCanvas.convertToBlob() .
+dom-deprecated-offscreen-canvas-to-blob = OffscreenCanvas.toBlob() je zastaralé. Použijte místo toho OffscreenCanvas.convertToBlob().
 dom-deprecated-svg-deselect-all = Metoda SVGSVGElement.deselectAll je zastaralá, protože duplikuje funkčnost z rozhraní Selection API.
 dom-deprecated-idb-object-store-create-index-locale = Volba ‘locale’ pro IDBObjectStore.createIndex() je zastaralá.
 
