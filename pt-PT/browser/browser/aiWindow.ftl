@@ -789,3 +789,22 @@ smartwindow-tasks-chat-default-name = Monitorização de página
 #   $monitorName (string) - The name of the page or target being watched
 #   $time (date) - The scheduled check time
 smartwindow-tasks-chat-watching-daily = Irei verificar { $monitorName } diariamente às { DATETIME($time, hour: "numeric", minute: "2-digit") }. Irei notificá-lo quando encontrar um conteúdo que corresponda à sua tarefa. Veja ou edite esta tarefa a qualquer momento em <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Irei verificar { $monitorName } todas as semanas, à { DATETIME($time, weekday: "long") }, às { DATETIME($time, hour: "numeric", minute: "2-digit") }. Irei notificá-lo quando encontrar conteúdo que corresponda à sua tarefa. Veja ou edite esta tarefa a qualquer momento em <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Deixei de monitorizar { $monitorName } e eliminei esta tarefa.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Cancelado. Existe mais alguma coisa em que possa ajudar?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Verificado, não correspondeu à sua tarefa. Volte a verificar mais tarde.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Eliminar esta tarefa?
