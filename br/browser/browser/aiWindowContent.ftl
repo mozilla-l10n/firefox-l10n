@@ -18,6 +18,7 @@ smart-window-context-chips-tag-count =
 
 ## Error messages in the chat content
 
+smartwindow-assistant-error-generic-header = Un dra bennak a zo aet a-dreuz. Klaskit en-dro mar plij.
 smartwindow-retry-btn = Klask en-dro
 smartwindow-clear-btn = Kaozeadenn nevez
 smartwindow-signin-btn = Kennaskañ

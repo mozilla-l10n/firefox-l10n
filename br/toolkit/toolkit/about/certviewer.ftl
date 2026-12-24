@@ -7,7 +7,7 @@ certificate-viewer-certificate-section-title = Testeni
 ## Error messages
 
 certificate-viewer-error-message = N'omp ket deuet a-benn da gaout titouroù an testeni pe an testeni a zo kontronet. Klaskit adarre mar plij.
-certificate-viewer-error-title = Degouezhet ez eus bet ur fazi.
+certificate-viewer-error-title = Un dra bennak a zo aet a-dreuz.
 
 ## Certificate information labels
 

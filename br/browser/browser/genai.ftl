@@ -129,6 +129,8 @@ genai-model-optin-cancel =
 
 ## Link previews
 
+# Error message when something went wrong during key point generation
+link-preview-generation-error-unexpected = Un dra bennak a zo aet a-dreuz.
 # Text for the retry link when generation fails
 link-preview-generation-retry = Klask en-dro
 # $provider (string) - name of the AI chatbot provider

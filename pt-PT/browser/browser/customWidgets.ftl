@@ -22,3 +22,15 @@ widget-studio-edit-widget-button =
 widget-studio-move-to-sidebar-button =
     .aria-label = Mover “{ $name }” para a barra lateral
     .label = Mover para a barra lateral
+
+## Menu of a widget card in the Custom Widgets sidebar.
+
+# Opens the menu of a widget card. .menu-label is the accessible name and
+# tooltip of the card’s menu button.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-card-menu-button =
+    .menu-label = Abrir o menu de “{ $name }”
+widget-studio-card-menu-edit = Editar
+widget-studio-card-menu-move-to-homepage = Mover para a página inicial
+widget-studio-card-menu-move-to-sidebar = Mover para a barra lateral

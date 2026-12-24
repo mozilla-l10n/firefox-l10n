@@ -359,7 +359,7 @@ newtab-discovery-empty-section-topstories-timed-out = Chaous! N'eo ket bet karge
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
 
-newtab-error-fallback-info = Chaous, un dra bennak a zo a-dreuz en ur gargañ an endalc'had.
+newtab-error-fallback-info = Chaous, un dra bennak a zo aet a-dreuz en ur gargañ an danvez-mañ.
 newtab-error-fallback-refresh-link = Adkargit ar bajenn evit klask en-dro.
 
 ## New Tab Appearance (browser theme picker)

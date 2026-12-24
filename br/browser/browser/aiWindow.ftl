@@ -330,6 +330,7 @@ ai-smart-form-fill-cancel-review-button =
     .label = Nullañ
 ai-smart-form-fill-no-changes-heading = Netra zo bet ouzhpennet d’ar furmskrid
 ai-smart-form-fill-no-suggestions-heading = Kinnig ebet kavet
+ai-smart-form-fill-error-try-again-description = Un dra bennak a zo aet a-dreuz. Klaskit ouzhpennañ erbedadennoù en-dro.
 ai-smart-form-fill-try-again-button =
     .label = Klask en-dro
 
