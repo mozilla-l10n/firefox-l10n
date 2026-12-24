@@ -30,8 +30,8 @@ places-history-age-this-month = Iste mense
 #   $months (Number) - Number of months after which visits are included in the container.
 places-history-age-older-than-months =
     { $months ->
-        [one] Plus vetere que { $menses } mense
-       *[other] Plus vetere que { $menses } menses
+        [one] Plus vetere que { $months } mense
+       *[other] Plus vetere que { $months } menses
     }
 
 ##
