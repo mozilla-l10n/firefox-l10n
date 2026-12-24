@@ -137,6 +137,14 @@ widget-studio-sign-in-button =
     .label = Acceder
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Un traciator de habitudes con un agenda
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Serie de trainamentos matutin: { $days } die
+       *[other] Serie de trainamentos matutin: { $days } dies
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Iste mense
 
@@ -145,3 +153,17 @@ widget-studio-sign-in-calendar-period = Iste mense
 # Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
 # prompt, to people who are signed out but still have widgets they made earlier.
 widget-studio-signed-out-message = Accede ancora pro crear o modificar widgets.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } es preste a usar.
+    .title = Tu widget es preste
+custom-widgets-notification-failed =
+    .body = Aperir widgets personalisate pro vider que eveniva.
+    .title = Tu widget non poteva esser create

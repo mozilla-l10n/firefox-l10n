@@ -180,6 +180,9 @@ ip-protection-auto-on-promo =
     .heading = Activar VPN automaticamente?
     .message = VPN se activara cata vice que tu lancea { -brand-short-name }.
 ip-protection-auto-on-promo-button = Usar iste preferentia
+ip-protection-auto-on-promo-success =
+    .heading = Salvate. VPN se activara quandocunque tu lancea { -brand-short-name }
+    .message = Cambia lo quandocunque in le preferentias.
 
 ## Auto-on at browser launch in about:settings
 

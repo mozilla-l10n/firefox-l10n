@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Tu non videra iste menu durante que tu selige texto. Visita configuration <span data-l10n-name="chevron"></span> Schedas e navigation a pro monstrar lo ancora.
 genai-more-actions-manage-settings =
     .label = Gerer parametros
+genai-more-actions-turn-off =
+    .label = Disactivar menu de actiones
 genai-selection-callout-title = Evidentiar texto pro eliger un action
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Cercar o copiar al seliger texto. Eliger que actiones appare con le menu <span data-l10n-name="more-actions">•••</span>.
