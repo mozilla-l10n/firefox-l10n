@@ -82,6 +82,7 @@ fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
 ## Windows 10 EoS Sync messages group 1 callouts
 
+windows-10-eos-sync-new-device-primary-label = Goubredañ bremañ
 windows-10-eos-sync-tour-title-2 = Bezit prest evit Windows 11.
 
 ## Closed-browser web notifications callout
@@ -94,6 +95,7 @@ closed-browser-notifications-callout-manage-button = Merañ
 ## Sidebar Strings
 
 sidebar-button-callout-title = Diskouez titl an ivinelloù er varrenn gostez
+sidebar-deprecation-cta-button = Esaeañ bremañ
 
 ## Sidebar Vertical Tabs Strings
 
@@ -128,6 +130,7 @@ sidebar-callout-survey-strongly-agree = A-du krenn
 sidebar-callout-survey-agree = A-du
 sidebar-callout-survey-submit = Kas
 sidebar-callout-survey-thank-you = Trugarez da vezañ roet hoc’h ali!
+splitview-onboarding-callout-cta-1 = Esaeañ bremañ
 unified-search-callout-primary-label = War-lerc’h
 unified-search-callout-secondary-label = Argas
 unified-search-engines-callout-title = Klask gant ur verradenn

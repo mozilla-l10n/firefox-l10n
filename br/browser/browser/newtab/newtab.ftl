@@ -134,6 +134,18 @@ newtab-privacy-message-promo-vpn-1-cta = Digeriñ ar VPN
 newtab-privacy-message-promo-vpn-2-cta = Digeriñ ar VPN
 newtab-privacy-message-promo-vpn-3-cta = Digeriñ ar VPN
 
+## Finance widget ticker search
+
+# Shown when a ticker search returns no matching symbols.
+# Variables:
+#   $query (String) - the text the user searched for.
+newtab-stocks-search-no-results = Disoc’h ebet evit “{ $query }”
+
+## Strings for the Search widget
+
+# Relative time shown for a search made less than a minute ago.
+newtab-recent-searches-just-now = Diouzhtu
+
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
@@ -217,6 +229,14 @@ newtab-confirm-delete-history-p2 = Ne c’haller ket dizober kement-mañ.
 ## Top Sites - Sponsored label
 
 newtab-topsite-sponsored = Paeroniet
+
+## Top Sites - Web notifications hover card
+
+# Variables:
+#   $site (string) - The label or hostname of the site the notifications are from.
+newtab-topsites-hover-card-header = Evezhiadennoù eus { $site }
+# Relative time shown for a notification posted less than a minute ago.
+newtab-topsites-hover-card-just-now = Diouzhtu
 
 ## Context Menu - Action Tooltips.
 
@@ -493,6 +513,8 @@ newtab-weather-menu-temperature-option-celsius = Celsius
 newtab-weather-menu-change-temperature-units-fahrenheit = Lakaat e Fahrenheit
 newtab-weather-menu-change-temperature-units-celsius = Lakaat e Celsius
 newtab-weather-menu-learn-more = Gouzout hiroc’h
+newtab-weather-opt-in-not-now =
+    .label = Diwezhatoc’h
 newtab-weather-opt-in-yes =
     .label = Ya
 # We'll be showing static (fake) weather data if the user has not opted in to using their location
@@ -552,6 +574,10 @@ newtab-section-block-cancel-button = Nullañ
 newtab-section-mangage-topics-followed-topics = O heuliañ
 newtab-section-mangage-topics-blocked-topics = Stanket
 newtab-custom-wallpaper-cta = Esaeañ
+
+## Strings for new user activation custom wallpaper highlight
+
+newtab-new-user-custom-wallpaper-cta = Esaeañ bremañ
 
 ## Strings for download mobile highlight
 

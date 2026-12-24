@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Tu neredzēsi šo izvēlni, kad iezīmēsi tekstu. Jāapmeklē Iestatījumi <span data-l10n-name="chevron"></span> Cilnes un pārlūkošana, lai to atkal rādītu.
 genai-more-actions-manage-settings =
     .label = Pārvaldīt iestatījumus
+genai-more-actions-turn-off =
+    .label = Izslēgt darbību izvēlni
 genai-selection-callout-title = Iezīmē tekstu, lai izvēlētos darbību
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Meklē vai ievieto starpliktuvē, kad iezīmē tekstu! Izvēlies, kuras darbības tiks rādītas izvēlnē <span data-l10n-name="more-actions">•••</span>!

@@ -20,6 +20,11 @@ customkeys-key-edit =
     .aria-label = Kemmañ
     .tooltiptext = Kemmañ
 
+## Shortcut actions
+
+# Displayed below the action label (e.g. "Undo") when the shortcut cannot be changed.
+customkeys-key-unchangeable = (n’eo c’hall ket bezañ cheñchet)
+
 ## Confirmation dialogs
 
 customkeys-conflict-confirm-title = Dilemel ur verradenn all?

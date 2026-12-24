@@ -18,7 +18,23 @@ places-organizer-query-all-bookmarks = Visas grāmatzīmes
 
 places-history-age-today = Šodien
 places-history-age-yesterday = Vakar
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Pēdējā { $days } diena
+        [zero] Pēdējās { $days } dienas
+       *[other] Pēdējās { $days } dienas
+    }
 places-history-age-this-month = Šomēnes
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Vecāki par { $months } mēnesi
+        [zero] Vecāki par { $months } mēnešiem
+       *[other] Vecāki par { $months } mēnešiem
+    }
 
 ##
 

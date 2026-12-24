@@ -18,6 +18,9 @@ ipprotection-title = VPN
 ## Buttons used for all feature introduction callouts
 
 ipprotection-feature-introduction-title-1 = Esaeit ar VPN enframmet eus { -brand-product-name }
+ipprotection-feature-introduction-button-secondary-not-now = Diwezhatoc’h
+ipprotection-feature-introduction-button-secondary-not-now-menuitem =
+    .label = Diwezhatoc’h
 ipprotection-feature-introduction-button-secondary-no-thanks = Ket, trugarez
 ipprotection-feature-introduction-button-secondary-no-thanks-menuitem =
     .label = Ket, trugarez
@@ -35,6 +38,10 @@ ipprotection-summer-promo-offramp-get-subscription-button = Staliañ { -mozilla-
 ## Site settings callout
 
 ipprotection-site-settings-callout-title = Dibabit pelec’h ec’h implijit ar VPN
+
+## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
+
+ipprotection-site-inclusions-callout-secondary-button-existing-users = Diwezhatoc’h
 
 ## Holiday Promotion Callout
 
@@ -126,5 +133,6 @@ vpn-paused-alert-title = VPN ehanet
 vpn-error-page-new-session = Kregiñ gant un estez nevez
 vpn-paused-alert-close-tabs-button = Serriñ an holl ivinelloù
 vpn-paused-alert-continue-wo-vpn-button = Kenderc’hel hep VPN
+vpn-error-alert-title-1 = Ne ya ket en-dro ar VPN hag ar reolennoù evit poent.
 vpn-error-alert-title = Ne ya ket en-dro ar VPN evit poent.
 vpn-error-alert-body = Klaskit en-dro diwezhatoc’h.

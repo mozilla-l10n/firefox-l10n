@@ -925,6 +925,9 @@ payments-delete-payment-prompt-title = Dilemel an doare paeañ-mañ?
 payments-delete-payment-prompt-cancel-button = Nullañ
 payments-edit-payment-button-label =
     .aria-label = Kemmañ
+# This message is displayed when no payment methods such as credit card are stored in Firefox
+payments-no-payments-stored-message =
+    .label = Doare paeañ ebet ouzhpennet
 autofill-addresses-checkbox-message =
     .label = Enrollañ ha leuniañ ar chomlec’hioù en un doare emgefreek
     .accesskey = E

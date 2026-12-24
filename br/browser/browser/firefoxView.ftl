@@ -27,6 +27,7 @@ firefoxview-tabpickup-fxa-disabled-by-policy-description-2 = Stanket eo bet an a
 firefoxview-tabpickup-network-offline-header = Gweredekait oc'h kennasket mat ouzh internet
 firefoxview-tabpickup-network-offline-description = Ma implijit ur maltouter pe ur proksi, gwiriit en deus { -brand-short-name } an aotre da vont war ar web.
 firefoxview-tabpickup-network-offline-primarybutton = Klask en-dro
+firefoxview-tabpickup-network-offline-header-2 = { -brand-short-name } ne c’hall ket kennaskañ bremañ
 firefoxview-tabpickup-sync-error-header = Kudennoù goubredañ hon eus
 firefoxview-tabpickup-generic-sync-error-description = { -brand-short-name } ne c’hall ket implijout ar servij goubredañ evit ar mare. Klaskit adarre a-benn nebeud amzer.
 firefoxview-tabpickup-sync-error-primarybutton = Klask en-dro

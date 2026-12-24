@@ -282,6 +282,21 @@ windows-10-eos-sync-callout-get-started-button = Kregiñ ganti
 
 windows-10-eos-feature-toast-whats-new-button = Gwelout ar pezh a zo nevez
 
+## ETP (Enhanced Tracking Protection) Strict exceptions infobar
+##
+## These strings are displayed in an infobar notification that appears when
+## Enhanced Tracking Protection's Strict mode is causing website functionality
+## issues. The infobar offers users the option to apply automatic exceptions
+## to fix common site breakage by unblocking essential elements.
+
+etp-strict-exceptions-infobar-not-now = Diwezhatoc’h
+    .accesskey = K
+
+## 'Set to default' messaging displayed within the App menu
+
+set-default-menu-message-simple-layout-title = N’eo ket { -brand-short-name } ho merdeer dre ziouer
+set-default-menu-message-simple-layout-title-variant = N’eo ket { -brand-short-name } ho merdeer pennañ
+
 ## Firefox Relay 50 Masks Announcement
 
 # "on us" in this context means "for free" or "at no cost"
