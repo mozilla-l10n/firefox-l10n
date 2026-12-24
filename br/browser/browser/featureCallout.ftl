@@ -85,6 +85,17 @@ fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 windows-10-eos-sync-new-device-primary-label = Goubredañ bremañ
 windows-10-eos-sync-tour-title-2 = Bezit prest evit Windows 11.
 
+## Tab Groups Onboarding Strings
+## These strings appear in a callout shown to users to introduce tab groups,
+## a feature that lets people organize related tabs into named collections.
+## Translators should feel free to adapt these strings to phrasing that sounds
+## natural in their language rather than translating literally — the goal is
+## an inviting, conversational tone, not a word-for-word match.
+
+# Button label — keep short (ideally under ~15 characters) so it fits in the
+# callout UI. "Start a group" means "create a new tab group."
+tab-groups-2026-onboarding-cta-button = Krouiñ ur strollad
+
 ## Closed-browser web notifications callout
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.

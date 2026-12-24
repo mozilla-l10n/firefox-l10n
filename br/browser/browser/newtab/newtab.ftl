@@ -634,6 +634,18 @@ newtab-sports-widget-done-button =
 newtab-sports-widget-watch-dialog-close =
     .aria-label = Serriñ
     .title = Serriñ
+newtab-sports-widget-group-a = Strollad A
+newtab-sports-widget-group-b = Strollad B
+newtab-sports-widget-group-c = Strollad C
+newtab-sports-widget-group-d = Strollad D
+newtab-sports-widget-group-e = Strollad E
+newtab-sports-widget-group-f = Strollad F
+newtab-sports-widget-group-g = Strollad G
+newtab-sports-widget-group-h = Strollad H
+newtab-sports-widget-group-i = Strollad I
+newtab-sports-widget-group-j = Strollad J
+newtab-sports-widget-group-k = Strollad K
+newtab-sports-widget-group-l = Strollad L
 newtab-sports-widget-cancelled = Nullet
 
 ## Accessible labels for match rows in the sports widget. These are read by

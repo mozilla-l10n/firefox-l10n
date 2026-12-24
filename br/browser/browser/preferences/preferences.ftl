@@ -1221,6 +1221,8 @@ httpsonly-radio-enabled =
     .label = Gweredekaat HTTPS-hepken en holl brenestroù
 httpsonly-radio-enabled-pbm =
     .label = Gweredekaat HTTPS-hepken er prenestroù prevez hepken
+httpsonly-label2 =
+    .aria-label = { httpsonly-group.label }
 
 ## DoH Section
 
