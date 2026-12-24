@@ -188,6 +188,8 @@ ip-protection-site-rules-button-2 =
 ip-protection-browser-rules-section =
     .description = Definir regras para como a VPN funciona no { -brand-short-name }. As regras do seu website são sempre aplicadas em primeiro lugar.
     .label = Regras do navegador
+ip-protection-auto-on-toggle =
+    .label = Ligar sempre a VPN quando inicio o { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
