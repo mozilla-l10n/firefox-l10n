@@ -38,6 +38,9 @@ certificate-viewer-location = Lec'hiadur
 certificate-viewer-method = Hentenn
 certificate-viewer-modulus = Modulenn
 certificate-viewer-name = Anv
+# See https://datatracker.ietf.org/doc/html/rfc4519#section-2.12
+# Contains name strings that are the part of a person's name that is not their surname.
+certificate-viewer-given-name = Anv-bihan
 certificate-viewer-not-after = Ket goude
 certificate-viewer-not-before = Ket a-raok
 certificate-viewer-organization = Aozadur
