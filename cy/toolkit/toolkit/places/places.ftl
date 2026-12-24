@@ -18,7 +18,29 @@ places-organizer-query-all-bookmarks = Pob Nod Tudalen
 
 places-history-age-today = Heddiw
 places-history-age-yesterday = Ddoe
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Yr { $days } diwrnod diwethaf
+        [zero] Y { $days } diwrnodau diwethaf
+        [two] Y { $days } ddiwrnod diwethaf
+        [few] Y { $days } diwrnod diwethaf
+        [many] Y { $days } diwrnod diwethaf
+       *[other] Y { $days } diwrnod diwethaf
+    }
 places-history-age-this-month = Y mis yma
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Yn hŷn nag { $months } mis
+        [zero] Yn hŷn na { $months } misoedd
+        [two] Yn hŷn na { $months } fis
+        [few] Yn hŷn na { $months } mis
+        [many] Yn hŷn na { $months } mis
+       *[other] Yn hŷn na { $months } mis
+    }
 
 ##
 
