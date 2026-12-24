@@ -255,6 +255,14 @@ fx-translate-web-pages = { -translations-brand-name }
 translate-exceptions =
     .label = Nemedennoù…
     .accesskey = N
+settings-translations-offer-to-translate-label =
+    .label = Kinnig treiñ ar bejenn a-bezh
+settings-translations-subpage-automatic-translation-header =
+    .label = Troidigezh emgefreek
+settings-translations-subpage-never-translate-header =
+    .label = Na dreiñ biken ar yezhoù-mañ
+settings-translations-subpage-never-translate-sites-header =
+    .label = Na dreiñ biken al lec’hiennoù-mañ
 settings-translations-subpage-language-select-option =
     .label = Ouzhpennañ ur yezh
 settings-translations-subpage-language-add-button =
@@ -1271,8 +1279,10 @@ downloads-folder-name = Pellgargadurioù
 
 ## AI controls page
 
+preferences-ai-controls-translations-more-link = Muioc’h a arventennoù an droidigezh
 preferences-ai-controls-sidebar-chatbot-control =
     .label = Chatbot er varrenn-gostez
+preferences-ai-controls-block-confirmation-translations = Troidigezhioù
 preferences-ai-controls-block-confirmation-cancel =
     .label = Nullañ
 

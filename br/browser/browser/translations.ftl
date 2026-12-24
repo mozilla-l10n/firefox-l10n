@@ -10,7 +10,7 @@ urlbar-translations-button2 =
 # Note that here "Beta" should not be translated, as it is a reflection of the
 # un-localized BETA icon that is in the panel.
 urlbar-translations-button-intro =
-    .tooltiptext = Esaeit an troidigezhioù prevez e-barzh { -brand-shorter-name }
+    .tooltiptext = Esaeit an troidigezhioù prevez e-barzh { -brand-shorter-name } - Beta
 # If your language requires declining the language name, a possible solution
 # is to adapt the structure of the phrase, or use a support noun, e.g.
 # `Page translated from: { $fromLanguage }. Current target language: { $toLanguage }`
@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Troidigezh o vezañ graet
 translations-panel-settings-button =
     .aria-label = Merañ arventennoù an treiñ
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Treiñ ar bajenn-mañ
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Esaeit an troidigezhioù prevez e-barzh { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 
@@ -62,6 +67,7 @@ translations-panel-translate-button-loading =
 translations-panel-translate-cancel =
     .label = Nullañ
 translations-panel-learn-more-link = Gouzout hiroc'h
+translations-panel-intro-header = Esaeit an troidigezhioù prevez e-barzh { -brand-shorter-name }
 translations-panel-error-translating = Ur gudenn zo bet en ur dreiñ. Klaskit adarre mar plij.
 translations-panel-error-load-languages = Ne c'haller ket kargañ ar yezhoù
 translations-panel-error-load-languages-hint = Gwirit ho kennask internet ha klaskit adarre.
@@ -72,6 +78,14 @@ translations-panel-error-dismiss-button =
     .label = Komprenet
 translations-panel-error-change-button =
     .label = Cheñch ar yezh vammenn
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Sorry, we don't support translations from this language yet: { $language }
+#
+# Variables:
+#   $language (string) - The language of the document.
+translations-panel-error-unsupported-hint-known-2 = Hon digarezit, n’eo ket skoret an troidigezhioù e { $language } c’hoazh.
+translations-panel-error-unsupported-hint-unknown-2 = Hon digarezit, n’eo ket skoret an troidigezhioù er yezh-se c’hoazh.
 
 ## The default translation view contains two language dropdowns.
 ## Each label is followed, on a new line, by a dropdown list of language names.
@@ -97,6 +111,10 @@ translations-panel-choose-language =
     .label = Dibab ur yezh
 translations-panel-restore-button =
     .label = Diskouez an destenn orin
+# The label for the target-language dropdown in the revisit view. This may need
+# to be translated differently from translations-panel-to-label to convey that
+# selecting a language will translate the page again.
+translations-panel-revisit-to-label = Treiñ e
 translations-manage-header = Troidigezhioù
 translations-manage-settings-button =
     .label = Arventennoù…
@@ -167,6 +185,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Treiñ testenn al lec'hienn e { $language }
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Treiñ ar bajenn…
+    .accesskey = T
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Treiñ ar bejenn e { $language }
+    .accesskey = T
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Troidigezh
 select-translations-panel-cancel-button =
@@ -192,3 +223,10 @@ select-translations-panel-translating-placeholder-text = O treiñ…
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = Ur gudenn zo bet en ur dreiñ. Klaskit adarre mar plij.
+select-translations-panel-unsupported-language-message-unknown-2 =
+    .message = Hon digarezit, n’eo ket skoret an troidigezhioù er yezh-se c’hoazh.
+# Text displayed on the menuitem that opens the Translation Settings page.
+select-translations-panel-open-translations-settings-menuitem =
+    .label = Arventennoù an droidigezh
+# An announcement made to assistive technology when the translation is complete
+select-translations-panel-translation-complete-announcement = Troidigezh peurechu
