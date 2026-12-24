@@ -174,6 +174,16 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Nastajenja
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo-button = Toś to nastajenje wužywaś
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Nastajśo pšawidła, aby VPN awtomatiski zmóžnił abo znjemóžnił.
+    .label = Pšawidła VPN zastojaś
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN jo zmóžnjony
