@@ -768,3 +768,24 @@ smartwindow-tasks-chat-limit-reached =
         [one] Tem { $count } tarefas de monitorização ativas, que é o limite atual. Para criar uma nova tarefa, aceda a <a data-l10n-name="tasks">about:smartwindowtasks</a> e elimine uma que já não seja necessária.
        *[other] Tem { $count } tarefas de monitorização ativas, que é o limite atual. Para criar uma nova tarefa, aceda a <a data-l10n-name="tasks">about:smartwindowtasks</a> e elimine uma que já não seja necessária.
     }
+smartwindow-tasks-chat-setup = Vamos criar uma tarefa para monitorizar esta página. Quanto mais detalhes indicar sobre o que procura, melhor.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Não posso monitorizar esta página — a monitorização só funciona em páginas web normais, não nos ecrãs do próprio { -brand-short-name }.<br/>
+    Abra a página que pretende verificar e escreva { $command } aí.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Monitorização de página
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Irei verificar { $monitorName } diariamente às { DATETIME($time, hour: "numeric", minute: "2-digit") }. Irei notificá-lo quando encontrar um conteúdo que corresponda à sua tarefa. Veja ou edite esta tarefa a qualquer momento em <a data-l10n-name="tasks">about:smartwindowtasks</a>.
