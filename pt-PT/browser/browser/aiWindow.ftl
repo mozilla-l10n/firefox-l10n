@@ -808,3 +808,29 @@ smartwindow-tasks-chat-history-no-match = Verificado, não correspondeu à sua t
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Eliminar esta tarefa?
+smartwindow-tasks-delete-dialog-message = O { -smart-window-brand-name } não vai mais monitorizar estas páginas. Para interromper temporariamente a monitorização, coloque-a em pausa.
+smartwindow-tasks-delete-dialog-confirm-button = Eliminar
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Correspondência
+    .title = Correspondência
+smartwindow-tasks-last-result-no-match = Sem correspondência
+    .title = Sem correspondência
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Não foi possível verificar
+    .title = Não foi possível verificar
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Correspondência
+smartwindow-tasks-history-no-match = Sem correspondência
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Não foi possível verificar
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = O { -smart-window-brand-name } não conseguiu ligar a esta página, pelo que nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
+smartwindow-tasks-history-error-timeout = A página demorou demasiado para responder. Esta tarefa irá tentar novamente na próxima hora agendada.
+smartwindow-tasks-history-error-budget = O { -smart-window-brand-name } alcançou o seu limite de verificação semanal. Esta tarefa irá tentar novamente na próxima hora agendada.
