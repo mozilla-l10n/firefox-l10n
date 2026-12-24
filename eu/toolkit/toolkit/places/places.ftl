@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = Laster-markak guztiak
 
 places-history-age-today = Gaur
 places-history-age-yesterday = Atzo
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Azken eguna
+       *[other] Azken { $days } egun
+    }
 places-history-age-this-month = Hilabete hau
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Hilabete baino zaharragoa
+       *[other] { $months } hilabete baino zaharragoa
+    }
 
 ##
 

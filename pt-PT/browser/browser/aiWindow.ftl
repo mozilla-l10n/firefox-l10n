@@ -865,3 +865,6 @@ smartbar-command-tasks-header = Tarefas
 # include it, for example in English locales.
 smartbar-command-watch-keywords = monitorizar
 smartbar-command-watch-description = Receba notificações quando as páginas forem alteradas
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Em breve mais tipos de tarefas
