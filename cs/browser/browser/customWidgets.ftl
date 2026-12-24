@@ -107,6 +107,12 @@ widget-composer-tip-refine = Widget můžete dále upravovat i po jeho vytvořen
 widget-composer-example-plants =
     .label = Plán zavlažování rostlin
     .prompt = Vytvoř plán zalévání rostlin, který dnes začíná třemi rostlinami: monstera každých 7 dní, bazalka každé 2 dny a kaktus každé 3 týdny. Mohu přidávat, upravovat a odstraňovat rostliny a odškrtávat ty, které jsem zalil.
+widget-composer-example-books =
+    .label = Záznam přečtení knih
+    .prompt = Vytvoř protokol čtení knih, který začíná textem Pýcha a předsudek na straně 120 z 432, a který končí s Hobitem s 5 hvězdičkami. Mohu přidávat, upravovat a odstraňovat knihy, aktualizovat svou stránku a hodnotit dokončené knihy.
+widget-composer-example-word =
+    .label = Slovo dne
+    .prompt = Vytvoř widget „Slovo dne“, který každý den vybere nové slovo z předdefinovaného seznamu 30 slov a zobrazí jeho význam a příkladovou větu, včetně šipek pro procházení slovy z minulého týdne.
 
 ##
 
@@ -135,6 +141,15 @@ widget-studio-sign-in-button =
     .label = Přihlásit se
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Nástroj na sledování návyků s kalendářem
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Série ranního tréninku: { $days } den
+        [few] Série ranního tréninku: { $days } dny
+       *[other] Série ranního tréninku: { $days } dní
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Tento měsíc
 

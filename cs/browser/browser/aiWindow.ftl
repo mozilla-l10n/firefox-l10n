@@ -572,6 +572,16 @@ smartwindow-tasks-notification-dismiss = Zavřít
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
 smartwindow-tasks-notification-created-single-body = Stránka { $site } je nyní sledována. Jakmile dojde ke shodě, zobrazí se podobné oznámení.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Nyní sledujete stránku { $site } a { $extraCount } další. Podobné oznámení dostanete, když je nalezena shoda.
+        [few] Nyní sledujete stránku { $site } a { $extraCount } další. Podobné oznámení dostanete, když je nalezena shoda.
+       *[other] Nyní sledujete stránku { $site } a { $extraCount } dalších. Podobné oznámení dostanete, když je nalezena shoda.
+    }
 # Desktop notification shown when a monitor pauses itself, either because it
 # went a long time without its condition being met or because it reached its
 # maximum lifetime. The notification title is the monitor's name.
@@ -602,6 +612,29 @@ smartwindow-tasks-notification-error-body = Úlohu se nepodařilo spustit. Zkont
 
 smartwindow-tasks-form-name =
     .label = Název úkolu
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Detailně popište změnu, kterou chcete sledovat.
+    .label = Upozornit mě, když
+    .placeholder =
+        Příklady: Nová sluchátka JBL Tune 670NC pod 50 dolarů (ne repasovaná). 
+        Recept na lasagne se objeví na domovské stránce blogu.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Přidat až { $maxPages } stránku.
+            [few] Přidejte až { $maxPages } stránky.
+           *[other] Přidejte až { $maxPages } stránek.
+        }
+    .label = Stránky, které chcete sledovat
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Frekvence kontroly
+smartwindow-tasks-form-time-label = Čas kontroly
 smartwindow-tasks-form-day-label = Den
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -661,6 +694,11 @@ smartwindow-tasks-form-required-note = * Vyžadováno
 
 smartwindow-tasks-page-title = Úkoly
 smartwindow-tasks-page-create-button = Vytvořit úkol
+smartwindow-tasks-page-description = { -smart-window-brand-name } může sledovat ceny a obsah na vámi vybraných stránkách. Jakmile najde shodu, upozorní vás.
+smartwindow-tasks-page-unavailable-title = Úkoly funkce { -smart-window-brand-name } nejsou ve vašem regionu dostupné
+smartwindow-tasks-page-unavailable-message = Další informace <a data-l10n-name="smart-window-link">o funkci { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Úkoly funkce { -smart-window-brand-name } jsou zablokované v nastavení AI
+smartwindow-tasks-page-empty-description = Vytvořte úkol, který bude sledovat ceny nebo obsah na vybraných stránkách. Až funkce { -smart-window-brand-name } najde shodu, upozorní vás.
 smartwindow-tasks-page-empty-title = Mějte přehled o tom, co je důležité
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktivní
