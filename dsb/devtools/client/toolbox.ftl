@@ -54,3 +54,8 @@ toolbox-local-mode-notice-add-to-settings-button = Nastajenjam pśidaś
 toolbox-local-mode-notice-try-it-button = Wopytajśo jen
 toolbox-local-mode-notice-navigate-to-existing-mapping = K eksistěrujucemu pśirědowanjeju nawigěrowaś
 toolbox-local-mode-notice-always-hide = Wěcej njepokazaś
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Pókšacujśo z glědanim

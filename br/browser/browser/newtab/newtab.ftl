@@ -146,10 +146,19 @@ newtab-stocks-search-no-results = Disoc’h ebet evit “{ $query }”
 # Relative time shown for a search made less than a minute ago.
 newtab-recent-searches-just-now = Diouzhtu
 
+## Strings for the Horoscopes widget
+
+# Context menu item linking to the Yahoo website, the provider of the
+# horoscopes. “Yahoo” is a brand name and should not be translated.
+newtab-horoscopes-menu-powered-by-yahoo = Lusket gant Yahoo
+
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
 newtab-travel-menu-learn-more = Gouzout hiroc’h
+# Context menu item linking to the Kayak website, the provider of the
+# travel search. “Kayak” is a brand name and should not be translated.
+newtab-travel-menu-powered-by-kayak = Lusket gant Kayak
 
 ## “About” dialog showing information on a custom widget.
 

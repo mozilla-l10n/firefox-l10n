@@ -18,7 +18,25 @@ places-organizer-query-all-bookmarks = Wšykne cytańske znamjenja
 
 places-history-age-today = Źinsa
 places-history-age-yesterday = Cora
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Zajźony { $days } źeń
+        [two] Zajźonej { $days } dnja
+        [few] Zajźone { $days } dny
+       *[other] Zajźone { $days } dnjow
+    }
 places-history-age-this-month = Toś ten mjasec
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Staršy ako { $months } mjasec
+        [two] Staršy ako { $months } mjaseca
+        [few] Staršy ako { $months } mjasece
+       *[other] Staršy ako { $months } mjasecow
+    }
 
 ##
 
