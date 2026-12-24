@@ -70,3 +70,5 @@ about-glean-li-for-visit-gdpv =
     A-wechoù e c'hall kemer un nebeud munutennoù.
 controls-button-label-verbose = Lakaat an arventennoù e pleustr ha kinnig ar ping
 about-glean-about-data-header = Diwar-benn ar roadennoù
+# Label for selection drop-down list containing Pings for selection
+about-glean-store-submitted-pings-select-label = Ping:

@@ -381,6 +381,8 @@ pdfjs-editor-edit-comment-dialog-title-when-editing = Kemmañ an evezhiadenn
 # No existing comment
 pdfjs-editor-edit-comment-dialog-title-when-adding = Ouzhpennañ un evezhiadenn
 pdfjs-editor-edit-comment-dialog-save-button-when-adding = Ouzhpennañ
+pdfjs-editor-edit-comment-dialog-text-input =
+    .placeholder = Stagañ da skrivañ…
 pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
 
 ## Edit a comment button in the editor toolbar

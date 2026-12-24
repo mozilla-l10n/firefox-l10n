@@ -4,7 +4,7 @@
 
 about-telemetry-ping-data-source = Mammenn roadennoù ping:
 about-telemetry-show-current-data = Roadennoù a-vremañ
-about-telemetry-show-archived-ping-data = Roadennoù ping diellet
+about-telemetry-show-archived-ping-data = Roadennoù ping diellaouet
 about-telemetry-show-subsession-data = Diskouez ar roadennoù iz-estez
 about-telemetry-choose-ping = Dibabit ar ping:
 about-telemetry-archive-ping-type = Rizh ar ping

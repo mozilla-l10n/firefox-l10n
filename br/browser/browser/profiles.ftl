@@ -59,9 +59,12 @@ delete-profile-confirm = Dilemel
 
 book-avatar-alt =
     .alt = Levr
+shopping-avatar-alt =
+    .alt = Paner prenadennoù
 
 ## Tooltips for default avatar icons
 
 book-avatar = Levr
+shopping-avatar = Paner prenadennoù
 profiles-appmenu-callout-tour-title = Prest eo ho profil nevez
 profiles-appmenu-callout-tour-primary-button = Diskouez din penaos ober
