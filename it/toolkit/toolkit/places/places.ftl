@@ -38,4 +38,3 @@ places-history-age-older-than-months =
 
 # Container for local files, used when history is grouped by site.
 places-history-local-files = (file locali)
-
