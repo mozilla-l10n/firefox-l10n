@@ -16,10 +16,14 @@ webext-perms-header2 = Ouzhpennañ { $extension }
 
 ## Headers used in the webextension permissions dialog, inside the content.
 
+webext-perms-header-required-perms = Aotreoù rekis:
 webext-perms-header-optional-settings = Arventennoù diret:
 webext-perms-header-update-required-perms = Aotreoù rekis nevez:
 webext-perms-header-optional-required-perms = Aotreoù nevez:
 webext-perms-header-data-collection-is-none = Dastum ar roadennoù:
+# This is a header used in the add-ons "optional" prompt, shown when the
+# extension requests new data collection permissions programmatically.
+webext-perms-header-optional-data-collection-perms = Dastum ar roadennoù nevez:
 
 ##
 
@@ -54,8 +58,32 @@ webext-perms-host-description-wildcard = Haeziñ ho roadennoù war al lec'hienno
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., www.mozilla.org)
 webext-perms-host-description-one-site = Haeziñ ho roadennoù evit { $domain }
+# Variables:
+#   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., mozilla.org),
+#     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
+webext-perms-host-description-one-domain = Haeziñ ho roadennoù war al lec’hiennoù en domanioù { $domain }
+# Permission string used for webextensions requesting access to 2 or more domains (and so $domainCount is expected to always
+# be >= 2, for webextensions requesting access to only one domain the `webext-perms-host-description-one-domain` string is
+# used instead).
+# Variables:
+#   $domainCount (Number): Integer indicating the number of websites domains for which this webextension is requesting permission
+#     (the list of domains will follow this string).
+webext-perms-host-description-multiple-domains =
+    { $domainCount ->
+        [one] Haeziñ ho roadennoù war al lec’hiennoù en { $domainCount } domani
+        [two] Haeziñ ho roadennoù war al lec’hiennoù e { $domainCount } zomani
+        [few] Haeziñ ho roadennoù war al lec’hiennoù e { $domainCount } domani
+        [many] Haeziñ ho roadennoù war al lec’hiennoù e { $domainCount } domani
+       *[other] Haeziñ ho roadennoù war al lec’hiennoù e { $domainCount } a zomanioù
+    }
 # Title of the file picker opened when an extension saves a page as PDF.
 webext-save-as-pdf-dialog-title = Enrollañ evel
+
+## Strings for data collection permissions in the permission prompt.
+
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection = Emañ { $extension } o c’houlenn arventennoù ouzhpenn
 
 ## Confirmation dialog shown when an extension requests to uninstall itself.
 ## Variables:
