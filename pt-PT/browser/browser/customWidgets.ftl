@@ -16,3 +16,9 @@ widget-studio-move-to-homepage-button =
 widget-studio-edit-widget-button =
     .aria-label = Editar “{ $name }”
     .title = Editar widget
+# Moves a widget off the homepage and shows it in full in the sidebar.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-sidebar-button =
+    .aria-label = Mover “{ $name }” para a barra lateral
+    .label = Mover para a barra lateral

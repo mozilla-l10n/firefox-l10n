@@ -97,6 +97,9 @@ aiwindow-input-model-select-button-label-personal = Personel
 aiwindow-input-model-select-button-label-custom = Personelaet
 # Auto lets Smart Window pick the model for each request.
 aiwindow-input-model-select-button-label-auto = Emgefreek
+aiwindow-input-model-select-default-badge =
+    .label = Dre ziouer
+    .title = Ar patrom diuzet dre ziouer
 # Badge next to the Auto model in the smartbar model select, shown when Auto
 # isn't the default model.
 aiwindow-input-model-select-recommended-badge =

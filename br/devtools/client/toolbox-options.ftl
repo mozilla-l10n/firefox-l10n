@@ -87,7 +87,7 @@ options-sourceeditor-keybinding-default-label = Default
 ## Advanced section
 
 # The heading (this item is also used in perftools.ftl)
-options-context-advanced-settings = Advanced settings
+options-context-advanced-settings = Arventennoù kempleshoc’h
 # The label for the checkbox that toggles the HTTP cache on or off
 options-disable-http-cache-label = Disable HTTP Cache (when toolbox is open)
 options-disable-http-cache-tooltip =

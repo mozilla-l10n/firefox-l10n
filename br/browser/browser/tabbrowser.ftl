@@ -140,6 +140,7 @@ tabbrowser-confirm-close-tabs-with-key-button = Kuitaat { -brand-short-name }
 ## Confirmation dialog when quitting using the keyboard shortcut (Ctrl/Cmd+Q)
 ## and browser.warnOnQuitShortcut is true.
 
+tabbrowser-confirm-close-warn-shortcut-title = Kuitaat { -brand-short-name } pe serriñ an ivinell a-vremañ?
 tabbrowser-confirm-close-windows-warn-shortcut-button =
     { PLATFORM() ->
         [windows] Kuitaat { -brand-short-name }

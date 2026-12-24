@@ -40,6 +40,9 @@ smart-window-model-learn-link = Gouzout hiroc'h a-zivout ar patromoù
 
 smart-window-model-custom =
     .label = Personelaet: Implijit ho LLM deoc'h c'hwi
+smart-window-model-custom-name =
+    .label = Anv ar patrom
+    .placeholder = Da skouer: glm4
 smart-window-model-custom-save =
     .label = Enrollañ
 ai-window-manage-memories-button =

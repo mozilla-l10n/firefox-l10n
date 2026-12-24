@@ -25,6 +25,7 @@ policy-BlockAboutSupport = Stankañ ar bajenn about:support.
 policy-Bookmarks = Krouiñ sinedoù e barrenn ostilhoù ar sinedoù, lañser ar sinedoù, pe un teuliad resis eno.
 policy-CaptivePortal = (Di)weredekaat skor ar porched desachus.
 policy-CertificatesDescription = Ouzhpennañ testenioù pe arverañ testenioù enkorfet
+policy-ClearOnShutdown = Skarzhañ ar roadennoù merdeiñ pa vez serret { -brand-short-name }.
 policy-Cookies = Aotren pe difenn al lec'hiennoù da zespizañ toupinoù.
 policy-DisableAccounts = Diweredekaat ar servijoù e lec’h e ranker kaout ur c’hont, ar goubredañ zoken.
 policy-DisabledCiphers = Diweredekaat an enrinegañ
