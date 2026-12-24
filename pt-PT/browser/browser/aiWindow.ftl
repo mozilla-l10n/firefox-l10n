@@ -842,3 +842,10 @@ smartwindow-tasks-history-error-connection-blocked = O { -smart-window-brand-nam
 smartwindow-tasks-history-error-request-blocked = O { -smart-window-brand-name } bloqueou este pedido por motivos de segurança. Esta tarefa voltará a tentar na próxima hora agendada.
 smartwindow-tasks-history-error-request = O { -smart-window-brand-name } não conseguiu processar este pedido. A tarefa voltará a tentar na próxima hora agendada.
 smartwindow-tasks-history-error-service-budget = O { -smart-window-brand-name } atingiu o limite de utilização. Esta tarefa voltará a tentar na próxima hora agendada.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = O { -smart-window-brand-name } precisa que inicie sessão na sua { -mozilla-account-brand-name(capitalization: "sentence") }, pelo que nada foi comparado. Depois de iniciar sessão, a próxima verificação deverá funcionar.
+smartwindow-tasks-history-error-content-extraction = Esta página não pôde ser lida - pode ter sido movida ou apagada. Verifique o endereço guardado nesta tarefa.
+smartwindow-tasks-history-error-canceled = Parou esta verificação antes da mesma terminar, pelo que nada foi comparado.
+smartwindow-tasks-history-error-interrupted = O { -brand-short-name } fechou enquanto esta verificação estava a decorrer, pelo que nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
+smartwindow-tasks-history-error-model = O { -smart-window-brand-name } não conseguiu aceder ao serviço que lê as páginas. Nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
