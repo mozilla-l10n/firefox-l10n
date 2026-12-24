@@ -29,6 +29,16 @@ places-history-age-last-days =
        *[other] Ar { $days } deiz diwezhañ
     }
 places-history-age-this-month = Ar miz-mañ
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Koshoc’h eget { $months } miz
+        [two] Koshoc’h eget { $months } viz
+        [few] Koshoc’h eget { $months } miz
+        [many] Koshoc’h eget { $months } miz
+       *[other] Koshoc’h eget { $months } miz
+    }
 
 ##
 

@@ -186,11 +186,11 @@ permissions-use-default =
 general-meta-tags =
     .value =
         { $tags ->
-            [one] Meta ({ $tags } skritellig)
-            [two] Meta ({ $tags } skritellig)
-            [few] Meta ({ $tags } skritellig)
-            [many] Meta ({ $tags } a skritelligoù)
-           *[other] Meta ({ $tags } skritellig)
+            [one] Meta ({ $tags } dikedenn)
+            [two] Meta ({ $tags } dikedenn)
+            [few] Meta ({ $tags } zikedenn)
+            [many] Meta ({ $tags } a dikedennoù)
+           *[other] Meta ({ $tags } tikedenn)
         }
 # This string is used to display the number of times
 # the user has visited the website prior
