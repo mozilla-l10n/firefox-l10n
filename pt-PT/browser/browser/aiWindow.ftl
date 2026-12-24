@@ -755,3 +755,16 @@ smartwindow-tasks-details-schedule-weekly-saturday = Verificação semanal ao s�
 
 smartwindow-tasks-status-active = Ativo
 smartwindow-tasks-status-paused = Pausada
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Tem { $count } tarefas de monitorização ativas, que é o limite atual. Para criar uma nova tarefa, aceda a <a data-l10n-name="tasks">about:smartwindowtasks</a> e elimine uma que já não seja necessária.
+       *[other] Tem { $count } tarefas de monitorização ativas, que é o limite atual. Para criar uma nova tarefa, aceda a <a data-l10n-name="tasks">about:smartwindowtasks</a> e elimine uma que já não seja necessária.
+    }
