@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = Cajk a pśeslědowaki awtoma
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Swójske asistenty
+experimental-features-custom-widgets-description = Napórajśo asistenty za swój startowy bok abo bocnicu; wopisujśo jadnorje, což cośo, na pśikład pśeslědowak zwuconosćow abo licak słowow. Wašeje priwatnosći dla Mozilla k wašym asistentam pśistup njama.<br/><a data-l10n-name="learn-more">Dalšne informacije</a><br/><a data-l10n-name="connect">Měnjenje źěliś</a>

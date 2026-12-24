@@ -150,6 +150,12 @@ widget-studio-sign-in-calendar-title =
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Toś ten mjasec
 
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Pśizjawśo se znowego, aby asistenty napórał abo wobźěłował.
+
 ## Operating system notification shown when a custom widget is ready or can’t be
 ## created while the Custom Widgets sidebar is closed. Clicking the notification
 ## opens the sidebar. Script reads .title and .body and shows them as the title
