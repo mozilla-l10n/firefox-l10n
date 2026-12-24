@@ -15,7 +15,7 @@ widget-studio-move-to-homepage-button =
 #   $name (string) - The name of the widget.
 widget-studio-edit-widget-button =
     .aria-label = “{ $name }” wobdźěłać
-    .title = Asistent přidać
+    .title = Asistent wobdźěłać
 # Moves a widget off the homepage and shows it in full in the sidebar.
 # Variables:
 #   $name (string) - The name of the widget.
