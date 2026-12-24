@@ -103,6 +103,12 @@ widget-composer-tip-refine = Móžośo swój asistent dalej optiměrowaś, za ty
 widget-composer-example-plants =
     .label = Plan za pówóźowanje rostlinow
     .prompt = Napórajśo plan za pówóźowanje rostlinow, kótaryž z tśimi rostlinami zachopina, kótarež su na rěźe: monstera kužde 7 dnjow, bazilikum kuždej 2 dnja a kaktus kužde 3 tyźenje. Móžom rostliny pśidaś, wobźěłaś a wótwónoźeś a te, kótarež pówóźujom, z kokulku wóznamjeniś.
+widget-composer-example-books =
+    .label = Cytański protokol za knigły
+    .prompt = Napórajśo cytański protokol za knigły, kótaryž z Gjardosć a pśedsudk na boku 120 z 432 a Hobit ako dokóńcony z 5 gwězdkami startujo. Móžom knigły pśidaś, wobźěłaś a wótwónoźeś, swój bok aktualizěrowaś a dokóńcone knigły pógódnośiś.
+widget-composer-example-word =
+    .label = Słowo dnja
+    .prompt = Napórajśo asistent za słowo dnja, kótaryž kuždy źeń nowe słowo ze zatwarjoneje lisćiny z 30 słowami wuběra jogo wóznam a pśikładnu sadu pokazujo, ze šypkami, kótarež słowa zajźonego tyźenja pśeběraju.
 
 ##
 
@@ -131,6 +137,16 @@ widget-studio-sign-in-button =
     .label = Pśizjawiś
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Pśeslědowak zwuconosćow z kalendarom
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Zajtšna treningowa serija: { $days } źeń
+        [two] Zajtšna treningowa serija: { $days } dnja
+        [few] Zajtšna treningowa serija: { $days } dny
+       *[other] Zajtšna treningowa serija: { $days } dnjow
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Toś ten mjasec
 
@@ -144,3 +160,6 @@ widget-studio-sign-in-calendar-period = Toś ten mjasec
 custom-widgets-notification-created =
     .body = { $name } jo gótowy k wužywanjeju.
     .title = Waš asistent jo gótowy.
+custom-widgets-notification-failed =
+    .body = Wócyńśo swójske asistenty, aby wiźeł, což jo se stało.
+    .title = Waš asistent njedajo se napóraś

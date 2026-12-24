@@ -176,13 +176,22 @@ ipprotection-settings-link =
 
 ## Auto-on at browser launch in-panel promo
 
+ip-protection-auto-on-promo =
+    .heading = VPN awtomatiski zmóžniś?
+    .message = VPN se kuždy raz zmóžnja, gaž { -brand-short-name } startujośo.
 ip-protection-auto-on-promo-button = Toś to nastajenje wužywaś
+ip-protection-auto-on-promo-success =
+    .heading = Skłaźony. VPN se zmóžnijo, gažkuli { -brand-short-name } startujośo
+    .message = Změńśo to kuždy cas w nastajenjach.
 
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =
     .description = Nastajśo pšawidła, aby VPN awtomatiski zmóžnił abo znjemóžnił.
     .label = Pšawidła VPN zastojaś
+ip-protection-browser-rules-section =
+    .description = Póstajśo pšawidła za to, kak VPN w { -brand-short-name } funkcioněrujo. Waše websydłowe pšawidła se pśecej ako prědne nałožuju.
+    .label = Pšawidła wobglědowaka
 ip-protection-auto-on-toggle =
     .label = VPN pśecej zmóžniś, gaž se { -brand-short-name } startujo
 

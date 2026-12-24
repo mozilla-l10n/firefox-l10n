@@ -154,7 +154,7 @@ widget-studio-sign-in-calendar-period = Tutón měsac
 
 # Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
 # prompt, to people who are signed out but still have widgets they made earlier.
-widget-studio-signed-out-message = Přizjewće so znowa, zo byšće asistenty wutworił abo wobdźěłował
+widget-studio-signed-out-message = Přizjewće so znowa, zo byšće asistenty wutworił abo wobdźěłował.
 
 ## Operating system notification shown when a custom widget is ready or can’t be
 ## created while the Custom Widgets sidebar is closed. Clicking the notification
