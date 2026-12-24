@@ -812,9 +812,18 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sledování stránky
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Sledování { $monitorName } bylo ukončeno a tento úkol byl odstraněn.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Zrušeno. Mohu vám pomoci ještě s něčím?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Zkontrolováno, podmínky úkolu nebyly splněny. Zkontrolujte to znovu později.
 
 ## Alert deletion confirmation
 
+smartwindow-tasks-delete-dialog-title = Smazat tento úkol?
 smartwindow-tasks-delete-dialog-confirm-button = Smazat
 
 ## Used in the header to show the last check result
