@@ -762,6 +762,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Výsledek
+smartwindow-tasks-details-history-description = Výsledky ukazují, co funkce { -smart-window-brand-name } při jednotlivých kontrolách zjistila. Pro ověření otevřete stránku.
 smartwindow-tasks-details-pages = Sledované stránky
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Upozornit mě, když
@@ -773,14 +774,41 @@ smartwindow-tasks-details-condition = Upozornit mě, když
 smartwindow-tasks-details-schedule-daily = Kontroluje se každý den v { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-sunday = Kontroluje se každou neděli v { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Kontroluje se každý týden v pondělí v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Kontrola každé úterý v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Kontrola každou neděli v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Kontrola každý čtvrtek v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Kontrola každý pátek v { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Kontrola každou sobotu v { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 
+smartwindow-tasks-status-active = Aktivní
 smartwindow-tasks-status-paused = Pozastaveno
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Máte { $count } aktivní sledování úkolu, což je aktuální limit. Pro vytvoření nového úkolu přejděte na <a data-l10n-name="tasks">about:smartwindowtasks</a> a smažte ten, který již nepotřebujete.
+        [few] Máte { $count } aktivní sledovacích úkolů, což je aktuální limit. Pro vytvoření nového úkolu přejděte na <a data-l10n-name="tasks">about:smartwindowtasks</a> a smažte ten, který již nepotřebujete.
+       *[other] Máte { $count } aktivních sledovacích úkolů, což je aktuální limit. Pro vytvoření nového úkolu přejděte na <a data-l10n-name="tasks">about:smartwindowtasks</a> a smažte ten, který již nepotřebujete.
+    }
+smartwindow-tasks-chat-setup = Vytvořme úkol, který bude tuto stránku sledovat. Čím podrobněji popíšete, co hledáte, tím lépe.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Tuto stránku nemohu sledovat — sledování funguje jen na běžných webových stránkách, ne na interních stránkách aplikace { -brand-short-name }.<br/>
+    Otevřete stránku, kterou chcete kontrolovat, a zadejte na ní { $command }.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sledování stránky
