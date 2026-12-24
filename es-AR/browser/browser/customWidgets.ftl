@@ -106,3 +106,27 @@ widget-placeholder-dismiss-button =
 
 widget-studio-sign-in-button =
     .label = Iniciar sesión
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Un seguidor de hábitos con calendario
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Este mes
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Inicie sesión nuevamente para crear o editar widgets.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } está listo para usar.
+    .title = El widget está listo
+custom-widgets-notification-failed =
+    .body = Abrir widgets personalizados para ver qué pasó.
+    .title = No se pudo crear el widget
