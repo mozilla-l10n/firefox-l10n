@@ -1043,7 +1043,7 @@ search-keyword-warning-bookmark = Şu anda bir yer imi tarafından kullanılan b
 #   $name (string) - Name of a search engine.
 edit-engine-name-warning-duplicate = “{ $name }” adında bir arama motoru zaten var. Lütfen başka bir ad seçin.
 remove-engine-confirmation = Bu arama motorunu silmek istediğinizden emin misiniz?
-remove-engine-remove = Sil
+remove-engine-remove = Kaldır
 remove-addon-engine-alert = Bu arama motorunu silebilmek için ilgili eklentiyi kaldırın.
 search-engine-group =
     .label = Varsayılan arama motoru
@@ -2488,7 +2488,7 @@ preferences-etp-rfp-warning-message =
     .message = Resist Fingerprinting (RFP) özelliğini kullanıyorsunuz. { -brand-short-name } tarayıcısının bazı parmak izi koruma ayarlarını değiştiren bu özellik bazı sitelerin bozulmasına yol açabilir.
 preferences-etp-level-warning-message =
     .heading = Dikkat! Bazı siteler beklenildiği gibi çalışmayabilir.
-    .message = Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site sorununu düzelt” seçeneğini kullanmayı veya o sitede izlenme korumasını kapatmayı deneyin.
+    .message = Bazı siteler özelliklerine veya içeriklerine takip kodları yerleştirir. { -brand-short-name } bunları engellediğinde site bozuk görünebilir. “Site sorununu gider” seçeneğini kullanmayı veya o sitede izlenme korumasını kapatmayı deneyin.
 preferences-etp-manage-exceptions-button =
     .description = Gelişmiş izlenme korumasının kapalı olacağı siteleri yönetin.
     .label = İstisnaları yönet

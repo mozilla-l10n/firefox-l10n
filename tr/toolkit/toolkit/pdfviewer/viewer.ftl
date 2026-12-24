@@ -407,7 +407,6 @@ pdfjs-editor-comments-sidebar-no-comments-link = Daha fazla bilgi alın
 
 ## Alt-text dialog
 
-pdfjs-editor-alt-text-button-label = Alternatif metin
 pdfjs-editor-alt-text-edit-button =
     .aria-label = Alternatif metni düzenle
 pdfjs-editor-alt-text-dialog-label = Bir seçenek seçin
