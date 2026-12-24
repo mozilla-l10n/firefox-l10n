@@ -8,7 +8,7 @@
 places-bookmarks-menu-folder-title = Lañser ar sinedoù
 places-bookmarks-toolbar-folder-title = Barrenn ostilhoù ar sinedoù
 places-other-bookmarks-folder-title = Sinedoù all
-places-tags-folder-title = Klavioù
+places-tags-folder-title = Tikedennoù
 places-mobile-bookmarks-folder-title = Sinedoù hezoug
 places-organizer-query-history = Roll istor
 places-organizer-query-downloads = Pellgargadurioù
@@ -18,6 +18,16 @@ places-organizer-query-all-bookmarks = An holl sinedoù
 
 places-history-age-today = Hiziv
 places-history-age-yesterday = Dec’h
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] An { $days } deiz diwezhañ
+        [two] An { $days } zeiz diwezhañ
+        [few] An { $days } deiz diwezhañ
+        [many] Ar { $days } deiz diwezhañ
+       *[other] Ar { $days } deiz diwezhañ
+    }
 places-history-age-this-month = Ar miz-mañ
 
 ##
