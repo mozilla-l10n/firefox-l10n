@@ -315,6 +315,11 @@ restored-from-backup-error-primary-button = Serriñ
 
 ## First Run Onboarding refresh strings
 
+onboarding-refresh-ai-killswitch-use-body = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
 onboarding-refresh-ai-killswitch-block-notice-link = Kaout muioc’h a vunudoù
 onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
 

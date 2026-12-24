@@ -18,6 +18,7 @@ content-sharing-modal-copy-link =
     .label = Eilañ an ere
 content-sharing-modal-sign-in-2 =
     .label = Kennaskit evit rannañ
+content-sharing-modal-title-2 = Rannit ar pajennoù-mañ gant n’eus forzh piv
 # Variables:
 #   $count (Number) - The maximum number of pages a user can share at one time
 content-sharing-modal-too-many-pages =

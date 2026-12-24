@@ -11,12 +11,15 @@
 ##   $extension (String): replaced with the localized name of the extension.
 
 webext-perms-sideload-header = { $extension } ouzhpennet
+webext-perms-optional-perms-header2 = Emañ { $extension } o c’houlenn aotreoù ouzhpenn.
 webext-perms-header2 = Ouzhpennañ { $extension }
 
 ## Headers used in the webextension permissions dialog, inside the content.
 
+webext-perms-header-optional-settings = Arventennoù diret:
 webext-perms-header-update-required-perms = Aotreoù rekis nevez:
 webext-perms-header-optional-required-perms = Aotreoù nevez:
+webext-perms-header-data-collection-is-none = Dastum ar roadennoù:
 
 ##
 

@@ -37,4 +37,10 @@ webext-perms-description-webNavigation = Haeziñ oberiantiz ar merdeer e-pad ar 
 ## This is used when the data collection permissions are required.
 
 webext-perms-description-data-short-bookmarksInfo = sinedoù
+webext-perms-description-data-short-browsingActivity = oberiantiz merdeiñ
 webext-perms-description-data-short-financialAndPaymentInfo = titouroù arc’hant ha paeañ
+webext-perms-description-data-short-healthInfo = titouroù yec’hed
+webext-perms-description-data-short-locationInfo = lec’hiadur
+webext-perms-description-data-short-searchTerms = termenoù klask
+webext-perms-description-data-short-websiteActivity = oberiantiz al lec’hienn
+webext-perms-description-data-short-websiteContent = endalc’had al lec’hienn
