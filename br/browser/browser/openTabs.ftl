@@ -4,3 +4,7 @@
 
 opentabs-search-text-box =
     .placeholder = Klask en ivinelloù
+# Variables:
+#   $query (String) - The search query used for searching through open tabs.
+opentabs-search-results-header =
+    .heading = Disoc’hoù ar c’hlask evit “{ $query }”
