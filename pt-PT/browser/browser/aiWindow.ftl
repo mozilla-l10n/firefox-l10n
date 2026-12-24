@@ -849,3 +849,19 @@ smartwindow-tasks-history-error-content-extraction = Esta página não pôde ser
 smartwindow-tasks-history-error-canceled = Parou esta verificação antes da mesma terminar, pelo que nada foi comparado.
 smartwindow-tasks-history-error-interrupted = O { -brand-short-name } fechou enquanto esta verificação estava a decorrer, pelo que nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
 smartwindow-tasks-history-error-model = O { -smart-window-brand-name } não conseguiu aceder ao serviço que lê as páginas. Nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
+smartwindow-tasks-history-error-prompt-load = O { -smart-window-brand-name } não conseguiu carregar as instruções para esta verificação, pelo que nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
+smartwindow-tasks-history-error-unknown = Algo correu mal do nosso lado e esta verificação não foi executada. Nada foi comparado.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Tarefas
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = monitorizar
+smartbar-command-watch-description = Receba notificações quando as páginas forem alteradas
