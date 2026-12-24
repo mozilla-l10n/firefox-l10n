@@ -5,4 +5,5 @@
 
 ## The about:pdf#features page.
 
+about-pdf-feature-organize-heading = Renkañ ar pajennoù
 about-pdf-feature-signatures-heading = Enrollañ ar sinadurioù

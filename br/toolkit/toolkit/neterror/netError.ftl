@@ -199,6 +199,7 @@ neterror-response-status-code = Kod fazi: { $responsestatus } { $responsestatust
 ## Variables:
 ##   $hostname (String) - Hostname of the website to which the user was trying to connect.
 
+fp-neterror-blocked-by-policy-intro = Stanket eo bet ar bajenn pe al lec’hienn-mañ gant hoc’h aozadur.
 fp-neterror-vpn-error-title = Ne c’haller ket kennaskañ ouzh ar VPN
 fp-neterror-vpn-error-description = Klaskit en-dro en un nebeut munutennoù.
 fp-neterror-vpn-error-continue-button = Kenderc’hel hep VPN

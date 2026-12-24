@@ -23,6 +23,7 @@ firefoxview-syncedtabs-synctabs-header = Hizivait hoc’h arventennoù goubreda�
 firefoxview-syncedtabs-synctabs-description = Evit gwelet ivinelloù eus trevnadoù all ho peus ezhomm da c'houbredañ hoc’h ivinelloù digor.
 firefoxview-syncedtabs-loading-header = O c'houbredañ
 firefoxview-tabpickup-fxa-admin-disabled-header = Diweredekaet eo bet ar c'houbredañ gant hoc'h aozadur
+firefoxview-tabpickup-fxa-disabled-by-policy-description-2 = Stanket eo bet an arc’hwel-mañ gant hoc’h aozadur.
 firefoxview-tabpickup-network-offline-header = Gweredekait oc'h kennasket mat ouzh internet
 firefoxview-tabpickup-network-offline-description = Ma implijit ur maltouter pe ur proksi, gwiriit en deus { -brand-short-name } an aotre da vont war ar web.
 firefoxview-tabpickup-network-offline-primarybutton = Klask en-dro

@@ -80,6 +80,10 @@ perplexity-callout-secondary-label-2 = Komprenet am eus
 # Opens Mozilla accounts sign-up page
 fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
+## Windows 10 EoS Sync messages group 1 callouts
+
+windows-10-eos-sync-tour-title-2 = Bezit prest evit Windows 11.
+
 ## Closed-browser web notifications callout
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.

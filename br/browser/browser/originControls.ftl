@@ -32,6 +32,8 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = Ne c'hall ket lenn pe kemmañ roadennoù war al lec'hienn-se
 origin-controls-state-quarantined = N’eo ket aotreet gant { -vendor-short-name } war al lec’hienn-mañ
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = N’eo ket aotreet war al lec’hienn-mañ gant hoc’h aozadur
 origin-controls-state-always-on = Bepred e c'hall lenn pe kemmañ roadennoù war al lec'hienn-se
 origin-controls-state-when-clicked = Aotren rediet evit lenn ha kemmañ ar roadennoù
 origin-controls-state-hover-run-visit-only = Aotren an dro-mañ hepken

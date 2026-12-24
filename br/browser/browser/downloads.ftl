@@ -303,6 +303,7 @@ downloads-blocked-malware = Ur virus pe ur meziant spiañ zo e-barzh ar restr.
 downloads-blocked-potentially-unwanted = Mekaet e vefe hoc'h urzhiataer gant ar restr-mañ.
 downloads-blocked-potentially-insecure = Neket bet pellgarget ar restr: danvez riskl diogelroez
 downloads-blocked-uncommon = Da gustum ne vez ket pellgarget ar restr-mañ.
+downloads-blocked-by-content-analysis = Stanket eo bet ar restr-mañ gant hoc’h aozadur.
 
 ## These strings are displayed in the dialog shown when the user asks a blocked
 ## download to be unblocked, and in the details sub-panel of the Downloads
