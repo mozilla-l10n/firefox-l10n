@@ -118,7 +118,7 @@ permissions-exceptions-https-only-desc2 = U kunt de Alleen-HTTPS-modus voor spec
 
 permissions-exceptions-popup-window3 =
     .style = { permissions-window2.style }
-    .title = Toegestane websites - pop-ups en doorleidingen van derden
+    .title = Websites met toestemming - pop-ups en omleidingen van derden
 permissions-exceptions-popup-desc2 = U kunt opgeven welke websites pop-upvensters mogen openen en door frames van derden mogen worden doorgestuurd.
 
 ## Exceptions - Saved Passwords
