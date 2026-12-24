@@ -59,3 +59,4 @@ toolbox-local-mode-notice-always-hide = Wěcej njepokazaś
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Pókšacujśo z glědanim
+toolbox-onboarding-page-accept-button = Riziko akceptěrowaś a rědy wuwijarjow wócyniś
