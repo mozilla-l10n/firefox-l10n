@@ -25,12 +25,12 @@ layout-scroll-linked-effect-found = Zdá se, že tento web používá efekt pozi
 # technical terms.
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
-layout-principal-writing-mode-propagation-warning = Při vykreslování prvku <html> se použité hodnoty vlastností CSS ”writing-mode”, ”direction” a ”text-orientation” prvku <html> přebírají z vypočtených hodnot prvku <body>, nikoli z vlastních hodnot prvku <html>. Zvažte nastavení těchto vlastností na pseudotřídě CSS :root. Další informace naleznete v části ”The Principal Writing Mode” na adrese { $url }.
+layout-principal-writing-mode-propagation-warning = Při vykreslování prvku <html> se použité hodnoty vlastností CSS „writing-mode“, „direction“ a „text-orientation“ prvku <html> přebírají z vypočtených hodnot prvku <body>, nikoli z vlastních hodnot prvku <html>. Zvažte nastavení těchto vlastností na pseudotřídě CSS :root. Další informace naleznete v části „The Principal Writing Mode“ na adrese { $url }.
 # Variables:
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
 #   $total (Number) - Total distance adjusted, in CSS pixels.
-layout-scroll-anchoring-disabled-in-container = Ukotvení rolování bylo v kontejneru procházení zakázáno kvůli příliš mnoha po sobě jdoucím úpravám ({ $adjustments }) s příliš malou celkovou vzdáleností ({ $average } px průměr, { $total } px celkem).
+layout-scroll-anchoring-disabled-in-container = Ukotvení rolování bylo v kontejneru rolování zakázáno kvůli příliš mnoha po sobě jdoucím úpravám ({ $adjustments }) s příliš malou celkovou vzdáleností ({ $average } px průměr, { $total } px celkem).
 layout-forced-layout-start = Rozvržení bylo vynuceno před úplným načtením stránky. Pokud ještě nejsou načteny šablony stylů, může to způsobit probliknutí obsahu bez stylu.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
@@ -49,10 +49,10 @@ layout-compositor-animation-warning-content-too-large = Animaci nelze spustit, p
 layout-compositor-animation-warning-non-scaling-stroke = Animace ‘transform’ u obsahu, který obsahuje prvky bez škálovatelnosti, nejsou v kompozitoru podporované
 layout-compositor-animation-warning-transform-svg = Animace „transform“ na prvcích se SVG transformacemi nelze spustit
 layout-compositor-animation-warning-transform-frame-inactive = Animaci nelze spustit, protože rámec nebyl označen jako aktivní pro „transform“ animace
-layout-compositor-animation-warning-transform-blocked-by-important-rules = Animaci vlastnosti ‘transform‘ nelze spustit v kompozitoru, protože vlastnosti související s transformací jsou přepsány pravidly !important
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Animaci vlastnosti „transform“ nelze spustit v kompozitoru, protože vlastnosti související s transformací jsou přepsány pravidly !important
 layout-compositor-animation-warning-opacity-frame-inactive = Animaci nelze spustit, protože rámec nebyl označen jako aktivní pro „opacity“ animace
 layout-compositor-animation-warning-has-rendering-observer = Animaci nelze spustit, protože má prvek nastaven observer překreslování (-moz-element nebo SVG clipping/masking)
-layout-compositor-animation-warning-has-current-color = Animace ’background-color’ nelze spustit v kompozitoru s klíčovým rámcem ’current-color’.
+layout-compositor-animation-warning-has-current-color = Animace ‘background-color’ nelze spustit v kompozitoru s klíčovým rámcem ‘current-color’.
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animace potenciální kotvy ani jejích předků nelze spustit v kompozitoru
 
 ## CSS parser errors, reported in the web console.

@@ -64,7 +64,7 @@ user-context-color-pink =
 user-context-color-purple =
     .label = Fialová
 user-context-color-violet =
-    .label = Fialová
+    .label = Fialková
 user-context-color-gray =
     .label = Šedá
 

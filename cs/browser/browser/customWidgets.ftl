@@ -99,6 +99,15 @@ widget-composer-tip =
 widget-composer-tip-describe = Popište, co má dělat a zobrazovat, například: „Sleduj, co čtu, počínaje Drakulou. Zobrazuj postup ve čtení a hodnocení.“
 widget-composer-tip-refine = Widget můžete dále upravovat i po jeho vytvoření.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Plán zavlažování rostlin
+    .prompt = Vytvoř plán zalévání rostlin, který dnes začíná třemi rostlinami: monstera každých 7 dní, bazalka každé 2 dny a kaktus každé 3 týdny. Mohu přidávat, upravovat a odstraňovat rostliny a odškrtávat ty, které jsem zalil.
+
 ##
 
 # Labels the placeholder of a widget being made.

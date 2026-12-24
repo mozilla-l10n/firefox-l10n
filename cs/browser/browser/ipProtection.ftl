@@ -210,6 +210,31 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Nastavení
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Zapnout VPN automaticky?
+    .message = VPN se zapne při každém spuštění aplikace { -brand-short-name }.
+ip-protection-auto-on-promo-button = Použít toto nastavení
+ip-protection-auto-on-promo-success =
+    .heading = Uloženo. VPN se zapne při každém spuštění aplikace { -brand-short-name }
+    .message = Toto můžete kdykoli změnit v nastavení.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Nastavte pravidla pro automatické zapnutí nebo vypnutí VPN.
+    .label = Spravovat pravidla VPN
+ip-protection-browser-rules-section =
+    .description = Nastavte si pravidla pro fungování VPN v aplikaci { -brand-short-name }. Vždy platí prvně pravidla pro vaši webovou stránku.
+    .label = Pravidla pro prohlížeč
+ip-protection-auto-on-toggle =
+    .label =
+        { -brand-short-name.case-status ->
+            [with-cases] Při každém spuštění { -brand-short-name(case: "gen") } zapnout VPN
+           *[no-cases] Při každém spuštění aplikace { -brand-short-name } zapnout VPN
+        }
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN je zapnutá

@@ -64,7 +64,7 @@ about-sync-log-row-error =
 #   $value (number) - The amount of data (e.g. "12.3").
 #   $unit (string) - The unit of data (e.g. "KB").
 about-sync-log-row-size = { $value } { $unit }
-about-sync-log-empty = Nebyly zaznamenány žádné záznamy synchronizace.
+about-sync-log-empty = Nebyly zaznamenány žádné protokoly synchronizace.
 about-sync-log-empty-filtered = Žádný protokol neodpovídá aktuálnímu filtru.
 
 ## Inline viewer
