@@ -11,6 +11,9 @@ ipprotection-button =
 
 ##
 
+# The word "Beta" is intended to be uppercase in the experiment label.
+ipprotection-experiment-badge =
+    .label = BETA
 ipprotection-help-button =
     .tooltiptext = Digeriñ pajenn skoazell ar VPN
 ipprotection-title = VPN

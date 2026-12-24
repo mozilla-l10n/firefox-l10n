@@ -469,6 +469,8 @@ tab-context-separate-split-view-alt =
     .label = Disrannañ an ivinelloù
     .accesskey = i
 tab-context-badge-new = Nevez
+# The label of a badge shown in menu items to call out features that are in beta.
+tab-context-badge-beta = Beta
 
 ## Manage Split View (icon in the address bar & three-dot menu in the footer)
 

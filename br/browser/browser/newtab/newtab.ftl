@@ -605,6 +605,8 @@ newtab-report-submit = Kas
 # A simple label next to the default list name letting users know this is a new / beta feature
 newtab-widget-lists-label-new =
     .label = Nevez
+newtab-widget-lists-label-beta =
+    .label = Beta
 newtab-widget-task-list-menu-copy = Eilañ
 newtab-widget-lists-menu-edit = Kemmañ anv ar roll
 newtab-widget-lists-menu-edit2 =

@@ -324,6 +324,8 @@ quickactions-restart = Adloc'hañ { -brand-short-name }
 quickactions-cmd-restart = adloc'hañ
 # Opens the screenshot tool
 quickactions-screenshot3 = Kemer un dapadenn-skramm
+# Opens about:translations
+quickactions-translate = Treiñ
 quickactions-cmd-translate = treiñ
 # Opens about:preferences
 quickactions-settings2 = Merañ an arventennoù
