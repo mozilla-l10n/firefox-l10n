@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = Барлық бетбелгілер
 
 places-history-age-today = Бүгін
 places-history-age-yesterday = Кеше
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Соңғы { $days } күн
+       *[other] Соңғы { $days } күн
+    }
 places-history-age-this-month = Осы ай
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] { $months } айдан бұрын
+       *[other] { $months } айдан бұрын
+    }
 
 ##
 

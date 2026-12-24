@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Мәтінді таңдағанда бұл мәзір көрсетілмейді. Оны қайта көрсету үшін Баптаулар <span data-l10n-name="chevron"></span> Беттер және шолу бөліміне өтіңіз.
 genai-more-actions-manage-settings =
     .label = Баптауларды басқару
+genai-more-actions-turn-off =
+    .label = Қосымша әрекеттер мәзірін сөндіру
 genai-selection-callout-title = Әрекетті таңдау үшін мәтінді таңдаңыз
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Таңдалған мәтінді іздеуге не көшіруге болады. Қандай әрекеттер көрсетілетінін <span data-l10n-name="more-actions">•••</span> мәзірінен таңдаңыз.
