@@ -325,6 +325,8 @@ ai-smart-form-fill-field-fallback-label =
     .label = Maezienn
 ai-smart-form-fill-cancel-review-button =
     .label = Nullañ
+ai-smart-form-fill-no-changes-heading = Netra zo bet ouzhpennet d’ar furmskrid
+ai-smart-form-fill-no-suggestions-heading = Kinnig ebet kavet
 ai-smart-form-fill-try-again-button =
     .label = Klask en-dro
 
@@ -435,6 +437,8 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Disoc’h
 smartwindow-tasks-details-pages = Pajennoù da evezhiañ
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Kemenn din pa
 
 ## Status chip shown on a task
 

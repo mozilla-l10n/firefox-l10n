@@ -115,6 +115,10 @@ fxa-menu-sync-status-turn-on-button-aria-label = Gweredekaat
 # Shown as a secondary label under "Sync is Off" when the user needs to sign in
 # (again) for sync to work.
 fxa-menu-sync-off-signin-description = Kennaskañ evit goubredañ
+# Sync is a verb, short for synchronize.
+# Variables:
+#   $deviceName (String): The name of the local device.
+fxa-menu-sync-device-now = Goubredañ { $deviceName } bremañ
 fxa-menu-manage-sync-settings =
     .label = Merañ an arventennoù goubredañ
 fxa-menu-add-device =

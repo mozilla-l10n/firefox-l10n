@@ -493,6 +493,8 @@ newtab-weather-menu-temperature-option-celsius = Celsius
 newtab-weather-menu-change-temperature-units-fahrenheit = Lakaat e Fahrenheit
 newtab-weather-menu-change-temperature-units-celsius = Lakaat e Celsius
 newtab-weather-menu-learn-more = Gouzout hiroc’h
+newtab-weather-opt-in-yes =
+    .label = Ya
 # We'll be showing static (fake) weather data if the user has not opted in to using their location
 newtab-weather-static-city = Evrog Nevez
 

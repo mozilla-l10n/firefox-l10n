@@ -430,6 +430,7 @@ identity-description-passive-loaded-insecure2 = Endalc'hadoù el lec'hienn-mañ 
 identity-description-passive-loaded-mixed2 = Daoust m’eo bet stanked endalc’hadoù gant { -brand-short-name } e chom endalc’hadoù arvarus er bajennad (skeudennoù, da skouer).
 identity-description-active-loaded = Endalc'hadoù arvarus a zo el lec'hienn (skriptoù, da skouer) ha n'eo ket prevez ho kennask.
 identity-description-active-loaded-insecure = Gallout a ra an titouroù rannet gant al lec'hienn bezañ gwelet gant tud all (evel gerioù-tremen, kemennadennoù, kartennoù gred, hag all.).
+identity-description-tls-key-logging-heading = Marteze n’eo ket prevez ho kennask
 identity-more-info-link-text =
     .label = Muioc'h a stlennoù
 # Variables:
@@ -1326,6 +1327,10 @@ tabs-toolbar-list-all-tabs =
 restore-session-startup-suggestion-message = <strong>Digeriñ an ivinelloù kent?</strong> Gallout a rit assav hoc'h estez kent adalek al lañser arload { -brand-short-name } <img data-l10n-name="icon"/>, dindan Roll istor
 restore-session-startup-suggestion-button = Diskouez din penaos ober
 
+## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
+
+filepicker-blocked-infobar = Stanket eo bet ar restroù lec’hel war an urzhiataer-mañ gant hoc’h aozadur.
+
 ## Address bar result shown when someone who used the Extensions and Themes
 ## keyboard shortcut presses that shortcut after it moved to Search Tabs.
 ## Variables:
@@ -1495,6 +1500,7 @@ process-hang-stop-button =
 
 ## The urlbar trust icon & panel
 
+trustpanel-connection-label-insecure = N’eo ket diarvar ar c’hennask
 trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
 trustpanel-delete-site-data-button = Dilemel roadennoù al lec’hiennoù
 trustpanel-manage-settings-button = Merañ an arventennoù
