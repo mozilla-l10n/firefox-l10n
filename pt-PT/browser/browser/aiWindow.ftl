@@ -834,3 +834,6 @@ smartwindow-tasks-history-could-not-check = Não foi possível verificar
 smartwindow-tasks-history-error-network = O { -smart-window-brand-name } não conseguiu ligar a esta página, pelo que nada foi comparado. Esta tarefa irá tentar novamente na próxima hora agendada.
 smartwindow-tasks-history-error-timeout = A página demorou demasiado para responder. Esta tarefa irá tentar novamente na próxima hora agendada.
 smartwindow-tasks-history-error-budget = O { -smart-window-brand-name } alcançou o seu limite de verificação semanal. Esta tarefa irá tentar novamente na próxima hora agendada.
+smartwindow-tasks-history-error-rate-limit = O { -smart-window-brand-name } atingiu, por agora, o limite de pedidos. Esta tarefa voltará a tentar à próxima hora agendada.
+smartwindow-tasks-history-error-too-large = A página tinha demasiado conteúdo para comparar numa única verificação. Esta tarefa voltará a tentar na próxima hora agendada.
+smartwindow-tasks-history-error-capacity = O { -smart-window-brand-name } atingiu o limite de capacidade. Esta tarefa voltará a tentar na próxima hora agendada.
