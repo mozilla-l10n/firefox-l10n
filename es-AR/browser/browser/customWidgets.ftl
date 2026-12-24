@@ -101,3 +101,8 @@ widget-placeholder-retry-button =
 # Dismisses the error of a widget that couldn’t be made and reopens its prompt.
 widget-placeholder-dismiss-button =
     .label = Cancelar
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-button =
+    .label = Iniciar sesión
