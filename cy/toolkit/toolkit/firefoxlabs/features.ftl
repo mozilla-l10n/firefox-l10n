@@ -108,4 +108,4 @@ experimental-features-copy-clean-link-description = Yn sgwrio blerwch a thracwyr
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Teclynnau personol
-experimental-features-custom-widgets-description = Adeiladwch teclynnau ar gyfer eich tudalen cartref neu'ch bar ochr trwy ddisgrifio'r hyn rydych chi ei eisiau, fel olrheiniwr arferion neu rifydd geiriau. Er mwyn eich preifatrwydd, does gan Mozilla ddim  mynediad i'ch teclynnau.<br/><a data-l10n-name="learn-more">Dysgu rhagor</a><br/><a data-l10n-name="connect">Rhannu adborth</a>
+experimental-features-custom-widgets-description = Adeiladwch declynnau fel olrheiniwr arferion neu rifydd geiriau ar gyfer eich tudalen cartref neu'ch bar ochr trwy ddisgrifio'r hyn rydych chi ei eisiau. Er mwyn sicrhau eich preifatrwydd, does gan Mozilla ddim  mynediad i'ch teclynnau.<br/><a data-l10n-name="learn-more">Dysgu rhagor</a><br/><a data-l10n-name="connect">Rhannu adborth</a>
