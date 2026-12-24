@@ -114,6 +114,3 @@ pippki-get-pkcs12-password-message = Lütfen bu sertifika yedeğini şifrelemek 
 
 protected-auth-window =
     .title = Korumalı kimlik doğrulama
-# Variables:
-# $tokenName (String) - The name of the token to authenticate to (for example, “OS Client Cert Token (Modern)”)
-protected-auth-prompt = Lütfen güvenlik cihazınızda ({ $tokenName }) kimliğinizi doğrulayın. Bunun nasıl yapılacağı cihaza bağlıdır. (Örneğin parmak izi okuyucu kullanmanız veya tuş takımıyla bir kod girmeniz gerekebilir.)
