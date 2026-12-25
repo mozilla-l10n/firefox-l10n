@@ -95,14 +95,14 @@ neterror-short-desc-proxy-resolve-failure = Neizdevās atrast norādīto starpni
 neterror-short-desc-proxy-connect-failure = Neizdevās pieslēgties norādītajam starpniekserverim. Lūgums pārbaudīt starpniekservera iestatījumus un mēģināt vēlreiz.
 neterror-short-desc-unsafe-content-type = Lapu, kuru mēģināt aplūkot, nevar parādīt, jo tā satur faila tipu, ko nav droši atvērt. Lūdzu sazinieties ar lapas autoriem un informējiet viņus par šo problēmu.
 neterror-short-desc-addon-blocked = Vietne ir liegta jūsu drošības labad.
-neterror-short-desc-csp-blocked = Šīs lapas satura drošības politika liedz to ievietot šeit šādā veidā.
+neterror-short-desc-csp-blocked = Šai lapai ir satura drošības pamatnostādne, kas liedz to ielādēt šādā veidā.
 neterror-short-desc-xfo-blocked = Šai lapai ir X-Frame-Options politika, kas neļauj to ielādēt šajā kontekstā.
 neterror-short-desc-inadequate-security = Tīmekļvietne mēģināja vienoties par nepiemērotu drošības līmeni.
 neterror-short-desc-network-protocol-error = { -brand-short-name } ir pieredzējis tīkla protokola pārkāpumu, kuru nevar labot.
 neterror-short-desc-http-auth-scheme-disabled = Vietnes pieprasītais autentificēšanās veids ir atspējots savienojuma iestatījumos.
 neterror-short-desc-basic-http-auth-disabled = Kāds, kas izliekas par vietnes īpašnieku, varētu mēģināt nozagt jūsu informāciju. Iespējams, ka jūsu savienojuma iestatījumi ir nepareizi iestatīti.
 neterror-short-desc-denied-port-access = Drošības apsvērumu dēļ, pieeja šim porta numuram nav atļauta.
-neterror-short-desc-coop-coep = Šī lapa nav ielādēta, jo izskatās, ka drošības konfigurācija neatbilst iepriekšējai lapai.
+neterror-short-desc-coop-coep = Šī lapa netika ielādēta, jo šķiet, ka drošības konfigurācija neatbilst iepriekšējai lapai.
 
 ## Short descriptions of page load errors
 ## Variables:
