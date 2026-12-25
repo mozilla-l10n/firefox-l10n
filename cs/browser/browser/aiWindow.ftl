@@ -871,6 +871,11 @@ smartwindow-tasks-history-error-upstream-rate-limit = Funkce { -smart-window-bra
 smartwindow-tasks-history-error-connection-blocked = Funkce { -smart-window-brand-name } dočasně zablokovala požadavky z vašeho připojení. Úloha se o kontrolu znovu pokusí v příštím naplánovaném termínu.
 smartwindow-tasks-history-error-request-blocked = Funkce { -smart-window-brand-name } tento požadavek z bezpečnostních důvodů zablokovala. Úloha se o něj znovu pokusí v příštím naplánovaném termínu.
 smartwindow-tasks-history-error-request = Funkce { -smart-window-brand-name } tento požadavek nedokázala zpracovat. Úkol se o to znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-service-budget = Funkce { -smart-window-brand-name } vyčerpala limit využití. Úloha se spustí znovu v příštím naplánovaném termínu.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = Funkce { -smart-window-brand-name } vyžaduje přihlášení k účtu { -mozilla-account-brand-name(capitalization: "sentence") }, proto se nic neporovnalo. Po přihlášení by už další kontrola měla proběhnout úspěšně.
+smartwindow-tasks-history-error-content-extraction = Tuto stránku se nepodařilo načíst — mohla být přesunuta nebo odstraněna. Zkontrolujte adresu uloženou u tohoto úkolu.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
