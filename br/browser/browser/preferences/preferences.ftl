@@ -218,6 +218,10 @@ browser-layout-horizontal-tabs2 =
     .description = Ivinelloù e krec’h ar prenestr
     .label = Ivinelloù a-blaen
     .title = Ivinelloù e krec’h ar prenestr
+browser-layout-vertical-tabs2 =
+    .description = Ivinelloù er varrenn gostez
+    .label = Ivinelloù a-serzh
+    .title = Ivinelloù er varrenn gostez
 
 ## Languages page
 
@@ -458,6 +462,9 @@ browsing-use-autoscroll =
 browsing-use-smooth-scrolling =
     .label = Arverañ an dibunañ flour
     .accesskey = r
+browsing-gtk-use-non-overlay-scrollbars =
+    .label = Bepred diskouez ar barrennoù dibunañ
+    .accesskey = o
 browsing-always-underline-links =
     .label = Atav islinennañ al liammoù
     .accesskey = i
