@@ -299,11 +299,23 @@ containers-delete-alert-title = Excluir contêiner { $name }?
 #   $tabCount (number) - Number of tabs open in the container that will be closed.
 containers-delete-alert-msg-with-tabs =
     { $tabCount ->
-        [one] O { -brand-short-name } vai fechar a aba aberta neste contêiner e limpar seus cookies e dados de sites. Sua sessão de acesso será encerrada nos sites que você estava usando neste contêiner.
-       *[other] O { -brand-short-name } vai fechar as { $tabCount } abas abertas neste contêiner e limpar seus cookies e dados de sites. Sua sessão de acesso será encerrada nos sites que você estava usando neste contêiner.
+        [one] O { -brand-short-name } vai fechar a aba aberta neste contêiner e limpar seus cookies e dados de sites. Suas sessões de acesso serão encerradas nos sites que estava usando neste contêiner.
+       *[other] O { -brand-short-name } vai fechar as { $tabCount } abas abertas neste contêiner e limpar seus cookies e dados de sites. Suas sessões de acesso serão encerradas nos sites que estava usando neste contêiner.
     }
 containers-delete-alert-msg = O { -brand-short-name } vai limpar os cookies e dados de sites deste contêiner. Suas sessões de acesso serão encerradas nos sites que estava usando neste contêiner.
 containers-delete-alert-ok-button = Excluir
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = O histórico de navegação deste contêiner será mantido fora dos contêineres, a menos que você escolha excluir.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Excluir também o histórico de navegação deste contêiner ({ $pageCount } página)
+       *[other] Excluir também o histórico de navegação deste contêiner ({ $pageCount } páginas)
+    }
 containers-remove-alert-title = Remover este contêiner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1088,6 +1100,9 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Adicionar site
     .accesskey = s
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Inclusive subdomínios
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =
@@ -2020,7 +2035,10 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
+notifications-announce-always = { $site } definido como Sempre
+notifications-announce-allow = { $site } definido como Permitir
 notifications-announce-when-open = { $site } configurado para enquanto o { -brand-short-name } estiver aberto
+notifications-announce-never = { $site } definido como Nunca
 notifications-announce-removed = { $site } removido
 
 ## Privacy Section - Data Collection
@@ -2241,6 +2259,7 @@ preferences-doh-status-item-off-reasons =
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
 preferences-doh-off-reason-region = DNS sobre HTTPS automático ainda não está disponível em { $region }.
 preferences-doh-off-reason-region-unknown = O { -brand-short-name } não conseguiu determinar sua região.
+preferences-doh-off-reason-user = Você escolheu abaixo a opção Desativar.
 preferences-doh-off-reason-manual = Uma preferência em about:config substitui a configuração automática.
 preferences-doh-off-reason-pending = O { -brand-short-name } ainda está verificando sua rede.
 # Variables:

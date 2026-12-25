@@ -269,6 +269,11 @@ ip-protection-learn-more = Saznaj više
 ip-protection-not-opted-in-4 =
     .heading = Isprobaj ugrađeni VPN { -brand-short-name(case: "gen") }
     .message = Pregledavaj uz dodatnu zaštitu skrivanjem tvoje lokacije.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ip-protection-not-opted-in-inclusions-enabled =
+    .heading = Želiš isprobati
+    .message = Dobij { $maxUsage } GB besplatno svaki mjesec i odaberi koje web-stranice koriste VPN.
 ip-protection-not-opted-in-button = Započni
 # Variables:
 #   $count (number) - The number of sites saved as VPN exclusions.
