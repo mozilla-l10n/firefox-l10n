@@ -457,8 +457,8 @@ performance-group =
 ## Accessibility page
 
 browsing-use-autoscroll =
-    .label = Ober gant an emzibunañ
-    .accesskey = O
+    .label = Ober gant an dibunañ emgefreek
+    .accesskey = e
 browsing-use-smooth-scrolling =
     .label = Arverañ an dibunañ flour
     .accesskey = r
