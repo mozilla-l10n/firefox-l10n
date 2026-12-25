@@ -392,8 +392,22 @@ newtab-custom-settings = Merañ muioc'h a arventennoù
 
 ## New Tab Appearance (browser theme picker)
 
+# Button that opens the full browser theme selection view.
+newtab-appearance-more-themes-button =
+    .label = Gwelout muioc’h a demoù
 # Title of the full theme selection sub-panel, also used as its back button label.
 newtab-appearance-manage-title = Neuzioù { -brand-product-name }
+# Header for the list of the user's already-installed themes in the full theme panel.
+newtab-appearance-your-themes-header = Ho temoù
+# Button that enables an already-installed theme.
+newtab-appearance-enable-theme-button =
+    .label = Gweredekaat
+# Button that disables the active theme and reverts to the default.
+newtab-appearance-disable-theme-button =
+    .label = Diweredekaat
+# Button that installs a theme.
+newtab-appearance-install-theme-button =
+    .label = Staliañ an tem
 
 ## New Tab Wallpapers
 
