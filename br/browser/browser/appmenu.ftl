@@ -319,6 +319,7 @@ appmenuitem-vpn-title2 = Kuzhit ho lec’hiadur gant { -mozilla-vpn-brand-name }
 # Shown in place of appmenuitem-vpn-title2 when the user has signed up for VPN.
 appmenuitem-vpn-title-signed-in1 = Pellgargañ { -mozilla-vpn-brand-name }
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }
+appmenu-services-header = Ma servijoù
 
 ## Profiles panel
 

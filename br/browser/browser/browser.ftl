@@ -341,6 +341,10 @@ quickactions-labs = Digeriñ { -firefoxlabs-brand-name }
 # Tooltip text for the help button shown in the result.
 quickactions-learn-more =
     .title = Gouzout hiroc’h diwar-benn an Oberoù prim
+# Will be shown to users the first configurable number of times
+# they experience actions giving them instructions on how to
+# select the action shown by pressing the tab key.
+press-tab-label = Pouezit war Tab evit diuzañ:
 
 ## Bookmark Panel
 
@@ -1383,6 +1387,15 @@ unified-extensions-button-quarantined =
     .tooltiptext =
         Askouezhioù
         Ul lodenn eus an askouezhioù n'int ket aotreet
+
+## Unified extensions button when some extensions are disabled (e.g. through add-ons blocklist).
+## Note that the new line is intentionally part of the tooltip.
+
+unified-extensions-button-blocklisted =
+    .label = Askouezhioù
+    .tooltiptext =
+        Askouezhioù
+        Lod askouezhioù a zo diweredekaet
 
 ## Private browsing reset button
 

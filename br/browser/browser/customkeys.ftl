@@ -7,6 +7,7 @@
 
 customkeys-title = Berradennoù klavier
 customkeys-search = Klask:
+customkeys-new-key = Pouezit war ar stokell nevez:
 customkeys-file-copy-tab-url = Eilañ URL an ivinell
 customkeys-file-unload-tab = Diskargañ an ivinell
 customkeys-history-reopen-tab = Addigeriñ an ivinell serret da ziwezhañ
@@ -25,6 +26,8 @@ customkeys-key-edit =
 
 ## Shortcut actions
 
+customkeys-key-new =
+    .label = Pouezit war ar stokell nevez:
 # Displayed below the action label (e.g. "Undo") when the shortcut cannot be changed.
 customkeys-key-unchangeable = (n’eo c’hall ket bezañ cheñchet)
 

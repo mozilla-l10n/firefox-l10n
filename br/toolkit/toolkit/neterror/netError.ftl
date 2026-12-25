@@ -86,6 +86,7 @@ neterror-short-desc-deceptive-blocked = Marilhet eo bet ar bajenn-mañ e { $host
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
+neterror-short-desc-connection-failure = Ne c’haller ket sevel ur c’hennask ouzh an dafariad e { $hostAndPort }.
 neterror-short-desc-net-interrupt = Troc'het eo bet ar c'hennask ouzh { $hostAndPort } e-pad ma oa ar bajennad o vezañ karget.
 
 ## Short descriptions of page load errors
