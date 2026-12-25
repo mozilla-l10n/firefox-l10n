@@ -847,6 +847,8 @@ smartwindow-tasks-history-error-content-extraction = Não foi possível ler esta
 smartwindow-tasks-history-error-canceled = Você interrompeu esta verificação antes dela terminar, por isso nada foi comparado.
 smartwindow-tasks-history-error-interrupted = O { -brand-short-name } fechou durante a verificação, por isso nenhuma comparação foi feita. Esta tarefa tentará novamente no próximo horário agendado.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name } não conseguiu acessar o serviço que lê páginas. Nenhuma comparação foi feita. Esta tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } não conseguiu carregar as instruções desta verificação, por isso nenhuma comparação foi feita. A tarefa tentará novamente no próximo horário agendado.
+smartwindow-tasks-history-error-unknown = Ocorreu um erro do nosso lado e esta verificação não foi executada. Nenhuma comparação foi feita.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

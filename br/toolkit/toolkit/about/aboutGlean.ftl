@@ -82,3 +82,7 @@ about-glean-metrics-table-settings-timelines-height = Uhelder
 about-glean-metrics-table-settings-timelines-width = Ledander
 # Label for selection drop-down list containing Pings for selection
 about-glean-store-submitted-pings-select-label = Ping:
+# Header for a section that shows client information
+about-glean-submitted-ping-client-info-title = Titouroù an arval
+# Header for a section that shows Ping information
+about-glean-submitted-ping-ping-info-title = Titouroù ar ping

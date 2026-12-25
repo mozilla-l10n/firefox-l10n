@@ -48,3 +48,21 @@ date-spinner-year-previous =
     .aria-label = Bloaz a-raok
 date-spinner-year-next =
     .aria-label = Bloaz war-lerc'h
+
+## These labels are used by screenreaders and other assistive technology
+## to indicate the type of a value/unit that is being selected within a
+## time spinners on a timepicker dialog
+
+time-spinner-hour-label =
+    .aria-label = Eur
+time-spinner-minute-label =
+    .aria-label = Munutenn
+time-spinner-second-label =
+    .aria-label = Segondenn
+time-spinner-millisecond-label =
+    .aria-label = Milisegondenn
+# For example, in English, when the 24 hours of the day are divided into two
+# periods of 12 hours, the time of the day, or the period of the day is either
+# AM (for 00:00-11:59) or PM (for 12:00-23:59), i.e. noon is 12 PM, midnight - 12 AM
+time-spinner-day-period-label =
+    .aria-label = Prantad an deiz

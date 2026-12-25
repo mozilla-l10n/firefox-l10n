@@ -383,6 +383,14 @@ newtab-confirm-delete-history-p2 = Ne c’haller ket dizober kement-mañ.
 
 newtab-topsite-sponsored = Paeroniet
 
+## Label used by screen readers for pinned top sites
+
+# Variables:
+#   $title (string) - The label or hostname of the site.
+topsite-label-pinned =
+    .aria-label = { $title } (spilhennet)
+    .title = { $title }
+
 ## Top Sites - Web notifications hover card
 
 # Variables:
