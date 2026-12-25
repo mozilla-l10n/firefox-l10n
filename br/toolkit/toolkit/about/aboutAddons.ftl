@@ -190,8 +190,12 @@ addon-updates-manual-updates-found = Gwelout an hizivadurioù hegerz
 
 ## Add-on install/debug strings for page options menu
 
-addon-install-from-file = Staliañ askouezhioù diouzh ar restr...
+addon-install-from-file = Staliañ un askouezh diouzh ur restr...
     .accesskey = i
+# Like `addon-install-from-file` but used when the `extensions.webextensions.prefer-update-over-install-for-existing-addon`
+# pref is set.
+addon-install-or-update-from-file = Staliañ pe hizivaat un askouezh diouzh ur restr...
+    .accesskey = S
 addon-install-from-file-dialog-title = Diuzit an askouezh da vezañ staliet
 addon-install-from-file-filter-name = Askouezhioù
 addon-open-about-debugging = Diveugañ an askouezhioù

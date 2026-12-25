@@ -72,6 +72,7 @@ cfr-doorhanger-bookmark-fxa-link-text = Goubredit ar sinedoù bremañ…
 cfr-doorhanger-bookmark-fxa-close-btn-tooltip =
     .aria-label = Afell serriñ
     .title = Serriñ
+fxa-adoption-primary-button-label = Krouiñ ur gont
 
 ## What's New toolbar button and panel
 

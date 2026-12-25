@@ -419,6 +419,10 @@ update-application-version = Handelv { $version } <a data-l10n-name="learn-more"
 update-history-2 =
     .label = Diskouez roll istor an hizivadurioù
     .accesskey = D
+update-application-installation =
+    .label = Staliadur
+update-application-radio-group =
+    .aria-label = Staliadur
 update-application-auto-2 =
     .label = Staliañ hizivadennoù ent emgefreek (erbedet)
     .accesskey = e
@@ -909,6 +913,8 @@ forms-saved-passwords-2 =
 forms-primary-pw-use =
     .label = Ober gant ur ger-tremen pennañ
     .accesskey = O
+forms-primary-pw-change-2 =
+    .label = Kemmañ ar ger-tremen pennañ
 forms-primary-pw-learn-more-link = Gouzout hiroc’h
 # This string uses the former name of the Primary Password feature
 # ("Master Password" in English) so that the preferences can be found

@@ -84,6 +84,7 @@ fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
 windows-10-eos-sync-new-device-primary-label = Goubredañ bremañ
 windows-10-eos-sync-tour-title-2 = Bezit prest evit Windows 11.
+windows-10-eos-sync-callout-primary-advance-button-label = War-lerc’h
 
 ## Tab Groups Onboarding Strings
 ## These strings appear in a callout shown to users to introduce tab groups,

@@ -16,16 +16,16 @@ certmgr-mine = Testenioù hoc'h eus a-berzh an aozadurioù-mañ oc'h anaout ac'h
 certmgr-people = Testenioù ho peus diwar-benn an dud da-heul
 certmgr-ca = Testenioù hoc'h eus er restr oc'h anaout an aotrouniezh testeniañ-mañ
 certmgr-edit-ca-cert2 =
-    .title = Embann arventennoù testenioù a fiziañs an aotrouniezh testeniañ
     .style = min-width: 48em;
+    .title = Embann arventennoù testenioù a fiziañs an aotrouniezh testeniañ
 certmgr-edit-cert-edit-trust = Embann an arventennoù a fiziañs:
 certmgr-edit-cert-trust-ssl =
     .label = An testeni-mañ a c'hall anaout al lec'hiennoù web.
 certmgr-edit-cert-trust-email =
     .label = Barrek eo an testeni-mañ da anaout an arveriaded posteloù.
 certmgr-delete-cert2 =
-    .title = Dilemel an testeni
     .style = min-width: 48em; min-height: 24em;
+    .title = Dilemel an testeni
 certmgr-cert-host =
     .label = Ostiz
 certmgr-cert-name =
@@ -146,7 +146,7 @@ certificate-not-available = (dihegerz)
 ## Used to show whether an override is temporary or permanent
 
 permanent-override = Peurzalc’hus
-temporary-override = Padennek
+temporary-override = Berrbad
 
 ## Add Security Exception dialog
 

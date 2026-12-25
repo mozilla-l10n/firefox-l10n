@@ -21,6 +21,7 @@ ipprotection-title = VPN
 ## Buttons used for all feature introduction callouts
 
 ipprotection-feature-introduction-title-1 = Esaeit ar VPN enframmet eus { -brand-product-name }
+ipprotection-feature-introduction-button-primary = War-lerc’h
 ipprotection-feature-introduction-button-secondary-not-now = Diwezhatoc’h
 ipprotection-feature-introduction-button-secondary-not-now-menuitem =
     .label = Diwezhatoc’h
@@ -41,6 +42,14 @@ ipprotection-summer-promo-offramp-get-subscription-button = Staliañ { -mozilla-
 ## Site settings callout
 
 ipprotection-site-settings-callout-title = Dibabit pelec’h ec’h implijit ar VPN
+
+## Location selection callout
+
+ipprotection-location-selection-callout-primary-button = Esaeañ
+
+## VPN for Android promo callout
+
+ipprotection-android-promo-callout-primary-button = Komprenet am eus
 
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 

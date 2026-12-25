@@ -39,6 +39,11 @@ turn-off-scheduled-backups-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want restore from a backup.
 
+restore-from-backup-file-choose-button =
+    { PLATFORM() ->
+        [macos] Dibab…
+       *[other] Furchal…
+    }
 restore-from-backup-password-label = Ger-tremen
 restore-from-backup-cancel-button = Nullañ
 
@@ -94,6 +99,7 @@ backup-file-creation-date-label = Krouet:
 backup-file-creation-date-value = { DATETIME($date, timeStyle: "short") }, { DATETIME($date, dateStyle: "short") }
 backup-file-other-browser-restore-step-1 = Pellgargit ha stalit { -brand-short-name }
 backup-file-download-moz-browser-button = Pellgargañ
+backup-file-other-browser-restore-step-4 = Adloc’hañ { -brand-short-name } pa vez goulennet
 
 ## These strings are used in the about:restore and about:welcome pages
 ## These pages guide the user on browser startup to help them restore a backup
