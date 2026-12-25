@@ -8,6 +8,8 @@ about-reader-color-light-theme = Sklaer
     .title = Neuz sklaer
 about-reader-color-dark-theme = Teñval
     .title = Tem teñval
+about-reader-color-gray-theme = Louet
+    .title = Tem louet
 
 ## Reader View text and layout menu
 
@@ -25,6 +27,11 @@ about-reader-font-type-sans-serif = Hep-serif
 
 about-reader-toolbar-close = Serriñ ar mod lenn
 about-reader-toolbar-savetopocket = Enrollañ e { -pocket-brand-name }
+
+## Reader View colors menu
+
+about-reader-fxtheme-tab = Dre ziouer
+about-reader-customtheme-tab = Personelaet
 
 ## Reader View text and layout menu
 

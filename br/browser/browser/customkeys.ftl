@@ -7,14 +7,32 @@
 
 customkeys-title = Berradennoù klavier
 customkeys-search = Klask:
+customkeys-change = Kemmañ
+customkeys-clear = Skarzhañ
 customkeys-new-key = Pouezit war ar stokell nevez:
+customkeys-file-duplicate-tab = Eilañ an ivinell
 customkeys-file-copy-tab-url = Eilañ URL an ivinell
 customkeys-file-unload-tab = Diskargañ an ivinell
 customkeys-history-reopen-tab = Addigeriñ an ivinell serret da ziwezhañ
 customkeys-history-reopen-window = Addigeriñ ar prenestr serret da ziwezhañ
 customkeys-history-reopen-tab-current-window = Addigeriñ an ivinell serret da ziwezhañ er prenestr a-vremañ
 customkeys-sidebar-toggle = Diskouez/kuzhat ar varrenn gostez
+customkeys-view-picture-in-picture = Skeudenn-ouzh-skeudenn
 customkeys-dev-accessibility = Haezadusted
+customkeys-nav-stop = Paouez
+customkeys-nav-select-tab-1 = Mont d’an ivinell 1
+customkeys-nav-select-tab-2 = Mont d’an ivinell 2
+customkeys-nav-select-tab-3 = Mont d’an ivinell 3
+customkeys-nav-select-tab-4 = Mont d’an ivinell 4
+customkeys-nav-select-tab-5 = Mont d’an ivinell 5
+customkeys-nav-select-tab-6 = Mont d’an ivinell 6
+customkeys-nav-select-tab-7 = Mont d’an ivinell 7
+customkeys-nav-select-tab-8 = Mont d’an ivinell 8
+customkeys-nav-select-last-tab = Mont d’an ivinell diwezhañ
+customkeys-category-navigation-2 =
+    .heading = Merdeiñ
+# Displayed in the new key field when the key that was pressed isn't valid.
+customkeys-key-invalid = Direizh
 customkeys-shortcut-unassigned =
     .placeholder = Ouzhpennañ ur verradenn
 # Variables:
@@ -23,6 +41,9 @@ customkeys-shortcut-input = Berradenn evit: { $keyLabel }
 customkeys-key-edit =
     .aria-label = Kemmañ
     .tooltiptext = Kemmañ
+customkeys-key-clear =
+    .aria-label = Skarzhañ
+    .tooltiptext = Skarzhañ
 
 ## Shortcut actions
 

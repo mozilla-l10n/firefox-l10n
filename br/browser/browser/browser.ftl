@@ -1651,5 +1651,7 @@ trustpanel-no-trackers-header-redesign = Heulier ebet kavet el lec’hienn-mañ
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 
+reduced-protection-infobar-reload-button = Adkargañ
+    .accesskey = A
 reduced-protection-infobar-never-show-button = Na ziskouez din en-dro
     .accesskey = N

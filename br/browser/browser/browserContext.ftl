@@ -171,9 +171,15 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Kemmañ ar sined…
     .tooltiptext = Kemmañ ar sined ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Digeriñ
+    .accesskey = D
 main-context-menu-open-link-new-tab-2 =
     .label = Digeriñ e-barzh un ivinell nevez
     .accesskey = D
+main-context-menu-open-link-split-view-2 =
+    .label = Digeriñ er gwel dispartiet
+    .accesskey = w
 main-context-menu-open-link-container-tab-2 =
     .label = Digeriñ en un ivinell nevez
     .accesskey = D
@@ -374,6 +380,9 @@ main-context-menu-video-email =
 main-context-menu-audio-email =
     .label = Kas ar restr klevet dre bostel…
     .accesskey = K
+main-context-menu-send-to-device-2 =
+    .label = Kas d’un trevnad
+    .accesskey = t
 main-context-menu-send-to-mobile-2 =
     .label = Kas d’ur pellgomzer hezoug
     .accesskey = K
@@ -407,6 +416,9 @@ main-context-menu-add-engine =
 #   $text (String) - The selected text, shortened if it is long.
 main-context-menu-look-up =
     .label = Klask “{ $text }”
+main-context-menu-link-send-to-your-devices =
+    .label = Kas d’ho trevnadoù
+    .accesskey = h
 main-context-menu-link-send-to-device =
     .label = Kas an ere d’an trevnad
     .accesskey = t
@@ -474,6 +486,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = Gouzout hiroc’h diwar-benn an DRM…
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = Digeriñ en un ivinell { $containerName } nevez
+    .accesskey = i
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

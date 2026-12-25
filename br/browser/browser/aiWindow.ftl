@@ -179,6 +179,8 @@ smartwindow-disclaimer = An IA a c’hall faziañ.
 firefoxview-chats-nav = Kaozeadennoù
     .title = Kaozeadennoù
 firefoxview-chats-header = Kaozeadennoù
+firefoxview-chat-context-delete = Dilemel eus ar c’haozeadennoù
+    .accesskey = D
 # Placeholder for the input field to search in open tabs ("search" is a verb).
 firefoxview-search-text-box-chats =
     .placeholder = Klask er c’haozeadennoù

@@ -450,3 +450,18 @@ themes-mode-dark =
 # update based on the color scheme mode currently chosen by the operating system.
 themes-mode-device =
     .label = Trevnad
+# Accessible name for the group of light/dark/device buttons.
+themes-mode =
+    .aria-label = Neuz
+# Show more / show less button at the bottom of the themes picker
+aboutaddons-themes-picker-see-more = Diskouez muioc’h
+aboutaddons-themes-picker-see-less = Diskouez nebeutoc’h
+
+## Enable/disable/install buttons on each theme card inside the theme picker.
+
+aboutaddons-themes-picker-enable-button =
+    .label = Gweredekaat
+aboutaddons-themes-picker-disable-button =
+    .label = Diweredekaat
+aboutaddons-themes-picker-install-button =
+    .label = Staliañ

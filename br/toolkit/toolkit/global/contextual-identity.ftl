@@ -61,6 +61,8 @@ user-context-color-pink =
     .label = Roz
 user-context-color-purple =
     .label = Limestra
+user-context-color-gray =
+    .label = Louet
 
 ## Container icons, shown as selectable swatches in the container
 ## creation/edit dialog.
