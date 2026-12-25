@@ -16,6 +16,7 @@ appmenuitem-banner-update-unsupported =
 appmenuitem-banner-update-restart =
     .label = Hizivadenn hegerz — Adloc'hañ diouzhtu
 appmenu-nova-update-title = Adloc’hit evit hizivaat { -brand-short-name }
+appmenu-nova-update-description = Hoc’h ivinelloù a vo addigoret.
 appmenu-nova-fxa-sign-in = Kennaskañ
 appmenuitem-new-tab =
     .label = Ivinell nevez

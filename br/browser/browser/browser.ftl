@@ -1643,6 +1643,14 @@ trustpanel-cryptominer-blocking-tab-header =
         [many] { -brand-product-name } en deus stanket { $count } c’hriptogleuzer
        *[other] { -brand-product-name } en deus stanket { $count } a griptogleuzerien
     }
+trustpanel-cryptominer-not-blocking-tab-header =
+    { $count ->
+        [one] { -brand-product-name } en deus aotreet { $count } c’hriptogleuzer
+        [two] { -brand-product-name } en deus aotreet { $count } griptogleuzer
+        [few] { -brand-product-name } en deus aotreet { $count } c’hriptogleuzer
+        [many] { -brand-product-name } en deus aotreet { $count } c’hriptogleuzer
+       *[other] { -brand-product-name } en deus aotreet { $count } a griptogleuzerien
+    }
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

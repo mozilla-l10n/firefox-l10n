@@ -15,3 +15,6 @@ experimental-features-js-warp =
 # Lists Widget
 experimental-features-newtab-widget-lists =
     .label = Rolloù war { -firefox-home-brand-name }
+# Picture of the Day Widget
+experimental-features-newtab-widget-picture-of-the-day =
+    .label = Skeudenn an deiz

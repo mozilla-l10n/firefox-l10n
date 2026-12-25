@@ -6,6 +6,14 @@
 ## Variables
 ##   $count (number) - The number of tabs
 
+content-sharing-modal-more-tabs =
+    { $count ->
+        [one] +{ $count } ouzhpenn
+        [two] +{ $count } ouzhpenn
+        [few] +{ $count } ouzhpenn
+        [many] +{ $count } ouzhpenn
+       *[other] +{ $count } ouzhpenn
+    }
 content-sharing-tabs-title =
     { $count ->
         [one] { $count } ivinell

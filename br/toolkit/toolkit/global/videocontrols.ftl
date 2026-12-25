@@ -38,6 +38,8 @@ videocontrols-error-src-not-supported = N'eo ket skoret mentrezh ar video pe ar 
 videocontrols-error-no-source = N'eo ket bet kavet video ebet gant ur mentrezh pe ur rizh MIME skoret.
 videocontrols-error-generic = Paouezet eo bet da lenn ar video en abeg d’ur fazi dianav.
 videocontrols-status-picture-in-picture = Er mod skeudenn-ouzh-skeudenn emañ ar video-se o vezañ lennet.
+# Android counterpart of videocontrols-status-picture-in-picture.
+videocontrols-status-picture-in-picture-android = Emañ ar video o vezañ lennet e skeudenn-ouzh-skeudenn
 # This message shows the current position and total video duration
 #
 # Variables:

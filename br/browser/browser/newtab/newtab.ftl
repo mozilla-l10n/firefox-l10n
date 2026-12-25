@@ -141,6 +141,38 @@ newtab-privacy-message-promo-vpn-3-cta = Digeriñ ar VPN
 #   $query (String) - the text the user searched for.
 newtab-stocks-search-no-results = Disoc’h ebet evit “{ $query }”
 
+## Strings for the Picture of the Day widget
+
+# Title shown at the top of the widget, with the source name appended.
+# "Wikimedia Commons" is a brand name and should not be translated.
+newtab-picture-header = Skeudenn an deiz · Wikimedia Commons
+# Shorter title shown at the top of the widget, without the source name.
+newtab-picture-header-main = Skeudenn an deiz
+# Title shown at the top of the widget, with the date of the picture shown.
+# $date (Date) - the day Wikimedia Commons featured the picture as its picture
+# of the day, shown in numbers (for example 10/8/2026).
+newtab-picture-header-date = Skeudenn an deiz: { DATETIME($date, day: "numeric", month: "numeric", year: "numeric") }
+# Attribution line shown under the title once a picture loads: an author
+# credit, a link to the picture's source page, and a link to its license.
+# "©" is the copyright symbol.
+# $author (string) - the name of the image's author.
+newtab-picture-attribution-author = © { $author }
+# Link to the picture's source page (its Wikimedia Commons file page).
+# "Wikimedia Commons" is a brand name and should not be translated.
+newtab-picture-attribution-source-link = Wikimedia Commons
+# Context menu item that opens the New Tab customization panel.
+newtab-picture-menu-manage-wallpaper = Merañ an drekleur
+# Context menu item that hides the picture shown in the widget.
+newtab-picture-menu-hide-photo2 = Kuzhat ar skeudenn
+# Context menu item that restores the picture after it has been hidden.
+newtab-picture-menu-show-photo2 = Diskouez ar skeudenn
+# Context menu item linking to more information about the widget.
+newtab-picture-menu-learn-more = Gouzout hiroc’h
+# Icon button shown on the widget once the picture is hidden; restores it.
+newtab-picture-show-button2 =
+    .aria-label = Diskouez ar skeudenn
+    .title = Diskouez ar skeudenn
+
 ## Strings for the Search widget
 
 # Relative time shown for a search made less than a minute ago.
@@ -384,6 +416,8 @@ newtab-custom-row-selector2 =
         }
 newtab-recommended-stories-toggle =
     .label = Pennadoù erbedet
+newtab-custom-widget-picture-toggle =
+    .label = Skeudenn an deiz
 # Tooltip for close button
 newtab-custom-close-menu-button =
     .aria-label = Serriñ al lañser

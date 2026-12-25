@@ -74,6 +74,8 @@ profiles-cyan-theme = Sian
 
 book-avatar-alt =
     .alt = Levr
+picture-avatar-alt =
+    .alt = Skeudenn
 lightbulb-avatar-alt =
     .alt = Klogorenn
 shopping-avatar-alt =
@@ -83,6 +85,7 @@ shopping-avatar-alt =
 
 book-avatar = Levr
 lightbulb-avatar = Klogorenn
+picture-avatar = Skeudenn
 shopping-avatar = Paner prenadennoù
 profiles-appmenu-callout-tour-title = Prest eo ho profil nevez
 profiles-appmenu-callout-tour-primary-button = Diskouez din penaos ober
