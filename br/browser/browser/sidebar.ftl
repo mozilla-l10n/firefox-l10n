@@ -157,6 +157,9 @@ sidebar-opentabs-context-close-tab2 =
 sidebar-opentabs-sort-option-order2 =
     .label = Urzh an ivinelloù
     .accesskey = i
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order =
+    .label = Urzh an ivinelloù
 
 ## Labels for the open tabs hover preview
 
@@ -250,6 +253,18 @@ sidebar-opentabs-title = Ivinelloù digor
 # panel.
 sidebar-opentabs-pinned-tabs =
     .title = Ivinelloù spilhennet
+# Heading shown above the tab list for the currently focused window
+# in the Open Tabs sidebar panel.
+# Variables:
+#   $winID (Number) - The position of the window in the open windows list.
+sidebar-opentabs-current-window-header =
+    .heading = Prenestr { $winID } (a-vremañ)
+# Heading shown above the tab list for a non-focused window in the
+# Open Tabs sidebar panel.
+# Variables:
+#   $winID (Number) - The position of the window in the open windows list.
+sidebar-opentabs-window-header =
+    .heading = Prenestr { $winID }
 
 ## Menu in the header of the Custom Widgets sidebar.
 

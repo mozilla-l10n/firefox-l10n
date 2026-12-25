@@ -21,6 +21,7 @@ edit-profile-page-profile-name-label = Anv ar profil
 edit-profile-page-delete-button =
     .label = Dilemel
 edit-profile-page-avatar-selector-opener-link = Kemmañ
+avatar-selector-custom-tab = Personelaet
 avatar-selector-cancel-button =
     .label = Nullañ
 avatar-selector-save-button =

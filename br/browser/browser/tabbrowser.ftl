@@ -416,6 +416,11 @@ tab-context-ungroup-tab =
            *[other] Lemel diouzh ar strolladoù
         }
     .accesskey = m
+# When a tab group containing the active tab is collapsed, the active tab
+# remains visible. An indicator appears at the end of the group showing the
+# number of remaining tabs that are hidden by the collapsed group,
+# e.g. "+2" for a group with 3 total tabs.
+tab-group-overflow-count = +{ $tabCount }
 tab-group-overflow-count-tooltip =
     { $tabCount ->
         [one] { $tabCount } ivinell ouzhpenn
@@ -429,6 +434,7 @@ tab-group-overflow-count-tooltip =
 ## groups in one place. When the user has no tab groups, the list instead
 ## recommends that the user create a tab group.
 
+tab-groups-list-empty-header = Renkit hoc’h ivinelloù
 tab-groups-list-empty-button = Krouiñ ur strollad ivinelloù
 # Text for a button that, when clicked, creates a new tab group
 tab-groups-list-create-group-button = Strollad nevez

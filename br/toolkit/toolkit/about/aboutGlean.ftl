@@ -70,5 +70,15 @@ about-glean-li-for-visit-gdpv =
     A-wechoù e c'hall kemer un nebeud munutennoù.
 controls-button-label-verbose = Lakaat an arventennoù e pleustr ha kinnig ar ping
 about-glean-about-data-header = Diwar-benn ar roadennoù
+# This message refers to the category in which a given metric is recorded.
+about-glean-metrics-table-header-category = Rummad
+# This message refers to the name of a given metric.
+about-glean-metrics-table-header-name = Anv
+# This message refers to the underlying value of a given metric.
+about-glean-metrics-table-header-value = Talvoud
+# This is a heading that is immediately followed by an example data visualization
+about-glean-metrics-table-settings-visualization-example = Skouer
+about-glean-metrics-table-settings-timelines-height = Uhelder
+about-glean-metrics-table-settings-timelines-width = Ledander
 # Label for selection drop-down list containing Pings for selection
 about-glean-store-submitted-pings-select-label = Ping:

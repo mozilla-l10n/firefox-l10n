@@ -965,6 +965,28 @@ newtab-sports-widget-key-date-range = { DATETIME($start, day: "numeric", month: 
 newtab-sports-widget-key-date = { DATETIME($date, day: "numeric", month: "short") }
 newtab-sports-widget-delayed = Daleet
 newtab-sports-widget-cancelled = Nullet
+newtab-sports-widget-view-results-link = Gwelout an disoc’hoù
+newtab-sports-widget-third-place = Trede plas
+# Runner-up is the team in 2nd place.
+newtab-sports-widget-runner-up = Eil plas
+newtab-sports-widget-champions = Kampioned
+# Variables:
+#   $date (Date) - The match start time
+newtab-sports-widget-match-time = { DATETIME($date, hour: "2-digit", minute: "2-digit") }
+# Separator shown between two teams in a placeholder match row when no upcoming
+# match details are available yet.
+newtab-sports-widget-match-vs = a-enep
+
+## Sports widget live-games pagination. Shown when 2+ matches are live at the same time
+
+# arrow button that goes to the previous page of live matches.
+newtab-sports-widget-pagination-previous =
+    .aria-label = A-raok
+    .title = A-raok
+# arrow button that goes to the next page of live matches.
+newtab-sports-widget-pagination-next =
+    .aria-label = War-lerc’h
+    .title = War-lerc’h
 
 ## Accessible labels for match rows in the sports widget. These are read by
 ## screen readers to announce the match details and status.
@@ -996,6 +1018,35 @@ newtab-sports-widget-match-aria-label-now =
 # An upcoming match row whose status is "cancelled".
 newtab-sports-widget-match-aria-label-upcoming-cancelled =
     .aria-label = { $homeTeam } vs. { $awayTeam }, nullet
+
+## Sports widget — team names (FIFA country codes)
+## Only includes names not adequately covered by standard country-code
+## internationalization tooling.
+
+newtab-sports-widget-team-name-label-bih =
+    .label = Bosnia ha Herzegovina
+newtab-sports-widget-team-name-label-civ =
+    .label = Aod an Olifant
+newtab-sports-widget-team-name-label-cod =
+    .label = RD Kongo
+newtab-sports-widget-team-name-label-eng =
+    .label = Bro-Saoz
+newtab-sports-widget-team-name-label-sco =
+    .label = Bro-Skos
+
+## World Cup wallpaper OMC messages
+## Shown as on-screen messages promoting the World Cup wallpapers.
+
+newtab-sports-widget-message-wallpapers-cta = Dibab un drekleur
+
+## Strings for activation window message variants. In certain experiment configurations,
+## the strings from these variants may be displayed in a message below the search input
+## for the first 48 hours of a new profile's lifetime. Some messages include buttons with
+## labels, but not all.
+
+newtab-activation-window-message-dismiss-button =
+    .aria-label = Argas
+    .title = Argas
 
 ## Strings for the Clock widget
 
@@ -1034,15 +1085,21 @@ newtab-clock-widget-add-clock-form =
     .aria-label = Ouzhpennañ un eurier
 newtab-clock-widget-edit-clock-form =
     .aria-label = Kemmañ an eurier
+# Returns from the custom clock form back to the city search.
+newtab-clock-widget-custom-back = Distreiñ
+# $nickname (String) - The user-defined nickname for a saved clock location (e.g., "Home", "Office").
+newtab-clock-widget-label-nickname-with-value = Lesanv: { $nickname }
 # Curated World Clock city names. The value is the city name shown on the
 # clock; translate to your locale's usual spelling for the city.
 newtab-clock-city-us-new-york = New York
 newtab-clock-city-us-los-angeles = Los Angeles
+newtab-clock-city-us-chicago = Chicago
 newtab-clock-city-us-san-francisco = San Francisco
 newtab-clock-city-us-san-diego = San Diego
 newtab-clock-city-us-dallas = Dallas
 newtab-clock-city-us-houston = Houston
 newtab-clock-city-us-philadelphia = Philadelphia
+newtab-clock-city-us-atlanta = Atlanta
 newtab-clock-city-us-washington-dc = Washington D.C.
 newtab-clock-city-us-boston = Boston
 newtab-clock-city-us-miami = Miami
@@ -1070,6 +1127,7 @@ newtab-clock-city-br-rio-de-janeiro = Rio de Janeiro
 newtab-clock-city-br-brasilia = Brasília
 newtab-clock-city-id-jakarta = Jakarta
 newtab-clock-city-id-surabaya = Surabaya
+newtab-clock-city-id-makassar = Makassar
 newtab-clock-city-ca-toronto = Toronto
 newtab-clock-city-ca-montreal = Montreal
 newtab-clock-city-ca-vancouver = Vancouver

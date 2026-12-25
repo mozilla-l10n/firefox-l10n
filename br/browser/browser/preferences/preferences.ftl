@@ -1343,6 +1343,8 @@ preferences-ai-controls-block-confirmation-confirm =
 
 preferences-etp-status-advanced-button =
     .label = Arventennoù kempleshoc’h
+preferences-etp-reload-tabs-hint-button =
+    .label = Adkargañ an holl ivinelloù
 preferences-etp-custom-known-fingerprinting-protection-enabled =
     .label = Dinoerien roudoù niverel anavezet
 preferences-etp-custom-suspect-fingerprinting-protection-enabled =

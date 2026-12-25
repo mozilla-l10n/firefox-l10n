@@ -16,6 +16,8 @@ about-processes-shutdown-tab =
     .title = Serriñ an ivinell
 about-processes-unload-tab =
     .title = Diskargañ an ivinell
+about-processes-reload-tab =
+    .title = Adkargañ an ivinell
 about-processes-select-all-tabs =
     .title = Diuzañ an holl ivinelloù
 # See about-processes-expand-site for what a site is.
@@ -111,6 +113,9 @@ about-processes-bulk-cancel-selection =
 # closing the tabs (see about-processes-unload-tab for the per-row version).
 about-processes-bulk-unload-tabs =
     .label = Diskargañ
+# Bulk-action bar button: reloads every selected tab.
+about-processes-bulk-reload-tabs =
+    .label = Adkargañ
 # Bulk-action bar button: closes every selected tab.
 about-processes-bulk-close-tabs =
     .label = Serriñ
@@ -119,6 +124,18 @@ about-processes-bulk-close-tabs =
 
 # "Oracle" refers to an internal Firefox process and should be kept in English
 about-processes-utility-actor-js-oracle = JavaScript Oracle
+
+## Displaying CPU (percentage and total)
+## Variables:
+##    $percent (Number) The percentage of CPU used by the process or thread.
+##                      Always > 0, generally <= 200.
+##    $total (Number) The amount of time used by the process or thread since
+##                    its start.
+##    $unit (String) The unit in which to display $total. See the definitions
+##                   of `duration-unit-*`.
+
+# Special case: a positive tab-view CPU share below its two-decimal display precision.
+about-processes-tab-cpu-almost-idle2 = < 0.01%
 
 ## Displaying Memory (total and delta)
 ## Variables:

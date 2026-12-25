@@ -263,6 +263,10 @@ onboarding-new-user-survey-time-based-option-2 = Nebeutoc’h eget 1 miz
 ## UI strings for the sidebar and vertical tabs
 
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
+onboarding-new-vertical-tabs-label = Ivinelloù war ar c’hostez
+# Text underneath an image used for selecting browser tabs to appear at the top of the browser.
+onboarding-new-horizontal-tabs-label = Ivinelloù e krec’h ar prenestr
+# Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-existing-vertical-tabs-label = Esaeit an ivinelloù a-serzh
 onboarding-flair-text = Nevez!
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
@@ -319,6 +323,9 @@ restored-from-backup-error-primary-button = Serriñ
 
 onboarding-refresh-data-collection-link = Merañ arventennoù dastum ar roadennoù
 onboarding-refresh-primary-button = Kenderc’hel
+onboarding-refresh-tab-layout-top = E krec’h
+onboarding-refresh-tab-layout-side = War ar c’hostez
+onboarding-refresh-tab-layout-minimal = Bihanañ
 onboarding-refresh-ai-killswitch-use-body = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
