@@ -876,6 +876,11 @@ smartwindow-tasks-history-error-service-budget = Funkce { -smart-window-brand-na
 # sign-in prompt on the page being watched.
 smartwindow-tasks-history-error-auth = Funkce { -smart-window-brand-name } vyžaduje přihlášení k účtu { -mozilla-account-brand-name(capitalization: "sentence") }, proto se nic neporovnalo. Po přihlášení by už další kontrola měla proběhnout úspěšně.
 smartwindow-tasks-history-error-content-extraction = Tuto stránku se nepodařilo načíst — mohla být přesunuta nebo odstraněna. Zkontrolujte adresu uloženou u tohoto úkolu.
+smartwindow-tasks-history-error-canceled = Kontrolu jste ukončili před dokončením, takže k porovnání nedošlo.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } byl v průběhu této kontroly ukončen, takže nebylo nic porovnáváno. Tento úkol se pokusí opakovat v příštím naplánovaném čase.
+smartwindow-tasks-history-error-model = Funkci { -smart-window-brand-name } se nepodařilo připojit ke službě pro čtení stránek. Porovnání proto neproběhlo. Úloha se o něj znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-prompt-load = Funkce { -smart-window-brand-name } nemohl načíst pokyny k této kontrole, takže nebylo možné nic porovnat. Úkol se o to pokusí znovu v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-unknown = Kvůli chybě na naší straně se tato kontrola nespustila. K žádnému porovnání nedošlo.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
