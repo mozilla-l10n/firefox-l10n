@@ -189,6 +189,11 @@ ip-protection-auto-on-promo-success =
 ip-protection-site-rules-button-2 =
     .description = Definir regras para ativar ou desativar a VPN automaticamente.
     .label = Gerenciar regras de VPN
+ip-protection-browser-rules-section =
+    .description = Defina regras de como a VPN funciona no { -brand-short-name }. Suas regras de cada site sempre se aplicam primeiro.
+    .label = Regras do navegador
+ip-protection-auto-on-toggle =
+    .label = Sempre ativar a VPN quando iniciar o { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
