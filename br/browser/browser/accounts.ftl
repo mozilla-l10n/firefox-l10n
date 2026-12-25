@@ -9,7 +9,7 @@ account-finish-account-setup = Echuiñ kefluniadur ar gont
 # needs to reconnect their account.
 account-disconnected2 = Kont digennasket
 # Menu item that sends a tab to all synced devices.
-account-send-to-all-devices = Kan d'an holl drvenadoù
+account-send-to-all-devices = Kas dʼan holl drevnadoù
 # Menu item that links to the Firefox Accounts settings for connected devices.
 account-manage-devices = Merañ an trevnadoù…
 

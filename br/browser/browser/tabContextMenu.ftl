@@ -222,6 +222,14 @@ tab-context-move-tabs2 =
            *[other] Dilec’hiañ { $tabCount } ivinell da
         }
     .accesskey = v
+# Context menu option, highlighting this shows a submenu of potential destinations to move two tabs of a split view together to (tab groups, windows, profiles, start, end, etc.)
+tab-context-move-split-view =
+    .label = Dilec’hiañ ar gwel dispartiet da
+    .accesskey = t
+# Context menu option, highlighting this shows a submenu of potential destinations to move two tabs of a split view together to (tab groups, windows, profiles, start, end, etc.)
+tab-context-move-split-view-alt =
+    .label = Dilec’hiañ an ivinelloù da
+    .accesskey = i
 # The following string intentionally omits the word "Tab" from the singular and includes it in the plural.
 tab-context-send-to-mobile =
     .label =

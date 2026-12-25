@@ -23,3 +23,5 @@ report-broken-site-panel-report-sent-header =
     .label = Kaset eo bet ho tanevell
     .title = Kaset eo bet ho tanevell
 report-broken-site-panel-invalid-url-label = Enankit un URL reizh mar plij
+report-broken-site-panel-screenshot-label =
+    .label = Kas un dapadenn-skramm

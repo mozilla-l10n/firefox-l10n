@@ -35,6 +35,8 @@ tabbrowser-close-tabs-button =
             [many] Serriñ { $tabCount } a ivinelloù
            *[other] Serriñ { $tabCount } ivinell
         }
+tab-splitview-splitter =
+    .aria-label = Adventañ ivinelloù ar gwel dispartiet
 # Used for the "Add to Group" submenu when opened on a split view.
 # The split view's two tabs are added to the group together.
 tab-context-add-split-view-to-group =
@@ -344,6 +346,28 @@ tab-context-move-tab-to-group =
            *[other] Ouzhpennañ an ivinelloù d’ur strollad
         }
     .accesskey = p
+tab-context-move-split-view-to-new-group =
+    .label =
+        { $splitViewCount ->
+            [1] Ouzhpennañ ar gwel dispartiet d’ur strollad nevez
+            [one] Ouzhpennañ ar gwel dispartiet d’ur strollad nevez
+            [two] Ouzhpennañ ar gwelioù dispartiet d’ur strollad nevez
+            [few] Ouzhpennañ ar gwelioù dispartiet d’ur strollad nevez
+            [many] Ouzhpennañ ar gwelioù dispartiet d’ur strollad nevez
+           *[other] Ouzhpennañ ar gwelioù dispartiet d’ur strollad nevez
+        }
+    .accesskey = s
+tab-context-move-split-view-to-group =
+    .label =
+        { $splitViewCount ->
+            [1] Ouzhpennañ ar gwel dispartiet d’ur strollad
+            [one] Ouzhpennañ ar gwel dispartiet d’ur strollad
+            [two] Ouzhpennañ ar gwelioù dispartiet d’ur strollad
+            [few] Ouzhpennañ ar gwelioù dispartiet d’ur strollad
+            [many] Ouzhpennañ ar gwelioù dispartiet d’ur strollad
+           *[other] Ouzhpennañ ar gwelioù dispartiet d’ur strollad
+        }
+    .accesskey = s
 tab-context-move-tab-to-group-saved-groups =
     .label = Strolladoù serret
 tab-group-editor-action-new-tab =
@@ -470,18 +494,49 @@ tab-note-panel-add-note-new-badge =
 
 ## Split View
 
+# Open a new tab next to the current tab and display their contents side by side
+tab-context-add-split-view =
+    .label = Ouzhpennañ ur gwel dispartiet
+    .accesskey = t
+# Display the two selected tabs' contents side by side
+tab-context-open-in-split-view =
+    .label = Digeriñ er gwel dispartiet
+    .accesskey = w
+# Separate the two split view tabs and display the tabs and their contents as normal
+tab-context-separate-split-view =
+    .label = Disrannañ ar gwel dispartiet
+    .accesskey = w
 # Separate the two split view tabs and display the tabs and their contents as normal
 tab-context-separate-split-view-alt =
     .label = Disrannañ an ivinelloù
     .accesskey = i
+# Reverse the order of the two tabs in the split view
+tab-context-reverse-split-view =
+    .label = Eilpennañ an ivinelloù
+    .accesskey = E
 tab-context-badge-new = Nevez
 # The label of a badge shown in menu items to call out features that are in beta.
 tab-context-badge-beta = Beta
+# Split view tabs display their respective contents side by side
+# Displayed within the tooltip on the left tab inside of a tab split view
+# "left" corresponds to the visual position. Translate literally; do not swap for RTL languages.
+# Variables:
+#   $label (String): the text label of the tab visible in the tab strip
+tabbrowser-tab-label-tab-split-view-left = { $label }, gwel dispartiet a-gleiz
+# Split view tabs display their respective contents side by side
+# Displayed within the tooltip on the right tab inside of a tab split view
+# "right" corresponds to the visual position. Translate literally; do not swap for RTL languages.
+# Variables:
+#   $label (String): the text label of the tab visible in the tab strip
+tabbrowser-tab-label-tab-split-view-right = { $label }, gwel dispartiet a-zehoù
 
 ## Manage Split View (icon in the address bar & three-dot menu in the footer)
 
 # "Separate" is a verb, as in "separate the split view tabs and display them normally".
 split-view-menuitem-separate-tabs =
     .label = Disrannañ an ivinelloù
+# "Reverse" is a verb, as in "reverse the order of split view tabs".
+split-view-menuitem-reverse-tabs =
+    .label = Eilpennañ an ivinelloù
 split-view-menuitem-close-both-tabs =
     .label = Serriñ an div ivinell

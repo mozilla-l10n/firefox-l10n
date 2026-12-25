@@ -21,6 +21,8 @@ share-panel-os-share-2 =
             [macos] Rannañ gant Mac…
            *[other] Rannañ gant…
         }
+share-panel-screenshot =
+    .label = Kemer un dapadenn-skramm
 share-panel-qr-code-2 =
     .label = Krouiñ ur c’hod QR
 # This string is shown when the user has no other devices signed in to their account.
