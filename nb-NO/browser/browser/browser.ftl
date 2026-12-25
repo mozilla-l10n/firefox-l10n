@@ -560,6 +560,9 @@ identity-extension-label = Utvidelse ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = Lastet av utvidelsen: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 

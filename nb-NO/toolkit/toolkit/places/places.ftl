@@ -19,6 +19,13 @@ places-organizer-query-all-bookmarks = Alle bokmerker
 places-history-age-today = I dag
 places-history-age-yesterday = I går
 places-history-age-this-month = Denne måneden
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Eldre enn { $months } måned
+       *[other] Eldre enn { $months } måneder
+    }
 
 ##
 
