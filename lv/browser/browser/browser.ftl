@@ -494,7 +494,7 @@ identity-connection-not-secure = Savienojums nav drošs
 identity-connection-secure = Savienojums ir drošs
 identity-connection-failure = Savienojuma kļūme
 identity-connection-internal = Šī ir droša { -brand-short-name } lapa.
-identity-connection-file = Šī lapa ir saglabāta jūsu datorā.
+identity-connection-file = Šī lapa ir saglabāta datorā.
 identity-connection-associated = Šī lapa ir ielādēta no citas lapas.
 identity-extension-page = Šī lapa ir ielādēta no papildinājuma.
 identity-active-blocked = { -brand-short-name } aizturēja šīs lapas daļas, kas nav drošas.
@@ -1845,7 +1845,7 @@ unsigned-addons-disabled-learn-more =
 
 ## Process hang notification ("ProcessHangMonitor.sys.mjs")
 
-process-hang-selected-tab-message = Šī lapa palēnina { -brand-short-name }. Lai paātrinātu pārlūku, šī lapa ir jāaptur.
+process-hang-selected-tab-message = Šī lapa palēnina { -brand-short-name }. Lai paātrinātu pārlūku, tās darbība ir jāapstādina.
 process-hang-nonspecific-tab-message = Tīmekļa lapas darbība palēnina { -brand-short-name }. Lai paātrinātu pārlūku, šī lapa ir jāaptur.
 # Variables:
 #   $title (String): the title of the tab.
