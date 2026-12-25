@@ -444,3 +444,5 @@ mlmodel-addon-detail-model-card = Kartenn ar patrom
 
 themes-mode-light =
     .label = Sklaer
+themes-mode-dark =
+    .label = Teñval

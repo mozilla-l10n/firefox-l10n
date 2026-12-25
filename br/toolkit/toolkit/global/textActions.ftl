@@ -66,6 +66,9 @@ text-action-spell-dictionaries =
     .accesskey = Y
 text-action-search-text-box-clear =
     .title = Clear
+text-action-highlight-selection-2 =
+    .label = Sklêrijennañ an diuzad
+    .accesskey = j
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight-2 =
@@ -77,6 +80,8 @@ text-action-copy-link-to-highlight-2 =
 text-action-copy-clean-link-to-highlight-2 =
     .label = Eilañ an ere naet da sklêrijennañ
     .accesskey = E
+text-action-highlight-selection =
+    .label = Sklêrijennañ an diuzad
 # "Copy Link to Highlight" creates a permanent 'Text Fragment' link
 # to the current selection, and copies it into the user's clipboard.
 text-action-copy-link-to-highlight =

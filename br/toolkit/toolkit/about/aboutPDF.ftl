@@ -7,4 +7,5 @@
 
 about-pdf-feature-organize-heading = Renkañ ar pajennoù
 about-pdf-feature-signatures-heading = Enrollañ ar sinadurioù
+about-pdf-feature-annotate-description = Ouzhpennit testennoù, sklêrijennit ha tresit.
 about-pdf-feature-presentation-heading = Diskouez ar PDFoù er skramm a-bezh

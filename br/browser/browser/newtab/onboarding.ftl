@@ -333,6 +333,7 @@ smartwindow-sidebar-auto-open-callout-accepted-title = Ar skoazeller a chomo ser
 
 ## Theme Picker screen strings
 
+onboarding-theme-picker-title = Dibab un neuz
 onboarding-theme-picker-button-label = Enrollañ ha kenderc’hel
 
 ## Welcome Back Onboarding
