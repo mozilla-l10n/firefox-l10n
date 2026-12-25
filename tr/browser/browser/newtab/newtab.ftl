@@ -598,6 +598,30 @@ newtab-widget-wrexhamafc-view-fixtures = Fikstür
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Duvar kâğıtları
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Araç oluştur
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Kişisel araçlar
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Kişisel araçları yönet
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Araç oluştur
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Bu araç hakkında
+newtab-widget-about-title = Bu kişisel araç hakkında
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 

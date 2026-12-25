@@ -295,6 +295,14 @@ containers-disable-alert-cancel-button = Manter ativado
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Excluir contêiner { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] O { -brand-short-name } vai fechar a aba aberta neste contêiner e limpar seus cookies e dados de sites. Sua sessão de acesso será encerrada nos sites que você estava usando neste contêiner.
+       *[other] O { -brand-short-name } vai fechar as { $tabCount } abas abertas neste contêiner e limpar seus cookies e dados de sites. Sua sessão de acesso será encerrada nos sites que você estava usando neste contêiner.
+    }
+containers-delete-alert-msg = O { -brand-short-name } vai limpar os cookies e dados de sites deste contêiner. Suas sessões de acesso serão encerradas nos sites que estava usando neste contêiner.
 containers-delete-alert-ok-button = Excluir
 containers-remove-alert-title = Remover este contêiner?
 # Variables:

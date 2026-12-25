@@ -174,6 +174,12 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Ayarlar
 
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = VPN’i otomatik olarak açacak veya kapatacak kurallar belirleyin.
+    .label = VPN kurallarını yönet
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN açık
