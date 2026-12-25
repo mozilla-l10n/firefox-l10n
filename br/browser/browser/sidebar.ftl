@@ -151,6 +151,13 @@ sidebar-opentabs-context-close-tab2 =
     .label = Serriñ an ivinell
     .accesskey = S
 
+## Labels for the open tabs panel options menu
+
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = Urzh an ivinelloù
+    .accesskey = i
+
 ## Labels for the open tabs hover preview
 
 # Heading at the top of the preview shown when hovering the Open Tabs button

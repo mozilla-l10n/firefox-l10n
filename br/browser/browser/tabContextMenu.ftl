@@ -5,6 +5,9 @@
 reload-tab =
     .label = Adkargañ an ivinell
     .accesskey = A
+reload-tab2 =
+    .label = Adkargañ
+    .accesskey = A
 select-all-tabs =
     .label = Diuzañ an holl ivinelloù
     .accesskey = D
@@ -33,6 +36,10 @@ close-tabs-to-the-start-alt =
 close-tabs-to-the-start-vertical =
     .label = Serriñ an ivinelloù a-us
     .accesskey = u
+# The following string is displayed on a menuitem ("Close Multiple") in vertical layout that closes the tabs from the currently targeted tab to the top of the tabstrip.
+close-tabs-to-the-start-vertical-alt =
+    .label = Ivinelloù a-us
+    .accesskey = u
 # The following string is displayed on a menuitem that will close the tabs from the end of the tabstrip to the currently targeted tab (excluding the currently targeted and any other selected tabs).
 # In left-to-right languages this should use "Right" and in right-to-left languages this should use "Left".
 close-tabs-to-the-end =
@@ -46,18 +53,32 @@ close-tabs-to-the-end-alt =
 close-tabs-to-the-end-vertical =
     .label = Serriñ an ivinelloù a-is
     .accesskey = i
+# The following string is displayed on a menuitem ("Close Multiple") in vertical layout that closes the tabs from the currently targeted tab to the bottom of the tabstrip.
+close-tabs-to-the-end-vertical-alt =
+    .label = Ivinelloù a-is
+    .accesskey = i
 close-other-tabs =
     .label = Serriñ an ivinelloù all
     .accesskey = S
+# The following string is displayed on a menuitem ("Close Multiple"), this closes all tabs in the tabstrip except for the selected tab.
+close-other-tabs-alt =
+    .label = Ar re all
+    .accesskey = r
 reload-tabs =
     .label = Adkargañ an ivinelloù
     .accesskey = A
 pin-tab =
     .label = Spilhennañ an ivinell
     .accesskey = p
+tab-context-pin-tab2 =
+    .label = Spilhennañ
+    .accesskey = S
 unpin-tab =
     .label = Dispilhennañ an ivinell
     .accesskey = s
+tab-context-unpin-tab2 =
+    .label = Dispilhennañ
+    .accesskey = D
 pin-selected-tabs =
     .label = Spilhennañ an ivinelloù
     .accesskey = P
@@ -89,6 +110,9 @@ move-to-start =
 move-to-end =
     .label = Dilec'hiañ etrezek an dibenn
     .accesskey = e
+move-to-end-alt =
+    .label = Dibenn
+    .accesskey = D
 move-to-new-window =
     .label = Dilec'hiañ en ur prenestr nevez
     .accesskey = D
@@ -174,6 +198,30 @@ tab-context-move-tabs =
            *[other] Dilec'hiañ an ivinelloù
         }
     .accesskey = D
+# Context menu option, highlighting this shows a submenu of potential destinations to move one or more tabs to (tab groups, windows, profiles, start, end, etc.)
+tab-context-move-tabs3 =
+    .label =
+        { $tabCount ->
+            [1] Dilec’hiañ da
+            [one] Dilec’hiañ { $tabCount } ivinell da
+            [two] Dilec’hiañ { $tabCount } ivinell da
+            [few] Dilec’hiañ { $tabCount } ivinell da
+            [many] Dilec’hiañ { $tabCount } ivinell da
+           *[other] Dilec’hiañ { $tabCount } ivinell da
+        }
+    .accesskey = v
+# Context menu option, highlighting this shows a submenu of potential destinations to move one or more tabs to (tab groups, windows, profiles, start, end, etc.)
+tab-context-move-tabs2 =
+    .label =
+        { $tabCount ->
+            [1] Dilec’hiañ an ivinell da
+            [one] Dilec’hiañ { $tabCount } ivinell da
+            [two] Dilec’hiañ { $tabCount } ivinell da
+            [few] Dilec’hiañ { $tabCount } ivinell da
+            [many] Dilec’hiañ { $tabCount } ivinell da
+           *[other] Dilec’hiañ { $tabCount } ivinell da
+        }
+    .accesskey = v
 # The following string intentionally omits the word "Tab" from the singular and includes it in the plural.
 tab-context-send-to-mobile =
     .label =

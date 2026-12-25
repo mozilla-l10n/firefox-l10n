@@ -190,9 +190,15 @@ tabbrowser-customizemode-tab-title = Personelaat { -brand-short-name }
 tabbrowser-context-mute-tab =
     .label = Diweredekaat son an ivinell
     .accesskey = D
+tabbrowser-context-mute-tab2 =
+    .label = Mudañ
+    .accesskey = M
 tabbrowser-context-unmute-tab =
     .label = Gweredekaat son an ivinell
     .accesskey = s
+tabbrowser-context-unmute-tab2 =
+    .label = Divudañ
+    .accesskey = D
 # The accesskey should match the accesskey for tabbrowser-context-mute-tab
 tabbrowser-context-mute-selected-tabs =
     .label = Diweredekaat son an ivinelloù

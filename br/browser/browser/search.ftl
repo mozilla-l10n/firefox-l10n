@@ -53,6 +53,12 @@ add-engine-window =
     .title = Ouzhpennañ ul lusker enklask
 add-engine-button = Ouzhpennañ ul lusker personelaet
 add-engine-name = Anv ar c'heflusker enklask
+add-engine-keyword2 = Ger-alc’hwez (diret)
+
+## The following placeholders are shown in the inputs when adding a new engine.
+
+add-engine-keyword-placeholder =
+    .placeholder = da skouer, @mdn
 
 ## The following strings are used as error messages.
 
