@@ -4,6 +4,8 @@
 
 about-reader-loading = O kargañ…
 about-reader-load-error = C'hwitadenn war kargadur ar pennad adalek ar bajenn
+about-reader-color-light-theme = Sklaer
+    .title = Neuz sklaer
 
 ## Reader View text and layout menu
 

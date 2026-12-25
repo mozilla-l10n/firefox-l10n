@@ -59,12 +59,15 @@ delete-profile-confirm = Dilemel
 
 book-avatar-alt =
     .alt = Levr
+lightbulb-avatar-alt =
+    .alt = Klogorenn
 shopping-avatar-alt =
     .alt = Paner prenadennoù
 
 ## Tooltips for default avatar icons
 
 book-avatar = Levr
+lightbulb-avatar = Klogorenn
 shopping-avatar = Paner prenadennoù
 profiles-appmenu-callout-tour-title = Prest eo ho profil nevez
 profiles-appmenu-callout-tour-primary-button = Diskouez din penaos ober

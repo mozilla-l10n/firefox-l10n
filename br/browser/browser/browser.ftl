@@ -747,6 +747,7 @@ urlbar-result-dates-ongoing =
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+urlbar-result-flight-status-status-inflight = War-nij
 urlbar-result-flight-status-status-cancelled = Nullet
 # Example: AC 8170, Air Canada
 # Variables:

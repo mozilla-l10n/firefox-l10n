@@ -62,7 +62,7 @@ detail-private-browsing-label = Lañsañ en ur prenestr prevez
 # Some add-ons may elect to not run in private windows by setting incognito: not_allowed in the manifest.  This
 # cannot be overridden by the user.
 detail-private-disallowed-label = N'eo ket aotreet er prenestroù prevez
-detail-private-disallowed-description2 = An askouezh-mañ n'eo ket lañset er merdeiñ prevez. <a data-l10n-name="learn-more">Gouzout hiroc'h</a>
+detail-private-disallowed-description2 = An askouezh-mañ ne ya ket en-dro er merdeiñ prevez. <a data-l10n-name="learn-more">Gouzout hiroc’h</a>
 # Some special add-ons are privileged, run in private windows automatically, and this permission can't be revoked
 detail-private-required-label = Goulenn haeziñ d'ar prenestroù prevez
 detail-private-required-description2 = An askouezh-mañ a c'hall haeziñ hoc'h oberiantiz enlinenn e-pad ar merdeiñ prevez. <a data-l10n-name="learn-more">Gouzout hiroc'h</a>
@@ -438,3 +438,9 @@ addon-data-collection-learnmore = Gouzout hiroc’h diwar-benn dastum ar roadenn
 
 # This is a section label to describe the link to the model card on the Hugging Face website
 mlmodel-addon-detail-model-card = Kartenn ar patrom
+
+## Themes Mode segmented control shown at the top of the about:addons themes list view
+## when Project Nova is enabled.
+
+themes-mode-light =
+    .label = Sklaer

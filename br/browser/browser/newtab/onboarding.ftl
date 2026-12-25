@@ -339,3 +339,4 @@ onboarding-theme-picker-button-label = Enrollañ ha kenderc’hel
 
 welcome-back-onboarding-pill-label-vpn = VPN enframmet
 welcome-back-onboarding-card-label-vpn = Chomit kuzhet gant ar VPN enframmet
+welcome-back-onboarding-card-label-pdf = Sklerijennañ, sinañ ha labourat war restroù PDF
