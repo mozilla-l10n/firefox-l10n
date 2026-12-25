@@ -142,6 +142,7 @@ sidebar-callout-survey-agree = A-du
 sidebar-callout-survey-submit = Kas
 sidebar-callout-survey-thank-you = Trugarez da vezañ roet hoc’h ali!
 splitview-onboarding-callout-cta-1 = Esaeañ bremañ
+splitview-onboarding-callout-title-2 = Sellit ouzh div ivinell war un dro gant ar gwel dispartiet
 splitview-onboarding-callout-cta-2 = Esaeañ a gwel dispartiet
 unified-search-callout-primary-label = War-lerc’h
 unified-search-callout-secondary-label = Argas

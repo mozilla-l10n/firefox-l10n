@@ -22,6 +22,7 @@ firefoxview-tabpickup-synctabs-primarybutton = Goubredañ an ivinelloù digor
 firefoxview-syncedtabs-synctabs-header = Hizivait hoc’h arventennoù goubredañ
 firefoxview-syncedtabs-synctabs-description = Evit gwelet ivinelloù eus trevnadoù all ho peus ezhomm da c'houbredañ hoc’h ivinelloù digor.
 firefoxview-syncedtabs-loading-header = O c'houbredañ
+firefoxview-syncedtabs-loading-header-2 = O kerc’hat hoc’h ivinelloù…
 firefoxview-tabpickup-fxa-admin-disabled-header = Diweredekaet eo bet ar c'houbredañ gant hoc'h aozadur
 firefoxview-tabpickup-fxa-disabled-by-policy-description-2 = Stanket eo bet an arc’hwel-mañ gant hoc’h aozadur.
 firefoxview-tabpickup-network-offline-header = Gweredekait oc'h kennasket mat ouzh internet
@@ -143,6 +144,7 @@ firefoxview-search-results-count =
 firefoxview-search-results-empty = Disoc’h ebet evit “{ $query }”
 firefoxview-sort-history-by-date-label = Rummañ dre zeiziad
 firefoxview-sort-history-by-site-label = Rummañ dre lec'hienn
+firefoxview-sort-open-tabs-by-order-label = Rummañ dre urzh an ivinelloù
 
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
@@ -205,6 +207,9 @@ firefoxview-tabs =
 
 firefoxview-opentabs-pinned-tab =
     .title = Mont da { $tabTitle }
+# This tooltip will be shown for a pinned tab whose URL is currently bookmarked.
+firefoxview-opentabs-bookmarked-pinned-tab =
+    .title = Mont da { $tabTitle } (er sinedoù)
 
 ## These tooltips will be displayed when hovering over an unpinned Open Tab
 ## Variables:

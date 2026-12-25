@@ -98,6 +98,13 @@ home-prefs-weather-header-srd =
 home-prefs-support-firefox-header-srd =
     .label = Skoazellit { -brand-product-name }
 
+## Strings for the Privacy widget
+
+# Accessible name for the Privacy widget container. The widget shows no visible
+# title, so screen readers rely on this label to identify it.
+newtab-privacy-widget-label =
+    .aria-label = Buhez prevez
+
 ## Privacy widget — count readout
 
 # Label shown under the large tracker-count number, appearing like:
@@ -122,17 +129,49 @@ newtab-privacy-trackers-blocked-today =
 ## "-cta" button label sharing the same id stem (the CTA button isn't rendered
 ## yet; the labels are authored so the pairing is ready).
 
+newtab-privacy-message-info-6-cta = Gouzout hiroc’h
 newtab-privacy-message-info-10-cta = Mont d’ar gerioù-tremen
+newtab-privacy-message-info-11-cta = Gouzout hiroc’h
+newtab-privacy-message-info-12-cta = Gwelout ar gwarezioù
+newtab-privacy-message-info-13-cta = Gwelout ar gwarezioù
 
 ## Privacy widget — promotional messages
 ##
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each
 ## has a body plus a matched "-cta" button label.
 
+newtab-privacy-message-promo-monitor-1-cta = Gouzout hiroc’h
+newtab-privacy-message-promo-monitor-2-cta = Gouzout hiroc’h
 newtab-privacy-message-promo-signin-1-cta = Kennaskañ
 newtab-privacy-message-promo-vpn-1-cta = Digeriñ ar VPN
 newtab-privacy-message-promo-vpn-2-cta = Digeriñ ar VPN
 newtab-privacy-message-promo-vpn-3-cta = Digeriñ ar VPN
+newtab-privacy-message-promo-private-window-1-cta = Digeriñ ur prenestr prevez
+
+## Privacy widget — celebration messages
+##
+## Earned "celebration" moments (milestones, daily cap, streak, first
+## protection). Count-bearing ones interpolate { $count }.
+
+newtab-privacy-message-milestone-week-cta = Gwelout ar gwarezioù
+newtab-privacy-message-milestone-month-cta = Gwelout ar gwarezioù
+newtab-privacy-message-milestone-year-cta = Gwelout ar gwarezioù
+newtab-privacy-message-milestone-total-cta = Gwelout ar gwarezioù
+newtab-privacy-message-daily-cap-cta = Gwelout ar gwarezioù
+newtab-privacy-message-streak-cta = Gwelout ar gwarezioù
+newtab-privacy-message-first-protection-cta = Gwelout ar gwarezioù
+
+## Strings for the Finance widget
+
+# Context menu item linking to more information about the Finance widget.
+newtab-stocks-menu-learn-more = Gouzout hiroc’h
+# "Markets" is the default list of market ETFs. The value is shown in the menu,
+# and .label is shown on the button that opens it.
+newtab-stocks-list-markets = Marc’hadoù
+    .label = Marc’hadoù
+# Accessible name for the Finance widget. It is usually not shown, since the
+# list dropdown or the chosen ticker symbol takes the title's place.
+newtab-stocks-widget-title2 = Arc’hant
 
 ## Finance widget ticker search
 
@@ -175,8 +214,16 @@ newtab-picture-show-button2 =
 
 ## Strings for the Search widget
 
+# Context menu item linking to more information about the widget.
+newtab-recent-searches-menu-learn-more = Gouzout hiroc’h
+# Tab listing the searches the user has made recently.
+newtab-recent-searches-tab-recent = Klaskoù nevesañ
+# Tab listing what is trending with the user's search engine.
+newtab-recent-searches-tab-trending = Brudet
 # Relative time shown for a search made less than a minute ago.
 newtab-recent-searches-just-now = Diouzhtu
+# Widget heading; also the widget's accessible name.
+newtab-search-widget-title = Klask
 
 ## Strings for the Horoscopes widget
 

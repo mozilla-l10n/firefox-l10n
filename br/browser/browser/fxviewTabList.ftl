@@ -74,4 +74,6 @@ fxviewtabrow-mute-tab-button-no-context =
     .title = Diweredekaat son an ivinell
 fxviewtabrow-unmute-tab-button-no-context =
     .title = Gweredekaat son an ivinell
+fxviewtabrow-send-to-mobile-device-missing2 = Ne welit ket ho trevnad?
+fxviewtabrow-send-to-mobile-verify-account = Gwiriañ ho kont
 fxviewtabrow-send-to-mobile-sign-in = Kennaskit evit kas ivinelloù

@@ -5,6 +5,11 @@
 mini-window-close-button =
     .label = Serriñ
     .tooltiptext = Serriñ
+# Button appearing in a Mini Window that was opened from a link on a webpage.
+# Clicking the button will move the Mini Window tab to the window it was opened from.
+mini-window-link-restore-button =
+    .label = Dilec’hiañ an ivinell d’ur prenestr
+    .tooltiptext = Dilec’hiañ an ivinell d’ur prenestr
 
 ## These strings label the buttons on the Screenshots selection overlay while
 ## it is being used to pick the region for a Mini Window.
