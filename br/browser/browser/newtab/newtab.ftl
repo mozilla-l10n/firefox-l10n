@@ -100,6 +100,8 @@ home-prefs-support-firefox-header-srd =
 
 ## Strings for the Privacy widget
 
+# Context menu item linking to more information about the Privacy widget.
+newtab-privacy-menu-learn-more = Gouzout hiroc’h
 # Accessible name for the Privacy widget container. The widget shows no visible
 # title, so screen readers rely on this label to identify it.
 newtab-privacy-widget-label =
@@ -130,6 +132,7 @@ newtab-privacy-trackers-blocked-today =
 ## yet; the labels are authored so the pairing is ready).
 
 newtab-privacy-message-info-6-cta = Gouzout hiroc’h
+newtab-privacy-message-info-8-cta = Gouzout hiroc’h
 newtab-privacy-message-info-10-cta = Mont d’ar gerioù-tremen
 newtab-privacy-message-info-11-cta = Gouzout hiroc’h
 newtab-privacy-message-info-12-cta = Gwelout ar gwarezioù
@@ -175,10 +178,22 @@ newtab-stocks-widget-title2 = Arc’hant
 
 ## Finance widget ticker search
 
+# "Search results" is the accessible label for the list of tickers matching the
+# search. It means "results of the search", not "search within the results".
+newtab-stocks-search-results =
+    .aria-label = Disoc’hoù ar c’hlask
+# "Back" is an icon-only button in the search panel header that returns to the
+# widget — the attributes are consumed as tooltip/screen-reader label only. The
+# button never renders visible text.
+newtab-stocks-search-back-button =
+    .aria-label = Distreiñ
+    .title = Distreiñ
 # Shown when a ticker search returns no matching symbols.
 # Variables:
 #   $query (String) - the text the user searched for.
 newtab-stocks-search-no-results = Disoc’h ebet evit “{ $query }”
+# Shown while a ticker search is running; also announced to screen readers.
+newtab-stocks-search-loading = O kargañ…
 
 ## Strings for the Picture of the Day widget
 
@@ -886,6 +901,7 @@ newtab-widget-section-menu-learn-more = Gouzout hiroc’h
 
 ## Strings introduced by the Nova redesign of the Timer widget
 
+newtab-widget-timer-menu-learn-more = Gouzout hiroc’h
 newtab-daily-briefing-card-menu-dismiss = Argas
 # Variables:
 #   $minutes (number) - Time since the feed has been refreshed
@@ -1050,7 +1066,15 @@ newtab-activation-window-message-dismiss-button =
 
 ## Strings for the Clock widget
 
+newtab-clock-widget-menu-learn-more = Gouzout hiroc’h
 newtab-clock-widget-menu-edit = Kemmañ an eurieroù
+# "Back" is an icon-only button next to the city search field form that returns to the list of clocks.
+newtab-clock-widget-search-back-button =
+    .aria-label = Distreiñ
+    .title = Distreiñ
+newtab-clock-widget-search-location-input2 =
+    .aria-label = Klask ur gêr
+    .placeholder = Klask ur gêr
 # "Nickname (optional)" refers to a custom, user-defined label for a saved location
 # (e.g., "Home", "Office", or "School") to make it easier to recognize.
 # Not to be translated as a legal name, username, or alias used for identity verification.
@@ -1069,6 +1093,10 @@ newtab-clock-widget-input-nickname2 =
         }
     .label = Lesanv (diret)
     .placeholder = Ouzhpennañ ul lesanv
+newtab-clock-widget-search-location-input =
+    .aria-label = Klask ur gêr
+    .label = Lec’hiadur
+    .placeholder = Klask ur gêr
 # "Add new clock" is an icon-only button in the widget toolbar — the
 # attributes are consumed as tooltip/screen-reader label only. The button
 # never renders visible text.
@@ -1085,6 +1113,11 @@ newtab-clock-widget-add-clock-form =
     .aria-label = Ouzhpennañ un eurier
 newtab-clock-widget-edit-clock-form =
     .aria-label = Kemmañ an eurier
+# "Search results" is the accessible label for the listbox dropdown that appears
+# below the location search field, listing matching cities as the user types.
+# It means "results of the search", not "search within the results".
+newtab-clock-widget-search-results =
+    .aria-label = Disoc’hoù ar c’hlask
 # Returns from the custom clock form back to the city search.
 newtab-clock-widget-custom-back = Distreiñ
 # $nickname (String) - The user-defined nickname for a saved clock location (e.g., "Home", "Office").

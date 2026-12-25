@@ -34,6 +34,7 @@ turn-on-scheduled-backups-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want to turn off scheduled backups.
 
+turn-off-scheduled-backups-support-link = Gouzout hiroc’h
 turn-off-scheduled-backups-cancel-button = Nullañ
 
 ## These strings are displayed in a modal when users want restore from a backup.

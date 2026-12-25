@@ -278,6 +278,7 @@ pdfjs-editor-comments-sidebar-close-button =
     .aria-label = Serriñ ar varrenn gostez
     .title = Serriñ ar varrenn gostez
 pdfjs-editor-comments-sidebar-close-button-label = Serriñ ar varrenn gostez
+pdfjs-editor-comments-sidebar-no-comments-link = Gouzout hiroc’h
 
 ## Alt-text dialog
 

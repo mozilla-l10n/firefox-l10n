@@ -668,6 +668,9 @@ search-engine-group =
     .label = Keflusker enklask dre ziouer
 search-default-engine =
     .aria-label = Keflusker enklask dre ziouer
+# Header for the search section ("search" is a noun).
+search-section =
+    .heading = Klask
 
 ## Containers Section
 
@@ -1218,6 +1221,8 @@ permissions-microphone2 =
     .label = Klevell
 permissions-notification2 =
     .label = Rebuzadurioù
+notifications-filter =
+    .placeholder = Klask lec’hiennoù
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Allow" is used where notifications
 # cannot be delivered while Firefox is closed.

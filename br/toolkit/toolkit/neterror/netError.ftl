@@ -45,6 +45,8 @@ neterror-search-cta-reload-button =
     .accesskey = A
 # $error (String) - The error code, for example "dnsNotFound".
 neterror-search-cta-error-code = Kod fazi: { $error }
+# The search CTA's own "Learn more" link text (no trailing ellipsis).
+neterror-search-cta-learn-more = Gouzout hiroc’h
 
 ##
 

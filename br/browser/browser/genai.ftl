@@ -40,6 +40,8 @@ genai-more-actions-ai-provider =
     .label = Goulenn ouzh { $provider }
 genai-more-actions-ai-generic =
     .label = Goulenn ouzh an IA
+genai-more-actions-search =
+    .label = Klask
 genai-more-actions-copy =
     .label = Eilañ
 genai-more-actions-manage-settings =
@@ -138,6 +140,11 @@ highlight-to-search-settings-ask-provider =
     .label = Goulenn ouzh { $provider }
 highlight-to-search-settings-ask-generic =
     .label = Goulenn ouzh an IA
+# Checkbox label for one of the actions in the menu that appears when selecting
+# text on a page. "Search" is a verb: the action searches the selected text
+# with the default search engine.
+highlight-to-search-settings-search =
+    .label = Klask
 # Checkbox label for one of the actions in the menu that appears when selecting
 # text on a page. "Copy" is a verb: the action copies the selected text to the
 # clipboard.

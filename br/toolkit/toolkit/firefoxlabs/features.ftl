@@ -20,3 +20,9 @@ experimental-features-newtab-widget-lists-new =
 # Picture of the Day Widget
 experimental-features-newtab-widget-picture-of-the-day =
     .label = Skeudenn an deiz
+# Clocks Widget
+experimental-features-newtab-widget-clocks =
+    .label = Eurieroù
+# Tab Notes
+experimental-features-tab-notes =
+    .label = Notennoù an ivinelloù

@@ -4,6 +4,7 @@
 
 # The title of the about:translations page.
 about-translations-title = Troidigezhioù { -brand-short-name }
+about-translations-learn-more-link = Gouzout hiroc’h
 # This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
 about-translations-split-view-close-button =
     .title = Serriñ an troidigezhioù { -brand-short-name }

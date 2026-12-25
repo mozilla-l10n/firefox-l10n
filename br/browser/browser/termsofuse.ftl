@@ -6,6 +6,8 @@
 ## Existing User Terms of Use InfoBar
 
 # Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more = Gouzout hiroc’h
+# Text for secondary button linking to Privacy Notice learn more page
 existing-user-tou-learn-more-2 = Gouzout hiroc’h
     .accesskey = G
 

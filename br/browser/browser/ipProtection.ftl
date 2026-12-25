@@ -96,6 +96,7 @@ ipprotection-connection-status-try-again-button = Klask en-dro
 
 ## IP Protection Settings
 
+ip-protection-learn-more = Gouzout hiroc’h
 ip-protection-not-opted-in-button = Kregiñ ganti
 ip-protection-site-rules-header-1 =
     .heading = Merañ reolennoù ar VPN

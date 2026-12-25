@@ -249,6 +249,7 @@ discopane-notice-recommendations2 =
         Lod ag an erbedadennoù-se a zo personelaet. Diazezet int war an askouezhioù
         all ho peus staliet, penndibaboù ho profil hag ar stadegoù implij.
 discopane-notice-learn-more = Gouzout hiroc’h
+colorway-removal-notice-learn-more = Gouzout hiroc’h
 privacy-policy = Reolennoù a-fet buhez prevez
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

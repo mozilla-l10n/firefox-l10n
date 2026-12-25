@@ -30,6 +30,8 @@ avatar-selector-add-image = Ouzhpennañ ur skeudenn
 edit-profile-page-profile-saved = Enrollet
 new-profile-page-title = Profil nevez
 new-profile-page-header = Personelait ho profil nevez
+new-profile-page-learn-more = Gouzout hiroc’h
+restored-profile-page-learn-more = Gouzout hiroc’h
 profile-window-logo =
     .alt = Logo { -brand-short-name }
 

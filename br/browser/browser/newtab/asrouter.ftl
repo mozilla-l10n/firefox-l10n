@@ -295,6 +295,7 @@ windows-10-eos-global-infobar-learn-more-link = Gouzout hiroc’h
 ## issues. The infobar offers users the option to apply automatic exceptions
 ## to fix common site breakage by unblocking essential elements.
 
+etp-strict-exceptions-infobar-learn-more = Gouzout hiroc’h
 etp-strict-exceptions-infobar-not-now = Diwezhatoc’h
     .accesskey = K
 
