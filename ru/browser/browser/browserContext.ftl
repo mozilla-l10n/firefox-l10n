@@ -480,7 +480,7 @@ main-context-menu-view-page-source =
     .label = Исходный код страницы
     .accesskey = о
 main-context-menu-bidi-switch-text =
-    .label = Переключить направление текста на странице
+    .label = Переключить направление текста в поле
     .accesskey = т
 main-context-menu-bidi-switch-page =
     .label = Переключить направление текста на странице
@@ -492,7 +492,7 @@ main-context-menu-inspect =
 # as another item's, such as "Copy Image".
 main-context-menu-inspect-a11y-properties2 =
     .label = Исследовать свойства поддержки доступности
-    .accesskey = И
+    .accesskey = р
 main-context-menu-inspect-a11y-properties =
     .label = Исследовать свойства поддержки доступности
 main-context-menu-eme-learn-more =

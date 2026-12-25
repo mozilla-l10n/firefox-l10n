@@ -599,11 +599,13 @@ onboarding-refresh-ai-killswitch-block-tooltip =
     .title = Oculta recursos de inteligência artificial e avisos que oferecem usar.
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = Oculta recursos de inteligência artificial e avisos que oferecem usar.
+onboarding-refresh-ai-killswitch-block-notice = Os controles de inteligência artificial não afetam os resultados de pesquisa do Google nem os recursos de inteligência artificial de sites que você visita.
 onboarding-refresh-ai-killswitch-block-notice-link = Mostrar mais detalhes
 onboarding-refresh-primary-button-save-start = Salvar e iniciar navegação
 
 ## Model choice screen
 
+onboarding-refresh-model-choice-title = Escolha um modelo de inteligência artificial a usar no painel lateral
 onboarding-refresh-dont-use-model-choice = Não usar inteligência artificial no painel do { -brand-short-name }
 
 ## Smart window switcher callout

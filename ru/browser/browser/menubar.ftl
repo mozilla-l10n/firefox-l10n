@@ -140,7 +140,7 @@ menu-edit-find-selection =
     .label = Использовать выделенное для поиска
     .accesskey = Ы
 menu-edit-bidi-switch-text-direction =
-    .label = Переключить направление текста на странице
+    .label = Переключить направление текста в поле
     .accesskey = т
 
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use

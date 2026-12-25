@@ -641,6 +641,7 @@ newtab-widget-about-updated-label = Última alteração em
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 newtab-widget-about-ai-note = Inteligência artificial pode cometer erros. Verifique se o widget funciona como esperado.
+newtab-widget-about-close-button = Fechar
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
