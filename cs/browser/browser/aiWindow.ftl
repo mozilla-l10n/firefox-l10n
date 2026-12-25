@@ -812,6 +812,20 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sledování stránky
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Stránka { $monitorName } bude kontrolována každý den v { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jakmile se najde obsah odpovídající vašemu úkolu, upozorníme vás. Úkol si můžete kdykoli zobrazit nebo upravit na stránce <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Stránku { $monitorName } bude kontrolována každý týden v { DATETIME($time, weekday: "long") } v { DATETIME($time, hour: "numeric", minute: "2-digit") }. Jakmile najdeme obsah odpovídající vašemu zadání, upozorníme vás. Úkol si můžete kdykoli zobrazit nebo upravit na stránce <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
@@ -824,6 +838,7 @@ smartwindow-tasks-chat-history-no-match = Zkontrolováno, podmínky úkolu nebyl
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Smazat tento úkol?
+smartwindow-tasks-delete-dialog-message = Funkce { -smart-window-brand-name } přestane tyto stránky sledovat. Pokud chcete sledování přerušit jen dočasně, raději ho pozastavte.
 smartwindow-tasks-delete-dialog-confirm-button = Smazat
 
 ## Used in the header to show the last check result
@@ -842,6 +857,20 @@ smartwindow-tasks-history-match = Shoda
 smartwindow-tasks-history-no-match = Žádná shoda
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Kontrola se nezdařila
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = Funkce { -smart-window-brand-name } se k této stránce nepodařilo připojit, takže nebylo možné nic porovnat. Úloha se o to znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-timeout = Stránka neodpověděla včas. Úloha se o kontrolu znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-budget = Funkce { -smart-window-brand-name } vyčerpala týdenní limit kontrol. Tento úkol se o kontrolu pokusí znovu v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-rate-limit = Funkce { -smart-window-brand-name } prozatím vyčerpala limit požadavků. Úloha se o kontrolu pokusí znovu v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-too-large = Stránka obsahovala příliš mnoho obsahu na porovnání v rámci jedné kontroly. Úloha to zkusí znovu v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-capacity = Funkce { -smart-window-brand-name } je plně vytížená. Tento úkol se spustí znovu v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-upstream-rate-limit = Funkce { -smart-window-brand-name } je dočasně přetížena příliš mnoha požadavky. Úloha se o kontrolu znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-connection-blocked = Funkce { -smart-window-brand-name } dočasně zablokovala požadavky z vašeho připojení. Úloha se o kontrolu znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-request-blocked = Funkce { -smart-window-brand-name } tento požadavek z bezpečnostních důvodů zablokovala. Úloha se o něj znovu pokusí v příštím naplánovaném termínu.
+smartwindow-tasks-history-error-request = Funkce { -smart-window-brand-name } tento požadavek nedokázala zpracovat. Úkol se o to znovu pokusí v příštím naplánovaném termínu.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
