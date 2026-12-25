@@ -1413,6 +1413,7 @@ reset-pbm-panel-complete = Roadennoù an estez prevez dilamet
 ## Fire button. Clears the whole browsing session, then closes every window and
 ## opens a new one.
 
+fire-button-panel-heading = Dilemel an holl roadennoù merdeiñ?
 fire-button-panel-cancel-button =
     .label = Nullañ
     .accesskey = N

@@ -20,7 +20,11 @@ webext-perms-header-required-perms = Aotreoù rekis:
 webext-perms-header-optional-settings = Arventennoù diret:
 webext-perms-header-update-required-perms = Aotreoù rekis nevez:
 webext-perms-header-optional-required-perms = Aotreoù nevez:
-webext-perms-header-data-collection-is-none = Dastum ar roadennoù:
+webext-perms-header-data-collection-perms = Dastum roadennoù rekis:
+webext-perms-header-data-collection-is-none = Dastum roadennoù:
+# This is a header used in the add-ons "update" prompt, shown when the new
+# version requires new data collection permissions.
+webext-perms-header-update-data-collection-perms = Dastum roadennoù rekis nevez:
 # This is a header used in the add-ons "optional" prompt, shown when the
 # extension requests new data collection permissions programmatically.
 webext-perms-header-optional-data-collection-perms = Dastum ar roadennoù nevez:
@@ -84,6 +88,9 @@ webext-save-as-pdf-dialog-title = Enrollañ evel
 # Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-optional-text-with-data-collection = Emañ { $extension } o c’houlenn arventennoù ouzhpenn
+# Variables:
+#   $extension (String): replaced with the localized name of the extension.
+webext-perms-optional-text-with-data-collection-only = Emañ { $extension } o c’houlenn dastum roadennoù ouzhpenn
 
 ## Confirmation dialog shown when an extension requests to uninstall itself.
 ## Variables:

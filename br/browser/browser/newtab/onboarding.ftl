@@ -315,6 +315,7 @@ restored-from-backup-error-primary-button = Serriñ
 
 ## First Run Onboarding refresh strings
 
+onboarding-refresh-data-collection-link = Merañ arventennoù dastum ar roadennoù
 onboarding-refresh-ai-killswitch-use-body = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
@@ -325,8 +326,10 @@ onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
 
 ## Smart Window Sidebar Auto-Open Pref
 
+smartwindow-sidebar-auto-open-callout-title = C’hoant ho peus da zerc’hel ar skoazeller serret?
 smartwindow-sidebar-auto-open-callout-accept = Ya, derc’hel serret
 smartwindow-sidebar-auto-open-callout-dismiss = Ket, trugarez
+smartwindow-sidebar-auto-open-callout-accepted-title = Ar skoazeller a chomo serret
 
 ## Theme Picker screen strings
 

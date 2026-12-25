@@ -428,6 +428,12 @@ plugins-openh264-description = Ent emgefreek eo staliet an enlugellad-mañ gant 
 plugins-widevine-name = Widevine Content Decryption Module pourchaset gant Google Inc.
 plugins-widevine-description = An enlugellad-mañ a ro an tu da lenn media enrineget a zouj ouzh erspizadur an enlugelladoù media enrineget. Ar media enrineget a zo arveret gant lec'hiennoù evit en em wareziñ ouzh eiladur danvez media paeus. Gweladennit https://www.w3.org/TR/encrypted-media/ evit kaout muioc'h a ditouroù war an enlugelladoù media enrineget.
 
+## Headings for the Permissions tab in `about:addons` when the data collection
+## feature is enabled.
+
+addon-permissions-data-collection-heading = Dastum roadennoù
+addon-data-collection-learnmore = Gouzout hiroc’h diwar-benn dastum ar roadennoù
+
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
 # This is a section label to describe the link to the model card on the Hugging Face website
