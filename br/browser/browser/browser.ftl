@@ -925,9 +925,12 @@ picture-in-picture-enable-toggle =
 #  $domain (String): the domain that is full screen, e.g. "mozilla.org"
 fullscreen-warning-domain = <span data-l10n-name="domain">{ $domain }</span> a zo e skramm a-bezh
 fullscreen-warning-no-domain = War ar skramm a-bezh emañ an teul-mañ bremañ
-fullscreen-exit-button = Kuitaat ar mod skramm a-bezh (Esc)
+fullscreen-exit-button = Kuitaat ar mod skramm a-bezh (Achap)
 # "esc" is lowercase on mac keyboards, but uppercase elsewhere.
-fullscreen-exit-mac-button = Kuitaat ar mod skramm a-bezh (Esc)
+fullscreen-exit-mac-button = Kuitaat ar mod skramm a-bezh (Achap)
+fullscreen-keyboardlock-exit-button = Kuitaat ar mod skramm a-bezh (dalc’hit Achap pouezet)
+# "esc" is lowercase on mac keyboards, but uppercase elsewhere.
+fullscreen-keyboardlock-exit-mac-button = Kuitaat ar mod skramm a-bezh (dalc’hit Achap pouezet)
 # Please ensure that the domain stays in the `<span data-l10n-name="domain">` markup.
 # Variables
 #  $domain (String): the domain that is using pointer-lock, e.g. "mozilla.org"
