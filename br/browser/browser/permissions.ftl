@@ -46,6 +46,9 @@ perm-persistent-storage-allow =
 perm-persistent-storage-block =
     .label = Stankañ
     .accesskey = S
+speech-recognition-model-download-allow =
+    .label = Kenderc’hel
+    .accesskey = K
 speech-recognition-model-download-not-now =
     .label = Diwezhatoc’h
     .accesskey = K
@@ -83,6 +86,26 @@ perm-web-notifications-block =
 perm-fullscreen-prompt-canceled = Goulennoù aotre war gortoz bet nullet: ar goulennoù aotre ne rankont ket bezañ skignet a-raok bezañ en DOM skramm leun.
 perm-fullscreen-exited = DOM skramm leun tennet: ar goulennoù aoter ne rankont ket bezañ skignet en DOM skramm leun.
 
+## Local network access permission prompts
+## The first prompt is shown when a website tries to connect to apps and
+## services running on the user’s own device (localhost). The second one is
+## shown when it tries to connect to other devices on the user’s local network.
+## Variables:
+##   $host (String) - the origin of the website requesting access.
+
+perm-localhost-allow =
+    .label = Aotren
+    .accesskey = A
+perm-localhost-block =
+    .label = Stankañ
+    .accesskey = S
+perm-local-network-allow =
+    .label = Aotren
+    .accesskey = A
+perm-local-network-block =
+    .label = Stankañ
+    .accesskey = S
+
 ## MIDI permission prompt
 ## SysEx (System Exclusive) messages are MIDI messages that can be used to
 ## configure a device or update its firmware.
@@ -97,6 +120,17 @@ perm-midi-allow =
     .label = Aotren
     .accesskey = A
 perm-midi-block =
+    .label = Stankañ
+    .accesskey = S
+
+## Serial port permission prompt
+## Variables:
+##   $host (String) - the origin of the website (https://…) requesting access to serial ports.
+
+perm-serial-allow =
+    .label = Aotren
+    .accesskey = A
+perm-serial-block =
     .label = Stankañ
     .accesskey = S
 

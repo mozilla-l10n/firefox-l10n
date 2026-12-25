@@ -29,6 +29,7 @@ customkeys-nav-select-tab-6 = Mont d’an ivinell 6
 customkeys-nav-select-tab-7 = Mont d’an ivinell 7
 customkeys-nav-select-tab-8 = Mont d’an ivinell 8
 customkeys-nav-select-last-tab = Mont d’an ivinell diwezhañ
+customkeys-tools-screenshot = Kemer un dapadenn-skramm
 customkeys-category-navigation-2 =
     .heading = Merdeiñ
 # Displayed in the new key field when the key that was pressed isn't valid.
@@ -68,3 +69,4 @@ customkeys-title-heading =
 customkeys-search-input =
     .aria-label = Klask er berradennoù
     .placeholder = Klask er berradennoù
+customkeys-support-link-text = Gouzout hiroc’h

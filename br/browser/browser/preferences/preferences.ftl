@@ -228,6 +228,9 @@ browser-layout-vertical-tabs2 =
 language-and-appearance-header = Yezh ha neuz
 preferences-web-appearance-link =
     .label = Merañ neuzioù eus { -brand-short-name } e-barzh Askouezhioù ha neuzioù
+preferences-contrast-control-custom =
+    .label = Personelaet
+    .accesskey = P
 preferences-colors-manage-button2 =
     .label = Merañ al livioù
     .accesskey = L
@@ -399,6 +402,9 @@ applications-save-for-new-types2 =
 applications-ask-before-handling =
     .label = Goulenn ma tleer digeriñ pe enrollañ ar restroù
     .accesskey = G
+applications-ask-before-handling2 =
+    .label = Goulenn digeriñ pe enrollañ restroù
+    .accesskey = G
 drm-group =
     .label = Endalc'had Digital Rights Management (DRM)
 play-drm-content =
@@ -411,6 +417,9 @@ update-application-version = Handelv { $version } <a data-l10n-name="learn-more"
 update-history-2 =
     .label = Diskouez roll istor an hizivadurioù
     .accesskey = D
+update-application-auto-2 =
+    .label = Staliañ hizivadennoù ent emgefreek (erbedet)
+    .accesskey = e
 update-application-background-enabled =
     .label = Pa n'eo ket lañset { -brand-short-name }
     .accesskey = P
@@ -1096,6 +1105,9 @@ addressbar-locbar-topsites-option =
 addressbar-locbar-quickactions-option =
     .label = Oberoù prim
     .accesskey = O
+addressbar-locbar-showrecentsearches-option-2 =
+    .label = Klaskoù nevesañ
+    .accesskey = n
 
 ## Privacy Section - Content Blocking
 

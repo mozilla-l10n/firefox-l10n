@@ -17,6 +17,9 @@ firefox-relay-must-login-to-account = Kennaskit ouzh ho kont a-benn implijout al
 firefox-relay-get-unlimited-masks =
     .label = Merañ an aliasoù
     .accesskey = M
+firefox-relay-dismiss =
+    .label = Argas
+    .accesskey = A
 # This is followed, on a new line, by firefox-relay-opt-in-subtitle-1
 firefox-relay-opt-in-title-1 = Gwarezit ho chomlec’h postel:
 # This is preceded by firefox-relay-opt-in-title-1 (on a different line), which

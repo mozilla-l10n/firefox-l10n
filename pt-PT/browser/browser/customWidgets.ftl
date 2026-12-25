@@ -34,3 +34,31 @@ widget-studio-card-menu-button =
 widget-studio-card-menu-edit = Editar
 widget-studio-card-menu-move-to-homepage = Mover para a página inicial
 widget-studio-card-menu-move-to-sidebar = Mover para a barra lateral
+widget-studio-card-menu-change-size = Alterar tamanho
+widget-studio-card-menu-size-medium = Médio
+widget-studio-card-menu-size-large = Grande
+widget-studio-card-menu-delete = Apagar
+
+## Confirmation dialog shown before deleting a widget.
+
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-delete-confirm-title = Apagar { $name }?
+widget-studio-delete-confirm-message = O widget e os respetivos dados serão eliminados permanentemente do { -brand-short-name }.
+widget-studio-delete-confirm-button =
+    .label = Apagar
+
+## Headings of the two collapsible sections of the Custom Widgets sidebar:
+## widgets that are on the homepage, and widgets that are only in the sidebar.
+## Variables:
+##   $count (number) - Number of widgets in the section.
+
+widget-studio-group-homepage =
+    .heading = Na página inicial ({ $count })
+widget-studio-group-sidebar =
+    .heading = Na barra lateral ({ $count })
+
+## Shown inside the “On homepage” section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-title = Tire partido da sua página inicial

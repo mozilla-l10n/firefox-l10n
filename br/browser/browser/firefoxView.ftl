@@ -67,6 +67,8 @@ firefoxview-history-nav = Roll istor
 firefoxview-history-header = Roll istor
 firefoxview-history-context-delete = Dilemel eus ar roll istor
     .accesskey = D
+firefoxview-history-context-forget-site = Ankouaat al lec’hienn-mañ…
+    .accesskey = A
 
 ## Open Tabs in this context refers to all open tabs in the browser
 
