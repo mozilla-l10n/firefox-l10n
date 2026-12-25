@@ -78,6 +78,8 @@ sidebar-context-menu-copy-link =
     .label = Eilañ an ere
 sidebar-context-menu-hide-sidebar =
     .label = Kuzhat ar varrenn gostez
+sidebar-context-menu-enable-vertical-tabs =
+    .label = Lakaat an ivinelloù a-serzh
 sidebar-context-menu-customize-sidebar =
     .label = Personelaat ar varrenn gostez
 # Variables:

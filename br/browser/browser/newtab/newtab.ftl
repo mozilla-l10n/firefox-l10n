@@ -684,6 +684,24 @@ newtab-sports-widget-match-aria-label-upcoming-cancelled =
 ## Strings for the Clock widget
 
 newtab-clock-widget-menu-edit = Kemmañ an eurieroù
+# "Nickname (optional)" refers to a custom, user-defined label for a saved location
+# (e.g., "Home", "Office", or "School") to make it easier to recognize.
+# Not to be translated as a legal name, username, or alias used for identity verification.
+# The description counts down as the user types.
+# Variables:
+#   $count (number) - How many more characters the nickname can have.
+newtab-clock-widget-input-nickname2 =
+    .aria-label = Lesanv (diret)
+    .description =
+        { $count ->
+            [one] { $count } arouezenn a chom
+            [two] { $count } arouezenn a chom
+            [few] { $count } arouezenn a chom
+            [many] { $count } arouezenn a chom
+           *[other] { $count } arouezenn a chom
+        }
+    .label = Lesanv (diret)
+    .placeholder = Ouzhpennañ ul lesanv
 # "Add new clock" is an icon-only button in the widget toolbar — the
 # attributes are consumed as tooltip/screen-reader label only. The button
 # never renders visible text.

@@ -33,9 +33,19 @@ toolbar-context-menu-reopen-closed-tabs =
            *[other] Addigeriñ an ivinelloù serret
         }
     .accesskey = g
+toolbar-context-turn-on-vertical-tabs2 =
+    .label = Lakaat an ivinelloù a-serzh
+    .accesskey = v
+toolbar-context-turn-off-vertical-tabs2 =
+    .label = Diweredekaat an ivinelloù a-serzh
+    .accesskey = v
 toolbar-context-customize-sidebar2 =
     .label = Personelaat ar varrenn gostez
     .accesskey = P
+toolbar-context-turn-on-vertical-tabs =
+    .label = Lakaat an ivinelloù a-serzh
+toolbar-context-turn-off-vertical-tabs =
+    .label = Diweredekaat an ivinelloù a-serzh
 toolbar-context-customize-sidebar =
     .label = Personelaat ar varrenn gostez
 toolbar-context-menu-manage-extension =

@@ -214,6 +214,10 @@ containers-remove-alert-msg =
     }
 containers-remove-ok-button = Dilemel an Endalc'her-mañ
 containers-remove-cancel-button = Chom hep dilemel an Endalc'her-mañ
+browser-layout-horizontal-tabs2 =
+    .description = Ivinelloù e krec’h ar prenestr
+    .label = Ivinelloù a-blaen
+    .title = Ivinelloù e krec’h ar prenestr
 
 ## Languages page
 
