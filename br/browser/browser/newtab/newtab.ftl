@@ -760,8 +760,22 @@ newtab-topic-selection-button-pick-interests = Dibabit hoc’h interestoù
 ## e.g. Following the travel section of stories.
 
 newtab-section-follow-button = Heuliañ
+# Variables:
+#   $topic (string) - Topic that the user can follow
+newtab-section-follow-button-label =
+    .aria-label = Heuliañ { $topic }
 newtab-section-following-button = O heuliañ
 newtab-section-unfollow-button = Na heuliañ ken
+# Variables:
+#   $topic (string) - Topic that the user is following and can unfollow
+newtab-section-unfollow-button-label =
+    .aria-label = O heuliañ: Na heuliañ { $topic } ken
+
+## Topic navigation
+## A row of buttons above the stories, each scrolling the page to that topic's section.
+
+# Opens a menu listing the topics that did not fit in the row.
+newtab-topic-navigation-more-button = Muioc’h
 
 ## Button to block/unblock listed topics
 ## "Block", "unblocked", and "blocked" are social media terms that refer to hiding a section of stories.
@@ -770,6 +784,14 @@ newtab-section-unfollow-button = Na heuliañ ken
 newtab-section-block-button = Stankañ
 newtab-section-blocked-button = Stanket
 newtab-section-unblock-button = Distankañ
+# Variables:
+#   $topic (string) - Name of topic that user is following
+newtab-section-follow-topic =
+    .aria-label = Heuliañ { $topic }
+# Variables:
+#   $topic (string) - Name of topic that user is unfollowing
+newtab-section-unfollow-topic =
+    .aria-label = Na heuliañ { $topic } ken
 # Variables:
 #   $topic (string) - Name of topic that user is blocking
 newtab-section-block-topic =
@@ -796,6 +818,10 @@ newtab-custom-wallpaper-cta = Esaeañ
 
 newtab-new-user-custom-wallpaper-cta = Esaeañ bremañ
 
+## Strings for Nova wallpaper feature highlight
+
+newtab-wallpaper-feature-highlight-cta = Dibab un drekleur
+
 ## Strings for download mobile highlight
 
 newtab-download-mobile-highlight-title = Pellgargit { -brand-product-name } evit ho pellgomzer hezoug.
@@ -805,6 +831,7 @@ newtab-download-mobile-highlight-image =
 ## Strings for reporting issues with ads and content
 ## Preceded by "Why are you reporting this?"
 
+newtab-report-content-requires-payment-subscription-learn-more = Gouzout hiroc’h
 newtab-report-cancel = Nullañ
 newtab-report-submit = Kas
 
@@ -815,6 +842,7 @@ newtab-widget-lists-label-new =
     .label = Nevez
 newtab-widget-lists-label-beta =
     .label = Beta
+newtab-widget-lists-celebration-headline = Labour vat
 newtab-widget-task-list-menu-copy = Eilañ
 newtab-widget-lists-menu-edit = Kemmañ anv ar roll
 newtab-widget-lists-menu-edit2 =
@@ -822,7 +850,10 @@ newtab-widget-lists-menu-edit2 =
 newtab-widget-lists-menu-create = Krouiñ ur roll nevez
 newtab-widget-lists-menu-delete = Dilemel ar roll-mañ
 newtab-widget-lists-menu-copy = Eilañ ar roll er golver
+newtab-widget-lists-menu-learn-more = Gouzout hiroc’h
 newtab-widget-lists-input-menu-open-link = Digeriñ an ere
+newtab-widget-lists-input-menu-move-up = Davit ar c’hrec’h
+newtab-widget-lists-input-menu-move-down = Kas en traoñ
 newtab-widget-lists-input-menu-delete = Dilemel
 newtab-widget-lists-input-menu-edit = Kemmañ
 newtab-widget-lists-edit-clear =
@@ -835,15 +866,74 @@ newtab-widget-lists-dropdown-create =
 newtab-widget-lists-name-placeholder-new2 =
     .aria-label = Kemmañ anv ar roll
     .placeholder = Roll nevez
+newtab-widget-menu-change-size = Cheñch ar ment
+# Parent label for a submenu in the widget menu that reorders the widget
+# among its siblings. "Left" and "Right" appear as items inside this submenu.
+newtab-widget-menu-move = Dilec’hiañ
+# Submenu item under "Move"; moves the widget one position to the left.
+# RTL locales should translate this as "Right".
+newtab-widget-menu-move-left = A-gleiz
+# Submenu item under "Move"; moves the widget one position to the right.
+# RTL locales should translate this as "Left".
+newtab-widget-menu-move-right = A-zehoù
+# Submenu item under "Move"; pins the widget to Home, the New Tab space the
+# page opens on.
+newtab-widget-menu-move-to-home = Degemer
+newtab-widget-size-small = Bihan
+newtab-widget-size-medium = Krenn
+newtab-widget-size-large = Bras
+newtab-widget-section-menu-learn-more = Gouzout hiroc’h
+
+## Strings introduced by the Nova redesign of the Timer widget
+
+newtab-daily-briefing-card-menu-dismiss = Argas
+# Variables:
+#   $minutes (number) - Time since the feed has been refreshed
+newtab-daily-briefing-card-timestamp = Hizivaet { $minutes }m 'zo
+newtab-promo-card-cta-addons = Esaeañ bremañ
+newtab-promo-card-title = Skoazellit { -brand-product-name }
+newtab-promo-card-cta = Gouzout hiroc’h
+newtab-promo-card-dismiss-button =
+    .aria-label = Argas
+    .title = Argas
+
+## Strings introduced by the Nova redesign of the Timer widget
+
+# Variables:
+#   $minutes (number) - The currently selected timer duration in minutes
+newtab-widget-timer-spinbutton-name =
+    .aria-label =
+        { $minutes ->
+            [one] { $minutes } vunutenn
+            [two] { $minutes } vunutenn
+            [few] { $minutes } munutenn
+            [many] { $minutes } vunutenn
+           *[other] { $minutes } a vunutennoù
+        }
 
 ##
 
+newtab-sports-widget-menu-learn-more = Gouzout hiroc’h
+newtab-sports-widget-choose-wallpaper =
+    .label = Dibab un drekleur
+newtab-sports-widget-skip = Tremen e-bioù
+newtab-sports-widget-search-country =
+    .aria-label = Klask ur vro
+    .placeholder = Klask ur vro
 newtab-sports-widget-cancel = Nullañ
+newtab-sports-widget-back-button =
+    .aria-label = Distreiñ
 newtab-sports-widget-done-button =
     .label = Graet
+newtab-sports-widget-view-all =
+    .label = Gwelout pep tra
+newtab-sports-widget-show-less =
+    .label = Diskouez nebeutoc’h
 newtab-sports-widget-watch-dialog-close =
     .aria-label = Serriñ
     .title = Serriñ
+# Tag: user can watch without paying (sign-in may still be required).
+newtab-sports-widget-watch-stream-free = Digoust
 newtab-sports-widget-group-a = Strollad A
 newtab-sports-widget-group-b = Strollad B
 newtab-sports-widget-group-c = Strollad C
@@ -856,6 +946,16 @@ newtab-sports-widget-group-i = Strollad I
 newtab-sports-widget-group-j = Strollad J
 newtab-sports-widget-group-k = Strollad K
 newtab-sports-widget-group-l = Strollad L
+# The "LIVE" string is meant to be uppercase in English, but other languages and locales may vary in how they handle this.
+newtab-sports-widget-live = WAR-EEUN
+newtab-sports-widget-upcoming = O tont
+# Used for a match currently ongoing
+newtab-sports-widget-now = Bremañ
+newtab-sports-widget-results = Disoc’hoù
+newtab-sports-widget-semi-finals = Hanterc'hourfennoù
+newtab-sports-widget-bronze-finals = Krogad an trede plas
+# Final is the final match for 1st place.
+newtab-sports-widget-final = Gourfenn
 # Variables:
 #   $start (Date) - Start date of a tournament stage
 #   $end (Date) - End date of a tournament stage
@@ -863,6 +963,7 @@ newtab-sports-widget-key-date-range = { DATETIME($start, day: "numeric", month: 
 # Variables:
 #   $date (Date) - Date of a single tournament event
 newtab-sports-widget-key-date = { DATETIME($date, day: "numeric", month: "short") }
+newtab-sports-widget-delayed = Daleet
 newtab-sports-widget-cancelled = Nullet
 
 ## Accessible labels for match rows in the sports widget. These are read by

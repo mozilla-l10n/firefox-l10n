@@ -174,6 +174,16 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = 設定
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo-button = 使用此設定
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = 設定自動開啟或關閉 VPN 的規則。
+    .label = 管理 VPN 規則
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = 已開啟 VPN

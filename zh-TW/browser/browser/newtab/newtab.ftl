@@ -566,6 +566,10 @@ newtab-widget-wrexhamafc-view-fixtures = 賽程
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = 背景圖
 
+## “About” dialog showing information on a custom widget.
+
+newtab-widget-about-close-button = 關閉
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 

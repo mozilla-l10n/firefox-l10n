@@ -48,7 +48,7 @@ profile-selection-no-profile-selected-message = 請選取設定檔以啟動 { -b
 profile-selection-rename-title = 變更設定檔名稱
 # Variables:
 #   $name (String) - Current name of the profile.
-profile-selection-rename-prompt = 把設定檔「{ $name }」名稱改為:
+profile-selection-rename-prompt = 將設定檔「{ $name }」名稱更改為：
 profile-selection-invalid-name-title = 設定檔名稱無效
 # Variables:
 #   $name (String) - Profile name entered by the user.

@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI 聊天機器人
+menu-view-custom-widgets =
+    .label = 自訂小工具
 menu-view-contextual-password-manager =
     .label = 密碼
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI 聊天機器人
+sidebar-menu-custom-widgets-label =
+    .label = 自訂小工具
 sidebar-menu-history-label =
     .label = 瀏覽紀錄
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = 其他裝置的分頁
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = 開啟分頁
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = 自訂小工具
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = 視窗 { $winID }
 sidebar-bookmarks-title = 書籤
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = 分享意見回饋
+# Opens the support page about custom widgets.
+widget-studio-menu-about = 關於自訂小工具
 
 ## Labels for the synced tabs panel
 

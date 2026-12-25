@@ -18,7 +18,13 @@ places-organizer-query-all-bookmarks = 所有書籤
 
 places-history-age-today = 今天
 places-history-age-yesterday = 昨天
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days = 過去 { $days } 天
 places-history-age-this-month = 這個月
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months = 超過 { $months } 個月前
 
 ##
 

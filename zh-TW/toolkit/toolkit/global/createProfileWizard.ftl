@@ -55,7 +55,7 @@ create-profile-finish-text =
 create-profile-name-empty = 設定檔名稱不能為空白。
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
-create-profile-name-invalid-character = 字元「{ $character }」不能用於設定檔名稱。
+create-profile-name-invalid-character = 字元「{ $character }」不能用於設定檔名稱，請改用其他名稱。
 create-profile-name-exists = 同名的設定檔已存在，請換個名字。
 
 ## Prompt displayed when the profile couldn’t be created.

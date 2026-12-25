@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = 直接在側邊欄檢視開
 experimental-features-copy-clean-link =
     .label = 將「複製乾淨鏈結」設為預設複製選項
 experimental-features-copy-clean-link-description = 將「複製乾淨連結」設為預設複製方式，在複製連結時自動清除多餘內容與追蹤資訊。
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = 自訂小工具

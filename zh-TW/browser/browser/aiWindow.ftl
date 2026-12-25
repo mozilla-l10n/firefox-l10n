@@ -537,7 +537,7 @@ smartwindow-tasks-notification-created-body = 已開始監看 { $site } 與另 {
 # maximum lifetime. The notification title is the monitor's name.
 # Variables:
 #   $days (Number) - Number of days the monitor ran without a match
-smartwindow-tasks-notification-expired-no-match-body = 此工作因連續 { $days } 天未找到符合條件的項目而自動暫停，您可以隨時恢復執行。
+smartwindow-tasks-notification-expired-no-match-body = 此任務因連續 { $days } 天未找到符合條件的項目而自動暫停，您可以隨時恢復執行。
 smartwindow-tasks-notification-resume = 繼續
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog

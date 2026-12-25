@@ -19,7 +19,7 @@ layout-image-map-poly-odd-number-of-coords = <area shape="poly"> 標籤中的「
 
 # Variables:
 #   $url (String) - URL of a page with more information about scroll-linked effects.
-layout-scroll-linked-effect-found = 此網站使用與滾動列連結的定位效果，可能無法與異步平移效果一同使用，請參考 { $url } 當中的詳細資訊，並與我們一起討論相關的工具與功能！
+layout-scroll-linked-effect-found = 此網站使用與捲動連結的定位效果，可能無法與異步平移效果一同使用，請參考 { $url } 當中的詳細資訊，並與我們一起討論相關的工具與功能！
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.
@@ -61,14 +61,14 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 可能的錨�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
-css-declaration-dropped = 中斷宣告。
+css-declaration-dropped = 已捨棄宣告。
 css-declaration-skipped = 略過，從下個宣告開始繼續處理。
 css-declaration-expected = 預期要有宣告，但找到「{ $snippet }」。
 css-unknown-property = 發現未知屬性「{ $snippet }」。
 css-value-parsing-error = 分析「{ $snippet }」的值時發生錯誤。
 css-important-declaration-error = 無法在此環境中將屬性宣告為 !important。
 css-unknown-at-rule = 分析 at-rule「{ $snippet }」時找到無法辨識的規則或是錯誤。
-css-namespace-unexpected-token = 在 @namespace 中找到未預期的 token:「{ $snippet }」。
+css-namespace-unexpected-token = 在 @namespace 中找到未預期的 token：「{ $snippet }」。
 css-keyframes-bad-name = @keyframes 規則名稱預期應為識別符。
 css-import-rule-disallowed = @import 規則在建構的樣式表中尚未生效。
 css-unknown-font-face-descriptor = 不明描述「{ $snippet }」，位於 @font-face 。
@@ -101,13 +101,13 @@ css-unknown-namespace-prefix = 未知的 namespace 前置詞「{ $snippet }」�
 css-attribute-name-expected = 預期應有屬性名稱識別符，卻出現「{ $snippet }」。
 css-attribute-name-or-namespace-expected = 應該要有 attribute 名稱或 namespace 卻出現了「{ $snippet }」。
 css-attribute-selector-no-bar = 預期應有「|」卻出現「{ $snippet }」。
-css-attribute-selector-unexpected-token = 屬性選擇器中有未預期的 token:「{ $snippet }」。
+css-attribute-selector-unexpected-token = 屬性選擇器中有未預期的 token：「{ $snippet }」。
 css-attribute-selector-bad-value = 屬性選擇器的值應為識別符或字串，卻出現了「{ $snippet }」。
 css-pseudo-selector-bad-name = Pseudo-class 或 pseudo-element 應該要有識別符卻出現了「{ $snippet }」。
 css-pseudo-selector-end-or-user-action = 在 pseudo-element 後預期應為選擇器的結尾或 user action pseudo-class，卻出現「{ $snippet }」。
 css-pseudo-selector-unknown = 未知的 pseudo-class 或 pseudo-element「{ $snippet }」
-css-pseudo-class-argument-not-identifier = Pseudo-class 的參數應為識別符或字串，卻出現了「{ $snippet }」。
-css-never-matching-host-selector = 「{ $snippet }」當中的 :host 選擇器會有作用，不會符合任何項目。也許您要用的是 :host()？
+css-pseudo-class-argument-not-identifier = Pseudo-class 的參數應為識別符，卻出現了「{ $snippet }」。
+css-never-matching-host-selector = 「{ $snippet }」當中的 :host 選擇器並非無特徵，永遠不會符合任何項目。也許您要用的是 :host()？
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
@@ -137,7 +137,7 @@ mathml-duplicate-mprescripts = 無效標記: <mmultiscripts/> 當中有超過一
 # The first child of <mmultiscripts/> is the base, that is the element to which
 # scripts are attached.
 mathml-no-base = 無效標記: <mmultiscripts/> 中預期應有一個 Base 元素，卻未找到。
-mathml-sub-sup-mismatch = 無效標記: <mmultiscripts/> 中有無效的 subscript/superscript 對。
+mathml-sub-sup-mismatch = 無效標記：<mmultiscripts/> 中有不完整的 subscript/superscript 對。
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
