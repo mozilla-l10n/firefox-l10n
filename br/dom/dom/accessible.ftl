@@ -124,3 +124,9 @@ a11y-android-role-superscript = superscript
 #   $level (String) - The heading level, from 1 to 6.
 a11y-android-heading-level = live titl { $level }
 a11y-android-state-required = azgoulennet
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Dibarzh

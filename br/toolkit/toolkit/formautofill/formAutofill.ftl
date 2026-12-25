@@ -52,6 +52,9 @@ autofill-manage-payment-methods-label = Merañ an doareoù paeañ
 ## Used on the doorhanger when a saved card is submitted with changed details
 ## and security codes can be saved.
 
+credit-card-capture-update-payment-method-button =
+    .label = Hizivaat
+    .accessKey = H
 credit-card-update-saved-payment-method-doorhanger-header = Hizivaat an doare paeañ-mañ enrollet?
 # Saves the submitted details as a new payment method instead of updating
 # the saved one.
@@ -67,6 +70,9 @@ credit-card-save-security-code-doorhanger-header = Enrollañ ar c’hod surentez
 ## Used on the doorhanger when users submit a new card and security codes can be saved.
 
 credit-card-save-payment-method-doorhanger-header = Enrollañ an doare paeañ-mañ?
+credit-card-capture-dismiss-button =
+    .label = Argas
+    .accessKey = A
 # The toggle turns saving security codes on and off. The label stays the same
 # in both states.
 credit-card-doorhanger-always-save-security-codes-toggle =

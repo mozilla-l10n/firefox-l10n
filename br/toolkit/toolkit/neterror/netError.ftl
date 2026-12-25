@@ -40,6 +40,9 @@ neterror-search-cta-search-button =
     .label = Klask
     .tooltiptext = Digeriñ a ra disoc’hoù ar c’hlask en un ivinell nevez
     .accesskey = C
+neterror-search-cta-reload-button =
+    .label = Adkargañ
+    .accesskey = A
 # $error (String) - The error code, for example "dnsNotFound".
 neterror-search-cta-error-code = Kod fazi: { $error }
 

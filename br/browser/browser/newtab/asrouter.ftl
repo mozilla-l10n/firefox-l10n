@@ -276,11 +276,17 @@ windows-10-eos-sync-toast-secondary-label = Degas da soñj din diwezhatoc’h
 ## Windows 10 EoS sync messages group 2 feature callouts
 
 windows-10-eos-sync-callout-privacy-screen-1-title = { -brand-product-name } a stank ar griptogleuzerien, heulierien ar rouedadoù sokial hag an dinoerien roudoù niverel.
+windows-10-eos-sync-callout-privacy-info-button = Gwelout ar pezh a zo stanket
 windows-10-eos-sync-callout-get-started-button = Kregiñ ganti
 
 ## Windows 10 EoS Sync messages group 2 toast notification
 
 windows-10-eos-feature-toast-whats-new-button = Gwelout ar pezh a zo nevez
+
+## Windows 10 EoS Global Infobar
+
+windows-10-eos-global-infobar-learn-more-link = Gouzout hiroc’h
+    .accessKey = G
 
 ## ETP (Enhanced Tracking Protection) Strict exceptions infobar
 ##
@@ -301,11 +307,17 @@ set-default-menu-message-simple-layout-title-variant = N’eo ket { -brand-short
 
 # "on us" in this context means "for free" or "at no cost"
 relay-50-masks-announcement-title = 50 alias chomlec’h postel digoust
+relay-50-masks-announcement-primary-button = Mont da { -relay-brand-name }
+    .accesskey = M
+relay-50-masks-announcement-secondary-button = Argas
+    .accesskey = A
 
 ## Nova Early Access Infobar
 
 nova-early-access-share-feedback-link = Reiñ hoc’h ali
     .accesskey = R
+nova-early-access-infobar-primary-button = Komprenet am eus
+    .accesskey = K
 
 ## Firefox launch options spotlight
 ##

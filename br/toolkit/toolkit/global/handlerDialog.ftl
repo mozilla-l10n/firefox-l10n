@@ -48,8 +48,8 @@ permission-dialog-set-change-app-link = Dibabit un arload disheñvel.
 ##  $scheme (string) - The type of link that's being opened.
 
 chooser-window =
-    .title = Dibab un arload
     .style = min-width: 26em; min-height: 26em;
+    .title = Dibab un arload
 chooser-dialog =
     .buttonlabelaccept = Digeriñ al liamm
     .buttonaccesskeyaccept = D
@@ -68,3 +68,16 @@ choose-app-btn =
 choose-other-app-window-title = Un arload all…
 # Displayed under the name of a protocol handler in the Launch Application dialog.
 choose-dialog-privatebrowsing-disabled = Diweredekaet e merdeiñ prevez
+
+## Mailto handler picker
+## Shown when the user clicks a mailto: link and lets them pick which configured
+## web mail service (or the OS default app) should handle email links.
+
+# Confirms the picker: sets the selected app as the handler for email links.
+mailto-handler-picker-set-default =
+    .label = Lakaat dre ziouer
+    .accesskey = L
+# Dismisses the picker without choosing an email app for now.
+mailto-handler-picker-not-now =
+    .label = Diwezhatoc’h
+    .accesskey = D

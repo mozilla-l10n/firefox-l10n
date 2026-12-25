@@ -662,6 +662,13 @@ newtab-sports-widget-group-i = Strollad I
 newtab-sports-widget-group-j = Strollad J
 newtab-sports-widget-group-k = Strollad K
 newtab-sports-widget-group-l = Strollad L
+# Variables:
+#   $start (Date) - Start date of a tournament stage
+#   $end (Date) - End date of a tournament stage
+newtab-sports-widget-key-date-range = { DATETIME($start, day: "numeric", month: "short") } – { DATETIME($end, day: "numeric", month: "short") }
+# Variables:
+#   $date (Date) - Date of a single tournament event
+newtab-sports-widget-key-date = { DATETIME($date, day: "numeric", month: "short") }
 newtab-sports-widget-cancelled = Nullet
 
 ## Accessible labels for match rows in the sports widget. These are read by
