@@ -227,17 +227,59 @@ newtab-search-widget-title = Klask
 
 ## Strings for the Horoscopes widget
 
+# Widget heading; also the widget's accessible name.
+newtab-horoscopes-widget-title = Horoskop
+# Context menu item linking to more information about the widget.
+newtab-horoscopes-menu-learn-more = Gouzout hiroc’h
 # Context menu item linking to the Yahoo website, the provider of the
 # horoscopes. “Yahoo” is a brand name and should not be translated.
 newtab-horoscopes-menu-powered-by-yahoo = Lusket gant Yahoo
 
 ## Strings for the Travel widget
 
+# Widget heading; also the widget's accessible name. Travel (noun) is a
+# widget on New Tab for searching hotels, flights and car rentals.
+newtab-travel-widget-title = Beajiñ
 # Context menu item linking to more information about the widget.
 newtab-travel-menu-learn-more = Gouzout hiroc’h
 # Context menu item linking to the Kayak website, the provider of the
 # travel search. “Kayak” is a brand name and should not be translated.
 newtab-travel-menu-powered-by-kayak = Lusket gant Kayak
+
+## Strings for the Solitaire widget. Solitaire is a widget on New Tab where you
+## can play solitaire, a card game for one player, also known as patience.
+## Game displays within an iframe with name “Yahoo Solitaire”
+
+# Context menu item linking to more information about the widget.
+newtab-solitaire-menu-learn-more = Gouzout hiroc’h
+
+## Strings for the Wrexham AFC widget. Wrexham AFC is a football club from
+## Wrexham, Wales. For now, the widget is only expected to be shown in Welsh
+## and British English. “Wrexham AFC” is the club’s name. Use the name the
+## club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+
+# The widget's name. .title is its heading and accessible name, .label its
+# Customize panel toggle, and .menu-label the screen reader label of the
+# button that opens its menu.
+newtab-custom-widget-wrexhamafc =
+    .label = Wrexham AFC
+    .menu-label = Digeriñ al lañser Wrexham AFC
+    .title = Wrexham AFC
+# Menu item opening a submenu that switches what the widget shows. “View” is a
+# noun here, as in “the view the widget shows”.
+newtab-widget-wrexhamafc-menu-view = Gwelout
+
+## Options in the View submenu, each switching the widget to a different view.
+## These are football terms: “Matches” shows the club’s latest or next match,
+## with its score once it has started; “Table” shows the league table, the
+## standings of the teams in the club’s league; and “Fixtures” lists the club’s
+## upcoming scheduled matches.
+
+newtab-widget-wrexhamafc-view-matches = Krogadoù
+newtab-widget-wrexhamafc-view-table = Taolenn
+newtab-widget-wrexhamafc-view-fixtures = Deiziataer
+# Menu item opening the New Tab customize panel, where wallpapers are chosen.
+newtab-widget-wrexhamafc-menu-wallpapers = Drekleurioù
 
 ## “About” dialog showing information on a custom widget.
 
@@ -252,6 +294,12 @@ newtab-widget-about-updated-label = Hizivaet
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 newtab-widget-about-close-button = Serriñ
+
+## Strings for the navigable panels that new tab content area can be
+## split into.
+
+newtab-spaces-tab-stories = Pennadoù
+newtab-spaces-tab-activity = Oberiantiz
 
 ## Search box component.
 
@@ -299,6 +347,8 @@ newtab-topsites-image-url-label = URL ar skeudenn personelaet
 newtab-topsites-use-custom-image-link = Ober gant ur skeudenn personelaet
 newtab-topsites-use-image-link = Ober gant ur skeudenn personelaet…
 newtab-topsites-image-validation = N'haller ket kargan ar skeudenn. Klaskit gant un URL disheñvel.
+newtab-topsites-clear-input =
+    .aria-label = Diverkañ an destenn
 
 ## Top Sites - General form dialog buttons. These are verbs/actions.
 
@@ -325,6 +375,9 @@ newtab-topsite-sponsored = Paeroniet
 newtab-topsites-hover-card-header = Evezhiadennoù eus { $site }
 # Relative time shown for a notification posted less than a minute ago.
 newtab-topsites-hover-card-just-now = Diouzhtu
+newtab-topsites-hover-card-dismiss =
+    .aria-label = Argas
+    .title = Argas
 
 ## Context Menu - Action Tooltips.
 
@@ -353,6 +406,9 @@ newtab-menu-show-privacy-info = Hor c’hevelerien hag ho puhez prevez
 # Context menu option to personalize New Tab recommended stories by blocking a section of stories,
 # e.g. "Sports". "Block" is a verb here.
 newtab-menu-section-block = Stankañ
+# "Follow", "unfollow", and "following" are social media terms that refer to subscribing to or unsubscribing from a section of stories.
+# e.g. Following the travel section of stories.
+newtab-menu-section-unfollow-topic = Na heuliañ ken
 # Context menu option to open a support page explaining the New Tab personalization features and privacy controls.
 newtab-menu-section-learn-more = Gouzout hiroc’h
 
@@ -435,6 +491,15 @@ newtab-discovery-empty-section-topstories-loading = O kargañ…
 # Displays when a layout in a section took too long to fetch articles.
 newtab-discovery-empty-section-topstories-timed-out = Chaous! N'eo ket bet karget ar gevrenn en he fezh.
 
+## Strings for the story cards carousel
+
+# Identifies the current carousel slide to screen reader users.
+# Variables:
+#   $index - the position of this slide
+#   $total - how many slides there are
+newtab-carousel-slide =
+    .aria-label = { $index } diwar { $total }
+
 ## Error Fallback Content.
 ## This message and suggested action link are shown in each section of UI that fails to render.
 
@@ -465,6 +530,14 @@ newtab-recommended-stories-toggle =
     .label = Pennadoù erbedet
 newtab-custom-widget-picture-toggle =
     .label = Skeudenn an deiz
+newtab-custom-widget-search-toggle =
+    .label = Klask
+newtab-custom-widget-horoscopes-toggle =
+    .label = Horoskop
+# Travel (noun) is a widget on New Tab for searching hotels, flights
+# and car rentals.
+newtab-custom-widget-travel-toggle =
+    .label = Beajiñ
 # Tooltip for close button
 newtab-custom-close-menu-button =
     .aria-label = Serriñ al lañser
@@ -473,6 +546,8 @@ newtab-custom-settings = Merañ muioc'h a arventennoù
 
 ## New Tab Appearance (browser theme picker)
 
+# Title of the browser theme ("Appearance") section in the customize panel.
+newtab-custom-appearance-section-title = Neuz
 # Button that opens the full browser theme selection view.
 newtab-appearance-more-themes-button =
     .label = Gwelout muioc’h a demoù
@@ -516,6 +591,12 @@ newtab-wallpaper-dark-mountain = Menezioù
 ## Firefox wallpaper kept for them when it was retired.
 
 newtab-wallpaper-your-images = Ho skeudennoù
+# Read by screen readers for a saved image that has a name of its own: a kept
+# Picture of the Day, or a Firefox wallpaper kept when it was retired. An image
+# someone added themselves is numbered instead, see the string below.
+# Variables:
+#   $name (string) - The picture's own title, or the Firefox wallpaper's name
+newtab-wallpaper-your-images-item = { $name }
 # Read by screen readers for an image someone added themselves. Firefox counts
 # these as they are saved rather than keeping the name of their file.
 # Variables:
@@ -539,10 +620,12 @@ newtab-wallpaper-remove-image-numbered =
 newtab-wallpaper-remove-image-title = Dilemel ar skeudenn?
 # "This action" refers to removing a saved wallpaper image.
 newtab-wallpaper-remove-image-body = Ne c’haller ket dizober kement-mañ.
+newtab-wallpaper-remove-image-confirm = Dilemel
 newtab-wallpaper-remove-image-cancel = Nullañ
 
 ## Solid Colors
 
+newtab-wallpaper-colors = Livioù
 newtab-wallpaper-blue = Glas
 newtab-wallpaper-light-blue = Glas sklaer
 newtab-wallpaper-light-purple = Limestra sklaer
@@ -593,6 +676,10 @@ feature-highlight-wallpaper =
 
 ## Celestial
 
+# “Celestial” referring to astronomy; positioned in or relating to the sky,
+# or outer space as observed in astronomy.
+# Not to be confused with religious definition of the word.
+newtab-wallpaper-category-title-celestial = Steredek
 newtab-wallpaper-celestial-lunar-eclipse = Fallaenn loar
 newtab-wallpaper-celestial-starry-sky = Neñv steredennet
 newtab-wallpaper-celestial-river = Skeudenn-loarell ur stêr
@@ -606,6 +693,13 @@ newtab-weather-menu-change-location = Cheñch al lec’h
 newtab-weather-change-location-search-input-placeholder =
     .aria-label = Klask ul lec’h
     .placeholder = Klask ul lec’h
+# "Back" is an icon-only button next to the location search field that returns to the widget.
+newtab-weather-search-back-button =
+    .aria-label = Distreiñ
+    .title = Distreiñ
+# "Current" refers to the user's physical/geographic location detected via geolocation.
+newtab-weather-change-location-search-use-current =
+    .label = Implijout al lec’hiadur a-vremañ
 # Display options are:
 # - Simple: Displays a current weather condition icon and the current temperature
 # - Detailed: Include simple information plus a short text summary: e.g. "Mostly cloudy"
@@ -621,11 +715,21 @@ newtab-weather-opt-in-not-now =
     .label = Diwezhatoc’h
 newtab-weather-opt-in-yes =
     .label = Ya
+newtab-weather-opt-in-use-location =
+    .label = Implijout al lec’hiadur
+newtab-weather-opt-in-choose-location = Dibab ul lec’hiadur
 # We'll be showing static (fake) weather data if the user has not opted in to using their location
 newtab-weather-static-city = Evrog Nevez
+# "Highest" here refers to the highest temperature of the day
+newtab-weather-high =
+    .aria-label = Uhel
+# "Lowest" here refers to the lowest temperature of the day
+newtab-weather-low =
+    .aria-label = Izel
 
 ## Topic Labels
 
+newtab-topic-label-business = Aferioù
 newtab-topic-label-education = Deskadurezh
 newtab-topic-label-arts = Dudi
 newtab-topic-label-food = Boued

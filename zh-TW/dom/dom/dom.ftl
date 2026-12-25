@@ -70,4 +70,4 @@ dom-fullscreen-denied-subdocument-fullscreen = 已拒絕進入全螢幕模式的
 dom-fullscreen-denied-not-focused-tab = 已拒絕進入全螢幕模式的要求，因為請求元素不在目前焦點所在的分頁當中。
 dom-fullscreen-denied-permissions-policy = 由於權限政策指令，已拒絕進入全螢幕模式的要求。
 dom-fullscreen-exit-window-focus = 因為焦點移動至視窗中，已結束全螢幕模式。
-dom-fullscreen-element-removed = 因為已自螢幕移除全螢幕元素，已結束全螢幕模式。
+dom-fullscreen-element-removed = 因為已自文件移除全螢幕元素，已結束全螢幕模式。

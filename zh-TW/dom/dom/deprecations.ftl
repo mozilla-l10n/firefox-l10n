@@ -54,7 +54,7 @@ dom-deprecated-mathml-math-variant = 已棄用 MathML 元素的「mathvariant='{
 
 dom-compat-hack-ckeditor4 = 為了相容於 CKEditor 4 的瀏覽器偵測機制，已修改 iFrame 的載入事件觸發時間
 dom-compat-hack-gwt-rich-text-area = 為了相容於 GWT RichTextArea 的瀏覽器偵測機制，已修改 iFrame 的載入事件觸發時間
-dom-compat-hack-old-ze = 為了相容於舊版 ZE 富格式文字編輯器的瀏覽器偵測機制，已修改 iFrame 的載入事件觸發時間
+dom-compat-hack-old-ze = 為了相容於舊版 ZE 富格式文字編輯器，已修改 iFrame 的載入事件觸發時間
 # Do not translate “application/x-moz-file” (a MIME type).
 dom-compat-hack-synology-file-station = 已將 application/x-moz-file 新增至 DataTransfer.types，以相容於 Synology File Station 的瀏覽器偵測機制
 
