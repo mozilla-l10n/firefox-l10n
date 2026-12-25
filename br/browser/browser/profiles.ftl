@@ -55,6 +55,21 @@ delete-profile-cancel = Nullañ
 # Button label
 delete-profile-confirm = Dilemel
 
+## These strings are color themes available to select from the profile selection screen. Theme names should be localized.
+
+# The default system theme
+profiles-system-theme = Reizhiad
+profiles-gray-theme = Louet
+profiles-yellow-theme = Melen
+profiles-orange-theme = Orañjez
+profiles-red-theme = Ruz
+profiles-pink-theme = Roz
+profiles-purple-theme = Mouk
+profiles-violet-theme = Limestra
+profiles-blue-theme = Glas
+profiles-green-theme = Gwer
+profiles-cyan-theme = Sian
+
 ## Alternative text for default profile icons
 
 book-avatar-alt =

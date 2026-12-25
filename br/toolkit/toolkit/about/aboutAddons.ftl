@@ -446,3 +446,7 @@ themes-mode-light =
     .label = Sklaer
 themes-mode-dark =
     .label = Teñval
+# "Device" refers to the mode that makes the Firefox active theme's selected color scheme
+# update based on the color scheme mode currently chosen by the operating system.
+themes-mode-device =
+    .label = Trevnad
