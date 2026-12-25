@@ -174,6 +174,12 @@ about-networking-ssl-tokens-cert-size = { $size } B
 
 about-networking-ssl-tokens-summary-tokens-term = Tokens
 about-networking-ssl-tokens-summary-stored-term = Armazenado
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
+about-networking-ssl-tokens-summary-compression-term = Compactado
+# $decompressedLength (Number) - Total uncompressed size in bytes across all tokens
+# $compressedLength (Number) - Total compressed size in bytes across all tokens
+about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } → { $compressedLength } B
 
 ## Link is intended as "network link"
 

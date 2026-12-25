@@ -366,6 +366,13 @@ sidebar-opentabs-window-header =
     .heading = Janela { $winID }
 sidebar-bookmarks-title = Favoritos
 
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Compartilhe sua opinião
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Informações sobre widgets personalizados
+
 ## Labels for the synced tabs panel
 
 # Context menu item that opens a copy of a tab group from another device in

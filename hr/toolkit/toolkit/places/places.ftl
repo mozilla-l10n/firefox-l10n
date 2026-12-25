@@ -18,7 +18,23 @@ places-organizer-query-all-bookmarks = Sve zabilješke
 
 places-history-age-today = Danas
 places-history-age-yesterday = Jučer
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Zadnji { $days } dan
+        [few] Zadnja { $days } dana
+       *[other] Zadnjih { $days } dana
+    }
 places-history-age-this-month = Ovaj mjesec
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Starije od { $months } mjeseca
+        [few] Starije od { $months } mjeseca
+       *[other] Starije od { $months } mjeseca
+    }
 
 ##
 

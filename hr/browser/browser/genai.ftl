@@ -89,6 +89,8 @@ genai-more-actions-copy =
     .label = Kopiraj
 genai-more-actions-manage-settings =
     .label = Upravljaj postavkama
+genai-more-actions-turn-off =
+    .label = Isključi izbornik radnji
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = Pitaj { $provider }
