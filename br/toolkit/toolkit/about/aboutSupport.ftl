@@ -319,7 +319,7 @@ async-pan-zoom = Zoum ec'houbred
 apz-none = netra
 wheel-enabled = enankad rod gweredekaet
 touch-enabled = enankad stok gweredekaet
-drag-enabled = riklañ ar varrenn zibunañ gweredekaet
+drag-enabled = riklañ ar barrennoù dibunañ
 keyboard-enabled = klavier gweredekaet
 autoscroll-enabled = dibunañ emgefreek gweredekaet
 

@@ -267,6 +267,12 @@ aiwindow-starter-browsing-compare = Keñveriañ ivinelloù
 ## Conversation Starter Scroll Buttons
 ## Scrolls the conversation-starter pill row toward its start/end.
 
+aiwindow-starter-scroll-start =
+    .aria-label = Dibunañ war-gil
+    .tooltiptext = Dibunañ war-gil
+aiwindow-starter-scroll-end =
+    .aria-label = Dibunañ war-raok
+    .tooltiptext = Dibunañ war-raok
 # Dismisses a "pick up where you left off" resume-activity suggestion pill.
 # Variables:
 #   $text (String) - The suggestion headline being dismissed
