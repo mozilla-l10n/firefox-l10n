@@ -52,40 +52,40 @@ tab-context-add-split-view-to-group =
 tabbrowser-mute-tab-audio-tooltip =
     .label =
         { $tabCount ->
-            [one] Mod mud war an ivinell ({ $shortcut })
-            [two] Mod mud war { $tabCount } ivinell ({ $shortcut })
-            [few] Mod mud war { $tabCount } ivinell ({ $shortcut })
-            [many] Mod mud war { $tabCount } a ivinelloù ({ $shortcut })
-           *[other] Mod mud war { $tabCount } ivinell ({ $shortcut })
+            [one] Mudañ an ivinell ({ $shortcut })
+            [two] Mudañ { $tabCount } ivinell ({ $shortcut })
+            [few] Mudañ { $tabCount } ivinell ({ $shortcut })
+            [many] Mudañ { $tabCount } ivinell ({ $shortcut })
+           *[other] Mudañ { $tabCount } ivinell ({ $shortcut })
         }
 # Variables:
 #   $shortcut (String): The keyboard shortcut for "Unmute tab".
 tabbrowser-unmute-tab-audio-tooltip =
     .label =
         { $tabCount ->
-            [one] Mod heglev war an ivinell ({ $shortcut })
-            [two] Mod heglev war { $tabCount } ivinell ({ $shortcut })
-            [few] Mod heglev war { $tabCount } ivinell ({ $shortcut })
-            [many] Mod heglev war { $tabCount } a ivinelloù ({ $shortcut })
-           *[other] Mod heglev war { $tabCount } ivinell ({ $shortcut })
+            [one] Divudañ an ivinell ({ $shortcut })
+            [two] Divudañ { $tabCount } ivinell ({ $shortcut })
+            [few] Divudañ { $tabCount } ivinell ({ $shortcut })
+            [many] Divudañ { $tabCount } ivinell ({ $shortcut })
+           *[other] Divudañ { $tabCount } ivinell ({ $shortcut })
         }
 tabbrowser-mute-tab-audio-background-tooltip =
     .label =
         { $tabCount ->
-            [one] Mod mud war an ivinell
-            [two] Mod mud war { $tabCount } ivinell
-            [few] Mod mud war { $tabCount } ivinell
-            [many] Mod mud war { $tabCount } a ivinelloù
-           *[other] Mod mud war { $tabCount } ivinell
+            [one] Mudañ an ivinell
+            [two] Mudañ { $tabCount } ivinell
+            [few] Mudañ { $tabCount } ivinell
+            [many] Mudañ { $tabCount } ivinell
+           *[other] Mudañ { $tabCount } ivinell
         }
 tabbrowser-unmute-tab-audio-background-tooltip =
     .label =
         { $tabCount ->
-            [one] Mod heglev war an ivinell
-            [two] Mod heglev war { $tabCount } ivinell
-            [few] Mod heglev war { $tabCount } ivinell
-            [many] Mod heglev war { $tabCount } a ivinelloù
-           *[other] Mod heglev war { $tabCount } ivinell
+            [one] Divudañ an ivinell
+            [two] Divudañ { $tabCount } ivinell
+            [few] Divudañ { $tabCount } ivinell
+            [many] Divudañ { $tabCount } ivinell
+           *[other] Divudañ { $tabCount } ivinell
         }
 tabbrowser-unblock-tab-audio-tooltip =
     .label =
@@ -96,6 +96,13 @@ tabbrowser-unblock-tab-audio-tooltip =
             [many] Lenn { $tabCount } a ivinelloù
            *[other] Lenn { $tabCount } ivinell
         }
+
+## Tooltips for tab audio control
+
+tabbrowser-unmute-tab-audio-aria-label =
+    .aria-label = Divudañ an ivinell
+tabbrowser-mute-tab-audio-aria-label =
+    .aria-label = Mudañ an ivinell
 
 ## Confirmation dialog when closing a window with more than one tab open,
 ## or when quitting when only one window is open.
@@ -190,25 +197,25 @@ tabbrowser-customizemode-tab-title = Personelaat { -brand-short-name }
 ## Context menu buttons, of which only one will be visible at a time
 
 tabbrowser-context-mute-tab =
-    .label = Diweredekaat son an ivinell
-    .accesskey = D
+    .label = Mudañ an ivinell
+    .accesskey = M
 tabbrowser-context-mute-tab2 =
     .label = Mudañ
     .accesskey = M
 tabbrowser-context-unmute-tab =
-    .label = Gweredekaat son an ivinell
-    .accesskey = s
+    .label = Divudañ an ivinell
+    .accesskey = D
 tabbrowser-context-unmute-tab2 =
     .label = Divudañ
     .accesskey = D
 # The accesskey should match the accesskey for tabbrowser-context-mute-tab
 tabbrowser-context-mute-selected-tabs =
-    .label = Diweredekaat son an ivinelloù
-    .accesskey = D
+    .label = Mudañ an ivinelloù
+    .accesskey = M
 # The accesskey should match the accesskey for tabbrowser-context-unmute-tab
 tabbrowser-context-unmute-selected-tabs =
-    .label = Heglevat an ivinelloù
-    .accesskey = H
+    .label = Divudañ an ivinelloù
+    .accesskey = D
 # This string is used as an additional tooltip and accessibility description for tabs playing audio
 tabbrowser-tab-audio-playing-description = O lenn an aodio
 

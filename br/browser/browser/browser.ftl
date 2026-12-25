@@ -310,6 +310,10 @@ quickactions-cmd-inspector2 = enseller, ostilhoù diorren, binviji diorren, devt
 # Opens about:logins
 quickactions-logins2 = Merañ ar gerioù-tremen
 quickactions-cmd-logins = titouroù kennaskañ, gerioù-tremen
+# List of words that would trigger the "mute tabs" action from the address bar.
+# Replace with idiomatic expressions in your language to silence something or
+# someone.
+quickactions-cmd-mute = mut, mud, mudañ, didrouz, tavet, tav, tevel
 # Opens the print dialog
 quickactions-print2 = Moullañ ar bajenn
 quickactions-cmd-print = moullañ

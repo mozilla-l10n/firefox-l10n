@@ -172,6 +172,12 @@ sidebar-opentabs-preview-heading = Ivinelloù nevesañ
 #   $tabTitle (String) - Title of tab being closed
 sidebar-opentabs-preview-close-tab =
     .title = Serriñ { $tabTitle }
+# Tooltip for the button that mutes a tab from the Open Tabs hover preview.
+sidebar-opentabs-preview-mute-tab =
+    .title = Mudañ an ivinell
+# Tooltip for the button that unmutes a tab from the Open Tabs hover preview.
+sidebar-opentabs-preview-unmute-tab =
+    .title = Divudañ an ivinell
 
 ## Labels for sidebar menu items.
 

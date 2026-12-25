@@ -9,3 +9,10 @@
 
 taskbar-tab-urlbar-button-open =
     .tooltiptext = Ouzhpennañ an ivinell d’ar varrenn-ostilhoù
+
+## These strings are used as the tooltip for the mute/unmute button.
+
+taskbar-tab-audio-mute =
+    .tooltiptext = Mudañ an ivinell
+taskbar-tab-audio-unmute =
+    .tooltiptext = Divudañ an ivinell

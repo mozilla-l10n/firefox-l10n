@@ -59,10 +59,10 @@ fxviewtabrow-pin-tab = Spilhennañ an ivinell
     .accesskey = S
 fxviewtabrow-unpin-tab = Dispilhennañ an ivinell
     .accesskey = D
-fxviewtabrow-mute-tab = Diweredekaat son an ivinell
-    .accesskey = i
-fxviewtabrow-unmute-tab = Gweredekaat son an ivinell
-    .accesskey = G
+fxviewtabrow-mute-tab = Mudañ an ivinell
+    .accesskey = M
+fxviewtabrow-unmute-tab = Divudañ an ivinell
+    .accesskey = D
 # Variables:
 #   $tabTitle (string) - Title of the tab to which the context menu is associated
 fxviewtabrow-options-menu-button =
@@ -71,9 +71,9 @@ fxviewtabrow-options-menu-button =
 ## The following strings are for displaying elements in Firefox View to prompt users to sign in, enable sync, pair a device, or troubleshoot device issues.
 
 fxviewtabrow-mute-tab-button-no-context =
-    .title = Diweredekaat son an ivinell
+    .title = Mudañ an ivinell
 fxviewtabrow-unmute-tab-button-no-context =
-    .title = Gweredekaat son an ivinell
+    .title = Divudañ an ivinell
 fxviewtabrow-send-to-mobile-device-missing2 = Ne welit ket ho trevnad?
 fxviewtabrow-send-to-mobile-verify-account = Gwiriañ ho kont
 fxviewtabrow-send-to-mobile-sign-in = Kennaskit evit kas ivinelloù

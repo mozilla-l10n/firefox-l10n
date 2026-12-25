@@ -11,6 +11,17 @@ mini-window-link-restore-button =
     .label = Dilec’hiañ an ivinell d’ur prenestr
     .tooltiptext = Dilec’hiañ an ivinell d’ur prenestr
 
+## These strings are used as the label and tooltip for the button that mutes
+## and unmutes the mini window's tab. The button only appears while the tab is
+## playing audio, or while it is muted.
+
+mini-window-audio-mute =
+    .label = Mudañ an ivinell
+    .tooltiptext = Mudañ an ivinell
+mini-window-audio-unmute =
+    .label = Divudañ an ivinell
+    .tooltiptext = Divudañ an ivinell
+
 ## These strings label the buttons on the Screenshots selection overlay while
 ## it is being used to pick the region for a Mini Window.
 

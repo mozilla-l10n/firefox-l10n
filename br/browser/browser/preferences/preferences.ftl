@@ -222,6 +222,8 @@ browser-layout-vertical-tabs2 =
     .description = Ivinelloù er varrenn gostez
     .label = Ivinelloù a-serzh
     .title = Ivinelloù er varrenn gostez
+page-navigation-group =
+    .label = Merdeiñ ar pajennoù
 
 ## Languages page
 
