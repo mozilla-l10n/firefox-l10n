@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot de inteligência artificial
+menu-view-custom-widgets =
+    .label = Widgets personalizados
 menu-view-contextual-password-manager =
     .label = Senhas
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Chatbot de inteligência artificial
+sidebar-menu-custom-widgets-label =
+    .label = Widgets personalizados
 sidebar-menu-history-label =
     .label = Histórico
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Abas de outros dispositivos
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Abas abertas
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Widgets personalizados
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
