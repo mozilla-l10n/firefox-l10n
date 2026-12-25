@@ -93,6 +93,7 @@ policy-EncryptedMediaExtensions = Ativar ou desativar Extensões de Mídias Crip
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Desativar avisos com base na extensão de arquivo de tipos de arquivo específicos em domínios.
 policy-ExtensionInstallAllowlist = IDs de extensões que podem ser instaladas mesmo quando “*” bloqueia todas as extensões na lista de bloqueio de instalação.
 policy-ExtensionInstallBlocklist = IDs de extensões que não podem ser instaladas. Use “*” para bloquear todas as extensões.
+policy-ExtensionInstallForcelist = IDs de extensões instaladas automaticamente que não podem ser desativadas nem removidas.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
