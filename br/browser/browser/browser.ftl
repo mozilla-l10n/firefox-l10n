@@ -604,6 +604,7 @@ urlbar-result-action-search-in-private = Klask en ur prenestr prevez
 urlbar-result-action-search-w-engine = Klask gant { $engine }
 urlbar-result-action-sponsored = Paeroniet
 urlbar-result-action-switch-tab = Mont d'an ivinell
+urlbar-result-action-move-tab-to-split-view = Dilec’hiañ an ivinell d’ar gwel dispartiet
 urlbar-result-action-visit = Gweladenniñ
 # "Switch to tab with container" is used when the target tab is located in a
 # different container.

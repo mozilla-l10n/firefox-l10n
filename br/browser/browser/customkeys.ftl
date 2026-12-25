@@ -18,7 +18,9 @@ customkeys-history-reopen-window = Addigeriñ ar prenestr serret da ziwezhañ
 customkeys-history-reopen-tab-current-window = Addigeriñ an ivinell serret da ziwezhañ er prenestr a-vremañ
 customkeys-sidebar-toggle = Diskouez/kuzhat ar varrenn gostez
 customkeys-view-picture-in-picture = Skeudenn-ouzh-skeudenn
-customkeys-view-add-split-view = Ouzhpennañ er gwel dispartiet
+customkeys-view-add-split-view = Ouzhpennañ ur gwel dispartiet
+# Separate is a verb
+customkeys-view-separate-split-view = Disrannañ ar gwel dispartiet
 customkeys-dev-accessibility = Haezadusted
 customkeys-category-navigation = Merdeiñ
 customkeys-nav-back = Distreiñ
@@ -38,6 +40,14 @@ customkeys-nav-select-last-tab = Mont d’an ivinell diwezhañ
 customkeys-nav-toggle-mute = Mudañ/divudañ aodio
 customkeys-edit-find-previous = Klask an hini kent
 customkeys-tools-screenshot = Kemer un dapadenn-skramm
+customkeys-category-split-view =
+    .heading = Gwel dispartiet
+customkeys-split-view-add-split-view = Ouzhpennañ ur gwel dispartiet
+# Separate is a verb
+customkeys-split-view-separate-split-view = Disrannañ ar gwel dispartiet
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = Eilpennañ ivinelloù ar gwel dispartiet
+customkeys-split-view-close-tabs-split-view = Serriñ ivinelloù ar gwel dispartiet
 customkeys-category-navigation-2 =
     .heading = Merdeiñ
 # Displayed in the new key field when the key that was pressed isn't valid.
