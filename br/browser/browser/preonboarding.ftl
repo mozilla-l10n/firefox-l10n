@@ -6,3 +6,5 @@
 ## Preonboarding modal screen strings
 
 preonboarding-title = Degemer mat war { -brand-product-name }
+preonboarding-primary-cta = Kadarnaat ha kenderc’hel
+preonboarding-primary-cta-v2 = Kenderc’hel

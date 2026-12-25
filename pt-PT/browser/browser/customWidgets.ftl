@@ -103,3 +103,67 @@ widget-composer-tip-refine = Pode continuar a refinar o seu widget depois de o t
 widget-composer-example-plants =
     .label = Um calendário de rega da plantas
     .prompt = Cria um calendário de rega das plantas que comece com três plantas a regar hoje: uma monstera a cada 7 dias, manjericão a cada 2 dias e um cacto a cada 3 semanas. Posso adicionar, editar e remover plantas, bem como assinalar as que já reguei.
+widget-composer-example-books =
+    .label = Um registo de leitura
+    .prompt = Criar um registo de leitura que comece com o Orgulho e Preconceito, na página 120 de 432, e O Hobbit, que terminei com 5 estrelas. Posso adicionar, editar e remover livros, atualizar a minha página e classificar os livros que já terminei.
+widget-composer-example-word =
+    .label = A palavra do dia
+    .prompt = Cria um widget Palavra do dia que selecione uma nova palavra todos os dias a partir de uma lista integrada de 30 palavras e mostre o seu significado e uma frase de exemplo, com setas para voltar às palavras da semana anterior.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = A criar o seu widget
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Não foi possível criar o seu widget
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Cancelar
+    .title = Cancelar
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Tentar novamente
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Cancelar
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = Iniciar sessão para criar widgets personalizados
+widget-studio-sign-in-description = Crie ferramentas úteis para a sua página inicial ou barra lateral.
+widget-studio-sign-in-button =
+    .label = Iniciar sessão
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Um monitor de hábitos com calendário
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Sequência de treinos matinais: { $days } dia
+       *[other] Sequência de treinos matinais: { $days } dias
+    }
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Este mês
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Inicie sessão novamente para criar ou editar widgets.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } está pronto para ser utilizado.
+    .title = O seu widget está pronto
+custom-widgets-notification-failed =
+    .body = Abra widgets personalizados para ver o que aconteceu.
+    .title = Não foi possível criar o seu widget

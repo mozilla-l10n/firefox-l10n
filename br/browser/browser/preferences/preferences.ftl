@@ -1215,6 +1215,21 @@ permissions-microphone2 =
     .label = Klevell
 permissions-notification2 =
     .label = Rebuzadurioù
+# Read-only state shown on each row of the website notifications list, in the
+# column headed "Allow notifications". "Allow" is used where notifications
+# cannot be delivered while Firefox is closed.
+notifications-state-allow = Aotren
+
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = Aotren
 
 ## Privacy Section - Data Collection
 
@@ -1312,9 +1327,14 @@ downloads-folder-name = Pellgargadurioù
 preferences-ai-controls-translations-more-link = Muioc’h a arventennoù an droidigezh
 preferences-ai-controls-sidebar-chatbot-control =
     .label = Chatbot er varrenn-gostez
+# This option means the user won't see and can't use the feature. For on-device AI, any models already downloaded are removed.
+preferences-ai-controls-state-blocked =
+    .label = Stanket
 preferences-ai-controls-block-confirmation-translations = Troidigezhioù
 preferences-ai-controls-block-confirmation-cancel =
     .label = Nullañ
+preferences-ai-controls-block-confirmation-confirm =
+    .label = Stankañ
 
 ## Enhanced Tracking Protection (ETP) status section
 

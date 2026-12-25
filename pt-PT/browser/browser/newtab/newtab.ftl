@@ -608,6 +608,12 @@ newtab-widget-manage-first-widget-message = Crie o seu primeiro widget personali
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Criar um widget
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Widgets personalizados
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Gerir widgets personalizados
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.

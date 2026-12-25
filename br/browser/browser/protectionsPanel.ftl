@@ -54,6 +54,8 @@ protections-panel-not-found-label = Hini ebet dinoet
 #  $trackername (String): the name of the tracker that is currently being blocked.
 protections-panel-smartblock-blocking-toggle =
     .label = Aotren { $trackername }
+#  $websitehost (String): host of website with blocked content.
+smartblock-placeholder-button-text = Aotren war { $websitehost }
 
 ##
 

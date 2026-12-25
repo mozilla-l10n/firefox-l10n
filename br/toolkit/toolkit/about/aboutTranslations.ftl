@@ -7,6 +7,7 @@ about-translations-title = Troidigezhioù { -brand-short-name }
 # This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
 about-translations-split-view-close-button =
     .title = Serriñ an troidigezhioù { -brand-short-name }
+about-translations-feature-blocked-unblock-button = Distankañ
 # An error message displayed when the language list fails to load.
 about-translations-language-load-error-message-2 =
     .heading = N’haller ket kargañ ar yezhoù

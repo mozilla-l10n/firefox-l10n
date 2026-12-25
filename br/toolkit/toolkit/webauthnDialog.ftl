@@ -14,3 +14,5 @@ webauthn-allow = Aotren
     .accesskey = A
 webauthn-block = Stankañ
     .accesskey = S
+webauthn-continue = Kenderc’hel
+    .accesskey = K

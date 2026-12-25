@@ -51,6 +51,7 @@ fxa-menu-signed-out-title = Kennaskañ evit goubredañ
 fxa-avatar-sign-in = Kennaskañ
 fxa-avatar-tooltip =
     .tooltiptext = Kennaskit ouzh ho kont
+sync-setup-verify-continue = Kenderc’hel
 
 ## The following strings are for displaying elements in the FxA send tab submenu to prompt users to sign in, enable sync, pair a device, troubleshoot device issues, or verify account.
 

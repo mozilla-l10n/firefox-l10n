@@ -584,6 +584,15 @@ newtab-section-unfollow-button = Na heuliañ ken
 
 newtab-section-block-button = Stankañ
 newtab-section-blocked-button = Stanket
+newtab-section-unblock-button = Distankañ
+# Variables:
+#   $topic (string) - Name of topic that user is blocking
+newtab-section-block-topic =
+    .aria-label = Stankañ { $topic }
+# Variables:
+#   $topic (string) - Name of topic that user is unblocking
+newtab-section-unblock-topic =
+    .aria-label = Distankañ { $topic }
 
 ## Confirmation modal for blocking a section
 

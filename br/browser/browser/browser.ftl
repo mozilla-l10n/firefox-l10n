@@ -190,6 +190,9 @@ urlbar-star-edit-bookmark-without-shortcut =
     .tooltiptext = Kemmañ ar sined-mañ
 urlbar-star-add-bookmark-without-shortcut =
     .tooltiptext = Lakaat ur sined war ar bajenn-mañ
+urlbar-split-view-button =
+    .aria-label = Gwel dispartiet
+    .tooltiptext = Gwel dispartiet
 
 ## URLbar context menu
 

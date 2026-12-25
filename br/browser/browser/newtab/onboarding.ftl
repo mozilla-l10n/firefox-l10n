@@ -297,6 +297,7 @@ create-backup-screen-1-flair = Erbedet
 # Preceded by a green check mark indicating that these are included in "Easy setup" backup
 create-backup-screen-2-easy-list-1 = Sinedoù, roll istor, arventennoù hag all
 fx-backup-opt-in-create-password-label = Enankit ur ger-tremen
+fx-backup-opt-in-confirm-btn-label = Kenderc’hel
 
 ## Fx Backup confirmation screen strings
 
@@ -311,11 +312,13 @@ fx-backup-confirmation-screen-easy-setup-item-text-2 = Enrollet war ho trevnad
 ## Restored from Backup spotlight
 
 restored-from-backup-success-with-checklist-primary-button = Enrollañ ha kenderc’hel
+restored-from-backup-success-no-checklist-primary-button = Kenderc’hel
 restored-from-backup-error-primary-button = Serriñ
 
 ## First Run Onboarding refresh strings
 
 onboarding-refresh-data-collection-link = Merañ arventennoù dastum ar roadennoù
+onboarding-refresh-primary-button = Kenderc’hel
 onboarding-refresh-ai-killswitch-use-body = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
 onboarding-refresh-ai-killswitch-use-tooltip =
     .title = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
@@ -323,6 +326,10 @@ onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Troidigezhioù enframmet, sikour renkañ an ivinelloù hag all.
 onboarding-refresh-ai-killswitch-block-notice-link = Kaout muioc’h a vunudoù
 onboarding-refresh-primary-button-save-start = Enrollañ ha kregiñ da verdeiñ
+
+## Smart Window about:welcome screen
+
+smartwindow-onboarding-primary-button = Kenderc’hel
 
 ## Smart Window Sidebar Auto-Open Pref
 

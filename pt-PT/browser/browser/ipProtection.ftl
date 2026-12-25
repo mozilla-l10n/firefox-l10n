@@ -176,6 +176,10 @@ ipprotection-settings-link =
 
 ## Auto-on at browser launch in-panel promo
 
+ip-protection-auto-on-promo =
+    .heading = Ativar a VPN automaticamente?
+    .message = A VPN irá ativar-se sempre que iniciar o { -brand-short-name }.
+ip-protection-auto-on-promo-button = Usar esta definição
 ip-protection-auto-on-promo-success =
     .heading = Guardado. A VPN irá ligar sempre que iniciar o { -brand-short-name }
     .message = Altere isto a qualquer momento nas definições.

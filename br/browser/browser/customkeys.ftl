@@ -18,6 +18,7 @@ customkeys-history-reopen-window = Addigeriñ ar prenestr serret da ziwezhañ
 customkeys-history-reopen-tab-current-window = Addigeriñ an ivinell serret da ziwezhañ er prenestr a-vremañ
 customkeys-sidebar-toggle = Diskouez/kuzhat ar varrenn gostez
 customkeys-view-picture-in-picture = Skeudenn-ouzh-skeudenn
+customkeys-view-add-split-view = Ouzhpennañ er gwel dispartiet
 customkeys-dev-accessibility = Haezadusted
 customkeys-category-navigation = Merdeiñ
 customkeys-nav-back = Distreiñ

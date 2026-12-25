@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Não irá ver este menu ao selecionar texto. Visite Definições <span data-l10n-name="chevron"></span> Separadores e navegue para o mostrar novamente.
 genai-more-actions-manage-settings =
     .label = Gerir definições
+genai-more-actions-turn-off =
+    .label = Desativar menu de ações
 genai-selection-callout-title = Destaque texto para escolher uma ação
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Pesquisar ou copiar quando seleciona texto. Escolha as ações apresentadas com o menu <span data-l10n-name="more-actions">•••</span>.

@@ -61,6 +61,7 @@ neterror-short-desc-is-printing = N'hall ket bezañ kemmet an teul e-pad ar moul
 neterror-short-desc-proxy-resolve-failure = Kefluniet eo Firefox evit arverañ un dafariad proksi n'hall ket bezañ kavet.
 neterror-short-desc-proxy-connect-failure = Kefluniet eo Firefox evit arverañ un dafariad proksi o nac'hañ ar c'hennaskadurioù.
 neterror-short-desc-unsafe-content-type = Ar bajennad emaoc'h o klask gwelout n'hall ket bezañ diskouezet rak enni ez eus ur rizh restr a vefe arvarus da zigeriñ. Kit e darempred gant perc'henned al lec'hienn evit kas keloù dezho a-zivout ar gudenn-mañ.
+neterror-short-desc-addon-blocked = Lec’hienn stanket evit ho surentez.
 neterror-short-desc-csp-blocked = Ar bajennad-mañ he deus ur reolenn diogelroez a-fet endalc'hadoù a vir anezhi ouzh bezañ enframmet gant an doare-mañ.
 neterror-short-desc-xfo-blocked = Ur reolenn X-Frame-Options a zo gant ar bajenn a vir anezhi da vezañ karget er c'hemperzh-mañ.
 neterror-short-desc-inadequate-security = Ul live direizh a ziogelroez a zo bet klasket da gevraouiñ gant al lec'hienn.

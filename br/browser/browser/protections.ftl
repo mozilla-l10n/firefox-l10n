@@ -249,6 +249,16 @@ bar-tooltip-cryptominer =
         }
     .title = Kriptogleuzerien
 # Variables:
+#   $count (Number) - Total number of trackers blocked this week
+privacy-metrics-blocked-this-week =
+    { $count ->
+        [one] { $count } stanket er sizhun-mañ
+        [two] { $count } stanket er sizhun-mañ
+        [few] { $count } stanket er sizhun-mañ
+        [many] { $count } stanket er sizhun-mañ
+       *[other] { $count } stanket er sizhun-mañ
+    }
+# Variables:
 #   $count (Number) - Number of trackers blocked
 privacy-metrics-trackers =
     { $count ->
