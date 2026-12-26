@@ -364,7 +364,7 @@ quickactions-cmd-manageai = malaktivigi ai, malŝalti ai, administri ai
 quickactions-bookmarks2 = Administri legosignojn
 quickactions-cmd-bookmarks = legosignojn
 # Opens a SUMO article explaining how to clear history
-quickactions-clearrecenthistory = Viŝi ĵusan historio
+quickactions-clearrecenthistory = Viŝi ĵusan historion…
 quickactions-cmd-clearrecenthistory2 = kuketoj, viŝi kuketojn, staplo, viŝi staplon, retumaj datumoj, viŝi retumajn datumojn, historio, viŝi ĵusan historion
 # Opens about:downloads page
 quickactions-downloads2 = Montri elŝutojn

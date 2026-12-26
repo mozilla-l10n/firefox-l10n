@@ -27,5 +27,5 @@ panic-button-day =
 
 panic-button-action-desc = Je daŭrigo:
 panic-button-delete-cookies = Viŝi ĵusajn <strong>kuketojn</strong>
-panic-button-delete-history = Viŝi ĵusajn <strong>historion</strong>
+panic-button-delete-history = Viŝi ĵusan <strong>historion</strong>
 panic-button-delete-tabs-and-windows = Fermi ĉiujn <strong>langetojn</strong> kaj <strong>fenestrojn</strong>
