@@ -533,8 +533,29 @@ smartwindow-tasks-panel-manage = Handsam oppgåver
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
 smartwindow-tasks-notification-match-title = Treff funne
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } fann eit treff på ei side du følgjer med på.
+       *[other] { -smart-window-brand-name } fann eit treff på sider du følgjer med på.
+    }
 smartwindow-tasks-notification-snooze = Slumre
 smartwindow-tasks-notification-dismiss = Ignorer
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Følgjer no med på { $site }. Du får eit varsel som dette når det er eit treff.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Følgjer nå med på { $site } og { $extraCount } anna side. Du får eit varsel som dette når det er eit treff.
+       *[other] Følgjer nå med på { $site } og { $extraCount } andre sider. Du får eit varsel som dette når det er eit treff.
+    }
 smartwindow-tasks-notification-resume = Fortset
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
