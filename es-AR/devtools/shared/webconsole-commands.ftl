@@ -27,7 +27,7 @@ webconsole-commands-copy-value-to-clipboard = Se copió la cadena al portapapele
 # function name and should not be translated.
 # Variables:
 #   $error (String) - The original error message.
-webconsole-commands-copy-error = El comando `copy` falló, el objeto no se puede covertir en cadena:{ $error }
+webconsole-commands-copy-error = El comando `copy` falló, el objeto no se puede convertir en cadena: { $error }
 # Displayed when the :block command is successful.
 # Variables:
 #   $url (String) - The URL filter.

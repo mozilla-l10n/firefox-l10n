@@ -51,7 +51,7 @@ permission-dialog-btn-open-link =
 permission-dialog-btn-choose-app =
     .label = Elegir aplicación
     .accessKey = a
-permission-dialog-unset-description = Tendrás que elegir una aplicación.
+permission-dialog-unset-description = Tendrá que elegir una aplicación.
 permission-dialog-set-change-app-link = Elegir una aplicación diferente.
 
 ## Chooser dialog
@@ -59,8 +59,8 @@ permission-dialog-set-change-app-link = Elegir una aplicación diferente.
 ##  $scheme (string) - The type of link that's being opened.
 
 chooser-window =
-    .title = Elegir aplicación
     .style = min-width: 26em; min-height: 26em;
+    .title = Elegir aplicación
 chooser-dialog =
     .buttonlabelaccept = Abrir enlace
     .buttonaccesskeyaccept = e
@@ -85,8 +85,8 @@ choose-dialog-privatebrowsing-disabled = Deshabilitado en ventanas privadas
 ## web mail service (or the OS default app) should handle email links.
 
 mailto-handler-picker-window =
-    .title = Seleccionar app de correo electrónico
     .style = min-width: 26em; min-height: 26em;
+    .title = Seleccionar app de correo electrónico
 mailto-handler-picker-subtitle = Elegir la aplicación preferida para los enlaces de correo electrónico. Se puede cambiar más tarde en Configuración.
 # Checkbox letting the user keep being prompted with this picker each time they
 # click an email link, instead of remembering the chosen handler.

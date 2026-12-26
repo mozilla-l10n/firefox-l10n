@@ -25,7 +25,7 @@ user-context-work2 =
 user-context-banking2 =
     .label = Banca
 user-context-shopping2 =
-    .label = Comprar
+    .label = Compras
 
 ##
 

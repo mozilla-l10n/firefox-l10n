@@ -1590,7 +1590,7 @@ private-browsing-info-panel-description = Esto ayuda a mantener tu navegación o
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected
 content-analysis-indicator-tooltip =
-    .tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haga click para saber más información.
+    .tooltiptext = Prevención de pérdida de datos (DLP) por { $agentName }. Haz clic para obtener más información.
 content-analysis-panel-title2 = Protección contra la pérdida de datos
 # Variables:
 #   $agentName (String): The name of the DLP agent that is connected

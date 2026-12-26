@@ -15,7 +15,7 @@
 ##   $BrandFullNameDA (String) - The full brand name, with any ampersand doubled so that it isn’t used as an accesskey.
 ##   $ClickInstructions (String) - The instructions to proceed to the next step of the wizard (e.g. “Click Next to continue.”).
 
-mui-text-welcome-info-title = Bienvenido al asistente de  instalación de { $BrandFullNameDA }
+mui-text-welcome-info-title = Bienvenido al asistente de instalación de { $BrandFullNameDA }
 mui-text-welcome-info-text =
     Este asistente lo guiará a través de la instalación de { $BrandFullNameDA }.
     

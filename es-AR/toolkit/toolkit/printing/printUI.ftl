@@ -51,7 +51,7 @@ printui-scale-pcent = Escala
 printui-two-sided-printing = Impresión a doble cara
 printui-two-sided-printing-off = Desactivada
 # Flip the sheet as if it were bound along its long edge.
-printui-two-sided-printing-long-edge = Doblar por el margen largo
+printui-two-sided-printing-long-edge = Doblar por el borde largo
 # Flip the sheet as if it were bound along its short edge.
 printui-two-sided-printing-short-edge = Doblar por el borde corto
 # Section title for miscellaneous print options
@@ -135,4 +135,4 @@ printui-error-invalid-copies = El número de copias debe estar entre 1 y 10000.
 # Variables
 # $numPages (integer) - Number of pages
 printui-error-invalid-range = El rango debe ser un número entre 1 y { $numPages }.
-printui-error-invalid-start-overflow = El número de página “desde” debe ser menor que el número “hasta“.
+printui-error-invalid-start-overflow = El número de página “desde” debe ser menor que el número “hasta”.
