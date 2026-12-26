@@ -74,6 +74,7 @@ css-namespace-unexpected-token = Inesperado token no @namespace: '{ $snippet }'.
 css-keyframes-bad-name = Identificador esperado para o nome da regra @keyframes.
 css-import-rule-disallowed = As regras @import ainda não são válidas em folhas de estilo construídas.
 css-unknown-font-face-descriptor = Descritor '{ $snippet }' desconhecido em regra @font-face.
+css-unknown-view-transition-descriptor = Descritor '{ $snippet }' desconhecido na regra @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
