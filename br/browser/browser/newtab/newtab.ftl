@@ -1072,6 +1072,8 @@ newtab-sports-widget-message-wallpapers-cta = Dibab un drekleur
 newtab-activation-window-message-dismiss-button =
     .aria-label = Argas
     .title = Argas
+newtab-activation-window-message-customization-focus-primary-button =
+    .label = Stagañ da bersonelaat
 
 ## Strings for the Clock widget
 

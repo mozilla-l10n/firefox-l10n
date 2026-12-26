@@ -84,6 +84,10 @@ options-sourceeditor-tabsize-label = Tab size
 options-sourceeditor-keybinding-label = Keybindings
 options-sourceeditor-keybinding-default-label = Default
 
+## Local Mode section
+
+options-local-mode-domain-label = Domani personelaet:
+
 ## Advanced section
 
 # The heading (this item is also used in perftools.ftl)

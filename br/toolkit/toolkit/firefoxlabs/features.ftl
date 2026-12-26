@@ -9,6 +9,8 @@ experimental-features-media-jxl =
 # JS JIT Warp project
 experimental-features-js-warp =
     .label = JavaScript JIT: Warp
+experimental-features-group-customize-browsing =
+    .label = Personelait ho merdeiñ
 
 ## New Tab Productivity Widgets
 

@@ -1042,6 +1042,8 @@ payments-group =
 
 ## Privacy Section - History
 
+history-remember-option-custom2 =
+    .label = Personelaat ar roll-istor
 history-remember-description4 =
     .aria-label = { history-group.label }
     .description = { -brand-short-name } a zalc'ho soñj eus ho roll istor, ho pellgargadennoù, ho furmskridoù hag ho klaskoù.
