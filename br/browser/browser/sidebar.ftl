@@ -247,6 +247,10 @@ sidebar-menu-bookmarks-header =
 sidebar-panel-header-close-button =
     .tooltiptext = Serriñ
 
+## Labels for sidebar bookmarks panel folder names.
+
+sidebar-bookmarks-folder-mobile = Sinedoù hezoug
+
 ## Titles for sidebar menu panels.
 
 sidebar-customize-title = Personelaat ar varrenn gostez
