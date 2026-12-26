@@ -625,6 +625,19 @@ newtab-widget-section-create-widget-button =
 # Context menu item that opens the About dialog for a custom widget.
 newtab-widget-about-menu-item = Sobre este widget
 newtab-widget-about-title = Sobre este widget personalizado
+newtab-widget-about-description-label = Como descreveu este widget
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Criado
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Atualizado
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = A IA pode cometar erros. Verifique se o seu widget funciona como esperado.
+newtab-widget-about-close-button = Fechar
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
