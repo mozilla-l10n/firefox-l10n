@@ -509,6 +509,7 @@ smartwindow-tasks-panel-new-matches = Nye treff
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Nyleg
 smartwindow-tasks-panel-empty-title = Bruk mindre tid på å sjekke
+smartwindow-tasks-panel-empty-description = Beskriv ei endring du vil følgje med på på nettsider du vel. { -smart-window-brand-name } varslar deg når ho oppdagar endringa.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Følg med på denne sida
