@@ -131,6 +131,7 @@ newtab-privacy-trackers-blocked-today =
 ## "-cta" button label sharing the same id stem (the CTA button isn't rendered
 ## yet; the labels are authored so the pairing is ready).
 
+newtab-privacy-message-info-1 = { -brand-short-name } a stank an heulierien en un doare emgefreek e-pad m’emaoc’h o verdeiñ.
 newtab-privacy-message-info-6-cta = Gouzout hiroc’h
 newtab-privacy-message-info-8-cta = Gouzout hiroc’h
 newtab-privacy-message-info-10-cta = Mont d’ar gerioù-tremen
