@@ -93,7 +93,7 @@ genai-more-actions-copy =
     .label = Copiar
 genai-more-actions-manage-settings =
     .label = Administrar ajustes
-genai-selection-callout-title = Resalte el texto para elegir una acción
+genai-selection-callout-title = Selecciona texto para elegir una acción
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
     .aria-label = Preguntar { $provider }

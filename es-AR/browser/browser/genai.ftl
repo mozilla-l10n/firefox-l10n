@@ -27,7 +27,7 @@ genai-prompts-summarize =
     .value = Resume la selección usando un lenguaje preciso y conciso. Usa encabezados y listas sin numerar en el resumen para hacerlo escaneable. Mantén el significado y la exactitud factual.
 # Prompt purpose: help users understand what a webpage covers at a glance
 # $url (string) - address of the webpage to summarize
-genai-prompts-summarize-page = Resume la página web en { $url } usando un lenguaje preciso y conciso. Debes usar encabezados y listas con viñetas en el resumen para hacerlo escaneable. Debes mantener el significado y exactitud fáctica.
+genai-prompts-summarize-page = Resuma la página web en { $url } usando un lenguaje preciso y conciso. Debe usar encabezados y listas con viñetas en el resumen para hacerlo escaneable. Debe mantener el significado y exactitud fáctica.
 # Prompt purpose: make a selection easier to read
 genai-prompts-simplify =
     .label = Simplificar lenguaje

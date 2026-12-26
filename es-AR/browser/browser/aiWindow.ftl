@@ -742,7 +742,7 @@ smartwindow-tasks-chat-setup = Vamos a crear una tarea para seguir esta página.
 #     leading "/". It's the first keyword from smartbar-command-watch-keywords,
 #     e.g. "/watch".
 smartwindow-tasks-chat-page-not-watchable =
-    No se puede seguir esta página — El seguimiento funciona en páginas web normales, no en las pantallas internas de { -brand-short-name }.<br/>
+    No se puede seguir esta página — el seguimiento funciona en páginas web normales, no en las pantallas internas de { -brand-short-name }.<br/>
     Abra la página que quiere seguir y escriba { $command } allí.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
@@ -796,7 +796,7 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } alcanzó
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } está procesando demasiadas solicitudes en este momento. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } bloqueó temporalmente los pedidos provenientes de esta conexión. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } bloqueó este pedido por razones de seguridad. Esta tarea volverá a intentarlo en el próximo horario programado.
-smartwindow-tasks-history-error-request = { -smart-window-brand-name } no pudo procesar este pedido. Esta tarea volverá a intentarlo  en el próximo horario programado.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } no pudo procesar este pedido. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } alcanzó su límite de uso. Esta tarea volverá a intentarlo en el próximo horario programado.
 smartwindow-tasks-history-error-content-extraction = Esta página no se pudo leer — puede haberse movido o borrado. Verifique la dirección guardada en esta tarea.
 
