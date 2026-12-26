@@ -19,6 +19,7 @@ about-logging-copy-as-url = Copiar definições atuais como um URL
 about-logging-url-copied = As definições de registo copiadas para a área de transferência como um URL modelo
 about-logging-buttons-disabled = Registo ativado através de variáveis de ambiente; configuração dinâmica indisponível.
 about-logging-some-elements-disabled = Registo configurado via URL; algumas opções de configuração estão indisponíveis
+about-logging-log-modules-required = Escolha uma predefinição de registo ou introduza os módulos de registo para começar a registar.
 about-logging-info = Informação:
 about-logging-log-modules-selection = Seleção do módulo de registo
 about-logging-new-log-modules = Novos módulos de registo:

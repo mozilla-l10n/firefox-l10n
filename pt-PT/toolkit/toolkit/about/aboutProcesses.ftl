@@ -68,6 +68,12 @@ about-processes-column-name = Nome
 about-processes-column-memory-resident = Memória
 about-processes-column-cpu-total = CPU
 # Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % da capacidade total da CPU em todos os núcleos. Os separadores que são executados em conjunto mostram uma partilha estimada.
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Os separadores que executam em conjunto mostram uma parte estimada da sua memória.
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
 about-processes-column-cpu-total-tab = CPU
     .title = % da capacidade total do CPU entre todos os núcleos
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
