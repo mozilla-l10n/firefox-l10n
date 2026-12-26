@@ -424,7 +424,7 @@ multi-profile-callout-cta = Crear un perfil
 # If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
 desktop-to-mobile-headline = Descarga, sincroniza y ¡listo!
 # The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
-desktop-to-mobile-subtitle = Escanea el código QR para descargar { -brand-product-name } para móvil. Una vez instalado, seleccione "Sincronizar con el móvil" para acceder a sus contraseñas, marcadores y mucho más sobre la marcha.
+desktop-to-mobile-subtitle = Escanea el código QR para descargar { -brand-product-name } para dispositivos móviles. Una vez instalado, selecciona “Sincronizar con el móvil” para acceder a tus contraseñas, marcadores y mucho más estés donde estés.
 dismiss-button-label = Descartar
 sync-to-mobile-button-label = Sincronización con el móvil
 desktop-to-mobile-qr-code-alt =

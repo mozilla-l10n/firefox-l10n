@@ -545,6 +545,17 @@ smartwindow-tasks-notification-resume = 繼續
 
 smartwindow-tasks-form-name =
     .label = 任務名稱
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+           *[other] 最多可新增 { $maxPages } 頁。
+        }
+    .label = 要監控的頁面
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = 監控頻率
+smartwindow-tasks-form-time-label = 要檢查的時間
 smartwindow-tasks-form-day-label = 日期
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -640,6 +651,11 @@ smartwindow-tasks-form-error-no-pages = 請至少新增一張網頁才能監控�
 # Variables:
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls = 您最多可監控 { $maxUrls } 個頁面。請先刪除一個，才能再新增其他頁面。
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = 已達進行中的任務數量上限。請先暫停或刪除一項，再新增或恢復其他任務。
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = 無法產生建議。請再試一次。
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -652,6 +668,8 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = 結果
 smartwindow-tasks-details-pages = 要監控的頁面
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = 符合以下條件時通知我
 
 ## Schedule shown on a task's details
 ## Variables:
@@ -674,6 +692,22 @@ smartwindow-tasks-status-paused = 已暫停
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached = 您目前有 { $count } 項監控任務，已達數量上限。若要建立新任務，請先到 <a data-l10n-name="tasks">about:smartwindowtasks</a>，刪除一項不需要的任務再重新建立。
+smartwindow-tasks-chat-setup = 讓我們來建立一項監控此頁面的任務。請盡量詳細說明你想查詢的內容，資訊越完整越好。
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    我無法監控此頁面—監看功能僅適用於一般網頁，不適用 { -brand-short-name } 本身的畫面。<br/>
+    請開啟您想監控的頁面，並在該頁輸入 { $command }。
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = 頁面監控

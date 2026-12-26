@@ -93,6 +93,8 @@ genai-more-actions-copy =
     .label = Copiar
 genai-more-actions-manage-settings =
     .label = Administrar ajustes
+genai-more-actions-turn-off =
+    .label = Desactivar el menú de acciones
 genai-selection-callout-title = Selecciona texto para elegir una acción
 # $provider (string) - name of the AI chat provider
 genai-shortcut-button =
