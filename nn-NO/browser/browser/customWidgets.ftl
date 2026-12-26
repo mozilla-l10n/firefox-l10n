@@ -96,3 +96,9 @@ widget-studio-sign-in-button =
     .label = Logg inn
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Denne månaden
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Logg inn på nytt for å opprette eller redigere widgetar.

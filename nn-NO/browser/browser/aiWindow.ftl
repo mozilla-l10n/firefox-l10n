@@ -584,6 +584,17 @@ smartwindow-tasks-notification-error-body = Klarte ikkje å køyre denne oppgåv
 
 smartwindow-tasks-form-name =
     .label = Oppgåvenamn
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Beskriv i detalj kva for endring du ønskjer å sjå etter.
+    .label = Varsle meg når
+    .placeholder =
+        Døme:
+        Nye JBL Tune 670NC-øyretelefonar under 500 NOK (ikkje overhalte).
+        Lasagneoppskrifta finst på heimesida til bloggen.
 smartwindow-tasks-form-frequency-label = Kor ofte det skal sjekkast
 smartwindow-tasks-form-time-label = Tidspunkt for sjekk
 smartwindow-tasks-form-day-label = Dag
