@@ -29,6 +29,9 @@ widget-studio-card-menu-delete = Mboguete
 
 ## Confirmation dialog shown before deleting a widget.
 
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-delete-confirm-title = ¿Emboguete { $site }?
 widget-studio-delete-confirm-button =
     .label = Mboguete
 

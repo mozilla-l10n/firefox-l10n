@@ -7,6 +7,18 @@ smart-window-block-title = ¿Ejoko { -smart-window-brand-name }?
 smart-window-block-description-both = Kóva omboguéta umi chat ha { -smart-window-brand-name } imandu’áva.
 smart-window-block-description-chats = Kóva omboguéta { -smart-window-brand-name } chat.
 smart-window-block-description-memories = Kóva omboguéta { -smart-window-brand-name } imandu’áva.
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Widgets mboavapyre
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Widgets mboavapyre
 ai-window-features-group =
     .description = Eporandu, embojoja kuatiarogue ha ehupyty ñemoñe’ẽ peteĩ pytyvõha jehe’apyre ndive.
     .label = { -smart-window-brand-name }
