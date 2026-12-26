@@ -856,7 +856,7 @@ newtab-discovery-empty-section-topstories-content = Volte mais tarde para mais h
 newtab-discovery-empty-section-topstories-try-again-button = Tentar novamente
 newtab-discovery-empty-section-topstories-loading = A carregar…
 # Headline and body shown when stories fail to load, for example when offline or the server can’t be reached.
-newtab-discovery-empty-section-topstories-unavailable-header = As Stories não estão disponíveis neste momento
+newtab-discovery-empty-section-topstories-unavailable-header = As histórias não estão disponíveis neste momento
 newtab-discovery-empty-section-topstories-unavailable-body = Verifique a sua ligação ou tente novamente mais tarde.
 # Displays when a layout in a section took too long to fetch articles.
 newtab-discovery-empty-section-topstories-timed-out = Oops! Quase carregámos esta secção, por pouco.
@@ -912,7 +912,7 @@ newtab-custom-row-selector2 =
         }
 #  (developer note): @nova-cleanup(remove-string): Remove string once Nova lands. We won't be having a description under "Recommended stories" anymore
 newtab-custom-stories-toggle =
-    .description = Conteúdo excepcional com curadoria da família { -brand-product-name }
+    .description = Conteúdo excecional com curadoria da família { -brand-product-name }
     .label = Histórias recomendadas
 newtab-recommended-stories-toggle =
     .label = Histórias recomendadas

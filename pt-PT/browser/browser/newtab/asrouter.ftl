@@ -135,7 +135,7 @@ spotlight-public-wifi-vpn-link = Agora não
 spotlight-better-internet-header = Uma Internet melhor começa por si
 spotlight-better-internet-body = Quando utiliza o { -brand-short-name }, está a votar numa Internet aberta e acessível, o que é melhor para todos.
 spotlight-peace-mind-header = Estamos consigo
-spotlight-peace-mind-body = Todos os meses, o { -brand-short-name } bloqueia uma média de mais de 3.000 rastreadores por utilizador. Porque nada, especialmente empecilhos de privacidade como os rastreadores, devem ficar entre si e uma boa Internet.
+spotlight-peace-mind-body = Todos os meses, o { -brand-short-name } bloqueia uma média de mais de 3.000 rastreadores por utilizador. Porque nada, especialmente empecilhos de privacidade como os rastreadores, deve ficar entre si e uma boa Internet.
 spotlight-pin-primary-button =
     { PLATFORM() ->
         [macos] Manter na Doca
@@ -218,7 +218,7 @@ fxa-sync-cfr-secondary = Lembrar mais tarde
 ## Device Migration FxA Spotlight
 
 device-migration-fxa-spotlight-heavy-user-header = Não se esqueça de fazer uma cópia de segurança dos seus dados
-device-migration-fxa-spotlight-heavy-user-body = Certifique-se que a informação importante – tais como, marcadores e palavras-passe – estão atualizadas e protegidas em todos os seus dispositivos.
+device-migration-fxa-spotlight-heavy-user-body = Certifique-se que a informação importante – tais como marcadores e palavras-passe – está atualizada e protegida em todos os seus dispositivos.
 device-migration-fxa-spotlight-heavy-user-primary-button = Começar
 device-migration-fxa-spotlight-older-device-header = Tranquilidade, do { -brand-product-name }
 device-migration-fxa-spotlight-older-device-body = Uma conta mantém a sua informação importante atualizada e protegida em qualquer dispositivo em que se ligue.
@@ -233,7 +233,7 @@ device-migration-fxa-spotlight-sync-primary-button = Começar
 ## Set as Default PDF Reader Infobar
 
 # The question portion of the following message should have the <strong> and </strong> tags surrounding it.
-pdf-default-notification-message = <strong>Tornar o { -brand-short-name } no seu leitor de PDF predefindo?</strong> Utilize o { -brand-short-name } para ler e editar PDF guardados no seu computador.
+pdf-default-notification-message = <strong>Tornar o { -brand-short-name } no seu leitor de PDF predefinido?</strong> Utilize o { -brand-short-name } para ler e editar PDF guardados no seu computador.
 pdf-default-notification-set-default-button =
     .label = Definir como predefinição
 pdf-default-notification-decline-button =

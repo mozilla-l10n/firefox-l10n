@@ -81,7 +81,7 @@ about-private-browsing-private-window-redesign-subheader = O { -brand-short-name
 # are not being recorded. If there is not a comparable phrase in the locale,
 # fall back to "Your browsing will be deleted"
 about-private-browsing-nova-info-header = Está sem registo
-about-private-browsing-nova-info-subheader2 = Iremos apagar todas as pesquisas e inícios de sessão quando fechar todas as suas Janelas Privadas. As proteções integradas do { -brand-short-name } também estão aqui, tais como como o bloqueio de rastreadores.
+about-private-browsing-nova-info-subheader2 = Iremos apagar todas as pesquisas e inícios de sessão quando fechar todas as suas Janelas Privadas. As proteções integradas do { -brand-short-name } também estão aqui, tais como o bloqueio de rastreadores.
 
 ## Strings for the Private Window basics spotlight
 

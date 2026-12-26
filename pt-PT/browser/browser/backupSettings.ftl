@@ -20,7 +20,7 @@ backup-folder-name = Restaurar { -brand-product-name }
 # FirefoxBackup_default_20240606-1830.html
 backup-file-name = Copia_de_seguranca_{ -brand-product-name }
 settings-data-backup-header2 =
-    .description = Proteja automaticamente seus marcadores, histórico e outros dados.
+    .description = Proteja automaticamente os seus marcadores, histórico e outros dados.
     .label = Cópia de segurança
 settings-data-backup-toggle = Gerir cópia de segurança
 settings-data-backup-toggle-on2 =
@@ -53,7 +53,7 @@ settings-data-backup-restore-scheduled-on =
     .description = Recupere novamente os seus dados do { -brand-product-name } a partir da última cópia de segurança.
     .label = Restaurar os seus dados
 settings-data-backup-restore-scheduled-off =
-    .description = Utilize uma cópia de segurança do { -brand-product-name } de outro dispositivo para restaurar seus dados.
+    .description = Utilize uma cópia de segurança do { -brand-product-name } de outro dispositivo para restaurar os seus dados.
     .label = Restaurar os seus dados
 settings-sensitive-data =
     .label = Dados sensíveis
@@ -150,7 +150,7 @@ backup-service-error-unsupported-version =
 # restore a Thunderbird profile backup).
 backup-service-error-unsupported-application =
     .heading = Este ficheiro não está a funcionar
-    .message = O ficheiro que escolheu não não foi criado pelo { -brand-short-name }. Escolha um ficheiro diferente e tente novamente.
+    .message = O ficheiro que escolheu não foi criado pelo { -brand-short-name }. Escolha um ficheiro diferente e tente novamente.
 # Recovery from backup did not succeed. Potential causes could be file system
 # errors, internal code errors, decryption errors, etc.
 backup-service-error-recovery-failed =

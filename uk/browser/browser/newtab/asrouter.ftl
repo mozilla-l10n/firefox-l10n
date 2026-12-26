@@ -277,7 +277,14 @@ launch-on-login-autostart-infobar-turn-off-button = Вимкнути
 ## Shown as a spotlight message when the user closes the browser, offering to set
 ## { -brand-short-name } to launch when the computer starts up.
 
+launch-on-login-spotlight-title = Відкрити { -brand-short-name } наступного разу під час запуску комп'ютера?
+launch-on-login-spotlight-startup-checkbox = Відкривати { -brand-short-name } під час увімкнення комп'ютера
 launch-on-login-spotlight-pin-taskbar-checkbox = Закріпити на панелі завдань
+# This checkbox label intentionally matches “startup-restore-windows-and-tabs”
+# in the Settings (preferences.ftl). Localizers can reuse the existing
+# translation suggested by translation memory.
+launch-on-login-spotlight-restore-checkbox = Відкривати попередні вікна та вкладки
+launch-on-login-spotlight-primary-button = Зберегти й закрити { -brand-short-name }
 
 ## Tail Fox Set Default Spotlight
 
@@ -289,6 +296,12 @@ tail-fox-spotlight-title = Тримайте надокучливі елемен�
 tail-fox-spotlight-subtitle = Попрощайтеся з надокучливим стеженням реклами та приготуйтеся до безпечнішої та швидшої роботи в інтернеті.
 tail-fox-spotlight-primary-button = Відкривати посилання в { -brand-short-name }
 tail-fox-spotlight-secondary-button = Не зараз
+
+## Welcome Back Spotlight and Import
+
+welcome-back-spotlight-title = Поверніться до вбудованої приватності
+welcome-back-spotlight-subtitle = З поверненням до єдиного великого браузера, який підтримується неприбутковою організацією. Ми вживаємо додаткових заходів для захисту ваших даних, де б ви не перебували.
+welcome-back-embedded-import-title = Імпортуйте свої дані та почувайтеся з { -brand-short-name } як удома
 
 ## Root Certificate Succession Infobar
 
@@ -394,6 +407,9 @@ windows-10-eos-feature-toast-dismiss-button = Відхилити
 
 ## Windows 10 EoS Global Infobar
 
+windows-10-eos-global-infobar-title = <strong>Microsoft більше не підтримує Windows 10.</strong> Створіть резервну копію своїх даних, щоб підготувати { -brand-product-name } до переходу на Windows 11.
+windows-10-eos-global-infobar-primary-button = Увімкнути резервне копіювання
+    .accesskey = У
 windows-10-eos-global-infobar-learn-more-link = Докладніше
     .accessKey = о
 
@@ -437,11 +453,39 @@ set-default-menu-message-primary-button = Зробити типовим
 set-default-menu-message-primary-button-variant = Зробити основним браузером
 set-default-menu-message-primary-button-short-variant = Зробити { -brand-short-name } типовим
 
+## Firefox Relay 50 Masks Announcement
+
+# "on us" in this context means "for free" or "at no cost"
+relay-50-masks-announcement-title = 50 масок електронної пошти безплатно
+relay-50-masks-announcement-subtitle = Відтепер ви отримуєте 50 безплатних масок (раніше було 5). Використовуйте по одній для кожного облікового запису, щоб захистити приватність вашої справжньої електронної пошти.
+relay-50-masks-announcement-primary-button = Перейти до { -relay-brand-name }
+    .accesskey = П
+relay-50-masks-announcement-secondary-button = Відхилити
+    .accesskey = В
+
+## Nova Early Access Infobar
+
+nova-early-access-infobar-title = <strong>{ -brand-product-name } змінює вигляд.</strong> Ви використовуєте ранню версію, розробка якої ще триває і яка вийде пізніше цього року.
+nova-early-access-share-feedback-link = Поділитися відгуком
+    .accesskey = П
+nova-early-access-infobar-primary-button = Зрозуміло
+    .accesskey = З
+
 ## Firefox launch options spotlight
 ##
 ## Shown as a spotlight prompt on browser close or launch, offering
 ## launch-on-login, taskbar pinning, and session restore.
 
+launch-options-spotlight-title-launch-on-login = Відкривати { -brand-short-name } щоразу після входу в систему Windows?
+launch-options-spotlight-title-session-restore = Відновити ваш сеанс після перезапуску { -brand-short-name }?
+launch-options-spotlight-checkbox-launch-on-login = Відкривати { -brand-short-name } під час запуску
+launch-options-spotlight-checkbox-pin-to-taskbar = Закріпити на панелі завдань
+# Shown on the browser-close prompt only
+launch-options-spotlight-checkbox-restore-current = Відновити поточні вікна та вкладки
+# Shown on the browser-launch prompt only
+launch-options-spotlight-checkbox-restore-previous = Відновлювати попередні вікна та вкладки
+# Primary button on the browser-close prompt
+launch-options-spotlight-primary-button-close = Зберегти й закрити { -brand-short-name }
 # Primary button on the browser-launch prompt
 launch-options-spotlight-primary-button-launch = Зберегти й продовжити
 

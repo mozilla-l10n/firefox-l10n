@@ -109,7 +109,7 @@ urlbar-web-rtc-share-devices-notification-anchor =
 urlbar-web-rtc-share-speaker-notification-anchor =
     .tooltiptext = Gerir a partilha de outros altifalantes com o site
 urlbar-autoplay-notification-anchor =
-    .tooltiptext = Abri painel de reprodução automática
+    .tooltiptext = Abrir painel de reprodução automática
 urlbar-persistent-storage-notification-anchor =
     .tooltiptext = Armazenar dados em armazenamento persistente
 urlbar-addons-notification-anchor =
@@ -808,7 +808,7 @@ urlbar-result-explanation-last-visited-relative = Visualizou pela última vez { 
 urlbar-result-explanation-last-visited-days =
     { $daysAgo ->
         [one] Visitou pela última vez há { $daysAgo } dia atrás
-       *[other] Visitou pela última vez há  { $daysAgo } dias atrás
+       *[other] Visitou pela última vez há { $daysAgo } dias atrás
     }
 # This explanation is used when the last-visited date is a small number of weeks
 # in the past.
@@ -1146,7 +1146,7 @@ urlbar-trending-dismissal-acknowledgment = Obrigado pelo seu comentário. Não i
 
 # This should match menu-view-enter-readerview in menubar.ftl
 reader-view-enter-button =
-    .aria-label = Entrar Visualização de Leitura
+    .aria-label = Entrar na vista de leitura
 # This should match menu-view-close-readerview in menubar.ftl
 reader-view-close-button =
     .aria-label = Fechar Visualização de Leitura
@@ -1620,7 +1620,7 @@ urlbar-addons-shortcut-moved-dismiss = Percebi
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 
-data-reporting-notification-message = O { -brand-short-name } envia automaticamente alguns dados para a { -vendor-short-name } para que possamos a melhorar a sua experiência.
+data-reporting-notification-message = O { -brand-short-name } envia automaticamente alguns dados para a { -vendor-short-name } para que possamos melhorar a sua experiência.
 data-reporting-notification-button =
     .label = Escolher o que partilho
     .accesskey = E

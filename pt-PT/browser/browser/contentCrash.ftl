@@ -38,6 +38,6 @@ requested-crash-reports-dont-show-again =
 #   $reportCount (Number): the number of pending crash reports
 pending-crash-reports-message-new =
     { $reportCount ->
-        [one] Tem um relatórios de falha não enviado
+        [one] Tem um relatório de falha não enviado
        *[other] Tem { $reportCount } relatórios de falha não enviados
     }

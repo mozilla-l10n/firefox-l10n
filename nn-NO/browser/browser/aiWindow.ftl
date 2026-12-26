@@ -566,6 +566,13 @@ smartwindow-tasks-notification-expired-no-match-body =
         [one] Denne oppgåva vart automatisk sett på pause etter { $days } dag utan treff. Du kan ta det oppatt når som helst.
        *[other] Denne oppgåva vart automatisk sett på pause etter { $days } dagar utan treff. Du kan ta det oppatt når som helst.
     }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Denne oppgåva vart automatisk sett på pause etter { $days } dag. Du kan ta det oppatt når som helst.
+       *[other] Denne oppgåva vart automatisk sett på pause etter { $days } dagar. Du kan ta det oppatt henne når som helst.
+    }
 smartwindow-tasks-notification-resume = Fortset
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog

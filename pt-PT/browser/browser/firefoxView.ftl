@@ -63,7 +63,7 @@ firefoxview-syncedtab-password-locked-link = <a data-l10n-name="syncedtab-passwo
 firefoxview-tabpickup-password-locked-header-2 = Desbloqueie separadores com a sua palavra-passe primária
 firefoxview-tabpickup-password-locked-description-2 = Para sua privacidade, os separadores sincronizados estão protegidos. Introduza a sua palavra-passe primária do { -brand-short-name } para ver separadores dos seus outros dispositivos.
 firefoxview-tabpickup-signed-out-header = Iniciar sessão para restabelecer a ligação
-firefoxview-tabpickup-signed-out-description2 = Para reassociar e obter aos seus separadores, inicie sessão na sua conta
+firefoxview-tabpickup-signed-out-description2 = Para reassociar e obter os seus separadores, inicie sessão na sua conta
 firefoxview-tabpickup-signed-out-primarybutton = Iniciar sessão
 firefoxview-tabpickup-signed-out-header-2 = Inicie sessão para ver os seus separadores
 firefoxview-tabpickup-signed-out-description-2 = Reconecte para ver os separadores de outros dispositivos.
