@@ -57,8 +57,22 @@ widget-studio-group-homepage =
 widget-studio-group-sidebar =
     .heading = I sidestolpen ({ $count })
 
+## Shown inside the “On homepage” section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-title = Set startsida di i arbeid
+
+## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
+## the section has no widgets.
+
+widget-studio-sidebar-empty-title = Massevis av plass her
+
 ##
 
+# Text field describing the widget to make.
+widget-composer-input =
+    .aria-label = Skildre ein widget
+    .placeholder = Skildre ein widget
 # Makes the widget the prompt describes.
 widget-composer-submit-button =
     .title = Opprett widget

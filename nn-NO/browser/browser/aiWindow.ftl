@@ -574,6 +574,10 @@ smartwindow-tasks-notification-expired-max-age-body =
        *[other] Denne oppgåva vart automatisk sett på pause etter { $days } dagar. Du kan ta det oppatt henne når som helst.
     }
 smartwindow-tasks-notification-resume = Fortset
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Klarte ikkje å køyre denne oppgåva. Kontroller.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
@@ -681,6 +685,8 @@ smartwindow-tasks-form-error-invalid-url = Skriv inn ein gyldig URL.
 smartwindow-tasks-form-error-duplicate-url = Denne nettadressa er allereie lagt til.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Legg til minst éi side å følgje med på.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Klarte ikkje å skrive eit forslag. Prøv på nytt.
 
 ## Accessibility - ARIA labels and accessibility text
 
@@ -748,3 +754,14 @@ smartwindow-tasks-history-could-not-check = Klarte ikkje å sjekke
 
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Oppgåver
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = følg med
+smartbar-command-watch-description = Få varsel når sider vert endra
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = Flere typar oppgåver kjem snart
