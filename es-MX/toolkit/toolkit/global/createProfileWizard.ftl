@@ -55,7 +55,7 @@ create-profile-finish-text =
 create-profile-name-empty = No se permite un nombre de perfil en blanco.
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
-create-profile-name-invalid-character = El carácter "{ $character }" no está permitido en los nombres de perfil. Selecciona otro nombre.
+create-profile-name-invalid-character = El carácter “{ $character }” no está permitido en los nombres de perfil. Por favor, elige un nombre diferente.
 create-profile-name-exists = Ya existe un perfil con ese nombre. Selecciona otro.
 
 ## Prompt displayed when the profile couldn’t be created.
