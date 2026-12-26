@@ -82,6 +82,8 @@ aiwindow-website-chip-remove-button =
 aiwindow-firstrun-title = Donemat war { -smart-window-brand-name }
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = Herrek: { $shortName }
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Gwevn: { $shortName }
 # Recommended represents the chat brand and model we recommend for users. Only affects European users.
 aiwindow-firstrun-model-recommended = Erbedet
 # $shortName (string) - The short name of the model version
@@ -93,6 +95,7 @@ aiwindow-firstrun-next-button = War-lerc’h
 ## These are labels describing model types in the smartbar model select.
 
 aiwindow-input-model-select-button-label-fast = Herrek
+aiwindow-input-model-select-button-label-allpurpose = Gwevn
 aiwindow-input-model-select-button-label-personal = Personel
 aiwindow-input-model-select-button-label-custom = Personelaet
 # Auto lets Smart Window pick the model for each request.

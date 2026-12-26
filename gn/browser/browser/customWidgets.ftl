@@ -2,6 +2,30 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+widget-studio-compose-button =
+    .label = Emoheñói widget
+# Opens the text field to describe changes to the focused widget.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-edit-widget-button =
+    .aria-label = Embosako’i “{ $name }”
+    .title = Embosako’i widget
+
+## Menu of a widget card in the Custom Widgets sidebar.
+
+# Opens the menu of a widget card. .menu-label is the accessible name and
+# tooltip of the card’s menu button.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-card-menu-button =
+    .menu-label = Embojuruja “{ $name }” jeporavorã
+widget-studio-card-menu-edit = Mbosako’i
+widget-studio-card-menu-move-to-homepage = Erova kuatiarogue ñepyrũhápe
+widget-studio-card-menu-move-to-sidebar = Erova tenda yképe
+widget-studio-card-menu-change-size = Emoambue tuichakue
+widget-studio-card-menu-size-medium = Mbyteguáva
+widget-studio-card-menu-size-large = Tuicháva
+widget-studio-card-menu-delete = Mboguete
 
 ## Confirmation dialog shown before deleting a widget.
 
@@ -17,6 +41,16 @@ widget-studio-group-homepage =
     .heading = ({ $count }) kuatiarogue ñepyrũme
 widget-studio-group-sidebar =
     .heading = ({ $count }) renda yképe
+
+## Shown inside the “On homepage” section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-title = Nde widget ñemoheñói
+
+## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
+## the section has no widgets.
+
+widget-studio-sidebar-empty-title = Ápe oĩ heta rendarã
 
 ##
 

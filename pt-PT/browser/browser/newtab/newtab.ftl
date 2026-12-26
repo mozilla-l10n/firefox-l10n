@@ -614,6 +614,17 @@ newtab-widget-manage-custom-widgets-title = Widgets personalizados
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-custom-widgets-button =
     .label = Gerir widgets personalizados
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Criar um widget
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Sobre este widget
+newtab-widget-about-title = Sobre este widget personalizado
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
