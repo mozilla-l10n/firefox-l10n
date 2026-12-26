@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Yapay zekâ sohbet botu
+menu-view-custom-widgets =
+    .label = Kişisel araçlar
 menu-view-contextual-password-manager =
     .label = Parolalar
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Yapay zekâ sohbet botu
+sidebar-menu-custom-widgets-label =
+    .label = Kişisel araçlar
 sidebar-menu-history-label =
     .label = Geçmiş
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Diğer cihazlardaki sekmeler
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Açık sekmeler
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Kişisel araçlar
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Pencere { $winID }
 sidebar-bookmarks-title = Yer imleri
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Görüş bildir
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Kişisel araçlar hakkında
 
 ## Labels for the synced tabs panel
 

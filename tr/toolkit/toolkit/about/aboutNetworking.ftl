@@ -146,6 +146,8 @@ about-networking-ssl-tokens-protocol-none = Yok
 # Shown in the Protocol column for a token whose application protocol (ALPN)
 # couldn't be read
 about-networking-ssl-tokens-protocol-unknown = Bilinmiyor
+# Shown in the Protocol column for a token whose stored data couldn't be decoded
+about-networking-ssl-tokens-protocol-not-decoded = Çözülemedi
 
 ## Table of the certificates stored for the TLS tokens, each once.
 

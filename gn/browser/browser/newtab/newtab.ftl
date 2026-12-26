@@ -544,6 +544,9 @@ newtab-widget-section-create-widget-button =
 
 # Context menu item that opens the About dialog for a custom widget.
 newtab-widget-about-menu-item = Ko widget rehegua
+newtab-widget-about-title = Ko widget mboavapyre rehegua
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Moheñoipyre
 # Variables:
 #   $date (number) - when the widget was created.
 newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }

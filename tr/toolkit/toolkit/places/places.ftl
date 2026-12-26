@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = Tüm yer imleri
 
 places-history-age-today = Bugün
 places-history-age-yesterday = Dün
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Son { $days } gün
+       *[other] Son { $days } gün
+    }
 places-history-age-this-month = Bu ay
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] { $months } aydan eski
+       *[other] { $months } aydan eski
+    }
 
 ##
 

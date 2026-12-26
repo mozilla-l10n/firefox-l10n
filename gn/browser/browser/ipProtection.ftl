@@ -150,6 +150,10 @@ site-rules-status-off-elsewhere = VPN oguéma ambue tendápe g̃uarã
 ipprotection-settings-link =
     .label = Ñemboheko
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo-button = Eiporu ko ñemboheko
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN hendy

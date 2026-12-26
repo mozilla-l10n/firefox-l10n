@@ -92,9 +92,16 @@ widget-composer-examples-intro = Bu örneklerden biriyle başlayın veya kendi a
 
 widget-composer-tip =
     .heading = Daha fazla ayrıntı vererek daha iyi araçlar oluşturabilirsiniz
+widget-composer-tip-refine = Aracınızı oluşturduktan sonra düzenlemeye devam edebilirsiniz.
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Aracınızı oluşturun
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Aracınız oluşturulamadı
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Vazgeç
@@ -109,5 +116,14 @@ widget-placeholder-dismiss-button =
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
 widget-studio-sign-in-title = Özel araçlar oluşturmak için giriş yapın
+widget-studio-sign-in-description = Giriş sayfanızda veya kenar çubuğunuzda kullanabileceğiniz yararlı araçlar oluşturun.
 widget-studio-sign-in-button =
     .label = Giriş yap
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Bu ay
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Araç oluşturmak veya düzenlemek için giriş yapın.

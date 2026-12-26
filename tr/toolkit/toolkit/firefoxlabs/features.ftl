@@ -104,3 +104,6 @@ experimental-features-resource-monitor-description = Açık sekmelerinizin tahmi
 # Copy Clean Link
 experimental-features-copy-clean-link =
     .label = “Temiz bağlantıyı kopyala”yı varsayılan kopyalama seçeneği yap
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Kişisel araçlar

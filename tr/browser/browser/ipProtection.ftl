@@ -174,6 +174,10 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Ayarlar
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo-button = Bu ayarı kullan
+
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =

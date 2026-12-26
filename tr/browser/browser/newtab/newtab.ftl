@@ -601,6 +601,10 @@ newtab-widget-wrexhamafc-menu-wallpapers = Duvar kâğıtları
 ## Custom widgets, which people create by describing them in the Custom
 ## Widgets sidebar.
 
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = İlk kişisel aracınızı oluşturun
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Araç oluştur
@@ -621,6 +625,12 @@ newtab-widget-section-create-widget-button =
 # Context menu item that opens the About dialog for a custom widget.
 newtab-widget-about-menu-item = Bu araç hakkında
 newtab-widget-about-title = Bu kişisel araç hakkında
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Oluşturma
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Güncelleme
+newtab-widget-about-ai-note = Yapay zekâ hata yapabilir. Aracınızın beklendiği gibi çalıştığını kontrol edin.
+newtab-widget-about-close-button = Kapat
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
