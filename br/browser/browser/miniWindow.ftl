@@ -75,3 +75,11 @@ move-to-mini-window-alt =
            *[other] Mini-prenestroù
         }
     .accesskey = M
+
+## These strings label the panel that asks what the user wants to move into a
+## Mini Window, shown alongside the Screenshots selection overlay.
+
+# Selection for what to move to a Mini Window
+mini-window-panel-part-of-page = Un darn eus ar bajenn
+# Selection for what to move to a Mini Window
+mini-window-panel-full-page = Pajenn a-bezh

@@ -7,6 +7,17 @@
 
 genai-settings-chat-chatgpt-links = O tibab ChatGPT e asantit <a data-l10n-name="link1">Divizoù Arver</a> ha <a data-l10n-name="link2">Reolennoù a-fet buhez prevez</a> OpenAI.
 
+## Chatbot prompts
+## Prompts are plain language ‘instructions’ sent to a chatbot.
+## These prompts have been made concise and direct in English because some chatbot providers
+## have character restrictions and being direct reduces the chance for misinterpretation.
+## When localizing, please be concise and direct, but not at the expense of losing meaning.
+
+# This prompt is added to the beginning of selection prompts sent to a chatbot.
+# $tabTitle (string) - title of the webpage
+# $selection (string) - selected text
+genai-prompt-prefix-selection = Emaon war ar bajenn “{ $tabTitle }” ha diuzet am eus “{ $selection }”.
+
 ## Chatbot menu shortcuts
 
 genai-menu-open-generic =

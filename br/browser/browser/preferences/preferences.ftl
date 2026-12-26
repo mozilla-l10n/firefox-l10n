@@ -561,6 +561,8 @@ use-current-pages =
 choose-bookmark =
     .label = Arverañ ur sined…
     .accesskey = r
+home-homepage-title =
+    .label = Pajenn degemer
 home-homepage-new-windows =
     .label = Prenestroù nevez
 home-homepage-new-tabs =
@@ -577,6 +579,9 @@ home-custom-homepage-address-button =
 home-custom-homepage-delete-address-button =
     .aria-label = Dilemel ar chomlec’h
     .title = Dilemel ar chomlec’h
+# Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
+home-custom-homepage-current-pages-button =
+    .label = Pajennoù digor a-vremañ
 # Button that appears in-line after text "Replace with" (home-custom-homepage-replace-with-prompt)
 home-custom-homepage-bookmarks-button =
     .label = Sinedoù…
