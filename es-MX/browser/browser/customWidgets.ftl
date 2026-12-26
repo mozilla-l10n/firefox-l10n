@@ -13,6 +13,12 @@ widget-studio-move-to-homepage-button =
 
 ## Menu of a widget card in the Custom Widgets sidebar.
 
+# Opens the menu of a widget card. .menu-label is the accessible name and
+# tooltip of the card’s menu button.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-card-menu-button =
+    .menu-label = Abrir el menú de “{ $name }”
 widget-studio-card-menu-edit = Editar
 widget-studio-card-menu-move-to-homepage = Mover a la página de inicio
 widget-studio-card-menu-move-to-sidebar = Mover a la barra lateral

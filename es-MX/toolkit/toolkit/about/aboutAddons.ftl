@@ -101,7 +101,7 @@ detail-show-preferences =
            *[other] P
         }
 detail-rating =
-    .value = Clasificación
+    .value = Calificación
 addon-restart-now =
     .label = Reiniciar ahora
 disabled-unsigned-heading =

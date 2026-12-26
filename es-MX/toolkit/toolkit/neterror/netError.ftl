@@ -60,7 +60,7 @@ neterror-short-desc-csp-blocked = Esta página tiene una política de seguridad 
 neterror-short-desc-xfo-blocked = Esta página tiene una política X-Frame-Options que le impide cargarse en este contexto.
 neterror-short-desc-inadequate-security = El sitio web trató de negociar un inadecuado nivel de seguridad.
 neterror-short-desc-network-protocol-error = { -brand-short-name } ha experimentado una violación de protocolo de red que no puede ser reparada.
-neterror-short-desc-basic-http-auth-disabled = Alguien haciéndose pasar por el sitio podría intentar robar su información. Su configuración de conexión también podría estar configurada incorrectamente.
+neterror-short-desc-basic-http-auth-disabled = Alguien que se haga pasar por el sitio web podría intentar robar tu información. También es posible que los ajustes de tu conexión sean incorrectos.
 neterror-short-desc-denied-port-access = Por razones de seguridad, se ha cerrado el acceso a este puerto.
 neterror-short-desc-coop-coep = Esta página no se ha cargado porque parece que la configuración de seguridad no coincide con la página anterior.
 
