@@ -61,6 +61,15 @@ download-ui-confirm-quit-title =
                *[other] Ehan { $downloadsCount } a bellgargadurioù ha kuitaat { -brand-short-name }?
             }
     }
+download-ui-confirm-offline-title =
+    { $downloadsCount ->
+        [1] Paouez 1 pellgargadur ha mont ezlinenn
+        [one] Paouez 1 pellgargadur ha mont ezlinenn
+        [two] Paouez { $downloadsCount } bellgargadur ha mont ezlinenn
+        [few] Paouez { $downloadsCount } fellgargadur ha mont ezlinenn
+        [many] Paouez { $downloadsCount } fellgargadur ha mont ezlinenn
+       *[other] Paouez { $downloadsCount } a bellgargadurioù ha mont ezlinenn
+    }
 download-ui-confirm-private-browsing-button = Serriñ ar prenestr
 
 ##
