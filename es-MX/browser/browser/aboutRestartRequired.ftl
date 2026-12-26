@@ -4,7 +4,7 @@
 
 restart-required-title = Se necesita reiniciar
 restart-required-heading2 = Lo sentimos, es necesario reiniciar { -brand-short-name } brevemente
-restart-required-intro2 = { -brand-short-name } necesita finalizar una actualización. Reinícielo para mantener la seguridad y el buen funcionamiento.
+restart-required-intro2 = { -brand-short-name } necesita completar una actualización. Reinicia para mantener un funcionamiento seguro y sin problemas.
 window-restoration-info2 = Volveremos a abrir todas las ventanas y pestañas, excepto las privadas.
 restart-required-why-now-question = ¿Por qué ahora?
 restart-required-why-now-answer = Esto puede ocurrir cuando se actualiza otro perfil o instancia de { -brand-short-name }, o cuando una actualización no puede esperar hasta el próximo reinicio.
@@ -19,7 +19,7 @@ restart-required-unsaved-work-answer = Es posible, y sabemos que es frustrante. 
 restart-required-fix-question = ¡Esto es realmente molesto! ¿Está { -brand-short-name } trabajando en una solución?
 # Note: normally we would link to the bug here, but if the user sees this message,
 # then they cannot visit a link without a restart.
-restart-required-fix-answer = Sí. Sabemos que esto causa inconvenientes y estamos trabajando en una solución para evitarlo. Pueden seguir nuestro progreso en el error 2072739 de Bugzilla.
+restart-required-fix-answer = Sí. Sabemos que esto causa inconvenientes y estamos trabajando en una solución para evitarlo. Sigue nuestro progreso en el error 2072739 de Bugzilla.
 restart-button-label2 = Reiniciar
 # Expands the "More details" section below the buttons.
 restart-required-see-more-button = Ver más
