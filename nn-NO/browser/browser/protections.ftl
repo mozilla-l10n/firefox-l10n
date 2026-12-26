@@ -22,8 +22,8 @@ graph-total-tracker-summary =
 graph-private-window = { -brand-short-name } fortset å  blokkere sporarar i private vindauge, men held ikkje oversikt over kva som vart blokkert.
 # Weekly summary of the graph when the graph is empty in Private Mode
 graph-week-summary-private-window = Sporarar { -brand-short-name } blokkerte denne veka
-protection-report-webpage-title = Tryggingspanel
-protection-report-page-content-title = Tryggingspanel
+protection-report-webpage-title = Tryggingsoversyn
+protection-report-page-content-title = Tryggingsoversyn
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
 protection-report-page-summary = { -brand-short-name } kan ta vare på personvernet ditt bak kulissene medan du surfar. Dette er ei personleg oppsummering av desse verna, inkludert verktøy for å ta kontroll over sikkerheita di på nettet.
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
@@ -168,40 +168,40 @@ monitor-resolve-breaches-link = Løys datalekkasjar
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Sporing via sosiale medium
     .aria-label =
         { $count ->
             [one] { $count } sosiale media-sporfølgjar ({ $percentage } %)
            *[other] { $count } sosiale media-sporarar ({ $percentage } %)
         }
+    .title = Sporing via sosiale medium
 bar-tooltip-cookie =
-    .title = Sporingsinfokapslar på tvers av nettstadar
     .aria-label =
         { $count ->
             [one] { $count } sporingsinfokapsel på tvers av nettstadar ({ $percentage } %)
            *[other] { $count } sporingsinfokapslar på tvers av nettstadar ({ $percentage } %)
         }
+    .title = Sporingsinfokapslar på tvers av nettstadar
 bar-tooltip-tracker =
-    .title = Sporingsinnhald
     .aria-label =
         { $count ->
             [one] { $count } sporingsinnhald ({ $percentage } %)
            *[other] { $count } sporingsinnhald ({ $percentage } %)
         }
+    .title = Sporingsinnhald
 bar-tooltip-fingerprinter =
-    .title = Nettlesaravtrykk
     .aria-label =
         { $count ->
             [one] { $count } nettlesaravtrykk ({ $percentage }%)
            *[other] { $count } nettlesaravtrykk ({ $percentage }%)
         }
+    .title = Nettlesaravtrykk
 bar-tooltip-cryptominer =
-    .title = Kryptoutvinnarar
     .aria-label =
         { $count ->
             [one] { $count } kryptominar ({ $percentage }%)
            *[other] { $count } Kryptoutvinnarar ({ $percentage }%)
         }
+    .title = Kryptoutvinnarar
 # Privacy Metrics Card
 privacy-metrics-title = Personvernsikring
 # Variables:
