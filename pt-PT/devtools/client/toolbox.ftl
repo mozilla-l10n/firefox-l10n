@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = Adicionar a definições
 toolbox-local-mode-notice-try-it-button = Experimente-o
 toolbox-local-mode-notice-navigate-to-existing-mapping = Navegar para mapeamento existente
 toolbox-local-mode-notice-always-hide = Não me mostre isto novamente
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = Prosseguir com cuidado
+toolbox-onboarding-page-message = As Ferramentas de programador devem ser utilizadas com cuidado pois podem afetar a sua segurança.
+toolbox-onboarding-page-checkbox-label = Avisar-me quando eu tento abrir as Ferramentas de programador
+toolbox-onboarding-page-accept-button = Aceitar o risco e abrir as Ferramentas de programador

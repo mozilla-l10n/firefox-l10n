@@ -234,7 +234,7 @@ menu-view-show-all-tabs =
     .accesskey = в
 menu-view-bidi-switch-page-direction =
     .label = Переключить направление текста на странице
-    .accesskey = н
+    .accesskey = а
 
 ## History Menu
 
