@@ -556,6 +556,16 @@ smartwindow-tasks-notification-created-body =
         [one] Følgjer nå med på { $site } og { $extraCount } anna side. Du får eit varsel som dette når det er eit treff.
        *[other] Følgjer nå med på { $site } og { $extraCount } andre sider. Du får eit varsel som dette når det er eit treff.
     }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Denne oppgåva vart automatisk sett på pause etter { $days } dag utan treff. Du kan ta det oppatt når som helst.
+       *[other] Denne oppgåva vart automatisk sett på pause etter { $days } dagar utan treff. Du kan ta det oppatt når som helst.
+    }
 smartwindow-tasks-notification-resume = Fortset
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
