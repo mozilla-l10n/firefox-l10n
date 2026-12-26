@@ -213,6 +213,7 @@ firefoxview-search-chat-results-count =
 item-history-downloads-and-chat =
     .label = Roll istor ar merdeiñ, ar pellgargadurioù hag ar c’haozeadennoù
     .accesskey = R
+item-history-downloads-and-chat-description = Skarzhañ a ra roll istor al lec’hiennoù, ar pellgargadurioù hag ar c’haozeadennoù
 
 ## Natural Language Interactions
 

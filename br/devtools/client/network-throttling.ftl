@@ -23,4 +23,5 @@ network-throttling-no-throttling = No throttling
 ##   $uploadUnit (String): The unit of the upload speed, "Kbps" or "Mbps".
 ##   $latency (String): The latency, in milliseconds.
 
+network-throttling-profile-label = { $name } (↓ { $downloadValue }{ $downloadUnit } ↑ { $uploadValue }{ $uploadUnit } ⏲ { $latency }ms)
 network-throttling-profile-description = download { $downloadValue }{ $downloadUnit }, upload { $uploadValue }{ $uploadUnit }, latency { $latency }ms
