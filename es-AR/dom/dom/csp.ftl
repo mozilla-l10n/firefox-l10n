@@ -25,7 +25,7 @@ csp-report-only-inline-style-violation = Content-Security-Policy: (Política Rep
 csp-inline-script-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de un script inline ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') o un nonce.
 csp-report-only-inline-script-violation = Content-Security-Policy: (Política Report-Only) La configuración de página debería bloquear la ejecución de un script inline ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') o un nonce.
 csp-event-handler-violation = Content-Security-Policy: La configuración de la página bloqueó la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.
-csp-report-only-event-handler-violation = Content-Security-Policy: (Políticas Report-Only) La configuración de la página debería bloquear la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Política Report-Only) La configuración de la página bloquearía la ejecución de un controlador de eventos ({ $effectiveDirective }) porque viola la siguiente directiva: “{ $directive }”. Considere usar un hash ('sha256-{ $hash }') junto con 'unsafe-hashes'.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
@@ -99,7 +99,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Bloqueando pedido insegur
 csp-unknown-directive = Content-Security-Policy: No se puede procesar directiva desconocida '{ $directive }'
 csp-unsupported-directive = Content-Security-Policy: Directiva '{ $directive }' no soportada. La directiva y los valores serán ignorados.
 csp-duplicate-directive = Content-Security-Policy: Se detectaron directivas { $directive } duplicadas.  Salvo la primera instancia, se ignorarán las demás.
-csp-ignoring-directive-without-values = Content-Security-Policy: Ignorando ‘{ $directive }‘ porque no contiene ningún parámetro.
+csp-ignoring-directive-without-values = Content-Security-Policy: Ignorando ‘{ $directive }’ porque no contiene ningún parámetro.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorando srcs para directiva '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorando fuente '{ $directive }' (No soportado al enviar vía elemento meta).

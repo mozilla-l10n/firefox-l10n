@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Algunas propiedades de la an
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - Animación CSS
-animation-inspector-css-transition-name = { $name } - Transición CSS
-animation-inspector-script-animation-name = { $name } - Animación de script
+animation-inspector-css-animation-name = { $name } — Animación CSS
+animation-inspector-css-transition-name = { $name } — Transición CSS
+animation-inspector-script-animation-name = { $name } — Animación de script
 animation-inspector-script-animation-unnamed = Animación de script
 
 ##
@@ -97,7 +97,7 @@ animation-inspector-timeline-milliseconds = { NUMBER($time, maximumFractionDigit
 # animations (1× being the default, 2× being twice as fast).
 # Variables:
 #   $rate (Number) - The playback rate multiplier.
-animation-inspector-playback-rate = { $rate }x
+animation-inspector-playback-rate = { $rate }×
 # Displayed in the header of the list of animated properties, as a progress
 # indicator for the animation.
 # Variables:

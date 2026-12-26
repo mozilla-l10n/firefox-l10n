@@ -1962,7 +1962,7 @@ notifications-website-card-header =
     .description = Seleccionar cómo los sitios web pueden enviar notificaciones.
     .label = Notificaciones de sitio web
 notifications-filter =
-    .placeholder = Buscar sitios Web
+    .placeholder = Buscar sitios web
 # Heading of the website column in the list of websites and their notification
 # state, shown when the list has rows.
 notifications-list-header =
@@ -2500,7 +2500,7 @@ preferences-etp-rfp-warning-message =
     .message = Está usando Resist Fingerprinting (RFP), que reemplaza algunas de las configuraciones de protección de huellas de { -brand-short-name }. Esto podría provocar que algunos sitios fallen.
 preferences-etp-level-warning-message =
     .heading = ¡Atención! Algunos sitios pueden no funcionar como se esperaba.
-    .message = Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio aparece roto. Pruebe usar “Corregir problemas del sitio” o desactivar la protección de rastreo en ese sitio.
+    .message = Algunos sitios incluyen a los rastreadores dentro de sus funcionalidades o contenido. Cuando { -brand-short-name } los bloquea, el sitio aparece roto. Pruebe usar “Corregir problema del sitio” o desactivar la protección de rastreo en ese sitio.
 preferences-etp-manage-exceptions-button =
     .description = Administrar sitios web que tengan desactivada la protección contra rastreo avanzada.
     .label = Administrar excepciones

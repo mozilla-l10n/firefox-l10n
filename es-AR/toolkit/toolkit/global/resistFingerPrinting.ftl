@@ -3,4 +3,4 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 # Spoof Accept-Language prompt
-privacy-spoof-english = Cambiar la configuración de idioma a Inglés hará más difícil identificar y mejorar la privacidad. ¿Desea solicitar versiones en Inglés de páginas web?
+privacy-spoof-english = Cambiar la configuración de idioma a inglés hará más difícil identificar y mejorar la privacidad. ¿Desea solicitar versiones en inglés de páginas web?

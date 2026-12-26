@@ -108,7 +108,7 @@ perm-web-notifications-block =
 ## right before entering DOM fullscreen, or while in DOM fullscreen.
 
 perm-fullscreen-prompt-canceled = Se cancelaron las solicitudes de permisos pendientes: las solicitudes de permisos no deben emitirse antes de ingresar a DOM a pantalla completa.
-perm-fullscreen-exited = Se salió de la pantalla completa DOM : no se deben emitir solicitudes de permiso mientras se está en pantalla completa DOM.
+perm-fullscreen-exited = Se salió de la pantalla completa DOM: no se deben emitir solicitudes de permiso mientras se está en pantalla completa DOM.
 
 ## Local network access permission prompts
 ## The first prompt is shown when a website tries to connect to apps and

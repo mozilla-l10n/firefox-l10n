@@ -18,7 +18,7 @@ frame-unknown-source = (desconocido)
 ##   $url (String): The URL of the source, possibly followed by the line and column.
 
 frame-view-source-in-debugger = Ver fuente en depurador → { $url }
-frame-view-source-in-style-editor = Ver fuente en el Editor de estilos →{ $url }
+frame-view-source-in-style-editor = Ver fuente en el Editor de estilos → { $url }
 
 ## Notification box, displayed at the top of some panels.
 

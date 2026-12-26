@@ -55,7 +55,7 @@ dom-fullscreen-denied-hidden = El pedido de pantalla completa fue denegado porqu
 # Do not translate "<dialog>".
 dom-fullscreen-denied-html-dialog = Se denegó la solicitud de pantalla completa porque el elemento solicitante es un elemento <dialog>.
 # Do not translate "iframe" and "allowfullscreen".
-dom-fullscreen-denied-container-not-allowed = El pedido para fullscreen fue denegado porque al menos uno de los elementos contenedores en el documento no es un iframe o no tiene un atributo "allowfullscreen" attribute.
+dom-fullscreen-denied-container-not-allowed = El pedido de pantalla completa fue denegado porque al menos uno de los elementos contenedores en el documento no es un iframe o no tiene un atributo "allowfullscreen".
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-not-input-driven = Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.
 # Do not translate "Element.requestFullscreen()".
@@ -70,4 +70,4 @@ dom-fullscreen-denied-subdocument-fullscreen = El pedido de pantalla completa fu
 dom-fullscreen-denied-not-focused-tab = El pedido de pantalla completa fue denegado porque el elemento solicitante no está en la pestaña que tiene el foco actualmente.
 dom-fullscreen-denied-permissions-policy = La solicitud de pantalla completa fue denegada debido a las directivas de la política de permisos.
 dom-fullscreen-exit-window-focus = Salió de pantalla completa porque se enfocó en una ventana.
-dom-fullscreen-element-removed = Saliendo de pantalla completa porque el elemento fullscreen fue eliminado del documento.
+dom-fullscreen-element-removed = Saliendo de pantalla completa porque el elemento en pantalla completa fue eliminado del documento.

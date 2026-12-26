@@ -12,7 +12,7 @@
 layout-image-map-rect-bounds-error = El atributo "coords" del tag <area shape="rect"> no tiene el formato "izquierda,arriba,derecha,abajo".
 layout-image-map-circle-wrong-number-of-coords = El atributo "coords" del tag <area shape="circle"> no tiene el formato "center-x,center-y,radius".
 layout-image-map-circle-negative-radius = El atributo "coords" del tag <area shape="circle"> tiene un radio negativo.
-layout-image-map-poly-wrong-number-of-coords = El atributo "coords" del tag <area shape="poly"> no tiene el formato "x1,y1,x2,y2 ...".
+layout-image-map-poly-wrong-number-of-coords = El atributo "coords" del tag <area shape="poly"> no tiene el formato "x1,y1,x2,y2 …".
 layout-image-map-poly-odd-number-of-coords = El atributo “coords” del tag <area shape="poly"> no tiene la última coordenada “y” (el formato correcto es “x1,y1,x2,y2 …”).
 
 ##

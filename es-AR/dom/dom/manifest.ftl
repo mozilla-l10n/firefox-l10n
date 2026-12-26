@@ -7,8 +7,8 @@
 ## Manifest. "id", "scope", "start_url" and "src" are manifest member names
 ## and should not be translated.
 
-dom-manifest-id-is-invalid = El id member no resolvió a una URL válida.
-dom-manifest-id-not-same-origin = El id member debe tener el mismo origen que start_url member.
+dom-manifest-id-is-invalid = El miembro id no resolvió a una URL válida.
+dom-manifest-id-not-same-origin = El miembro id debe tener el mismo origen que el miembro start_url.
 dom-manifest-should-be-object = Manifest debe ser un objeto.
 dom-manifest-scope-url-invalid = URL de alcance inválida.
 dom-manifest-scope-not-same-origin = URL de alcance debe tener el mismo origen que el documento.
@@ -38,7 +38,7 @@ dom-manifest-lang-is-invalid = { $property }: { $value } no es un código de idi
 #   $value (String) - The invalid value.
 # There is no final period, so that it is not mistaken for part of the URL.
 # Example: "icons item at index 2 is invalid. The src member is an invalid URL http://:Invalid"
-dom-manifest-image-url-is-invalid = El artículo { $memberName } en el índice { $index } es inválido. El miembro { $member } es una URL { $value } inválida
+dom-manifest-image-url-is-invalid = El elemento { $memberName } en el índice { $index } es inválido. El miembro { $member } es una URL { $value } inválida
 # Variables:
 #   $memberName (String) - The name of the parent property that contains the unusable image object, e.g. "icons".
 #   $index (Number) - The index of the image object that is unusable, starting from 0.
