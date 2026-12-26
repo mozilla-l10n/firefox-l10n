@@ -68,6 +68,8 @@ unauthenticated-get-started = Kregiñ ganti
 unauthenticated-terms-of-service-privacy-notice = Ma kendalc’hit ec’h asantit d’an <a data-l10n-name="vpn-terms-of-service">divizoù implij</a> ha d’an <a data-l10n-name="vpn-privacy-notice">evezhiadennoù a-fet buhez prevez</a>.
 # Manages rules for VPN to turn on or off automatically for certain websites
 site-rules-manage-rules-link-text = Merañ reolennoù ar VPN
+ipprotection-settings-link =
+    .label = Arventennoù
 
 ## Auto-on at browser launch in-panel promo
 
@@ -107,6 +109,18 @@ ipprotection-connection-status-try-again-button = Klask en-dro
 
 ip-protection-learn-more = Gouzout hiroc’h
 ip-protection-not-opted-in-button = Kregiñ ganti
+# Variables:
+#   $count (number) - The number of sites saved as VPN exclusions.
+ip-protection-site-exceptions-all-sites-button =
+    .description =
+        { $count ->
+            [one] { $count } lec’hienn
+            [two] { $count } lec’hienn
+            [few] { $count } lec’hienn
+            [many] { $count } lec’hienn
+           *[other] { $count } lec’hienn
+        }
+    .label = Merañ arventennoù al lec’hiennoù
 ip-protection-site-rules-header-1 =
     .heading = Merañ reolennoù ar VPN
 ip-protection-site-rules-delete-all-button =
@@ -119,6 +133,8 @@ ip-protection-site-rules-edit-button =
 
 ## IP Protection dialogs
 
+ip-protection-exceptions-dialog-window =
+    .title = Merañ arventennoù al lec’hiennoù
 ip-protection-edit-site-rule-window =
     .title = Kemmañ ar reolenn
 ip-protection-edit-site-rule-dialog =

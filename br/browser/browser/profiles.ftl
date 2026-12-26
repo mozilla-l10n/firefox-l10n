@@ -73,6 +73,11 @@ profiles-blue-theme = Glas
 profiles-green-theme = Gwer
 profiles-cyan-theme = Sian
 
+## Data collection settings changed (multi-profile)
+
+# Primary button label to open the Data collection section in Settings
+multiprofile-data-collection-view-settings = Gwelout an arventennoù
+
 ## Alternative text for default profile icons
 
 book-avatar-alt =

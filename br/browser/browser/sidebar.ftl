@@ -33,8 +33,11 @@ sidebar-history-clear =
 
 ## Labels for sidebar customize panel
 
+sidebar-customize-firefox-settings = Merañ arventennoù { -brand-short-name }
 sidebar-vertical-tabs =
     .label = Ivinelloù a-serzh
+sidebar-settings2 =
+    .label = Arventennoù
 sidebar-show-on-the-right =
     .label = Dilec’hiañ ar varrenn gostez war an tu dehoù
 sidebar-show-on-the-left =

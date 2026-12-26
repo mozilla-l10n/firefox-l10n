@@ -860,6 +860,8 @@ newtab-download-mobile-highlight-image =
 ## Strings for reporting issues with ads and content
 ## Preceded by "Why are you reporting this?"
 
+newtab-report-ads-reason-inappropriate =
+    .label = N’eo ket dereat
 newtab-report-content-requires-payment-subscription-learn-more = Gouzout hiroc’h
 newtab-report-cancel = Nullañ
 newtab-report-submit = Kas

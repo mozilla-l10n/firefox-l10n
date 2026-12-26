@@ -245,6 +245,9 @@ appmenu-sync-promo-signin-cta = Kennaskañ
 appmenu-sync-promo-connectdevice-cta = Kennaskañ un trevnad
 appmenu-bookmarks-sync-promo-turnonsync =
     .heading = Degasit ho sinedoù ganeoc’h
+# This refers to having your bookmarks available on your mobile device via sync
+appmenu-bookmarks-sync-promo-connectdevice =
+    .heading = Degasit ho sinedoù ganeoc’h
 
 ## Help panel
 

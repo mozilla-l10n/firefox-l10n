@@ -1533,6 +1533,7 @@ trustpanel-connection-label-insecure = N’eo ket diarvar ar c’hennask
 trustpanel-description-enabled2 = Gwarezet hoc’h. Ma vez merzet un dra bennak e viot kelaouet.
 trustpanel-header-enabled-insecure = Taolit evezh war al lec’hienn-mañ
 trustpanel-delete-site-data-button = Dilemel roadennoù al lec’hiennoù
+trustpanel-privacy-link = Arventennoù ar vuhez prevez
 trustpanel-manage-settings-button = Merañ an arventennoù
 trustpanel-clear-cookies-subview-button-clear = Skarzhañ
 trustpanel-clear-cookies-subview-button-cancel = Nullañ

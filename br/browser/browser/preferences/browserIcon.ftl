@@ -9,6 +9,8 @@
 
 ## Icon names
 
+appearance-browser-icon-minimal =
+    .label = Bihanañ
 # @heyheymomodraws is the social-media handle of the icon's author and must be
 # kept verbatim - do not translate or otherwise change it.
 appearance-browser-icon-momo =

@@ -7,6 +7,9 @@
 
 menu-application-preferences =
     .label = Gwellvezioù
+# Starting with macOS Ventura (13), the name of the "Preferences" menu item changed to "Settings".
+menu-application-settings =
+    .label = Arventennoù…
 # This menu item opens the referral page, where the user can invite others to
 # use the browser. "Share" here means recommending or referring the browser
 menu-application-referrals2 =

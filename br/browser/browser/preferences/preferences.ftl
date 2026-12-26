@@ -144,6 +144,8 @@ preferences-profiles-group-header =
     .heading = Profiloù
 preferences-manage-profiles-button =
     .label = Merañ ar profiloù
+preferences-profiles-settings-button =
+    .label = Arventennoù
 preferences-copy-profile-button = Eilañ
 tabs-browsing-section =
     .heading = Ivinelloù ha merdeiñ
@@ -702,6 +704,8 @@ containers-list =
 containers-new-tab-check3 =
     .label = Diuzit un endalc’her evit pep ivinell nevez
     .accesskey = D
+containers-settings-button2 =
+    .title = Arventennoù
 containers-sites-add-button =
     .label = Ouzhpennañ ul lec’hienn
     .accesskey = O
@@ -1356,6 +1360,8 @@ downloads-folder-name = Pellgargadurioù
 
 preferences-appearance-header =
     .heading = Neuz
+related-settings-group =
+    .label = Arventennoù kar
 
 ## AI controls page
 

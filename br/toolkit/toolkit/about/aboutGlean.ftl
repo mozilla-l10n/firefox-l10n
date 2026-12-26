@@ -76,6 +76,7 @@ about-glean-metrics-table-header-category = Rummad
 about-glean-metrics-table-header-name = Anv
 # This message refers to the underlying value of a given metric.
 about-glean-metrics-table-header-value = Talvoud
+about-glean-metrics-table-settings-button = Arventennoù
 # This is a heading that is immediately followed by an example data visualization
 about-glean-metrics-table-settings-visualization-example = Skouer
 about-glean-metrics-table-settings-timelines-height = Uhelder

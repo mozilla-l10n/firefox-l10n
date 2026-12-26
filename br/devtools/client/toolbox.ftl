@@ -40,6 +40,11 @@ toolbox-mode-parent-process-sub-label = (Fast)
 toolbox-mode-parent-process-container =
     .title = Only focus on resources from the parent process.
 
+## These two labels are shown when navigating to a file:// URL while having DevTools opened,
+## in order to suggest enabling the Local Mode and load them from https instead.
+
+toolbox-local-mode-notice-add-to-settings-button = Ouzhpennañ d’an arventennoù
+
 ## The following labels are shown on toolbox startup, when loading
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
