@@ -49,8 +49,8 @@ menu-share-links =
 # is shared. "AirDrop" and "Messages" are names of macOS apps, so they should
 # match the macOS translation of those names where possible.
 menu-share-mac-picker-single =
-    .label = AirDrop, mensajes y más…
-    .accesskey = A
+    .label = AirDrop, Mensajes y más…
+    .accesskey = M
 # macOS-only item that opens the system share picker, used when more than one
 # link is shared. AirDrop is not mentioned here because it can only share a
 # single URL. "Messages" and "Mail" are names of macOS apps, so they should
@@ -561,6 +561,9 @@ identity-extension-label = Extensión ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = Cargada por la extensión: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 

@@ -19,7 +19,7 @@ smartwindow-group-tabs-panel-heading = Organizar pestañas
 # exist.
 smartwindow-group-tabs-loading = Buscando pestañas con grupos útiles…
 # Shown when clustering produced no group worth suggesting.
-smartwindow-group-tabs-empty = No hay grupos de pestañas para sugerir en este momento. Vuelva a intentarlo más tarde.
+smartwindow-group-tabs-empty = No hay grupos de pestañas que sugerir por el momento. Vuelve a consultar más tarde.
 # Shown in place of suggestions when every group the model found has already
 # been created.
 smartwindow-group-tabs-all-sorted = Buen trabajo organizando tus pestañas.
