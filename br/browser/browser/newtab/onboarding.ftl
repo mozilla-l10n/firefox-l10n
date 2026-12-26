@@ -358,4 +358,5 @@ welcome-back-onboarding-card-label-pdf = Sklerijennañ, sinañ ha labourat war r
 
 ## New Tab Onboarding cards
 
+hnt-card-wallpaper-primary-button = Stagañ da bersonelaat
 hnt-card-extensions-primary-button = Merdeiñ

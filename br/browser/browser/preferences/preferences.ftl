@@ -40,6 +40,8 @@ pane-privacy-section =
 pane-sync-title3 = Goubredañ
 pane-about-firefox-title = Diwar-benn { -brand-short-name }
     .title = { pane-about-firefox-title }
+pane-appearance-title = Neuz
+    .title = { pane-appearance-title }
 pane-downloads-title2 = Pellgargadurioù
     .title = Pellgargadurioù
 pane-downloads3 =
@@ -228,6 +230,8 @@ page-navigation-group =
 ## Languages page
 
 language-and-appearance-header = Yezh ha neuz
+web-appearance-group =
+    .aria-label = Neuz al lec’hienn
 preferences-web-appearance-link =
     .label = Merañ neuzioù eus { -brand-short-name } e-barzh Askouezhioù ha neuzioù
 preferences-contrast-control-custom =
@@ -581,6 +585,9 @@ home-custom-homepage-bookmarks-button =
 #   $extension (string) - Name of the extension
 home-prefs-homepage-extension-option =
     .label = Askouezh ({ $extension })
+home-custom-homepage-header = Pajenn degemer personelaet
+home-custom-homepage-subpage =
+    .heading = Pajenn degemer personelaet
 
 ## Home Section - Firefox Home Content Customization
 
@@ -1337,6 +1344,11 @@ preferences-connection-link-button =
 
 desktop-folder-name = Burev
 downloads-folder-name = Pellgargadurioù
+
+## Appearance page
+
+preferences-appearance-header =
+    .heading = Neuz
 
 ## AI controls page
 

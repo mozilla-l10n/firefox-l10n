@@ -43,6 +43,7 @@ smart-window-model-custom =
 smart-window-model-custom-name =
     .label = Anv ar patrom
     .placeholder = Da skouer: glm4
+smart-window-model-custom-more-link = Gouzout muioc’h diwar-benn ar patromoù personelaet
 smart-window-model-custom-save =
     .label = Enrollañ
 ai-window-manage-memories-button =
