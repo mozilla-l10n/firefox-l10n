@@ -138,7 +138,7 @@ menu-edit-find-selection =
     .label = Використати вибране для "Знайти"
     .accesskey = и
 menu-edit-bidi-switch-text-direction =
-    .label = Перемкнути напрям тексту на сторінці
+    .label = Перемкнути напрям тексту
     .accesskey = к
 
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use

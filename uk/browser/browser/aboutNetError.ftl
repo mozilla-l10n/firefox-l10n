@@ -38,4 +38,4 @@ browser-neterror-short-desc-net-interrupt = Під час завантаженн
 ## Variables:
 ##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
 
-browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } не знає, як відкрити цю адресу, оскільки один із вказаних протоколів ({ $protocols }) не пов'язаний із жодною програмою, або не дозволений в цьому контексті.
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } не знає, як відкрити цю адресу, оскільки один із вказаних протоколів ({ $protocols }) не пов'язаний із жодною програмою або не дозволений в цьому контексті.
