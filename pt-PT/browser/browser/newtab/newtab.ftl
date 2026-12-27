@@ -1171,8 +1171,8 @@ newtab-wallpaper-firefox-wrexham = Emblema do Wrexham AFC num fundo vermelho
 
 newtab-wallpaper-firefox-seasonal-summer-light = Kit a flutuar numa boia numa piscina durante o dia, a usar óculos de sol
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit a navegar numa câmara de ar à noite, a usar óculos de sol
-newtab-wallpaper-firefox-seasonal-new-year-light = Kit a soprar uma gaita "língua da sogra" enquanto o fogo de artifício ilumina o céu claro sobre a silhueta da cidade
-newtab-wallpaper-firefox-seasonal-new-year-dark = Kit a soprar uma gaita "língua da sogra" enquanto o fogo de artifício ilumina o céu noturno sobre a silhueta da cidade
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit a soprar uma gaita “língua da sogra” enquanto o fogo de artifício ilumina o céu claro sobre a silhueta da cidade
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit a soprar uma gaita “língua da sogra” enquanto o fogo de artifício ilumina o céu noturno sobre a silhueta da cidade
 newtab-wallpaper-firefox-seasonal-winter-light = Kit com um gorro de malha, a olhar para um boneco de neve em forma de raposa durante o dia
 newtab-wallpaper-firefox-seasonal-winter-dark = Kit com um gorro de malha, a olhar para um boneco de neve em forma de raposa, na neve, à noite
 
@@ -1289,7 +1289,7 @@ newtab-topic-label-home = Casa e jardim
 
 # “fine-tune” refers to the process of making small adjustments to something to get
 # the best or desired experience or performance.
-newtab-topic-selection-title = Escolha os temas para personalizar a seu feed.
+newtab-topic-selection-title = Escolha os temas para personalizar o seu feed.
 # “tailored” refers to process of (a tailor) making (clothes) to fit individual customers.
 # In other words, “Our expert curators prioritize stories to fit your selected interests”
 newtab-topic-selection-subtitle = Escolha dois ou mais temas. Os nossos curadores especializados priorizam histórias adaptadas aos seus interesses. Atualize a qualquer momento.
@@ -1896,7 +1896,7 @@ newtab-sports-widget-message-wallpapers-cta = Escolher fundo
 newtab-sports-widget-message-add-widgets-cta =
     .label = Adicionar widgets
 newtab-sports-widget-message-day-in-play-title = Mantenha o seu dia em jogo com os widgets do { -brand-product-name }
-newtab-sports-widget-message-day-in-play-body = Siga o Campeonato do Mundo, foque-se na tarefa,  vejas as horas à volta do globo, e muito mais.
+newtab-sports-widget-message-day-in-play-body = Siga o Campeonato do Mundo, foque-se na tarefa,  veja as horas à volta do globo, e muito mais.
 newtab-sports-widget-message-explore-widgets-cta =
     .label = Explorar widgets
 

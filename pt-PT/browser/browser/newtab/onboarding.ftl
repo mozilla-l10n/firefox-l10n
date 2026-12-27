@@ -127,7 +127,7 @@ mr2-onboarding-default-theme-label = Explorar os temas predefinidos.
 ## Strings for Thank You page
 
 mr2-onboarding-thank-you-header = Obrigado por nos escolher
-mr2-onboarding-thank-you-text = O { -brand-short-name } é um navegador independente apoiado por uma organização sem fins lucrativos. Juntos, estamos tornar a Internet mais segura, mais saudável e mais privada.
+mr2-onboarding-thank-you-text = O { -brand-short-name } é um navegador independente apoiado por uma organização sem fins lucrativos. Juntos, estamos a tornar a internet mais segura, mais saudável e mais privada.
 mr2-onboarding-start-browsing-button-label = Começar a navegar
 
 ## Multistage live language reloading onboarding strings (about:welcome pages)
