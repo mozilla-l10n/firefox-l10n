@@ -19,6 +19,7 @@ about-logging-copy-as-url = Copiar configurações atuais como URL
 about-logging-url-copied = Configurações de log copiadas para a área de transferência como uma URL predefinida
 about-logging-buttons-disabled = Registro de log configurado por meio de variáveis de ambiente, configuração dinâmica indisponível.
 about-logging-some-elements-disabled = Registro de log configurado via URL, algumas opções de configuração estão indisponíveis
+about-logging-log-modules-required = Selecione um ajuste prévio de registro de log ou insira módulos de log para começar a registrar log.
 about-logging-info = Informações:
 about-logging-log-modules-selection = Seleção de módulos de log
 about-logging-new-log-modules = Novos módulos de log:
