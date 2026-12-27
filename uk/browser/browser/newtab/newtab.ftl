@@ -170,9 +170,9 @@ newtab-privacy-widget-label =
 #   $count (number) - Number of trackers blocked today
 newtab-privacy-trackers-blocked-today =
     { $count ->
-        [one] Сьогодні заблоковано $count вистежувач
-        [few] Сьогодні заблоковано $count вистежувачі
-       *[many] Сьогодні заблоковано $count вистежувачів
+        [one] Сьогодні заблоковано стеження
+        [few] Сьогодні заблоковано стеження
+       *[many] Сьогодні заблоковано стеження
     }
 # Second line of the readout, under the large number and "Trackers blocked
 # today". Counts the sites those trackers were blocked on. The English is
