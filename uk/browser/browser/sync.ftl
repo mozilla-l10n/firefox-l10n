@@ -53,12 +53,19 @@ fxa-menu-sign-out =
 fxa-menu-sync-description = Отримуйте доступ до інтернету будь-де
 # Promo shown in the account menu when the user is signed out and no previously
 # signed-in account is remembered, prompting them to sign in and sync.
-fxa-menu-sign-in-promo-heading = Увійти до синхронізації
+fxa-menu-sign-in-promo-heading = Увійдіть для синхронізації
 fxa-menu-sign-in-promo-message = Ваші дані завжди з вами
+fxa-menu-sign-in-promo-button =
+    .label = Увійти
+# Card shown in the account menu when a previously signed-in account is
+# remembered but the user needs to sign in again. Shows the remembered email,
+# a reason, and a button to sign back in.
+fxa-menu-signed-out-sign-in-button =
+    .label = Увійти
 # Shown by the same card, and by the app menu's sign-in row, once the user has
 # signed out - the account they signed out of can no longer be identified, so
 # this copy stands in for the email.
-fxa-menu-signed-out-title = Увійти до синхронізації
+fxa-menu-signed-out-title = Увійдіть для синхронізації
 fxa-avatar-sign-in = Увійти
 fxa-avatar-sign-up = Зареєструватись
 fxa-avatar-tooltip =

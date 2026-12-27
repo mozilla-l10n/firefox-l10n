@@ -6,6 +6,11 @@ about-studies-page-title = 使用者研究
 about-studies-status-enabled = 這是什麼？{ -brand-short-name } 會不定時安裝並執行使用者研究。
 about-studies-status-disabled = 以下是您參加過的使用者研究清單，不會再進行新的研究。
 about-studies-learn-more = 了解更多
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] 更新設定
+       *[other] 更新偏好設定
+    }
 about-studies-list-no-studies = 您並未參與任何研究。
 # Title above a list of active studies
 about-studies-list-active-title = 進行中的研究

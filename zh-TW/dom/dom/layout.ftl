@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = 可能的錨�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = 解析 CSS 時發生錯誤。
 css-declaration-dropped = 已捨棄宣告。
 css-declaration-skipped = 略過，從下個宣告開始繼續處理。
 css-declaration-expected = 預期要有宣告，但找到「{ $snippet }」。
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = 在 @namespace 中找到未預期的 token：�
 css-keyframes-bad-name = @keyframes 規則名稱預期應為識別符。
 css-import-rule-disallowed = @import 規則在建構的樣式表中尚未生效。
 css-unknown-font-face-descriptor = 不明描述「{ $snippet }」，位於 @font-face 。
+css-unknown-view-transition-descriptor = 不明描述「{ $snippet }」，位於 @view-transition。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

@@ -108,3 +108,4 @@ experimental-features-copy-clean-link-description = 將「複製乾淨連結」�
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = 自訂小工具
+experimental-features-custom-widgets-description = 只要描述您想要的功能（例如建立習慣追蹤器或字數統計工具），就能在首頁或側邊欄建立小工具。為保障您的隱私，Mozilla 無法存取您的小工具。<br/><a data-l10n-name="learn-more">更多資訊</a><br/><a data-l10n-name="connect">提供意見回饋</a>

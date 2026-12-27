@@ -131,6 +131,13 @@ home-prefs-support-firefox-header-srd =
     .label = Підтримка { -brand-product-name }
 home-prefs-mission-message-learn-more-link-srd = Дізнайтеся як
 
+## Privacy widget — promotional messages
+##
+## Rotating "promo" secondary messages suggesting another Firefox feature. Each
+## has a body plus a matched "-cta" button label.
+
+newtab-privacy-message-promo-signin-1-cta = Увійти
+
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
