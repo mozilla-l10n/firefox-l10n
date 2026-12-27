@@ -332,3 +332,9 @@ aiwindow-ai-chat-grid-grid-view =
 aiwindow-starter-writing-proofread = Перевір повідомлення
 aiwindow-starter-planning-brainstorm = Запропонуй ідеї
 aiwindow-starter-planning-plan = Допоможи скласти план
+
+## Smart Form Fill
+## Generates values for form fields from tabs and saved addresses.
+
+ai-smart-form-fill-try-again-button =
+    .label = Повторити спробу
