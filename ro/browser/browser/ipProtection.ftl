@@ -174,6 +174,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Setări
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Activezi automat VPN-ul?
+    .message = VPN-ul se va activa de fiecare dată când deschizi { -brand-short-name }.
+ip-protection-auto-on-promo-button = Folosește această setare
+ip-protection-auto-on-promo-success =
+    .heading = Salvată. VPN-ul va fi activat ori de câte ori deschizi { -brand-short-name }
+    .message = Modifică oricând în setări.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Setează reguli pentru activarea sau dezactivarea automată a VPN-ului.
+    .label = Gestionează regulile VPN
+ip-protection-browser-rules-section =
+    .description = Setează reguli pentru modul în care funcționează VPN-ul pe { -brand-short-name }. Regulile site-ului tău web vor fi întotdeauna prioritare.
+    .label = Reguli browser
+ip-protection-auto-on-toggle =
+    .label = Activează întotdeauna VPN-ul când pornesc { -brand-short-name }
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN-ul este activat

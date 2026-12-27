@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Anulează ignorarea fișierelor din afara acestui director
     .accesskey = A
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Foaia de stil este numai cu drept de citire și nu îi poți comuta vizibilitatea.

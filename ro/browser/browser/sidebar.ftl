@@ -18,6 +18,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = Redimensionează bara laterală
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = Grup fără nume
 
 ## Labels for sidebar history panel
 
@@ -254,6 +258,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Chatbot AI
+sidebar-menu-custom-widgets-label =
+    .label = Widgeturi personalizate
 sidebar-menu-history-label =
     .label = Istoric
 sidebar-menu-synced-tabs-label =
@@ -337,6 +343,9 @@ sidebar-syncedtabs-title = File de pe alte dispozitive
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = File deschise
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Widgeturi personalizate
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -355,8 +364,19 @@ sidebar-opentabs-window-header =
     .heading = Fereastra { $winID }
 sidebar-bookmarks-title = Marcaje
 
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Dă feedback
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Despre widgeturile personalizate
+
 ## Labels for the synced tabs panel
 
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = Duplicat pe acest dispozitiv
 # Variables:
 #   $linkCount (Number) - The number of links in the tab group.
 sidebar-syncedtabs-context-copy-tab-group-links =

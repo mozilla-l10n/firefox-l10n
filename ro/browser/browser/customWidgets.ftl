@@ -80,3 +80,77 @@ widget-composer-tip =
     .heading = Mai multe detalii fac widgeturi mai bune
 widget-composer-tip-describe = Descrie ce ar trebui să facă și să afișeze, de exemplu „Urmărește-mi lectura, începând cu Dracula. Arată progresul lecturii și evaluările.”
 widget-composer-tip-refine = Poți rafina widgetul după ce este creat.
+
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Un program de udat florile
+    .prompt = Fă un program de udat florile care începe cu trei plante care trebuie udate azi: monstera la 7 zile, busuiocul la 2 zile și un cactus la 3 săptămâni. Pot adăuga, edita și elimina plante și le pot bifa pe cele pe care le-am udat.
+widget-composer-example-books =
+    .label = Un jurnal de lectură
+    .prompt = Fă un jurnal de lectură care începe cu „Mândrie și prejudecată” la pagina 120 din 432 și „Hobbitul” terminat cu 5 stele. Pot adăuga, edita și elimina cărți, pot actualiza pagina și pot evalua cărțile pe care le-am terminat de citit.
+widget-composer-example-word =
+    .label = Cuvântul zilei
+    .prompt = Fă un widget „Cuvântul zilei” care alege un cuvânt nou în fiecare zi dintr-o listă încorporată de 30 de cuvinte și îi arată semnificația și o propoziție de exemplu, cu săgeți pentru a parcurge cuvintele din săptămâna trecută.
+
+##
+
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Se creează widgetul
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Widgetul nu a putut fi creat
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = Anulează
+    .title = Anulează
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = Încearcă din nou
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = Anulează
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = Intră în cont ca să creezi widgeturi personalizate
+widget-studio-sign-in-description = Creează instrumente utile pentru pagina de pornire sau bara laterală.
+widget-studio-sign-in-button =
+    .label = Intră în cont
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Un element de urmărire a obiceiurilor cu un calendar
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Antrenamentul de dimineață: { $days } zi
+        [few] Antrenamentul de dimineață: { $days } zile
+       *[other] Antrenamentul de dimineață: { $days } de zile
+    }
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = Luna aceasta
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = Intră iar în cont ca să creezi sau să editezi widgeturi.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } este gata de utilizare.
+    .title = Widgetul este gata
+custom-widgets-notification-failed =
+    .body = Deschide widgeturile personalizate ca să vezi ce s-a întâmplat.
+    .title = Widgetul nu a putut fi creat
