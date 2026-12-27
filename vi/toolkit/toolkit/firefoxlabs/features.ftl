@@ -108,4 +108,4 @@ experimental-features-copy-clean-link-description = Tự động loại bỏ cá
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Widget tuỳ chỉnh
-experimental-features-custom-widgets-description = Tạo widget cho trang chủ hoặc thanh bên bằng cách mô tả đơn giản những gì bạn muốn, chẳng hạn như công cụ theo dõi thói quen hoặc bộ đếm từ. Vì lý do bảo mật, Mozilla không thể truy cập vào các widget của bạn.<br/><a data-l10n-name="learn-more">Tìm hiểu thêm</a><br/><a data-l10n-name="connect">Chia sẻ phản hồi</a>
+experimental-features-custom-widgets-description = Tạo widget cho trang chủ hoặc thanh lề bằng cách mô tả đơn giản những gì bạn muốn, chẳng hạn như công cụ theo dõi thói quen hoặc bộ đếm từ. Vì lý do bảo mật, Mozilla không thể truy cập vào các widget của bạn.<br/><a data-l10n-name="learn-more">Tìm hiểu thêm</a><br/><a data-l10n-name="connect">Chia sẻ phản hồi</a>

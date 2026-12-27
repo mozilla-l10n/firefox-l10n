@@ -7,6 +7,25 @@ smart-window-block-title = Chặn { -smart-window-brand-name }?
 smart-window-block-description-both = Thao tác này sẽ xóa các cuộc trò chuyện và bộ nhớ ngữ cảnh của bạn trên { -smart-window-brand-name }.
 smart-window-block-description-chats = Thao tác này sẽ xóa các cuộc trò chuyện của bạn trên { -smart-window-brand-name }.
 smart-window-block-description-memories = Thao tác này sẽ xóa ký ức của bạn trên { -smart-window-brand-name }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Tạo các widget để thêm vào trang chủ hoặc thanh lề. Vì lý do bảo mật, Mozilla không thể truy cập vào các widget của bạn.
+    .label = Widget tuỳ chỉnh
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LAB
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Widget tuỳ chỉnh
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Widget tuỳ chỉnh
 ai-window-features-group =
     .description = Đặt câu hỏi, so sánh các trang và nhận gợi ý cá nhân hóa với trợ lý tích hợp sẵn.
     .label = { -smart-window-brand-name }
