@@ -176,13 +176,24 @@ ipprotection-settings-link =
 
 ## Auto-on at browser launch in-panel promo
 
+ip-protection-auto-on-promo =
+    .heading = 要自動開啟 VPN 嗎？
+    .message = 將在您每次啟動 { -brand-short-name } 時自動開啟 VPN。
 ip-protection-auto-on-promo-button = 使用此設定
+ip-protection-auto-on-promo-success =
+    .heading = 已儲存。當您啟動 { -brand-short-name } 時就自動開啟 VPN
+    .message = 可以隨時到設定修改此行為。
 
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =
     .description = 設定自動開啟或關閉 VPN 的規則。
     .label = 管理 VPN 規則
+ip-protection-browser-rules-section =
+    .description = 設定 VPN 在 { -brand-short-name } 中的使用規則。您的網站規則會優先適用。
+    .label = 瀏覽器規則
+ip-protection-auto-on-toggle =
+    .label = 啟動 { -brand-short-name } 時一律開啟 VPN
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 

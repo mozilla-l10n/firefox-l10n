@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = 選擇文字時不會看到此選單。前往設定 <span data-l10n-name="chevron"></span> 分頁與瀏覽，即可再次顯示。
 genai-more-actions-manage-settings =
     .label = 管理設定
+genai-more-actions-turn-off =
+    .label = 關閉操作選單
 genai-selection-callout-title = 反白文字即可選擇操作
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = 選擇文字後即可搜尋或複製。您可以透過 <span data-l10n-name="more-actions">•••</span> 選單選擇要顯示哪些操作。

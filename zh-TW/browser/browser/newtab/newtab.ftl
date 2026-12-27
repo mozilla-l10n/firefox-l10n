@@ -566,8 +566,45 @@ newtab-widget-wrexhamafc-view-fixtures = 賽程
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = 背景圖
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = 建立您的第一個自訂小工具
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = 建立小工具
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = 自訂小工具
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = 管理自訂小工具
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = 建立小工具
+
 ## “About” dialog showing information on a custom widget.
 
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = 關於此小工具
+newtab-widget-about-title = 關於此自訂小工具
+newtab-widget-about-description-label = 您對此小工具的描述
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = 建立於
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = 更新於
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = AI 可能會出錯。請確認您的小工具是否如預期運作。
 newtab-widget-about-close-button = 關閉
 
 ## Strings for the navigable panels that new tab content area can be

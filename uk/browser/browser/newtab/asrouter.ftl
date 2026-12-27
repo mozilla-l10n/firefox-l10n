@@ -489,6 +489,31 @@ launch-options-spotlight-primary-button-close = Зберегти й закрит
 # Primary button on the browser-launch prompt
 launch-options-spotlight-primary-button-launch = Зберегти й продовжити
 
+## Lapsed-user Windows toast notification for the Nova Fall 2026 campaign
+##
+## These strings will be displayed by the Windows operating system in a
+## native toast shown by the background task to users who have Firefox
+## installed but haven't opened it recently. The message itself is hosted
+## off-train on Remote Settings via Nimbus; the strings are landed here so
+## localization can begin.
+##
+## The button labels are fitted into narrow fixed-width buttons by
+## Windows and therefore must be as narrow as possible.
+
+# "has your back" is an idiom meaning support and protection; adapt freely
+# rather than translating literally.
+lapsed-user-toast-title = { -brand-product-name } на сторожі
+lapsed-user-toast-subtitle = Ознайомтеся з новими способами вебперегляду, які пропонують ширший вибір, кращу приватність і контроль.
+lapsed-user-toast-whats-new-button = Перегляньте, що нового
+lapsed-user-toast-dismiss-button = Відхилити
+# Title of the second toast in the series. "New look" refers to the refreshed
+# design of the browser; "No starting over" means users don't have to set up
+# the browser again from scratch.
+lapsed-user-toast-import-title = Новий вигляд без необхідності налаштування.
+# "The browser you use today" refers to another browser the user currently
+# uses instead of this one, such as Chrome or Edge.
+lapsed-user-toast-import-subtitle = Перенесіть свої закладки, паролі та історію з іншого браузера, яким ви користуєтеся.
+
 ## Refresh Firefox infobar
 ##
 ## Shown at startup when the profile has not been used in over 60 days, or when
@@ -511,4 +536,11 @@ restore-session-startup-suggestion-button = Покажіть як
 ## A dialog that suggests websites to add to the Windows taskbar. Each website
 ## is shown in a row with its name, web address and an “Add” button.
 
+taskbar-tabs-spotlight-title = Відкривайте улюблені сайти як програми
 taskbar-tabs-spotlight-subtitle = Миттєво відкривайте свої найчастіші сайти у спрощених вікнах з повним захистом { -brand-short-name }.
+# Heading above the list of suggested websites.
+taskbar-tabs-spotlight-sites-heading = Виберіть, щоб додати на панель завдань
+# Button shown in each row of the list of websites. Clicking it adds the
+# website in that row to the Windows taskbar.
+taskbar-tabs-spotlight-add-button = Додати
+taskbar-tabs-spotlight-done-button = Готово

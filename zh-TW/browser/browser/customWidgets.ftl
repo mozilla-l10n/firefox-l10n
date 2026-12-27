@@ -102,10 +102,22 @@ widget-composer-tip-refine = 小工具建立後，您還可以繼續調整細節
 
 widget-composer-example-plants =
     .label = 植物澆水排程
-    .prompt = 制定一份從今天開始的三棵植物澆水計劃：每 7 天幫龜貝芋澆水一次、一蒙斯特拉、每 2 天羅勒、每 3 週一 仙人掌。我可以新增、編輯、移除植物並幫我要水的植物打勾。
+    .prompt = 制定一份從今天開始的三棵植物澆水計劃：龜貝芋每 7 天一次、羅勒每 2 天一次、仙人掌每 3 週一次。澆完水之後我可以打勾紀錄，並且再新增、編輯、移除要澆水的植物。
+widget-composer-example-books =
+    .label = 讀書紀錄
+    .prompt = 從《傲慢與偏見》第 120 頁開始，以及《哈比人》結尾 5 顆星的讀書紀錄。我可以隨時新增、編輯、移除書籍、更新我的頁面，並且包完成閱讀的書籍打分數。
+widget-composer-example-word =
+    .label = 每日一字
+    .prompt = 建立「每日一字」小工具，讓您可以每天從內建的 30 個詞彙當中挑選出一個新詞彙，並顯示該詞彙意思、例句以及可以回顧過去一週的詞彙。
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = 建立小工具
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = 無法建立您的小工具
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = 取消
@@ -120,7 +132,34 @@ widget-placeholder-dismiss-button =
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
 widget-studio-sign-in-title = 登入後即可建立自訂小工具
+widget-studio-sign-in-description = 為首頁或側邊欄打造有用的工具。
 widget-studio-sign-in-button =
     .label = 登入
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = 附有行事曆的習慣追蹤工具
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title = 已連續  { $days } 天進行晨間運動
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = 這個月
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = 重新登入即可建立或編輯小工具。
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } 已經準備好可以使用。
+    .title = 您的小工具已經準備就緒
+custom-widgets-notification-failed =
+    .body = 開啟自訂小工具看看發生了什麼事。
+    .title = 無法建立您的小工具
