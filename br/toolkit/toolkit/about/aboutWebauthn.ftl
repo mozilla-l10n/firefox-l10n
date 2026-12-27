@@ -64,3 +64,23 @@ about-webauthn-auth-info-true = Gwir
 # Shows when boolean value for an info field is False. False should not be translated.
 about-webauthn-auth-info-false = Gaou
 about-webauthn-auth-info-null = N’eo ket skoret
+
+## Bio enrollment sample feedbacks
+
+# To register a new enrollment (e.g. fingerprint) usually
+# multiple scans of the same finger have to be sampled.
+# This shows how many the user still has to do.
+# Variables:
+#  $repeatCount (Number): number of tries left
+about-webauthn-samples-still-needed =
+    { $repeatCount ->
+        [one] { $repeatCount } standilhon zo ezhomm c’hoazh.
+        [two] { $repeatCount } standilhon zo ezhomm c’hoazh.
+        [few] { $repeatCount } standilhon zo ezhomm c’hoazh.
+        [many] { $repeatCount } standilhon zo ezhomm c’hoazh.
+       *[other] { $repeatCount } standilhon zo ezhomm c’hoazh.
+    }
+
+##
+
+about-webauthn-ctap2-enroll-feedback-other = Fazi ar standilhon.
