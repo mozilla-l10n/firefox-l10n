@@ -455,6 +455,10 @@ ai-smart-form-fill-other-tabs-heading = Alte file
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Activezi/dezactivezi selectarea filei pentru „{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Comută selectarea adresei salvate pentru „{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Anulează
 ai-smart-form-fill-accept-tab-select-button =
@@ -505,19 +509,51 @@ smartwindow-tasks-button =
     .tooltiptext = Sarcini
 # Title of the panel opened by the toolbar button above
 smartwindow-tasks-panel-title = Sarcini
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = Potriviri noi
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Recente
+smartwindow-tasks-panel-empty-title = Pierzi mai puțin timp cu verificatul
+smartwindow-tasks-panel-empty-description = Descrie o modificare de urmărit pe pagini pe care le alegi tu. { -smart-window-brand-name } te va notifica atunci când găsește una.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Urmărește această pagină
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = Potrivire
+smartwindow-tasks-panel-result-no-match = Nicio potrivire
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Verificarea a eșuat
 smartwindow-tasks-panel-create = Creează o sarcină
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = Creează o sarcină
+    .title = Ai atins limita de sarcini active. Pune în pauză sau șterge una ca să adaugi alta.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Creează o sarcină
+smartwindow-tasks-panel-manage = Gestionează sarcinile
 
 ## AI Tasks
 
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = Potrivire găsită
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } a găsit o potrivire pe o pagină pe care o urmărești.
+        [one] { -smart-window-brand-name } a găsit o potrivire pe paginile pe care le urmărești.
+        [few] { -smart-window-brand-name } a găsit o potrivire pe paginile pe care le urmărești.
+       *[other] { -smart-window-brand-name } a găsit o potrivire pe paginile pe care le urmărești.
+    }
 smartwindow-tasks-notification-snooze = Amână
 smartwindow-tasks-notification-dismiss = Închide
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = Acum urmărești { $site }. Vei primi o notificare ca aceasta când există o potrivire.
 smartwindow-tasks-notification-resume = Continuă
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
@@ -525,3 +561,110 @@ smartwindow-tasks-notification-resume = Continuă
 
 smartwindow-tasks-form-name =
     .label = Numele sarcinii
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Adaugă până la { $maxPages } pagină.
+            [few] Adaugă până la { $maxPages } pagini.
+           *[other] Adaugă până la { $maxPages } de pagini.
+        }
+    .label = Pagini de urmărit
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-day-label = Zi
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Zilnic
+smartwindow-tasks-form-schedule-weekly =
+    .label = Săptămânal
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Duminică
+smartwindow-tasks-form-weekday-monday =
+    .label = Luni
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Marți
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Miercuri
+smartwindow-tasks-form-weekday-thursday =
+    .label = Joi
+smartwindow-tasks-form-weekday-friday =
+    .label = Vineri
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sâmbătă
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Creează
+smartwindow-tasks-form-cancel-button = Anulează
+smartwindow-tasks-form-save-button = Salvează schimbările
+smartwindow-tasks-delete-button =
+    .aria-label = Șterge sarcina
+smartwindow-tasks-edit-button = Editează
+smartwindow-tasks-pause-button = Pauză
+smartwindow-tasks-resume-button = Continuă
+smartwindow-tasks-check-now-button =
+    .label = Verifică acum
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Se generează…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Reîncearcă
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Creează o sarcină
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Necesar
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Sarcini
+smartwindow-tasks-page-create-button = Creează o sarcină
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Active
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = Puse în pauză
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } din { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] Afișează încă { $count }
+        [few] Afișează încă { $count }
+       *[other] Afișează încă { $count }
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Afișează mai puține
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Adaugă o pagină
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Rezultat
+smartwindow-tasks-details-pages = Pagini de urmărit
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Activă
+smartwindow-tasks-status-paused = Pusă în pauză

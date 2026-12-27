@@ -148,3 +148,11 @@ a11y-android-role-superscript = exponent
 a11y-android-heading-level = nivelul titlului { $level }
 a11y-android-state-required = necesar
 a11y-android-state-partially-checked = verificat parțial
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Comandă
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Opțiune

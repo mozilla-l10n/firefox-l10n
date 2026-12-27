@@ -1973,6 +1973,12 @@ notifications-list-header-state = Permite notificările
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Site-uri web
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = Elimină { $site }
+    .title = Elimină
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2002,6 +2008,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Întotdeauna
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Când este deschis { -brand-short-name }
 notifications-option-never =
     .label = Niciodată
 # The website can send notifications. Used when notifications cannot be
@@ -2009,6 +2018,14 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Permite
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-removed = { $site } eliminat
 
 ## Privacy Section - Data Collection
 

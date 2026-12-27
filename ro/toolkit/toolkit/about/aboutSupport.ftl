@@ -374,6 +374,7 @@ sandbox-proc-type-content = conținut
 sandbox-proc-type-file = conținut fișier
 sandbox-proc-type-media-plugin = plugin media
 sandbox-proc-type-data-decoder = decodor de date
+sandbox-proc-type-utility = utilitate
 startup-cache-title = Cache de pornire
 startup-cache-disk-cache-path = Cale de salvare locală pentru cache
 startup-cache-ignore-disk-cache = Ignoră cache-ul salvat local
