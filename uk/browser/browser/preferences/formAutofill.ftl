@@ -113,11 +113,11 @@ autofill-card-invalid-number = Введіть правильний номер к
 autofill-card-name-on-card-2 =
     .label = Ім'я на картці
 autofill-card-billing-address-2 =
-    .label = Платіжний адреса
+    .label = Платіжна адреса
 autofill-card-name-on-card = Ім'я на картці
 autofill-card-expires-month = Місяць завершення
 autofill-card-expires-year = Рік завершення
-autofill-card-billing-address = Платіжний адреса
+autofill-card-billing-address = Платіжна адреса
 autofill-card-network = Тип картки
 # This string is never actually displayed, but is used to make it easier to
 # find the payment methods section of about:settings via the search input. It's

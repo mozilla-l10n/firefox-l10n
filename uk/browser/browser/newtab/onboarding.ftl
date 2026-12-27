@@ -476,7 +476,7 @@ fx-backup-confirmation-screen-close-button = Закрити
 fx-backup-confirmation-screen-all-data-item-text-1 = Включено всі дані перегляду
 fx-backup-confirmation-screen-all-data-item-text-2 = Зберігається на вашому пристрої
 fx-backup-confirmation-screen-all-data-item-text-3 = Зашифровано та захищено паролем
-fx-backup-confirmation-screen-easy-setup-item-text-1 = Включено закладки, історія, налаштування та інші дані
+fx-backup-confirmation-screen-easy-setup-item-text-1 = Включено закладки, історію, налаштування та інші дані
 fx-backup-confirmation-screen-easy-setup-item-text-2 = Зберігається на вашому пристрої
 fx-backup-confirmation-screen-easy-setup-item-text-3 = Паролі та платежі не включено
 fx-backup-confirmation-screen-easy-setup-item-subtext-3 = Відкрийте <a data-l10n-name="settings">Налаштування</a>, щоб включити конфіденційні дані.

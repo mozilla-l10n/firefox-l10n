@@ -222,6 +222,10 @@ action-log-searching-web-with-exa = Пошук в інтернеті за доп
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = Виконано пошук в інтернеті за допомогою <a data-l10n-name="exa-link">Exa</a>
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = Запит: { $query }
 # Shown instead of action-log-searched-web-with-exa when Exa both searched the
 # web and wrote the reply shown to the user, rather than the assistant answering
 # from the search results. Exa is the name of a third-party web search API and a

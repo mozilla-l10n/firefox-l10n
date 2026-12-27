@@ -591,6 +591,11 @@ onboarding-refresh-ai-killswitch-use-label = Bruk { -brand-short-name } KI-funks
 onboarding-refresh-ai-killswitch-block-notice-link = Få meir informasjon
 onboarding-refresh-primary-button-save-start = Lagre og begynn å surfe
 
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Vel ein modell for KI-funksjonane i sidestolpen
+onboarding-refresh-dont-use-model-choice = Ikkje bruk KI i { -brand-short-name }-sidestolpen
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = Byt mellom smarte og klassiske vindauge når som helst.

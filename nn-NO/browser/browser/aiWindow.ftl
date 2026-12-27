@@ -737,6 +737,8 @@ smartwindow-tasks-status-paused = Sett på pause
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sideovervaking
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Sjekka, ingen treff for oppgåva di. Sjekk på nytt seinare.
 
 ## Alert deletion confirmation
 
@@ -759,6 +761,11 @@ smartwindow-tasks-history-match = Treff
 smartwindow-tasks-history-no-match = Ingen treff
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Klarte ikkje å sjekke
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-canceled = Du stoppa denne kontrollen før han var ferdig, så ingenting vart samanlikna.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

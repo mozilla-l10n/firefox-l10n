@@ -27,6 +27,8 @@ translations-panel-settings-button =
 # The button for "Firefox Translations" in the url bar.
 urlbar-translations-button3 =
     .tooltiptext = Omset denne sida
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Prøv private omsetjingar i { -brand-shorter-name }
 
 ## Options in the Firefox Translations settings.
 

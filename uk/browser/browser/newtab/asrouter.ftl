@@ -380,7 +380,7 @@ windows-10-eos-sync-toast-secondary-label = Нагадати пізніше
 ## Windows 10 EoS sync messages group 2 feature callouts
 
 windows-10-eos-challenger-callout-title = { -brand-product-name } не завантажується заздалегідь, як інші браузери великих технологічних компаній. У цьому й сенс.
-windows-10-eos-challenger-sync-callout-subtitle = Створивши резервну копію закладок і паролів { -brand-product-name }, вам буде легше перенести улюблений браузер на інший пристрій.
+windows-10-eos-challenger-sync-callout-subtitle = Створивши резервну копію закладок і паролів { -brand-product-name }, ви зможете легко перенести улюблений браузер на інший пристрій.
 windows-10-eos-challenger-pin-callout-subtitle = Закріпіть { -brand-shorter-name } на панелі завдань, щоб ваш браузер завжди був під рукою, коли він вам потрібен.
 windows-10-eos-challenger-sync-primary-button = Зробити резервну копію { -brand-shorter-name }
 windows-10-eos-challenger-pin-primary-button = Закріпити { -brand-shorter-name }

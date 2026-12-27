@@ -79,6 +79,12 @@ widget-composer-submit-button =
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Opprettar widgeten din
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = Klarte ikkje å opprette widgeten din
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Avbryt
@@ -92,6 +98,7 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
+widget-studio-sign-in-title = Logg inn for å opprette tilpassa widgetar
 widget-studio-sign-in-button =
     .label = Logg inn
 # Decoration only: the period the habit tracker preview shows.

@@ -2203,6 +2203,7 @@ preferences-doh-status-item-off =
 # The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
 preferences-doh-status-item-off-reasons =
     .heading = DNS-over-HTTPS er av
+preferences-doh-off-reason-user = Du valde «Av» nedanfor.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
