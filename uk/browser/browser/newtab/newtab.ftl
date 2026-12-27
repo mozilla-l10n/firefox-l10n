@@ -213,6 +213,18 @@ newtab-privacy-etp-off-turn-on-tracking = Увімкніть захист від
 
 newtab-privacy-message-info-1 = { -brand-short-name } автоматично блокує стеження під час вебперегляду.
 newtab-privacy-message-info-1-cta = Переглянути стан захисту
+newtab-privacy-message-info-2 = Блокування стеження допомагає запобігати відстеженню ваших дій компаніями.
+newtab-privacy-message-info-2-cta = Переглянути стан захисту
+newtab-privacy-message-info-3 = Багато сайтів мають вбудовані елементи стеження, тому навіть компанії, з якими ви ніколи не взаємодіяли, можуть відстежувати ваші дії онлайн.
+newtab-privacy-message-info-3-cta = Переглянути стан захисту
+newtab-privacy-message-info-4 = Вибір { -brand-short-name } – це вибір захисту приватності.
+newtab-privacy-message-info-4-cta = Переглянути стан захисту
+newtab-privacy-message-info-5 = Заблоковані вистежувачі зменшують кількість компаній, які можуть відстежувати ваші дії на різних сайтах.
+newtab-privacy-message-info-5-cta = Переглянути стан захисту
+newtab-privacy-message-info-6 = Зберігайте свої дані за допомогою { -brand-short-name }. Ми ніколи їх не продаємо, але інші браузери можуть це робити.
+newtab-privacy-message-info-6-cta = Докладніше
+newtab-privacy-message-info-7 = Перегляньте, які елементи стеження заблокував { -brand-short-name }.
+newtab-privacy-message-info-7-cta = Переглянути стан захисту
 
 ## Privacy widget — promotional messages
 ##
