@@ -849,3 +849,35 @@ smartwindow-tasks-history-error-timeout = A durat prea mult ca pagina să răspu
 smartwindow-tasks-history-error-budget = { -smart-window-brand-name } a atins limita săptămânală de verificări. Sarcina va fi reluată la următorul moment programat.
 smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } a atins limita de cereri deocamdată. Sarcina va fi reluată la următorul moment programat.
 smartwindow-tasks-history-error-too-large = Era prea mult conținut pe pagină de comparat dintr-o verificare. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } este la capacitate. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } gestionează momentan prea multe cereri. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } a blocat temporar cererile venite de la conexiunea ta. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } a blocat cererea din motive de securitate. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } nu a putut procesa cererea. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } a atins limita de utilizare. Sarcina va fi reluată la următorul moment programat.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } are nevoie de tine să intri în cont { -mozilla-account-brand-name(capitalization: "sentence") }, așa că nu a fost comparat nimic. După ce intri în cont, următoarea verificare ar trebui să funcționeze.
+smartwindow-tasks-history-error-content-extraction = Pagina nu a putut fi citită — este posibil să fi fost mutată sau ștearsă. Verifică adresa salvată în sarcină.
+smartwindow-tasks-history-error-canceled = Ai oprit verificarea înainte să se fi finalizat, așa că nu a fost comparat nimic.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } s-a închis în timp ce rula verificarea, deci nu a fost comparat nimic. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } nu s-a putut conecta la serviciul care citește pagini. Nu a fost comparat nimic. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } nu a putut încărca instrucțiunile pentru verificare, așa că nu a fost comparat nimic. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-unknown = Ceva nu a funcționat pe partea ta și verificarea nu a fost efectuată. Nu a fost comparat nimic.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Sarcini
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = urmărește
+smartbar-command-watch-description = Primești notificări când se modifică paginile
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = În curând vor fi disponibile și alte tipuri de sarcini

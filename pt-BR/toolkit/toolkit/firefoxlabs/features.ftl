@@ -108,4 +108,4 @@ experimental-features-copy-clean-link-description = Remover automaticamente elem
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Widgets personalizados
-experimental-features-custom-widgets-description = Crie widgets para a página inicial ou painel lateral simplesmente descrevendo o que você quer, como um acompanhador de hábitos ou contador de palavras. Para sua privacidade, a Mozilla não tem acesso a seus widgets.<br/><a data-l10n-name="learn-more">Saiba mais</a><br/><a data-l10n-name="connect ">Compartilhar opinião</a>
+experimental-features-custom-widgets-description = Crie widgets para a página inicial ou painel lateral simplesmente descrevendo o que você quer, como um acompanhador de hábitos ou contador de palavras. Para sua privacidade, a Mozilla não tem acesso a seus widgets.<br/><a data-l10n-name="learn-more">Saiba mais</a><br/><a data-l10n-name="connect">Compartilhar opinião</a>

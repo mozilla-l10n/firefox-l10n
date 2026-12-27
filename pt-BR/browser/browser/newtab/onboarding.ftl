@@ -229,7 +229,7 @@ mr2022-onboarding-set-default-subtitle = Use um navegador respaldado por uma org
 
 # When translating "zip", please feel free to pick a verb that signifies movement and/or exploration
 # and makes sense in the context of navigating the web.
-mr2022-onboarding-get-started-primary-subtitle = Nossa versão mais recente foi construída com base em vocês, tornando mais fácil do que nunca passear pela web. Está repleto de recursos que achamos que você vai adorar.
+mr2022-onboarding-get-started-primary-subtitle = Nossa versão mais recente foi construída com base em vocês, tornando mais fácil do que nunca passear pela web. Está repleta de recursos que achamos que você vai adorar.
 mr2022-onboarding-get-started-primary-button-label = Configure em segundos
 mr2022-onboarding-import-primary-button-label-no-attribution = Importar do navegador anterior
 
@@ -436,7 +436,7 @@ desktop-to-mobile-headline = Instale, sincronize e pronto!
 # The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
 desktop-to-mobile-subtitle = Capture o código QR para instalar o { -brand-product-name } para dispositivos móveis. Após instalar, selecione “Sincronizar com dispositivos móveis” para acessar suas senhas, favoritos e muito mais em qualquer lugar.
 dismiss-button-label = Descartar
-sync-to-mobile-button-label = Sincronização com dispositivos móveis
+sync-to-mobile-button-label = Sincronizar com dispositivos móveis
 desktop-to-mobile-qr-code-alt =
     .aria-label = Código QR para baixar o { -brand-product-name } para dispositivos móveis
 

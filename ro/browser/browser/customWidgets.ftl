@@ -2,6 +2,20 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+widget-studio-compose-button =
+    .label = Creează un widget
+# Moves the focused widget to the homepage.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-move-to-homepage-button =
+    .aria-label = Mută „{ $name }” în pagina de start
+    .label = Mută în pagina de start
+# Opens the text field to describe changes to the focused widget.
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-edit-widget-button =
+    .aria-label = Editează „{ $name }”
+    .title = Editează widgetul
 # Moves a widget off the homepage and shows it in full in the sidebar.
 # Variables:
 #   $name (string) - The name of the widget.

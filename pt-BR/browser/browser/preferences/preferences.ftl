@@ -448,7 +448,7 @@ browser-language-fallback-label =
     .description = Usado quando a tradução para o idioma de preferência está incompleta.
     .label = Idioma alternativo
 browser-language-install-error =
-    .message = O { -brand-short-name } não pode atualizar seus idiomas agora. Verifique se você está conectado à Internet e tente novamente.
+    .message = O { -brand-short-name } não pode atualizar idiomas agora. Verifique a conexão com a internet e tente novamente.
 fx-translate-web-pages = { -translations-brand-name }
 translate-exceptions =
     .label = Exceções…
@@ -574,9 +574,9 @@ applications-use-app-default =
 applications-use-os-default =
     .label =
         { PLATFORM() ->
-            [macos] Usar aplicação padrão do macOS
-            [windows] Usar aplicação padrão do Windows
-           *[other] Usar aplicação padrão do sistema
+            [macos] Usar aplicativo padrão do macOS
+            [windows] Usar aplicativo padrão do Windows
+           *[other] Usar aplicativo padrão do sistema
         }
 applications-use-other =
     .label = Abrir com…
@@ -978,7 +978,7 @@ search-show-suggestions-above-history-option-2 =
 search-show-suggestions-private-windows-2 =
     .label = Sugestões de pesquisa em janelas privativas
 search-suggestions-cant-show-2 =
-    .message = As sugestões de pesquisa não serão mostradas nos resultados da barra de endereço, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.
+    .message = As sugestões de pesquisa não serão mostradas nos resultados da barra de endereços, porque você configurou o { -brand-short-name } para nunca memorizar o histórico.
 addressbar-header-1 =
     .description = Escolher quais sugestões exibir na barra de endereços
     .label = Barra de endereços
@@ -2415,7 +2415,7 @@ preferences-ai-controls-state-description-available = <strong>Disponível:</stro
 preferences-ai-controls-state-description-enabled = <strong>Ativado:</strong> Você optou por usar o recurso.
 preferences-ai-controls-state-description-blocked = <strong>Bloqueado:</strong> Não aparece e você não pode usar o recurso. Para inteligência artificial no dispositivo, quaisquer modelos já baixados são removidos.
 preferences-ai-controls-block-confirmation-heading = Bloquear aprimoramentos de inteligência artificial?
-preferences-ai-controls-block-confirmation-description = Não aparecem melhorias de inteligência artificial novas ou atuais no { -brand-short-name }, nem notificações sobre elas. Depois, você pode desbloquear qualquer coisa que quiser continuar usando.
+preferences-ai-controls-block-confirmation-description = Não aparecem aprimoramentos de inteligência artificial novos ou atuais no { -brand-short-name }, nem notificações sobre eles. Depois, você pode desbloquear qualquer coisa que quiser continuar usando.
 preferences-ai-controls-block-confirmation-features-start = O que será bloqueado:
 preferences-ai-controls-block-confirmation-translations = Tradução
 preferences-ai-controls-block-confirmation-pdfjs = Texto alternativo de imagens no visor de PDF do { -brand-short-name }
