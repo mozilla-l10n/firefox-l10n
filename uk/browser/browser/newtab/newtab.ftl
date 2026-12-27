@@ -243,7 +243,91 @@ newtab-privacy-message-info-13-cta = Переглянути стан захис�
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each
 ## has a body plus a matched "-cta" button label.
 
+newtab-privacy-message-promo-monitor-1 = Дізнайтеся, чи ваша особиста інформація з'являється у витоках даних.
+newtab-privacy-message-promo-monitor-1-cta = Докладніше
+newtab-privacy-message-promo-monitor-2 = Захистіть свої дані за допомогою безплатного моніторингу витоків даних – до 20 адрес електронної пошти.
+newtab-privacy-message-promo-monitor-2-cta = Докладніше
+newtab-privacy-message-promo-signin-1 = Зберігайте закладки, паролі та вкладки зашифрованими на всіх пристроях за допомогою облікового запису { -vendor-short-name }.
 newtab-privacy-message-promo-signin-1-cta = Увійти
+newtab-privacy-message-promo-vpn-1 = Робите покупки через публічний Wi-Fi? Увімкніть вбудовану VPN для додаткового захисту.
+newtab-privacy-message-promo-vpn-1-cta = Відкрити VPN
+newtab-privacy-message-promo-vpn-2 = Користуєтеся Wi-Fi в аеропорту? Захистіть свій браузер, увімкнувши вбудовану VPN.
+newtab-privacy-message-promo-vpn-2-cta = Відкрити VPN
+newtab-privacy-message-promo-vpn-3 = Увімкніть вбудовану VPN, щоб захистити приватність вашого розташування.
+newtab-privacy-message-promo-vpn-3-cta = Відкрити VPN
+newtab-privacy-message-promo-private-window-1 = Використовуйте приватне вікно для конфіденційного вебперегляду під час використання спільного комп'ютера.
+newtab-privacy-message-promo-private-window-1-cta = Відкрити приватне вікно
+newtab-privacy-message-promo-relay-1 = Зберігайте свою справжню адресу електронної пошти для людей, яким довіряєте; використовуйте маски електронної пошти для реєстрації на сайтах.
+newtab-privacy-message-promo-relay-1-cta = Отримати маски
+newtab-privacy-message-promo-relay-2 = Захистіть свою поштову скриньку від спаму за допомогою безплатних масок електронної пошти.
+newtab-privacy-message-promo-relay-2-cta = Отримати маски
+newtab-privacy-message-promo-relay-3 = Отримайте 50 безплатних масок електронної пошти, щоб зберегти приватність особистої адреси електронної пошти.
+newtab-privacy-message-promo-relay-3-cta = Отримати маски
+
+## Privacy widget — celebration messages
+##
+## Earned "celebration" moments (milestones, daily cap, streak, first
+## protection). Count-bearing ones interpolate { $count }.
+
+# Variables:
+#   $count (number) - Trackers blocked this week
+newtab-privacy-message-milestone-week =
+    { $count ->
+        [one] Цього тижня заблоковано { $count } вистежувач. Дізнайтеся, як { -brand-short-name } захищає вас.
+        [few] Цього тижня заблоковано { $count } вистежувачі. Дізнайтеся, як { -brand-short-name } захищає вас.
+       *[many] Цього тижня заблоковано { $count } вистежувачів. Дізнайтеся, як { -brand-short-name } захищає вас.
+    }
+newtab-privacy-message-milestone-week-cta = Переглянути стан захисту
+# Variables:
+#   $count (number) - Trackers blocked this month
+newtab-privacy-message-milestone-month =
+    { $count ->
+        [one] Цього місяця заблоковано { $count } вистежувач. Маленький крок до приватності – великий крок до спокою.
+        [few] Цього місяця заблоковано { $count } вистежувачі. Маленький крок до приватності – великий крок до спокою.
+       *[many] Цього місяця заблоковано { $count } вистежувачів. Маленький крок до приватності – великий крок до спокою.
+    }
+newtab-privacy-message-milestone-month-cta = Переглянути стан захисту
+# Variables:
+#   $count (number) - Trackers blocked this year
+newtab-privacy-message-milestone-year =
+    { $count ->
+        [one] Цього року заблоковано { $count } вистежувач. Це успішний рік захисту вашої приватності.
+        [few] Цього року заблоковано { $count } вистежувачі. Це успішний рік захисту вашої приватності.
+       *[many] Цього року заблоковано { $count } вистежувачів. Це успішний рік захисту вашої приватності.
+    }
+newtab-privacy-message-milestone-year-cta = Переглянути стан захисту
+# Variables:
+#   $count (number) - Trackers blocked all-time
+newtab-privacy-message-milestone-total =
+    { $count ->
+        [one] Заблоковано { $count } вистежувач. Це значний прогрес у забезпеченні приватності на ваших умовах.
+        [few] Заблоковано { $count } вистежувачі. Це значний прогрес у забезпеченні приватності на ваших умовах.
+       *[many] Заблоковано { $count } вистежувачів. Це значний прогрес у забезпеченні приватності на ваших умовах.
+    }
+newtab-privacy-message-milestone-total-cta = Переглянути стан захисту
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Менше стеження означає більше приватності.
+# Shown when today's blocked-tracker count reaches the display cap ("100+").
+newtab-privacy-message-daily-cap = (Сьогодні заблоковано понад 100 вистежувачів.) Менше стеження означає більше приватності.
+newtab-privacy-message-daily-cap-cta = Переглянути стан захисту
+# Variables:
+#   $count (number) - Consecutive days the user has had trackers blocked
+newtab-privacy-message-streak =
+    { $count ->
+        [one] Ваш захист працює { $count } день поспіль.
+        [few] Ваш захист працює { $count } дні поспіль.
+       *[many] Ваш захист працює { $count } днів поспіль.
+    }
+newtab-privacy-message-streak-cta = Переглянути стан захисту
+# Shown the first time the tracker count goes above zero.
+newtab-privacy-message-first-protection = Продовжуйте перегляд, { -brand-short-name } продовжуватиме блокувати.
+newtab-privacy-message-first-protection-cta = Переглянути стан захисту
+
+## Strings for the Finance widget
+
+# Context menu item linking to more information about the Finance widget.
+newtab-stocks-menu-learn-more = Докладніше
 
 ## Strings for the Travel widget
 
