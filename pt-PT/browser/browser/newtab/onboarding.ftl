@@ -206,7 +206,7 @@ mr2022-onboarding-pin-primary-button-label-msix = Fixar o { -brand-short-name } 
 # Title used on multistage onboarding page for existing users when Firefox is not pinned
 mr2022-onboarding-existing-pin-header = Obrigado por gostar do { -brand-product-name }
 # Subtitle is used on onboarding page for existing users when Firefox is not pinned
-mr2022-onboarding-existing-pin-subtitle = Começe uma Internet mais saudável a partir de qualquer lugar, com um único clique. A nossa atualização mais recente está repleta de novidades que achamos que vai adorar.
+mr2022-onboarding-existing-pin-subtitle = Aceda a uma internet mais saudável a partir de qualquer lugar, com um único clique. A nossa atualização mais recente está repleta de novidades que achamos que vai adorar.
 # Subtitle will be used on the welcome screen for existing users
 # when they already have Firefox pinned but not set as default
 mr2022-onboarding-existing-set-default-only-subtitle = Utilize um navegador que defende a sua privacidade enquanto navega pela Web. A nossa atualização mais recente está repleta de coisas que você adora.
@@ -357,7 +357,7 @@ onboarding-new-vertical-tabs-label = Separadores na lateral
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-new-horizontal-tabs-label = Separadores no topo
 # Setup screen for vertical tabs for existing users
-onboarding-existing-tabs-title = Os separadores vertical estão aqui
+onboarding-existing-tabs-title = Os separadores verticais estão aqui
 # Setup screen for vertical tabs for existing users
 onboarding-existing-tabs-title2 = A apresentar os separadores verticais
 # Setup screen for vertical tabs for existing users - "Switch it up" refers to switching between horizontal and vertical tabs.
@@ -471,7 +471,7 @@ create-backup-screen-2-all-list-2 = Inclui palavras-passe e pagamentos
 # Preceded by a green check mark and shield indicating "All data" backups are encrypted
 create-backup-screen-2-all-list-3 = Encriptada com uma palavra-passe
 # Title for a screen asking users to choose a file location
-create-backup-screen-3-location = Onde quer a sua cópia de segurança seja guardada?
+create-backup-screen-3-location = Onde quer que a sua cópia de segurança seja guardada?
 # Title for a screen asking users to create a password that will encrypt the backup
 create-backup-screen-3-title = Criar uma palavra-passe para o ficheiro da cópia de segurança
 create-backup-screen-3-subtitle = Necessário para encriptar os seus dados. Guarde-a num local de que irá lembrar-se.
@@ -653,7 +653,7 @@ onboarding-carousel-nav =
 
 ## Welcome Back Onboarding
 
-welcome-back-onboarding-title = Novas funcionalidades construidas para o ajudar a fazer mais
+welcome-back-onboarding-title = Novas funcionalidades construídas para o ajudar a fazer mais
 welcome-back-onboarding-primary-button-label = Começar a navegar
 welcome-back-onboarding-secondary-button-label = Veja o que mais há de novo
 # Pill label for features that allow you to tidy up your tabs
