@@ -690,6 +690,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = 結果
+smartwindow-tasks-details-history-description = 監控結果會顯示{ -smart-window-brand-name }每次檢查網頁時發現的內容。請開啟頁面確認。
 smartwindow-tasks-details-pages = 要監控的頁面
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = 符合以下條件時通知我
@@ -734,6 +735,20 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = 頁面監控
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = 我會在每天 { DATETIME($time, hour: "numeric", minute: "2-digit") } 時檢查 { $monitorName }。找到符合此任務要求的內容時就會通知您。您可以隨時前往 <a data-l10n-name="tasks">about:smartwindowtasks</a> 檢視或編輯此任務。
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = 我會在每{ DATETIME($time, weekday: "long") }的 { DATETIME($time, hour: "numeric", minute: "2-digit") } 時檢查 { $monitorName }。找到符合此任務要求的內容時就會通知您。您可以隨時前往 <a data-l10n-name="tasks">about:smartwindowtasks</a> 檢視或編輯此任務。
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
@@ -746,6 +761,7 @@ smartwindow-tasks-chat-history-no-match = 已檢查，與您的任務要求不�
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = 要刪除此任務嗎？
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name }將停止監控這些頁面。若只想暫時停止監看，暫停即可。
 smartwindow-tasks-delete-dialog-confirm-button = 刪除
 
 ## Used in the header to show the last check result
@@ -764,6 +780,30 @@ smartwindow-tasks-history-match = 符合
 smartwindow-tasks-history-no-match = 不符合
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = 無法檢查
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name }無法連線至此頁面，因此未進行任何比較。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-timeout = 頁面花了太長的時間還沒有回應。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name }已達每週檢查次數上限。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name }目前已達請求次數上限。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-too-large = 頁面內容過多，無法在單次檢查中完成比較。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name }已達系統負載上限。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name }目前收到過多要求。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name }暫時封鎖從您的連線所發出的請求。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-request-blocked = 基於安全考量，{ -smart-window-brand-name }已封鎖此要求。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-request = { -smart-window-brand-name }無法處理此要求。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name }已達使用量上限。此任務將於下次排定的時間重試。
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name }需要您登入 { -mozilla-account-brand-name(capitalization: "sentence") }，因此未能進行比較。登入後，下次應可正常檢查。
+smartwindow-tasks-history-error-content-extraction = 無法讀取此頁面 — 頁面可能已移動或遭刪除。請確認此任務的網址是否有變動。
+smartwindow-tasks-history-error-canceled = 您在檢查完成前就將它停止，因此未進行任何比較。
+smartwindow-tasks-history-error-interrupted = 執行這項檢查時，{ -brand-short-name } 已關閉，因此未進行任何比較。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-model = { -smart-window-brand-name }無法連上頁面讀取服務，因此未進行比較。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name }無法載入這次檢查的指示，因此未進行任何比較。此任務將於下次排定的時間重試。
+smartwindow-tasks-history-error-unknown = 我們這一端發生問題，因此未執行這項檢查，也沒有進行任何比較。
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
