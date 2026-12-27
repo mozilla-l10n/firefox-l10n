@@ -92,6 +92,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Закрыць акно
     .accesskey = н
+menu-file-close-all-windows =
+    .label = Закрыць усе вокны
 menu-file-save-page =
     .label = Захаваць старонку як…
     .accesskey = я
@@ -144,6 +146,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Знайсці
+menu-edit-find-next =
+    .label = Знайсці далей
+menu-edit-find-previous =
+    .label = Знайсці папярэдняе
 menu-edit-use-selection-for-find =
     .label = Ужыць вылучэнне для пошуку
 

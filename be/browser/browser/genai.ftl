@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Вы не ўбачыце гэтае меню пры вылучэнні тэксту. Каб зноў паказаць яго, наведайце раздзел <span data-l10n-name="chevron"></span> Карткі і агляданне ў Наладах.
 genai-more-actions-manage-settings =
     .label = Кіраваць наладамі
+genai-more-actions-turn-off =
+    .label = Адключыць меню дзеянняў
 genai-selection-callout-title = Вылучыце тэкст, каб выбраць дзеянне
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Пошук або капіяванне пры вылучэнні тэксту. Выберыце, якія дзеянні будуць паказаны, з дапамогай меню <span data-l10n-name="more-actions">•••</span>.
