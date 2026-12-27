@@ -174,6 +174,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Cài đặt
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Bật VPN tự động?
+    .message = VPN sẽ được bật mỗi khi bạn khởi động { -brand-short-name }.
+ip-protection-auto-on-promo-button = Sử dụng cài đặt này
+ip-protection-auto-on-promo-success =
+    .heading = Đã lưu. VPN sẽ tự động bật khi bạn khởi động { -brand-short-name }
+    .message = Thay đổi điều này bất cứ lúc nào trong phần cài đặt.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Thiết lập các quy tắc để bật hoặc tắt VPN tự động.
+    .label = Quản lý quy tắc VPN
+ip-protection-browser-rules-section =
+    .description = Đặt ra các quy tắc về cách VPN hoạt động trên toàn bộ { -brand-short-name }. Các quy tắc của trang web của bạn luôn được áp dụng trước tiên.
+    .label = Quy tắc trình duyệt
+ip-protection-auto-on-toggle =
+    .label = Luôn bật VPN khi tôi khởi động { -brand-short-name }
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN đang bật
