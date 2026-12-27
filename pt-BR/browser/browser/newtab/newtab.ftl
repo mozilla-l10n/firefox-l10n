@@ -1167,6 +1167,17 @@ newtab-wallpaper-firefox-sky-light = Montes claros sob um céu suave
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = O emblema do Wrexham AFC sobre um fundo vermelho
 
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit boiando em uma boia na piscina durante o dia, usando óculos escuros
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit boiando em uma boia na piscina à noite, usando óculos escuros
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit soprando uma língua de sogra enquanto fogos de artifício explodem sobre a silhueta de uma cidade sob um céu claro
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit soprando uma língua de sogra enquanto fogos de artifício iluminam o céu noturno sobre a silhueta da cidade
+
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
