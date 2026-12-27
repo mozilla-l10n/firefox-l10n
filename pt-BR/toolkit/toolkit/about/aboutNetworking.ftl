@@ -209,6 +209,40 @@ about-networking-ssl-tokens-summary-capacity-percent = { $percent }% usado
 # $count (Number) - Number of unexpired tokens of that protocol
 # $size (Number) - Cache space taken by those tokens, in kilobytes
 about-networking-ssl-tokens-capacity-protocol = { $protocol }: { $count } @ { $size } KB
+# $count (Number) - Number of unexpired tokens of any other or no protocol
+# $size (Number) - Cache space taken by those tokens, in kilobytes
+about-networking-ssl-tokens-capacity-other = Outros tokens: { $count } @ { $size } KB
+# $count (Number) - Number of stored certificates
+# $size (Number) - Cache space taken by the stored certificates, in kilobytes
+about-networking-ssl-tokens-capacity-certs = Certificados: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = Expirados: { $count } @ { $size } KB
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = Tokens { $protocol } não expirados: { $count }, { $bytes } B ({ $percent }% da capacidade)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = Outros tokens não expirados: { $count }, { $bytes } B ({ $percent }% da capacidade)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = Certificados: { $count }, { $bytes } B ({ $percent }% da capacidade)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = Tokens expirados: { $count }, { $bytes } B ({ $percent }% da capacidade)
 
 ## Link is intended as "network link"
 

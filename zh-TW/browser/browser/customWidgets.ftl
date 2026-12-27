@@ -62,6 +62,12 @@ widget-studio-group-sidebar =
 ## none of the widgets are on the homepage.
 
 widget-studio-empty-title = 善用您的首頁
+widget-studio-empty-description = 新增在每個新分頁都能看到的自訂小工具。
+
+## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
+## the section has no widgets.
+
+widget-studio-sidebar-empty-title = 這裡還很空曠
 
 ##
 

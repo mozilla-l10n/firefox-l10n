@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = Veja uma estimativa do uso 
 experimental-features-copy-clean-link =
     .label = Definir ‘Copiar link limpo’ como opção de cópia padrão
 experimental-features-copy-clean-link-description = Remover automaticamente elementos desnecessários e rastreadores de links ao copiar, tornando o recurso de copiar link limpo a opção padrão de cópia.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widgets personalizados

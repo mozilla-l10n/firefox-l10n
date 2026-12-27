@@ -67,6 +67,9 @@ about-processes-search-no-results = Nenhuma aba corresponde a “{ $query }”
 about-processes-column-name = Nome
 about-processes-column-memory-resident = Memória
 about-processes-column-cpu-total = CPU
+# Same visible header as about-processes-column-cpu-total, but the tooltip clarifies a different meaning here.
+about-processes-column-cpu-total-tab2 = CPU
+    .title = % da capacidade total da CPU em todos os núcleos. Abas que funcionam juntas mostram um compartilhamento estimado.
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab2 = RAM
     .title = Abas que são executadas juntas mostram uma estimativa de compartilhamento de memória.
