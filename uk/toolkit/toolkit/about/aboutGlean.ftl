@@ -111,7 +111,7 @@ controls-button-label-verbose = Застосувати налаштування 
 about-glean-feedback-settings-only =
     .message = Налаштування застосовано!
 about-glean-feedback-settings-and-ping =
-    .message = Налаштування застосовано та пінг надіслано!
+    .message = Налаштування застосовано та пінг відправлено!
 about-glean-about-data-header = Про дані
 about-glean-about-data-description =
     Є декілька різних інструментів, які можна використовувати для перегляду даних

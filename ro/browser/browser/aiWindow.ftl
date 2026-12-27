@@ -429,6 +429,14 @@ ai-smart-form-fill-autocomplete-open-tabs = Deschizi pagini legate de acest form
 ai-smart-form-fill-close-review-button =
     .label = Închide
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } sursă
+        [few] { $count } surse
+       *[other] { $count } de surse
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -440,6 +448,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Editează sursele
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Editează sursele
+ai-smart-form-fill-saved-addresses-heading = Adrese salvate
 ai-smart-form-fill-suggested-tabs-heading = File sugerate
 ai-smart-form-fill-other-tabs-heading = Alte file
 # Variables:
@@ -487,3 +496,32 @@ ai-smart-form-fill-error-heading = Nu au fost inserate sugestii
 ai-smart-form-fill-error-description = Ceva nu a funcționat corect. Ca să încerci din nou, selectează un câmp din formular și alege Completare din surse.
 ai-smart-form-fill-try-again-button =
     .label = Încearcă din nou
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Sarcini
+    .tooltiptext = Sarcini
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Sarcini
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = Recente
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = Urmărește această pagină
+smartwindow-tasks-panel-create = Creează o sarcină
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Creează o sarcină
+
+## AI Tasks
+
+smartwindow-tasks-notification-snooze = Amână
+smartwindow-tasks-notification-dismiss = Închide
+smartwindow-tasks-notification-resume = Continuă
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Numele sarcinii

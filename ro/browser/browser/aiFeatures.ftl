@@ -7,6 +7,13 @@ smart-window-block-title = Blochezi { -smart-window-brand-name }?
 smart-window-block-description-both = Conversațiile și memoriile { -smart-window-brand-name } vor fi șterse.
 smart-window-block-description-chats = Conversațiile { -smart-window-brand-name } vor fi șterse.
 smart-window-block-description-memories = Memoriile { -smart-window-brand-name } vor fi șterse.
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Widgeturi personalizate
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Widgeturi personalizate
 ai-window-features-group =
     .description = Pune întrebări, compară pagini și obține sugestii personalizate cu asistentul integrat.
     .label = { -smart-window-brand-name }
