@@ -61,7 +61,7 @@ site-permissions-name-camera = Uporabi kamero
 site-permissions-name-microphone = Uporabi mikrofon
 site-permissions-name-screen = Deli zaslon
 # Short form for (permission to) "Choose and change audio output devices".
-site-permissions-name-speaker = Izberite zvočnike
+site-permissions-name-speaker = Izberi zvočnike
 site-permissions-name-install = Namesti dodatke
 site-permissions-name-popup-only = Odpiraj pojavna okna
 site-permissions-name-popup-and-framebusting = Pojavna okna in preusmeritve tretjih strani

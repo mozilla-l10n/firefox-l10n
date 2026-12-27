@@ -749,6 +749,7 @@ smartwindow-tasks-chat-history-no-match = Sjekka, ingen treff for oppgåva di. S
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Slette denne oppgåva?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } vil ikkje lenger følgje med på desse sidene. Om du vil slutte å følgje med mellombels, kan du heller setje oppgåva på pause.
 smartwindow-tasks-delete-dialog-confirm-button = Slett
 
 ## Used in the header to show the last check result
@@ -771,6 +772,7 @@ smartwindow-tasks-history-could-not-check = Klarte ikkje å sjekke
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } klarte ikkje å kople til denne sida, så ingenting vart samanlikna. Denne oppgåva vil prøve på nytt ved neste planlagde tidspunkt.
 smartwindow-tasks-history-error-canceled = Du stoppa denne kontrollen før han var ferdig, så ingenting vart samanlikna.
 
 ## Smartbar command palette
