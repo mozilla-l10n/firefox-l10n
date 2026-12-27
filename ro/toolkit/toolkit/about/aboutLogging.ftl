@@ -19,6 +19,7 @@ about-logging-copy-as-url = Copiază setările actuale ca URL
 about-logging-url-copied = Setările de jurnalizare au fost copiate în clipboard ca URL prestabilit
 about-logging-buttons-disabled = Jurnalizarea este configurată prin variabile de mediu, configurația dinamică nu este disponibilă.
 about-logging-some-elements-disabled = Jurnalizare configurată prin URL, unele opțiuni de configurare nu sunt disponibile
+about-logging-log-modules-required = Selectează o presetare de înregistrare sau introdu modulele de înregistrare pentru a începe înregistrarea.
 about-logging-info = Info:
 about-logging-log-modules-selection = Selectarea modulului de jurnalizare
 about-logging-new-log-modules = Module noi de jurnal:

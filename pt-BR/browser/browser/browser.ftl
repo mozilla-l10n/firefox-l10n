@@ -524,7 +524,7 @@ identity-verifier-label2 = Verificado por
 identity-ev-owner-label = Certificado emitido para:
 identity-verifier-label = Verificado por:
 # "qualified" here refers to the qualified website authentication certificate presented by the site.
-identity-etsi = Qualificado conforme especificado no Regulamento (EU) 2024/1183.
+identity-etsi = Qualificado conforme especificado no Regulamento (UE) 2024/1183.
 identity-description-custom-root2 = A Mozilla não reconhece esta entidade certificadora. Ela pode ter sido adicionada pelo seu sistema operacional ou por um administrador.
 identity-cert-exception-overridden = Você adicionou uma exceção de segurança para este site.
 identity-remove-cert-exception =
@@ -649,8 +649,8 @@ urlbar-placeholder-search-mode-other-engine =
     .placeholder = Digite termos de pesquisa
 # This placeholder is used when searching bookmarks.
 urlbar-placeholder-search-mode-other-bookmarks =
-    .aria-label = Procurar favoritos
-    .placeholder = Digite termos de busca
+    .aria-label = Pesquisar nos favoritos
+    .placeholder = Insira termos de pesquisa
 # This placeholder is used when searching history.
 urlbar-placeholder-search-mode-other-history =
     .aria-label = Pesquisar no histórico

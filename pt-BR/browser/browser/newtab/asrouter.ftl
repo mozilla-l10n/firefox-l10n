@@ -178,7 +178,7 @@ cookie-banner-blocker-onboarding-learn-more = Saiba mais
 ## These strings are used in the Fox doodle Pin/set default spotlights
 
 july-jam-headline = Nós te protegemos
-july-jam-body = Todo mês, o { -brand-short-name } bloqueia em média mais de 3.000 rastreadores por usuário, oferecendo a vocês acesso rápido e seguro à boa internet.
+july-jam-body = Todo mês, o { -brand-short-name } bloqueia em média mais de 3.000 rastreadores por usuário, oferecendo a você acesso rápido e seguro à boa internet.
 july-jam-set-default-primary = Abrir meus links com o { -brand-short-name }
 fox-doodle-pin-headline = Bom ter você de volta
 # “indie” is short for the term “independent”.
@@ -381,7 +381,7 @@ windows-10-eos-challenger-sync-callout-subtitle = Ao fazer backup dos seus favor
 windows-10-eos-challenger-pin-callout-subtitle = Fixe o { -brand-shorter-name } na barra de tarefas para ter acesso rápido ao navegador que você escolheu sempre que precisar.
 windows-10-eos-challenger-sync-primary-button = Faça backup do { -brand-shorter-name }
 windows-10-eos-challenger-pin-primary-button = Fixar { -brand-shorter-name }
-windows-10-eos-sync-callout-privacy-screen-1-title = O { -brand-product-name } bloqueia mineração de criptomoedas, rastreadores de redes sociais e rastreadores de identidade digital.
+windows-10-eos-sync-callout-privacy-screen-1-title = O { -brand-product-name } bloqueia mineradores de criptomoedas, rastreadores de redes sociais e rastreadores de identidade digital.
 windows-10-eos-sync-callout-privacy-screen-1-subtitle = Rastreadores não podem identificar seu dispositivo e nem te seguir pela web, porque nós não deixamos.
 windows-10-eos-sync-callout-privacy-screen-2-title = Proteja suas senhas e favoritos para seu próximo dispositivo.
 windows-10-eos-sync-callout-privacy-screen-2-subtitle = Fazer backup do { -brand-shorter-name } facilita levar seus dados e configurações de privacidade com você.

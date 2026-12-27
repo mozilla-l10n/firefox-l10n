@@ -18,7 +18,23 @@ places-organizer-query-all-bookmarks = Toate marcajele
 
 places-history-age-today = Azi
 places-history-age-yesterday = Ieri
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Ultima { $days } zi
+        [few] Ultimele { $days } zile
+       *[other] Ultimele { $days } de zile
+    }
 places-history-age-this-month = Luna aceasta
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Mai vechi de { $months } lună
+        [few] Mai vechi de { $months } luni
+       *[other] Mai vechi de { $months } de luni
+    }
 
 ##
 

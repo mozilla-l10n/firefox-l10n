@@ -6,6 +6,11 @@ about-studies-page-title = Studii
 about-studies-status-enabled = Ce este asta? { -brand-short-name } poate instala și realiza studii din când în când.
 about-studies-status-disabled = Aceasta este o listă de studii la care ai participat. Nu vor fi realizate studii noi.
 about-studies-learn-more = Află mai multe
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Actualizează setările
+       *[other] Actualizează preferințele
+    }
 about-studies-list-no-studies = Nu ai participat la niciun studiu.
 # Title above a list of active studies
 about-studies-list-active-title = Studii active

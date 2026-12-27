@@ -115,7 +115,7 @@ customkeys-conflict-confirm-title = Remover outro atalho?
 customkeys-conflict-confirm-body = Esta tecla já está sendo usada por “{ $conflict }”.
 customkeys-conflict-confirm-button-confirm = Usar assim mesmo
 customkeys-conflict-confirm-button-cancel = Cancelar
-customkeys-conflict-unusable-title = Não pode usar esta chave
+customkeys-conflict-unusable-title = Não pode usar esta tecla
 # Variables
 # $conflict (string) - The title of the conflicting shortcut.
 customkeys-conflict-unusable-body = Esta chave já está associada a “{ $conflict }”, não pode ser usada.

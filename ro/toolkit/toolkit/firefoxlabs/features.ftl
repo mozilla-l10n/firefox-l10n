@@ -105,3 +105,6 @@ experimental-features-resource-monitor-description = Vezi estimări de utilizare
 experimental-features-copy-clean-link =
     .label = Setează „Copiază linkul curat” ca opțiune implicită de copiere
 experimental-features-copy-clean-link-description = Elimină automat elementele inutile și de urmărire din linkuri când le copiezi, folosind implicit funcția „Copiază linkul curat”.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widgeturi personalizate

@@ -782,3 +782,70 @@ smartwindow-tasks-chat-limit-reached =
        *[other] Ai { $count } de sarcini active de monitorizare, care este limita actuală. Ca să creezi o sarcină nouă, intră pe <a data-l10n-name="tasks">about:smartwindowtasks</a> și șterge una de care nu mai ai nevoie.
     }
 smartwindow-tasks-chat-setup = Hai să creăm o sarcină pentru urmărirea acestei pagini. Cu cât incluzi mai multe detalii despre ce urmărești, cu atât mai bine.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Nu pot urmări această pagină — monitorizarea funcționează pe pagini web normale, nu pe ecranele proprii { -brand-short-name }.<br/>
+    Deschide pagina pe care vrei să o verifici și tastează { $command } acolo.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Monitorizare pagină
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Voi verifica { $monitorName } în fiecare zi la { DATETIME($time, hour: "numeric", minute: "2-digit") }. Te voi notifica atunci când găsesc conținut care se potrivește sarcinii. Poți vedea sau edita sarcina în orice moment pe <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Voi verifica { $monitorName } în fiecare săptămână la { DATETIME($time, weekday: "long") }. Te voi notifica atunci când găsesc conținut care se potrivește sarcinii. Poți vedea sau edita sarcina în orice moment pe <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Am oprit monitorizarea { $monitorName } și am eliminat sarcina.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = Anulată. Te mai pot ajuta cu ceva?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = Verificat, nu a îndeplinit sarcina. Verifică din nou mai târziu.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = Ștergi sarcina?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } nu va mai urmări aceste pagini. Pentru oprirea temporară a monitorizării, pune în pauză.
+smartwindow-tasks-delete-dialog-confirm-button = Șterge
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = Potrivire
+    .title = Potrivire
+smartwindow-tasks-last-result-no-match = Nicio potrivire
+    .title = Nicio potrivire
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = Verificarea a eșuat
+    .title = Verificarea a eșuat
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = Potrivire
+smartwindow-tasks-history-no-match = Nicio potrivire
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = Verificarea a eșuat
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } nu s-a putut conecta la această pagină, deci nu a comparat nimic. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-timeout = A durat prea mult ca pagina să răspundă. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } a atins limita săptămânală de verificări. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } a atins limita de cereri deocamdată. Sarcina va fi reluată la următorul moment programat.
+smartwindow-tasks-history-error-too-large = Era prea mult conținut pe pagină de comparat dintr-o verificare. Sarcina va fi reluată la următorul moment programat.
