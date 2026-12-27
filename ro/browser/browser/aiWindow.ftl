@@ -554,13 +554,57 @@ smartwindow-tasks-notification-dismiss = Închide
 # Variables:
 #   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
 smartwindow-tasks-notification-created-single-body = Acum urmărești { $site }. Vei primi o notificare ca aceasta când există o potrivire.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] Acum urmărești { $site } și { $extraCount } altă pagină. Vei primi o notificare ca aceasta când există o potrivire.
+        [few] Acum urmărești { $site } și alte { $extraCount } pagini. Vei primi o notificare ca aceasta când există o potrivire.
+       *[other] Acum urmărești { $site } și alte { $extraCount } de pagini. Vei primi o notificare ca aceasta când există o potrivire.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] Sarcina a fost trecută automat în pauză după { $days } zi fără o potrivire. O poți scoate din pauză oricând.
+        [few] Sarcina a fost trecută automat în pauză după { $days } zile fără o potrivire. O poți scoate din pauză oricând.
+       *[other] Sarcina a fost trecută automat în pauză după { $days } de zile fără o potrivire. O poți scoate din pauză oricând.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] Sarcina a fost trecută automat în pauză după { $days } zi. O poți scoate din pauză oricând.
+        [few] Sarcina a fost trecută automat în pauză după { $days } zile. O poți scoate din pauză oricând.
+       *[other] Sarcina a fost trecută automat în pauză după { $days } de zile. O poți scoate din pauză oricând.
+    }
 smartwindow-tasks-notification-resume = Continuă
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = Sarcina nu a putut fi executată. Te rugăm să o verifici.
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-name =
     .label = Numele sarcinii
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = Descrie detaliat modificarea pe care vrei să o urmărești.
+    .label = Notifică-mă când
+    .placeholder =
+        Exemple:
+        Căști noi JBL Tune 670NC sub $50 (nu recondiționate).
+        Rețeta de lasagna apare pe pagina de start a blogului.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
@@ -572,6 +616,8 @@ smartwindow-tasks-form-pages =
         }
     .label = Pagini de urmărit
     .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = Frecvența verificării
+smartwindow-tasks-form-time-label = Orarul verificării
 smartwindow-tasks-form-day-label = Zi
 
 ## Schedule Options - Strings for scheduling task alert frequency
@@ -610,6 +656,9 @@ smartwindow-tasks-pause-button = Pauză
 smartwindow-tasks-resume-button = Continuă
 smartwindow-tasks-check-now-button =
     .label = Verifică acum
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Scrie pentru mine
 # Label of the "Write it for me" button while the suggestion is being written.
 # Screen readers also announce it when the writing starts.
 smartwindow-tasks-form-suggest-generating-button = Se generează…
@@ -628,6 +677,12 @@ smartwindow-tasks-form-required-note = * Necesar
 
 smartwindow-tasks-page-title = Sarcini
 smartwindow-tasks-page-create-button = Creează o sarcină
+smartwindow-tasks-page-description = { -smart-window-brand-name } poate monitoriza prețuri și conținut pe pagini alese de tine. Vei primi o notificare când găsește o potrivire.
+smartwindow-tasks-page-unavailable-title = Sarcinile { -smart-window-brand-name } nu sunt disponibile în regiunea ta
+smartwindow-tasks-page-unavailable-message = Află mai multe <a data-l10n-name="smart-window-link">despre { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Sarcinile { -smart-window-brand-name } sunt blocate în comenzile AI
+smartwindow-tasks-page-empty-description = Creează o sarcină ca să urmărești prețuri sau conținut pe pagini alese de tine. Vei primi o notificare când { -smart-window-brand-name } găsește o potrivire.
+smartwindow-tasks-page-empty-title = Urmărește ce contează
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Active
 # Heading for the group of paused tasks on the Tasks page.
@@ -654,8 +709,36 @@ smartwindow-tasks-page-group-show-more =
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Afișează mai puține
 
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = Introdu o denumire pentru sarcină.
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = Introdu ce vrei să urmărească.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = Introdu un URL valid.
+smartwindow-tasks-form-error-duplicate-url = URL-ul a fost deja adăugat.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = Adaugă cel puțin o pagină de urmărit.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Poți urmări până la { $maxUrls } pagină. Șterge-o ca să adaugi alta.
+        [few] Poți urmări până la { $maxUrls } pagini. Șterge-le ca să adaugi altele.
+       *[other] Poți urmări până la { $maxUrls } de pagini. Șterge-le ca să adaugi altele.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Ai atins limita de sarcini active. Trece în pauză sau șterge una ca să adaugi sau să reiei alta.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = Nu s-a putut scrie o sugestie. Încearcă din nou.
+
 ## Accessibility - ARIA labels and accessibility text
 
+smartwindow-tasks-show-details =
+    .aria-label = Afișează detaliile sarcinii
 smartwindow-tasks-form-add-page =
     .aria-label = Adaugă o pagină
 
