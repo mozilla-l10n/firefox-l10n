@@ -522,7 +522,7 @@ smartwindow-tasks-panel-create = Criar tarefa
 # Create button when the limit of active tasks has been reached. The tooltip
 # explains why the button is disabled. Paused tasks don’t count toward the limit.
 smartwindow-tasks-panel-create-at-limit = Criar tarefa
-    .title = Você atingiu o limite de tarefas ativas. Interrompa ou exclua uma para adicionar outra.
+    .title = Você atingiu o limite de tarefas ativas. Pause ou exclua uma para adicionar outra.
 # Panel title while the user is filling in the create form
 smartwindow-tasks-panel-create-title = Criar uma tarefa
 smartwindow-tasks-panel-manage = Gerenciar tarefas
