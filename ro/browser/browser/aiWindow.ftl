@@ -745,9 +745,40 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Rezultat
+smartwindow-tasks-details-history-description = Rezultatele arată ce a găsit { -smart-window-brand-name } la fiecare verificare. Deschide pagina pentru confirmare.
 smartwindow-tasks-details-pages = Pagini de urmărit
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = Notifică-mă când
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = Verifică zilnic la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = Verifică săptămânal duminica la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = Verifică săptămânal lunea la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = Verifică săptămânal marțea la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Verifică săptămânal miercurea la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Verifică săptămânal joia la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Verifică săptămânal vinerea la { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Verifică săptămânal sâmbăta la { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Activă
 smartwindow-tasks-status-paused = Pusă în pauză
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Ai { $count } sarcină activă de monitorizare, care este limita actuală. Ca să creezi o sarcină nouă, intră pe <a data-l10n-name="tasks">about:smartwindowtasks</a> și șterge una de care nu mai ai nevoie.
+        [few] Ai { $count } sarcini active de monitorizare, care este limita actuală. Ca să creezi o sarcină nouă, intră pe <a data-l10n-name="tasks">about:smartwindowtasks</a> și șterge una de care nu mai ai nevoie.
+       *[other] Ai { $count } de sarcini active de monitorizare, care este limita actuală. Ca să creezi o sarcină nouă, intră pe <a data-l10n-name="tasks">about:smartwindowtasks</a> și șterge una de care nu mai ai nevoie.
+    }
+smartwindow-tasks-chat-setup = Hai să creăm o sarcină pentru urmărirea acestei pagini. Cu cât incluzi mai multe detalii despre ce urmărești, cu atât mai bine.
