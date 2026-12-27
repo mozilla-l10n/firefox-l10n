@@ -620,6 +620,7 @@ newtab-widget-section-create-widget-button =
 # Context menu item that opens the About dialog for a custom widget.
 newtab-widget-about-menu-item = Acerca de este widget
 newtab-widget-about-title = Acerca de este widget personalizado
+newtab-widget-about-description-label = Cómo describió a este widget
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Creado
 # Variables:
