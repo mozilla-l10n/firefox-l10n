@@ -225,6 +225,18 @@ newtab-privacy-message-info-6 = Зберігайте свої дані за до
 newtab-privacy-message-info-6-cta = Докладніше
 newtab-privacy-message-info-7 = Перегляньте, які елементи стеження заблокував { -brand-short-name }.
 newtab-privacy-message-info-7-cta = Переглянути стан захисту
+newtab-privacy-message-info-8 = Користуючись { -brand-short-name }, ви підтримуєте місію { -vendor-short-name } зі створення кращого Інтернету.
+newtab-privacy-message-info-8-cta = Докладніше
+newtab-privacy-message-info-9 = Зробіть { -brand-short-name } своїм основним браузером, щоб користуватися вбудованими засобами захисту приватності.
+newtab-privacy-message-info-9-cta = Зробити типовим
+newtab-privacy-message-info-10 = Зберігайте паролі в { -brand-short-name }, щоб завжди використовувати надійні, унікальні облікові дані.
+newtab-privacy-message-info-10-cta = Перейти до паролів
+newtab-privacy-message-info-11 = Дізнайтеся, як { -brand-short-name } допомагає вдосконалити приватність вебперегляду.
+newtab-privacy-message-info-11-cta = Докладніше
+newtab-privacy-message-info-12 = Блокування стеження може допомогти заощадити дані в лімітованих тарифних планах.
+newtab-privacy-message-info-12-cta = Переглянути стан захисту
+newtab-privacy-message-info-13 = { -brand-short-name } блокує стеження, забезпечуючи кращу потокову трансляцію.
+newtab-privacy-message-info-13-cta = Переглянути стан захисту
 
 ## Privacy widget — promotional messages
 ##
