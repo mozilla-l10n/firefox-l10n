@@ -58,6 +58,11 @@ widget-studio-group-homepage =
 widget-studio-group-sidebar =
     .heading = En la barra lateral ({ $count })
 
+## Shown inside the “On homepage” section of the Custom Widgets sidebar when
+## none of the widgets are on the homepage.
+
+widget-studio-empty-description = Agregue widgets personalizados que quiera ver en cada pestaña nueva.
+
 ## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
 ## the section has no widgets.
 
@@ -89,8 +94,26 @@ widget-composer-tip =
 widget-composer-tip-describe = Describa lo que debería hacer y mostrar, como “Rastrear mis lecturas, comenzando con Drácula. Mostrar el progreso y las calificaciones de la página”.
 widget-composer-tip-refine = Se puede seguir refinando el widget después de creado.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-books =
+    .label = Un registro de lectura de libros
+    .prompt = Haga un registro de lectura de libros que comiencen con Orgullo y prejuicio en la página 120 de 432 y El Hobbit terminado con 5 estrellas. Puedo agregar, editar y eliminar libros, actualizar mi página y calificar libros terminados.
+widget-composer-example-word =
+    .label = Una palabra del día
+    .prompt = Haga un widget de la palabra del día que elija una palabra nueva cada día de una lista integrada de 30 palabras y muestre su significado y una oración de ejemplo, con flechas para volver a las palabras de la semana pasada.
+
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = Creando su widget
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = El widget no pudo ser creado
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = Cancelar
@@ -104,6 +127,7 @@ widget-placeholder-dismiss-button =
 
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
+widget-studio-sign-in-title = Iniciar sesión para crear widgets personalizados
 widget-studio-sign-in-button =
     .label = Iniciar sesión
 # Example of a prompt, shown as decoration. It is not a text field.
