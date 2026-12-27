@@ -75,6 +75,11 @@ bookmarks-toolbar-callout-2b-secondary-button-label = Ket, trugarez
 perplexity-callout-secondary-label-1 = Argas
 perplexity-callout-secondary-label-2 = Komprenet am eus
 
+## Startpage callout strings. Startpage (https://www.startpage.com/) is a
+## brand name and should not be translated or transliterated.
+
+start-page-callout-secondary-label = Argas
+
 ## Account Adoption Passwords callout strings
 
 # Opens Mozilla accounts sign-up page
@@ -84,6 +89,7 @@ fxa-adoption-passwords-primary-button-label = Krouiñ ur gont
 
 windows-10-eos-sync-new-device-primary-label = Goubredañ bremañ
 windows-10-eos-sync-tour-title-2 = Bezit prest evit Windows 11.
+windows-10-eos-sync-dismiss-button-label = Argas
 windows-10-eos-sync-callout-primary-advance-button-label = War-lerc’h
 
 ## Tab Groups Onboarding Strings

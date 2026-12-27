@@ -17,6 +17,9 @@ newtab-settings-dialog-label =
     .aria-label = Arventennoù
 newtab-logo-and-wordmark =
     .aria-label = { -brand-full-name }
+newtab-card-dismiss-button =
+    .aria-label = Argas
+    .title = Argas
 
 ## Strings for "Homepage" and "Firefox Home" sections of about:settings#home.
 ## Homepage panel
@@ -914,6 +917,7 @@ newtab-widget-size-small = Bihan
 newtab-widget-size-medium = Krenn
 newtab-widget-size-large = Bras
 newtab-widget-section-menu-learn-more = Gouzout hiroc’h
+newtab-widget-section-feedback = Roit hoc’h ali
 
 ## Strings introduced by the Nova redesign of the Timer widget
 

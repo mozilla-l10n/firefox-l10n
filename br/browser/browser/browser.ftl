@@ -107,8 +107,15 @@ urlbar-result-menu-remove-from-history2 = Dilemel eus ar roll-istor
     .accesskey = i
 urlbar-result-menu-tip-get-help2 = Skoazell
     .accesskey = S
+urlbar-result-menu-dismiss-suggestion2 = Argas an erbedadenn-mañ
+    .accesskey = A
 urlbar-result-menu-manage-firefox-suggest2 = Merañ { -firefox-suggest-brand-name }
     .accesskey = M
+# Shown in the urlbar input field context menu to dismiss an adaptive autofill
+# suggestion.
+urlbar-input-dismiss-autofill =
+    .label = Argas an erbedadenn-mañ
+    .accesskey = A
 # Shown in the urlbar input field context menu to remove an adaptive autofill
 # URL from history.
 urlbar-input-remove-from-history =
@@ -123,6 +130,9 @@ urlbar-result-menu-remove-from-history =
 urlbar-result-menu-tip-get-help =
     .label = Skoazell
     .accesskey = S
+urlbar-result-menu-dismiss-suggestion =
+    .label = Argas an erbedadenn-mañ
+    .accesskey = A
 urlbar-result-menu-manage-firefox-suggest =
     .label = Merañ { -firefox-suggest-brand-name }
     .accesskey = M
@@ -1656,6 +1666,7 @@ trustpanel-cryptominer-not-blocking-tab-header =
         [many] { -brand-product-name } en deus aotreet { $count } c’hriptogleuzer
        *[other] { -brand-product-name } en deus aotreet { $count } a griptogleuzerien
     }
+trustpanel-breachalerts-anonymous-breached-button-dismiss = Argas
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes

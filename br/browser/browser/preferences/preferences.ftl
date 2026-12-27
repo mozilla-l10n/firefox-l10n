@@ -1415,6 +1415,12 @@ preferences-ai-controls-block-confirmation-cancel =
 preferences-ai-controls-block-confirmation-confirm =
     .label = Stankañ
 
+## Privacy and security status card
+
+issue-card-dismiss-button =
+    .aria-label = Argas
+    .tooltiptext = Argas
+
 ## Enhanced Tracking Protection (ETP) status section
 
 preferences-etp-status-advanced-button =

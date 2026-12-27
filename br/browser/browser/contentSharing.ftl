@@ -24,6 +24,8 @@ content-sharing-tabs-title =
     }
 content-sharing-modal-copy-link =
     .label = Eilañ an ere
+content-sharing-modal-link-copied =
+    .label = Ere eilet
 content-sharing-modal-sign-in-2 =
     .label = Kennaskit evit rannañ
 content-sharing-modal-title-2 = Rannit ar pajennoù-mañ gant n’eus forzh piv

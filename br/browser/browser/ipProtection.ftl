@@ -38,6 +38,7 @@ ipprotection-feature-introduction-button-get-started = Kregiñ ganti
 
 ipprotection-summer-promo-offramp-open-vpn-primary-button = Digeriñ ar VPN
 ipprotection-summer-promo-offramp-get-subscription-button = Staliañ { -mozilla-vpn-brand-name }
+ipprotection-summer-promo-offramp-dismiss-secondary-button = Argas
 
 ## Site settings callout
 
@@ -46,6 +47,7 @@ ipprotection-site-settings-callout-title = Dibabit pelec’h ec’h implijit ar 
 ## Location selection callout
 
 ipprotection-location-selection-callout-primary-button = Esaeañ
+ipprotection-location-selection-callout-secondary-button = Argas
 
 ## VPN for Android promo callout
 
@@ -54,10 +56,12 @@ ipprotection-android-promo-callout-primary-button = Komprenet am eus
 ## Feature discovery callout message advertising a feature where the user can turn on the VPN for specific sites only
 
 ipprotection-site-inclusions-callout-secondary-button-existing-users = Diwezhatoc’h
+ipprotection-site-inclusions-callout-secondary-button-lapsed-users = Argas
 
 ## Holiday Promotion Callout
 
 ipprotection-holiday-promo-primary-button = Digeriñ ar VPN
+ipprotection-holiday-promo-secondary-button = Argas
 
 ## Panel
 

@@ -284,6 +284,7 @@ windows-10-eos-sync-callout-get-started-button = Kregiñ ganti
 ## Windows 10 EoS Sync messages group 2 toast notification
 
 windows-10-eos-feature-toast-whats-new-button = Gwelout ar pezh a zo nevez
+windows-10-eos-feature-toast-dismiss-button = Argas
 
 ## Windows 10 EoS Global Infobar
 
@@ -344,6 +345,7 @@ launch-options-spotlight-primary-button-launch = Enrollañ ha kenderc’hel
 ## Windows and therefore must be as narrow as possible.
 
 lapsed-user-toast-whats-new-button = Gwelout ar pezh a zo nevez
+lapsed-user-toast-dismiss-button = Argas
 
 ## Refresh Firefox infobar
 ##

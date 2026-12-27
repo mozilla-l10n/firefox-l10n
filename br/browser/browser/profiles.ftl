@@ -77,6 +77,8 @@ profiles-cyan-theme = Sian
 
 # Primary button label to open the Data collection section in Settings
 multiprofile-data-collection-view-settings = Gwelout an arventennoù
+# Secondary button label to dismiss the infobar without action
+multiprofile-data-collection-dismiss = Argas
 
 ## Alternative text for default profile icons
 
