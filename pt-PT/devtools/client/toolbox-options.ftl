@@ -112,7 +112,7 @@ options-styleeditor-label = Editor de estilos
 # The label for the checkbox that toggles autocompletion of css in the Style Editor
 options-stylesheet-autocompletion-label = Conclusão automática de CSS
 options-stylesheet-autocompletion-tooltip =
-    .title = Completa automaticamente as propriedades CSS, os valores e os seletores no editor de estilos assim que forme escritos
+    .title = Completa automaticamente as propriedades CSS, os valores e os seletores no editor de estilos assim que forem escritos
 
 ## Screenshot section
 
@@ -149,7 +149,7 @@ options-sourceeditor-keybinding-default-label = Predefinição
 # The heading
 options-local-mode-label = Modo Local
 options-local-mode-only-work-locally = O Modo Local apenas funciona localmente e está desativado ao depurar contextos remotos
-options-local-mode-behavior = O Modo Local permite-lhe carregar ficheiros locais através de URLs https sem qualquer dependência externa. Os URLs só podem ser carregadas a partir de separadores com o DevTools aberto.
+options-local-mode-behavior = O Modo Local permite-lhe carregar ficheiros locais através de URLs https sem qualquer dependência externa. Os URLs só podem ser carregados a partir de separadores com o DevTools aberto.
 options-local-mode-domain-label = Domínio personalizado:
 options-local-mode-origin-input =
     .placeholder = Origem para o mapeamento local

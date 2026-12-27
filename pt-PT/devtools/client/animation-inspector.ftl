@@ -43,7 +43,7 @@ animation-inspector-tooltip-overall-easing = Suavização geral: { $easing }
 animation-inspector-tooltip-timing-function = Função de temporização de animação: { $timingFunction }
 # Variables:
 #   $fill (String) - The CSS fill mode of the animation (e.g. forwards).
-animation-inspector-tooltip-fill = Encher: { $fill }
+animation-inspector-tooltip-fill = Preenchimento: { $fill }
 # Variables:
 #   $direction (String) - The CSS direction of the animation (e.g. alternate).
 animation-inspector-tooltip-direction = Direção: { $direction }
@@ -69,9 +69,9 @@ animation-inspector-some-properties-on-compositor = Algumas propriedades de anim
 ## Variables:
 ##   $name (String) - The name of the animation or transition.
 
-animation-inspector-css-animation-name = { $name } - Animação CSS
-animation-inspector-css-transition-name = { $name } - Transição CSS
-animation-inspector-script-animation-name = { $name } - Animação do script
+animation-inspector-css-animation-name = { $name } — Animação CSS
+animation-inspector-css-transition-name = { $name } — Transição CSS
+animation-inspector-script-animation-name = { $name } — Animação do script
 animation-inspector-script-animation-unnamed = Animação do script
 
 ##

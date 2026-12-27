@@ -9,7 +9,7 @@
 # Displayed in place of the font URL when the font is installed locally on the
 # system.
 font-inspector-system = sistema
-font-inspector-no-fonts-used = Nenhum tipo de fonte utilizado no elemento atual.
+font-inspector-no-fonts-used = Nenhum tipo de letra utilizado no elemento atual.
 # Tooltip for the button that copies the font URL to the clipboard.
 font-inspector-copy-url-title = Copiar URL
 # An "instance" is the term used by font authors for a named group of

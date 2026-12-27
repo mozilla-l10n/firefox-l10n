@@ -171,7 +171,7 @@ tabbrowser-confirm-repost-resend-button = Reenviar
 # Variables:
 #   $domain (String): URL of the page that is trying to steal focus.
 tabbrowser-allow-dialogs-to-get-focus =
-    .label = Permitir que notificações como esta de { $domain } o encaminhei para o respetivo separador
+    .label = Permitir que notificações como esta de { $domain } o encaminhem para o respetivo separador
 tabbrowser-customizemode-tab-title = Personalizar o { -brand-short-name }
 
 ## Context menu buttons, of which only one will be visible at a time

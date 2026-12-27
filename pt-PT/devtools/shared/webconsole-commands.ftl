@@ -43,7 +43,7 @@ webconsole-commands-block-arg-missing = Não foi especificado nenhum filtro
 ## Tracer.
 
 webconsole-commands-start-tracing-to-web-console = Monitorização iniciada para a Consola Web
-webconsole-commands-start-tracing-to-debugger-sidebar = Análise iniciada para a barra lateral do depurador
+webconsole-commands-start-tracing-to-debugger-sidebar = Rastreamento iniciado para a barra lateral do depurador
 webconsole-commands-start-tracing-to-stdout = Monitorização iniciada para o stdout
 webconsole-commands-start-tracing-to-profiler = Rastreamento iniciado para o Profiler. Os rastos serão mostrados no profiler ao parar.
 webconsole-commands-stop-tracing = Rastreamento parado

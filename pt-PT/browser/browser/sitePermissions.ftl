@@ -59,7 +59,7 @@ site-permissions-name-camera = Utilizar a câmara
 site-permissions-name-microphone = Utilizar o microfone
 site-permissions-name-screen = Partilhar o ecrã
 # Short form for (permission to) "Choose and change audio output devices".
-site-permissions-name-speaker = Selecione os altifalantes
+site-permissions-name-speaker = Selecionar altifalantes
 site-permissions-name-install = Instalar complementos
 site-permissions-name-popup-only = Abrir janelas de pop-up
 site-permissions-name-popup-and-framebusting = Pop-ups e redirecionamentos de terceiros

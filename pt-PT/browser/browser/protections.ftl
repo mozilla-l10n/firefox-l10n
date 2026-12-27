@@ -25,7 +25,7 @@ graph-week-summary-private-window = Rastreadores que o { -brand-short-name } blo
 protection-report-webpage-title = Painel das proteções
 protection-report-page-content-title = Painel das proteções
 # This message shows when all privacy protections are turned off, which is why we use the word "can", Firefox is able to protect your privacy, but it is currently not.
-protection-report-page-summary = O { -brand-short-name } pode proteger a sua privacidade nos bastidores, enquanto navega. Este é um resumo personalizado destas proteções, incluindo ferramentas para assumir o controle da sua segurança na Internet.
+protection-report-page-summary = O { -brand-short-name } pode proteger a sua privacidade nos bastidores, enquanto navega. Este é um resumo personalizado destas proteções, incluindo ferramentas para assumir o controlo da sua segurança na Internet.
 # This message shows when at least some protections are turned on, we are more assertive compared to the message above, Firefox is actively protecting you.
 protection-report-page-summary-default = O { -brand-short-name } protege a sua privacidade, nos bastidores, enquanto navega. Este é um resumo personalizado destas proteções, incluindo ferramentas para assumir a gestão da sua segurança na Internet.
 protection-report-settings-link = Gerir as suas definições de privacidade e segurança
@@ -88,7 +88,7 @@ monitor-sign-up-link = Registar para alertas de violações de dados
     .title = Registar no { -monitor-brand-name } para alertas de violações de dados
 auto-scan = Analisado hoje, de forma automática
 monitor-emails-tooltip =
-    .title = Ver os endereços de e-mail monitorados no { -monitor-brand-short-name }
+    .title = Ver os endereços de e-mail monitorizados no { -monitor-brand-short-name }
 monitor-breaches-tooltip =
     .title = Ver no { -monitor-brand-short-name } as violações de dados conhecidas
 monitor-passwords-tooltip =

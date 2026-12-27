@@ -28,7 +28,7 @@ perftools-description-intro =
     As gravações lançam o <a>profiler.firefox.com</a> num novo separador. Todos os dados são armazenados localmente, 
     mas pode optar por os enviar para serem partilhados.
 perftools-description-local-build =
-    Se está criar um perfil uma compilação que foi realizada por si nesta  
+    Se está a criar um perfil de uma compilação que foi realizada por si nesta  
     máquina, adicione o seu objdir de compilação à lista abaixo para que
     este possa ser utilizado para associar informação de símbolos.
 perftools-pick-local-build-directory = Escolher diretório de compilação

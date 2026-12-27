@@ -80,7 +80,7 @@ webrtc-indicator-menuitem-sharing-microphone-with-n-tabs =
     .label =
         { $tabCount ->
             [one] A partilhar microfone com { $tabCount } separador
-           *[other] A partilhar microfone com { $tabCount }separadores
+           *[other] A partilhar microfone com { $tabCount } separadores
         }
 webrtc-indicator-menuitem-sharing-application-with =
     .label = A partilhar uma aplicação com “{ $streamTitle }”
@@ -205,4 +205,4 @@ webrtc-remember-allow-checkbox-camera-and-microphone = Memorizar para todas as c
 webrtc-mute-notifications-checkbox = Silenciar notificações de sites durante a partilha
 webrtc-reason-for-no-permanent-allow-screen = O { -brand-short-name } não pode permitir acesso permanente ao seu ecrã.
 webrtc-reason-for-no-permanent-allow-audio = { -brand-short-name } não pode permitir acesso permanente ao áudio do separador sem lhe perguntar qual separador partilhar.
-webrtc-reason-for-no-permanent-allow-insecure = A sua ligação a este site não é segura. Para lhe proteger, o { -brand-short-name } irá apenas permitir acesso para esta sessão.
+webrtc-reason-for-no-permanent-allow-insecure = A sua ligação a este site não é segura. Para o proteger, o { -brand-short-name } irá apenas permitir acesso para esta sessão.

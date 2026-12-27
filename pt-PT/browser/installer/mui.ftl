@@ -36,7 +36,7 @@ mui-text-abort-title = A instalação foi abortada
 mui-text-abort-subtitle = A instalação não foi concluída com sucesso.
 mui-buttontext-finish = Concluir
     .accesskey = C
-mui-text-finish-info-title = Concluindo o assistente de instalação do { $BrandFullNameDA }
+mui-text-finish-info-title = A concluir o assistente de instalação do { $BrandFullNameDA }
 mui-text-finish-info-text =
     O { $BrandFullNameDA } foi instalado no seu computador.
     
@@ -63,7 +63,7 @@ mui-untext-finish-title = Desinstalação concluída
 mui-untext-finish-subtitle = A desinstalação foi concluída com sucesso.
 mui-untext-abort-title = Desinstalação abortada
 mui-untext-abort-subtitle = A desinstalação não foi concluída com sucesso.
-mui-untext-finish-info-title = Concluindo o assistente de desinstalação do { $BrandFullNameDA }
+mui-untext-finish-info-title = A concluir o assistente de desinstalação do { $BrandFullNameDA }
 mui-untext-finish-info-text =
     O { $BrandFullNameDA } foi desinstalado do seu computador.
     

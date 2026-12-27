@@ -94,7 +94,7 @@ webconsole-warning-group-message-count =
 webconsole-selfxss-ok-string = permitir colagem
 # Variables:
 #   $okString (String) - The text to type, from webconsole-selfxss-ok-string.
-webconsole-selfxss-message = Aviso de fraude: tenha cuidado ao colar coisas que não entende. Isto poderia permitir o roubo de identidade ou tomar o controlo do seu computador. Por favor digite ‘{ $okString }’ abaixo (não é necessário pressionar enter) para permitir a colagem.
+webconsole-selfxss-message = Aviso de fraude: tenha cuidado ao colar coisas que não entende. Isto poderia permitir o roubo de identidade ou tomar o controlo do seu computador. Por favor escreva ‘{ $okString }’ abaixo (não é necessário pressionar enter) para permitir a colagem.
 
 ##
 
@@ -242,7 +242,7 @@ webconsole-settings-warning-groups =
     .title = Quando ativado, as mensagens semelhantes são colocadas em grupos
 webconsole-settings-autocomplete =
     .label = Ativar conclusão automática
-    .title = Se ativar esta opção, o campo irá apresentar sugestões à medida que você digita
+    .title = Se ativar esta opção, o campo irá apresentar sugestões à medida que escreve
 webconsole-settings-persistent-logs =
     .label = Registos persistentes
     .title = Se ativar esta opção a saída não será limpa sempre que navegar para uma nova página
