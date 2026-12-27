@@ -166,6 +166,7 @@ language-name-se = Sámi an norzh
 language-name-sg = Sango
 language-name-si = Singhaleg
 language-name-sk = Slovakeg
+language-name-skr = Saraiki
 language-name-sl = Sloveneg
 language-name-sm = Samoan
 language-name-sn = Shona

@@ -272,6 +272,18 @@ website-add-language =
 website-add-language-button =
     .aria-label = Ouzhpennañ ar yezh diuzet
     .title = Ouzhpennañ ar yezh diuzet
+# The pattern used to generate strings presented to the user in the
+# website languages selection list.
+#
+# Example:
+#   Icelandic
+#   Spanish (Chile)
+#
+# Variables:
+#   $locale (String) - A name of the locale (for example: "Icelandic", "Spanish (Chile)")
+website-remove-language-button =
+    .aria-label = Dilemel { $locale }
+    .title = Dilemel { $locale }
 choose-button =
     .label = Dibab…
     .accesskey = i
