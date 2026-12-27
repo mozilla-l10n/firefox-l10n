@@ -7,6 +7,25 @@ smart-window-block-title = 要封鎖{ -smart-window-brand-name }功能嗎？
 smart-window-block-description-both = 將刪除您在{ -smart-window-brand-name }的聊天內容與記憶。
 smart-window-block-description-chats = 將刪除您在{ -smart-window-brand-name }的聊天內容。
 smart-window-block-description-memories = 將刪除您{ -smart-window-brand-name }的記憶。
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = 建立要新增到首頁或側邊欄的小工具。為了保護您的隱私，Mozilla 無法存取您自行建立的小工具。
+    .label = 自訂小工具
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = 實驗室
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = 自訂小工具
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = 自訂小工具
 ai-window-features-group =
     .description = 透過內建助理問問題、比對頁面、獲得個人化建議。
     .label = { -smart-window-brand-name }

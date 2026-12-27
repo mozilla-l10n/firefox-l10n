@@ -1177,6 +1177,8 @@ newtab-wallpaper-firefox-seasonal-summer-light = Kit boiando em uma boia na pisc
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit boiando em uma boia na piscina à noite, usando óculos escuros
 newtab-wallpaper-firefox-seasonal-new-year-light = Kit soprando uma língua de sogra enquanto fogos de artifício explodem sobre a silhueta de uma cidade sob um céu claro
 newtab-wallpaper-firefox-seasonal-new-year-dark = Kit soprando uma língua de sogra enquanto fogos de artifício iluminam o céu noturno sobre a silhueta da cidade
+newtab-wallpaper-firefox-seasonal-winter-light = Kit com um gorro de tricô, olhando para um boneco de neve em forma de raposa na neve durante o dia
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit com um gorro de tricô, olhando para um boneco de neve em forma de raposa na neve à noite
 
 ## Firefox
 
@@ -1938,6 +1940,23 @@ newtab-nova-customization-callout-primary-button =
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
 
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Novos fundos de tela para a temporada aconchegante
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Escolha seu estilo para os dias nevados de inverno ou as animadas celebrações de ano novo.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Novos fundos de tela dão um toque de verão
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Escolha seu estilo de curtir o verão ou celebrar a chegada do ano novo.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Conheça fundos de tela
 

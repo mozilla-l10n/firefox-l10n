@@ -396,13 +396,13 @@ smartwindow-onboarding-memories-both = 聊天與上網
 smartwindow-onboarding-memories-browsing = 僅透過上網過程
 smartwindow-onboarding-memories-chats = 僅透過聊天
 smartwindow-onboarding-memories-none = 不要從使用行為中了解我
-smartwindow-onboarding-memories-both-description = 在 { -smart-window-brand-name }聊天，使用 { -brand-short-name } 瀏覽
+smartwindow-onboarding-memories-both-description = 在{ -smart-window-brand-name }聊天，使用 { -brand-short-name } 瀏覽
 smartwindow-onboarding-memories-browsing-description = 使用 { -brand-short-name } 瀏覽
 smartwindow-onboarding-memories-chats-description = { -smart-window-brand-name }中的聊天功能
 smartwindow-onboarding-memories-none-description = 將減少您看到的個人化建議內容，也可能需要在不同對話中重複提供相關資訊。
 smartwindow-onboarding-default-window =
     .description = 啟動、重新啟動 { -brand-short-name }，或開啟其他應用程式中的鏈結時使用它。
-    .label = 預設以 { -smart-window-brand-name }啟動
+    .label = 預設以{ -smart-window-brand-name }啟動
 smartwindow-onboarding-save =
     .label = 儲存並繼續
 
@@ -538,13 +538,30 @@ smartwindow-tasks-notification-created-body = 已開始監看 { $site } 與另 {
 # Variables:
 #   $days (Number) - Number of days the monitor ran without a match
 smartwindow-tasks-notification-expired-no-match-body = 此任務因連續 { $days } 天未找到符合條件的項目而自動暫停，您可以隨時恢復執行。
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body = 此任務在執行 { $days } 天後，已自動暫停，您可以隨時恢復執行。
 smartwindow-tasks-notification-resume = 繼續
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = 無法執行此任務，請檢查。
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
 
 smartwindow-tasks-form-name =
     .label = 任務名稱
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = 請詳細描述您想要監控哪些變更。
+    .label = 符合以下條件時通知我
+    .placeholder =
+        例如：全新 JBL Tune 670NC 耳機，低於 $50（非整新品）。
+        部落格首頁中的千層麵食譜。
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
@@ -615,6 +632,12 @@ smartwindow-tasks-form-required-note = * 必填
 
 smartwindow-tasks-page-title = 任務
 smartwindow-tasks-page-create-button = 建立任務
+smartwindow-tasks-page-description = { -smart-window-brand-name } 可從您選擇的頁面中監控價格與內容，找到符合條件的項目時便會通知您。
+smartwindow-tasks-page-unavailable-title = 您所在的地區尚無法使用{ -smart-window-brand-name }任務功能
+smartwindow-tasks-page-unavailable-message = 瞭解<a data-l10n-name="smart-window-link">{ -smart-window-brand-name }</a>的更多資訊。
+smartwindow-tasks-page-blocked-title = 根據 AI 控制設定，已封鎖{ -smart-window-brand-name }功能。
+smartwindow-tasks-page-empty-description = 建立任務，追蹤您所選擇頁面上的價格或內容。當{ -smart-window-brand-name }找到符合條件的項目時，您就會收到通知。
+smartwindow-tasks-page-empty-title = 掌握重要事項
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = 生效中
 # Heading for the group of paused tasks on the Tasks page.
