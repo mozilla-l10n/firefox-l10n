@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = Xem mức sử dụng bộ 
 experimental-features-copy-clean-link =
     .label = Đặt ‘Sao chép liên kết sạch’ làm tùy chọn sao chép mặc định
 experimental-features-copy-clean-link-description = Tự động loại bỏ các dữ liệu thừa và trình theo dõi khỏi liên kết khi bạn sao chép chúng, biến tính năng Sao chép liên kết sạch trở thành tính năng sao chép mặc định.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Widget tuỳ chỉnh
+experimental-features-custom-widgets-description = Tạo widget cho trang chủ hoặc thanh bên bằng cách mô tả đơn giản những gì bạn muốn, chẳng hạn như công cụ theo dõi thói quen hoặc bộ đếm từ. Vì lý do bảo mật, Mozilla không thể truy cập vào các widget của bạn.<br/><a data-l10n-name="learn-more">Tìm hiểu thêm</a><br/><a data-l10n-name="connect">Chia sẻ phản hồi</a>

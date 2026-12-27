@@ -90,6 +90,8 @@ menu-file-close =
 menu-file-close-window =
     .label = Đóng cửa sổ
     .accesskey = d
+menu-file-close-all-windows =
+    .label = Đóng tất cả cửa sổ
 menu-file-save-page =
     .label = Lưu trang dưới dạng…
     .accesskey = A
@@ -142,6 +144,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = Tìm kiếm
+menu-edit-find-next =
+    .label = Tìm tiếp
+menu-edit-find-previous =
+    .label = Tìm kiếm trước đó
 menu-edit-use-selection-for-find =
     .label = Sử dụng phần đã chọn để tìm kiếm
 

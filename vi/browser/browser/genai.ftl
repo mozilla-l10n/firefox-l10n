@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Bạn sẽ không thấy menu này khi chọn văn bản. Hãy vào Cài đặt <span data-l10n-name="chevron"></span> Thẻ và duyệt web để hiển thị lại.
 genai-more-actions-manage-settings =
     .label = Quản lý cài đặt
+genai-more-actions-turn-off =
+    .label = Tắt menu hành động
 genai-selection-callout-title = Chọn văn bản để chọn hành động
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Tìm kiếm hoặc sao chép khi bạn chọn văn bản. Chọn hành động để hiển thị bằng menu <span data-l10n-name="more-actions">•••</span>.

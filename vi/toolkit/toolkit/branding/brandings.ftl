@@ -60,3 +60,10 @@
         [true] Cửa sổ thông minh
        *[false] Cửa sổ thông minh
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Tài khoản Mozilla
+       *[title] Tài khoản Mozilla
+    }

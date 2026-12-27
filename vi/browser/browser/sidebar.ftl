@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot AI
+menu-view-custom-widgets =
+    .label = Widget tuỳ chỉnh
 menu-view-contextual-password-manager =
     .label = Mật khẩu
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Chatbot AI
+sidebar-menu-custom-widgets-label =
+    .label = Widget tuỳ chỉnh
 sidebar-menu-history-label =
     .label = Lịch sử
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Thẻ từ thiết bị khác
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Các thẻ đang mở
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Widget tuỳ chỉnh
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Cửa sổ { $winID }
 sidebar-bookmarks-title = Dấu trang
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Chia sẻ phản hồi
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Về Widget tuỳ chỉnh
 
 ## Labels for the synced tabs panel
 
