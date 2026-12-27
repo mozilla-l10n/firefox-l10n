@@ -99,10 +99,10 @@ csp-block-all-mixed-content = Content-Security-Policy: A bloquear pedido insegur
 csp-unknown-directive = Content-Security-Policy: Não foi possível processar a diretiva desconhecida '{ $directive }'
 csp-unsupported-directive = Content-Security-Policy: Não suporta a diretiva ‘{ $directive }’. A diretiva e valores serão ignorados.
 csp-duplicate-directive = Content-Security-Policy: Detetadas { $directive } diretivas duplicadas.  À exceção da primeira, todas serão ignoradas.
-csp-ignoring-directive-without-values = Content-Security-Policy: A ignorar ‘{ $directive }‘ pois não contém quaisquer parâmetros.
+csp-ignoring-directive-without-values = Content-Security-Policy: A ignorar ‘{ $directive }’ pois não contém quaisquer parâmetros.
 csp-ignoring-sources-for-directive = Content-Security-Policy: A ignorar fontes para a diretiva '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
-csp-ignoring-directive-from-meta = Content-Security-Policy: A ignorar fonte '{ $directive }' (Não suportado quando entregue via elemento meta).
+csp-ignoring-directive-from-meta = Content-Security-Policy: A ignorar fonte ‘{ $directive }’ (Não suportado quando entregue via elemento meta).
 csp-ignoring-unsafe-eval = Content-Security-Policy: A ignorar ‘unsafe-eval’ ou ‘wasm-unsafe-eval’ dentro de “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Palavra-chave ‘strict-dynamic’ dentro de “{ $directive }” sem nonce válido ou hash pode bloquear todos os scripts de carregarem
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: A ignorar ‘{ $directive }’ porque a atualização de exibição de conteúdo misto torna obsoleto bloquear todo o conteúdo misto.

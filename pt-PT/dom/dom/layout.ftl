@@ -50,7 +50,7 @@ layout-compositor-animation-warning-non-scaling-stroke = As animações de ‘tr
 layout-compositor-animation-warning-transform-svg = As animações de 'transform' em elementos com transformações SVG não podem ser executadas no compositor
 layout-compositor-animation-warning-transform-frame-inactive = As animações não podem ser executadas no compositor porque o frame não foi marcado ativo para a animação 'transform'
 layout-compositor-animation-warning-transform-blocked-by-important-rules = A animação transform não pode ser executada no compositor porque as propriedades relacionadas à transformação são substituídas por regras !important
-layout-compositor-animation-warning-opacity-frame-inactive = As animações não podem ser executadas no compositor porque o frame não foi marcado ativo para a animação 'opacity'
+layout-compositor-animation-warning-opacity-frame-inactive = As animações não podem ser executadas no compositor porque o frame não foi marcado ativo para a animação ‘opacity’
 layout-compositor-animation-warning-has-rendering-observer = A animação não pode ser executada no compositor porque o elemento tem observadores de renderização (-moz-element ou SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = As animações de ‘background-color’ não podem ser executadas no compositor com o fotograma-chave ‘current-color’.
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = As animações de uma potencial âncora e dos respetivos elementos antecessores não podem ser executadas no compositor
@@ -65,15 +65,15 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = As animações
 css-error-unknown = Erro ao interpretar o CSS.
 css-declaration-dropped = Declaração ignorada.
 css-declaration-skipped = Ignorado para a declaração seguinte.
-css-declaration-expected = Esperada uma declaração mas foi encontrado '{ $snippet }'.
+css-declaration-expected = Esperada uma declaração mas foi encontrado ‘{ $snippet }’.
 css-unknown-property = Propriedade desconhecida ‘{ $snippet }’.
 css-value-parsing-error = Erro a processar valor para ‘{ $snippet }’.
 css-important-declaration-error = A propriedade não pode ser declarada como !important neste contexto.
-css-unknown-at-rule = At-rule não reconhecido ou erro ao interpretar o at-rule '{ $snippet }'.
-css-namespace-unexpected-token = Inesperado token no @namespace: '{ $snippet }'.
+css-unknown-at-rule = At-rule não reconhecido ou erro ao interpretar o at-rule ‘{ $snippet }’.
+css-namespace-unexpected-token = Inesperado token no @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = Identificador esperado para o nome da regra @keyframes.
 css-import-rule-disallowed = As regras @import ainda não são válidas em folhas de estilo construídas.
-css-unknown-font-face-descriptor = Descritor '{ $snippet }' desconhecido em regra @font-face.
+css-unknown-font-face-descriptor = Descritor ‘{ $snippet }’ desconhecido em regra @font-face.
 css-unknown-view-transition-descriptor = Descritor '{ $snippet }' desconhecido na regra @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
@@ -98,18 +98,18 @@ css-property-inherits-invalid = O descritor @property inherits ‘{ $snippet }�
 css-ruleset-ignored-bad-selector = Definição de regra ignorada devido a um seletor errado.
 css-selector-expected = Seletor esperado.
 css-selector-dangling-combinator = Combinador desnecessário.
-css-class-selector-not-identifier = Esperado identificador para o seletor da classe mas foi encontrado '{ $snippet }'.
-css-type-selector-not-type = Esperado o nome do elemento ou '*' mas foi encontrado '{ $snippet }'.
-css-unknown-namespace-prefix = Prefixo de namespace desconhecido '{ $snippet }'.
-css-attribute-name-expected = Esperado identificador para nome de atributo mas foi encontrado '{ $snippet }'.
-css-attribute-name-or-namespace-expected = Esperado nome de atributo ou namespace mas foi encontrado '{ $snippet }'.
-css-attribute-selector-no-bar = Esperado '|' mas foi encontrado '{ $snippet }'.
-css-attribute-selector-unexpected-token = Inesperado token no seletor de atributo: '{ $snippet }'.
-css-attribute-selector-bad-value = Esperado identificador ou string para valor no seletor de atributo mas foi encontrado '{ $snippet }'.
-css-pseudo-selector-bad-name = Esperado identificador para pseudo-classe ou pseudo-elemento mas foi encontrado '{ $snippet }'.
-css-pseudo-selector-end-or-user-action = Esperado fim de seletor ou uma ação do utilizador de pseudo-classe após um pseudo-elemento mas foi encontrado '{ $snippet }'.
-css-pseudo-selector-unknown = Pseudo-classe ou pseudo-elemento '{ $snippet }' desconhecido.
-css-pseudo-class-argument-not-identifier = Esperado um identificador para um parâmetro de pseudo-classe mas foi encontrado '{ $snippet }'.
+css-class-selector-not-identifier = Esperado identificador para o seletor da classe mas foi encontrado ‘{ $snippet }’.
+css-type-selector-not-type = Esperado o nome do elemento ou ‘*’ mas foi encontrado ‘{ $snippet }’.
+css-unknown-namespace-prefix = Prefixo de namespace desconhecido ‘{ $snippet }’.
+css-attribute-name-expected = Esperado identificador para nome de atributo mas foi encontrado ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Esperado nome de atributo ou namespace mas foi encontrado ‘{ $snippet }’.
+css-attribute-selector-no-bar = Esperado ‘|’ mas foi encontrado ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Inesperado token no seletor de atributo: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Esperado identificador ou string para valor no seletor de atributo mas foi encontrado ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Esperado identificador para pseudo-classe ou pseudo-elemento mas foi encontrado ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Esperado fim de seletor ou uma pseudo-classe de ação do utilizador após um pseudo-elemento mas foi encontrado ‘{ $snippet }’.
+css-pseudo-selector-unknown = Pseudo-classe ou pseudo-elemento ‘{ $snippet }’ desconhecido.
+css-pseudo-class-argument-not-identifier = Esperado um identificador para um parâmetro de pseudo-classe mas foi encontrado ‘{ $snippet }’.
 css-never-matching-host-selector = O seletor :host em ‘{ $snippet }’ não é descaraterizado e nunca irá corresponder. Talvez pretendesse utilizar :host()?
 
 ## CSS parser errors in media queries.
@@ -117,7 +117,7 @@ css-never-matching-host-selector = O seletor :host em ‘{ $snippet }’ não é
 
 css-media-query-unexpected-operator = Operador inesperado na lista de multimédia.
 css-media-query-unexpected-token = Token inesperado ‘{ $snippet }’ na lista de multimédia.
-css-media-query-expected-feature-name = Esperada nome da propriedade multimédia mas foi encontrado '{ $snippet }'.
+css-media-query-expected-feature-name = Esperado nome da propriedade multimédia mas foi encontrado ‘{ $snippet }’.
 css-media-query-min-max-without-value = As funcionalidades multimédia com min- or max- têm de ter um valor.
 css-media-query-invalid-feature-value = Encontrado um valor inválido para funcionalidade multimédia.
 
@@ -145,11 +145,11 @@ mathml-sub-sup-mismatch = Marcação inválida: par subscript/superscript incomp
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
 #   $tagName (String) - Tag name of the element.
-mathml-attribute-parsing-error = Erro ao interpretar o valor '{ $value }' para o atributo '{ $attribute }' em <{ $tagName }/>.  Atributo ignorado.
+mathml-attribute-parsing-error = Erro ao interpretar o valor ‘{ $value }’ para o atributo ‘{ $attribute }’ em <{ $tagName }/>.  Atributo ignorado.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
-mathml-attribute-parsing-error-no-tag = Erro ao interpretar o valor '{ $value }' para o atributo '{ $attribute }'.  Atributo ignorado.
+mathml-attribute-parsing-error-no-tag = Erro ao interpretar o valor ‘{ $value }’ para o atributo ‘{ $attribute }’.  Atributo ignorado.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
-mathml-length-parsing-error = Erro ao interpretar o valor do atributo MathML '{ $value }' como comprimento.  Atributo ignorado.
+mathml-length-parsing-error = Erro ao interpretar o valor do atributo MathML ‘{ $value }’ como comprimento.  Atributo ignorado.

@@ -34,7 +34,7 @@ profile-missing-message = O perfil { -brand-product-name } não pode ser carrega
 ## of the application.
 
 profile-encrypted-but-pref-off-title = Perfil Encriptado
-profile-encrypted-but-pref-off-message = O seu perfil { -brand-product-name } tem bases de dados encriptadas, mas esta compilação do { -brand-product-name } está configurada para as abrir sem encriptar. Para evitar corromper o perfil, o { -brand-product-name } não irá iniciar. Ative a criptografia da base de dados nas suas definições ou política e tente novamente.
+profile-encrypted-but-pref-off-message = O seu perfil { -brand-product-name } tem bases de dados encriptadas, mas esta compilação do { -brand-product-name } está configurada para as abrir sem encriptar. Para evitar corromper o perfil, o { -brand-product-name } não irá iniciar. Ative a encriptação da base de dados nas suas definições ou política e tente novamente.
 profile-not-encrypted-but-pref-on-title = Migração de Perfil Requerida
 profile-not-encrypted-but-pref-on-message = O seu perfil { -brand-product-name } contém bases de dados não encriptadas, mas esta compilação do { -brand-product-name } está configurada para requerer encriptação. O { -brand-product-name } não consegue migrar os dados existentes automaticamente. Desative o requisito de encriptação ou use um novo perfil para continuar.
 

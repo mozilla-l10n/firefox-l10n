@@ -29,7 +29,7 @@ about-glean-upload-fake-enabled =
     O carregamento de dados está desativado,
     mas estamos a mentir e a dizer que { glean-sdk-brand-name } está ativo
     para que os dados possam ser registados localmente.
-    Observação: se você definir uma etiqueta de depuração, os pings serão enviados para o
+    Observação: se definir uma etiqueta de depuração, os pings serão enviados para o
     <a data-l10n-name="glean-debug-ping-viewer">{ glean-debug-ping-viewer-brand-name }</a> independentemente das configurações.
 # This message is followed by a bulleted list.
 about-glean-prefs-and-defines = As <a data-l10n-name="fog-prefs-and-defines-doc-link">preferências e definições</a> relevantes incluem:
@@ -57,7 +57,7 @@ about-glean-manual-testing =
     As instruções completas estão documentadas na
     <a data-l10n-name="fog-instrumentation-test-doc-link">documentação de teste de instrumentação { -fog-brand-name } </a>
     e na <a data-l10n-name="glean-sdk-doc-link">documentação do { glean-sdk-brand-name }</a>,
-    mas, resumindo, para verificar manualmente se a sua instrumentação funciona, você deve:
+    mas, resumindo, para verificar manualmente se a sua instrumentação funciona, deve:
 # This message is an option in a dropdown filled with untranslated names of pings.
 about-glean-no-ping-label = (não enviar qualquer ping)
 # An in-line text input field precedes this string.

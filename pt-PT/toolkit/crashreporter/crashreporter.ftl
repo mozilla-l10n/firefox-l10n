@@ -14,7 +14,7 @@ crashreporter-button-details = Detalhes…
 crashreporter-loading-details = A carregar…
 crashreporter-view-report-title = Conteúdo do relatório
 crashreporter-comment-prompt = Adicione um comentário (os comentários são visíveis publicamente)
-crashreporter-report-info = Este relatório também contém informação técnica sobre o estado da aplicação falhou.
+crashreporter-report-info = Este relatório também contém informação técnica sobre o estado da aplicação quando esta falhou.
 crashreporter-checkbox-test-hardware = Procurar problemas de hardware e de configurações no meu dispositivo.
 crashreporter-checkbox-send-report = Informe a { -vendor-short-name } sobre esta falha crítica para que estes a possam corrigir.
 crashreporter-checkbox-include-url = Incluir o endereço da página em que eu estava.
@@ -32,13 +32,10 @@ crashreporter-button-close = Fechar
 crashreporter-crash-identifier = ID da falha: { $id }
 # $url (String) - the url which the user can use to view the submitted crash report
 crashreporter-crash-details = Pode ver os detalhes desta falha crítica em { $url }.
-
-# Error strings
-
 # $path (String) - the file path
 crashreporter-error-opening-file = Não foi possível abrir ({ $path })
 # $path (String) - the file path
-crashreporter-error-loading-file = Não foi carregar o ficheiro ({ $path })
+crashreporter-error-loading-file = Não foi possível carregar o ficheiro ({ $path })
 # $path (String) - the path
 crashreporter-error-creating-dir = Não foi possível criar o diretório ({ $path })
 crashreporter-error-no-home-dir = O diretório inicial está em falta

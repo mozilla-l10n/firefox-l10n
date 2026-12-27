@@ -92,7 +92,7 @@ webext-perms-description-data-none = O programador indica que esta extensão nã
 webext-perms-description-data-some = O programador indica que esta extensão recolhe: { $permissions }
 # Variables:
 #    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
-webext-perms-description-data-some-update = O programador indicar que a extensão irá recolher: { $permissions }
+webext-perms-description-data-some-update = O programador indica que a extensão irá recolher: { $permissions }
 # Variables:
 #    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
 webext-perms-description-data-some-optional = O programador indica que a extensão pretende recolher: { $permissions }
