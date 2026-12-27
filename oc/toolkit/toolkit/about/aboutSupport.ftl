@@ -124,6 +124,7 @@ a11y-activated = Activar
 a11y-force-disabled = Limitar l'accessibilitat
 a11y-handler-used = Utilizar un gestionari accessible
 a11y-instantiator = Instanciator d'accesibilitat
+pdfjs-open-attachments-inline = Dobrir los PDF junts dins los messatges
 library-version-title = Version de las bibliotèca
 copy-text-to-clipboard-label = Copiar lo tèxte dins lo quichapapièrs
 copy-raw-data-to-clipboard-label = Copiar las informacions brutas dins lo quichapapièrs
