@@ -778,7 +778,7 @@ browsing-picture-in-picture-enable-when-switching-tabs =
     .label = Continuar a reproduzir os vídeos em janelas flutuantes quando mudar de separadores
     .accesskey = f
 browsing-media-control =
-    .label = Controlar media via teclado, ausculatores ou interface virtual
+    .label = Controlar media via teclado, auscultadores ou interface virtual
     .accesskey = v
 recommendations-group =
     .label = Recomendações
@@ -1508,7 +1508,7 @@ autofill-payment-methods-require-device-sign-in-checkbox =
     .accesskey = o
 # This operation requires the user to authenticate with the operating system (device sign-in)
 autofill-reauth-payment-methods-checkbox-2 =
-    .label = Exigir início de sessão do dispositivo para o preenchimento automaticamente e gerir métodos de pagamento
+    .label = Exigir início de sessão do dispositivo para preencher automaticamente e gerir métodos de pagamento
     .accesskey = E
 # Security codes are the CVV/CVC card codes
 autofill-payment-methods-save-security-codes-checkbox =
@@ -1646,10 +1646,10 @@ history-clear-button =
 history-header2 =
     .heading = Histórico
 history-section-header =
-    .description = Escolha o pretende que o { -brand-short-name } memorize quando fecha o navegador.
+    .description = Escolha o que quer que o { -brand-short-name } memorize quando fecha o navegador.
     .label = Histórico
 history-custom-section-header =
-    .description = Personalize o pretende que o { -brand-short-name } memorize quando fecha o navegador.
+    .description = Personalize o que quer que o { -brand-short-name } memorize quando fecha o navegador.
     .label = Definições avançadas
 history-custom-button =
     .label = Escolha o que pretende que o { -brand-short-name } memorize
@@ -1698,7 +1698,7 @@ sitedata-cookies-exceptions =
     .label = Gerir exceções…
     .accesskey = x
 sitedata-cookies-exceptions2 =
-    .description = Pode especificar que sites que estão, sempre ou nunca, autorizados a utilizar os cookies e os dados de sites.
+    .description = Pode especificar que sites estão, sempre ou nunca, autorizados a utilizar os cookies e os dados de sites.
     .label = Gerir exceções
     .accesskey = x
 sitedata-heading =
@@ -1824,7 +1824,7 @@ content-blocking-fingerprinters = Identificadores
 # possibly acquire browser fingerprints because of the behavior on accessing APIs that expose browser fingerprints.
 content-blocking-known-and-suspected-fingerprinters = Conhecidos e suspeitos de identificação digital
 # "Contains" here means "isolates", "limits".
-content-blocking-etp-standard-tcp-rollout-description = A Proteção total de cookies contém cookies para o site em que você estiver, portanto, os rastreadores não podem utilizar as mesmas para o monitorizar enquanto navega entre sites.
+content-blocking-etp-standard-tcp-rollout-description = A Proteção total de cookies contém cookies para o site em que estiver, portanto, os rastreadores não podem utilizar os mesmos para o monitorizar enquanto navega entre sites.
 content-blocking-etp-standard-tcp-rollout-learn-more = Saber mais
 content-blocking-etp-standard-tcp-title = Inclui a Proteção Total de Cookies, a nossa funcionalidade de privacidade mais poderosa de sempre
 content-blocking-warning-title-2 = Alguns sites podem deixar de funcionar com a proteção rigorosa contra a monitorização
@@ -1910,7 +1910,7 @@ permissions-addon-exceptions2 =
 # App links are links that a website can ask to open for you, like email
 # (mailto:) links.
 permissions-allow-app-links =
-    .label = Permitir que os sites peçam para abrir ligações da aplicação.
+    .label = Permitir que os sites peçam para abrir ligações em aplicações.
     .accesskey = P
 # Opens the list of sites that are blocked from asking to open app links.
 permissions-app-links-manage-button =
@@ -2192,7 +2192,7 @@ preferences-doh-setting-default =
 preferences-doh-default-desc = O { -brand-short-name } decide quando utilizar o DNS seguro para proteger a sua privacidade.
 preferences-doh-default-detailed-desc-1 = Utilize o DNS seguro nas regiões onde este está disponível
 preferences-doh-default-detailed-desc-2 = Utilize o seu tradutor de DNS padrão se houver um problema com o fornecedor de DNS seguro
-preferences-doh-default-detailed-desc-3 = Utilizar um forncedor local, se possível
+preferences-doh-default-detailed-desc-3 = Utilizar um fornecedor local, se possível
 preferences-doh-default-detailed-desc-4 = Desligar quando a VPN, controlo parental ou as políticas empresariais estiverem ativas
 preferences-doh-default-detailed-desc-5 = Desativar quando uma rede informar que o { -brand-short-name } não deve utilizar o DNS seguro
 preferences-doh-setting-enabled =

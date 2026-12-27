@@ -118,7 +118,7 @@ permissions-exceptions-https-only-desc2 = Pode desativar o Modo Apenas HTTPS par
 
 permissions-exceptions-popup-window3 =
     .style = { permissions-window2.style }
-    .title = Sites permitidos - Popus e redirecionamentos de terceiros
+    .title = Sites permitidos - Pop-ups e redirecionamentos de terceiros
 permissions-exceptions-popup-desc2 = Pode especificar quais os sites que têm permissão para abrir janelas de popup e serem redirecionados por frames de terceiros.
 
 ## Exceptions - Saved Passwords
@@ -176,7 +176,7 @@ permissions-site-xr-window2 =
 permissions-site-xr-desc = Os seguintes sites solicitaram acesso aos seus dispositivos de realidade virtual. Pode especificar quais os sites que têm permissão para aceder aos seus dispositivos de realidade virtual. Pode também bloquear novos pedidos de acesso aos seus dispositivos de realidade virtual.
 permissions-site-xr-disable-label =
     .label = Bloquear novos pedidos de acesso aos seus dispositivos de realidade virtual
-permissions-site-xr-disable-desc = Isto irá impedir que quaisquer sites não listados acima possam solicitar permissão de acesso aos seus dispositivos de realidade virtual. O bloqueio de acesso aos seus dispositivos de realidade virtual impedir algumas funcionalidades dos sites.
+permissions-site-xr-disable-desc = Isto irá impedir que quaisquer sites não listados acima possam solicitar permissão de acesso aos seus dispositivos de realidade virtual. O bloqueio de acesso aos seus dispositivos de realidade virtual pode impedir algumas funcionalidades dos sites.
 
 ## Site Permissions - App Links
 ## App links are links that a website can ask to open for you, like email
