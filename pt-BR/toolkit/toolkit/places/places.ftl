@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = Favoritos
 
 places-history-age-today = Hoje
 places-history-age-yesterday = Ontem
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Último { $days } dia
+       *[other] Últimos { $days } dias
+    }
 places-history-age-this-month = Este mês
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Há mais de { $months } mês
+       *[other] Há mais de { $months } meses
+    }
 
 ##
 
