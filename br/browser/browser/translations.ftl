@@ -220,9 +220,19 @@ select-translations-panel-try-again-button =
 select-translations-panel-idle-placeholder-text = Diskouezet e vo an destenn troet amañ.
 # Text displayed as a placeholder when the panel is actively translating.
 select-translations-panel-translating-placeholder-text = O treiñ…
+select-translations-panel-init-failure-message =
+    .message = N’haller ket kargañ ar yezhoù. Gwiriit ma’z oc’h kennasket ouzh ar genrouedad.
 # Text displayed when the translation fails to complete.
 select-translations-panel-translation-failure-message =
     .message = Ur gudenn zo bet en ur dreiñ. Klaskit adarre mar plij.
+# If your language requires declining the language name, a possible solution
+# is to adapt the structure of the phrase, or use a support noun, e.g.
+# `Sorry, we don't support translations from { $language } yet.
+#
+# Variables:
+#   $language (string) - The language of the document.
+select-translations-panel-unsupported-language-message-known-2 =
+    .message = Hon digarezit, n’eo ket skoret an troidigezhioù e { $language } c’hoazh.
 select-translations-panel-unsupported-language-message-unknown-2 =
     .message = Hon digarezit, n’eo ket skoret an troidigezhioù er yezh-se c’hoazh.
 # Text displayed on the menuitem that opens the Translation Settings page.

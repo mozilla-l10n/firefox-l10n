@@ -313,6 +313,11 @@ settings-translations-subpage-download-languages-select-option =
 settings-translations-subpage-download-languages-button =
     .aria-label = Pellgargañ ar yezh
     .title = Pellgargañ ar yezh
+# Variables:
+#   $language (string) - Localized name of the language to download.
+#   $size (string) - Download size in megabytes, formatted for the locale.
+settings-translations-subpage-download-language-option = { $language } ({ $size }MB)
+    .label = { $language } ({ $size }MB)
 settings-translations-subpage-no-languages-downloaded =
     .label = N’eus bet pellgarget yezh ebet
 settings-translations-subpage-no-languages-added =
