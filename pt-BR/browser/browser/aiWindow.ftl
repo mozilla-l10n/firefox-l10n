@@ -540,6 +540,7 @@ smartwindow-tasks-notification-match-body =
         [1] { -smart-window-brand-name } encontrou uma correspondência em uma página que você está monitorando.
        *[other] { -smart-window-brand-name } encontrou uma correspondência em páginas que você está monitorando.
     }
+smartwindow-tasks-notification-snooze = Adiar
 smartwindow-tasks-notification-dismiss = Descartar
 # Desktop notification shown right after the user creates a monitor that
 # watches a single page. The notification title is the monitor's name.
