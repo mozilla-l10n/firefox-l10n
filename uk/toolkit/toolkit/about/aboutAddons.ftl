@@ -576,6 +576,13 @@ find-more-themes-promo =
     .message = Оберіть стиль, який персоналізує ваш { -brand-product-name }.
 find-more-themes-promo-open-amo-button = Знайти теми
 
+## Promo shown in about:addons extensions list view when no extension is yet installed
+## and Project Nova is enabled.
+
+list-empty-get-extensions-promo =
+    .heading = Розширення забезпечують додаткові функції браузера
+    .message = У нас є рекомендації, які допоможуть вам покращити зосередження, приватність тощо.
+
 ## Themes Mode segmented control shown at the top of the about:addons themes list view
 ## when Project Nova is enabled.
 

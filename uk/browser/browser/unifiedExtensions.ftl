@@ -15,6 +15,8 @@ unified-extensions-discover-extensions =
     .label = Відкрийте для себе розширення
 unified-extensions-empty-reason-private-browsing-not-allowed = У вас установлені розширення, але вони не ввімкнені в приватних вікнах
 unified-extensions-empty-reason-extension-not-enabled = У вас установлені, але не ввімкнені розширення
+# In this headline, "go a long way", means that even a small number of extensions can have a big impact.
+unified-extensions-empty-reason-zero-extensions-onboarding2 = Розширення забезпечують додаткові функції браузера
 # In this headline, “Level up” means to enhance your browsing experience.
 unified-extensions-empty-reason-zero-extensions-onboarding = Перейдіть на новий рівень перегляду з розширеннями
 unified-extensions-empty-content-explain-enable2 = Виберіть “{ unified-extensions-manage-extensions.label }”, щоб увімкнути їх у налаштуваннях.
