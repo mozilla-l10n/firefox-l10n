@@ -159,6 +159,61 @@ newtab-privacy-widget-open-menu-button =
 newtab-privacy-widget-label =
     .aria-label = Приватність
 
+## Privacy widget — count readout
+
+# Label shown under the large tracker-count number, appearing like:
+# Line 1: 86
+# Line 2: Trackers blocked today
+# Translations can be adjusted to "Today's blocked trackers" or something
+# similar if this fixed order causes issues.
+# Variables:
+#   $count (number) - Number of trackers blocked today
+newtab-privacy-trackers-blocked-today =
+    { $count ->
+        [one] Сьогодні заблоковано $count вистежувач
+        [few] Сьогодні заблоковано $count вистежувачі
+       *[many] Сьогодні заблоковано $count вистежувачів
+    }
+# Second line of the readout, under the large number and "Trackers blocked
+# today". Counts the sites those trackers were blocked on. The English is
+# shortened from "Blocked across { $count } sites" — translate it that fuller way
+# if the short fragment doesn't work in your language.
+# Variables:
+#   $count (number) - Number of sites where trackers were blocked
+newtab-privacy-across-sites =
+    { $count ->
+        [one] На { $count } сайті
+        [few] На { $count } сайтах
+       *[many] На { $count } сайтах
+    }
+
+## Privacy widget — empty state
+
+# Shown when no trackers have been blocked yet today.
+newtab-privacy-empty-state = { -brand-short-name } автоматично блокує елементи стеження, зберігаючи приватність вашої активності.
+# "A running tally" is an informal way to say a total that keeps updating as it goes.
+# Here we are referring to the number of trackers blocked, which increases as the user browses.
+# An alternative can be "See a running total here"
+newtab-privacy-empty-state-tally = Дивіться поточний підсумок тут.
+# Shorter empty-state copy for the small card, shown as two separate lines.
+newtab-privacy-empty-state-small-title = Менше стеження, швидший вебперегляд.
+newtab-privacy-empty-state-small-message = Почніть перегляд, щоб розпочати блокування.
+
+## Privacy widget — Enhanced Tracking Protection off state
+
+# Shown when the user has turned off the Enhanced Tracking Protection setting.
+newtab-privacy-etp-off-faster-browsing = Швидший вебперегляд. Менше стеження.
+newtab-privacy-etp-off-turn-on-tracking = Увімкніть захист від стеження у налаштуваннях, щоб почати блокування.
+
+## Privacy widget — informational messages
+##
+## Rotating "info" secondary messages. Each message has a body plus a matched
+## "-cta" button label sharing the same id stem (the CTA button isn't rendered
+## yet; the labels are authored so the pairing is ready).
+
+newtab-privacy-message-info-1 = { -brand-short-name } автоматично блокує стеження під час вебперегляду.
+newtab-privacy-message-info-1-cta = Переглянути стан захисту
+
 ## Privacy widget — promotional messages
 ##
 ## Rotating "promo" secondary messages suggesting another Firefox feature. Each
