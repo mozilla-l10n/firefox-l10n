@@ -22,7 +22,7 @@ browser-neterror-short-desc-net-timeout = Časovna omejitev za vzpostavitev pove
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-browser-neterror-short-desc-net-interrupt = Povezava s stranjo { $hostAndPort } se je nepričakovano uničila. Nekaj podatkov pa se je morda vendarle preneslo.
+browser-neterror-short-desc-net-interrupt = Povezava s stranjo { $hostAndPort } je bila med nalaganjem strani prekinjena.
 
 ## Short descriptions of page load errors
 ## Variables:

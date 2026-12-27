@@ -60,7 +60,7 @@ profile-selection-delete-title = Brisanje profila
 # Variables:
 #   $path (String) - Path to the profile folder.
 profile-selection-delete-message =
-    Brisanje profila bo odstranilo profil iz seznama vseh profilov in ga ni mogoče razveljaviti.
+    Brisanje profila bo odstranilo profil s seznama vseh profilov in ga ni mogoče razveljaviti.
     Izbrišete lahko tudi podatkovne datoteke profila, ki vključujejo vaše nastavitve, digitalna potrdila in druge uporabniške podatke. Ta izbira bo izbrisala mapo "{ $path }" in je ni mogoče razveljaviti.
     Ali želite izbrisati podatkovne datoteke profila?
 profile-selection-delete-files-button = Izbriši datoteke

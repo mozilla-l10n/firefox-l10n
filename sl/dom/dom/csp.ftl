@@ -84,7 +84,7 @@ csp-block-all-mixed-content = Content-Security-Policy: Zavračanje nevarne zahte
 csp-unknown-directive = Content-Security-Policy: Ni bilo mogoče obdelati neznanega navodila '{ $directive }'
 csp-unsupported-directive = Content-Security-Policy: Navodilo '{ $directive }' ni podprto, zato bo skupaj z vrednostmi prezrto.
 csp-duplicate-directive = Content-Security-Policy: Podvojeno navodilo { $directive }. Vsa navodila, razen prvega, bodo prezrta.
-csp-ignoring-directive-without-values = Content-Security-Policy: ‘{ $directive }‘ prezrt, ker ne vsebuje parametrov.
+csp-ignoring-directive-without-values = Content-Security-Policy: ‘{ $directive }’ prezrt, ker ne vsebuje parametrov.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Src navodila '{ $directive }' prezrt
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Vir '{ $directive }' prezrt (ni podprt, ko je podan preko elementa meta).
