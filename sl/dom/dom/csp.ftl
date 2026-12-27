@@ -117,7 +117,7 @@ csp-invalid-host = Content-Security-Policy: Ni bilo mogoče razčleniti neveljav
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
-csp-hostname-might-be-keyword = Content-Security-Policy: Upoštevanje { $hostname } kot ime gostitelja, ne kot ključna beseda. Če želite ključno besedo, uporabite '{ $keyword }' (ovito v enojne narekovaje).
+csp-hostname-might-be-keyword = Content-Security-Policy: Upoštevanje { $hostname } kot imena gostitelja, ne kot ključne besede. Če želite ključno besedo, uporabite '{ $keyword }' (ovito v enojne narekovaje).
 # Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Neznana možnost { $option } prezrta

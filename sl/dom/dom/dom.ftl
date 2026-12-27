@@ -53,7 +53,7 @@ dom-fullscreen-denied-html-dialog = Zahteva za celoten zaslon je bila zavrnjena,
 # Do not translate "iframe" and "allowfullscreen".
 dom-fullscreen-denied-container-not-allowed = Zahteva za celoten zaslon je bila zavrnjena, ker najmanj eden izmed elementov dokumenta ni iframe ali je brez atributa "allowfullscreen".
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-not-input-driven = Zahteva za celoten zaslon je bila zavrnjena, ker Element.mozRequestFullScreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.
+dom-fullscreen-denied-not-input-driven = Zahteva za celoten zaslon je bila zavrnjena, ker Element.requestFullscreen() ni bil klican znotraj uporabnikovega kratkotrajnega upravljavca dogodkov.
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-mouse-event-only-left-button = Zahteva za celoten zaslon je bila zavrnjena, ker je bil Element.requestFullscreen() klican znotraj upravljalca dogodkov, ki ga ni sprožil levi gumb miške.
 # Do not translate "<svg>", "<math>", and "HTML".
@@ -63,6 +63,6 @@ dom-fullscreen-denied-moved-document = Zahteva za celoten zaslon je bila zavrnje
 dom-fullscreen-denied-lost-window = Zahteva za celoten zaslon je bila zavrnjena, ker nimamo več okna.
 dom-fullscreen-denied-popover-open = Zahteva za celoten zaslon je bila zavrnjena, ker je element že odprt kot pojavno okno.
 dom-fullscreen-denied-subdocument-fullscreen = Zahteva za celoten zaslon je bila zavrnjena, ker je poddokument dokumenta, ki zahteva celoten zaslon, že prikazan na celotnem zaslonu.
-dom-fullscreen-denied-not-focused-tab = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem se zavihku.
+dom-fullscreen-denied-not-focused-tab = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni v trenutno osredotočenem zavihku.
 dom-fullscreen-exit-window-focus = Celoten zaslon končan, ker je bilo okno osredotočeno.
 dom-fullscreen-element-removed = Celoten zaslon končan, ker je bil element celotnega zaslona odstranjen iz dokumenta.

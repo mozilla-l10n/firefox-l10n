@@ -246,8 +246,8 @@ markup-context-menu-remove-attribute =
     .accesskey = O
 # Items of the Break on… submenu, each toggling a DOM mutation breakpoint.
 markup-context-menu-break-on-subtree-modification =
-    .label = Spremeni poddrevo
+    .label = Sprememba poddrevesa
 markup-context-menu-break-on-attribute-modification =
-    .label = Spremeni atribut
+    .label = Sprememba atributa
 markup-context-menu-break-on-node-removal =
     .label = Odstranitev vozlišča
