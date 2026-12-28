@@ -21,14 +21,14 @@ webext-perms-header-required-perms = Požadované oprávnenia:
 webext-perms-header-optional-settings = Voliteľné nastavenia:
 webext-perms-header-update-required-perms = Nové požadované oprávnenia:
 webext-perms-header-optional-required-perms = Nové oprávnenia:
-webext-perms-header-data-collection-perms = Požadovaný zber údajov:
+webext-perms-header-data-collection-perms = Požadované zhromažďovanie údajov:
 webext-perms-header-data-collection-is-none = Zhromažďovanie údajov:
 # This is a header used in the add-ons "update" prompt, shown when the new
 # version requires new data collection permissions.
-webext-perms-header-update-data-collection-perms = Nový požadovaný zber údajov:
+webext-perms-header-update-data-collection-perms = Nové požadované zhromažďovanie údajov:
 # This is a header used in the add-ons "optional" prompt, shown when the
 # extension requests new data collection permissions programmatically.
-webext-perms-header-optional-data-collection-perms = Nový zber údajov:
+webext-perms-header-optional-data-collection-perms = Nové zhromažďovanie údajov:
 
 ##
 
@@ -59,18 +59,18 @@ webext-perms-optional-perms-allow =
 webext-perms-optional-perms-deny =
     .label = Odmietnuť
     .accesskey = d
-webext-perms-host-description-all-urls = Pristupovať k údajom všetkých webových stránok
+webext-perms-host-description-all-urls = Prístup k vašim údajom pre všetky webové stránky
 webext-perms-host-description-file-urls = Prístup k lokálnym súborom v počítači
 # Variables:
 #   $domain (String): will be replaced by the DNS domain for which a webextension is requesting access (e.g., mozilla.org)
-webext-perms-host-description-wildcard = Pristupovať k údajom webových stránok v doméne { $domain }
+webext-perms-host-description-wildcard = Prístup k vašim údajom pre stránky v doméne { $domain }
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., www.mozilla.org)
-webext-perms-host-description-one-site = Pristupovať k údajom pre { $domain }
+webext-perms-host-description-one-site = Prístup k vašim údajom pre { $domain }
 # Variables:
 #   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., mozilla.org),
 #     $domain should be treated as plural (because it may also include all subdomains, e.g www.mozilla.org, ftp.mozilla.org).
-webext-perms-host-description-one-domain = Pristupovať k údajom webových stránok v doménach { $domain }
+webext-perms-host-description-one-domain = Prístup k vašim údajom pre stránky v doménach { $domain }
 # Permission string used for webextensions requesting access to 2 or more domains (and so $domainCount is expected to always
 # be >= 2, for webextensions requesting access to only one domain the `webext-perms-host-description-one-domain` string is
 # used instead).

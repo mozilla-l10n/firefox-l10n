@@ -45,8 +45,11 @@ ai-window-toggleview-status-label-inactive = Prenestr klasel
 ## Input CTA
 
 aiwindow-input-cta-submit-label-chat = Goulenn
+aiwindow-input-cta-submit-label-navigate = Mont di
 aiwindow-input-cta-submit-label-search = Klask
+aiwindow-input-cta-submit-label-stop = Paouez
 aiwindow-input-cta-menu-label-chat = Goulenn
+aiwindow-input-cta-menu-label-navigate = Mont d’al lec’hienn
 # $searchEngineName (string) - The name of the default search engine
 aiwindow-input-cta-menu-label-search = Klask gant { $searchEngineName }
 aiwindow-input-cta-menu-label-search-with = Klask gant…

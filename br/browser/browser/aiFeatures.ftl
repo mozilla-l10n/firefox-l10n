@@ -7,6 +7,11 @@ smart-window-block-title = Stankañ { -smart-window-brand-name }?
 smart-window-block-description-both = Dilemel a raio ho kaozeadennoù hag eñvorennoù { -smart-window-brand-name }.
 smart-window-block-description-chats = Dilemel a raio ho kaozeadennoù { -smart-window-brand-name }.
 smart-window-block-description-memories = Dilemel a raio hoc'h eñvorennoù { -smart-window-brand-name }.
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
 ai-window-features-group =
     .description = Savit goulennoù, keñveriit pajennoù, ha tapit kuzulioù personelaet gant ur skoazeller enkorfet.
     .label = { -smart-window-brand-name }
