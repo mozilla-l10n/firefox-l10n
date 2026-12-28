@@ -1400,6 +1400,8 @@ preferences-appearance-header =
     .heading = Neuz
 related-settings-group =
     .label = Arventennoù kar
+related-settings-home-link =
+    .label = Personelaat { -firefox-home-brand-name }
 
 ## AI controls page
 
