@@ -46,7 +46,7 @@ boxmodel-size-label = Izmērs: platums { $width }, augstums { $height }
 #   $height (String): The height of the selected element.
 #   $position (String): The value of the CSS position property, e.g. static.
 # Example: Dimensions: Width 100, height 200, position static
-boxmodel-info-label = Izmēri: platums { $width }, augstums { $height }, pozīcija { $position }
+boxmodel-info-label = Izmēri: platums { $width }, augstums { $height }, novietojums { $position }
 # Label of each value of the box model that can be clicked for editing.
 # Variables:
 #   $property (String): The CSS property, e.g. margin-left.

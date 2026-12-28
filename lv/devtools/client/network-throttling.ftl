@@ -26,4 +26,4 @@ network-throttling-offline = Bezsaistē
 ##   $latency (String): The latency, in milliseconds.
 
 network-throttling-profile-label = { $name } (↓ { $downloadValue }{ $downloadUnit } ↑ { $uploadValue }{ $uploadUnit } ⏲ { $latency }ms)
-network-throttling-profile-description = lejupielādēt { $downloadValue }{ $downloadUnit }, augšupielādēt { $uploadValue }{ $uploadUnit }, latentums { $latency }ms
+network-throttling-profile-description = lejupielāde { $downloadValue }{ $downloadUnit }, augšupielāde { $uploadValue }{ $uploadUnit }, latentums { $latency }ms

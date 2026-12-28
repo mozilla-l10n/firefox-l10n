@@ -99,15 +99,15 @@ a11y-input-color-value = { $red }% sarkans { $green }% zaļš { $blue }% zils
 ## Role descriptions announced by TalkBack on Android. The identifier suffix
 ## is the lowercase name of the role.
 
-a11y-android-role-menubar = menu bar
-a11y-android-role-scrollbar = scroll bar
-a11y-android-role-menupopup = menu popup
-a11y-android-role-pane = pane
-a11y-android-role-toolbar = toolbar
-a11y-android-role-statusbar = status bar
-a11y-android-role-columnheader = column header
-a11y-android-role-rowheader = row header
-a11y-android-role-link = link
+a11y-android-role-menubar = izvēlnes josla
+a11y-android-role-scrollbar = ritjosla
+a11y-android-role-menupopup = uznirstošā izvēlne
+a11y-android-role-pane = rūts
+a11y-android-role-toolbar = rīkjosla
+a11y-android-role-statusbar = stāvokļa josla
+a11y-android-role-columnheader = slejas galvene
+a11y-android-role-rowheader = rindas galvene
+a11y-android-role-link = saite
 a11y-android-role-outline = outline
 a11y-android-role-outlineitem = outline item
 a11y-android-role-propertypage = property page

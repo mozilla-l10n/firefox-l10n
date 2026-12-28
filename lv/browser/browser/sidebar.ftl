@@ -384,10 +384,10 @@ sidebar-syncedtabs-context-duplicate-tab-group =
 sidebar-syncedtabs-context-copy-tab-group-links =
     .label =
         { $linkCount ->
-            [1] Kopēt saiti grupā
-            [zero] Kopēt { $linkCount } saites grupā
-            [one] Kopēt { $linkCount } saiti grupā
-           *[other] Kopēt { $linkCount } saites grupā
+            [1] Kopēt saiti kopā
+            [zero] Kopēt { $linkCount } saišu kopā
+            [one] Kopēt { $linkCount } saiti kopā
+           *[other] Kopēt { $linkCount } saites kopā
         }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.

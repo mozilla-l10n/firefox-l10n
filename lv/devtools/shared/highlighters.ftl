@@ -55,7 +55,7 @@ simple-highlighters-message = Ja ir iespējota opcija “prefers-reduced-motion�
 simple-highlighters-settings-button = Atvērt iestatījumus
 # Text displayed in the Eyedropper, after a checkmark, when the user selects a
 # color and it is copied to the clipboard.
-eyedropper-color-copied = nokopēts
+eyedropper-color-copied = ievietota starpliktuvē
 
 ## Infobar displayed by the accessibility highlighter, when hovering an
 ## accessible object in the Accessibility panel.
