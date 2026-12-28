@@ -103,6 +103,9 @@ widget-composer-tip-refine = Du kan halde fram med å finjustere widgeten din et
 widget-composer-example-plants =
     .label = Ein vatningsplan for planter
     .prompt = Lag ein vatningsplan som startar med tre plantar som skal vatnast i dag: ein monstera kvar 7. dag, basilikum kvar 2. dag og ein kaktus kvar 3. veke. Eg kan leggje til, redigere og fjerne planter og krysse av for dei eg vatnar.
+widget-composer-example-books =
+    .label = Ein leselogg for bøker
+    .prompt = Lag ein leselogg som startar med Byrgskap og fordom (?) på side 120 (?) av 432 (?) og Hobbiten som ferdiglest med 5 stjerner. Eg kan leggje til, redigere og fjerne bøker, oppdatere kva side eg er på og vurdere ferdiglesne bøker.
 
 ##
 

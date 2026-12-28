@@ -588,6 +588,11 @@ onboarding-minimal-tabs-description =
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = KI er alltid ditt val
 onboarding-refresh-ai-killswitch-use-label = Bruk { -brand-short-name } KI-funksjonar
+onboarding-refresh-ai-killswitch-use-body = Innebygde omsettingar, hjelp med å organisere faner, og meir.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Innebygde omsettingar, hjelp med å organisere faner, og meir.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Innebygde omsettingar, hjelp med å organisere faner, og meir.
 onboarding-refresh-ai-killswitch-block-label = Blokker { -brand-short-name } KI-funksjonar
 onboarding-refresh-ai-killswitch-block-notice-link = Få meir informasjon
 onboarding-refresh-primary-button-save-start = Lagre og begynn å surfe

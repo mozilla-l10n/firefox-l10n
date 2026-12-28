@@ -1939,6 +1939,20 @@ newtab-nova-customization-callout-primary-button =
 # "Cozy season" means the cold months, when people enjoy staying warm and
 # comfortable at home. Do not refer to any specific holiday.
 newtab-seasonal-wallpaper-callout-winter-header = Nye bakgrunnsbilde for ein koseleg vinter
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = Vel ein stil for snørike vinterdagar eller glitrande nyttårsfeiringar.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = Nye bakgrunnsbilde gir ein snev av sommar
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = Vel ein stil for å nyte sola eller feire inngangen til det nye året.
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Utforsk bakgrunnsbilde
 
