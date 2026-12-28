@@ -38,6 +38,7 @@ certificate-viewer-location = Lec'hiadur
 certificate-viewer-method = Hentenn
 certificate-viewer-modulus = Modulenn
 certificate-viewer-name = Anv
+certificate-viewer-surname = Anv-tiegezh
 # See https://datatracker.ietf.org/doc/html/rfc4519#section-2.12
 # Contains name strings that are the part of a person's name that is not their surname.
 certificate-viewer-given-name = Anv-bihan
@@ -58,11 +59,23 @@ certificate-viewer-sha-1 = SHA-1
 certificate-viewer-sha-256 = SHA-256
 certificate-viewer-serial-number = Niverenn steudad
 certificate-viewer-signature-algorithm = Algoritm sinañ
+certificate-viewer-signature-scheme = Brastres ar sinadur
 certificate-viewer-timestamp = Merk amzer
 certificate-viewer-value = Talvoudegezh
 certificate-viewer-version = Handelv
 certificate-viewer-business-category = Rummad business
 certificate-viewer-street-address = Chomlec’h
+certificate-viewer-postal-code = Kod post
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Titl
+# The initials of a person's name.
+certificate-viewer-initials = Lizherennoù-tal
+certificate-viewer-pseudonym = Lesanv
+certificate-viewer-description = Deskrivadur
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Anv ar c’havlec’h
 certificate-viewer-subject-name = Anv an danvez
 certificate-viewer-issuer-name = Anv ar skigner
 certificate-viewer-validity = Talvoudegezh
@@ -104,6 +117,8 @@ certificate-viewer-export = Ezporzhiañ
 
 # Label for a tab where we haven't found a better label:
 certificate-viewer-unknown-group-label = (dianav)
+# Name for a file where we haven't found a better name:
+certificate-viewer-unknown-file-name = testeni
 
 ## Labels for tabs displayed in stand-alone about:certificate page
 
