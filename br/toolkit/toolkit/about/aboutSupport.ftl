@@ -15,6 +15,10 @@ support-addons-type = Rizh
 support-addons-enabled = Gweredekaet
 support-addons-version = Handelv
 support-addons-id = Naoudi
+# In the add-on world, locations are where the addon files are stored. Each
+# location has name. For instance: app-system-addons, app-builtin,
+# app-temporary, etc.
+support-addons-location-name = Lec’hiadur
 legacy-user-stylesheets-enabled = Oberiant
 security-software-title = Meziant diogelroez
 security-software-type = Rizh
@@ -146,6 +150,7 @@ media-device-latency = Dale
 
 ## Codec support table
 
+media-codec-support-supported = Skoret
 media-codec-support-lack-of-extension = Staliañ an askouezh
 
 ##

@@ -30,7 +30,7 @@ layout-principal-writing-mode-propagation-warning = Podczas wyświetlania elemen
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
 #   $total (Number) - Total distance adjusted, in CSS pixels.
-layout-scroll-anchoring-disabled-in-container = Zakotwiczenie przewijania zostało wyłączone w kontenerze przewijania z powodu zbyt wielu wielokrotnych korekcji ({ $adjustments }) przy zbyt małej całkowitej odległości (średnia { $average } px, całkowita { $total } px).
+layout-scroll-anchoring-disabled-in-container = Zakotwiczenie przewijania zostało wyłączone w kontenerze przewijania z powodu zbyt wielu kolejnych korekcji ({ $adjustments }) przy zbyt małej całkowitej odległości (średnia { $average } px, całkowita { $total } px).
 layout-forced-layout-start = Układ został wymuszony przed pełnym wczytaniem strony. Jeśli arkusze stylów nie są jeszcze wczytane, może spowodować to miganie treści bez nałożonych stylów.
 
 ## Reasons why an animation cannot be run on the compositor, displayed in the
@@ -93,7 +93,7 @@ css-property-inherits-invalid = Deskryptor dziedziczenia @property „{ $snippet
 
 css-ruleset-ignored-bad-selector = Zbiór reguł zignorowany z powodu błędnego selektora.
 css-selector-expected = Oczekiwano selektora.
-css-selector-dangling-combinator = Nieprawidłowy selektor funkcyjny.
+css-selector-dangling-combinator = Znak łączący bez wartości.
 css-class-selector-not-identifier = Oczekiwano identyfikatora dla selektora klasy, ale odnaleziono „{ $snippet }”.
 css-type-selector-not-type = Oczekiwano nazwy elementu lub „*”, ale odnaleziono „{ $snippet }”.
 css-unknown-namespace-prefix = Nieznany przedrostek przestrzeni nazw „{ $snippet }”.

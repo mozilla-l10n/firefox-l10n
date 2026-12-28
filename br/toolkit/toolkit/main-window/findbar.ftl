@@ -13,24 +13,24 @@ findbar-find-button-close =
     .tooltiptext = Serriñ ar varrenn glask
 findbar-highlight-all2 =
     .label = Sklêrijennañ pep tra
+    .tooltiptext = Sklerijennañ holl zegouezhioù ar frazenn
     .accesskey =
         { PLATFORM() ->
             [macos] S
            *[other] p
         }
-    .tooltiptext = Sklerijennañ holl zegouezhioù ar frazenn
 findbar-case-sensitive =
-    .label = Tirenneg
-    .accesskey = T
-    .tooltiptext = Klask en ur deurel evezh ouzh an direnneg
+    .label = Doujañ d’ar pennlizherennoù
+    .tooltiptext = Klask en ur deurel evezh ouzh ar pennlizherennoù
+    .accesskey = p
 findbar-match-diacritics =
     .label = Doujañ d’an tiredoù
-    .accesskey = D
     .tooltiptext = Klask en ur zoujañ d’an tiredoù ha d’an arouezennoù dibar (da skouer: pa vez klasket "stêr", ne vez ket diskouezet "ster")
+    .accesskey = D
 findbar-entire-word =
     .label = Gerioù a-bezh
-    .accesskey = G
     .tooltiptext = Klask war-lec'h gerioù a-bezh nemetken
+    .accesskey = G
 findbar-not-found = N'haller ket kavout ar frazenn
 findbar-wrapped-to-top = Tizhet eo bet dibenn ar bajenn, kenderc'hel diouzh ar c'hrec'h
 findbar-wrapped-to-bottom = Tizhet eo bet derou ar bajenn, kenderc'hel diouzh an diaz
@@ -52,20 +52,20 @@ findbar-entire-word-status =
 findbar-found-matches =
     .value =
         { $total ->
-            [one] Kenglotadenn { $current } eus { $total }
-            [two] Kenglotadenn { $current } eus { $total }
-            [few] Kenglotadenn { $current } eus { $total }
-            [many] Kenglotadenn { $current } eus { $total }
-           *[other] Kenglotadenn { $current } eus { $total }
+            [one] { $current } diwar { $total } disoc’h
+            [two] { $current } diwar { $total } zisoc’h
+            [few] { $current } diwar { $total } disoc’h
+            [many] { $current } diwar { $total } disoc’h
+           *[other] { $current } diwar { $total } disoc’h
         }
 # Variables:
 #   $limit (Number): Total count of matches allowed before counting stops
 findbar-found-matches-count-limit =
     .value =
         { $limit ->
-            [one] Muioc'h eget { $limit } c'henglotadur
-            [two] Muioc'h eget { $limit } genglotadur
-            [few] Muioc'h eget { $limit } c'henglotadur
-            [many] Muioc'h eget { $limit } a genglotadurioù
-           *[other] Muioc'h eget { $limit } kenglotadur
+            [one] Ouzhpenn { $limit } disoc’h
+            [two] Ouzhpenn { $limit } zisoc’h
+            [few] Ouzhpenn { $limit } disoc’h
+            [many] Ouzhpenn { $limit } disoc’h
+           *[other] Ouzhpenn { $limit } disoc’h
         }

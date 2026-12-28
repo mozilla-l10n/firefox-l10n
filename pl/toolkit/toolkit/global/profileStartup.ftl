@@ -8,7 +8,7 @@
 
 # Used as the title of the prompt, and as the label of the button closing
 # the running copy of the application.
-profile-locked-title = Zamknij program { -brand-product-name }
+profile-locked-title = Zamknij { -brand-product-name(case: "acc") }
 # Displayed when the running copy of the application can’t be closed
 # automatically.
 profile-locked-message =
@@ -27,7 +27,7 @@ profile-locked-unlocker-message =
 ## Prompt displayed at startup when the profile can’t be found.
 
 profile-missing-title = Brak profilu
-profile-missing-message = Nie udało się wczytać profilu „{ -brand-product-name }”. Może być niedostępny lub usunięty.
+profile-missing-message = Nie udało się wczytać profilu programu { -brand-product-name }. Może być niedostępny lub usunięty.
 
 ## Prompts displayed at startup when the encryption state of the profile
 ## databases (database-at-rest encryption) doesn’t match the configuration
