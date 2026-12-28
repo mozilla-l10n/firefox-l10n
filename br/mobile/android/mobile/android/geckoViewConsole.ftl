@@ -13,7 +13,7 @@ console-stacktrace-anonymous-function = <dizanv>
 console-stacktrace = Roud an torn eus { $filename }, arc'hwel { $functionName }, linenn { $lineNumber }.
 # Variables:
 #   $name (String): user-defined name for the timer
-console-timer-start = { $name } : munuter loc'het
+console-timer-start = { $name }: munuter loc’het
 # This string is used to display the result of the console.timeEnd() call.
 #
 # Variables:

@@ -19,6 +19,14 @@ experimental-features-newtab-widget-lists =
     .label = Rolloù war { -firefox-home-brand-name }
 experimental-features-newtab-widget-lists-new =
     .label = Rolloù
+# Timer Widget
+experimental-features-newtab-widget-timer =
+    .label = Munuter war ar { -firefox-home-brand-name }
+experimental-features-newtab-widget-timer-new =
+    .label = Munuter
+# Lists and Timer Widget (Combined)
+experimental-features-newtab-widget-lists-and-timer =
+    .label = Rolloù ha munuterioù war { -firefox-home-brand-name }
 # Picture of the Day Widget
 experimental-features-newtab-widget-picture-of-the-day =
     .label = Skeudenn an deiz

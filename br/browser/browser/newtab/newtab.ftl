@@ -56,6 +56,9 @@ home-prefs-content-header =
     .label = { -firefox-home-brand-name }
 home-prefs-search-header2 =
     .label = Klask
+# Timer is a widget on New Tab, similar to the Pomodoro timer.
+home-prefs-timer-header =
+    .label = Munuter
 home-prefs-firefox-logo-header =
     .label = Logo { -brand-short-name }
 # Variables:
@@ -560,6 +563,8 @@ newtab-custom-row-selector2 =
         }
 newtab-recommended-stories-toggle =
     .label = Pennadoù erbedet
+newtab-custom-widget-timer-toggle =
+    .label = Munuter
 newtab-custom-widget-picture-toggle =
     .label = Skeudenn an deiz
 newtab-custom-widget-search-toggle =
@@ -921,7 +926,13 @@ newtab-widget-section-feedback = Roit hoc’h ali
 
 ## Strings introduced by the Nova redesign of the Timer widget
 
+newtab-widget-timer-notification-title = Munuter
 newtab-widget-timer-menu-learn-more = Gouzout hiroc’h
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-widget-timer-open-menu-button =
+    .aria-label = Digeriñ lañser ar munuter
+    .title = Digeriñ lañser ar munuter
 newtab-daily-briefing-card-menu-dismiss = Argas
 # Variables:
 #   $minutes (number) - Time since the feed has been refreshed
@@ -935,6 +946,8 @@ newtab-promo-card-dismiss-button =
 
 ## Strings introduced by the Nova redesign of the Timer widget
 
+newtab-widget-timer-pause-aria =
+    .aria-label = Ehan ar munuter
 # Variables:
 #   $minutes (number) - The currently selected timer duration in minutes
 newtab-widget-timer-spinbutton-name =
@@ -946,6 +959,11 @@ newtab-widget-timer-spinbutton-name =
             [many] { $minutes } vunutenn
            *[other] { $minutes } a vunutennoù
         }
+newtab-widget-timer-mode-group =
+    .aria-label = Mod ar munuter
+# Context-menu item to hide the Timer widget. Replaces the shared "Hide widget"
+# copy with a widget-specific string per the Nova design.
+newtab-widget-timer-menu-hide = Kuzhat ar munuter
 
 ##
 
