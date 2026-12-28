@@ -636,6 +636,7 @@ newtab-widget-about-updated-label = Oppdatert
 # Variables:
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = KI kan gjere feil. Sjekk at widgeten din fungerer som venta.
 newtab-widget-about-close-button = Lat att
 
 ## Strings for the navigable panels that new tab content area can be
@@ -1161,6 +1162,15 @@ newtab-wallpaper-firefox-sky-light = Lyse åsar under ein mjuk himmel
 # by in your language, if it has one: in Welsh, “CPD Wrecsam”.
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = Wrexham AFC-våpenskjoldet på raud bakgrunn
+
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit flyt på ein badering i eit basseng på dagtid, med solbriller på
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit flyt på ein badering i eit basseng om natta, med solbriller på
 
 ## Firefox
 

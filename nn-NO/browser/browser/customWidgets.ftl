@@ -92,6 +92,8 @@ widget-composer-examples-intro = Start med desse døma, eller skriv dine eigne�
 
 widget-composer-tip =
     .heading = Fleire detaljar gir betre widgetar
+widget-composer-tip-describe = Beskriv kva han skal gjere og vise, til dømes «Hald oversikt over lesinga mi, og byrj med Dracula. Vis kor langt eg har lese og vurderingane mine.»
+widget-composer-tip-refine = Du kan halde fram med å finjustere widgeten din etter at han er oppretta.
 
 ##
 
@@ -115,8 +117,11 @@ widget-placeholder-dismiss-button =
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
 widget-studio-sign-in-title = Logg inn for å opprette tilpassa widgetar
+widget-studio-sign-in-description = Lag nyttige verktøy for startsida eller sidestolpen.
 widget-studio-sign-in-button =
     .label = Logg inn
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = Ei vaneoversikt med kalender
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Denne månaden
 

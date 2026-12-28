@@ -199,6 +199,8 @@ tab-groups-2026-onboarding-cta-button = Lag ei gruppe
 ## user has allowed, even while the browser is closed.
 
 closed-browser-notifications-callout-title = Få nettstadvarsel når { -brand-short-name } er attlaten
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = Nettstadar du gir løyve til, kan no sende varsel sjølv når { -brand-short-name } er attlaten. <a data-l10n-name="learn-more">Les meir</a>
 # Opens the notification settings.
 closed-browser-notifications-callout-manage-button = Handsam
 # Stops notifications from being delivered while the browser is closed.
