@@ -40,7 +40,7 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (diretiva Report-
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
 csp-trusted-types-policy-violation = Content-Security-Policy: A configuração da página bloqueou a criação de uma diretiva Trusted Types porque ela viola a seguinte diretiva: “{ $directive }“
-csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (diretiva Report-Only) As configurações da página podem impedir a criação de uma diretiva Trusted Types  porque ela viola a seguinte diretiva: “{ $directive }“
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (diretiva Report-Only) As configurações da página podem impedir a criação de uma diretiva Trusted Types porque ela viola a seguinte diretiva: “{ $directive }“
 
 ##
 

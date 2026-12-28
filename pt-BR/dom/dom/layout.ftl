@@ -50,9 +50,9 @@ layout-compositor-animation-warning-non-scaling-stroke = Animações de ‘trans
 layout-compositor-animation-warning-transform-svg = Animações de ‘transform’ em elementos com transformações SVG não podem ser executadas no compositor
 layout-compositor-animation-warning-transform-frame-inactive = Animação não pode ser executada no compositor porque o frame não foi marcado como ativo para animação ‘transform’
 layout-compositor-animation-warning-transform-blocked-by-important-rules = Animação de transformação não pode ser executada no compositor porque propriedades relacionadas a transformação estão sobrescritas por regras !important
-layout-compositor-animation-warning-opacity-frame-inactive = Animação não pode ser executada no compositor porque o frame não foi marcado como ativo para animação 'opacity'
+layout-compositor-animation-warning-opacity-frame-inactive = Animação não pode ser executada no compositor porque o frame não foi marcado como ativo para animação ‘opacity’
 layout-compositor-animation-warning-has-rendering-observer = Animação não pode ser executada no compositor porque o elemento tem observadores de renderização (-moz-element ou SVG clipping/masking)
-layout-compositor-animation-warning-has-current-color = Animações de ‘background-color’ não podem ser executadas no compositor com keyframe 'current-color'.
+layout-compositor-animation-warning-has-current-color = Animações de ‘background-color’ não podem ser executadas no compositor com keyframe ‘current-color’.
 layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animações de uma potencial âncora e seus ancestrais não podem ser executadas no compositor
 
 ## CSS parser errors, reported in the web console.
@@ -104,7 +104,7 @@ css-unknown-namespace-prefix = Prefixo de namespace desconhecido ‘{ $snippet }
 css-attribute-name-expected = Esperado identificador de nome de atributo, mas encontrou ‘{ $snippet }’.
 css-attribute-name-or-namespace-expected = Esperado nome de atributo ou namespace, mas encontrou ‘{ $snippet }’.
 css-attribute-selector-no-bar = Esperado ‘|’, mas encontrou ‘{ $snippet }’.
-css-attribute-selector-unexpected-token = Token não esperado em seletor de atributo:  ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Token não esperado em seletor de atributo: ‘{ $snippet }’.
 css-attribute-selector-bad-value = Esperado identificador ou string de valor em seletor de atributo, mas encontrou ‘{ $snippet }’.
 css-pseudo-selector-bad-name = Esperado identificador de pseudo-classe ou pseudo-elemento, mas encontrou ‘{ $snippet }’.
 css-pseudo-selector-end-or-user-action = Esperado término de seletor ou uma pseudo-classe de ações do usuário após pseudo-elemento, mas encontrou ‘{ $snippet }’.

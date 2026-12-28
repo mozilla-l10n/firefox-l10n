@@ -67,7 +67,7 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 ## Deprecated web APIs.
 
 dom-deprecated-components = O objeto Components está obsoleto. Será removido em breve.
-dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName e CSSContainerRule.containerQuery não têm suporte para múltiplas condições. Em vez disso, use CSSContainerRule. conditions.
+dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName e CSSContainerRule.containerQuery não têm suporte para múltiplas condições. Em vez disso, use CSSContainerRule.conditions.
 dom-deprecated-node-iterator-detach = Chamar detach() em um NodeIterator não produz mais efeito.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = Ignorando get ou set de propriedade que tem [LenientThis] porque o objeto “this” está incorreto.
