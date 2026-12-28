@@ -86,6 +86,7 @@ aiwindow-website-chip-remove-button =
 ## Firstrun onboarding
 
 aiwindow-firstrun-title = Donemat war { -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = Dibabit ur patrom evit kregiñ ganti
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = Herrek: { $shortName }
 # $shortName (string) - The short name of the model version

@@ -56,6 +56,7 @@ item-history-and-downloads-description3 = Roll al lec’hiennoù gweladennet hag
 item-history-and-downloads =
     .label = Roll istor ar merdeiñ hag ar pellgargadurioù
     .accesskey = i
+item-history-and-downloads-description2 = Skarzhañ a ra roll istor al lec’hiennoù hag ar pellgargadurioù
 item-cookies =
     .label = Toupinoù
     .accesskey = o
