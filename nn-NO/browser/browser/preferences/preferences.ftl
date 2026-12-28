@@ -146,6 +146,9 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrollerer korleis { -brand-short-name } koplar til internett.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> styrer innstillingane dine for DNS-over-HTTPS.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -234,6 +237,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = Spør før attlating av fleire faner
     .accesskey = S
+ask-on-close-multiple-tabs-pbmode =
+    .label = Spør før attlating av fleire faner i private vindauge
+    .accesskey = p
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -1065,6 +1071,9 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Legg til nettstad
     .accesskey = L
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = Inkludert underdomene
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
 containers-site-edit-button =
@@ -1939,6 +1948,12 @@ notifications-list-header-state = Tillat varsel
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Nettstadar
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Varsel for { $site }
 # Removes the website's stored decision, so it may ask again on a future visit.
 # Variables:
 #   $site (string) - Host of the website to remove, e.g. "example.com".
@@ -1974,6 +1989,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = Alltid
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = Når { -brand-short-name } er open
 notifications-option-never =
     .label = Aldri
 # The website can send notifications. Used when notifications cannot be
@@ -1990,6 +2008,7 @@ notifications-option-allow =
 
 notifications-announce-always = { $site } sett til «Alltid»
 notifications-announce-allow = { $site } sett til «Tillat»
+notifications-announce-when-open = { $site } sett til «Når { -brand-short-name } er open»
 notifications-announce-never = { $site } sett til «Aldri»
 notifications-announce-removed = { $site } fjerna
 

@@ -125,6 +125,10 @@ ipprotection-holiday-promo-primary-button = Opne VPN
 ipprotection-holiday-promo-secondary-button = Ignorer
 ipprotection-holiday-promo-title-1 = Få uavgrensa VPN fram til 31. januar
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Uavgrensa VPN-data sluttar 31. januar
+
 ## Panel
 
 # Also used for the callout shown in private browsing

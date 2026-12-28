@@ -601,6 +601,10 @@ newtab-widget-wrexhamafc-menu-wallpapers = Bakgrunnsbilde
 ## Custom widgets, which people create by describing them in the Custom
 ## Widgets sidebar.
 
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = Bygg din første tilpassa widget
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Opprett ein widget
@@ -621,10 +625,17 @@ newtab-widget-section-create-widget-button =
 # Context menu item that opens the About dialog for a custom widget.
 newtab-widget-about-menu-item = Om denne widgeten
 newtab-widget-about-title = Om denne tilpassa widgeten
+newtab-widget-about-description-label = Slik beskreiv du denne widgeten
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Laga
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 # Followed, on a new line, by the widget’s last update date
 newtab-widget-about-updated-label = Oppdatert
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 newtab-widget-about-close-button = Lat att
 
 ## Strings for the navigable panels that new tab content area can be
@@ -1911,6 +1922,9 @@ newtab-nova-customization-callout-primary-button =
 ## the summer variant in the Southern Hemisphere, where New Year’s falls in
 ## summer.
 
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = Nye bakgrunnsbilde for ein koseleg vinter
 newtab-seasonal-wallpaper-callout-explore-button =
     .label = Utforsk bakgrunnsbilde
 
