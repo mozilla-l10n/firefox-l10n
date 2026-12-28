@@ -40,12 +40,12 @@ layout-forced-layout-start = Układ został wymuszony przed pełnym wczytaniem s
 # Variables:
 #   $frameArea (Number) - Area of the frame, in pixels.
 #   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
-layout-compositor-animation-warning-content-too-large-area = Animacja nie może zostać uruchomiona w kompozytorze, ponieważ obszar ramki ({ NUMBER($frameArea, useGrouping: "false") }) jest zbyt duży w odniesieniu do „viewport“ (większy od { NUMBER($limitArea, useGrouping: "false") })
+layout-compositor-animation-warning-content-too-large-area = Animacja nie może zostać uruchomiona w kompozytorze, ponieważ obszar ramki ({ NUMBER($frameArea, useGrouping: "false") }) jest zbyt duży w odniesieniu do „viewport” (większy od { NUMBER($limitArea, useGrouping: "false") })
 # Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
-layout-compositor-animation-warning-content-too-large = Animacja nie może zostać uruchomiona w kompozytorze, ponieważ rozmiar ramki ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) jest zbyt duży w odniesieniu do „viewport“ (większy od { NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) lub przekracza największą dozwoloną wartość ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-content-too-large = Animacja nie może zostać uruchomiona w kompozytorze, ponieważ rozmiar ramki ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) jest zbyt duży w odniesieniu do „viewport” (większy od { NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) lub przekracza największą dozwoloną wartość ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
 layout-compositor-animation-warning-non-scaling-stroke = Animacje „transform” treści zawierających nieskalowalne kreski nie mogą zostać uruchomione w kompozytorze
 layout-compositor-animation-warning-transform-svg = Animacje „transform” elementów z przekształceniami SVG nie mogą zostać uruchomione w kompozytorze
 layout-compositor-animation-warning-transform-frame-inactive = Animacje nie mogą zostać uruchomione w kompozytorze, ponieważ ramka nie została oznaczona jako aktywna dla animacji „transform”
@@ -112,7 +112,7 @@ css-never-matching-host-selector = Selektor :host w „{ $snippet }” nie jest
 ## $snippet is the CSS source text of the media rule.
 
 css-media-query-unexpected-operator = Nieoczekiwany operator na liście mediów.
-css-media-query-unexpected-token = Nieoczekiwana wartość „{ $snippet }” na liście mediów.
+css-media-query-unexpected-token = Nieoczekiwany token „{ $snippet }” na liście mediów.
 css-media-query-expected-feature-name = Oczekiwano nazwy cechy mediów, ale odnaleziono „{ $snippet }”.
 css-media-query-min-max-without-value = Cechy mediów zaczynające się na min- i max- muszą mieć wartość.
 css-media-query-invalid-feature-value = Odnaleziono nieprawidłową wartość cechy mediów.

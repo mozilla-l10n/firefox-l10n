@@ -53,3 +53,7 @@ about-translations-select-label =
     .label = Diuzañ ur yezh
 # A message displayed in the target-language output area while waiting for the translation to complete.
 about-translations-translating-message = O treiñ…
+# The title attribute for the swap languages button, which swaps the selected
+# source and target languages, reversing the direction of translation.
+about-translations-swap-languages =
+    .title = Eskemmañ ar yezhoù

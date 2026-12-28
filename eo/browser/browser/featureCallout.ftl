@@ -173,7 +173,7 @@ windows-10-eos-sync-callout-primary-advance-button-label = Antaŭen
 
 ## Link Preview Onboarding message callout strings
 
-link-preview-onboarding-callout-title = Nova: Alklaku kaj premu longe por antaŭvidi ligilojn
+link-preview-onboarding-callout-title = Nova: Alklaku kaj premu longe por antaŭmontri ligilojn
 link-preview-onboarding-callout-description = Vidu mallongan priskribon, taksitan tempon de legado, kaj aliajn aferojn por decidi ĉu indas viziti la ligilon. Tio atingeblas ankaŭ per dekstra alklako.
 
 ## Tab Groups Onboarding Strings

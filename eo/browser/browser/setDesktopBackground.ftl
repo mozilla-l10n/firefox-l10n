@@ -10,7 +10,7 @@ open-desktop-prefs =
     .label = Malfermi preferojn de labortablo
 set-desktop-background-downloading =
     .label = Konservado de bildo…
-set-background-preview-unavailable = Antaŭvido ne disponebla
+set-background-preview-unavailable = Antaŭmontro ne disponebla
 # Name of the file that will be used as the desktop background. The
 # extension ".png" is added by the browser.
 set-desktop-background-filename = Labortabla fono

@@ -16,7 +16,7 @@ content-sharing-tabs-title =
        *[other] { $count } langetoj
     }
 content-sharing-modal-view-page-2 =
-    .label = Antaŭvidi paĝon
+    .label = Antaŭmontri paĝon
 content-sharing-modal-copy-link =
     .label = Kopii ligilon
 content-sharing-modal-generating-page =

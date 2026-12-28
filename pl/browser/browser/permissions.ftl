@@ -16,10 +16,10 @@ perm-geolocation-share-with-file = Czy udostępnić temu lokalnemu plikowi infor
 perm-geolocation-share-with-site-unsafe-delegation = Czy zezwolić witrynie „{ $host }” na udostępnienie dostępu do informacji o położeniu witrynie „{ $thirdParty }”?
 # Shown below the prompt message when the operating system will display its
 # own permission dialog after the user clicks Allow.
-perm-geolocation-system-will-request-permission = System poprosi o udzielenie tego uprawnienia przeglądarce { -brand-short-name }.
+perm-geolocation-system-will-request-permission = System poprosi o udzielenie tego uprawnienia { -brand-short-name(case: "dat") }.
 # Shown below the prompt message when the operating system settings don’t
 # allow the browser to access the location.
-perm-geolocation-needs-system-setting = Spowoduje to otwarcie systemowych ustawień położenia. Udziel przeglądarce { -brand-short-name } uprawnienie do korzystania z informacji o położeniu.
+perm-geolocation-needs-system-setting = Spowoduje to otwarcie systemowych ustawień położenia. Udziel { -brand-short-name(case: "dat") } uprawnienia do korzystania z informacji o położeniu.
 # Label of the checkbox used to make the user’s choice permanent.
 perm-geolocation-remember = Pamiętaj tę decyzję
 perm-geolocation-allow =

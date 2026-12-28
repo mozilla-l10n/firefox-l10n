@@ -349,6 +349,7 @@ support-printing-prefs-value = Talvoud
 
 ## Remote Settings sections
 
+support-remote-settings-status = Stad
 support-remote-settings-status-ok = Mat eo
 # Status when synchronization is not working.
 support-remote-settings-status-broken = N’ez a ket en-dro
@@ -366,3 +367,8 @@ support-remote-features-status = Statud
 ## Pointing devices
 
 pointing-device-mouse = Logodenn
+pointing-device-touchscreen = Skramm touch
+
+## Content Analysis (DLP)
+
+content-analysis-active = Oberiant

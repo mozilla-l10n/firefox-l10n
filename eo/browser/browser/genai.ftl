@@ -278,7 +278,7 @@ link-preview-optin-title = Ĉu pli da informo pere de AI?
 # Message that appears when user is shown the opt-in flow for link previews
 link-preview-optin-message = { -brand-short-name } uzas AI por legi la komencon de la paĝo kaj eltiri kelkajn ĉefajn punktojn. Por protekti vian privatecon, tiuj agoj okazas surloke, en via aparato.
 # Onboarding card title for long press
-link-preview-onboarding-title-long-press = Nova: longe alklaku ligilon por havi antaŭvidon
+link-preview-onboarding-title-long-press = Nova: longe alklaku ligilon por havi antaŭmontron
 # Onboarding card description for long press
 link-preview-onboarding-description-long-press = Vidu mallonga priskribon, taksitan tempon de legado, kaj aliajn aferojn por decidi ĉu indas viziti la ligilon. Tio atingeblas ankaŭ per dekstra alklako.
 # Header for the key points section
@@ -291,7 +291,7 @@ link-preview-setup = Agordo antaŭ unua uzo • <strong>{ $progress }%</strong>
 # Message indicating faster performance after initial setup
 link-preview-setup-faster-next-time = Venontfoje vi vidos ĉefajn punktojn pli rapide.
 # Onboarding card See a preview button
-link-preview-onboarding-button = Montri antaŭvidon
+link-preview-onboarding-button = Montri antaŭmontron
 # Onboarding card Close button
 link-preview-onboarding-close = Fermi
 # Title for the first-time setup modal

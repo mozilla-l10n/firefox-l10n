@@ -80,7 +80,7 @@ memory-snapshot-save = Zapisz
 memory-snapshot-delete-button =
     .title = Usuń
 # Title of the file picker used to save a snapshot to disk.
-memory-snapshot-save-window-title = Zapisywanie zrzut stosu
+memory-snapshot-save-window-title = Zapisywanie zrzutu stosu
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = Import zrzutu stosu
 

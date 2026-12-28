@@ -656,7 +656,7 @@ newtab-topsites-clear-input =
 newtab-topsites-cancel-button = Nuligi
 newtab-topsites-delete-history-button = Forigi el historio
 newtab-topsites-save-button = Konservi
-newtab-topsites-preview-button = Antaŭvidi
+newtab-topsites-preview-button = Antaŭmontri
 newtab-topsites-add-button = Aldoni
 
 ## Top Sites - Delete history confirmation dialog.
