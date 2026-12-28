@@ -65,7 +65,7 @@ accessibility-infobar-contrast-label = Kontrast:
 # large text.
 accessibility-infobar-contrast-label-large-text = Kontrast (duży tekst):
 # Displayed instead of the contrast ratio when it can’t be calculated.
-accessibility-infobar-contrast-error = nie udało się określić
+accessibility-infobar-contrast-error = Nie można obliczyć
 
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.

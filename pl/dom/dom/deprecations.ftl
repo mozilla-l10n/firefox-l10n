@@ -9,21 +9,21 @@ dom-deprecated-capture-events = Korzystanie z metody „captureEvents()” jest
 dom-deprecated-release-events = Korzystanie z metody „releaseEvents()” jest przestarzałe. Aby uaktualnić kod, użyj metody DOM 2 „removeEventListener()”. Więcej informacji: { $url }
 dom-deprecated-sync-xml-http-request = Użycie synchronicznej wersji metody XMLHttpRequest w głównym wątku jest przestarzałe z powodu szkodliwych efektów ubocznych. Więcej informacji można znaleźć na stronie { $url }
 dom-deprecated-draw-window = Korzystanie z metody drawWindow z CanvasRenderingContext2D jest przestarzałe. Zamiast niej należy używać API rozszerzeń tabs.captureTab. Więcej informacji: { $url }
-dom-deprecated-element-set-capture = Element.setCapture() jest przestarzałe. Zamiast tego należy używać Element.setPointerCapture(). Więcej informacji: { $url }
-dom-deprecated-element-release-capture = Element.releaseCapture() jest przestarzałe. Zamiast tego należy używać Element.releasePointerCapture(). Więcej informacji: { $url }
-dom-deprecated-document-release-capture = Document.releaseCapture() jest przestarzałe. Zamiast tego należy używać Element.releasePointerCapture(). Więcej informacji: { $url }
+dom-deprecated-element-set-capture = Element.setCapture() jest przestarzałe. Zamiast tego należy korzystać z Element.setPointerCapture(). Więcej informacji: { $url }
+dom-deprecated-element-release-capture = Element.releaseCapture() jest przestarzałe. Zamiast tego należy korzystać z Element.releasePointerCapture(). Więcej informacji: { $url }
+dom-deprecated-document-release-capture = Document.releaseCapture() jest przestarzałe. Zamiast tego należy korzystać z Element.releasePointerCapture(). Więcej informacji: { $url }
 dom-deprecated-svg-use-inline-event-handler = Wbudowane procedury obsługi zdarzeń w elementach sklonowanych przez element <use> pliku SVG nie działają jednakowo we wszystkich przeglądarkach. Więcej informacji: { $url }
 dom-deprecated-xslt = Obsługa XSLT zostanie wkrótce usunięta z tej przeglądarki. { $url } zawiera więcej informacji
 dom-deprecated-idb-object-store-moz-get-all = IDBObjectStore.mozGetAll() jest przestarzałe. Zamiast tego należy używać IDBObjectStore.getAll().
-dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() jest przestarzałe. Zamiast tego należy używać IDBIndex.getAll().
-dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() jest przestarzałe. Zamiast tego należy używać IDBIndex.getAllKeys().
-dom-deprecated-moz-orientation = Metoda „mozOrientation” jest przestarzała. Zamiast niej należy korzystać z „orientation.type”.
-dom-deprecated-moz-orientation-change = Metoda „onmozorientationchange” jest przestarzała. Zamiast niej należy korzystać z „orientation.onchange”.
-dom-deprecated-moz-lock-orientation = Metoda „mozLockOrientation()” jest przestarzała. Zamiast niej należy korzystać z „orientation.lock()”.
-dom-deprecated-moz-unlock-orientation = Metoda „mozUnlockOrientation()” jest przestarzała. Zamiast niej należy korzystać z „orientation.unlock()”.
-dom-deprecated-gamepad-hand = Niestandardowa własność „Gamepad.hand” jest przestarzała.
-dom-deprecated-gamepad-haptic-actuators = Niestandardowa własność „Gamepad.hapticActuators” jest przestarzała.
-dom-deprecated-gamepad-pose = Niestandardowa własność „Gamepad.pose” jest przestarzała.
+dom-deprecated-idb-index-moz-get-all = IDBIndex.mozGetAll() jest przestarzałe. Zamiast tego należy korzystać z IDBIndex.getAll().
+dom-deprecated-idb-index-moz-get-all-keys = IDBIndex.mozGetAllKeys() jest przestarzałe. Zamiast tego należy korzystać z IDBIndex.getAllKeys().
+dom-deprecated-moz-orientation = mozOrientation jest przestarzałe. Zamiast tego należy korzystać z orientation.type.
+dom-deprecated-moz-orientation-change = onmozorientationchange jest przestarzałe. Zamiast tego należy korzystać z orientation.onchange.
+dom-deprecated-moz-lock-orientation = mozLockOrientation() jest przestarzałe. Zamiast tego należy korzystać z orientation.lock().
+dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() jest przestarzałe. Zamiast tego należy korzystać z orientation.unlock().
+dom-deprecated-gamepad-hand = Niestandardowa własność Gamepad.hand jest przestarzała.
+dom-deprecated-gamepad-haptic-actuators = Niestandardowa własność Gamepad.hapticActuators jest przestarzała.
+dom-deprecated-gamepad-pose = Niestandardowa własność Gamepad.pose jest przestarzała.
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
@@ -65,10 +65,10 @@ dom-deprecated-testing-attribute = TestingDeprecatedInterface.deprecatedAttribut
 ## Deprecated web APIs.
 
 dom-deprecated-components = Obiekt Components jest przestarzały. Zostanie wkrótce usunięty.
-dom-deprecated-css-container-rule-single-condition = „CSSContainerRule.containerName” i „CSSContainerRule.containerQuery” nie obsługują wielu warunków. Zamiast tego należy używać „CSSContainerRule.conditions”.
-dom-deprecated-node-iterator-detach = Wywołanie „detach()” na obiekcie typu NodeIterator jest obecnie bezskuteczne.
+dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName i CSSContainerRule.containerQuery nie obsługują wielu warunków. Zamiast tego należy korzystać z CSSContainerRule.conditions.
+dom-deprecated-node-iterator-detach = Wywołanie detach() na obiekcie typu NodeIterator jest obecnie bezskuteczne.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
-dom-deprecated-lenient-this = Zignorowano pobranie lub ustawienie własności mającej „[LenientThis]”, ponieważ obiekt „this” jest nieprawidłowy.
+dom-deprecated-lenient-this = Zignorowano pobranie lub ustawienie własności mającej [LenientThis], ponieważ obiekt „this” jest nieprawidłowy.
 dom-deprecated-window-controllers = Metoda „window.controllers”/„Controllers” jest przestarzała. Nie należy używać jej do wykrywania agenta użytkownika.
 dom-deprecated-import-xul-into-content = Importowanie węzłów XUL do treści dokumentu jest przestarzałe — funkcja może zostać wkrótce usunięta.
 dom-deprecated-install-trigger = InstallTrigger jest przestarzałe i zostanie usunięte w przyszłości.
