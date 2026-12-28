@@ -6,6 +6,7 @@ report-broken-site-mainview-title = Rapporter problem med ein nettstad
 report-broken-site-panel-header =
     .label = Rapporter problem med ein nettstad
     .title = Rapporter problem med ein nettstad
+report-broken-site-panel-intro-text2 = Rapporten din hjelper oss med å forbetre { -brand-product-name } for alle.
 report-broken-site-panel-intro-text = Rapporten din hjelper oss med å forstå og fikse problem i { -brand-product-name } for å gjere det betre for alle.
 report-broken-site-panel-learn-more-link = Les meir
 # Label above the address of the page being reported.
@@ -34,6 +35,8 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = Noko anna
 report-broken-site-panel-instructions-other = Beskriv problemet i detalj for å hjelpe oss med å undersøkje saka.
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = Beskriv problemet i detalj (valfritt)
 report-broken-site-panel-instructions-other-optional = Beskriv problemet i detalj for å hjelpe oss med å undersøkje saka. (valfritt)
 report-broken-site-panel-description2 =
     .placeholder = Kva skjedde? Kva forventa du skulle skje? Oppgi framgangsmåten for å attskape problemet.

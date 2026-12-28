@@ -7,6 +7,7 @@
 ## sleep or starts the screen saver, or after the user presses the shortcut to
 ## lock windows.
 
+window-lock-private-title = Private vindauge er låste
 window-lock-unlock-button =
     .label = Lås opp
 # Title of the Windows authentication prompt when unlocking browser windows.

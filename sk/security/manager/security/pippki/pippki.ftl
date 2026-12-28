@@ -31,7 +31,7 @@ reset-primary-password-window2 =
     .title = Zmena hlavného hesla
 reset-password-button-label =
     .label = Obnoviť
-reset-primary-password-text = Ak zmeníte svoje hlavné heslo, všetky uložené heslá, údaje formulárov, osobné certifikáty a súkromné kľúče budú vymazané. Naozaj chcete zmeniť svoje hlavné heslo?
+reset-primary-password-text = Ak obnovíte svoje hlavné heslo, všetky uložené webové a e‑mailové heslá, osobné certifikáty a súkromné kľúče budú zabudnuté. Naozaj chcete obnoviť svoje hlavné heslo?
 pippki-reset-password-confirmation-title = Obnovenie hlavného hesla
 pippki-reset-password-confirmation-message = Vaše hlavné heslo bolo zmenené.
 

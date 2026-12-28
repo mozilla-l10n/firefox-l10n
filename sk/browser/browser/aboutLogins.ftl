@@ -26,8 +26,8 @@ about-logins-menu-menuitem-remove-all-logins2 = Odstrániť všetky heslá…
 about-logins-menu-menuitem-delete-all-logins = Odstrániť všetky heslá…
 menu-menuitem-preferences =
     { PLATFORM() ->
-        [windows] Možnosti
-       *[other] Možnosti
+        [windows] Nastavenia
+       *[other] Nastavenia
     }
 about-logins-menu-menuitem-help = Pomocník
 

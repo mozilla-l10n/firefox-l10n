@@ -839,7 +839,12 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } har nåd
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } behandlar akkurat no for mange førespurnadar. Oppgåva prøver på nytt ved neste planlagde kontroll.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } blokkerte mellombels førespurnadar frå tilkoplinga di. Oppgåva prøver på nytt ved neste planlagde kontroll.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blokkerte denne førespurnaden av tryggingsgrunnar. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } klarte ikkje å behandle denne førespurnaden. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } har nådd bruksgrensa. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-content-extraction = Klarte ikkje å lese denne sida — ho kan vere flytta eller sletta. Sjekk adressa som er lagra i denne oppgåva.
 smartwindow-tasks-history-error-canceled = Du stoppa denne kontrollen før han var ferdig, så ingenting vart samanlikna.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } vart attlaten medan denne kontrollen gjekk føre seg, så ingenting vart samanlikna. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } klarte ikkje å få kontakt med tenesta som les nettsider. Ingenting vart samanlikna. Oppgåva prøver på nytt ved neste planlagde kontroll.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

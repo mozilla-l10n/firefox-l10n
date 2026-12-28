@@ -602,7 +602,7 @@ smartwindow-tasks-form-condition =
     .label = Upozorniť ma, keď
     .placeholder =
         Príklady:
-        Nové slúchadlá JBL Tune 670NC do 50 dolárov (nerepasované).
+        Nové slúchadlá JBL Tune 670NC do 50 € (nerepasované).
         Recept na lasagne sa nachádza na domovskej stránke blogu.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored

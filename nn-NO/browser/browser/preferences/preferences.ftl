@@ -2267,6 +2267,8 @@ preferences-doh-header2 =
 preferences-doh-heuristic-policy = { -brand-short-name } vert administrert av organisasjonen din.
 preferences-doh-heuristic-vpn = Eit VPN er i bruk.
 preferences-doh-heuristic-proxy = Ein proxy er i bruk.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Systemet ditt har reglar i tabellen over namneløysingspolicyar (NRPT).
 
 ## Connection and software security section
 
