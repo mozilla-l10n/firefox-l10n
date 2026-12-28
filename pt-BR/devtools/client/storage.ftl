@@ -81,7 +81,7 @@ storage-table-headers-extension-storage-area = Área de armazenamento
 
 storage-tree-labels-cookies = Cookies
 storage-tree-labels-local-storage = Armazenamento local
-storage-tree-labels-session-storage = Armazenagem de sessão
+storage-tree-labels-session-storage = Armazenamento de sessão
 storage-tree-labels-indexed-db = Indexed DB
 storage-tree-labels-cache = Armazenamento em cache
 storage-tree-labels-extension-storage = Armazenamento de extensão
