@@ -609,6 +609,19 @@ newtab-widget-wrexhamafc-menu-wallpapers = Tapety
 
 ## “About” dialog showing information on a custom widget.
 
+newtab-widget-about-title = Informácie o tejto miniaplikácii
+newtab-widget-about-description-label = Váš opis tejto miniaplikácie
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Dátum vytvorenia
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Aktualizovaná
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = Umelá inteligencia môže robiť chyby. Overte, či miniaplikácia funguje podľa očakávaní.
 newtab-widget-about-close-button = Zavrieť
 
 ## Strings for the navigable panels that new tab content area can be

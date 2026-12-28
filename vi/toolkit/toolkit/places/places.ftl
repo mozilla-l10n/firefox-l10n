@@ -18,7 +18,13 @@ places-organizer-query-all-bookmarks = Tất cả dấu trang
 
 places-history-age-today = Hôm nay
 places-history-age-yesterday = Hôm qua
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days = { $days } ngày qua
 places-history-age-this-month = Tháng này
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months = Cũ hơn { $months } tháng
 
 ##
 

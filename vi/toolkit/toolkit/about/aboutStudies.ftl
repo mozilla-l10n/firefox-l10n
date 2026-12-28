@@ -6,6 +6,11 @@ about-studies-page-title = Nghiên cứu
 about-studies-status-enabled = Đây là gì? { -brand-short-name } có thể cài đặt và chạy các nghiên cứu theo thời gian.
 about-studies-status-disabled = Đây là danh sách các nghiên cứu mà bạn đã tham gia. Không có nghiên cứu mới nào sẽ chạy.
 about-studies-learn-more = Tìm hiểu thêm
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Cập nhật cài đặt
+       *[other] Cập nhật tuỳ chỉnh
+    }
 about-studies-list-no-studies = Bạn đã không tham gia vào bất kỳ nghiên cứu nào.
 # Title above a list of active studies
 about-studies-list-active-title = Nghiên cứu đang hoạt động

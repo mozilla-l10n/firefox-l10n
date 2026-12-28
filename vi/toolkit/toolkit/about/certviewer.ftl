@@ -71,6 +71,9 @@ certificate-viewer-timestamp = Dấu thời gian
 certificate-viewer-value = Giá trị
 certificate-viewer-version = Phiên bản
 certificate-viewer-business-category = Hạng mục kinh doanh
+certificate-viewer-street-address = Địa chỉ đường phố
+certificate-viewer-postal-code = Mã bưu chính
+certificate-viewer-user-id = ID người dùng
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Chức danh
 certificate-viewer-subject-name = Tên chủ đề
