@@ -194,7 +194,7 @@ newtab-privacy-empty-state = { -brand-short-name } automatycznie blokuje element
 # "A running tally" is an informal way to say a total that keeps updating as it goes.
 # Here we are referring to the number of trackers blocked, which increases as the user browses.
 # An alternative can be "See a running total here"
-newtab-privacy-empty-state-tally = Tutaj zobaczysz liczbę zablokowanych elementów.
+newtab-privacy-empty-state-tally = Tutaj zobaczysz liczbę elementów zablokowanych do tej pory.
 # Shorter empty-state copy for the small card, shown as two separate lines.
 newtab-privacy-empty-state-small-title = Mniej elementów śledzących, szybsze przeglądanie.
 newtab-privacy-empty-state-small-message = Przeglądaj Internet, aby zacząć blokować.

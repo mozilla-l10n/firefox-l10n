@@ -116,7 +116,7 @@ import-email-cert-prompt = Vyberte súbor s e‑mailovým certifikátom, ktorý 
 
 # Variables:
 #   $certName: the name of certificate
-edit-trust-ca = Certifikát "{ $certName }" reprezentuje certifikačnú autoritu.
+edit-trust-ca = Certifikát “{ $certName }” reprezentuje certifikačnú autoritu.
 
 ## For Deleting Certificates
 

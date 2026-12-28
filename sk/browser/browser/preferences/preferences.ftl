@@ -2154,15 +2154,15 @@ certs-devices2 =
 
 httpsonly-learn-more2 = Ako funguje režim Len HTTPS
 httpsonly-radio-enabled =
-    .label = Povoliť režim "Len HTTPS" vo všetkých oknách
+    .label = Povoliť režim “Len HTTPS” vo všetkých oknách
 httpsonly-radio-enabled-pbm =
-    .label = Povoliť režim "Len HTTPS" iba v súkromných oknách
+    .label = Povoliť režim “Len HTTPS” iba v súkromných oknách
 httpsonly-radio-disabled3 =
     .description = { -brand-short-name } môže stále zmeniť niektoré pripojenia
-    .label = Nezapínať režim "Len HTTPS"
+    .label = Nezapínať režim “Len HTTPS”
 httpsonly-group =
     .description = Umožňuje iba zabezpečené pripojenie k webovým stránkam. { -brand-short-name } sa opýta pred použitím nezabezpečeného pripojenia.
-    .label = Režim "Len HTTPS"
+    .label = Režim “Len HTTPS”
 httpsonly-label2 =
     .aria-label = { httpsonly-group.label }
 

@@ -70,7 +70,7 @@ dom-deprecated-components = Objekt Components je zavrhnutý. Čoskoro bude odstr
 dom-deprecated-css-container-rule-single-condition = CSSContainerRule.containerName a CSSContainerRule.containerQuery nepodporujú viacero podmienok. Namiesto toho použite CSSContainerRule.conditions.
 dom-deprecated-node-iterator-detach = Zavolanie detach() na NodeIterator už nemá žiadny efekt.
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
-dom-deprecated-lenient-this = Ignoruje sa vlastnosť get alebo set, ktorá má [LenientThis], pretože objekt "this" je nesprávny.
+dom-deprecated-lenient-this = Ignoruje sa získanie alebo nastavenie vlastnosti, ktorá má [LenientThis], pretože objekt “this” je nesprávny.
 dom-deprecated-window-controllers = Používanie window.controllers/Controllers je zastarané. Nepoužívajte ho na detekciu UA.
 dom-deprecated-import-xul-into-content = Importovanie uzlov XUL do obsahu dokumentu je zavrhnuté. Táto funkcionalita bude čoskoro odstránená.
 dom-deprecated-install-trigger = Rozhranie InstallTrigger je zastarané a v budúcnosti bude odstránené.

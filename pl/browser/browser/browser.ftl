@@ -563,7 +563,7 @@ identity-not-secure-tooltip = Połączenie nie jest bezpieczne
 identity-extension-label = Rozszerzenie ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
-identity-extension-tooltip = Wczytano przez rozszerzenie: { $extensionName }
+identity-extension-tooltip = Wczytane przez rozszerzenie: { $extensionName }
 
 ## Window controls
 
@@ -1406,7 +1406,7 @@ dynamic-shortcut-tooltip-reload = Odśwież bieżącą stronę ({ $shortcut })
 dynamic-shortcut-tooltip-stop = Zatrzymaj wczytywanie bieżącej strony ({ $shortcut })
 dynamic-shortcut-tooltip-downloads = Pokaż postęp pobierania plików ({ $shortcut })
 dynamic-shortcut-tooltip-fullscreen = Wyświetl okno w trybie pełnoekranowym ({ $shortcut })
-dynamic-shortcut-tooltip-new-window = Otwórz w nowym oknie ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = Otwórz nowe okno ({ $shortcut })
 # Also used as the accessible name of the new tab button in the tab strip.
 dynamic-shortcut-tooltip-new-tab = Otwórz nową kartę ({ $shortcut })
 dynamic-shortcut-tooltip-new-tab-container =

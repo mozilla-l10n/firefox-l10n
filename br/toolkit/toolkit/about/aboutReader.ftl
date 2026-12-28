@@ -33,9 +33,25 @@ about-reader-toolbar-savetopocket = Enrollañ e { -pocket-brand-name }
 about-reader-fxtheme-tab = Dre ziouer
 about-reader-customtheme-tab = Personelaet
 
+## These are used as labels for the custom theme color pickers.
+## The .title element is used to make the editing functionality
+## clear and give context for screen reader users.
+
+about-reader-custom-colors-foreground2 =
+    .label = Testenn
+    .title = Cheñch al liv
+about-reader-custom-colors-background2 =
+    .label = Drekleur
+    .title = Cheñch al liv
+about-reader-custom-colors-visited-links2 =
+    .label = Ereoù gweladennet
+    .title = Cheñch al liv
+
 ## Reader View text and layout menu
 
 about-reader-text-header = Testenn
 about-reader-text-size-label = Ment an testennoù
+about-reader-font-weight-light = Sklaer
+about-reader-font-weight-regular = Ordinal
 about-reader-font-weight-bold = Tev
 about-reader-advanced-layout-header = Kempleshocʼh

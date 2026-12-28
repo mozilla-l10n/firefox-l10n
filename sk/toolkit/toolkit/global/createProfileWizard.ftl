@@ -55,7 +55,7 @@ create-profile-finish-text =
 create-profile-name-empty = Prázdny názov profilu nie je povolený.
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
-create-profile-name-invalid-character = Znak "{ $character }" nie je v názvoch profilov povolený. Vyberte iný názov.
+create-profile-name-invalid-character = Znak “{ $character }” nie je v názvoch profilov povolený. Vyberte iný názov.
 create-profile-name-exists = Profil s týmto názvom už existuje. Vyberte iný názov.
 
 ## Prompt displayed when the profile couldn’t be created.
