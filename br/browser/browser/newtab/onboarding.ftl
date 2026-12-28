@@ -344,6 +344,7 @@ smartwindow-sidebar-auto-open-callout-title = C’hoant ho peus da zerc’hel ar
 smartwindow-sidebar-auto-open-callout-accept = Ya, derc’hel serret
 smartwindow-sidebar-auto-open-callout-dismiss = Ket, trugarez
 smartwindow-sidebar-auto-open-callout-accepted-title = Ar skoazeller a chomo serret
+smartwindow-sidebar-auto-open-callout-rejected-title = Komprenet am eus
 
 ## Theme Picker screen strings
 

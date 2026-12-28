@@ -43,6 +43,7 @@ ipprotection-summer-promo-offramp-dismiss-secondary-button = Argas
 ## Site settings callout
 
 ipprotection-site-settings-callout-title = Dibabit pelec’h ec’h implijit ar VPN
+ipprotection-site-settings-callout-button = Komprenet am eus
 
 ## Location selection callout
 
@@ -159,6 +160,10 @@ ip-protection-delete-site-rule-error = Ne c’haller ket dilemel ar reolenn
 ip-protection-delete-all-site-rules-error = Ne c’haller ket dilemel ar reolennoù
 ip-protection-delete-site-rule-retry =
     .label = Klask en-dro
+
+## IP Protection bandwidth reset callout
+
+ipprotection-bandwidth-reset-button = Komprenet am eus
 
 ## IP Protection alerts
 

@@ -1305,6 +1305,8 @@ notifications-option-allow =
 
 ## Privacy Section - Data Collection
 
+settings-redesign-promo-dismiss-button =
+    .label = Komprenet am eus
 privacy-segmentation-radio-off =
     .label = Ober gant alioù { -brand-product-name }
 privacy-segmentation-radio-on =
