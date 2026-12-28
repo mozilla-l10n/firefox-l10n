@@ -89,7 +89,7 @@ expand-sidebar-on-hover =
 # Option to show a preview of the most recently active tabs when the mouse
 # pointer hovers over the Open Tabs button in the sidebar.
 sidebar-show-preview-on-hover =
-    .label = Montri antaŭvidon dum pasigo de muso
+    .label = Antaŭmontri dum pasigo de muso
 sidebar-manage-extensions2 = Administri ĉiujn etendaĵojn
 sidebar-customize-extensions-header2 = Etendaĵoj
 sidebar-customize-firefox-tools-header2 =

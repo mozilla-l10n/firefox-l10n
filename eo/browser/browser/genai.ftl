@@ -291,7 +291,7 @@ link-preview-setup = Agordo antaŭ unua uzo • <strong>{ $progress }%</strong>
 # Message indicating faster performance after initial setup
 link-preview-setup-faster-next-time = Venontfoje vi vidos ĉefajn punktojn pli rapide.
 # Onboarding card See a preview button
-link-preview-onboarding-button = Montri antaŭmontron
+link-preview-onboarding-button = Antaŭmontro
 # Onboarding card Close button
 link-preview-onboarding-close = Fermi
 # Title for the first-time setup modal
