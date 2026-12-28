@@ -160,7 +160,7 @@ extension-controlling-doh-noicon = <strong>{ $name }</strong> styr dina DNS-inst
 # where the message carries no icon.
 # Variables:
 #   $name (string) - Name of the extension controlling the setting.
-extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> styr den här inställningen.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> kontrollerar den här inställningen.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
