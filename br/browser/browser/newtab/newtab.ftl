@@ -968,6 +968,8 @@ newtab-widget-timer-menu-hide = Kuzhat ar munuter
 ##
 
 newtab-sports-widget-menu-learn-more = Gouzout hiroc’h
+newtab-sports-widget-view-matches =
+    .label = Gwelout ar c’hrogadoù
 newtab-sports-widget-choose-wallpaper =
     .label = Dibab un drekleur
 newtab-sports-widget-skip = Tremen e-bioù
@@ -1019,6 +1021,7 @@ newtab-sports-widget-key-date-range = { DATETIME($start, day: "numeric", month: 
 newtab-sports-widget-key-date = { DATETIME($date, day: "numeric", month: "short") }
 newtab-sports-widget-delayed = Daleet
 newtab-sports-widget-cancelled = Nullet
+newtab-sports-widget-information = Titouroù diwar-benn ar c’hrogad
 newtab-sports-widget-view-results-link = Gwelout an disoc’hoù
 newtab-sports-widget-third-place = Trede plas
 # Runner-up is the team in 2nd place.

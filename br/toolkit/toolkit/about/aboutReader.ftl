@@ -54,4 +54,7 @@ about-reader-text-size-label = Ment an testennoù
 about-reader-font-weight-light = Sklaer
 about-reader-font-weight-regular = Ordinal
 about-reader-font-weight-bold = Tev
+about-reader-layout-header = Aozadur
+about-reader-slider-label-spacing-standard = Skoueriek
+about-reader-slider-label-spacing-wide = Ledan
 about-reader-advanced-layout-header = Kempleshocʼh

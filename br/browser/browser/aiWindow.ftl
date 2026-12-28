@@ -274,6 +274,7 @@ aiwindow-feedback-preview-report-with-page = Diskouez munudoù ar gaozeadenn hag
 ## When localizing, please write them as short instructions a user would give to an assistant.
 ## They should also be concise and direct, but not at the expense of losing meaning.
 
+aiwindow-starter-browsing-history = Klask ivinelloù er roll istor
 aiwindow-starter-browsing-summarize = Diverrañ an ivinelloù
 aiwindow-starter-browsing-compare = Keñveriañ ivinelloù
 
