@@ -1389,6 +1389,10 @@ preferences-doh-manage-exceptions =
     .accesskey = x
 preferences-doh-advanced-button =
     .label = Arventennoù kempleshoc’h
+preferences-doh-select-resolver-label =
+    .label = Dibab ur pourchaser:
+preferences-doh-custom-provider-label =
+    .aria-label = Skrivit URL ur pourchaser personelaet
 
 ## Connection and software security section
 
