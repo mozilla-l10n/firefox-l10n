@@ -625,6 +625,7 @@ newtab-widget-section-create-widget-button =
 # Context menu item that opens the About dialog for a custom widget.
 newtab-widget-about-menu-item = Bu araç hakkında
 newtab-widget-about-title = Bu kişisel araç hakkında
+newtab-widget-about-description-label = Bu aracı nasıl tanımladınız?
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Oluşturma
 # Followed, on a new line, by the widget’s last update date

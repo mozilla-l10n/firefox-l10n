@@ -119,6 +119,14 @@ widget-studio-sign-in-title = Özel araçlar oluşturmak için giriş yapın
 widget-studio-sign-in-description = Giriş sayfanızda veya kenar çubuğunuzda kullanabileceğiniz yararlı araçlar oluşturun.
 widget-studio-sign-in-button =
     .label = Giriş yap
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Sabah antrenmanı serisi: { $days } gün
+       *[other] Sabah antrenmanı serisi: { $days } gün
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Bu ay
 

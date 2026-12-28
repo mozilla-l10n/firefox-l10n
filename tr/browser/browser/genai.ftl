@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Metin seçtiğinizde bu menüyü görmeyeceksiniz. Yeniden görmek isterseniz Ayarlar <span data-l10n-name="chevron"></span> Sekmeler ve gezinti sayfasını ziyaret edin.
 genai-more-actions-manage-settings =
     .label = Ayarları yönet
+genai-more-actions-turn-off =
+    .label = İşlem menüsünü kapat
 genai-selection-callout-title = İşlem yapmak istediğiniz metni seçin
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Seçtiğiniz metni arayın veya kopyalayın. <span data-l10n-name="more-actions">•••</span> menüsünde gösterilecek eylemleri seçin.

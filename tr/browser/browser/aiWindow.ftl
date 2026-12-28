@@ -666,8 +666,11 @@ smartwindow-tasks-form-required-note = * Gerekli
 
 smartwindow-tasks-page-title = Görevler
 smartwindow-tasks-page-create-button = Görev oluştur
+smartwindow-tasks-page-description = { -smart-window-brand-name(form: "uppercase-singular") } seçtiğiniz sayfalardaki fiyatları ve içerikleri takip edebilir. Eşleşme bulduğunda sizi bilgilendirir.
 smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name(form: "uppercase-singular") } görevleri bölgenizde kullanılamıyor
+smartwindow-tasks-page-unavailable-message = <a data-l10n-name="smart-window-link">{ -smart-window-brand-name(form: "uppercase-singular") } hakkında</a> daha fazla bilgi alın.
 smartwindow-tasks-page-blocked-title = Yapay zekâ kontrolleri { -smart-window-brand-name } görevlerini engelliyor
+smartwindow-tasks-page-empty-title = Önem verdiğiniz şeyleri takip edin
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Etkin
 # Heading for the group of paused tasks on the Tasks page.
