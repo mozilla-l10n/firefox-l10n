@@ -561,7 +561,7 @@ identity-not-secure-tooltip = Savienojums nav drošs
 identity-extension-label = Paplašinājums ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
-identity-extension-tooltip = Ielādēts ar paplašinājumu: { $extensionName }
+identity-extension-tooltip = Ielādēja paplašinājums: { $extensionName }
 # Displayed in the address bar next to the identity icon on secure internal
 # pages (like about:preferences).
 identity-icon-label-brand = { -brand-shorter-name }
