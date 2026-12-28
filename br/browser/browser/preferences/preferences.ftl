@@ -1285,6 +1285,10 @@ permissions-microphone2 =
     .label = Klevell
 permissions-notification2 =
     .label = Rebuzadurioù
+permissions-data-section =
+    .heading = Aotreoù ha roadennoù
+pane-permissions-data-title2 = Aotreoù ha roadennoù
+    .title = Aotreoù ha roadennoù
 notifications-filter =
     .placeholder = Klask lec’hiennoù
 # Read-only state shown on each row of the website notifications list, in the

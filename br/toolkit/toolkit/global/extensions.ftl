@@ -86,6 +86,15 @@ webext-save-as-pdf-dialog-title = Enrollañ evel
 ## Strings for data collection permissions in the permission prompt.
 
 # Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some = An dinoer a lavar e tastum an askouezh-mañ: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-update = An dinoer a lavar e tastumo an askouezh: { $permissions }
+# Variables:
+#    $permissions (String): a list of data collection permissions formatted with `Intl.ListFormat` using the "narrow" style.
+webext-perms-description-data-some-optional = An dinoer a lavar e faot d’an askouezh dastum: { $permissions }
+# Variables:
 #   $extension (String): replaced with the localized name of the extension.
 webext-perms-optional-text-with-data-collection = Emañ { $extension } o c’houlenn arventennoù ouzhpenn
 # Variables:

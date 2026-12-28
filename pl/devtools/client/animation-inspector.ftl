@@ -106,6 +106,6 @@ animation-inspector-percentage = { $percentage }%
 
 ## Tooltips for the buttons in the timeline toolbar.
 
-animation-inspector-resume-button-title = Wznawia animacje
-animation-inspector-pause-button-title = Wstrzymuje animacje
-animation-inspector-rewind-button-title = Przewija animacje
+animation-inspector-resume-button-title = Wznów animacje
+animation-inspector-pause-button-title = Wstrzymaj animacje
+animation-inspector-rewind-button-title = Przewiń animacje

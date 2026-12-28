@@ -30,3 +30,4 @@ default-browser-guidance-notification-title = Peurechuiñ da lakaat { -brand-sho
 default-browser-guidance-notification-info-page = Diskouez din
 default-browser-guidance-notification-dismiss = Graet
 default-browser-guidance-notification-auto-trigger-title = Digeriñ hoc’h ereoù gant { -brand-short-name }
+default-browser-guidance-notification-auto-trigger-body = Dibabit { -brand-short-name } evel ho merdeer dre ziouer en arventennoù.

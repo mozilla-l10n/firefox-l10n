@@ -168,11 +168,17 @@ permissions-site-app-links-window =
 
 permissions-site-camera-window2 =
     .style = { permissions-window2.style }
-    .title = Arventennoù - Aotreoù ar c'hamera
+    .title = Arventennoù - Aotreoù ar c’hamera
 permissions-site-camera-desc = Goulennet eo bet gant al lec'hiennoù da-heul haeziñ ho kamera. Gallout a rit despizañ peseurt lec'hienn a zo aotreet da haeziñ ho kamera. Gallout a rit ivez stankañ goulennoù haeziñ ho kamera nevez.
 permissions-site-camera-disable-label =
     .label = Stankañ ar goulennoù haeziñ ho kamera nevez
 permissions-site-camera-disable-desc = Herzel a raio al lec'hiennoù ha n'int ket er roll a-us da c'houlenn diganeoc'h haezi ho kamera. Kement-se a c'hall terriñ keweriusterioù ’zo el lec'hiennoù.
+
+## Site Permissions - Loopback network
+
+permissions-site-localhost-window =
+    .style = { permissions-window2.style }
+    .title = Arventennoù - Arloadoù ha servijoù an trevnad
 
 ## Site Permissions - Local network
 

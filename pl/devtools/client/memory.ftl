@@ -43,26 +43,26 @@ memory-toolbar-view-dominators = Dominujące
     .title = Wyświetlanie dominującego drzewa i wyciąganie największych struktur zrzutu stosu
 # Label of the selector used to choose how objects are grouped in the
 # Aggregate view.
-memory-toolbar-group-by = Grupowanie wg:
+memory-toolbar-group-by = Grupowanie według:
 memory-toolbar-group-by-tooltip =
     .title = Zmienia sposób grupowania obiektów
 memory-census-display-type =
-    .title = Grupowanie wg typu
+    .title = Grupowanie według typu
 memory-census-display-call-stack =
-    .title = Grupowanie wg stosu JavaScript zarejestrowanego podczas alokacji obiektu
+    .title = Grupowanie według stosu JavaScript zarejestrowanego podczas alokacji obiektu
 memory-census-display-inverted-call-stack =
-    .title = Grupowanie wg odwróconego stosu JavaScript zarejestrowanego podczas tworzenia obiektu
+    .title = Grupowanie według odwróconego stosu JavaScript zarejestrowanego podczas tworzenia obiektu
 # Label of the selector used to choose how objects are labeled in the
 # Dominators view.
-memory-toolbar-label-by = Etykietowanie wg:
+memory-toolbar-label-by = Etykietowanie według:
 memory-toolbar-label-by-tooltip =
     .title = Zmienia sposób etykietowania obiektów
 memory-label-display-type =
-    .title = Etykietowanie obiektów wg rozległych kategorii, do których przynależą
+    .title = Etykietowanie obiektów według rozległych kategorii, do których przynależą
 memory-label-display-call-stack =
-    .title = Etykietowanie obiektów wg stosu JavaScript zarejestrowanego podczas alokacji
+    .title = Etykietowanie obiektów według stosu JavaScript zarejestrowanego podczas alokacji
 memory-tree-map-display-type =
-    .title = Etykietowanie obiektów wg rozległych kategorii, do których przynależą
+    .title = Etykietowanie obiektów według rozległych kategorii, do których przynależą
 memory-toolbar-filter =
     .placeholder = Filtruj
     .title = Filtrowanie zawartości zrzutu stosu
@@ -75,7 +75,7 @@ memory-toolbar-viewing-individuals = ⁂ Wyświetlanie indywidualnych w grupie
 ## Snapshot list
 
 # Displayed instead of the time a snapshot was taken, while it’s being processed.
-memory-snapshot-title-loading = Wczytywanie…
+memory-snapshot-title-loading = Przetwarzanie…
 memory-snapshot-save = Zapisz
 memory-snapshot-delete-button =
     .title = Usuń
@@ -88,15 +88,15 @@ memory-snapshot-import-window-title = Import zrzutu stosu
 ## Short messages are displayed in the snapshot list, messages ending in -full
 ## are displayed in the main view.
 
-memory-snapshot-state-saving = Zachowywanie zrzutu…
-memory-snapshot-state-saving-full = Zachowywanie zrzutu…
+memory-snapshot-state-saving = Zapisywanie zrzutu…
+memory-snapshot-state-saving-full = Zapisywanie zrzutu…
 memory-snapshot-state-importing = Importowanie zrzutu…
 memory-snapshot-state-reading = Odczytywanie zrzutu…
 memory-snapshot-state-reading-full = Odczytywanie zrzutu…
-memory-snapshot-state-saving-census = Zachowywanie raportu…
+memory-snapshot-state-saving-census = Zapisywanie raportu…
 memory-snapshot-state-saving-census-full = Wyliczanie zagregowanego raportu…
-memory-snapshot-state-saving-tree-map = Zachowywanie drzewa…
-memory-snapshot-state-saving-tree-map-full = Zachowywanie drzewa…
+memory-snapshot-state-saving-tree-map = Zapisywanie drzewa…
+memory-snapshot-state-saving-tree-map-full = Zapisywanie drzewa…
 memory-snapshot-state-error = Błąd
 memory-snapshot-state-error-full = Wystąpił błąd podczas przetwarzania tego zrzutu.
 

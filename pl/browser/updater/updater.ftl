@@ -22,4 +22,4 @@ updater-installing-message = { $BrandShortName } instaluje aktualizacje i urucho
 # Description of the Windows service, shown in the Windows Services management
 # console. The service is shared by all versions of Firefox installed on the
 # computer.
-updater-maintenance-service-description = Usługa utrzymania Mozilli dba o to, by na komputerze zainstalowana była najnowsza i najbezpieczniejsza wersja programu Mozilla Firefox. Korzystanie z aktualnej wersji jest ważnym elementem bezpieczeństwa online i Mozilla zaleca, by ta usługa była włączona.
+updater-maintenance-service-description = Usługa utrzymania Mozilli dba o to, aby na komputerze zainstalowana była najnowsza i najbezpieczniejsza wersja programu Mozilla Firefox. Korzystanie z aktualnej wersji jest ważnym elementem bezpieczeństwa online i Mozilla zaleca, aby ta usługa była włączona.
