@@ -841,6 +841,9 @@ smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name 
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blokkerte denne førespurnaden av tryggingsgrunnar. Oppgåva prøver på nytt ved neste planlagde kontroll.
 smartwindow-tasks-history-error-request = { -smart-window-brand-name } klarte ikkje å behandle denne førespurnaden. Oppgåva prøver på nytt ved neste planlagde kontroll.
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } har nådd bruksgrensa. Oppgåva prøver på nytt ved neste planlagde kontroll.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } krev at du loggar inn på  { -mozilla-account-brand-name(capitalization: "sentence") }en din, så ingenting vart samanlikna. Når du har logga inn, bør neste kontroll fungere.
 smartwindow-tasks-history-error-content-extraction = Klarte ikkje å lese denne sida — ho kan vere flytta eller sletta. Sjekk adressa som er lagra i denne oppgåva.
 smartwindow-tasks-history-error-canceled = Du stoppa denne kontrollen før han var ferdig, så ingenting vart samanlikna.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } vart attlaten medan denne kontrollen gjekk føre seg, så ingenting vart samanlikna. Oppgåva prøver på nytt ved neste planlagde kontroll.
