@@ -595,6 +595,16 @@ smartwindow-tasks-form-condition =
         Døme:
         Nye JBL Tune 670NC-øyretelefonar under 500 NOK (ikkje overhalte).
         Lasagneoppskrifta finst på heimesida til bloggen.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] Legg til opptil { $maxPages } side.
+           *[other] Legg til opptil { $maxPages } sider.
+        }
+    .label = Sider å følgje med på
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = Kor ofte det skal sjekkast
 smartwindow-tasks-form-time-label = Tidspunkt for sjekk
 smartwindow-tasks-form-day-label = Dag
@@ -656,6 +666,8 @@ smartwindow-tasks-form-required-note = * Påkravd
 
 smartwindow-tasks-page-title = Oppgåver
 smartwindow-tasks-page-create-button = Opprett oppgåve
+smartwindow-tasks-page-description = { -smart-window-brand-name } kan følgje med på prisar og innhald på sider du vel. Du får eit varsel når den finn eit treff.
+smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name }-oppgåver er ikkje tilgjengelege i din regionen
 smartwindow-tasks-page-unavailable-message = Les meir <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = { -smart-window-brand-name }-oppgåver er blokkerte i KI-kontrollar
 smartwindow-tasks-page-empty-title = Følg med på det som er viktig
@@ -696,6 +708,16 @@ smartwindow-tasks-form-error-invalid-url = Skriv inn ein gyldig URL.
 smartwindow-tasks-form-error-duplicate-url = Denne nettadressa er allereie lagt til.
 # Shown under the page field when submitting with no pages added
 smartwindow-tasks-form-error-no-pages = Legg til minst éi side å følgje med på.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] Du kan følgje med på opptil { $maxUrls } side. Slett henne for å legge til ei anna.
+       *[other] Du kan følgje med på opptil { $maxUrls } sider. Slett ei av dei for å leggje til ei anna.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = Du har nådd grensa for talet på aktive oppgåver. Set ei oppgåve på pause eller slett henne for å leggje til eller ta opp att ei anna.
 # Shown next to the "Write it for me" button when no suggestion could be written
 smartwindow-tasks-form-error-suggestion-failed = Klarte ikkje å skrive eit forslag. Prøv på nytt.
 
