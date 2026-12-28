@@ -108,7 +108,7 @@ ai-window-delete-all-memories-button =
 ai-window-delete-all-memories-title = Vymazať všetky spomienky?
 # “Learn from…” refers to two different options in settings that start with "Learn from"
 # (ai-window-learn-from-chat-activity and ai-window-learn-from-browsing-activity)
-ai-window-delete-all-memories-message = Existujúce spomienky budú vymazané. Ak nechcete vytvárať žiadne nové spomienky, zrušte označenie políčka “Učiť sa z……” v nastaveniach { -smart-window-brand-name(case: "gen") }.
+ai-window-delete-all-memories-message = Existujúce spomienky budú vymazané. Ak nechcete vytvárať žiadne nové spomienky, zrušte označenie políčka “Učiť sa z…” v nastaveniach { -smart-window-brand-name(case: "gen") }.
 ai-window-delete-all-memories-confirm = Vymazať
 ai-window-delete-all-memories-cancel = Zrušiť
 # Variables:

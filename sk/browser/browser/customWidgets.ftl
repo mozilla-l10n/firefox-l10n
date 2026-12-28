@@ -35,6 +35,28 @@ widget-studio-card-menu-edit = Upraviť
 widget-studio-card-menu-move-to-homepage = Presunúť na domovskú stránku
 widget-studio-card-menu-move-to-sidebar = Presunúť do bočného panela
 widget-studio-card-menu-change-size = Zmeniť veľkosť
+widget-studio-card-menu-size-medium = Stredná
+widget-studio-card-menu-size-large = Veľká
+widget-studio-card-menu-delete = Odstrániť
+
+## Confirmation dialog shown before deleting a widget.
+
+# Variables:
+#   $name (string) - The name of the widget.
+widget-studio-delete-confirm-title = Chcete odstrániť { $name }?
+widget-studio-delete-confirm-message = Miniaplikácia a jej údaje sa tým natrvalo odstránia z prehliadača { -brand-short-name }.
+widget-studio-delete-confirm-button =
+    .label = Odstrániť
+
+## Headings of the two collapsible sections of the Custom Widgets sidebar:
+## widgets that are on the homepage, and widgets that are only in the sidebar.
+## Variables:
+##   $count (number) - Number of widgets in the section.
+
+widget-studio-group-homepage =
+    .heading = Na domovskej stránke ({ $count })
+widget-studio-group-sidebar =
+    .heading = V bočnom paneli ({ $count })
 
 ##
 
