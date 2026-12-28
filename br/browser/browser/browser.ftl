@@ -789,6 +789,16 @@ urlbar-result-dates-ongoing =
         [many] { $name } · Echuiñ a ra e { $daysUntilEnd } deiz
        *[other] { $name } · Echuiñ a ra e { $daysUntilEnd } deiz
     }
+# The name of an event and a note that it is happening today separated by a
+# middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-today = { $name } · Hiziv
+# The name of multiple day long event and a note that it is ends today
+# separated by a middot.
+# Variables:
+#   $name (string) - The name of the event.
+urlbar-result-dates-ends-today = { $name } · Echuiñ a ra hiziv
 
 ## These strings are used for flight status suggestions in the urlbar.
 ## The flight status suggestions shows the flight time, origin and destination

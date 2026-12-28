@@ -174,6 +174,12 @@ permissions-site-camera-disable-label =
     .label = Stankañ ar goulennoù haeziñ ho kamera nevez
 permissions-site-camera-disable-desc = Herzel a raio al lec'hiennoù ha n'int ket er roll a-us da c'houlenn diganeoc'h haezi ho kamera. Kement-se a c'hall terriñ keweriusterioù ’zo el lec'hiennoù.
 
+## Site Permissions - Local network
+
+permissions-site-local-network-window =
+    .style = { permissions-window2.style }
+    .title = Arventennoù - Trevnadoù ar rouedad lec’hel
+
 ## Site Permissions - Microphone
 
 permissions-site-microphone-window2 =

@@ -61,6 +61,11 @@ download-ui-confirm-quit-title =
                *[other] Ehan { $downloadsCount } a bellgargadurioù ha kuitaat { -brand-short-name }?
             }
     }
+download-ui-confirm-quit-button =
+    { PLATFORM() ->
+        [windows] Kuitaat { -brand-short-name }
+       *[other] Kuitaat { -brand-short-name }
+    }
 download-ui-confirm-offline-title =
     { $downloadsCount ->
         [1] Paouez 1 pellgargadur ha mont ezlinenn

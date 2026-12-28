@@ -115,6 +115,17 @@ about-networking-networkid-id = Identyfikator sieci
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Ta strona została przeniesiona do <a data-l10n-name="about-logging-url">about:logging</a>.
 
+## Table of the certificates stored for the TLS tokens, each once.
+
+# $size (Number) - Cache space taken by the certificate, in bytes
+about-networking-ssl-tokens-cert-size = { $size } B
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+# $payloadLength (Number) - Total size in bytes of all tokens as stored, without their certificates
+about-networking-ssl-tokens-summary-stored-size = { $payloadLength } B
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Łącze jest aktywne
