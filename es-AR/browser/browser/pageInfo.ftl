@@ -135,7 +135,7 @@ security-site-data-no = No
 ## These strings are used in the Technical Details section of the security tab
 
 security-technical-no-encryption =
-    .value = Conexión no cifrada.
+    .value = Conexión no cifrada
 security-technical-mixed-content =
     .value = Conexión parcialmente cifrada
 

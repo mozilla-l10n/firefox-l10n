@@ -11,7 +11,7 @@ default-bookmarks-firefox-get-help = Obtené ayuda
 # link title for https://www.mozilla.org/firefox/customize/
 default-bookmarks-firefox-customize = Personalizá Firefox
 # link title for https://www.mozilla.org/contribute/
-default-bookmarks-firefox-community = Participa
+default-bookmarks-firefox-community = Involúcrese
 # link title for https://www.mozilla.org/about/
 default-bookmarks-firefox-about = Sobre nosotros
 # Firefox Nightly links folder name

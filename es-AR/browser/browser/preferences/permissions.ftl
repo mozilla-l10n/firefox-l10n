@@ -91,7 +91,7 @@ permissions-invalid-uri-label = Ingrese un nombre de host válido
 permissions-exceptions-etp-window2 =
     .style = { permissions-window2.style }
     .title = Excepciones para la protección de rastreo aumentada
-permissions-exceptions-manage-etp-desc = Puede especificar qué sitios web tienen deshabilitada la protección de rastreo avanzada. Ingrese la dirección exacta del sitio que desea administrar y luego haga clic en Agregar excepción.
+permissions-exceptions-manage-etp-desc = Puede especificar qué sitios web tienen deshabilitada la protección de rastreo aumentada. Ingrese la dirección exacta del sitio que desea administrar y luego haga clic en Agregar excepción.
 
 ## Exceptions - Cookies
 
@@ -173,7 +173,7 @@ permissions-site-location-disable-desc = Esto evitará que los sitios web no inc
 permissions-site-xr-window2 =
     .style = { permissions-window2.style }
     .title = Ajustes - Permisos de realidad virtual
-permissions-site-xr-desc = Los siguientes sitios web solicitaron permiso para acceder a tus dispositivos de realidad virtual. Podés especificar cuales son los sitios web que tienen permitido el acceso a tus dispositivos de realidad virtual. También podés bloquear futuras solicitudes de acceso a tus dispositivos de realidad virtual.
+permissions-site-xr-desc = Los siguientes sitios web solicitaron permiso para acceder a sus dispositivos de realidad virtual. Puede especificar cuáles son los sitios web que tienen permitido el acceso a sus dispositivos de realidad virtual. También puede bloquear futuras solicitudes de acceso a sus dispositivos de realidad virtual.
 permissions-site-xr-disable-label =
     .label = Bloquear nuevas solicitudes de acceso a tus dispositivos de realidad virtual
 permissions-site-xr-disable-desc = Esto evitará que los sitios web no incluidos en la lista superior soliciten permiso para acceder a tu ubicación. Bloquear el acceso a tu ubicación puede estropear algunas características de los sitios web.
