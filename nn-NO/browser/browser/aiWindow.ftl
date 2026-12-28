@@ -670,6 +670,7 @@ smartwindow-tasks-page-description = { -smart-window-brand-name } kan følgje me
 smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name }-oppgåver er ikkje tilgjengelege i din regionen
 smartwindow-tasks-page-unavailable-message = Les meir <a data-l10n-name="smart-window-link">om { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = { -smart-window-brand-name }-oppgåver er blokkerte i KI-kontrollar
+smartwindow-tasks-page-empty-description = Opprett ei oppgåve for å følgje med på prisar eller innhald på sider du vel. Du får eit varsel når { -smart-window-brand-name } finn eit treff.
 smartwindow-tasks-page-empty-title = Følg med på det som er viktig
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktiv
@@ -731,6 +732,7 @@ smartwindow-tasks-form-add-page =
 ## Task Alert Display - Strings used when displaying task alert details
 
 smartwindow-tasks-details-history = Resultat
+smartwindow-tasks-details-history-description = Resultata viser kva { -smart-window-brand-name } fann ved kvar kontroll. Opne sida for å stadfeste.
 smartwindow-tasks-details-pages = Sider å følgje med på
 # When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
 smartwindow-tasks-details-condition = Varsle meg når
@@ -756,6 +758,26 @@ smartwindow-tasks-status-paused = Sett på pause
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Du har { $count } aktiv overvakingsoppgåve, som er den gjeldande grensa. For å opprette ei ny oppgåve, gå til <a data-l10n-name="tasks">about:smartwindowtasks</a> og slett ei oppgåve du ikkje lenger treng.
+       *[other] Du har { $count } aktive overvakingsoppgåver, som er den gjeldande grensa. For å opprette ei ny oppgåve, gå til <a data-l10n-name="tasks">about:smartwindowtasks</a> og slett ei oppgåve du ikkje lenger treng.
+    }
+smartwindow-tasks-chat-setup = La oss opprette ei oppgåve for å følgje med på denne sida. Jo meir detaljert du beskriv kva du ser etter, desto betre.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    Eg kan ikkje følgje med på denne sida — eg kan berre følgje med på vanlege nettsider, ikkje dei interne sidene i { -brand-short-name }.<br/>
+    Opne sida du vil ha kontrollert, og skriv { $command } der.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sideovervaking
