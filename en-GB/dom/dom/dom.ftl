@@ -55,7 +55,7 @@ dom-fullscreen-denied-hidden = Request for fullscreen was denied because the doc
 # Do not translate "<dialog>".
 dom-fullscreen-denied-html-dialog = Request for fullscreen was denied because requesting element is a <dialog> element.
 # Do not translate "iframe" and "allowfullscreen".
-dom-fullscreen-denied-container-not-allowed = Request for fullscreen was denied because at least one of the document's containing elements is not an iframe or does not have an "allowfullscreen" attribute.
+dom-fullscreen-denied-container-not-allowed = Request for fullscreen was denied because at least one of the document’s containing elements is not an iframe or does not have an “allowfullscreen” attribute.
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-not-input-driven = Request for fullscreen was denied because Element.requestFullscreen() was not called from inside a short running user-generated event handler.
 # Do not translate "Element.requestFullscreen()".

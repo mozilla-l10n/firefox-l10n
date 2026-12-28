@@ -69,7 +69,7 @@ csp-report-invalid-uri = Content-Security-Policy: Tried to send report to invali
 csp-too-many-reports = Content-Security-Policy: Prevented too many CSP reports from being sent within a short period of time.
 # Variables:
 #   $uri (String) - The report URI that couldn’t be parsed.
-csp-report-uri-parse-error = Content-Security-Policy: couldn't parse report URI: { $uri }
+csp-report-uri-parse-error = Content-Security-Policy: couldn’t parse report URI: { $uri }
 # Variables:
 #   $uri (String) - The report URI that isn’t HTTP or HTTPS.
 csp-report-uri-not-http = Content-Security-Policy: The report URI ({ $uri }) should be an HTTP or HTTPS URI.
@@ -89,7 +89,7 @@ csp-ignoring-invalid-report-group = Content-Security-Policy: Ignoring report-to 
 csp-upgrade-insecure-request = Content-Security-Policy: Upgrading insecure request '{ $url }' to use '{ $scheme }'
 # Variables:
 #   $url (String) - URL of the blocked request.
-csp-block-all-mixed-content = Content-Security-Policy: Blocking insecure request '{ $url }'.
+csp-block-all-mixed-content = Content-Security-Policy: Blocking insecure request ‘{ $url }’.
 
 ## Directives ignored or invalid in a policy.
 ##
@@ -97,12 +97,12 @@ csp-block-all-mixed-content = Content-Security-Policy: Blocking insecure request
 ##   $directive (String) - Name of the directive (e.g. “script-src”).
 
 csp-unknown-directive = Content-Security-Policy: Couldn't process unknown directive '{ $directive }'
-csp-unsupported-directive = Content-Security-Policy: Not supporting directive '{ $directive }'. Directive and values will be ignored.
+csp-unsupported-directive = Content-Security-Policy: Not supporting directive ‘{ $directive }’. Directive and values will be ignored.
 csp-duplicate-directive = Content-Security-Policy: Duplicate { $directive } directives detected.  All but the first instance will be ignored.
-csp-ignoring-directive-without-values = Content-Security-Policy: Ignoring ‘{ $directive }‘ since it does not contain any parameters.
+csp-ignoring-directive-without-values = Content-Security-Policy: Ignoring ‘{ $directive }’ since it does not contain any parameters.
 csp-ignoring-sources-for-directive = Content-Security-Policy: Ignoring srcs for directive '{ $directive }'
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
-csp-ignoring-directive-from-meta = Content-Security-Policy: Ignoring source '{ $directive }' (Not supported when delivered via meta element).
+csp-ignoring-directive-from-meta = Content-Security-Policy: Ignoring source ‘{ $directive }’ (Not supported when delivered via meta element).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignoring ‘unsafe-eval’ or ‘wasm-unsafe-eval’ inside “{ $directive }”.
 csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Keyword ‘strict-dynamic’ within “{ $directive }” with no valid nonce or hash might block all scripts from loading
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignoring ‘{ $directive }’ because mixed content display upgrading makes block-all-mixed-content obsolete.
@@ -124,18 +124,18 @@ csp-ignoring-source-with-nonce-or-hash = Content-Security-Policy: Ignoring “{ 
 csp-ignoring-source-with-strict-dynamic = Content-Security-Policy: Ignoring “{ $source }” within { $directive }: ‘strict-dynamic’ specified
 csp-ignoring-strict-dynamic = Content-Security-Policy: Ignoring source “{ $source }” (Only supported within script-src).
 csp-unrecognized-source = Content-Security-Policy: Failed to parse unrecognised source { $source }
-csp-invalid-source = Content-Security-Policy: Couldn't parse invalid source { $source }
-csp-invalid-port = Content-Security-Policy: Couldn't parse port in { $source }
+csp-invalid-source = Content-Security-Policy: Couldn’t parse invalid source { $source }
+csp-invalid-port = Content-Security-Policy: Couldn’t parse port in { $source }
 
 ## Other invalid values in a policy.
 
 # Variables:
 #   $host (String) - The invalid host.
-csp-invalid-host = Content-Security-Policy: Couldn't parse invalid host { $host }
+csp-invalid-host = Content-Security-Policy: Couldn’t parse invalid host { $host }
 # Variables:
 #   $hostname (String) - The hostname in the policy (e.g. “SELF”).
 #   $keyword (String) - The keyword it resembles (e.g. “self”).
-csp-hostname-might-be-keyword = Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use '{ $keyword }' (wrapped in single quotes).
+csp-hostname-might-be-keyword = Content-Security-Policy: Interpreting { $hostname } as a hostname, not a keyword. If you intended this to be a keyword, use ‘{ $keyword }’ (wrapped in single quotes).
 # Variables:
 #   $option (String) - The option that couldn’t be understood.
 csp-ignoring-unknown-option = Content-Security-Policy: Ignoring unknown option { $option }

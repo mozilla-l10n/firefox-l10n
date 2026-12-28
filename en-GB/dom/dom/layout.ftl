@@ -9,11 +9,11 @@
 ## Warnings for invalid values of the “coords” attribute of <area> elements.
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
-layout-image-map-rect-bounds-error = The "coords" attribute of the <area shape="rect"> tag is not in the "left,top,right,bottom" format.
-layout-image-map-circle-wrong-number-of-coords = The "coords" attribute of the <area shape="circle"> tag is not in the "center-x,center-y,radius" format.
-layout-image-map-circle-negative-radius = The "coords" attribute of the <area shape="circle"> tag has a negative radius.
-layout-image-map-poly-wrong-number-of-coords = The "coords" attribute of the <area shape="poly"> tag is not in the "x1,y1,x2,y2 …" format.
-layout-image-map-poly-odd-number-of-coords = The "coords" attribute of the <area shape="poly"> tag is missing the last "y" coordinate (the correct format is "x1,y1,x2,y2 …").
+layout-image-map-rect-bounds-error = The “coords” attribute of the <area shape="rect"> tag is not in the “left,top,right,bottom” format.
+layout-image-map-circle-wrong-number-of-coords = The “coords” attribute of the <area shape="circle"> tag is not in the “center-x,center-y,radius” format.
+layout-image-map-circle-negative-radius = The “coords” attribute of the <area shape="circle"> tag has a negative radius.
+layout-image-map-poly-wrong-number-of-coords = The “coords” attribute of the <area shape="poly"> tag is not in the “x1,y1,x2,y2 …” format.
+layout-image-map-poly-odd-number-of-coords = The “coords” attribute of the <area shape="poly"> tag is missing the last “y” coordinate (the correct format is “x1,y1,x2,y2 …”).
 
 ##
 
@@ -65,15 +65,15 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animations of 
 css-error-unknown = Error in parsing CSS.
 css-declaration-dropped = Declaration dropped.
 css-declaration-skipped = Skipped to next declaration.
-css-declaration-expected = Expected declaration but found '{ $snippet }'.
-css-unknown-property = Unknown property '{ $snippet }'.
-css-value-parsing-error = Error in parsing value for '{ $snippet }'.
+css-declaration-expected = Expected declaration but found ‘{ $snippet }’.
+css-unknown-property = Unknown property ‘{ $snippet }’.
+css-value-parsing-error = Error in parsing value for ‘{ $snippet }’.
 css-important-declaration-error = Property cannot be declared as !important in this context.
-css-unknown-at-rule = Unrecognised at-rule or error parsing at-rule '{ $snippet }'.
-css-namespace-unexpected-token = Unexpected token within @namespace: '{ $snippet }'.
+css-unknown-at-rule = Unrecognised at-rule or error parsing at-rule ‘{ $snippet }’.
+css-namespace-unexpected-token = Unexpected token within @namespace: ‘{ $snippet }’.
 css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-import-rule-disallowed = @import rules are not yet valid in constructed stylesheets.
-css-unknown-font-face-descriptor = Unknown descriptor '{ $snippet }' in @font-face rule.
+css-unknown-font-face-descriptor = Unknown descriptor ‘{ $snippet }’ in @font-face rule.
 css-unknown-view-transition-descriptor = Unknown descriptor ‘{ $snippet }’ in @view-transition rule.
 
 ## CSS parser errors in the descriptors of @property rules.
@@ -98,18 +98,18 @@ css-property-inherits-invalid = @property inherits descriptor ‘{ $snippet }’
 css-ruleset-ignored-bad-selector = Ruleset ignored due to bad selector.
 css-selector-expected = Selector expected.
 css-selector-dangling-combinator = Dangling combinator.
-css-class-selector-not-identifier = Expected identifier for class selector but found '{ $snippet }'.
-css-type-selector-not-type = Expected element name or '*' but found '{ $snippet }'.
-css-unknown-namespace-prefix = Unknown namespace prefix '{ $snippet }'.
-css-attribute-name-expected = Expected identifier for attribute name but found '{ $snippet }'.
-css-attribute-name-or-namespace-expected = Expected attribute name or namespace but found '{ $snippet }'.
-css-attribute-selector-no-bar = Expected '|' but found '{ $snippet }'.
-css-attribute-selector-unexpected-token = Unexpected token in attribute selector: '{ $snippet }'.
-css-attribute-selector-bad-value = Expected identifier or string for value in attribute selector but found '{ $snippet }'.
-css-pseudo-selector-bad-name = Expected identifier for pseudo-class or pseudo-element but found '{ $snippet }'.
-css-pseudo-selector-end-or-user-action = Expected end of selector or a user action pseudo-class after pseudo-element but found '{ $snippet }'.
-css-pseudo-selector-unknown = Unknown pseudo-class or pseudo-element '{ $snippet }'.
-css-pseudo-class-argument-not-identifier = Expected identifier for pseudo-class parameter but found '{ $snippet }'.
+css-class-selector-not-identifier = Expected identifier for class selector but found ‘{ $snippet }’.
+css-type-selector-not-type = Expected element name or ‘*’ but found ‘{ $snippet }’.
+css-unknown-namespace-prefix = Unknown namespace prefix ‘{ $snippet }’.
+css-attribute-name-expected = Expected identifier for attribute name but found ‘{ $snippet }’.
+css-attribute-name-or-namespace-expected = Expected attribute name or namespace but found ‘{ $snippet }’.
+css-attribute-selector-no-bar = Expected ‘|’ but found ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Unexpected token in attribute selector: ‘{ $snippet }’.
+css-attribute-selector-bad-value = Expected identifier or string for value in attribute selector but found ‘{ $snippet }’.
+css-pseudo-selector-bad-name = Expected identifier for pseudo-class or pseudo-element but found ‘{ $snippet }’.
+css-pseudo-selector-end-or-user-action = Expected end of selector or a user action pseudo-class after pseudo-element but found ‘{ $snippet }’.
+css-pseudo-selector-unknown = Unknown pseudo-class or pseudo-element ‘{ $snippet }’.
+css-pseudo-class-argument-not-identifier = Expected identifier for pseudo-class parameter but found ‘{ $snippet }’.
 css-never-matching-host-selector = :host selector in ‘{ $snippet }’ is not featureless and will never match. Maybe you intended to use :host()?
 
 ## CSS parser errors in media queries.
@@ -117,7 +117,7 @@ css-never-matching-host-selector = :host selector in ‘{ $snippet }’ is not f
 
 css-media-query-unexpected-operator = Unexpected operator in media list.
 css-media-query-unexpected-token = Unexpected token ‘{ $snippet }’ in media list.
-css-media-query-expected-feature-name = Expected media feature name but found '{ $snippet }'.
+css-media-query-expected-feature-name = Expected media feature name but found ‘{ $snippet }’.
 css-media-query-min-max-without-value = Media features with min- or max- must have a value.
 css-media-query-invalid-feature-value = Found invalid value for media feature.
 
@@ -145,11 +145,11 @@ mathml-sub-sup-mismatch = Invalid markup: Incomplete subscript/superscript pair 
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
 #   $tagName (String) - Tag name of the element.
-mathml-attribute-parsing-error = Error in parsing the value '{ $value }' for '{ $attribute }' attribute of <{ $tagName }/>.  Attribute ignored.
+mathml-attribute-parsing-error = Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute of <{ $tagName }/>.  Attribute ignored.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
 #   $attribute (String) - Name of the attribute.
-mathml-attribute-parsing-error-no-tag = Error in parsing the value '{ $value }' for '{ $attribute }' attribute.  Attribute ignored.
+mathml-attribute-parsing-error-no-tag = Error in parsing the value ‘{ $value }’ for ‘{ $attribute }’ attribute.  Attribute ignored.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
-mathml-length-parsing-error = Error in parsing MathML attribute value '{ $value }' as length.  Attribute ignored.
+mathml-length-parsing-error = Error in parsing MathML attribute value ‘{ $value }’ as length.  Attribute ignored.
