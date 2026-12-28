@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+smartwindow-messages-document-title = Kemennadennoù ar gaozeadenn { -smart-window-brand-name }
 
 ## Context chips in the chat content
 
@@ -19,6 +20,7 @@ smart-window-context-chips-tag-count =
 ## Error messages in the chat content
 
 smartwindow-assistant-error-generic-header = Un dra bennak a zo aet a-dreuz. Klaskit en-dro mar plij.
+smartwindow-assistant-error-account-header = Ret eo deoc’h kevreañ evit gallout implij { -smart-window-brand-name }.
 smartwindow-retry-btn = Klask en-dro
 smartwindow-clear-btn = Kaozeadenn nevez
 smartwindow-signin-btn = Kennaskañ

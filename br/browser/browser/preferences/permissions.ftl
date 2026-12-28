@@ -156,6 +156,14 @@ permissions-site-xr-disable-label =
     .label = Stankañ ar goulennoù nevez evit haeziñ ouzh ho trobarzhelloù gwirvoud galloudel
 permissions-site-xr-disable-desc = Mirout a raio kement lec'hienn n'emañ ket er roll a-us da c'houlenn diganeoc'h haeziñ ouzh ho trobarzhelloù gwirvoud galloudel. Stankañ an haeziñ ouzh ar gwirvoud galloudel a c'hall lakaat lec'hiennoù ’zo da chom hep mont en-dro.
 
+## Site Permissions - App Links
+## App links are links that a website can ask to open for you, like email
+## (mailto:) links. Sites in this list are blocked from asking.
+
+permissions-site-app-links-window =
+    .style = { permissions-window2.style }
+    .title = Arventennoù - Lec’hiennoù stanket evit ereoù a gas da arloadoù
+
 ## Site Permissions - Camera
 
 permissions-site-camera-window2 =
