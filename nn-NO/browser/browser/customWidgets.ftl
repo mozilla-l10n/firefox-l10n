@@ -95,6 +95,15 @@ widget-composer-tip =
 widget-composer-tip-describe = Beskriv kva han skal gjere og vise, til dømes «Hald oversikt over lesinga mi, og byrj med Dracula. Vis kor langt eg har lese og vurderingane mine.»
 widget-composer-tip-refine = Du kan halde fram med å finjustere widgeten din etter at han er oppretta.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Ein vatningsplan for planter
+    .prompt = Lag ein vatningsplan som startar med tre plantar som skal vatnast i dag: ein monstera kvar 7. dag, basilikum kvar 2. dag og ein kaktus kvar 3. veke. Eg kan leggje til, redigere og fjerne planter og krysse av for dei eg vatnar.
+
 ##
 
 # Labels the placeholder of a widget being made.
