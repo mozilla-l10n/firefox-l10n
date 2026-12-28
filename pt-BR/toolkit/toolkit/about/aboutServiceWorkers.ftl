@@ -24,8 +24,8 @@ origin-title = Origem: { $originTitle }
 scope = <strong>Escopo:</strong> { $name }
 script-spec = <strong>Especificação do script:</strong> <a data-l10n-name="link">{ $url }</a>
 current-worker-url = <strong>URL do Worker atual:</strong> <a data-l10n-name="link">{ $url }</a>
-active-cache-name = <strong>Nome da cache ativa:</strong> { $name }
-waiting-cache-name = <strong>Nome da cache em espera:</strong> { $name }
+active-cache-name = <strong>Nome do cache ativo:</strong> { $name }
+waiting-cache-name = <strong>Nome do cache em espera:</strong> { $name }
 push-end-point-waiting = <strong>Ponto final de publicação:</strong> { waiting }
 push-end-point-result = <strong>Ponto final de publicação:</strong> { $name }
 # This term is used as a button label (verb, not noun).

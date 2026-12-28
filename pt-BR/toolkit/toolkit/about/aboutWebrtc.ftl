@@ -61,7 +61,7 @@ about-webrtc-sdp-parsing-errors-heading = Erros de parsing de SDP
 # "RTP" is an abbreviation for the Real-time Transport Protocol, an IETF
 # specification, and should not normally be translated. "Stats" is an
 # abbreviation for Statistics.
-about-webrtc-rtp-stats-heading = Estatística RTP
+about-webrtc-rtp-stats-heading = Estatísticas RTP
 
 ## "ICE" is an abbreviation for Interactive Connectivity Establishment, which
 ## is an IETF protocol, and should not normally be translated.
