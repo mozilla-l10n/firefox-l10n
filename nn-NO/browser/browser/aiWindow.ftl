@@ -781,6 +781,20 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Sideovervaking
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Eg sjekkar { $monitorName } kvar dag kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Eg varslar deg når eg finn innhald som samsvarer med oppgåva di. Du kan når som helst sjå eller redigere oppgåva på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Eg sjekkar { $monitorName } kvar { DATETIME($time, weekday: "long") } kl. { DATETIME($time, hour: "numeric", minute: "2-digit") }. Eg varslar deg når eg finn innhald som samsvarer med oppgåva di. Du kan når som helst sjå eller redigere oppgåva på <a data-l10n-name="tasks">about:smartwindowtasks</a>.
 # Shown in place of the card when the user deletes a task from the chat.
 # Variables:
 #   $monitorName (string) - The name of the page or target that was being watched
@@ -817,6 +831,14 @@ smartwindow-tasks-history-could-not-check = Klarte ikkje å sjekke
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } klarte ikkje å kople til denne sida, så ingenting vart samanlikna. Denne oppgåva vil prøve på nytt ved neste planlagde tidspunkt.
+smartwindow-tasks-history-error-timeout = Sida tok for lang tid å svare. Denne oppgåva vil prøve på nytt ved neste planlagde tidspunkt.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } har nådd den vekefaste grensa for talet på sjekkar. Denne oppgåva vil prøve igjen ved neste planlagde tidspunkt.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } har førebels nådd grensa for talet på førespurnadar. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-too-large = Det var for mykje sideinnhald for å samanlikne i éin kontroll. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } har nådd kapasitetsgrensa. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } behandlar akkurat no for mange førespurnadar. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } blokkerte mellombels førespurnadar frå tilkoplinga di. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blokkerte denne førespurnaden av tryggingsgrunnar. Oppgåva prøver på nytt ved neste planlagde kontroll.
 smartwindow-tasks-history-error-canceled = Du stoppa denne kontrollen før han var ferdig, så ingenting vart samanlikna.
 
 ## Smartbar command palette
