@@ -112,6 +112,12 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> a reol an doare da gennaskañ ouzh ar genrouedad implijet gant { -brand-short-name }.
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension, in the new notifications settings
+# where the message carries no icon.
+# Variables:
+#   $name (string) - Name of the extension controlling the setting.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> a reol an arventenn-mañ.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -1291,6 +1297,13 @@ pane-permissions-data-title2 = Aotreoù ha roadennoù
     .title = Aotreoù ha roadennoù
 notifications-filter =
     .placeholder = Klask lec’hiennoù
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .description = Meret gant hoc’h aozadur.
+    .label = { $site }
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Allow" is used where notifications
 # cannot be delivered while Firefox is closed.

@@ -82,6 +82,10 @@ genai-shortcut-more-actions-button =
     .tooltiptext = Dalše nastajenja
 genai-more-actions-panel =
     .aria-label = Wubjerće, kotre akcije maja so pokazać
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = Pokazać, hdyž tekst wuběraće:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = { $provider } so prašeć
