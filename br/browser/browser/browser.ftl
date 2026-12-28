@@ -1575,6 +1575,12 @@ process-hang-stop-button =
     .label = Paouez
     .accesskey = P
 
+## Onboarding Finish Setup checklist
+
+onboarding-aw-finish-setup-button =
+    .label = Echuiñ da staliañ
+    .tooltiptext = Echuiñ da staliañ { -brand-short-name }
+
 ## The urlbar trust icon & panel
 
 trustpanel-connection-label-insecure = N’eo ket diarvar ar c’hennask

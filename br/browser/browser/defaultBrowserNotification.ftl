@@ -26,5 +26,7 @@ default-browser-prompt-button-secondary = Diwezhatoc'h
 ## use Windows Settings to set the default browser. Instructions differ for
 ## Windows 10 and 11.
 
+default-browser-guidance-notification-title = Peurechuiñ da lakaat { -brand-short-name } da verdeer dre ziouer
 default-browser-guidance-notification-info-page = Diskouez din
 default-browser-guidance-notification-dismiss = Graet
+default-browser-guidance-notification-auto-trigger-title = Digeriñ hoc’h ereoù gant { -brand-short-name }
