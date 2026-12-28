@@ -263,6 +263,7 @@ aiwindow-feedback-submit = Kas
 aiwindow-feedback-cancel = Nullañ
 aiwindow-feedback-reason-incorrect-or-misleading = Gaou pe touellus
 aiwindow-feedback-reason-doesnt-address-my-request = Ne respont ket d’am goulenn
+aiwindow-feedback-reason-harmful-or-offensive = Kasaus pe dismegañsus
 aiwindow-feedback-reason-other = All
 aiwindow-feedback-preview-report = Diskouez munudoù ar gaozeadenn
 aiwindow-feedback-preview-report-with-page = Diskouez munudoù ar gaozeadenn hag ar bajenn

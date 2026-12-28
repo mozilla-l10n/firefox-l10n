@@ -112,7 +112,7 @@ permissions-exceptions-shutdown-clearing-desc = Môžete určiť, ktoré webové
 permissions-exceptions-https-only-window2 =
     .style = { permissions-window2.style }
     .title = Výnimky z režimu Len HTTPS
-permissions-exceptions-https-only-desc2 = Pre konkrétne webové stránky môžete vypnúť režim "Len HTTPS". Pre tieto stránky sa { -brand-short-name } nebude snažiť inovovať pripojenie na zabezpečené HTTPS.
+permissions-exceptions-https-only-desc2 = Pre konkrétne webové stránky môžete vypnúť režim “Len HTTPS”. Pre tieto stránky sa { -brand-short-name } nebude snažiť inovovať pripojenie na zabezpečené HTTPS.
 
 ## Exceptions - Pop-ups And Third-Party Redirects
 

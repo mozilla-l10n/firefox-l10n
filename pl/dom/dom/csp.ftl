@@ -100,11 +100,11 @@ csp-unknown-directive = Content-Security-Policy: Nie udało się przetworzyć ni
 csp-unsupported-directive = Content-Security-Policy: Nieobsługiwana dyrektywa „{ $directive }” wraz z wartością zostanie zignorowana.
 csp-duplicate-directive = Content-Security-Policy: Wykryto zduplikowane dyrektywy { $directive }. Wszystkie oprócz pierwszej z nich zostaną zignorowane.
 csp-ignoring-directive-without-values = Content-Security-Policy: Ignorowanie „{ $directive }”, ponieważ nie zawiera żadnych parametrów.
-csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorowanie atrybutów src dla dyrektywy „{ $directive }”
+csp-ignoring-sources-for-directive = Content-Security-Policy: Ignorowanie źródeł dla dyrektywy „{ $directive }”
 # $directive is a directive not supported in a <meta> element, even if the text says “source”.
 csp-ignoring-directive-from-meta = Content-Security-Policy: Ignorowanie źródła „{ $directive }” (nieobsługiwane, gdy dostarczone poprzez znacznik meta).
 csp-ignoring-unsafe-eval = Content-Security-Policy: Ignorowanie „unsafe-eval” lub „wasm-unsafe-eval” w „{ $directive }”.
-csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Dyrektywa „strict-dynamic” w „{ $directive }” bez prawidłowego atrybutu „nonce” lub „hash” może zablokować wczytywanie wszystkich skryptów
+csp-strict-dynamic-without-hash-or-nonce = Content-Security-Policy: Słowo kluczowe „strict-dynamic” w dyrektywie „{ $directive }” bez prawidłowego atrybutu „nonce” lub „hash” może zablokować wczytywanie wszystkich skryptów
 csp-obsolete-block-all-mixed-content = Content-Security-Policy: Ignorowanie „{ $directive }”, ponieważ zmienianie wyświetlania mieszanych treści zastępuje blokowanie wszystkich mieszanych treści.
 # Variables:
 #   $token (String) - The token containing invalid characters.

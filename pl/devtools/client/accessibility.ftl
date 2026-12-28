@@ -15,7 +15,7 @@ accessibility-logo =
 accessibility-description-general = Inspektor usług dostępności pozwala zbadać drzewo dostępności strony, używane przez czytniki ekranowe i inne technologie wspomagające. <a>Więcej informacji</a>.
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
-accessibility-enable-disabled-by-pref = Usług dostępności nie można wyłączyć. Są one wyłączone przez ustawienie prywatności usług dostępności.
+accessibility-enable-disabled-by-pref = Usług dostępności nie można włączyć. Są one wyłączone przez ustawienie prywatności usług dostępności.
 
 ## Toolbar of the Accessibility panel
 
