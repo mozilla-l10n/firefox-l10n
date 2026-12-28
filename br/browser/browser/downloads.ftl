@@ -317,6 +317,7 @@ downloads-unblock-type-malware = Ur virus pe ur meziant spiañ zo e-barzh ar res
 downloads-unblock-type-potentially-unwanted = Treuzwisket eo ar restr-mañ evel ur restr skoazellañ. Kemmoù dic'hortoz a ray d'hoc'h arventennoù hag arloadoù, avat.
 downloads-unblock-type-uncommon = Da gustum ne vez ket pellgarget ar restr-mañ ha gallout a ra bezañ arvarus d'he digeriñ. Gallout a ra enderc'hel ur viruz pe ober kemmoù dic'hortoz d'hoc'h arloadoù pe arventennoù.
 downloads-unblock-tip = Klaskit un tarzh pellgargañ all pe glaskit en-dro diwezhatoc'h.
+downloads-unblock-content-analysis-tip = Gallout a rit kenderc’hel da bellgargañ pe nullañ anezhañ.
 downloads-unblock-button-open =
     .label = Digeriñ
 downloads-unblock-button-unblock =
