@@ -2054,8 +2054,10 @@ trustpanel-blocker-section-header2-redesign =
         [one] { -brand-short-name } blokkerte <span data-l10n-name="count">{ $count }</span> sporar på denne nettstaden
        *[other] { -brand-short-name } blokkerte <span data-l10n-name="count">{ $count }</span> sporarar på denne nettstaden
     }
+trustpanel-blocker-description-redesign = Desse sporarane vart hindra i å samle inn informasjon om surfinga di.
 trustpanel-no-trackers-header-redesign = Fann ingen sporarar på denne nettstaden
 trustpanel-no-trackers-description-redesign = { -brand-short-name } såg etter kjende sporarar og fann ingen.
+trustpanel-etp-off-description-redesign = Slå på vernet, så vil { -brand-short-name } hindre kjende sporarar i å samle inn informasjon om surfinga di.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

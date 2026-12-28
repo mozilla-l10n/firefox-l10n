@@ -44,6 +44,7 @@ widget-studio-card-menu-delete = Slett
 # Variables:
 #   $name (string) - The name of the widget.
 widget-studio-delete-confirm-title = Slett { $name }?
+widget-studio-delete-confirm-message = Dette slettar widgeten og tilhøyrande data permanent frå { -brand-short-name }.
 widget-studio-delete-confirm-button =
     .label = Slett
 
@@ -61,11 +62,13 @@ widget-studio-group-sidebar =
 ## none of the widgets are on the homepage.
 
 widget-studio-empty-title = Set startsida di i arbeid
+widget-studio-empty-description = Legg til tilpassa widgetar du vil sjå på kvar nye fane.
 
 ## Shown inside the “In sidebar” section of the Custom Widgets sidebar when
 ## the section has no widgets.
 
 widget-studio-sidebar-empty-title = Massevis av plass her
+widget-studio-sidebar-empty-description = Legg til widgetar som du kan bruke når du surfar.
 
 ##
 
