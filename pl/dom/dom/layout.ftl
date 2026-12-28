@@ -19,7 +19,7 @@ layout-image-map-poly-odd-number-of-coords = W atrybucie „coords” znacznika
 
 # Variables:
 #   $url (String) - URL of a page with more information about scroll-linked effects.
-layout-scroll-linked-effect-found = Strona wydaje się używać efektu pozycjonowania zależnego od przewijania. Może to nie działać właściwie. Pod adresem { $url } można znaleźć szczegółowe informacje i wskazówki jak pomóc.
+layout-scroll-linked-effect-found = Strona wydaje się używać efektu pozycjonowania zależnego od przewijania. Może to nie działać właściwie. { $url } zawiera szczegółowe informacje i wskazówki jak pomóc.
 # Do not translate <html>, <body>, CSS, “writing-mode”, “direction”,
 # “text-orientation”, :root, and “The Principal Writing Mode”, because they are
 # technical terms.

@@ -57,9 +57,9 @@ dom-fullscreen-denied-html-dialog = Żądanie przejścia w tryb pełnoekranowy 
 # Do not translate "iframe" and "allowfullscreen".
 dom-fullscreen-denied-container-not-allowed = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ przynajmniej jeden z elementów otaczających dokument nie jest ramką lub nie ma atrybutu „allowfullscreen”.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-not-input-driven = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ metoda „Element.requestFullscreen()” nie została wywołana z wnętrza krótko działającej procedury obsługi zdarzeń generowanych przez użytkownika.
+dom-fullscreen-denied-not-input-driven = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ metoda Element.requestFullscreen() nie została wywołana z wnętrza krótko działającej procedury obsługi zdarzeń generowanych przez użytkownika.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-mouse-event-only-left-button = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ metoda „lement.requestFullscreen()” została wywołana z wnętrza procedury obsługi zdarzeń myszy niewywołanej przez lewy przycisk myszy.
+dom-fullscreen-denied-mouse-event-only-left-button = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ metoda Element.requestFullscreen() została wywołana z wnętrza procedury obsługi zdarzeń myszy niewywołanej przez lewy przycisk myszy.
 # Do not translate "<svg>", "<math>", and "HTML".
 dom-fullscreen-denied-not-html-svg-or-mathml = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ żądający element to nie <svg>, <math> ani inny element HTML.
 dom-fullscreen-denied-not-in-document = Żądanie przejścia w tryb pełnoekranowy zostało odrzucone, ponieważ element żądający nie znajduje się już w swoim dokumencie.
