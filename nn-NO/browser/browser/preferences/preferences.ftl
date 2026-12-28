@@ -279,6 +279,10 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Behald aktivert
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Fjerne behaldaren { $name }?
 containers-delete-alert-ok-button = Slett
 containers-remove-alert-title = Fjerne denne behaldaren?
 # Variables:
