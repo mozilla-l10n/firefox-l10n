@@ -317,6 +317,11 @@ quickactions-cmd-help = skoazell, sikour, skor
 # Opens the devtools web inspector
 quickactions-inspector2 = Digeriñ Developer Tools
 quickactions-cmd-inspector2 = enseller, ostilhoù diorren, binviji diorren, devtools, dev tools
+# Opens the devtools eyedropper to pick a color from the page
+quickactions-colorpicker = Dibabit ul liv
+# Opens Firefox Library
+quickactions-cmd-library = levraoueg
+quickactions-library = Digeriñ al levraoueg
 # Opens about:logins
 quickactions-logins2 = Merañ ar gerioù-tremen
 quickactions-cmd-logins = titouroù kennaskañ, gerioù-tremen
@@ -330,6 +335,7 @@ quickactions-cmd-print = moullañ
 # Opens the print dialog at the save to PDF option
 quickactions-savepdf = Enrollañ ar bajenn evel PDF
 quickactions-cmd-savepdf2 = pdf, enrollañ ar bajenn
+quickactions-cmd-editpdf = pdf
 # Opens a new private browsing window
 quickactions-private2 = Digeriñ ur prenestr prevez
 quickactions-cmd-private = Merdeiñ prevez
