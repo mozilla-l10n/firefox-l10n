@@ -232,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = Tilrådd førehandsinnstilling for profilering av { -brand-shorter-name }.
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = Førehandsinnstilling for å undersøkje ytinga til { -brand-shorter-name } i ytingstestar som Speedometer, med låg ressursbruk.
 profiler-popup-presets-benchmark-label =
     .label = Ytingstest
 profiler-popup-presets-graphics-description = Førehandsinnstilt for å undersøke grafikk-problem i { -brand-shorter-name }.

@@ -845,6 +845,8 @@ smartwindow-tasks-history-error-content-extraction = Klarte ikkje å lese denne 
 smartwindow-tasks-history-error-canceled = Du stoppa denne kontrollen før han var ferdig, så ingenting vart samanlikna.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } vart attlaten medan denne kontrollen gjekk føre seg, så ingenting vart samanlikna. Oppgåva prøver på nytt ved neste planlagde kontroll.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name } klarte ikkje å få kontakt med tenesta som les nettsider. Ingenting vart samanlikna. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } klarte ikkje å laste inn instruksjonane for denne kontrollen, så ingenting vart samanlikna. Oppgåva prøver på nytt ved neste planlagde kontroll.
+smartwindow-tasks-history-error-unknown = Noko gjekk gale hos oss, og denne kontrollen vart ikkje utført. Ingenting vart samanlikna.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
