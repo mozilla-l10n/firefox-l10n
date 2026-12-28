@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Phím này đã được gán cho { $conflict }. B
 customkeys-reset-all-confirm = Bạn có chắc chắn muốn đặt lại tất cả phím tắt về mặc định không?
 customkeys-file-duplicate-tab = Nhân đôi thẻ
 customkeys-file-copy-tab-url = Sao chép URL thẻ
+customkeys-file-unload-tab = Giải phóng thẻ
 customkeys-file-focus-search = Đặt tiêu điểm vào thanh tìm kiếm
 customkeys-history-reopen-tab = Mở lại thẻ đã đóng gần đây nhất
 customkeys-history-reopen-window = Mở lại cửa sổ đã đóng gần đây nhất

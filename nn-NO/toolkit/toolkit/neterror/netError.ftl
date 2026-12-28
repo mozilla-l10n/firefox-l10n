@@ -14,6 +14,7 @@ neterror-dns-not-found-title = Fann ikkje serveren
 neterror-malformed-uri-page-title = Ugyldig nettadresse
 general-body-title = Ver varsam. Noko ser ikkje rett ut.
 problem-with-this-site-title = Det ser ut til at det er eit problem med denne nettstaden
+neterror-http-auth-scheme-disabled-title = Innloggingsmetoden for denne nettstaden er slått av
 
 ## Error page actions
 
@@ -69,6 +70,9 @@ neterror-search-cta-learn-more = Les meir
 ##
 
 neterror-pref-reset = Det ser ut til at sikkerheitsinnstillingane i nettverket kan vere årsak til dette. Vil du stille tilbake til standard innstillingar?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } kan ikkje laste inn denne adressa.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -95,6 +99,7 @@ neterror-short-desc-csp-blocked = Denne nettsida har ein tryggingspraksis for in
 neterror-short-desc-xfo-blocked = Denne nettsida har ein X-Frame-Options-policy som hindrar at ho vert lasta i denne konteksten.
 neterror-short-desc-inadequate-security = Nettstaden freista å forhandle fram eit mangelfullt tryggingsnivå.
 neterror-short-desc-network-protocol-error = { -brand-short-name } har opplevd eit nettverksprotokollbrot som ikkje kan reparerast.
+neterror-short-desc-http-auth-scheme-disabled = Autentiseringsmetoden som nettstaden ber om, er deaktivert i tilkoplingsinnstillingane dine.
 neterror-short-desc-basic-http-auth-disabled = Nokon som gir seg ut for å vere nettstaden kan prøve å stele informasjonen din. Det kan òg vere noko feil med tilkoplingsinnstillingane dine.
 neterror-short-desc-denied-port-access = Tilgang til den spesifiserte porten er avgrensa av tryggingsomsyn.
 neterror-short-desc-coop-coep = Denne sida har ikkje vorte lasta inn fordi det ser ut til at tryggingskonfigurasjonen ikkje samsvarer med førre side.
@@ -216,6 +221,7 @@ neterror-unsafe-content-type = Kontakt eigaren av nettsida og informer dei om de
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = { -brand-short-name } stolar ikkje på { $hostname } fordi tilkoplinga ikkje er sikker. Prøv å endre URL-en til HTTPS.
+neterror-http-auth-scheme-disabled = Om du treng å logge inn på denne nettstaden, kontakt systemadministratoren din.
 neterror-nss-failure-not-verified = Sida du prøver å opne kan ikkje visast fordi det ikkje kan stadfestast at overførte data er autentiske.
 neterror-nss-failure-contact-website = Kontakt nettstadeigarane og informer om problemet.
 # Variables:
@@ -301,6 +307,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } lasta ikkje inn denne sida f
 fp-neterror-blocked-by-policy-intro = Organisasjonen din har blokkert tilgang til denne sida eller nettstaden.
 fp-neterror-http-auth-disabled-intro = Nokon som gir seg ut for å vere nettstaden kan prøve å stele ting som brukarnamn, passord eller e-post.
 fp-neterror-http-auth-disabled-secure-connection = Denne nettstaden krev ei sikker tilkopling, og du kan ikkje leggje til eit unntak for å besøkje det.
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> bad deg om å logge inn med ein metode som er deaktivert i tilkoplingsinnstillingane dine.
 fp-neterror-why-did-this-happen = Kvifor skjedde dette?
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = Det ser ut som denne nettstaden brukar gammal programvare med kjende tryggingsproblem.
@@ -313,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Prøv å endre URL-en til 
 fp-neterror-coop-coep-why-did-this-happen-body = Av og til set nettstadar opp vern for seg sjølve mot uønskte interaksjonar med andre nettstadar.
 fp-learn-more-about-https-connections = Lær om HTTPS-tilkoplingar
 fp-neterror-vpn-error-title = Klarte ikkje å kople til VPN
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Prøv å kople til på nytt. Når VPN-en ikkje er tilkopla, kan { $hostname } sjå plasseringa di.
 fp-neterror-vpn-error-description = Prøv igjen om nokre minutt.
 fp-neterror-vpn-error-continue-button = Hald fram utan VPN
     .accesskey = H

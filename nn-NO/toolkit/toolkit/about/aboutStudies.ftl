@@ -6,6 +6,11 @@ about-studies-page-title = Undersøkingar
 about-studies-status-enabled = Kva er dette? { -brand-short-name } kan installere og køyre studiar av og til.
 about-studies-status-disabled = Dette er ei liste over studium du har deltatt i. Ingen nye studium vil bli haldne.
 about-studies-learn-more = Les meir
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Oppdater innstillingar
+       *[other] Oppdater innstillingar
+    }
 about-studies-list-no-studies = Du har ikkje delteke i studium.
 # Title above a list of active studies
 about-studies-list-active-title = Aktive studium

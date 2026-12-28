@@ -1171,6 +1171,10 @@ newtab-wallpaper-firefox-wrexham = Wrexham AFC-våpenskjoldet på raud bakgrunn
 
 newtab-wallpaper-firefox-seasonal-summer-light = Kit flyt på ein badering i eit basseng på dagtid, med solbriller på
 newtab-wallpaper-firefox-seasonal-summer-dark = Kit flyt på ein badering i eit basseng om natta, med solbriller på
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit blæs i ei festfløyte medan fyrverkeri eksploderer over silhuetten i byen på ein lys himmel
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit blæs i ei festfløyte medan fyrverkeri lyser opp nattehimmelen over silhuetten i byen
+newtab-wallpaper-firefox-seasonal-winter-light = Kit med strikkelue, ser på ein reveforma snømann i snøen på dagtid
+newtab-wallpaper-firefox-seasonal-winter-dark = Kit med strikkelue, ser på ein reveforma snømann i snøen om natta
 
 ## Firefox
 

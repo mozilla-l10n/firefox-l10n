@@ -61,6 +61,8 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Không thể c
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Xảy ra lỗi khi phân tích CSS.
 css-declaration-dropped = Khai báo bị bỏ.
 css-declaration-skipped = Nhảy sang khai báo kế tiếp.
 css-declaration-expected = Cần declaration nhưng lại thấy ‘{ $snippet }’.
@@ -72,6 +74,7 @@ css-namespace-unexpected-token = Token lỗi trong @namespace: ‘{ $snippet }�
 css-keyframes-bad-name = Cần định danh cho tên của quy tắc @keyframes.
 css-import-rule-disallowed = Quy tắc @import hiện chưa hợp lệ trong stylesheets được xây dựng.
 css-unknown-font-face-descriptor = Không rõ descriptor ‘{ $snippet }’ trong quy tắc @font-face.
+css-unknown-view-transition-descriptor = Không rõ descriptor ‘{ $snippet }’ trong quy tắc @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.
@@ -84,6 +87,10 @@ css-property-syntax-invalid-name = Bộ mô tả cú pháp @property ‘{ $snipp
 css-property-syntax-unclosed-data-type-name = Bộ mô tả cú pháp @property ‘{ $snippet }’ chứa một tên kiểu dữ liệu không tìm thấy điểm kết thúc.
 css-property-syntax-unexpected-eof = Bộ mô tả cú pháp @property ‘{ $snippet }’ chưa hoàn chỉnh.
 css-property-syntax-unknown-data-type-name = Bộ mô tả cú pháp @property ‘{ $snippet }’ chứa một tên kiểu dữ liệu không xác định.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-missing = Thiếu miêu tả inherits trong @property.
+# Do not translate “inherits”, it’s a technical term.
+css-property-inherits-invalid = Mô tả inherits của @property ‘{ $snippet }’ không khớp với cú pháp đã chỉ định.
 
 ## CSS parser errors in selectors.
 ## $snippet is the CSS source text of the selector, e.g. “x[a=5]”.

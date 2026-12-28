@@ -562,6 +562,47 @@ newtab-widget-wrexhamafc-view-fixtures = Lịch thi đấu
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Hình nền
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = Tạo widget tuỳ chỉnh đầu tiên của bạn
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Tạo widget
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Widget tuỳ chỉnh
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Quản lý widget tuỳ chỉnh
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Tạo widget
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Về widget này
+newtab-widget-about-title = Về widget tuỳ chỉnh này
+newtab-widget-about-description-label = Bạn sẽ mô tả widget này như thế nào?
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Được tạo
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Đã cập nhật
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = Trí tuệ nhân tạo (AI) có thể mắc lỗi. Hãy kiểm tra xem widget của bạn có hoạt động như mong đợi hay không.
+newtab-widget-about-close-button = Đóng
+
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
 

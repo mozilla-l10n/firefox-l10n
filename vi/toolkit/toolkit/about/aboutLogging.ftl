@@ -19,6 +19,7 @@ about-logging-copy-as-url = Sao chép cài đặt hiện tại dưới dạng UR
 about-logging-url-copied = Đã sao chép cài đặt ghi nhật ký vào khay nhớ tạm dưới dạng URL được cài đặt trước
 about-logging-buttons-disabled = Ghi nhật ký được định cấu hình thông qua các biến môi trường, cấu hình động không khả dụng.
 about-logging-some-elements-disabled = Ghi nhật ký được định cấu hình qua URL, một số tùy chọn cấu hình hiện không khả dụng
+about-logging-log-modules-required = Chọn một thiết lập ghi nhật ký có sẵn hoặc nhập các module nhật ký để bắt đầu ghi nhật ký.
 about-logging-info = Thông tin:
 about-logging-log-modules-selection = Lựa chọn module nhật ký
 about-logging-new-log-modules = Module nhật ký mới:

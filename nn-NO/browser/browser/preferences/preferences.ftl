@@ -2226,6 +2226,9 @@ preferences-doh-status-item-off =
 # The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
 preferences-doh-status-item-off-reasons =
     .heading = DNS-over-HTTPS er av
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = Automatisk DNS-over-HTTPS er ikkje tilgjengeleg i { $region } enno.
 preferences-doh-off-reason-user = Du valde «Av» nedanfor.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
