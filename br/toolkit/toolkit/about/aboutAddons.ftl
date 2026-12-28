@@ -381,6 +381,7 @@ available-updates-heading = Hizivadurioù hegerz
 recent-updates-heading = Hizivadurioù nevez
 release-notes-loading = O kargañ…
 release-notes-error = Digarezit, degouezhet ez eus bet ur fazi en ur bellgargañ an notennoù handelv.
+addon-permissions-heading = Aotreoù
 addon-permissions-learnmore = Gouzout hiroc’h a-zivout an aotreoù
 recommended-extensions-heading = Astennoù erbedet
 recommended-themes-card-heading =
@@ -436,11 +437,23 @@ plugins-widevine-description = An enlugellad-mañ a ro an tu da lenn media enrin
 ## Headings for the Permissions tab in `about:addons` when the data collection
 ## feature is enabled.
 
+# Name of the Permissions tab in `about:addons` when the data collection feature is enabled.
+permissions-data-addon-button = Aotreoù ha roadennoù
+# This is a description for extension that use this AI model
+# Variables:
+#   $extensionName (String) - Name of the extension
+mlmodel-extension-label = Implijet gant an askouezh { $extensionName }
 addon-permissions-data-collection-heading = Dastum roadennoù
 addon-data-collection-learnmore = Gouzout hiroc’h diwar-benn dastum ar roadennoù
 
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
+# Label for button that when clicked removed local model
+mlmodel-remove-addon-button =
+    .aria-label = Dilemel
+mlmodel-addon-detail-last-used-label = Implij diwezhañ
+# This is a section label to describe what extensions or features use a specific local AI model
+mlmodel-addon-detail-used-by-label = Implijet gant
 # This is a section label to describe the link to the model card on the Hugging Face website
 mlmodel-addon-detail-model-card = Kartenn ar patrom
 

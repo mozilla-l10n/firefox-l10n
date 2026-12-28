@@ -57,6 +57,8 @@ aiwindow-input-cta-search-submenu-header = Klask
 
 ## Smartbar
 
+smartbar-placeholder =
+    .placeholder = Goulennit, klaskit pe skrivit un URL
 smartbar-placeholder-hint-3 = Enankit ur chomlec’h web…
 smartbar-placeholder-hint-4 = Klask er web…
 

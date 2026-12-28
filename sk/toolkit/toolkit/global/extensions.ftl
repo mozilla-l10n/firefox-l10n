@@ -79,9 +79,9 @@ webext-perms-host-description-one-domain = Prístup k vašim údajom pre stránk
 #     (the list of domains will follow this string).
 webext-perms-host-description-multiple-domains =
     { $domainCount ->
-        [one] Pristupovať k údajom webových stránok v { $domainCount } doméne
-        [few] Pristupovať k údajom webových stránok v { $domainCount } doménach
-       *[other] Pristupovať k údajom webových stránok v { $domainCount } doménach
+        [one] Prístup k vašim údajom pre stránky v { $domainCount } doméne
+        [few] Prístup k vašim údajom pre stránky v { $domainCount } doménach
+       *[other] Prístup k vašim údajom pre stránky v { $domainCount } doménach
     }
 # Title of the file picker opened when an extension saves a page as PDF.
 webext-save-as-pdf-dialog-title = Uložiť ako
@@ -147,8 +147,8 @@ webext-site-perms-header-unsigned-with-perms = Chcete nainštalovať { $extensio
 
 ## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
-webext-site-perms-midi = Pristupovať k zariadeniam MIDI
-webext-site-perms-midi-sysex = Pristupovať k zariadeniam MIDI s podporou SysEx
+webext-site-perms-midi = Prístup k zariadeniam MIDI
+webext-site-perms-midi-sysex = Prístup k MIDI zariadeniam s podporou SysEx
 webext-site-perms-serial = Prístup k sériovým zariadeniam
 
 ## Confirmation dialog shown when an extension requests to uninstall itself.

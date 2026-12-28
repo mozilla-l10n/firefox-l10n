@@ -22,3 +22,12 @@ crashreporter-button-ok = Mat eo
 crashreporter-button-close = Serriñ
 # $id (String) - the crash id from the server, typically a UUID
 crashreporter-crash-identifier = Naoudi ar sac'hadenn: { $id }
+# $path (String) - the file path
+crashreporter-error-opening-file = Ne c’haller ket digeriñ ar restr ({ $path })
+# $path (String) - the file path
+crashreporter-error-loading-file = Ne c’haller ket kargañ ar restr ({ $path })
+# $path (String) - the path
+crashreporter-error-creating-dir = Ne c’haller ket krouiñ ar c’havlec’h ({ $path })
+# $from (String) - the source path
+# $to (String) - the destination path
+crashreporter-error-moving-path = Ne c’haller ket delec’hiañ { $from } da { $to }
