@@ -5,7 +5,7 @@
 profile-selection-window =
     .title = { -brand-short-name } — wybierz profil użytkownika
 profile-selection-button-accept =
-    .label = Uruchom program { -brand-short-name }
+    .label = Uruchom { -brand-short-name(case: "acc") }
 profile-selection-button-cancel =
     .label = Zakończ
 profile-selection-new-button =
@@ -17,7 +17,7 @@ profile-selection-rename-button =
 profile-selection-delete-button =
     .label = Usuń profil…
     .accesskey = U
-profile-selection-conflict-message = Inna kopia programu { -brand-product-name } wprowadziła zmiany w profilach. Przed wprowadzeniem dalszych zmian należy ponownie uruchomić program { -brand-short-name }.
+profile-selection-conflict-message = Inna kopia { -brand-product-name(case: "gen") } wprowadziła zmiany w profilach. Przed wprowadzeniem dalszych zmian należy ponownie uruchomić { -brand-short-name(case: "acc") }.
 
 ## Messages used in the profile manager
 
@@ -41,7 +41,7 @@ profile-selection-list-item =
 ## a profile.
 
 profile-selection-no-profile-selected-title = Wybór profilu
-profile-selection-no-profile-selected-message = Aby rozpocząć korzystanie z programu { -brand-short-name }, należy wybrać istniejący profil lub utworzyć nowy.
+profile-selection-no-profile-selected-message = Aby rozpocząć korzystanie z { -brand-short-name(case: "gen") }, należy wybrać istniejący profil lub utworzyć nowy.
 
 ## Prompts displayed when renaming a profile.
 
@@ -72,5 +72,5 @@ profile-selection-deletion-failed-message = Profil nie mógł być usunięty, po
 
 profile-selection-flush-failed-title = Nie zapisano zmian
 profile-selection-flush-failed-message = Nieoczekiwany błąd uniemożliwił zapisanie zmian.
-profile-selection-flush-failed-restart-button = Uruchom program { -brand-short-name } ponownie
+profile-selection-flush-failed-restart-button = Uruchom { -brand-short-name(case: "acc") } ponownie
 profile-selection-flush-failed-exit-button = Zakończ

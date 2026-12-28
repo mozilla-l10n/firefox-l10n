@@ -108,8 +108,8 @@ neterror-short-desc-file-not-found = Odnalezienie pliku { $url } było niemożli
 neterror-short-desc-file-access-denied = Nie można odczytać pliku { $url }.
 neterror-short-desc-http-error-page = Witryna { $url } zwróciła błąd.
 neterror-short-desc-server-error = Witryna { $url } może mieć tymczasowy problem lub mogła zostać przeniesiona.
-neterror-short-desc-corrupted-content = Dla strony „{ $url }” wystąpiło naruszenie protokołu sieciowego, którego nie można naprawić.
-neterror-short-desc-invalid-header-value = Witryna „{ $url }” zwróciła nagłówek z pustymi znakami, co nie jest dozwolone w standardach bezpieczeństwa sieci.
+neterror-short-desc-corrupted-content = Dla witryny { $url } wystąpiło naruszenie protokołu sieciowego, którego nie można naprawić.
+neterror-short-desc-invalid-header-value = Witryna { $url } zwróciła nagłówek z pustymi znakami, co nie jest dozwolone w standardach bezpieczeństwa sieci.
 
 ## Short descriptions of page load errors
 ## Variables:
