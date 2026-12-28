@@ -50,7 +50,7 @@ theme-picker-lagoon =
     .label = Lagoa
 # Name for a green theme. Refers to pine trees.
 theme-picker-pine =
-    .label = Pinho
+    .label = Pinheiro
 # Name for a soft teal theme. Refers to ocean tides.
 theme-picker-tide =
     .label = Onda
