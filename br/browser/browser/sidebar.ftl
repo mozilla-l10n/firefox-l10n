@@ -30,6 +30,10 @@ sidebar-history-delete =
     .title = Dilemel eus ar roll istor
 sidebar-history-clear =
     .label = Skarzhañ ar roll istor
+sidebar-history-sort-option-last-visited =
+    .label = Gweladenn diwezhañ
+sidebar-history-sort-option-most-visited =
+    .label = Gweladennoù aliesañ
 
 ## Labels for sidebar customize panel
 
