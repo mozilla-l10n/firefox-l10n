@@ -60,7 +60,7 @@ inspector-emulation-panel-reduced-motion-reduce = Redukovať
     .aria-label = Povoliť emuláciu redukovaného pohybu
 # A label text for the no preference for reduced motion emulation radio button option.
 inspector-emulation-panel-reduced-motion-no-preference = Žiadna preferencia
-    .aria-label = Povoliť emuláciu možnosti „žiadna preferencia“ pre redukovaný pohyb
+    .aria-label = Povoliť emuláciu možnosti “žiadna preferencia” pre redukovaný pohyb
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Žiadna emulácia
     .aria-label = Zakázať emuláciu redukovaného pohybu

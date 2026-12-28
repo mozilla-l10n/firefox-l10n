@@ -53,7 +53,7 @@ experimental-features-newtab-sections-follow-block-description = Usporiadajte si
 experimental-features-fx-web-apps =
     .label = Pridanie webových stránok na panel úloh
 # “Add tab to taskbar” is found in the tooltip text of `-taskbar-tab-urlbar-button-open`.
-experimental-features-fx-web-apps-description = Otvárajte často navštevované stránky ako webovú aplikáciu z panela úloh. Vyhľadajte ikonu „Pridať kartu na panel úloh“ napravo od panela s adresou, čím spustíte danú stránku v zjednodušenom okne so všetkými ochranami { -brand-product-name(case: "gen") }. <a data-l10n-name="connect">Zdieľať spätnú väzbu</a>
+experimental-features-fx-web-apps-description = Otvárajte často navštevované stránky ako webovú aplikáciu z panela úloh. Vyhľadajte ikonu “Pridať kartu na panel úloh” napravo od panela s adresou, čím spustíte danú stránku v zjednodušenom okne so všetkými ochranami { -brand-product-name(case: "gen") }. <a data-l10n-name="connect">Zdieľať spätnú väzbu</a>
 
 ## New Tab Productivity Widgets
 

@@ -35,7 +35,7 @@ genai-prompts-simplify =
 # Prompt purpose: test understanding of selection in an interactive way
 genai-prompts-quiz =
     .label = Otestuj ma
-    .value = Otestuj ma z označeného textu. Klaď mi rôzne typy otázok, napríklad otázky s výberom z možností, otázky typu „pravda alebo nepravda“ či otázky vyžadujúce krátku odpoveď. Pred prechodom na ďalšiu otázku počkaj na moju odpoveď.
+    .value = Otestuj ma z označeného textu. Klaď mi rôzne typy otázok, napríklad otázky s výberom z možností, otázky typu “pravda alebo nepravda” či otázky vyžadujúce krátku odpoveď. Pred prechodom na ďalšiu otázku počkaj na moju odpoveď.
 # Prompt purpose: helps users understand words, phrases, concepts
 genai-prompts-explain =
     .label = Vysvetli to
@@ -213,7 +213,7 @@ genai-chatbot-summarize-sidebar-provider-subtitle = Kliknite pravým tlačidlom 
 # “Summarize Page” should be consistent with the translation for the string genai-menu-summarize-page
 genai-chatbot-summarize-sidebar-generic-subtitle = Kliknite pravým tlačidlom myši na tlačidlo s trblietkami na bočnom paneli a vyberte možnosť “Vytvor súhrn stránky”. Pri prvom použití si tiež vyberiete chatbota s umelou inteligenciou.
 # “Summarize page” should be consistent with the translation for the string genai-page-button-summarize
-genai-chatbot-summarize-footer-provider-subtitle = Otvorte svojho chatbota s umelou inteligenciou v bočnom paneli a v dolnej časti vyberte možnosť „Vytvor súhrn stránky“.
+genai-chatbot-summarize-footer-provider-subtitle = Otvorte svojho chatbota s umelou inteligenciou v bočnom paneli a v dolnej časti vyberte možnosť “Vytvoriť súhrn stránky”.
 genai-chatbot-summarize-footer-generic-subtitle = Pridajte do bočného panela { -brand-short-name(case: "gen") } chatbota s umelou inteligenciou, aby ste mohli rýchlo a jednoducho vytvárať súhrny stránok.
 
 ## Model Optin Component

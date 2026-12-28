@@ -7,6 +7,25 @@ smart-window-block-title = Zakázať { -smart-window-brand-name(case: "acc") }?
 smart-window-block-description-both = Týmto sa vymažú vaše rozhovory a spomienky z { -smart-window-brand-name(case: "gen") }.
 smart-window-block-description-chats = Týmto sa vymažú vaše rozhovory z { -smart-window-brand-name(case: "gen") }.
 smart-window-block-description-memories = Týmto sa vymažú vaše spomienky z { -smart-window-brand-name(case: "gen") }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Vytvorte si miniaplikácie, ktoré si môžete pridať na domovskú stránku alebo do bočného panela. Z dôvodu ochrany vášho súkromia nemá Mozilla k vašim miniaplikáciám prístup.
+    .label = Vlastné miniaplikácie
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Vlastné miniaplikácie
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Vlastné miniaplikácie
 ai-window-features-group =
     .description = Pýtajte sa otázky, porovnávajte stránky a získajte personalizované návrhy vďaka zabudovanému asistentovi.
     .label = { -smart-window-brand-name(plural-form: "true") }
@@ -89,7 +108,7 @@ ai-window-delete-all-memories-button =
 ai-window-delete-all-memories-title = Vymazať všetky spomienky?
 # “Learn from…” refers to two different options in settings that start with "Learn from"
 # (ai-window-learn-from-chat-activity and ai-window-learn-from-browsing-activity)
-ai-window-delete-all-memories-message = Existujúce spomienky budú vymazané. Ak nechcete vytvárať žiadne nové spomienky, zrušte označenie políčka „Učiť sa z…“ v nastaveniach { -smart-window-brand-name(case: "gen") }.
+ai-window-delete-all-memories-message = Existujúce spomienky budú vymazané. Ak nechcete vytvárať žiadne nové spomienky, zrušte označenie políčka “Učiť sa z……” v nastaveniach { -smart-window-brand-name(case: "gen") }.
 ai-window-delete-all-memories-confirm = Vymazať
 ai-window-delete-all-memories-cancel = Zrušiť
 # Variables:

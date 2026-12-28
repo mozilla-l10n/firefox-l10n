@@ -724,9 +724,9 @@ smartwindow-tasks-form-error-no-pages = Pridajte aspoň jednu stránku, ktorú c
 #   $maxUrls (number) - Maximum number of pages allowed per task
 smartwindow-tasks-form-error-max-urls =
     { $maxUrls ->
-        [one] Môžete sledovať maximálne maximálne { $maxUrls } stránku. Ak chcete pridať ďalšiu, odstráňte ju.
-        [few] Môžete sledovať maximálne maximálne { $maxUrls } stránky. Ak chcete pridať ďalšiu, jednu odstráňte.
-       *[other] Môžete sledovať maximálne maximálne { $maxUrls } stránok. Ak chcete pridať ďalšiu, jednu odstráňte.
+        [one] Môžete sledovať maximálne { $maxUrls } stránku. Ak chcete pridať ďalšiu, odstráňte ju.
+        [few] Môžete sledovať maximálne { $maxUrls } stránky. Ak chcete pridať ďalšiu, jednu odstráňte.
+       *[other] Môžete sledovať maximálne { $maxUrls } stránok. Ak chcete pridať ďalšiu, jednu odstráňte.
     }
 # Shown when creating or resuming a task is refused because the limit of
 # active tasks has been reached. Paused tasks don’t count toward the limit.

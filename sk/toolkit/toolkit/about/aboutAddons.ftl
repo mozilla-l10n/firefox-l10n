@@ -264,7 +264,7 @@ discopane-notice-learn-more = Ďalšie informácie
 # Notice for the colorway theme removal
 colorway-removal-notice-message =
     .heading = Vaše farebné témy boli odstránené.
-    .message = { -brand-product-name } aktualizoval svoju kolekciu farebných tém. Starú verziu (verzie) sme odstránili zo zoznamu „Uložené témy“. Nové verzie nájdete na stránke s doplnkami.
+    .message = { -brand-product-name } aktualizoval svoju kolekciu farebných tém. Starú verziu (verzie) sme odstránili zo zoznamu “Uložené témy”. Nové verzie nájdete na stránke s doplnkami.
 colorway-removal-notice-learn-more = Ďalšie informácie
 colorway-removal-notice-button = Získajte aktualizované farebné témy
 # Notice to make user aware that themes are not applied in forced colors mode.

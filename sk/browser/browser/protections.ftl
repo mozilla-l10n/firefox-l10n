@@ -278,5 +278,5 @@ protections-vpn-header-content-subscribed =
        *[other] Používaním { -mozilla-vpn-brand-name } šifrujete všetku vašu prevádzku a skryjete vašu polohu – až na { $count } zariadeniach. Využite svoje predplatné naplno – aplikáciu získate v <a data-l10n-name="playstore-link">Obchode Google Play</a> alebo <a data-l10n-name="appstore-link">Apple App Store</a>.
     }
 protections-vpn-banner-header = Ochrana, ktorá presahuje rámec prehliadača
-protections-vpn-banner-content = Vyskúšajte { -mozilla-vpn-brand-name } bez rizika a presvedčte sa, prečo TechRadar hovorí, že „jej rýchlosť, jednoduchosť a nízka mesačná cena ju robia užitočnou.“
+protections-vpn-banner-content = Vyskúšajte { -mozilla-vpn-brand-name } bez rizika a presvedčte sa, prečo TechRadar hovorí, že “jej rýchlosť, jednoduchosť a nízka mesačná cena ju robia užitočnou.”
 protections-vpn-banner-link = Získajte { -mozilla-vpn-brand-name }

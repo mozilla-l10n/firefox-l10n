@@ -434,7 +434,7 @@ multi-profile-callout-cta = Vytvoriť profil
 # If translating the headline is challenging, consider using a simplified alternative as a reference: 'Sync your browsing with Firefox for mobile.'
 desktop-to-mobile-headline = Stiahnite, synchronizujte a vyrazte na cesty.
 # The phrase, 'on the go', is used to describe when people are very busy and are traveling from place to place.
-desktop-to-mobile-subtitle = Naskenujte QR kód a stiahnite si { -brand-product-name } pre mobilné zariadenia. Po nainštalovaní vyberte možnosť „Synchronizácia s mobilným telefónom“, aby ste mali prístup k svojim heslám, záložkám a ďalším informáciám na cestách.
+desktop-to-mobile-subtitle = Naskenujte QR kód a stiahnite si { -brand-product-name } pre mobilné zariadenia. Po nainštalovaní vyberte možnosť “Synchronizácia s mobilným telefónom”, aby ste mali prístup k svojim heslám, záložkám a ďalším informáciám na cestách.
 dismiss-button-label = Zavrieť
 sync-to-mobile-button-label = Synchronizácia s mobilným telefónom
 desktop-to-mobile-qr-code-alt =
