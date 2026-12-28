@@ -100,11 +100,11 @@ printui-primary-button = Presi
 printui-primary-button-save = Konservi
 printui-cancel-button = Nuligi
 printui-close-button = Fermi
-printui-loading = Antaŭvido preparata
+printui-loading = Antaŭmontro preparata
 # Reported by screen readers and other accessibility tools to indicate that
 # the print preview has focus.
 printui-preview-label =
-    .aria-label = Antaŭvidi presadon
+    .aria-label = Antaŭmontri presadon
 printui-pages-per-sheet = Paĝoj en ĉiu folio
 # This is shown next to the Print button with an indefinite loading spinner
 # when the user prints a page and it is being sent to the printer.

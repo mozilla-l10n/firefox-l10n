@@ -518,7 +518,7 @@ addon-data-collection-learnmore = Pli da informo pri kolektado de datumoj
 ## Mapping Engine IDs from AI models to how that feature represented by the engine Id is described in the used by section in local model management
 
 mlmodel-about-inference = { -brand-short-name } uzas tion ĉi en about:inference
-mlmodel-link-preview = { -brand-short-name } uzas tion ĉi por eltiri ĉefajn punktojn kiam vi antaŭvidas ligilojn
+mlmodel-link-preview = { -brand-short-name } uzas tion ĉi por eltiri ĉefajn punktojn dum antaŭmontro de ligiloj
 mlmodel-pdfjs = { -brand-short-name } uzas tion ĉi por krei alternativajn tekstojn por bildoj, kiujn vi aldonas al dosieroj PDF
 mlmodel-smart-tab-topic-engine = { -brand-short-name } uzas tion ĉi por sugesti nomojn por viaj grupoj de langetoj
 mlmodel-smart-tab-embedding-engine = { -brand-short-name } uzas tion ĉi por sugesti langetojn por viaj grupoj de langetoj
