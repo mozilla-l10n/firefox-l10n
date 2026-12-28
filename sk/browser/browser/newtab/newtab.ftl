@@ -607,8 +607,32 @@ newtab-widget-wrexhamafc-view-fixtures = Program zápasov
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Tapety
 
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = Vytvorte si prvú vlastnú miniaplikáciu
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Vytvoriť miniaplikáciu
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Vlastné miniaplikácie
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Spravovať vlastné miniaplikácie
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Vytvoriť miniaplikáciu
+
 ## “About” dialog showing information on a custom widget.
 
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = O tejto miniaplikácii
 newtab-widget-about-title = Informácie o tejto miniaplikácii
 newtab-widget-about-description-label = Váš opis tejto miniaplikácie
 # Followed, on a new line, by the widget’s creation date

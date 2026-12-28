@@ -165,3 +165,6 @@ widget-studio-signed-out-message = Ak chcete vytvárať alebo upravovať miniapl
 custom-widgets-notification-created =
     .body = Miniaplikácia { $name } je pripravená na použitie.
     .title = Vaša miniaplikácia je pripravená
+custom-widgets-notification-failed =
+    .body = Otvorte vlastné miniaplikácie a zistite, čo sa stalo.
+    .title = Miniaplikáciu sa nepodarilo vytvoriť

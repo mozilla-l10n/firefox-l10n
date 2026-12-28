@@ -180,12 +180,20 @@ ip-protection-auto-on-promo =
     .heading = Zapnúť VPN automaticky?
     .message = VPN sa zapne pri každom spustení { -brand-short-name(case: "gen") }.
 ip-protection-auto-on-promo-button = Použiť toto nastavenie
+ip-protection-auto-on-promo-success =
+    .heading = Uložené. VPN sa zapne vždy, keď spustíte { -brand-short-name(case: "acc") }
+    .message = Zmeniť to môžete kedykoľvek v nastaveniach.
 
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =
     .description = Nastavte pravidlá na automatické zapnutie alebo vypnutie VPN.
     .label = Spravovať pravidlá VPN
+ip-protection-browser-rules-section =
+    .description = Nastavte pravidlá pre fungovanie VPN v prehliadači { -brand-short-name }. Vaše pravidlá pre webové stránky majú prednosť.
+    .label = Pravidlá prehliadača
+ip-protection-auto-on-toggle =
+    .label = Pri každom spustení { -brand-short-name(case: "gen") } zapnúť VPN
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
