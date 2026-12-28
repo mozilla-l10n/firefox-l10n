@@ -281,7 +281,7 @@ crashes-time-days =
         [one] { $days } diwrnod yn ôl
         [two] { $days } ddiwrnod yn ôl
         [few] { $days } diwrnod yn ôl
-        [many] { $days } diwrnod yn ôl
+        [many] { $days } niwrnod yn ôl
        *[other] { $days } diwrnod yn ôl
     }
 # Variables
