@@ -2264,6 +2264,7 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-policy = { -brand-short-name } vert administrert av organisasjonen din.
 preferences-doh-heuristic-vpn = Eit VPN er i bruk.
 preferences-doh-heuristic-proxy = Ein proxy er i bruk.
 

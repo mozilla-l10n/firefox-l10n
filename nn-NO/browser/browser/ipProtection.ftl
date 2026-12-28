@@ -128,6 +128,11 @@ ipprotection-holiday-promo-title-1 = Få uavgrensa VPN fram til 31. januar
 ## Holiday Promotion Offramp Callout
 
 ipprotection-holiday-promo-offramp-title = Uavgrensa VPN-data sluttar 31. januar
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = Er du på offentleg Wi-Fi eller handlar du? Bruk VPN for å halde nettlesinga di privat. Frå 1. februar gjeld månadsgrensa på { $maxUsage } GB igjen.
 
 ## Panel
 
@@ -157,6 +162,9 @@ site-rules-description-inclusion = VPN er på på denne nettstaden
 # Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
 site-rules-status-on-elsewhere = VPN er på for andre nettstadar
     .aria-label = VPN er på for andre nettstadar
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = VPN er av for andre nettstadar
+    .aria-label = VPN er av for andre nettstadar
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -168,13 +176,24 @@ ipprotection-settings-link =
 
 ## Auto-on at browser launch in-panel promo
 
+ip-protection-auto-on-promo =
+    .heading = Slå på VPN automatisk?
+    .message = VPN vil slå seg på kvar gong du startar opp { -brand-short-name }.
 ip-protection-auto-on-promo-button = Bruk denne innstillinga
+ip-protection-auto-on-promo-success =
+    .heading = Lagra. VPN vert slått på når du startar { -brand-short-name }
+    .message = Du kan når som helst endre dette i innstillingane.
 
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =
     .description = Angi reglar for å slå VPN på eller av automatisk.
     .label = Handsam VPN-reglar
+ip-protection-browser-rules-section =
+    .description = Sett reglar for korleis VPN fungerer på tvers av { -brand-short-name }. Reglane i nettstaden gjeld alltid først.
+    .label = Nettlesarreglar
+ip-protection-auto-on-toggle =
+    .label = Slå alltid på VPN når eg startar { -brand-short-name }
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
