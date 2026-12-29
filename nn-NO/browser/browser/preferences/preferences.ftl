@@ -2264,7 +2264,10 @@ preferences-doh-status-item-off-reasons =
 # Variables:
 #   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
 preferences-doh-off-reason-region = Automatisk DNS-over-HTTPS er ikkje tilgjengeleg i { $region } enno.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } klarte ikkje å fastslå regionen din.
 preferences-doh-off-reason-user = Du valde «Av» nedanfor.
+preferences-doh-off-reason-manual = Ei innstilling i about:config overstyrer den automatiske innstillinga.
+preferences-doh-off-reason-pending = { -brand-short-name } sjekkar framleis nettverket ditt.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2302,6 +2305,11 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = Nettverket ditt krev at Google SafeSearch blir brukt.
+preferences-doh-heuristic-youtube = Nettverket ditt krev at «Avgrensa innhald-modus» blir brukt på YouTube.
+preferences-doh-heuristic-zscaler-canary = Nettverket ditt brukar Zscaler Shift.
+preferences-doh-heuristic-canary = Nettverket ditt ba { -brand-short-name } om å ikkje bruke DNS-over-HTTPS.
+preferences-doh-heuristic-browser-parent = Foreldrekontroll er på.
 preferences-doh-heuristic-policy = { -brand-short-name } vert administrert av organisasjonen din.
 preferences-doh-heuristic-vpn = Eit VPN er i bruk.
 preferences-doh-heuristic-proxy = Ein proxy er i bruk.

@@ -8,8 +8,13 @@
 ## lock windows.
 
 window-lock-private-title = Private vindauge er låste
+window-lock-private-description-macos = { -brand-short-name } skjuler dei private sidene dine når datamaskina låser seg, går i dvale eller startar skjermspararen.
+window-lock-private-description-windows = { -brand-short-name } skjuler dei private sidene dine når datamaskina blir låst.
 window-lock-unlock-button =
     .label = Lås opp
+# Shown on the lock screen when the operating system authentication prompt failed with an error.
+window-lock-auth-error =
+    .message = Klarte ikkje å stadfeste identiteten din. Prøv på nytt.
 # Title of the Windows authentication prompt when unlocking browser windows.
 window-lock-os-auth-dialog-caption = { -brand-full-name }
 # This message is shown in the macOS authentication prompt when unlocking Private Windows.
