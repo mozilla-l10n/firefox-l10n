@@ -107,3 +107,4 @@ experimental-features-copy-clean-link =
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Kişisel araçlar
+experimental-features-custom-widgets-description = Giriş sayfanız veya kenar çubuğunuz için alışkanlık izleyici ya da kelime sayacı gibi istediğiniz şeyi tarif ederek kolayca araçlar oluşturun. Gizliliğinizi korumak için Mozilla araçlarınıza erişemez.<br/><a data-l10n-name="learn-more">Daha fazla bilgi alın</a><br/><a data-l10n-name="connect">Geri bildirim paylaşın</a>
