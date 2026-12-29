@@ -106,6 +106,9 @@ widget-composer-example-plants =
 widget-composer-example-books =
     .label = Ein leselogg for bøker
     .prompt = Lag ein leselogg som startar med Byrgskap og fordom (?) på side 120 (?) av 432 (?) og Hobbiten som ferdiglest med 5 stjerner. Eg kan leggje til, redigere og fjerne bøker, oppdatere kva side eg er på og vurdere ferdiglesne bøker.
+widget-composer-example-word =
+    .label = Dagens ord
+    .prompt = Lag ein widget for dagens ord som vel eit nytt ord kvar dag frå ei innebygd liste med 30 ord og viser betydninga og ei dømesetning, med piler for å bla tilbake gjennom orda frå den siste veka.
 
 ##
 
@@ -134,6 +137,14 @@ widget-studio-sign-in-button =
     .label = Logg inn
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Ei vaneoversikt med kalender
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Morgontrening: { $days } dag på rad
+       *[other] Morgontrening: { $days } dagar på rad
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Denne månaden
 
