@@ -24,7 +24,7 @@ customkeys-history-reopen-tab = Znova otvoriť poslednú zatvorenú kartu
 customkeys-history-reopen-window = Znova otvoriť posledné zatvorené okno
 customkeys-history-reopen-tab-current-window = Znova otvoriť naposledy zatvorenú kartu v aktuálnom okne
 customkeys-sidebar-toggle = Prepnúť bočný panel
-customkeys-view-bookmarks-toolbar = Prepnúť panel Záložky
+customkeys-view-bookmarks-toolbar = Prepnúť panel záložiek
 customkeys-view-picture-in-picture = Obraz v obraze
 customkeys-view-add-split-view = Pridať rozdelené zobrazenie
 # Separate is a verb
