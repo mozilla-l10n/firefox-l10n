@@ -181,7 +181,7 @@ monitor-resolve-breaches-link = Rozwiąż wycieki danych
 bar-tooltip-social =
     .aria-label =
         { $count ->
-            [one] { $count } element śledzący serwisów społecznościowych ({ $percentage }%)
+            [one] { $count } element śledzący serwisu społecznościowego ({ $percentage }%)
             [few] { $count } elementy śledzące serwisów społecznościowych ({ $percentage }%)
            *[many] { $count } elementów śledzących serwisów społecznościowych ({ $percentage }%)
         }

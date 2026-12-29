@@ -1984,7 +1984,7 @@ trustpanel-list-label-fingerprinter =
     }
 trustpanel-list-label-social-tracking =
     { $count ->
-        [one] { $count } element śledzący serwisów społecznościowych
+        [one] { $count } element śledzący serwisu społecznościowego
         [few] { $count } elementy śledzące serwisów społecznościowych
        *[many] { $count } elementów śledzących serwisów społecznościowych
     }
@@ -1996,13 +1996,13 @@ trustpanel-list-label-cryptominer =
     }
 trustpanel-social-tracking-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } zablokował { $count } element śledzący serwisów społecznościowych
+        [one] { -brand-product-name } zablokował { $count } element śledzący serwisu społecznościowego
         [few] { -brand-product-name } zablokował { $count } elementy śledzące serwisów społecznościowych
        *[many] { -brand-product-name } zablokował { $count } elementów śledzących serwisów społecznościowych
     }
 trustpanel-social-tracking-not-blocking-tab-header =
     { $count ->
-        [one] { -brand-product-name } zezwolił na { $count } element śledzący serwisów społecznościowych
+        [one] { -brand-product-name } zezwolił na { $count } element śledzący serwisu społecznościowego
         [few] { -brand-product-name } zezwolił na { $count } elementy śledzące serwisów społecznościowych
        *[many] { -brand-product-name } zezwolił na { $count } elementów śledzących serwisów społecznościowych
     }
