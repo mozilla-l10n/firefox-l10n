@@ -125,6 +125,8 @@ about-networking-networkid = Nettverks-ID
 about-networking-networkid-id = Nettverks-ID
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Denne sida er flytta til <a data-l10n-name="about-logging-url">about:logging</a>.
+about-networking-ssl-tokens-show-expired =
+    .label = Vis utgåtte symbol
 about-networking-ssl-tokens-expand-tokens =
     .label = Utvid alle symbol
 
@@ -175,6 +177,16 @@ about-networking-ssl-tokens-summary-compression-sizes = { $decompressedLength } 
 # $saved (Number) - Percentage of space saved by compression
 about-networking-ssl-tokens-summary-compression-saved = { $saved }% lagra
 about-networking-ssl-tokens-summary-certs-term = Sertifikat
+# Each certificate is stored once, however many tokens use it.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by the stored certificates, in bytes
+about-networking-ssl-tokens-summary-certs-stored = { $count } lagra ({ $bytes } B)
+# $references (Number) - Number of times tokens use a stored certificate
+about-networking-ssl-tokens-summary-certs-references =
+    { $references ->
+        [one] { $references } referanse
+       *[other] { $references } referansar
+    }
 about-networking-ssl-tokens-summary-capacity-term = Snøgglager
 # $used (Number) - Cache size currently in use, in kilobytes
 # $capacity (Number) - Total cache capacity, in kilobytes
@@ -197,6 +209,34 @@ about-networking-ssl-tokens-capacity-other = Andre symbol: { $count } @ { $size 
 # $count (Number) - Number of stored certificates
 # $size (Number) - Cache space taken by the stored certificates, in kilobytes
 about-networking-ssl-tokens-capacity-certs = Sertifikat: { $count } @ { $size } KB
+# $count (Number) - Number of expired tokens
+# $size (Number) - Cache space taken by expired tokens, in kilobytes
+about-networking-ssl-tokens-capacity-expired = Gått ut: { $count } @ { $size } KB
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of one protocol.
+# $protocol (String) - HTTP version of the tokens' connections: H1, H2 or H3
+# $count (Number) - Number of unexpired tokens of that protocol
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-protocol-details =
+    .title = Ikkje-utgåtte { $protocol }-symbol: { $count }, { $bytes } B ({ $percent } % av kapasiteten)
+# Tooltip on the cache capacity bar's segment for the unexpired tokens of any other or no protocol.
+# $count (Number) - Number of those unexpired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-other-details =
+    .title = Andre ikkje-utgåtte symbol { $count }, { $bytes } B ({ $percent } % av kapasiteten)
+# Tooltip on the cache capacity bar's certificates segment.
+# $count (Number) - Number of stored certificates
+# $bytes (Number) - Cache space taken by those certificates, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-certs-details =
+    .title = Sertifikat: { $count }, { $bytes } B ({ $percent } % av kapasiteten)
+# Tooltip on the cache capacity bar's expired tokens segment.
+# $count (Number) - Number of expired tokens
+# $bytes (Number) - Cache space taken by those tokens, in bytes
+# $percent (Number) - Percentage of the cache capacity taken by this segment
+about-networking-ssl-tokens-capacity-expired-details =
+    .title = Utgåtte symbol: { $count }, { $bytes } B ({ $percent } % av kapasiteten)
 
 ## Link is intended as "network link"
 

@@ -101,6 +101,7 @@ experimental-features-tab-context-menu-description = Sjå ein enklare kontekstme
 experimental-features-resource-monitor =
     .label = Ressursovervaking
 experimental-features-resource-monitor-description = Sjå estimert minne- og CPU-bruk for opne faner rett i sidestolpen, og fjern faner du ikkje brukar for å frigjere ressursar. <a data-l10n-name="connect">Del tilbakemeldingar</a>
+experimental-features-copy-clean-link-description = Fjern automatisk unødvendige element og sporarar frå lenkene dine når du kopierer dei, ved å gjere «Kopier rein lenke» til standardvalet for kopiering.
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Tilpassa widgetar

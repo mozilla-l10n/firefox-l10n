@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = Trans
 layout-compositor-animation-warning-opacity-frame-inactive = Async animation disabled because frame was not marked active for 'opacity' animation
 layout-compositor-animation-warning-has-rendering-observer = Animering kan ikkje køyrast på compositor fordi elementet har renderingsobservatørar (-moz-element eller SVG klippning/maskering)
 layout-compositor-animation-warning-has-current-color = Animasjonar av «background-color» kan ikkje køyrast på kompositøren med «current-color»-keyframe.
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animations of a potential anchor and their ancestors cannot be run on the compositor
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
@@ -73,6 +74,7 @@ css-namespace-unexpected-token = Unexpected token within @namespace: '{ $snippet
 css-keyframes-bad-name = Expected identifier for name of @keyframes rule.
 css-import-rule-disallowed = @import-reglar er enno ikkje gyldige i konstruerte stilsett.
 css-unknown-font-face-descriptor = Unknown descriptor '{ $snippet }' in @font-face rule.
+css-unknown-view-transition-descriptor = Unknown descriptor ‘{ $snippet }’ in @view-transition rule.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

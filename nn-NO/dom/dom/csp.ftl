@@ -154,3 +154,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: Fekk eit ugyldig
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Ignorerar sandbox-direktiv når levert i ein report-only policy ‘{ $policy }’
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: The report-only Content Security Policy “{ $policy }” was delivered via a <meta> element, which is disallowed. The policy has been ignored.

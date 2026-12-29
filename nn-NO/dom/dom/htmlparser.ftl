@@ -60,6 +60,10 @@ html-parser-error-equals-sign-before-attribute-name = Saw “=” when expecting
 html-parser-error-bad-char-after-lt = Bad character after “<”. Probable cause: Unescaped “<”. Try escaping it as “&lt;”.
 html-parser-error-lt-gt = Saw “<>”. Probable causes: Unescaped “<” (escape as “&lt;”) or mistyped start tag.
 html-parser-error-processing-instruction = Saw “<?”. Probable cause: Attempt to use an XML processing instruction in HTML. (XML processing instructions are not supported in HTML.)
+html-parser-error-eof-in-processing-instruction = End of file inside processing instruction.
+html-parser-error-invalid-first-character-of-processing-instruction-target = Invalid first character of processing instruction target. Treating the processing instruction as a comment.
+html-parser-error-invalid-processing-instruction-target = Invalid character in processing instruction target. Treating the processing instruction as a comment.
+html-parser-error-disallowed-processing-instruction-target = Processing instruction targets “xml” and “xml-stylesheet” are not allowed. Treating the processing instruction as a comment.
 html-parser-error-unescaped-ampersand-interpreted-as-character-reference = The string following “&” was interpreted as a character reference. (“&” probably should have been escaped as “&amp;”.)
 html-parser-error-not-semicolon-terminated = Named character reference was not terminated by a semicolon. (Or “&” should have been escaped as “&amp;”.)
 html-parser-error-no-named-character-match = “&” did not start a character reference. (“&” probably should have been escaped as “&amp;”.)
