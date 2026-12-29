@@ -148,9 +148,9 @@ smart-window-default-tab-group-label = Ciļņu kopa
 #   $label (string) - The label of the tab group
 smart-window-grouped-tabs-summary =
     { $count ->
-        [one] Izveidota grupa “{ $label }” un pievienota cilne { $count }.
-        [zero] Izveidota grupa “{ $label }” un pievienotas { $count } cilnes.
-       *[other] Izveidota grupa “{ $label }” un pievienotas { $count } cilnes.
+        [one] Izveidota kopa “{ $label }” un pievienota { $count } cilne.
+        [zero] Izveidota kopa “{ $label }” un pievienotas { $count } cilnes.
+       *[other] Izveidota kopa “{ $label }” un pievienotas { $count } cilnes.
     }
 smart-window-grouped-tabs-row-label = Apkopotās cilnes
 # Action result labels for opened (and grouped) tabs
@@ -175,9 +175,9 @@ smart-window-opened-tabs-summary-single =
 #   $label (string) - The label of the tab group
 smart-window-opened-tabs-summary-group =
     { $count ->
-        [zero] Izveidoja grupu “{ $label }” un atvēra { $count } cilnes.
-        [one] Izveidoja grupu “{ $label }” un atvēra { $count } cilnes.
-       *[other] Izveidoja grupu “{ $label }” un atvēra { $count } cilnes.
+        [zero] Izveidoja kopu “{ $label }” un atvēra { $count } cilnes.
+        [one] Izveidoja kopu “{ $label }” un atvēra { $count } cilni.
+       *[other] Izveidoja kopu “{ $label }” un atvēra { $count } cilnes.
     }
 smart-window-opened-tabs-row-label = Atvērtās cilnes
 # Action result labels for switching to a single already-open tab
@@ -186,7 +186,7 @@ smart-window-switched-tab-label = Pārslēgtās cilnes
 #   $title (String) - Title of the tab switched to
 smart-window-switched-tab-summary = Pārslēgts uz “{ $title }”.
 # Action result labels for ungrouped tabs
-smart-window-grouped-and-ungrouped-label = Negrupētas cilnes
+smart-window-grouped-and-ungrouped-label = Cilnes izņemtas no kopas
 # Variables
 #   $count (number) - Number of tabs ungrouped
 smart-window-ungroup-success-summary =

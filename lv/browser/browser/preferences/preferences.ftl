@@ -160,7 +160,7 @@ extension-controlling-doh-noicon = <strong>{ $name }</strong> pārvalda DNS caur
 # where the message carries no icon.
 # Variables:
 #   $name (string) - Name of the extension controlling the setting.
-extension-controlling-web-notifications-noicon = <strong>{ $name } </strong> kontrolē šo iestatījumu.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> pārvalda šo iestatījumu.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -2008,11 +2008,11 @@ notifications-site-remove-button =
 # Variables:
 #   $site (string) - Host of the website, e.g. "example.com".
 notifications-site-locked =
-    .description = Pārvalda jūsu organizācija.
+    .description = Pārvalda apvienība.
     .label = { $site }
 # Shown under the "Block new requests" checkbox when an enterprise policy
 # controls it, so the checkbox is disabled.
-notifications-block-new-requests-locked = Šo iestatījumu pārvalda jūsu organizācija.
+notifications-block-new-requests-locked = Šo iestatījumu pārvalda apvienība.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
