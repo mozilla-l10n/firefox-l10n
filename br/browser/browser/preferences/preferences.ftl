@@ -1304,6 +1304,9 @@ notifications-filter =
 notifications-site-locked =
     .description = Meret gant hoc’h aozadur.
     .label = { $site }
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = Meret eo an arventenn-mañ gant hoc’h aozadur.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Allow" is used where notifications
 # cannot be delivered while Firefox is closed.

@@ -46,6 +46,10 @@ genai-shortcut-copy-confirmation = Eilet
 genai-shortcut-more-actions-button =
     .aria-label = Dibarzhioù ouzhpenn
     .tooltiptext = Dibarzhioù ouzhpenn
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = Diskouez pa vez diuzet un destenn ganeoc’h:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = Goulenn ouzh { $provider }
