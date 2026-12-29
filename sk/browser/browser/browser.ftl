@@ -1288,8 +1288,8 @@ toolbar-settings-button =
            *[other] Otvoriť nastavenia
         }
 toolbar-overflow-customize-button =
-    .label = Upraviť panel nástrojov…
-    .accesskey = U
+    .label = Prispôsobiť panel s nástrojmi…
+    .accesskey = P
 toolbar-button-email-link =
     .label = Odoslať odkaz
     .tooltiptext = Umožní odoslať odkaz na túto stránku

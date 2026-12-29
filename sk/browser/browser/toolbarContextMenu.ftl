@@ -81,8 +81,8 @@ toolbar-context-menu-view-customize-toolbar =
     .label = Prispôsobiť…
     .accesskey = P
 toolbar-context-menu-view-customize-toolbar-2 =
-    .label = Upraviť panel nástrojov…
-    .accesskey = U
+    .label = Prispôsobiť panel s nástrojmi…
+    .accesskey = P
 # This is only ever shown when toolbar-context-menu-pin-to-overflow-menu
 # is hidden, so they can share access keys.
 toolbar-context-menu-pin-to-toolbar =
