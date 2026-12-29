@@ -84,6 +84,8 @@ certificate-viewer-description = Açıklama
 certificate-viewer-uri = URI
 # A name in an X.500 directory, used as an alternative name of the certificate subject.
 certificate-viewer-directory-name = Dizin adı
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Kayıtlı kimlik
 certificate-viewer-subject-name = Özne Adı
 certificate-viewer-issuer-name = Düzenleyenin Adı
 certificate-viewer-validity = Geçerlilik
