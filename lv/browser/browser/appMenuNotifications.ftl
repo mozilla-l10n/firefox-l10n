@@ -72,6 +72,6 @@ appmenu-tab-hide-controlled =
 ##   $addonName (String): name of the extension.
 
 appmenu-new-tab-controlled-message = Paplašinājums <img data-l10n-name="addon-icon"/> { $addonName } nomainīja lapu, kas ir redzama pēc jaunas cilnes atvēršanas.
-appmenu-homepage-controlled-message = Paplašinājums <img data-l10n-name="addon-icon"/> { $addonName } nomainīja, kas redzams pēc sākumlapas un jaunus logu atvēršanas.
+appmenu-homepage-controlled-message = Paplašinājums <img data-l10n-name="addon-icon"/> { $addonName } nomainīja, kas redzams pēc sākumlapas un jaunu logu atvēršanas.
 # The <img data-l10n-name="all-tabs-icon"/> element is the icon of the all tabs button.
 appmenu-tab-hide-controlled-message = Paplašinājums <img data-l10n-name="addon-icon"/> { $addonName } slēpj dažas no cilnēm. Tās joprojām ir pieejamas <img data-l10n-name="all-tabs-icon"/>.
