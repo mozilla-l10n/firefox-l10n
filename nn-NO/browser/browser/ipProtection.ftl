@@ -256,6 +256,15 @@ ipprotection-locations-subview-promo =
     .heading = Ta vernet vidare med { -mozilla-vpn-brand-name }
     .message = Vel mellom over 300 stadar og vern alle appane dine på opptil 5 einingar.
 ipprotection-locations-subview-promo-button = Få { -mozilla-vpn-brand-name }
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = Fleire plasseringar. Meir vern.
+    .message =
+        { $count ->
+            [one] Gjer { -brand-short-name } til standardnettlesar og få { $count } ekstra plassering. Lenkene dine vert opna her, der VPN er innebygd.
+           *[other] Gjer { -brand-short-name } til standardnettlesar og få { $count } ekstra plasseringar. Lenkene dine vert opna her, der VPN er innebygd.
+        }
 ipprotection-locations-subview-set-default-promo-button = Opne lenker med { -brand-short-name }
 
 ## VPN paused state
