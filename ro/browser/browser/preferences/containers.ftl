@@ -30,6 +30,8 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = Adaugă site web
+containers-site-window-edit =
+    .title = Editează site-ul web
 containers-site-label =
     .label = Site web
     .placeholder = exemplu.com

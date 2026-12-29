@@ -1106,6 +1106,14 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = Adaugă site web
     .accesskey = w
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = Editează { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = Șterge { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1973,6 +1981,12 @@ notifications-list-header-state = Permite notificările
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = Site-uri web
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = Notificări pentru { $site }
 # Removes the website's stored decision, so it may ask again on a future visit.
 # Variables:
 #   $site (string) - Host of the website to remove, e.g. "example.com".

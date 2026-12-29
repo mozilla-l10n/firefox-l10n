@@ -57,6 +57,16 @@ mr1-onboarding-theme-label-dark = Întunecată
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = Terminat
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = Întrerupe animațiile
+onboarding-animations-play-button =
+    .label = Redă animațiile
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.

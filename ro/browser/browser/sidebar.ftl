@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Chatbot AI
+menu-view-custom-widgets =
+    .label = Widgeturi personalizate
 menu-view-contextual-password-manager =
     .label = Parole
 menu-view-resource-monitor =

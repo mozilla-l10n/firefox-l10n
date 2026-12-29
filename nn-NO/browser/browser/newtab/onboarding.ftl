@@ -677,8 +677,8 @@ hnt-card-default-primary-button = Opne lenker med { -brand-short-name }
 hnt-card-pin-header = Ha alltid { -brand-short-name } lett tilgjengeleg
 hnt-card-pin-body =
     { PLATFORM() ->
-        [macos] Gå raskt tilbake til verna surfing frå Dock.
-       *[other] Gå raskt tilbake til verna surfing frå oppgåvelinja.
+        [macos] Gå tilbake til verna surfing frå Dock.
+       *[other] Gå tilbake til verna surfing frå oppgåvelinja.
     }
 hnt-card-mobile-header = Få innebygd vern på telefonen din
 hnt-card-mobile-body = Last ned { -brand-product-name } for mobil for ekstra personvern når du er på farta.

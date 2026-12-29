@@ -623,6 +623,28 @@ newtab-widget-manage-custom-widgets-title = Widgeturi personalizate
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-custom-widgets-button =
     .label = Gestionează widgeturile personalizate
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Creează un widget
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Despre acest widget
+newtab-widget-about-title = Despre acest widget personalizat
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Creat
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Actualizat
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-close-button = Închide
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
