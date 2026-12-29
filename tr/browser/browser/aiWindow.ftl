@@ -752,6 +752,8 @@ smartwindow-tasks-delete-dialog-confirm-button = Sil
 
 ## Used in the header to show the last check result
 
+smartwindow-tasks-last-result-match = Eşleşen
+    .title = Eşleşen
 smartwindow-tasks-last-result-no-match = Eşleşme bulunamadı
     .title = Eşleşme bulunamadı
 # Shown when the most recent check failed, so there is no match to report.
@@ -760,6 +762,7 @@ smartwindow-tasks-last-result-could-not-check = Kontrol edilemedi
 
 ## Used in the history table as a simple status badge
 
+smartwindow-tasks-history-match = Eşleşen
 smartwindow-tasks-history-no-match = Eşleşme bulunamadı
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Kontrol edilemedi
