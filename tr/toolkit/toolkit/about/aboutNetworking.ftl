@@ -154,6 +154,8 @@ about-networking-ssl-tokens-protocol-not-decoded = Çözülemedi
 about-networking-ssl-tokens-certs-heading = Sertifikalar
 about-networking-ssl-tokens-cert-subject = Özne
 about-networking-ssl-tokens-cert-issuer = Yayıncı
+# Header of the column with the end of each certificate's validity period
+about-networking-ssl-tokens-cert-not-after = Bitiş
 # Header of the column with the number of times tokens use each certificate
 about-networking-ssl-tokens-cert-references = Referanslar
 # Header of the column with the cache space each certificate takes

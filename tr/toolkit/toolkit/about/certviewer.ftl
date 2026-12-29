@@ -78,6 +78,7 @@ certificate-viewer-user-id = Kullanıcı kimliği
 certificate-viewer-domain-component = Alan adı bileşeni
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Unvan
+certificate-viewer-pseudonym = Takma ad
 certificate-viewer-description = Açıklama
 # URI (Uniform Resource Identifier) is a technical term, usually not translated.
 certificate-viewer-uri = URI
