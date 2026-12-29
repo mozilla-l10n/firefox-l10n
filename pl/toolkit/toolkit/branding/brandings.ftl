@@ -284,3 +284,38 @@
                *[lower-singular] inteligentne okno
             }
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $case ->
+        [gen]
+            { $capitalization ->
+                [lower] konta Mozilli
+               *[upper] Konta Mozilli
+            }
+        [dat]
+            { $capitalization ->
+                [lower] kontu Mozilli
+               *[upper] Kontu Mozilli
+            }
+        [acc]
+            { $capitalization ->
+                [lower] konto Mozilli
+               *[upper] Konto Mozilli
+            }
+        [ins]
+            { $capitalization ->
+                [lower] kontem Mozilli
+               *[upper] Kontem Mozilli
+            }
+        [loc]
+            { $capitalization ->
+                [lower] koncie Mozilli
+               *[upper] Koncie Mozilli
+            }
+       *[nom]
+            { $capitalization ->
+                [lower] konto Mozilli
+               *[upper] Konto Mozilli
+            }
+    }
