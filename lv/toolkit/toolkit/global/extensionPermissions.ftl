@@ -47,7 +47,7 @@ webext-perms-extra-warning-userScripts-short = Nepārbaudīti skripti var radīt
 
 webext-perms-description-data-short-authenticationInfo = autentifikācijas informācija
 webext-perms-description-data-short-bookmarksInfo = grāmatzīmes
-webext-perms-description-data-short-browsingActivity = pārlūkošanas aktivitāte
+webext-perms-description-data-short-browsingActivity = pārlūkošanas darbības
 webext-perms-description-data-short-financialAndPaymentInfo = finanšu un maksājumu informācija
 webext-perms-description-data-short-healthInfo = veselības informācija
 webext-perms-description-data-short-locationInfo = atrašanās vieta
@@ -62,7 +62,7 @@ webext-perms-description-data-short-websiteContent = tīmekļa vietnes saturs
 
 webext-perms-description-data-long-authenticationInfo = Kopīgot autentifikācijas informāciju ar paplašinājuma izstrādātāju
 webext-perms-description-data-long-bookmarksInfo = Kopīgojiet grāmatzīmju informāciju ar paplašinājuma izstrādātāju
-webext-perms-description-data-long-browsingActivity = Kopīgot pārlūkošanas aktivitātes ar paplašinājuma izstrādātāju
+webext-perms-description-data-long-browsingActivity = Kopīgot pārlūkošanas darbības ar paplašinājuma izstrādātāju
 webext-perms-description-data-long-financialAndPaymentInfo = Kopīgojiet finanšu un maksājumu informāciju ar paplašinājuma izstrādātāju
 webext-perms-description-data-long-healthInfo = Kopīgot veselības informāciju ar paplašinājuma izstrādātāju
 webext-perms-description-data-long-locationInfo = Kopīgot atrašanās vietas informāciju ar paplašinājuma izstrādātāju
