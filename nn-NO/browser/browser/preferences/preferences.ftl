@@ -20,6 +20,9 @@ preferences-privacy-relay-available =
 preferences-window-lock-macos =
     .description = { -brand-short-name } vil be om passordet eller passnøkkelen til eininga etter at datamaskina blir låst, går i kvilemodus eller startar skjermspararen.
     .label = Lås private vindauge automatisk
+preferences-window-lock-windows =
+    .description = { -brand-short-name } vil be om passordet eller passnøkkelen til eininga etter at datamaskina blir låst.
+    .label = Lås private vindauge automatisk
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -152,6 +155,12 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> kontrolle
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> styrer innstillingane dine for DNS-over-HTTPS.
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension, in the new notifications settings
+# where the message carries no icon.
+# Variables:
+#   $name (string) - Name of the extension controlling the setting.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> kontrollerer denne innstillinga.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -292,7 +301,27 @@ containers-disable-alert-cancel-button = Behald aktivert
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Fjerne behaldaren { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } vil late att fana som er open i denne behalderen, og slette infokapsler og nettstad-data i behalderen . Du blir logga ut av nettstadane du brukte der.
+       *[other] { -brand-short-name } vil late att dei { $tabCount } fanene som er opne i denne behaldaren, og slette infokapslar og nettstad-data i behaldaren. Du blir logga ut av nettstadane du brukte der.
+    }
+containers-delete-alert-msg = { -brand-short-name } vil slette infokapslar og nettstad-data frå denne behalderen. Du blir logga ut av nettstadane du brukte der.
 containers-delete-alert-ok-button = Slett
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Nettlesarhistorikken frå denne behaldaren blir behalden utanfor behaldarane med mindre du vel å slette han.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Slett også nettlesarhistorikken frå denne behalderen ({ $pageCount } side)
+       *[other] Slett også nettlesarhistorikken frå denne behalderen ({ $pageCount } sider)
+    }
 containers-remove-alert-title = Fjerne denne behaldaren?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -680,6 +709,9 @@ support-share-ideas =
 
 ## Firefox newsletter
 
+newsletter-settings-heading =
+    .description = Få rettleiingar, råd og nyheiter for å få mest mogleg ut av { -brand-product-name }.
+    .label = Nyheitsbrev frå { -brand-product-name }
 newsletter-sign-up-link =
     .label = Registrer deg
 
