@@ -1995,6 +1995,16 @@ notifications-site-select =
 notifications-site-remove-button =
     .aria-label = Fjern { $site }
     .title = Fjern
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .description = Administrert av organisasjonen din.
+    .label = { $site }
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = Denne innstillinga vert administrert av organisasjonen din.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.

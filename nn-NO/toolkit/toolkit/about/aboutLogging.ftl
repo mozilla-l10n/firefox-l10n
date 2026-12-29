@@ -19,6 +19,7 @@ about-logging-copy-as-url = Kopier gjeldande innstillingar som URL
 about-logging-url-copied = Loggingsinnstillingar kopierte til utklippstavla som ein førehandsinnstilt urL
 about-logging-buttons-disabled = Logging konfigurert via miljøvariablar, dynamisk konfigurasjon er ikkje tilgjengeleg.
 about-logging-some-elements-disabled = Logging konfigurert via URL, nokre konfigurasjonsalternativ er ikkje tilgjengelege
+about-logging-log-modules-required = Vel ei førehandsinnstilling for logging eller angi loggmodular for å starte logginga.
 about-logging-info = Info:
 about-logging-log-modules-selection = Loggmodulval
 about-logging-new-log-modules = Nye loggmodular
@@ -69,6 +70,8 @@ about-logging-preset-windows-description = Loggmodular for å diagnostisere prob
 # Input Method refers to the IME.
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-label = Inndatametode
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = Logg modular for å diagnostisere tastaturproblem, inkludert inndatametoderedigering (IME)
 about-logging-preset-custom-label = Tilpassa
 about-logging-preset-custom-description = Loggmodular valde manuelt
 # Error handling

@@ -379,6 +379,14 @@ widget-studio-menu-about = Om tilpassa widgetar
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
     .label = Duplikat på denne eininga
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] Kopier lenke i gruppa
+           *[other] Kopier { $linkCount } lenker i gruppa
+        }
 # The name of a tab group duplicated from another device. A number is added
 # to tell the copies apart, starting at 1.
 # Variables:

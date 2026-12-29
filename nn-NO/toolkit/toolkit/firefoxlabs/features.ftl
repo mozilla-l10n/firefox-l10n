@@ -101,7 +101,11 @@ experimental-features-tab-context-menu-description = Sjå ein enklare kontekstme
 experimental-features-resource-monitor =
     .label = Ressursovervaking
 experimental-features-resource-monitor-description = Sjå estimert minne- og CPU-bruk for opne faner rett i sidestolpen, og fjern faner du ikkje brukar for å frigjere ressursar. <a data-l10n-name="connect">Del tilbakemeldingar</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Angi «Kopier rein lenke» som standardval for kopiering
 experimental-features-copy-clean-link-description = Fjern automatisk unødvendige element og sporarar frå lenkene dine når du kopierer dei, ved å gjere «Kopier rein lenke» til standardvalet for kopiering.
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Tilpassa widgetar
+experimental-features-custom-widgets-description = Lag widgetar for startsida eller sidestolpen ved ganske enkelt å beskrive kva du ønskjer, til dømes ei vaneoversikt eller ein ordteljar. For å ta vare på personvernet ditt har ikkje Mozilla tilgang til widgetane dine.<br/><a data-l10n-name="learn-more">Les meir</a><br/><a data-l10n-name="connect">Gi tilbakemelding</a>
