@@ -59,3 +59,6 @@ toolbox-local-mode-notice-always-hide = Don’t show me this again
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Fortset med varsemd
+toolbox-onboarding-page-message = Developer Tools should be used with caution as they may impact your security.
+toolbox-onboarding-page-checkbox-label = Warn me when I attempt to open Developer Tools
+toolbox-onboarding-page-accept-button = Accept the risk and open Developer Tools

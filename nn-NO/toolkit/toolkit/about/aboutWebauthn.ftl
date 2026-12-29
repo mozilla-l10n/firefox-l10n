@@ -33,6 +33,9 @@ about-webauthn-text-non-ctap2-device = Kan ikkje handsame alternativa fordi sikk
 about-webauthn-text-not-available = Ikkje tilgjengeleg på denne plattforma.
 about-webauthn-bio-enrollment-list-subsection-title = Registreringar
 about-webauthn-add-bio-enrollment-section-title = Legg til ny registrering
+about-webauthn-logging-warning = Loggen kan innehalde personleg informasjon, som brukarnamn, konto-ID-ar og nettstadadresser. Sjå gjennom før du deler han.
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = Dette loggar berre førespurnadar til den innebygde CTAP-implementeringa i { -brand-short-name }. Det loggar ikkje førespurnadar til plattformas WebAuthn-API-er eller nettlesarutvidingar.
 
 ## Results label
 

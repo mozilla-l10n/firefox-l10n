@@ -62,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Omsetje denne sida?
 translations-panel-translate-button =
     .label = Omset
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Direkte omsettingar i delt visning
+    .tooltiptext = Direkte omsettingar i delt visning
 translations-panel-translate-button-loading =
     .label = Vent litt…
 translations-panel-translate-cancel =

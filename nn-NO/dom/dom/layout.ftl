@@ -60,6 +60,8 @@ layout-compositor-animation-warning-has-current-color = Animasjonar av «backgro
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Error in parsing CSS.
 css-declaration-dropped = Declaration dropped.
 css-declaration-skipped = Skipped to next declaration.
 css-declaration-expected = Expected declaration but found '{ $snippet }'.
