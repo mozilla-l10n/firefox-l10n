@@ -132,11 +132,11 @@ firefoxview-search-results-header = Disoc'hoù ar c'hlask evit "{ $query }"
 #   $count (Number) - The number of visits matching the search query.
 firefoxview-search-results-count =
     { $count ->
-        [one] { $count } lec'hienn
-        [two] { $count } lec'hienn
-        [few] { $count } lec'hienn
-        [many] { $count } lec'hienn
-       *[other] { $count } lec'hienn
+        [one] { $count } lec’hienn
+        [two] { $count } lec’hienn
+        [few] { $count } lec’hienn
+        [many] { $count } lec’hienn
+       *[other] { $count } lec’hienn
     }
 # Message displayed when a search is performed and no matching results were found.
 # Variables:

@@ -51,7 +51,7 @@ urlbar-share-url =
     .label = Rannañ…
     .accesskey = R
 urlbar-identity-button =
-    .aria-label = Gwelout titouroù al lec'hienn
+    .aria-label = Gwelout titouroù al lec’hienn
 
 ## Tooltips for images appearing in the address bar
 
@@ -407,7 +407,7 @@ bookmark-panel =
 
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
-identity-site-information = Titouroù al lec'hienn evit { $host }
+identity-site-information = Titouroù al lec’hienn evit { $host }
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 identity-header-security-with-host =

@@ -30,6 +30,8 @@ sidebar-history-delete =
     .title = Dilemel eus ar roll istor
 sidebar-history-clear =
     .label = Skarzhañ ar roll istor
+sidebar-history-sort-by-heading-menucaption =
+    .label = Rummañ dre:
 sidebar-history-sort-option-last-visited =
     .label = Gweladenn diwezhañ
 sidebar-history-sort-option-most-visited =
@@ -160,6 +162,10 @@ sidebar-opentabs-context-close-tab2 =
 
 ## Labels for the open tabs panel options menu
 
+# Heading in the Open Tabs panel options menu for the group of
+# tab sorting options, which appear directly beneath this heading.
+sidebar-opentabs-sort-by-heading =
+    .label = Rummañ dre
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order2 =
     .label = Urzh an ivinelloù
