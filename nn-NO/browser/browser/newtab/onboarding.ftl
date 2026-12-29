@@ -594,6 +594,12 @@ onboarding-refresh-ai-killswitch-use-tooltip =
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Innebygde omsettingar, hjelp med å organisere faner, og meir.
 onboarding-refresh-ai-killswitch-block-label = Blokker { -brand-short-name } KI-funksjonar
+onboarding-refresh-ai-killswitch-block-body = Skjuler KI-funksjonar og sprettoppvindauge som marknadsfører dei.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Skjuler KI-funksjonar og sprettoppvindauge som marknadsfører dei.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Skjuler KI-funksjonar og sprettoppvindauge som marknadsfører dei.
+onboarding-refresh-ai-killswitch-block-notice = KI-kontrollar påverkar ikkje Googles søkjeresultat eller KI-funksjonar på nettstadar du besøkjer.
 onboarding-refresh-ai-killswitch-block-notice-link = Få meir informasjon
 onboarding-refresh-primary-button-save-start = Lagre og begynn å surfe
 

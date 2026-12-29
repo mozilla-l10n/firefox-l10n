@@ -17,6 +17,9 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .description = Skjuler den verkelege e-postadressa din for å verne innboksen mot uønskt e-post (spam).
     .label = Føreslå e-postalias frå { -relay-brand-name }
+preferences-window-lock-macos =
+    .description = { -brand-short-name } vil be om passordet eller passnøkkelen til eininga etter at datamaskina blir låst, går i kvilemodus eller startar skjermspararen.
+    .label = Lås private vindauge automatisk
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.

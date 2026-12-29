@@ -37,9 +37,15 @@ containers-site-label =
     .placeholder = example.com
 containers-site-container-label =
     .label = Behaldar
+containers-site-include-subdomains =
+    .description = Døme: blog.mozilla.org
+    .label = Inkluder underdomene
 containers-site-dialog =
     .buttonlabelaccept = Lagre
     .buttonaccesskeyaccept = S
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = Skriv inn et gyldig domene eller underdomene, som example.com eller blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = Skriv inn ein gyldig og sikker nettstad

@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = Tillat dialogvindauge for val av filer.
 policy-AppAutoUpdate = Slå på eller slå av automatiske programoppdateringar.
 policy-AppUpdatePin = Hindre { -brand-short-name } i å oppdatere utover den spesifiserte versjonen.
 policy-AppUpdateURL = Spesifiser eigendefinert programoppdateringsadresse.
+policy-Authentication2 = Konfigurer integrert autentisering for nettstadar som støttar det, og kva HTTP-autentiseringsmetodar som er deaktiverte.
 policy-Authentication = Konfigurer integrert autentisering for nettstadar som støttar det.
 policy-AutofillAddressEnabled = Aktiver autofyll for adresser.
 policy-AutofillCreditCardEnabled = Aktiver autofyll for betalingsmåtar.
@@ -38,6 +39,7 @@ policy-ClearOnShutdown = Fjernt nettlesardata når { -brand-short-name } vert at
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = Aktiver CNSA 2.0 ML-KEM-1024-nøkkelavtalen for TLS.
+policy-CompressionDictionaryTransportEnabled = Aktiver eller deaktiver ordbøker for HTTP-komprimering.
 policy-ContentAnalysis = Aktiver eller deaktiver tilkopling til hindre-tap-av-data-agenten.
 policy-Cookies = Tillat eller nekt nettstadar å lagre infokapslar.
 # Containers in this context is referring to container tabs in Firefox.
@@ -89,6 +91,9 @@ policy-EnableTrackingProtection = Aktiver eller deaktiver innhaldsblokkering med
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktiver eller deaktiver Encrypted Media Extension med høve til å låse valet.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Slå av åtvaringar basert på filetternamn for spesifikke filtypar på domene.
+policy-ExtensionInstallAllowlist = Utvidings-ID-ar som er halde unna blokkering av alle utvidingar med «*» i blokkeringslista for installasjon av utvidingar.
+policy-ExtensionInstallBlocklist = Utvidings-ID-ar som ikkje kan installerast. Bruk «*» for å blokkere alle utvidingar.
+policy-ExtensionInstallForcelist = Utviding-ID-ar som blir automatisk installerte og ikkje kan deaktiverast eller fjernast.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

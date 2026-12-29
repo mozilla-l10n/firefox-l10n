@@ -304,6 +304,15 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = Du nærmar deg VPN-grensa di
     .message = Du har { $usageLeft } MB av { $maxUsage } GB igjen denne månaden.
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading =
+        { $additionalLocationsCount ->
+            [one] Du har fått { $additionalLocationsCount } ekstra VPN-plassering
+           *[other] Du har fått { $additionalLocationsCount } ekstra VPN-plasseringar
+        }
+    .message = Takk for at du valde { -brand-short-name } som standardnettlesar. Vi har lagt til fleire plasseringer du kan surfe frå.
 ipprotection-message-continuous-onboarding-intro = Slå på VPN for å skjule plasseringa di og leggje til ekstra kryptering i nettlesinga di.
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">Still inn VPN til å slå seg på</a> kvar gong du opnar { -brand-short-name } for eit ekstra lag med vern.
 ipprotection-message-continuous-onboarding-site-settings = { -brand-short-name } hugsar kva nettstadar du har stilt inn til å bruke VPN. Oppdater desse i <a data-l10n-name="setting-link">innstillingar</a> når som helst.
