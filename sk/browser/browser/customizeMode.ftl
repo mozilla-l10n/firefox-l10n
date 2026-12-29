@@ -4,7 +4,7 @@
 
 customize-mode-restore-defaults =
     .label = Obnoviť predvolené
-customize-mode-menu-and-toolbars-header = Presuňte svoje obľúbené položky na panel nástrojov alebo do rozširujúcej ponuky.
+customize-mode-menu-and-toolbars-header = Presuňte svoje obľúbené položky na panel s nástrojmi alebo do rozširujúcej ponuky.
 customize-mode-overflow-list-title = Rozširujúca ponuka
 customize-mode-uidensity =
     .label = Hustota

@@ -48,9 +48,9 @@ ipprotection-feature-introduction-button-secondary-not-now-menuitem =
 ipprotection-feature-introduction-button-secondary-no-thanks = Nie, ďakujem
 ipprotection-feature-introduction-button-secondary-no-thanks-menuitem =
     .label = Nie, ďakujem
-ipprotection-feature-introduction-button-secondary-remove = Odstrániť VPN z panela nástrojov
+ipprotection-feature-introduction-button-secondary-remove = Odstrániť VPN z panela s nástrojmi
 ipprotection-feature-introduction-button-secondary-remove-1 =
-    .label = Odstrániť VPN z panela nástrojov
+    .label = Odstrániť VPN z panela s nástrojmi
 ipprotection-feature-introduction-button-open-vpn = Otvoriť VPN
 ipprotection-feature-introduction-button-get-started = Poďme na to
 

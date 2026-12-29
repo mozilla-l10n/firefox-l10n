@@ -1229,14 +1229,14 @@ bookmarks-tools-sidebar-visibility =
 bookmarks-tools-toolbar-visibility-menuitem =
     .label =
         { $isVisible ->
-            [true] Skryť panel nástrojov Záložky
-           *[other] Zobraziť panel nástrojov Záložky
+            [true] Skryť panel Záložky
+           *[other] Zobraziť panel Záložky
         }
 bookmarks-tools-toolbar-visibility-panel =
     .label =
         { $isVisible ->
-            [true] Skryť panel záložiek
-           *[other] Zobraziť panel záložiek
+            [true] Skryť panel Záložky
+           *[other] Zobraziť panel Záložky
         }
 
 ##
@@ -1252,8 +1252,8 @@ bookmarks-subview-edit-bookmark =
 # This avoids double-speaking.
 bookmarks-toolbar =
     .aria-label = Záložky
-    .toolbarname = Panel záložiek
-    .accesskey = z
+    .toolbarname = Panel Záložky
+    .accesskey = Z
 bookmarks-toolbar-menu =
     .label = Panel záložiek
 bookmarks-toolbar-placeholder =

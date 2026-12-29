@@ -222,7 +222,7 @@ shortcuts-input =
 # Accessible name for a trashcan icon button that removes an existent shortcut
 shortcuts-remove-button =
     .aria-label = Odstrániť skratku
-shortcuts-browserAction2 = Pridať tlačidlo na panel nástrojov
+shortcuts-browserAction2 = Aktivovať tlačidlo panela s nástrojmi
 shortcuts-pageAction = Aktivovať akciu stránky
 shortcuts-sidebarAction = Prepnúť zobrazenie bočného panela
 shortcuts-modifier-mac = Nezabudnite vložiť aj Ctrl, Alt alebo ⌘

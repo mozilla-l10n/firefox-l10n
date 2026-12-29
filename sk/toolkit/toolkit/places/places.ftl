@@ -6,7 +6,7 @@
 ## Built-in bookmark folders and Library queries
 
 places-bookmarks-menu-folder-title = Ponuka Záložky
-places-bookmarks-toolbar-folder-title = Panel záložiek
+places-bookmarks-toolbar-folder-title = Panel Záložky
 places-other-bookmarks-folder-title = Ostatné záložky
 places-tags-folder-title = Štítky
 places-mobile-bookmarks-folder-title = Záložky mobilného Firefoxu

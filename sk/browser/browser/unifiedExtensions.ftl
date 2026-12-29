@@ -40,7 +40,7 @@ unified-extensions-item-messagebar-softblocked2 = Rozšírenie { $extensionName 
 ## Extension's context menu
 
 unified-extensions-context-menu-pin-to-toolbar =
-    .label = Pripnúť na panel nástrojov
+    .label = Pripnúť na panel s nástrojmi
 unified-extensions-context-menu-manage-extension =
     .label = Spravovať rozšírenie
 unified-extensions-context-menu-remove-extension =

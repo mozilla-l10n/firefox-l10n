@@ -75,7 +75,7 @@ toolbar-context-menu-always-show-extensions-button =
     .label = Vždy zobrazovať v paneli s nástrojmi
     .accesskey = V
 toolbar-context-menu-remove-from-toolbar =
-    .label = Odstrániť z panela nástrojov
+    .label = Odstrániť z panela s nástrojmi
     .accesskey = O
 toolbar-context-menu-view-customize-toolbar =
     .label = Prispôsobiť…
@@ -86,7 +86,7 @@ toolbar-context-menu-view-customize-toolbar-2 =
 # This is only ever shown when toolbar-context-menu-pin-to-overflow-menu
 # is hidden, so they can share access keys.
 toolbar-context-menu-pin-to-toolbar =
-    .label = Pripnúť na panel nástrojov
+    .label = Pripnúť na panel s nástrojmi
     .accesskey = P
 toolbar-context-menu-bookmarks-toolbar-always-show-2 =
     .label = Vždy zobrazovať
