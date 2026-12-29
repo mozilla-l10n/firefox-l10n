@@ -260,4 +260,4 @@ debugger-source-tree-unignore-outside-directory =
 # Tooltip and accessible name of the lock icon displayed in the editor footer
 # when the selected source is a read-only style sheet.
 debugger-source-footer-readonly-icon =
-    .title = Dette stilarket er skrivebeskyttet, og synligheten kan ikke endres.
+    .title = This style sheet is read-only and its visibility cannot be toggled.
