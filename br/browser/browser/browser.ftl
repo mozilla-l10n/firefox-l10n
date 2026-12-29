@@ -719,11 +719,11 @@ urlbar-result-explanation-last-visited-relative = Gweladenn diwezhañ: { $date }
 #   $daysAgo (number) - The number of days ago
 urlbar-result-explanation-last-visited-days =
     { $daysAgo ->
-        [one] Gweladenn diwezhañ: { $monthsAgo } deiz ’zo
-        [two] Gweladenn diwezhañ: { $monthsAgo } zeiz ’zo
-        [few] Gweladenn diwezhañ: { $monthsAgo } deiz ’zo
-        [many] Gweladenn diwezhañ: { $monthsAgo } deiz ’zo
-       *[other] Gweladenn diwezhañ: { $monthsAgo } deiz ’zo
+        [one] Gweladenn diwezhañ: { $daysAgo } deiz ’zo
+        [two] Gweladenn diwezhañ: { $daysAgo } zeiz ’zo
+        [few] Gweladenn diwezhañ: { $daysAgo } deiz ’zo
+        [many] Gweladenn diwezhañ: { $daysAgo } deiz ’zo
+       *[other] Gweladenn diwezhañ: { $daysAgo } deiz ’zo
     }
 # This explanation is used when the last-visited date is a small number of weeks
 # in the past.
@@ -731,11 +731,11 @@ urlbar-result-explanation-last-visited-days =
 #   $weeksAgo (number) - The number of weeks ago
 urlbar-result-explanation-last-visited-weeks =
     { $weeksAgo ->
-        [one] Gweladenn diwezhañ: { $monthsAgo } sizhun ’zo
-        [two] Gweladenn diwezhañ: { $monthsAgo } sizhun ’zo
-        [few] Gweladenn diwezhañ: { $monthsAgo } sizhun ’zo
-        [many] Gweladenn diwezhañ: { $monthsAgo } sizhun ’zo
-       *[other] Gweladenn diwezhañ: { $monthsAgo } sizhun ’zo
+        [one] Gweladenn diwezhañ: { $weeksAgo } sizhun ’zo
+        [two] Gweladenn diwezhañ: { $weeksAgo } sizhun ’zo
+        [few] Gweladenn diwezhañ: { $weeksAgo } sizhun ’zo
+        [many] Gweladenn diwezhañ: { $weeksAgo } sizhun ’zo
+       *[other] Gweladenn diwezhañ: { $weeksAgo } sizhun ’zo
     }
 # This explanation is used when the last-visited date is a small number of
 # months in the past.
