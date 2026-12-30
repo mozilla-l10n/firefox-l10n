@@ -497,6 +497,7 @@ ai-smart-form-fill-try-again-button =
     .label = Try again
 
 ## AI Tasks Toolbar Panel
+
 # Toolbar button that opens the panel where the user creates a monitor
 smartwindow-tasks-button =
     .label = Tasks
@@ -527,6 +528,7 @@ smartwindow-tasks-panel-create-title = Create a task
 smartwindow-tasks-panel-manage = Manage Tasks
 
 ## AI Tasks
+
 # Desktop notification shown when a AI Tasks fires. A "monitor" is
 # a user-created task in Smart Window that watches a web page and alerts the
 # user when a condition they described is met.
@@ -579,6 +581,7 @@ smartwindow-tasks-notification-error-body = This task couldn’t run. Please che
 
 ## Task Alert Creation Form - Strings used in the task alert creation dialog
 ## and form fields. Task alerts watch webpages for changes chosen by the user.
+
 smartwindow-tasks-form-name =
     .label = Task name
 # The line breaks in .placeholder are kept on display. Keep "Examples:" and
@@ -586,33 +589,35 @@ smartwindow-tasks-form-name =
 # local currency and price, and products or dishes that are familiar to users
 # in your locale.
 smartwindow-tasks-form-condition =
+    .description = Describe in detail the change you want to watch for.
     .label = Notify me when
     .placeholder =
         Examples:
         New JBL Tune 670NC headphones under $50 (not refurbished).
         Lasagna recipe appears on blog home.
-    .description = Describe in detail the change you want to watch for.
 # Variables:
 #   $maxPages (number) - The maximum number of webpages that can be monitored
 smartwindow-tasks-form-pages =
-    .label = Pages to watch
-    .placeholder = https://www.example.com
     .description =
         { $maxPages ->
             [one] Add up to { $maxPages } page.
            *[other] Add up to { $maxPages } pages.
         }
+    .label = Pages to watch
+    .placeholder = https://www.example.com
 smartwindow-tasks-form-frequency-label = How often to check
 smartwindow-tasks-form-time-label = Time to check
 smartwindow-tasks-form-day-label = Day
 
 ## Schedule Options - Strings for scheduling task alert frequency
+
 smartwindow-tasks-form-schedule-daily =
     .label = Daily
 smartwindow-tasks-form-schedule-weekly =
     .label = Weekly
 
 ## Day labels for dropdown list for weekly scheduling
+
 smartwindow-tasks-form-weekday-sunday =
     .label = Sunday
 smartwindow-tasks-form-weekday-monday =
@@ -629,6 +634,7 @@ smartwindow-tasks-form-weekday-saturday =
     .label = Saturday
 
 ## Task Alert Actions - Button labels for task alert management
+
 smartwindow-tasks-form-create-button = Create
 smartwindow-tasks-form-cancel-button = Cancel
 smartwindow-tasks-form-save-button = Save changes
@@ -650,12 +656,14 @@ smartwindow-tasks-form-suggest-generating-button = Generating…
 smartwindow-tasks-form-suggest-retry-button = Retry
 
 ## Dialog Headers - Titles for task alert dialogs
+
 smartwindow-tasks-form-title = Create a task
 # Note shown at the bottom of the create form indicating required fields
 # The asterisk (*) marks form fields that must be filled in.
 smartwindow-tasks-form-required-note = * Required
 
 ## Page Content - Strings displayed on the task alerts page
+
 smartwindow-tasks-page-title = Tasks
 smartwindow-tasks-page-create-button = Create task
 smartwindow-tasks-page-description = { -smart-window-brand-name } can watch prices and content on pages you choose. You’ll get notified when it finds a match.
@@ -690,6 +698,7 @@ smartwindow-tasks-page-group-show-more =
 smartwindow-tasks-page-group-show-less = Show less
 
 ## Error Messages - Validation and error messages for task alert creation
+
 # Shown under the task name field when it is left empty on submit
 smartwindow-tasks-form-error-name-required = Enter a name for this task.
 # Shown under the "Notify me when" field when it is left empty on submit
@@ -714,12 +723,14 @@ smartwindow-tasks-error-active-limit = You’ve reached the limit of active task
 smartwindow-tasks-form-error-suggestion-failed = Couldn’t write a suggestion. Try again.
 
 ## Accessibility - ARIA labels and accessibility text
+
 smartwindow-tasks-show-details =
     .aria-label = Show task details
 smartwindow-tasks-form-add-page =
     .aria-label = Add page
 
 ## Task Alert Display - Strings used when displaying task alert details
+
 smartwindow-tasks-details-history = Result
 smartwindow-tasks-details-history-description = Results show what { -smart-window-brand-name } found at the time of each check. Open the page to confirm.
 smartwindow-tasks-details-pages = Pages to watch
@@ -729,6 +740,7 @@ smartwindow-tasks-details-condition = Notify me when
 ## Schedule shown on a task's details
 ## Variables:
 ##   $time (DateTime) - The time to be formatted based on locale
+
 smartwindow-tasks-details-schedule-daily = Check daily at { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-sunday = Check weekly on Sunday at { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Check weekly on Monday at { DATETIME($time, timeStyle: "short") }
@@ -739,11 +751,13 @@ smartwindow-tasks-details-schedule-weekly-friday = Check weekly on Friday at { D
 smartwindow-tasks-details-schedule-weekly-saturday = Check weekly on Saturday at { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
+
 smartwindow-tasks-status-active = Active
 smartwindow-tasks-status-paused = Paused
 
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
 # The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
 # the page address; keep it and the element (with its name) unchanged.
 # Variables:
@@ -791,11 +805,13 @@ smartwindow-tasks-chat-canceled = Cancelled. Is there anything else I can assist
 smartwindow-tasks-chat-history-no-match = Checked, didn’t meet your task. Check again later.
 
 ## Alert deletion confirmation
+
 smartwindow-tasks-delete-dialog-title = Delete this task?
 smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } won’t watch these pages anymore. To stop watching temporarily, pause instead.
 smartwindow-tasks-delete-dialog-confirm-button = Delete
 
 ## Used in the header to show the last check result
+
 smartwindow-tasks-last-result-match = Match
     .title = Match
 smartwindow-tasks-last-result-no-match = No match
@@ -805,6 +821,7 @@ smartwindow-tasks-last-result-could-not-check = Couldn’t check
     .title = Couldn’t check
 
 ## Used in the history table as a simple status badge
+
 smartwindow-tasks-history-match = Match
 smartwindow-tasks-history-no-match = No match
 # Shown in place of Match / No match when the check itself failed to run.
@@ -812,6 +829,7 @@ smartwindow-tasks-history-could-not-check = Couldn’t check
 
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
+
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } couldn’t connect to this page, so nothing was compared. This task will try again at its next scheduled time.
 smartwindow-tasks-history-error-timeout = The page took too long to respond. This task will try again at its next scheduled time.
 smartwindow-tasks-history-error-budget = { -smart-window-brand-name } has reached its weekly check limit. This task will try again at its next scheduled time.
@@ -835,6 +853,7 @@ smartwindow-tasks-history-error-unknown = Something went wrong on our side and t
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
+
 # Group header for the agent task commands (for example, /watch).
 smartbar-command-tasks-header = Tasks
 # Comma separated list of keywords that start the watch command, which creates
