@@ -2575,17 +2575,17 @@ preferences-etp-custom-tracking-protection-enabled-context =
 preferences-etp-custom-crypto-mining-protection-enabled =
     .label = Kriptovalūtu ieguves rīki
 preferences-etp-custom-known-fingerprinting-protection-enabled =
-    .label = Zināmi ciparnospiedumi
+    .label = Zināmi lietotājus nosakošu datu ievācēji
 preferences-etp-custom-suspect-fingerprinting-protection-enabled =
-    .label = Varbūtēji ciparnospiedumi
+    .label = Varbūtēji lietotājus nosakošu datu vācēji
 preferences-etp-custom-suspect-fingerprinting-protection-enabled-context =
-    .aria-label = Varbūtēji ciparnospiedumi
+    .aria-label = Varbūtēji lietotājus nosakošu datu vācēji
 
 ## Warnings section
 
 security-privacy-issue-warning-fingerprinters =
     .description = Tas var ļaut dažiem izsekotājiem sekot Tev bez sīkdatnēm.
-    .label = Nav liegti zināmi lietotāju nosakošu datu vācēji
+    .label = Nav aizturēti zināmi lietotāju nosakošu datu vācēji
 security-privacy-issue-warning-third-party-cookies =
     .description = Trešo pušu sīkdatnes tiek izmantoti, lai izsekotu jūs dažādās tīmekļa vietnēs.
     .label = Trešo pušu sīkdatnes ir iespējoti

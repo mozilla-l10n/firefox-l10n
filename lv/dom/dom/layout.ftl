@@ -40,7 +40,7 @@ layout-forced-layout-start = Izkārtojums tika piespiedu kārtā ielādēts pirm
 # Variables:
 #   $frameArea (Number) - Area of the frame, in pixels.
 #   $limitArea (Number) - Maximum area, based on the viewport size, in pixels.
-layout-compositor-animation-warning-content-too-large-area = Animāciju nevar izpildīt kompozitorā, jo ietvara ({ NUMBER($frameArea, useGrouping: "false") }) apgabals ir pārāk liels attiecībā pret skatu apgabalu (lielāks kā { NUMBER($limitArea, useGrouping: "false") })
+layout-compositor-animation-warning-content-too-large-area = Animāciju sastādītājā nevar izpildīt, jo ietvara ({ NUMBER($frameArea, useGrouping: "false") }) laukums ir pārāk liels attiecībā pret skata lauku (lielāks par { NUMBER($limitArea, useGrouping: "false") })
 # Variables:
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.

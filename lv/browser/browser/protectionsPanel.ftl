@@ -40,7 +40,7 @@ protections-panel-etp-toggle-off =
 
 protections-panel-not-blocking-why-label = Kāpēc?
 protections-panel-not-blocking-why-etp-on-tooltip-label =
-    .label = To bloķēšana var sabojāt dažu vietņu elementus. Bez izsekotājiem dažas pogas, veidlapas un ierakstīšanās lauki var nedarboties.
+    .label = To aizturēšana var sabojāt dažu tīmekļvietņu elementus. Dažas pogas, veidlapas un pieteikšanās lauki var nedarboties bez izsekotājiem.
 protections-panel-not-blocking-why-etp-off-tooltip-label =
     .label = Visi izsekotāji šajā vietnē ir ielādēti, jo aizsardzība ir izslēgta.
 
@@ -64,14 +64,14 @@ protections-panel-not-found-label = Nav konstatēts
 
 ## Smartblock strings
 
-protections-panel-smartblock-desc-label = { -brand-short-name } bloķē izsekošanas saturu, kamēr atrodaties šajā vietnē, ja vien jūs to neatļaujat.
+protections-panel-smartblock-desc-label = { -brand-short-name } aiztur izsekošanas saturu, kamēr atrodies šajā vietnē, kamēr Tu to neatļauj.
 # Variables
 #  $trackername (String): the name of the tracker that is currently being blocked.
 protections-panel-smartblock-blocking-toggle =
     .label = Atļaut { $trackername }
 #  $trackername (String): the name of the tracker that is currently being blocked.
 smartblock-placeholder-title = { $trackername } izsekotāji un saturs ir liegts
-smartblock-placeholder-desc = Jūsu { -brand-short-name } iestatījumi bloķēja šī satura izsekošanu dažādās vietnēs vai izmantošanu reklāmām.
+smartblock-placeholder-desc = { -brand-short-name } iestatījumi aizturēja šo saturu no Tevis izsekošanas dažādās vietnēs vai izmantošanu reklāmām.
 #  $websitehost (String): host of website with blocked content.
 smartblock-placeholder-button-text = Atļaut { $websitehost }
 # Caption shown above the original text and links extracted from a blocked
