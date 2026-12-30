@@ -41,7 +41,7 @@ profile-selection-list-item =
 ## a profile.
 
 profile-selection-no-profile-selected-title = プロファイルの選択
-profile-selection-no-profile-selected-message = { -brand-short-name } で使用するプロファイルを選択するか、新しいプロファイルを作成してください。
+profile-selection-no-profile-selected-message = { -brand-short-name } で使用するプロファイルを選択するか、新規プロファイルを作成してください。
 
 ## Prompts displayed when renaming a profile.
 

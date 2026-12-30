@@ -20,7 +20,7 @@ profile-locked-message =
 # automatically.
 profile-locked-unlocker-message =
     { PLATFORM() ->
-        [macos] すでに別の { -brand-product-name } を開いています。この { -brand-product-name } を開くために実行中のものを終了させます。
+        [macos] すでに別の { -brand-product-name } を開いています。この { -brand-product-name } を開くため、実行中のものを終了させます。
        *[other] { -brand-product-name } は起動していますが応答しません。新規ウインドウを開くには既存の { -brand-product-name } プロセスを終了させなければなりません。
     }
 

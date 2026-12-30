@@ -63,6 +63,8 @@ dom-deprecated-mathml-math-variant = MathML 要素の “mathvariant='{ $value }
 dom-compat-hack-ckeditor4 = CKEditor 4 によるブラウザー検知との互換性のため、iframe 読み込みイベントのタイミングが変更されました
 dom-compat-hack-gwt-rich-text-area = GWT RichTextArea のブラウザー検知との互換性のため、iframe 読み込みイベントのタイミングが変更されました
 dom-compat-hack-old-ze = ZE リッチテキストエディターの古いバージョンとの互換性のため、iframe 読み込みイベントのタイミングが変更されました
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = Synology File Station のブラウザー検出との互換性のため、application/x-moz-file を DataTransfer.types に追加しました
 
 ## Testing-only messages. There's no need to translate them.
 
@@ -78,7 +80,7 @@ dom-deprecated-node-iterator-detach = NodeIterator 上の detach() 関数の呼�
 # Do not translate “[LenientThis]” (a Web IDL attribute) and “this”.
 dom-deprecated-lenient-this = “this” オブジェクトが正しくないため、[LenientThis] を持つプロパティの get または set は無視されます。
 dom-deprecated-window-controllers = window.controllers/Controllers は推奨されません。これを UA の検出に使用しないでください。
-dom-deprecated-import-xul-into-content = XUL ノードのコンテンツドキュメントへのインポートは推奨されません。この関数は間もなく削除されます。
+dom-deprecated-import-xul-into-content = XUL ノードのコンテンツドキュメントへの読み込みは推奨されません。この関数は間もなく削除されます。
 dom-deprecated-install-trigger = InstallTrigger は推奨されません。これは将来のバージョンで削除されます。
 dom-deprecated-navigator-get-user-media = navigator.mozGetUserMedia は navigator.mediaDevices.getUserMedia に置き換えられました。
 dom-deprecated-rtc-peer-connection-get-streams = RTCPeerConnection.getLocalStreams/getRemoteStreams は推奨されません。代わりに RTCPeerConnection.getSenders/getReceivers を使用してください。
