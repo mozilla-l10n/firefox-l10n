@@ -30,8 +30,8 @@ genai-prompts-summarize =
 genai-prompts-summarize-page = Lūgums veidot tīmekļvietnes { $url } kopsavilkumu tiešā un kodolīgā valodā. Izmantot tajā galvenes un aizzīmju sarakstus, lai padarītu kopsavilkumu vieglāk pārskatāmu. Saglabāt nozīmi un patiesu pareizumu.
 # Prompt purpose: make a selection easier to read
 genai-prompts-simplify =
-    .label = Vienkāršojiet valodu
-    .value = Lūdzu, pārrakstiet atlasi, izmantojot īsus teikumus un vienkāršus vārdus. Saglabājiet jēgu un faktu precizitāti.
+    .label = Vienkāršo valodu
+    .value = Lūgums pārrakstiet iezīmēto ar īsiem teikumiem un vienkāršiem vārdiem. Jāsaglabā nozīme un faktu pareizība.
 # Prompt purpose: test understanding of selection in an interactive way
 genai-prompts-quiz =
     .label = Iztaujā mani
@@ -39,7 +39,7 @@ genai-prompts-quiz =
 # Prompt purpose: helps users understand words, phrases, concepts
 genai-prompts-explain =
     .label = Izskaidro šo
-    .value = Lūdzu, paskaidrojiet galvenos jēdzienus šajā atlasē, izmantojot vienkāršus vārdus. Izmantojiet arī piemērus.
+    .value = Lūgums paskaidrot galvenos jēdzienus šajā atlasē ar vienkāršiem vārdiem. Jāizmanto arī piemēri.
 # Prompt purpose: writing tool that helps users with spelling and grammar mistakes and produce a response that identifies errors and rewrites the inputted text correctly
 genai-prompts-proofread =
     .label = Pārlasīšana

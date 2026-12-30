@@ -191,15 +191,15 @@ smart-window-grouped-and-ungrouped-label = Cilnes izņemtas no kopas
 #   $count (number) - Number of tabs ungrouped
 smart-window-ungroup-success-summary =
     { $count ->
-        [one] { $count } cilne grupēta, pēc tam grupējums atcelts.
-        [zero] { $count } cilnes grupētas un pēc tam grupējums atcelts.
-       *[other] { $count } cilnes grupētas un pēc tam grupējums atcelts.
+        [one] { $count } cilne ievietota kopā, pēc tam izņemta.
+        [zero] { $count } ciļņu ievietotas kopā, pēc tam izņemtas.
+       *[other] { $count } cilnes ievietotas kopā, pēc tam izņemtas.
     }
 smart-window-ungrouped-row-label =
     { $count ->
-        [one] Negrupēta { $count } cilne
-        [zero] Negrupētas { $count } cilnes
-       *[other] Negrupētas { $count } cilnes
+        [one] No kopas izņemta { $count } cilne
+        [zero] No kopas izņemtas { $count } cilnes
+       *[other] No kopas izņemtas { $count } cilnes
     }
 
 ## Action log

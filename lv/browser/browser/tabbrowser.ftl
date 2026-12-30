@@ -180,7 +180,7 @@ tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = Aizvērt cilnes
 ## submission.
 
 tabbrowser-confirm-repost-message = Lai parādītu šo lapu, { -brand-short-name } ir vēlreiz jānosūta informācija, kas izraisīs atkārtotu darbību (piemēram, meklēšanu vai pasūtījuma apstiprināšanu), kas iepriekš tika veikta.
-tabbrowser-confirm-repost-resend-button = Sūtīt vēlreiz
+tabbrowser-confirm-repost-resend-button = Nosūtīt vēlreiz
 
 ##
 
