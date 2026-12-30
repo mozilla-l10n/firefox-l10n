@@ -235,6 +235,11 @@ smartwindow-guests-disabled-notification =
 smartwindow-guests-disabled-notification-sign-in =
     .label = Accedi
 
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Verifica accesso a { -smart-window-brand-name(form: "uppercase-singular") }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Passa alla modalità { -smart-window-brand-name(form: "uppercase-singular") }
