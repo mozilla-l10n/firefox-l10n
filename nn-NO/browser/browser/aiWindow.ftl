@@ -229,6 +229,9 @@ fxa-signout-dialog-body-aiwindow = Synkroniserte data blir verande på kontoen d
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
+smartwindow-guests-disabled-notification =
+    .heading = KI-funksjonar er mellombels utilgjengelege utan ein konto
+    .message = Logg på eller opprett ein { -mozilla-account-brand-name(capitalization: "sentence") } for å halde fram med å bruke dei. Du kan framleis surfe i { -smart-window-brand-name }.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Logg inn
 

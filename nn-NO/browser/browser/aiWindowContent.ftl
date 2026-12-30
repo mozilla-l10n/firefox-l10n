@@ -33,6 +33,9 @@ smartwindow-signin-btn = Logg inn
 
 ## Chat errors for limits on Smart Window requests
 
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } treng ein augneblink
 smartwindow-assistant-error-rate-limit-body = For mange førespurnadar akkurat no.
 # Shown after smartwindow-assistant-error-rate-limit-body, counting down
 # every second.
@@ -48,8 +51,13 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = KI-funksjonar er mellombels utilgjengelege utan ein konto
+smartwindow-assistant-error-guests-disabled-body = Logg på eller opprett ein { -mozilla-account-brand-name(capitalization: "sentence") } for å halde fram med å bruke denne og andre KI-funksjonar. Du kan framleis surfe i { -smart-window-brand-name }.
 smartwindow-assistant-error-guest-pool-header = AI-funksjonar er førebels ikkje tilgjengelege utan ein konto.
+smartwindow-assistant-error-guest-pool-body = Prøv igjen seinare, eller logg på eller opprett ein { -mozilla-account-brand-name(capitalization: "sentence") } for å halde fram no.
 smartwindow-assistant-error-guest-budget-header = Dagleg KI-grense nådd
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Utan ein konto har KI-funksjonar ei dagleg avgrensing. Prøv igjen kl. { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, eller logg inn/opprett ein { -mozilla-account-brand-name(capitalization: "sentence") } for å halde fram med ein gong.
 
 ## Assistant Message footer
 
