@@ -597,12 +597,12 @@ onboarding-refresh-ai-killswitch-use-tooltip =
 onboarding-refresh-ai-killswitch-use-description =
     .aria-description = Traduzioni integrate, assistenza nell’organizzazione delle schede e molto altro ancora.
 onboarding-refresh-ai-killswitch-block-label = Blocca le funzionalità IA di { -brand-short-name }
-onboarding-refresh-ai-killswitch-block-body = Nasconde le funzionalità di intelligenza artificiale e i messaggi pop-up che le promuovono.
+onboarding-refresh-ai-killswitch-block-body = Nasconde le funzionalità IA e i messaggi pop-up che le promuovono.
 onboarding-refresh-ai-killswitch-block-tooltip =
-    .title = Nasconde le funzionalità di intelligenza artificiale e i messaggi pop-up che le promuovono.
+    .title = Nasconde le funzionalità IA e i messaggi pop-up che le promuovono.
 onboarding-refresh-ai-killswitch-block-description =
-    .aria-description = Nasconde le funzionalità di intelligenza artificiale e i messaggi pop-up che le promuovono.
-onboarding-refresh-ai-killswitch-block-notice = I controlli dell’IA non influiscono sui risultati di ricerca di Google o sulle funzioni dell’IA dei siti che visiti.
+    .aria-description = Nasconde le funzionalità IA e i messaggi pop-up che le promuovono.
+onboarding-refresh-ai-killswitch-block-notice = I controlli dell’IA non influiscono sui risultati di ricerca di Google o sulle funzionalità IA dei siti che visiti.
 onboarding-refresh-ai-killswitch-block-notice-link = Scopri di più
 onboarding-refresh-primary-button-save-start = Salva e inizia a navigare
 

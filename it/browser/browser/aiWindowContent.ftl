@@ -31,6 +31,34 @@ smartwindow-retry-btn = Riprova
 smartwindow-clear-btn = Nuova chat
 smartwindow-signin-btn = Accedi
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name(form: "uppercase-singular") } ha bisogno di un momento
+smartwindow-assistant-error-rate-limit-body = Al momento ci sono troppe richieste.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Nuovo tentativo tra { $seconds } secondo.
+       *[other] Nuovo tentativo tra { $seconds } secondi.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Le funzionalità IA sono temporaneamente disponibili solo con un account
+smartwindow-assistant-error-guests-disabled-body = Accedi o crea un { -mozilla-account-brand-name } per continuare a usare questa e altre funzionalità IA. Puoi comunque navigare in { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = Al momento le funzionalità IA sono disponibili solo con un account
+smartwindow-assistant-error-guest-pool-body = Riprova più tardi oppure, per continuare subito, accedi o crea un { -mozilla-account-brand-name }.
+smartwindow-assistant-error-guest-budget-header = Limite giornaliero per funzionalità IA raggiunto
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Senza un account, le funzionalità IA sono soggette a un limite giornaliero. Riprova alle { DATETIME($resetTime, hour: "numeric", minute: "numeric") } oppure accedi o crea un { -mozilla-account-brand-name } per continuare subito.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Memorie utilizzate
