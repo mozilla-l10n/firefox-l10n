@@ -47,11 +47,7 @@ create-profile-choose-folder-title = プロファイルフォルダーの選択
 ## Messages displayed at the bottom of the second wizard page, either to
 ## complete the process or to report an invalid profile name.
 
-create-profile-finish-text =
-    { PLATFORM() ->
-        [macos] 新しいプロファイルを作成するには “完了” をクリックしてください。
-       *[other] 新しいプロファイルを作成するには “完了” をクリックしてください。
-    }
+create-profile-finish-text = 新規プロファイルを作成するには “完了” をクリックしてください。
 create-profile-name-empty = 名前のないプロファイルは作成できません。
 # Variables:
 #   $character (String) - Character that can’t be used in profile names.
@@ -61,4 +57,4 @@ create-profile-name-exists = この名前のプロファイルはすでに存在
 ## Prompt displayed when the profile couldn’t be created.
 
 create-profile-creation-failed-title = プロファイル作成失敗
-create-profile-creation-failed-message = プロファイルは作成できませんでした。おそらく選択されたフォルダーは書き込み可能ではありません。
+create-profile-creation-failed-message = プロファイルを作成できませんでした。おそらく選択されたフォルダーが書き込み可能ではありません。

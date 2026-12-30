@@ -194,7 +194,7 @@ markup-context-menu-open-in-debugger =
 # Variables:
 #   $id (String): The id of the referenced element.
 markup-context-menu-select-element =
-    .label = 要素 #{ $id } を選択
+    .label = 要素の #{ $id } を選択
     .accesskey = m
 markup-context-menu-copy-link-address =
     .label = リンクの URL をコピー

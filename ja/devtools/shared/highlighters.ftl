@@ -70,24 +70,24 @@ accessibility-infobar-contrast-error = 計算できません
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
-accessibility-infobar-text-label-issue-area = “alt” 属性を使って “href” 属性を持つ “area” 要素にラベルをつけてください。
-accessibility-infobar-text-label-issue-dialog = ダイアログにはラベルをつけるべきです。
+accessibility-infobar-text-label-issue-area = “alt” 属性を使って “href” 属性を持つ “area” 要素にラベルを付けてください。
+accessibility-infobar-text-label-issue-dialog = ダイアログにはラベルを付けるべきです。
 accessibility-infobar-text-label-issue-document-title = ドキュメントには title が必要です。
-accessibility-infobar-text-label-issue-embed = 埋め込みコンテンツにはラベルをつける必要があります。
-accessibility-infobar-text-label-issue-figure = キャプションのついた figure にはラベルをつけるべきです。
-accessibility-infobar-text-label-issue-fieldset = “fieldset” 要素にはラベルをつける必要があります。
-accessibility-infobar-text-label-issue-fieldset-legend = “legend” 要素を使って “fieldset” にラベルをつけてください。
-accessibility-infobar-text-label-issue-form = フォームの各要素にはラベルをつける必要があります。
-accessibility-infobar-text-label-issue-form-visible = フォームの各要素には目視可能なテキストのラベルをつけるべきです。
-accessibility-infobar-text-label-issue-frame = “frame” 要素にはラベルをつける必要があります。
-accessibility-infobar-text-label-issue-glyph = “alt” 属性を使って “mglyph” 要素にラベルをつけてください。
-accessibility-infobar-text-label-issue-heading = 見出しにはラベルをつける必要があります。
+accessibility-infobar-text-label-issue-embed = 埋め込みコンテンツにはラベルを付ける必要があります。
+accessibility-infobar-text-label-issue-figure = キャプションのついた figure にはラベルを付けるべきです。
+accessibility-infobar-text-label-issue-fieldset = “fieldset” 要素にはラベルを付ける必要があります。
+accessibility-infobar-text-label-issue-fieldset-legend = “legend” 要素を使って “fieldset” にラベルを付けてください。
+accessibility-infobar-text-label-issue-form = フォームの各要素にはラベルを付ける必要があります。
+accessibility-infobar-text-label-issue-form-visible = フォームの各要素には目視可能なテキストのラベルを付けるべきです。
+accessibility-infobar-text-label-issue-frame = “frame” 要素にはラベルを付ける必要があります。
+accessibility-infobar-text-label-issue-glyph = “alt” 属性を使って “mglyph” 要素にラベルを付けてください。
+accessibility-infobar-text-label-issue-heading = 見出しにはラベルを付ける必要があります。
 accessibility-infobar-text-label-issue-heading-content = 見出しには目視可能なテキストの内容があるべきです。
 accessibility-infobar-text-label-issue-iframe = “title” 属性を使って “iframe” の内容を記述してください。
-accessibility-infobar-text-label-issue-image = 画像を含むコンテンツにはラベルをつける必要があります。
-accessibility-infobar-text-label-issue-interactive = インタラクティブな要素にはラベルをつける必要があります。
-accessibility-infobar-text-label-issue-optgroup-label = “label” 属性を使って “optgroup” にラベルをつけてください。
-accessibility-infobar-text-label-issue-toolbar = 複数のツールバーがある場合は、ラベルをつける必要があります。
+accessibility-infobar-text-label-issue-image = 画像を含むコンテンツにはラベルを付ける必要があります。
+accessibility-infobar-text-label-issue-interactive = インタラクティブな要素にはラベルを付ける必要があります。
+accessibility-infobar-text-label-issue-optgroup-label = “label” 属性を使って “optgroup” にラベルを付けてください。
+accessibility-infobar-text-label-issue-toolbar = 複数のツールバーがある場合は、ラベルを付ける必要があります。
 
 ## Keyboard accessibility issues of the highlighted accessible object.
 

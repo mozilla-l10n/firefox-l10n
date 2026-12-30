@@ -34,10 +34,10 @@ a11y-landmark-banner = バナー
 a11y-landmark-complementary = 補足
 a11y-landmark-content-info =
     { PLATFORM() ->
-        [macos] コンテント
+        [macos] コンテンツ
        *[other] コンテンツ情報
     }
-a11y-landmark-region = リージョン
+a11y-landmark-region = 領域
 a11y-landmark-main = メイン
 a11y-landmark-navigation = ナビゲーション
 a11y-landmark-search = 検索
@@ -50,7 +50,7 @@ a11y-role-section-header = セクションのヘッダー
 ## (TalkBack).
 
 # The role description for the web content area.
-a11y-role-html-content = HTML コンテント
+a11y-role-html-content = HTML コンテンツ
 # The role description for a web application, or for the WAI-ARIA application landmark.
 a11y-role-application = アプリケーション
 # The role description for a tab button.
@@ -152,3 +152,7 @@ a11y-android-state-partially-checked = 一部チェック入り
 ## Keyboard modifier key names exposed to assistive technologies on macOS when
 ## exposing aria-keyshortcuts via AXKeyShortcutsValue.
 
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Command
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Option
