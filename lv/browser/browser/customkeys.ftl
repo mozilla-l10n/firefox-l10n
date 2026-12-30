@@ -28,7 +28,7 @@ customkeys-view-bookmarks-toolbar = Pārslēgt grāmatzīmju rīkjoslu
 customkeys-view-picture-in-picture = Attēls attēlā
 customkeys-view-add-split-view = Pievienot sadalīto skatu
 # Separate is a verb
-customkeys-view-separate-split-view = Atsevišķs sadalītais skats
+customkeys-view-separate-split-view = Atdalīt sadalīto skatu
 customkeys-dev-tools = Tīmekļa izstrādātāju rīki
 customkeys-dev-inspector = DOM un stila izpētītājs
 customkeys-dev-webconsole = Tīmekļa konsole
@@ -66,7 +66,7 @@ customkeys-category-split-view =
     .heading = Dalītais skats
 customkeys-split-view-add-split-view = Pievienot dalīto skatu
 # Separate is a verb
-customkeys-split-view-separate-split-view = Atsevišķs dalītais skats
+customkeys-split-view-separate-split-view = Atdalīt sadalīto skatu
 # Reverses the order left/right of two split view tabs
 customkeys-split-view-reverse-tabs-split-view = Apvērst dalītā skata cilnes
 customkeys-split-view-close-tabs-split-view = Aizvērt dalītā skata cilnes
