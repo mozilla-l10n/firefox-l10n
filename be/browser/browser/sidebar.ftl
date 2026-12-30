@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = Чат-бот ШІ
+menu-view-custom-widgets =
+    .label = Карыстальніцкія віджэты
 menu-view-contextual-password-manager =
     .label = Паролі
 menu-view-resource-monitor =
@@ -258,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = Чат-бот ШІ
+sidebar-menu-custom-widgets-label =
+    .label = Карыстальніцкія віджэты
 sidebar-menu-history-label =
     .label = Гісторыя
 sidebar-menu-synced-tabs-label =
@@ -341,6 +345,9 @@ sidebar-syncedtabs-title = Карткі з іншых прылад
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Адкрытыя карткі
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Карыстальніцкія віджэты
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -358,6 +365,13 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = Акно { $winID }
 sidebar-bookmarks-title = Закладкі
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Падзяліцца водгукам
+# Opens the support page about custom widgets.
+widget-studio-menu-about = Пра карыстальніцкія віджэты
 
 ## Labels for the synced tabs panel
 
