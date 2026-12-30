@@ -33,6 +33,32 @@ smartwindow-retry-btn = Zkusit znovu
 smartwindow-clear-btn = Nový chat
 smartwindow-signin-btn = Přihlásit se
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = Funkce { -smart-window-brand-name } potřebuje chvíli
+smartwindow-assistant-error-rate-limit-body = Momentálně je požadavků příliš mnoho.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Další pokus za { $seconds } sekundu.
+        [few] Další pokus za { $seconds } sekundy.
+       *[other] Další pokus za { $seconds } sekund.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Funkce umělé inteligence jsou bez účtu dočasně nedostupné
+smartwindow-assistant-error-guests-disabled-body = Pokud chcete dál používat tuto i další funkce umělé inteligence, přihlaste se nebo si vytvořte { -mozilla-account-brand-name(capitalization: "sentence") }. V { -smart-window-brand-name } můžete i nadále procházet web.
+smartwindow-assistant-error-guest-pool-header = Funkce umělé inteligence teď nejsou bez účtu dostupné
+smartwindow-assistant-error-guest-pool-body = Zkuste to znovu později, nebo se přihlaste či si vytvořte { -mozilla-account-brand-name(capitalization: "sentence") } a pokračujte hned.
+smartwindow-assistant-error-guest-budget-header = Denní limit AI byl vyčerpán
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Použité vzpomínky

@@ -230,6 +230,12 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronizovaná data zůstanou uložena ve vašem účtu. Otevřením { -smart-window-brand-name(case: "gen", plural-form: "true") } přepnete na klasická okna.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Přihlásit se
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Přepnout na { -smart-window-brand-name(case: "acc") }
