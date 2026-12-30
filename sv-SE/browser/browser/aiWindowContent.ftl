@@ -31,6 +31,34 @@ smartwindow-retry-btn = Försök igen
 smartwindow-clear-btn = Ny chatt
 smartwindow-signin-btn = Logga in
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } behöver en stund
+smartwindow-assistant-error-rate-limit-body = För många förfrågningar just nu.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Försöker igen om { $seconds } sekund.
+       *[other] Försöker igen om { $seconds } sekunder.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = AI-funktioner är för tillfället otillgängliga utan ett konto
+smartwindow-assistant-error-guests-disabled-body = Logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta använda denna och andra AI-funktioner. Du kan fortfarande surfa i { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = AI-funktioner är inte tillgängliga utan ett konto just nu
+smartwindow-assistant-error-guest-pool-body = Försök igen senare, eller logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta nu.
+smartwindow-assistant-error-guest-budget-header = Daglig AI-gräns nådd
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Utan ett konto har AI-funktioner en daglig gräns. Försök igen på { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, eller logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta nu.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Minnen som används

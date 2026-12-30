@@ -31,6 +31,26 @@ smartwindow-retry-btn = Prøv igjen
 smartwindow-clear-btn = Ny chatt
 smartwindow-signin-btn = Logg inn
 
+## Chat errors for limits on Smart Window requests
+
+smartwindow-assistant-error-rate-limit-body = For mange førespurnadar akkurat no.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Prøv igjen om { $seconds } sekund.
+       *[other] Prøv igjen om { $seconds } sekund.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = KI-funksjonar er mellombels utilgjengelege utan ein konto
+smartwindow-assistant-error-guest-pool-header = AI-funksjonar er førebels ikkje tilgjengelege utan ein konto.
+smartwindow-assistant-error-guest-budget-header = Dagleg KI-grense nådd
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Minne brukt

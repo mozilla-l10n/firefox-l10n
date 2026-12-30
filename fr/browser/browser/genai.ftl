@@ -80,6 +80,9 @@ genai-shortcut-copy-confirmation = Copié
 genai-shortcut-more-actions-button =
     .aria-label = Options supplémentaires
     .tooltiptext = Options supplémentaires
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = Actions sur le texte sélectionné
 genai-more-actions-panel =
     .aria-label = Choisir les actions à afficher
 # Header above a list of toggles that choose which actions (Ask AI, Search,

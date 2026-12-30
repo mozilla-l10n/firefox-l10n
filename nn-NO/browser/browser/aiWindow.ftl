@@ -226,6 +226,17 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synkroniserte data blir verande på kontoen din. Opne { -smart-window-brand-name(plural-form: "true") } vil byte til klassiske vindauge.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Logg inn
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Stadfestar tilgang til { -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Byt til { -smart-window-brand-name }
