@@ -938,6 +938,7 @@ urlbar-result-menu-dont-show-flight-status = No mostrar sugerencias de estado de
     .accesskey = N
 urlbar-result-flight-status-status-ontime = A tiempo
 urlbar-result-flight-status-status-inflight = En vuelo
+urlbar-result-flight-status-status-arrived = Aterrizado
 urlbar-result-flight-status-status-cancelled = Cancelado
 # Example: Delayed until 5:50pm
 # Variables:

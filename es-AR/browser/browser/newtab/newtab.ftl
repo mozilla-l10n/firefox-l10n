@@ -600,6 +600,10 @@ newtab-widget-wrexhamafc-menu-wallpapers = Fondos de pantalla
 ## Custom widgets, which people create by describing them in the Custom
 ## Widgets sidebar.
 
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = Cree su primer widget personalizado
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Crear un widget

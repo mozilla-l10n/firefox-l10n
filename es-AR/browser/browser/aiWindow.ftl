@@ -468,6 +468,11 @@ ai-smart-form-fill-jump-to-bottom =
     .tooltiptext = Ir al final
 ai-smart-form-fill-cancel-review-button =
     .label = Cancelar
+ai-smart-form-fill-finding-suggestions = Buscando sugerencias
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Dejar de buscar sugerencias
 ai-smart-form-fill-success-heading = Sugerencias agregadas al formulario
 ai-smart-form-fill-success-description = Revise el formulario y complete los campos restantes antes de enviarlo.
 ai-smart-form-fill-no-changes-heading = No se agregó nada al formulario
@@ -493,6 +498,7 @@ smartwindow-tasks-panel-title = Tareas
 smartwindow-tasks-panel-new-matches = Nuevas coincidencias
 # Label above the list of tasks the user has running
 smartwindow-tasks-panel-recent = Reciente
+smartwindow-tasks-panel-empty-title = Pasar menos tiempo revisando
 smartwindow-tasks-panel-empty-description = Describa un cambio a seguir en las páginas elegidas. { -smart-window-brand-name } notificará cuando lo encuentre.
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =

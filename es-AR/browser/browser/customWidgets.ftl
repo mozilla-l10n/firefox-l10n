@@ -128,6 +128,7 @@ widget-placeholder-dismiss-button =
 ## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
 
 widget-studio-sign-in-title = Iniciar sesión para crear widgets personalizados
+widget-studio-sign-in-description = Cree herramientas útiles para la página de inicio o barra lateral.
 widget-studio-sign-in-button =
     .label = Iniciar sesión
 # Example of a prompt, shown as decoration. It is not a text field.
