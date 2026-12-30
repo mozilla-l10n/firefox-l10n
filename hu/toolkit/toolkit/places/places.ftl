@@ -18,6 +18,13 @@ places-organizer-query-all-bookmarks = Minden könyvjelző
 
 places-history-age-today = Ma
 places-history-age-yesterday = Tegnap
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Utolsó { $days } nap
+       *[other] Utolsó { $days } nap
+    }
 places-history-age-this-month = Ez a hónap
 
 ##

@@ -82,6 +82,10 @@ genai-shortcut-more-actions-button =
     .tooltiptext = További beállítások
 genai-more-actions-panel =
     .aria-label = Válassza ki a megjelenítendő műveleteket
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = Megjelenítés szöveg kijelölésekor:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = A(z) { $provider } megkérdezése
@@ -96,6 +100,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = Nem fogja látni ezt a menüt, amikor szöveget jelöl ki. Az újbóli megjelenítéséhez keresse fel a Beállítások <span data-l10n-name="chevron"></span> Lapok és böngészés szakaszát.
 genai-more-actions-manage-settings =
     .label = Beállítások kezelése
+genai-more-actions-turn-off =
+    .label = Műveletek menü kikapcsolása
 genai-selection-callout-title = Jelöljön ki szöveget egy művelet kiválasztásához
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Keresés vagy másolás, ha szöveget jelöl ki. Válassza ki, hogy mely műveletek jelenjenek meg a <span data-l10n-name="more-actions">•••</span> menüben.
