@@ -24,7 +24,7 @@ genai-settings-chat-scout-links = Ar Yahoo Scout izvēlēšanos tiek piekrists Y
 # Prompt purpose: help users understand what a selection covers at a glance
 genai-prompts-summarize =
     .label = Apkopot
-    .value = Lūdzu, apkopojiet atlasīto tekstu, izmantojot precīzu un kodolīgu valodu. Kopsavilkumā izmanto galvenes un sarakstus, lai padarītu to skenējamu. Saglabājiet jēgu un faktu precizitāti.
+    .value = Lūgums apkopot iezīmēto ar tiešu un kodolīgu valodu. Kopsavilkumā jāizmanto galvenes un saraksti, lai padarītu to nolasāmu. Jāsaglabā nozīme un faktu pareizība.
 # Prompt purpose: help users understand what a webpage covers at a glance
 # $url (string) - address of the webpage to summarize
 genai-prompts-summarize-page = Lūgums veidot tīmekļvietnes { $url } kopsavilkumu tiešā un kodolīgā valodā. Izmantot tajā galvenes un aizzīmju sarakstus, lai padarītu kopsavilkumu vieglāk pārskatāmu. Saglabāt nozīmi un patiesu pareizumu.
