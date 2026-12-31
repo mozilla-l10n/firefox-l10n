@@ -61,7 +61,7 @@ smartwindow-assistant-error-guest-pool-body = Spytajće pozdźišo hišće raz, 
 smartwindow-assistant-error-guest-budget-header = Dnjowy KI-limit docpěty
 # Variables:
 #   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
-smartwindow-assistant-error-guest-budget-body = Bjez konta funkcije KI dnjowy limit maja. Spytajće hišće raz { DATETIME($resetTime, hour: "numeric", minute: "numeric") } hišće raz, přizjewće so abo załožće konto { -mozilla-account-brand-name(capitalization: "sentence") }, zo byšće nětko pokročował.
+smartwindow-assistant-error-guest-budget-body = Bjez konta funkcije KI dnjowy limit maja. Spytajće { DATETIME($resetTime, hour: "numeric", minute: "numeric") } hišće raz, přizjewće so abo załožće konto { -mozilla-account-brand-name(capitalization: "sentence") }, zo byšće nětko pokročował.
 
 ## Assistant Message footer
 

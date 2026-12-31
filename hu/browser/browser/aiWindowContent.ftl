@@ -31,6 +31,34 @@ smartwindow-retry-btn = Próbálja újra
 smartwindow-clear-btn = Új csevegés
 smartwindow-signin-btn = Bejelentkezés
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = Az { -smart-window-brand-name(case: "lower") }nak kell egy kis idő
+smartwindow-assistant-error-rate-limit-body = Jelenleg túl sok kérés érkezik.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Újrapróbálkozás { $seconds } másodperc múlva.
+       *[other] Újrapróbálkozás { $seconds } másodperc múlva.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Az MI-funkciók átmenetileg nem érhetők el fiók nélkül
+smartwindow-assistant-error-guests-disabled-body = Jelentkezzen be, vagy hozzon létre egy { -mozilla-account-brand-name }ot, hogy továbbra is használhassa ezt és a többi MI-funkciót. Az { -smart-window-brand-name(case: "lower") }ban továbbra is böngészhet.
+smartwindow-assistant-error-guest-pool-header = Az MI-funkciók átmenetileg nem érhetők el fiók nélkül
+smartwindow-assistant-error-guest-pool-body = Próbálkozzon később, jelentkezzen be, vagy hozzon létre egy { -mozilla-account-brand-name }ot a folytatáshoz.
+smartwindow-assistant-error-guest-budget-header = Elérte a napi MI-korlátot
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Fiók nélkül az MI-funkciók napi korláttal rendelkeznek. Próbálja újra { DATETIME($resetTime, hour: "numeric", minute: "numeric") }-kor, jelentkezzen be, vagy hozzon létre egy { -mozilla-account-brand-name }ot a folytatáshoz.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Használt memóriák

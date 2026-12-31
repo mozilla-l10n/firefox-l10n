@@ -80,6 +80,9 @@ genai-shortcut-copy-confirmation = Kopěrowany
 genai-shortcut-more-actions-button =
     .aria-label = Dalšne nastajenja
     .tooltiptext = Dalšne nastajenja
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = Akcije za wubrany tekst
 genai-more-actions-panel =
     .aria-label = Wubjeŕśo, kótare akcije maju se pokazaś
 # Header above a list of toggles that choose which actions (Ask AI, Search,

@@ -59,6 +59,9 @@ smartwindow-assistant-error-guests-disabled-body = Jolic cośo to abo druge funk
 smartwindow-assistant-error-guest-pool-header = Funkcije KI tuchylu njejsu k dispoziciji bźez konta
 smartwindow-assistant-error-guest-pool-body = Wopytajśo pózdźej hyšći raz, pśizjawśo se abo załožćo konto { -mozilla-account-brand-name(capitalization: "sentence") }, aby něnto pókšacował.
 smartwindow-assistant-error-guest-budget-header = Dnjowny limit KI dojśpity
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Bźez konta funkcije KI dnjowy limit maju. Wopytajśo hyšći raz { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, pśizjawśo se abo załožćo konto { -mozilla-account-brand-name(capitalization: "sentence") }, aby něnto pókšacował.
 
 ## Assistant Message footer
 

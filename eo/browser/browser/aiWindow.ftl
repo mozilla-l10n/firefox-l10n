@@ -427,6 +427,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Por ricevi sugestojn pri aŭtomata p
 ai-smart-form-fill-close-review-button =
     .label = Fermi
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } fonto
+       *[other] { $count } fontoj
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,6 +444,7 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Modifi fontojn
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Modifi fontojn
+ai-smart-form-fill-saved-addresses-heading = Konservitaj adresoj
 ai-smart-form-fill-suggested-tabs-heading = Sugestitaj langetoj
 ai-smart-form-fill-other-tabs-heading = Aliaj langetoj
 # Variables:
@@ -483,3 +491,124 @@ ai-smart-form-fill-error-heading = Sugestoj ne aldonitaj
 ai-smart-form-fill-error-description = Io misfunkciis. Por denove provi elektu formularan kampon kaj Plenigi surbaze de fontoj.
 ai-smart-form-fill-try-again-button =
     .label = Provi denove
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = Taskoj
+    .tooltiptext = Taskoj
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = Taskoj
+smartwindow-tasks-panel-create = Krei taskon
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = Krei taskon
+smartwindow-tasks-panel-manage = Administri taskojn
+
+## AI Tasks
+
+smartwindow-tasks-notification-dismiss = Ignori
+smartwindow-tasks-notification-resume = Daŭrigi
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = Nomo de tasko
+smartwindow-tasks-form-day-label = Tago
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = Ĉiutage
+smartwindow-tasks-form-schedule-weekly =
+    .label = Ĉiusemajne
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = Dimanĉo
+smartwindow-tasks-form-weekday-monday =
+    .label = Lundo
+smartwindow-tasks-form-weekday-tuesday =
+    .label = Mardo
+smartwindow-tasks-form-weekday-wednesday =
+    .label = Merkredo
+smartwindow-tasks-form-weekday-thursday =
+    .label = Ĵaŭdo
+smartwindow-tasks-form-weekday-friday =
+    .label = Vendredo
+smartwindow-tasks-form-weekday-saturday =
+    .label = Sabato
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = Krei
+smartwindow-tasks-form-cancel-button = Nuligi
+smartwindow-tasks-form-save-button = Konservi ŝanĝojn
+smartwindow-tasks-delete-button =
+    .aria-label = Forigi taskon
+smartwindow-tasks-edit-button = Modifi
+smartwindow-tasks-pause-button = Paŭzigi
+smartwindow-tasks-resume-button = Daŭrigi
+smartwindow-tasks-check-now-button =
+    .label = Kontroli nun
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = Verku tion por mi
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = Kreado…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = Reprovi
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = Krei taskon
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * Postulata
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = Taskoj
+smartwindow-tasks-page-create-button = Krei taskon
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = Aktiva
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } el { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = Montri malpli
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-form-add-page =
+    .aria-label = Aldoni paĝon
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = Rezulto
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = Aktiva
+smartwindow-tasks-status-paused = Paŭzigita
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-confirm-button = Forigi
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = Taskoj

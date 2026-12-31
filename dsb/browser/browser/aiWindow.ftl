@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronizěrowane daty we wašom konśe wóstanu. Wócynjone { -smart-window-brand-name(form: "lowercase-plural") } se do klasiskich woknow změniju.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = Funkcije KI nachylu njejsu k dispoziciji bźez konta.
+    .message = Pśizjawśo se abo załožćo konto { -mozilla-account-brand-name(capitalization: "sentence") }, aby je dalej wužywał. Móžośo hyšći w { -smart-window-brand-name } pśeglědowaś.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Pśizjawiś
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Pśistup k { -smart-window-brand-name } se pśeglědujo
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = K { -smart-window-brand-name } pśejś

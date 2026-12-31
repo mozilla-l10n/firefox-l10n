@@ -148,3 +148,9 @@ a11y-android-role-superscript = superindico
 a11y-android-heading-level = rubriko de nivelo { $level }
 a11y-android-state-required = postulata
 a11y-android-state-partially-checked = parte kontrolita
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Komandklavo

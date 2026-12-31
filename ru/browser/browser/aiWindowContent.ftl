@@ -32,6 +32,35 @@ smartwindow-retry-btn = Попробовать снова
 smartwindow-clear-btn = Новый чат
 smartwindow-signin-btn = Войти
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } нужно немного времени
+smartwindow-assistant-error-rate-limit-body = Сейчас поступает слишком много запросов.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Повторяем попытку через { $seconds } секунду.
+        [few] Повторяем попытку через { $seconds } секунды.
+       *[many] Повторяем попытку через { $seconds } секунд.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Возможности ИИ временно недоступны без аккаунта
+smartwindow-assistant-error-guests-disabled-body = Войдите или создайте { -mozilla-account-brand-name(capitalization: "sentence") }, чтобы и дальше пользоваться этой и другими функциями ИИ. Просматривать сайты в { -smart-window-brand-name } можно и без этого.
+smartwindow-assistant-error-guest-pool-header = Возможности ИИ пока недоступны без аккаунта
+smartwindow-assistant-error-guest-pool-body = Попробуйте снова позже или совершите вход, или создайте { -mozilla-account-brand-name(capitalization: "sentence") }, чтобы продолжить сейчас.
+smartwindow-assistant-error-guest-budget-header = Достигнут дневной лимит ИИ
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Без аккаунта функции ИИ доступны с суточным ограничением. Повторите попытку в { DATETIME($resetTime, hour: "numeric", minute: "numeric") } или совершите вход либо создайте { -mozilla-account-brand-name(capitalization: "sentence") }, чтобы продолжить прямо сейчас.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Использованные воспоминания
