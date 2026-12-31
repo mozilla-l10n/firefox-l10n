@@ -235,6 +235,11 @@ smartwindow-guests-disabled-notification =
 smartwindow-guests-disabled-notification-sign-in =
     .label = Iniciar sessão
 
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = A verificar acesso ao { -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Mudar para { -smart-window-brand-name }
