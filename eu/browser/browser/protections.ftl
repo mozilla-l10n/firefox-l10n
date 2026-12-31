@@ -40,7 +40,7 @@ graph-today = Gaur
 # This string is used to describe the graph for screenreader users.
 graph-legend-description = Aste honetan blokeatutako jarraipen-elementu mota bakoitzeko guztirako kopurua duen grafikoa.
 social-tab-title = Sare sozialetako jarraipen-elementuak
-social-tab-contant = Egiten eta ikusten duzunaren jarraipena egin ahal izateko, jarraipen-elementuak ipintzen dituzte sare sozialek beste webguneetan. Honen bitartez sare sozialetako enpresek zuri buruz dagoeneko dakitena baino gehiago jakin dezakete. <a data-l10n-name="learn-more-link">Argibide gehiago</a>
+social-tab-contant = Egiten eta ikusten duzunaren jarraipena egin ahal izateko, jarraipen-elementuak ipintzen dituzte sare sozialek beste webguneetan. Hauen bitartez sare sozialetako enpresek zuri buruz dagoeneko dakitena baino gehiago jakin dezakete. <a data-l10n-name="learn-more-link">Argibide gehiago</a>
 cookie-tab-title = Guneen arteko cookie jarraipen-egileak
 cookie-tab-content = Cookie hauek guneen artean jarraitzen zaituzte zure lineako jarduerari buruzko datuak biltzeko. Hirugarrenek ezartzen dituzte hauek, adibidez iragarleen eta estatistiken enpresek. Guneen arteko cookie jarraipen-egileak blokeatzeak zure jarraipena egiten duten iragarkien kopurua murrizten du. <a data-l10n-name="learn-more-link">Argibide gehiago</a>
 tracker-tab-title = Edukiaren jarraipena
@@ -168,40 +168,40 @@ monitor-resolve-breaches-link = Ebatzi datu-urratzeak
 ##   $percentage (Number) - Percentage this type of tracker contributes to the whole graph
 
 bar-tooltip-social =
-    .title = Sare sozialetako jarraipen-elementuak
     .aria-label =
         { $count ->
             [one] Sare sozialetako jarraipen-elementu bat (%{ $percentage })
            *[other] Sare sozialetako { $count } jarraipen-elementu (%{ $percentage })
         }
+    .title = Sare sozialetako jarraipen-elementuak
 bar-tooltip-cookie =
-    .title = Guneen arteko cookie jarraipen-egileak
     .aria-label =
         { $count ->
             [one] Guneen arteko cookie jarraipen-egile bat (%{ $percentage })
            *[other] Guneen arteko { $count } cookie jarraipen-egile (%{ $percentage })
         }
+    .title = Guneen arteko cookie jarraipen-egileak
 bar-tooltip-tracker =
-    .title = Edukiaren jarraipena
     .aria-label =
         { $count ->
             [one] Edukiaren jarraipen bat (%{ $percentage })
            *[other] Edukiaren { $count } jarraipen (%{ $percentage })
         }
+    .title = Edukiaren jarraipena
 bar-tooltip-fingerprinter =
-    .title = Hatz-marka bidezko jarraipena
     .aria-label =
         { $count ->
             [one] Hatz-marka bidezko jarraipen bat (%{ $percentage })
            *[other] Hatz-marka bidezko { $count } jarraipen (%{ $percentage })
         }
+    .title = Hatz-marka bidezko jarraipena
 bar-tooltip-cryptominer =
-    .title = Kriptomeatzariak
     .aria-label =
         { $count ->
             [one] Kriptomeatzari bat (%{ $percentage })
            *[other] { $count } kriptomeatzari (%{ $percentage })
         }
+    .title = Kriptomeatzariak
 # Privacy Metrics Card
 privacy-metrics-title = Pribatutasun-babesak
 # Variables:
