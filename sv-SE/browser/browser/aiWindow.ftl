@@ -243,7 +243,7 @@ smartwindow-guest-verify-title = Verifierar åtkomst till { -smart-window-brand-
 ## Terms of Use modal shown before using Smart Window, asking for the Smart
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
-smartwindow-tou-title = Gör vardagliga sysslor enklare
+smartwindow-tou-title = Förenkla vardagens uppgifter
 smartwindow-tou-intro = { -smart-window-brand-name } använder AI för att svara på dina frågor, fylla i formulär snabbare, hitta bättre priser och mer. Vi tränar inte AI-modeller om vad du gör här.
 # Shown when only the Smart Window Terms of Use need accepting.
 smartwindow-tou-terms-smartwindow = Genom att fortsätta godkänner du { -smart-window-brand-name }s <a data-l10n-name="terms_of_use">användarvillkor</a> och <a data-l10n-name="privacy_notice">sekretesspolicy</a>.

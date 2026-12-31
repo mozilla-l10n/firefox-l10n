@@ -33,3 +33,9 @@ browser-neterror-short-desc-net-timeout = ڕاژەکار لە { $hostname }دا 
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } ناتوانێت پەیوەندی بە ڕاژەکارەوە دابمەزرێنێت لە { $hostAndPort }دا.
 browser-neterror-short-desc-net-interrupt = پەیوەندی بچرا بۆ { $hostAndPort } کاتێک کە پەڕە بار دەکرا.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } نازانێت چۆن ئەم ناونیشانە بکاتەوە، چونکە یەکێک لە پرۆتۆکۆلەکانی دوایی { $protocols } لەگەڵ هیچ یەک لە بەرنامەکان هاوپەیوەند نییە یان لەم ناوەڕۆکەدا ڕێگەپێدراو نییە.
