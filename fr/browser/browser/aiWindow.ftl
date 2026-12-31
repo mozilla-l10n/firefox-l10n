@@ -240,6 +240,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Vérification de l’accès à { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Passer en mode { -smart-window-brand-name(form: "upper-singular") }
@@ -286,6 +290,10 @@ firefoxview-chats-empty-header = Retrouvez vos discussions
 firefoxview-chats-empty-description = Au fur et à mesure que vous utilisez les { -smart-window-brand-name(form: "lower-plural") }, vos discussions seront enregistrées ici.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -402,6 +410,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Elles vous accompagnent pour mener à bien vos tâches.
     Planifiez, comparez, explorez et bien plus encore.
+smartwindow-firstrun-title = Adaptons-les à vous
+smartwindow-firstrun-subtitle = Personnalisez les { -smart-window-brand-name(form: "lower-plural") } selon vos préférences. Vous pourrez modifier ces choix à tout moment dans les paramètres.
 smartwindow-onboarding-title = Adaptons-les à vous
 smartwindow-onboarding-subtitle = Personnalisez les { -smart-window-brand-name(form: "lower-plural") } selon vos préférences. Vous pourrez modifier ces choix à tout moment dans les paramètres.
 smartwindow-onboarding-model-label = Choisissez votre modèle d’IA
