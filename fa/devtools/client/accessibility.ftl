@@ -57,6 +57,8 @@ accessibility-filter-text-label = برچسب‌های متنی
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = هیچ
 accessibility-simulation-protanopia = پروتانوپیا (بدون رنگ قرمز)
 accessibility-simulation-deuteranopia = دوترانوپیا (بدون رنگ سبز)
 accessibility-simulation-tritanopia = تریتانوپیا (بدون رنگ آبی)

@@ -83,6 +83,8 @@ memory-snapshot-delete-button =
 memory-snapshot-save-window-title = ذخیره‌ی عکس لحظه
 # Title of the file picker used to import a snapshot from disk.
 memory-snapshot-import-window-title = وارد‌کردن عکس لحظه‌ای
+# Name of the file type filter (*.fxsnapshot) in the file pickers.
+memory-snapshot-file-filter = عکس‌های لحظه‌ای { -brand-product-name }
 
 ## Snapshot states
 ## Short messages are displayed in the snapshot list, messages ending in -full
@@ -181,3 +183,15 @@ memory-tree-item-root = (ریشه)
 
 memory-shortest-paths-header = نگهداری مسیرها‌( از ریشه‌های نگه‌دارنده زباله)
 memory-shortest-paths-select-node = انتخاب یک گزینه برای نمایش مسیر حفظ کردن خودش
+
+## Tree map
+
+# Number of items in a block of the tree map. Items can be objects, strings,
+# scripts or other entries of the heap.
+# Variables:
+#   $count (Number) - Number of items.
+memory-tree-map-item-count =
+    { $count ->
+        [one] { NUMBER($count, useGrouping: "false") } مورد
+       *[other] { NUMBER($count, useGrouping: "false") } مورد
+    }
