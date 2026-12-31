@@ -600,9 +600,123 @@ smartwindow-tasks-notification-error-body = این وظیفه اجرا نشد. �
 
 smartwindow-tasks-form-name =
     .label = نام وظیفه
+# The line breaks in .placeholder are kept on display. Keep "Examples:" and
+# each example on its own line. Adapt the examples to your locale: use a
+# local currency and price, and products or dishes that are familiar to users
+# in your locale.
+smartwindow-tasks-form-condition =
+    .description = تغییری را که می‌خواهید زیر نظر باشد با جزئیات شرح دهید.
+    .label = آگاهم کن وقتی
+    .placeholder =
+        نمونه‌ها:
+        هدفون نو JBL Tune 670NC زیر ۵ میلیون تومان (بازسازی‌شده نیست).
+        دستور پخت قورمه‌سبزی در صفحهٔ اول وبلاگ بیاید.
+# Variables:
+#   $maxPages (number) - The maximum number of webpages that can be monitored
+smartwindow-tasks-form-pages =
+    .description =
+        { $maxPages ->
+            [one] تا { $maxPages } صفحه بیفزایید.
+           *[other] تا { $maxPages } صفحه بیفزایید.
+        }
+    .label = صفحه‌های زیر نظر
+    .placeholder = https://www.example.com
+smartwindow-tasks-form-frequency-label = هر چند وقت یک بار بررسی شود
+smartwindow-tasks-form-time-label = زمان بررسی
+smartwindow-tasks-form-day-label = روز
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+smartwindow-tasks-form-schedule-daily =
+    .label = روزانه
+smartwindow-tasks-form-schedule-weekly =
+    .label = هفتگی
+
+## Day labels for dropdown list for weekly scheduling
+
+smartwindow-tasks-form-weekday-sunday =
+    .label = یکشنبه
+smartwindow-tasks-form-weekday-monday =
+    .label = دوشنبه
+smartwindow-tasks-form-weekday-tuesday =
+    .label = سه‌شنبه
+smartwindow-tasks-form-weekday-wednesday =
+    .label = چهارشنبه
+smartwindow-tasks-form-weekday-thursday =
+    .label = پنجشنبه
+smartwindow-tasks-form-weekday-friday =
+    .label = جمعه
+smartwindow-tasks-form-weekday-saturday =
+    .label = شنبه
+
+## Task Alert Actions - Button labels for task alert management
+
+smartwindow-tasks-form-create-button = ساختن
+smartwindow-tasks-form-cancel-button = لغو
+smartwindow-tasks-form-save-button = ذخیرهٔ تغییرات
+smartwindow-tasks-delete-button =
+    .aria-label = حذف وظیفه
+smartwindow-tasks-edit-button = ویرایش
+smartwindow-tasks-pause-button = توقف
+smartwindow-tasks-resume-button = ازسرگیری
+smartwindow-tasks-check-now-button =
+    .label = هم‌اکنون بررسی شود
+# Button in the create form. Pressing it fills in the task name and the
+# "Notify me when" field with a suggestion, replacing what is there.
+smartwindow-tasks-form-suggest-button = برایم بنویس
+# Label of the "Write it for me" button while the suggestion is being written.
+# Screen readers also announce it when the writing starts.
+smartwindow-tasks-form-suggest-generating-button = در حال نوشتن…
+# Label of the "Write it for me" button once it has filled in the form.
+# Pressing it again writes a new suggestion.
+smartwindow-tasks-form-suggest-retry-button = تلاش دوباره
+
+## Dialog Headers - Titles for task alert dialogs
+
+smartwindow-tasks-form-title = ساختن وظیفه
+# Note shown at the bottom of the create form indicating required fields
+# The asterisk (*) marks form fields that must be filled in.
+smartwindow-tasks-form-required-note = * الزامی
+
+## Page Content - Strings displayed on the task alerts page
+
+smartwindow-tasks-page-title = وظیفه‌ها
+smartwindow-tasks-page-create-button = ساختن وظیفه
+smartwindow-tasks-page-description = { -smart-window-brand-name } می‌تواند قیمت‌ها و محتوای صفحه‌هایی را که انتخاب می‌کنید زیر نظر بگیرد. هر وقت مورد منطبقی پیدا کند آگاه می‌شوید.
+smartwindow-tasks-page-unavailable-title = وظیفه‌های { -smart-window-brand-name } در منطقهٔ شما در دسترس نیستند
+smartwindow-tasks-page-unavailable-message = <a data-l10n-name="smart-window-link">دربارهٔ { -smart-window-brand-name }</a> بیشتر بدانید.
+smartwindow-tasks-page-blocked-title = وظیفه‌های { -smart-window-brand-name } در کنترل‌های هوش مصنوعی مسدود شده‌اند
+smartwindow-tasks-page-empty-description = برای پیگیری قیمت‌ها یا محتوای صفحه‌هایی که انتخاب می‌کنید، یک وظیفه بسازید. هر وقت { -smart-window-brand-name } مورد منطبقی پیدا کند آگاه می‌شوید.
+smartwindow-tasks-page-empty-title = چیزهای مهم را زیر نظر بگیرید
+# Heading for the group of active tasks on the Tasks page.
+smartwindow-tasks-page-group-active = فعال
+# Heading for the group of paused tasks on the Tasks page.
+smartwindow-tasks-page-group-paused = مکث
+# Shown next to a group heading.
+# Variables:
+#   $count (number) - The number of tasks in the group
+#   $limit (number) - The maximum number of tasks the group can hold
+smartwindow-tasks-page-group-count-of-limit = { $count } از { $limit }
+# Shown next to a group heading. Only the number. Localizers can add
+# surrounding punctuation if their locale needs it.
+# Variables:
+#   $count (number) - The number of tasks in the group
+smartwindow-tasks-page-group-count = { $count }
+# Button below a group of tasks that shows the rest of the group.
+# Variables:
+#   $count (number) - The number of tasks currently hidden
+smartwindow-tasks-page-group-show-more =
+    { $count ->
+        [one] نمایش { $count } مورد دیگر
+       *[other] نمایش { $count } مورد دیگر
+    }
+# Button below an expanded group of tasks that hides all but the first few again.
+smartwindow-tasks-page-group-show-less = نمایش کمتر
 
 ## Error Messages - Validation and error messages for task alert creation
 
+# Shown under the task name field when it is left empty on submit
+smartwindow-tasks-form-error-name-required = نامی برای این وظیفه وارد کنید.
 # Shown under the "Notify me when" field when it is left empty on submit
 smartwindow-tasks-form-error-condition-required = آنچه را می‌خواهید زیر نظر باشد وارد کنید.
 # Shown under the page field for input that isn't a web address. A missing
@@ -741,3 +855,4 @@ smartwindow-tasks-history-error-capacity = ظرفیت { -smart-window-brand-name
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } به‌طور موقت با درخواست‌های بسیار زیادی روبه‌روست. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } درخواست‌های اتصال شما را به‌طور موقت مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } این درخواست را به دلایل امنیتی مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } نتوانست این درخواست را پردازش کند. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
