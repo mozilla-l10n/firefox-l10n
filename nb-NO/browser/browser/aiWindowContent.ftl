@@ -31,6 +31,34 @@ smartwindow-retry-btn = Prøv på nytt
 smartwindow-clear-btn = Ny chat
 smartwindow-signin-btn = Logg inn
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } trenger et øyeblikk
+smartwindow-assistant-error-rate-limit-body = For mange forespørsler akkurat nå.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Prøver igjen om { $seconds } sekund.
+       *[other] Prøver igjen om { $seconds } sekunder.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = AI-funksjoner er midlertidig utilgjengelige uten en konto
+smartwindow-assistant-error-guests-disabled-body = Logg inn eller opprett en { -mozilla-account-brand-name(capitalization: "sentence") } for å fortsette å bruke denne og andre AI-funksjoner. Du kan fortsatt surfe i { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = AI-funksjoner er ikke tilgjengelige uten en konto akkurat nå
+smartwindow-assistant-error-guest-pool-body = Prøv igjen senere, eller logg inn eller opprett en { -mozilla-account-brand-name(capitalization: "sentence") } for å fortsette nå.
+smartwindow-assistant-error-guest-budget-header = Daglig AI-grense nådd
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Uten en konto har AI-funksjoner en daglig grense. Prøv igjen kl. { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, eller logg inn eller opprett en { -mozilla-account-brand-name(capitalization: "sentence") } for å fortsette nå.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Minner brukt
