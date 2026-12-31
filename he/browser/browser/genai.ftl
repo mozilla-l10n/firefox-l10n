@@ -56,6 +56,9 @@ genai-shortcut-copy-confirmation = הועתק
 genai-shortcut-more-actions-button =
     .aria-label = אפשרויות נוספות
     .tooltiptext = אפשרויות נוספות
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = פעולות עבור הטקסט הנבחר
 genai-more-actions-panel =
     .aria-label = בחירה בפעולות להצגה
 # Header above a list of toggles that choose which actions (Ask AI, Search,

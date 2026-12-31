@@ -636,6 +636,8 @@ newtab-widget-about-updated-label = تاریخ به‌روزرسانی
 # Variables:
 #   $date (number) - when the widget was last updated.
 newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = هوش مصنوعی ممکن است اشتباه کند. بررسی کنید که ابزارکتان همان‌طور که انتظار دارید کار کند.
+newtab-widget-about-close-button = بستن
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
@@ -1160,6 +1162,17 @@ newtab-wallpaper-firefox-sky-light = تپه‌های روشن زیر آسمان�
 # by in your language, if it has one: in Welsh, “CPD Wrecsam”.
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = نشان باشگاه Wrexham AFC روی پس‌زمینهٔ قرمز
+
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = Kit در طول روز، روی یک تیوپ در استخر شناور است و عینک آفتابی زده است
+newtab-wallpaper-firefox-seasonal-summer-dark = Kit در شب روی یک تیوپ در استخر شناور است و عینک آفتابی زده است
+newtab-wallpaper-firefox-seasonal-new-year-light = Kit در حال دمیدن در شیپور مخصوص جشن، در حالی که در خط افق شهر، در آسمانی روشن آتش‌بازی برقرار است
+newtab-wallpaper-firefox-seasonal-new-year-dark = Kit در حال دمیدن در شیپور مخصوص جشن، در حالی که آتش‌بازی یک آسمان شب را در خط افق شهر نورانی می‌کند
 
 ## Firefox
 

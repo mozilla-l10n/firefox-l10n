@@ -47,6 +47,18 @@ smartwindow-assistant-error-rate-limit-countdown =
        *[other] מנסה שוב בעוד { $seconds } שניות.
     }
 
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = תכונות בינה מלאכותית אינן זמינות באופן זמני ללא חשבון
+smartwindow-assistant-error-guests-disabled-body = יש להיכנס או ליצור { -mozilla-account-brand-name(case: "a") } כדי להמשיך להשתמש בתכונה זו ובתכונות בינה מלאכותית אחרות. באפשרותך עדיין לגלוש ב־{ -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = תכונות בינה מלאכותית אינן זמינות כרגע ללא חשבון
+smartwindow-assistant-error-guest-pool-body = נא לנסות שוב מאוחר יותר, או להתחבר או ליצור { -mozilla-account-brand-name(case: "a") } כדי להמשיך עכשיו.
+smartwindow-assistant-error-guest-budget-header = הגעת למגבלה היומית של AI
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = ללא חשבון, לתכונות של בינה מלאכותית יש מגבלה יומית. נא לנסות שוב בשעה { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, או להיכנס או ליצור { -mozilla-account-brand-name(case: "a") } כדי להמשיך עכשיו.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = זכרונות בשימוש

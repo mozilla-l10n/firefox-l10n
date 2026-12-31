@@ -220,6 +220,20 @@ aiwindow-fullpage-more =
     .label = עוד
     .title = עוד
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = תכונות בינה מלאכותית אינן זמינות באופן זמני ללא חשבון.
+    .message = יש להיכנס או ליצור { -mozilla-account-brand-name(case: "a") } כדי להמשיך להשתמש בהם. באפשרותך עדיין לגלוש ב־{ -smart-window-brand-name }.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = כניסה
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = בתהליך אימות גישה ל־{ -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = מעבר ל־{ -smart-window-brand-name }
