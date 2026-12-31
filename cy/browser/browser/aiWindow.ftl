@@ -226,6 +226,13 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Bydd data wedi'i gydweddu'n aros yn eich cyfrif. Bydd agor { -smart-window-brand-name(plural-form: "true") } yn newid i Ffenestr Glasurol.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = Nid yw nodweddion AI ar gael dros dro heb gyfrif.
+    .message = Mewngofnodwch neu crëwch { -mozilla-account-brand-name(capitalization: "sentence") } i barhau i'w defnyddio. Gallwch chi bori yn { -smart-window-brand-name } o hyd.
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Newid i { -smart-window-brand-name }
