@@ -150,9 +150,6 @@ ip-protection-auto-on-promo =
     .heading = Automatski uključiti VPN?
     .message = VPN će se uključiti svaki put kada pokreneš { -brand-short-name }
 ip-protection-auto-on-promo-button = Koristi ovu postavku
-ip-protection-auto-on-promo-success =
-    .heading = Spremljeno. VPN će se uključiti svaki put kada pokreneš { -brand-short-name }
-    .message = Promijeni bilo kada u postavkama.
 
 ## Auto-on at browser launch in about:settings
 

@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Automatikusan bekapcsolja a VPN-t?
     .message = A VPN bekapcsol a { -brand-short-name } minden indításakor.
 ip-protection-auto-on-promo-button = Beállítás használata
-ip-protection-auto-on-promo-success =
-    .heading = Mentve. A VPN bekapcsol a { -brand-short-name } indításakor.
-    .message = Ezt bármikor módosíthatja a beállításokban.
 
 ## Auto-on at browser launch in about:settings
 

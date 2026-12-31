@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = VPN آپے چلاؤ؟
     .message = جݙاں وی تساں { -brand-short-name } چلایسو، VPN چل ویسی۔
 ip-protection-auto-on-promo-button = ایہ سیٹنگ ورتو
-ip-protection-auto-on-promo-success =
-    .heading = سانڍ گھدا۔ جݙاں وی تساں { -brand-short-name } چلایسو، VPN چل ویسی
-    .message = اینکوں سیٹنگز وچ کݙاہیں وی بدلو۔
 
 ## Auto-on at browser launch in about:settings
 

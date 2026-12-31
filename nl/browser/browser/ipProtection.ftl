@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = VPN automatisch inschakelen?
     .message = VPN wordt elke keer dat u { -brand-short-name } opstart ingeschakeld.
 ip-protection-auto-on-promo-button = Deze instelling gebruiken
-ip-protection-auto-on-promo-success =
-    .heading = Opgeslagen. VPN wordt ingeschakeld telkens wanneer u { -brand-short-name } start
-    .message = Wijzig dit op elk gewenst moment in de instellingen.
 
 ## Auto-on at browser launch in about:settings
 

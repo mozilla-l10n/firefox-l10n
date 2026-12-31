@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Automātiski ieslēgt VPN?
     .message = VPN ieslēgsies katru reizi, kad palaidīsi { -brand-short-name }.
 ip-protection-auto-on-promo-button = Izmantot šo iestatījumu
-ip-protection-auto-on-promo-success =
-    .heading = Saglabāts. VPN ieslēgsies ikreiz, kad sāksi lietot { -brand-short-name }
-    .message = Jebkurā laikā to var mainīt iestatījumos.
 
 ## Auto-on at browser launch in about:settings
 

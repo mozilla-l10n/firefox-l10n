@@ -240,10 +240,6 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = A verificar acesso ao { -smart-window-brand-name }
 
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Mudar para { -smart-window-brand-name }
@@ -290,10 +286,6 @@ firefoxview-chats-empty-header = Volte aos seus chats
 firefoxview-chats-empty-description = Enquanto usa o { -smart-window-brand-name }, as suas conversas serão guardadas aqui.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->

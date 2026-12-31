@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Activer le VPN automatiquement ?
     .message = Le VPN sera activé à chaque démarrage de { -brand-short-name }.
 ip-protection-auto-on-promo-button = Utiliser ce paramètre
-ip-protection-auto-on-promo-success =
-    .heading = Enregistrée. Le VPN s’activera à chaque démarrage de { -brand-short-name }
-    .message = Modifiez à tout moment depuis les paramètres.
 
 ## Auto-on at browser launch in about:settings
 

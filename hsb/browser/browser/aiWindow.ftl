@@ -240,10 +240,6 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Přistup k { -smart-window-brand-name } so přepruwuje
 
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = K { -smart-window-brand-name } přeńć
@@ -290,10 +286,6 @@ firefoxview-chats-empty-header = Wróćo k wašim chatam
 firefoxview-chats-empty-description = Dokelž { -smart-window-brand-name } wužiwaće, so waše chaty tu składuja.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->

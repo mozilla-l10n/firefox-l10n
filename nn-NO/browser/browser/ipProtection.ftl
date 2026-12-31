@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Slå på VPN automatisk?
     .message = VPN vil slå seg på kvar gong du startar opp { -brand-short-name }.
 ip-protection-auto-on-promo-button = Bruk denne innstillinga
-ip-protection-auto-on-promo-success =
-    .heading = Lagra. VPN vert slått på når du startar { -brand-short-name }
-    .message = Du kan når som helst endre dette i innstillingane.
 
 ## Auto-on at browser launch in about:settings
 

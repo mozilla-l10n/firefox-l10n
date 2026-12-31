@@ -226,18 +226,6 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Syngronisearre gegevens bliuwe yn jo account. Iepen { -smart-window-brand-name(plural-form: "true") } sille oerskeakelje nei klassike finsters.
 
-## Infobar shown in every Smart Window window when access without an account
-## is turned off on the server
-
-
-## Title of the modal shown while the server checks that someone using
-## Smart Window without an account is a person, for example with a CAPTCHA
-
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Oerskeakelje nei { -smart-window-brand-name }
@@ -284,10 +272,6 @@ firefoxview-chats-empty-header = Werom nei jo chats
 firefoxview-chats-empty-description = As jo { -smart-window-brand-name } brûke, wurde jo chats hjir bewarre.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->

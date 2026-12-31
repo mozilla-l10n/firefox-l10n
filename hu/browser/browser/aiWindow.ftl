@@ -240,10 +240,6 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Az { -smart-window-brand-name(case: "lower") } elérésének ellenőrzése
 
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Váltás az { -smart-window-brand-name(case: "lower") }ra
@@ -290,10 +286,6 @@ firefoxview-chats-empty-header = Térjen vissza a csevegéseihez
 firefoxview-chats-empty-description = Mivel { -smart-window-brand-name(case: "lower") }ot használ, a csevegései ide lesznek mentve.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->

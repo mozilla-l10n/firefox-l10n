@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = 要自動開啟 VPN 嗎？
     .message = 將在您每次啟動 { -brand-short-name } 時自動開啟 VPN。
 ip-protection-auto-on-promo-button = 使用此設定
-ip-protection-auto-on-promo-success =
-    .heading = 已儲存。當您啟動 { -brand-short-name } 時就自動開啟 VPN
-    .message = 可以隨時到設定修改此行為。
 
 ## Auto-on at browser launch in about:settings
 

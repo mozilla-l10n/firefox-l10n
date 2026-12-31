@@ -240,10 +240,6 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = در حال تأیید دسترسی به { -smart-window-brand-name }
 
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = جابه‌جایی به { -smart-window-brand-name }
@@ -290,10 +286,6 @@ firefoxview-chats-empty-header = بازگشت به گفت‌وگو‌هایتا�
 firefoxview-chats-empty-description = با استفاده از { -smart-window-brand-name }، گپ‌هایتان در اینجا ذخیره خواهند شد.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -599,25 +591,6 @@ smartwindow-tasks-notification-expired-max-age-body =
     }
 smartwindow-tasks-notification-resume = ازسرگیری
 
-## Task Alert Creation Form - Strings used in the task alert creation dialog
-## and form fields. Task alerts watch webpages for changes chosen by the user.
-
-
-## Schedule Options - Strings for scheduling task alert frequency
-
-
-## Day labels for dropdown list for weekly scheduling
-
-
-## Task Alert Actions - Button labels for task alert management
-
-
-## Dialog Headers - Titles for task alert dialogs
-
-
-## Page Content - Strings displayed on the task alerts page
-
-
 ## Error Messages - Validation and error messages for task alert creation
 
 # Shown under the "Notify me when" field when it is left empty on submit
@@ -758,7 +731,3 @@ smartwindow-tasks-history-error-capacity = ظرفیت { -smart-window-brand-name
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } به‌طور موقت با درخواست‌های بسیار زیادی روبه‌روست. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } درخواست‌های اتصال شما را به‌طور موقت مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } این درخواست را به دلایل امنیتی مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
-
-## Smartbar command palette
-## Slash commands shown in the smartbar when the user types "/".
-

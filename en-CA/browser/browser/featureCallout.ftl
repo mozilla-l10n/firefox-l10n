@@ -197,6 +197,7 @@ tab-groups-2026-onboarding-cta-button = Start a group
 ## Closed-browser web notifications callout
 ## Shown after the browser starts delivering notifications from sites the
 ## user has allowed, even while the browser is closed.
+
 closed-browser-notifications-callout-title = Get web notifications with { -brand-short-name } closed
 # <a data-l10n-name="learn-more"> is a link to a support article.
 closed-browser-notifications-callout-body = Sites you allow can now send notifications even when { -brand-short-name } is closed. <a data-l10n-name="learn-more">Learn more</a>

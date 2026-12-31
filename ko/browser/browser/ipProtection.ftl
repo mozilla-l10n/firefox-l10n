@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = VPN을 자동으로 켜시겠습니까?
     .message = { -brand-short-name }를 시작할 때마다 VPN이 켜집니다.
 ip-protection-auto-on-promo-button = 이 설정 사용
-ip-protection-auto-on-promo-success =
-    .heading = 저장되었습니다. { -brand-short-name }를 시작할 때마다 VPN이 켜집니다
-    .message = 설정에서 언제든지 변경할 수 있습니다.
 
 ## Auto-on at browser launch in about:settings
 

@@ -226,18 +226,6 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = ਸਿੰਕ ਕੀਤਾ ਡਾਟਾ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਹੀ ਰਹੇਗਾ। { -smart-window-brand-name(plural-form: "true") } ਨੂੰ ਖੋਲ੍ਹਣਾ ਕਲਾਸਿਕ ਵਿੰਡੋ ਲਈ ਬਦਲ ਜਾਵੇਗਾ।
 
-## Infobar shown in every Smart Window window when access without an account
-## is turned off on the server
-
-
-## Title of the modal shown while the server checks that someone using
-## Smart Window without an account is a person, for example with a CAPTCHA
-
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } ਲਈ ਬਦਲੋ
@@ -284,10 +272,6 @@ firefoxview-chats-empty-header = ਆਪਣੀਆਂ ਚੈਟਾਂ ਉੱਤੇ
 firefoxview-chats-empty-description = ਜਿਵੇਂ ਜਿਵੇਂ ਤੁਸੀਂ { -smart-window-brand-name } ਨੂੰ ਵਰਤਦੇ ਹੋ ਤਾਂ ਤੁਹਾਡੀਆਂ ਚੈਟਾਂ ਨੂੰ ਇੱਥੇ ਸੰਭਾਲਿਆ ਜਾਵੇਗਾ।
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -663,10 +647,6 @@ smartwindow-tasks-details-schedule-weekly-saturday = ਹਫ਼ਤੇਵਾਰ ਸ਼�
 smartwindow-tasks-status-active = ਸਰਗਰਮ
 smartwindow-tasks-status-paused = ਵਿਰਾਮ ਹੈ
 
-## AI Window Agent chat messages
-## Shown in the chat conversation while the Agent sets up or manages a monitor.
-
-
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = ਇਸ ਟਾਸਕ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?
@@ -688,11 +668,3 @@ smartwindow-tasks-history-match = ਮੇਲ
 smartwindow-tasks-history-no-match = ਕੋਈ ਮੇਲ ਨਹੀਂ
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = ਜਾਂਚ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ
-
-## Notes shown beside a Couldn’t check badge, explaining why a check failed.
-## One per failure the run can produce.
-
-
-## Smartbar command palette
-## Slash commands shown in the smartbar when the user types "/".
-

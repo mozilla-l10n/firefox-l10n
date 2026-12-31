@@ -179,9 +179,6 @@ ip-protection-auto-on-promo =
     .heading = להפעיל את ה־VPN באופן אוטומטי?
     .message = ה־VPN יופעל בכל פעם ש־{ -brand-short-name } ייפתח.
 ip-protection-auto-on-promo-button = שימוש בהגדרה זו
-ip-protection-auto-on-promo-success =
-    .heading = נשמר. ה־VPN יופעל בכל פעם ש־{ -brand-short-name } ייפתח
-    .message = ניתן לשנות זאת בכל עת בהגדרות.
 
 ## Auto-on at browser launch in about:settings
 

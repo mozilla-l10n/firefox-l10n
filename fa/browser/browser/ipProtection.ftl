@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = VPN خودکار روشن شود؟
     .message = VPN هر بار که { -brand-short-name } را آغاز می‌کنید روشن می‌شود.
 ip-protection-auto-on-promo-button = استفاده از این تنظیم
-ip-protection-auto-on-promo-success =
-    .heading = ذخیره شد. VPN هر بار که { -brand-short-name } را آغاز کنید روشن می‌شود
-    .message = هر زمان می‌توانید این را در تنظیمات تغییر دهید.
 
 ## Auto-on at browser launch in about:settings
 

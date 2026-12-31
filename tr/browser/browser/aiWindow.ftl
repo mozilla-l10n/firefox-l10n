@@ -226,18 +226,6 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Eşitlenen veriler hesabınızda kalmaya devam edecek. Açık olan { -smart-window-brand-name(form: "lowercase-plural") } klasik pencerelere dönüşecek.
 
-## Infobar shown in every Smart Window window when access without an account
-## is turned off on the server
-
-
-## Title of the modal shown while the server checks that someone using
-## Smart Window without an account is a person, for example with a CAPTCHA
-
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name(form: "uppercase-singular") }ye geç
@@ -284,10 +272,6 @@ firefoxview-chats-empty-header = Sohbetlerinize geri dönün
 firefoxview-chats-empty-description = { -smart-window-brand-name(form: "uppercase-singular") }yi kullandıkça sohbetleriniz buraya kaydedilecek.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -784,10 +768,6 @@ smartwindow-tasks-history-match = Eşleşen
 smartwindow-tasks-history-no-match = Eşleşme bulunamadı
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = Kontrol edilemedi
-
-## Notes shown beside a Couldn’t check badge, explaining why a check failed.
-## One per failure the run can produce.
-
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

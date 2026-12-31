@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Activezi automat VPN-ul?
     .message = VPN-ul se va activa de fiecare dată când deschizi { -brand-short-name }.
 ip-protection-auto-on-promo-button = Folosește această setare
-ip-protection-auto-on-promo-success =
-    .heading = Salvată. VPN-ul va fi activat ori de câte ori deschizi { -brand-short-name }
-    .message = Modifică oricând în setări.
 
 ## Auto-on at browser launch in about:settings
 

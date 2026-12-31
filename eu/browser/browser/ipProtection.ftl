@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Aktibatu VPNa automatikoki?
     .message = VPNa automatikoki aktibatuko da { -brand-short-name } abiatzen duzun aldiro.
 ip-protection-auto-on-promo-button = Erabili ezarpen hau
-ip-protection-auto-on-promo-success =
-    .heading = Gordeta. { -brand-short-name } abiatzen duzun aldiro aktibatuko da VPNa.
-    .message = Aldatu hau edonoiz ezarpenetan.
 
 ## Auto-on at browser launch in about:settings
 

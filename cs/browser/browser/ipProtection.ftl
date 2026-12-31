@@ -216,9 +216,6 @@ ip-protection-auto-on-promo =
     .heading = Zapnout VPN automaticky?
     .message = VPN se zapne při každém spuštění aplikace { -brand-short-name }.
 ip-protection-auto-on-promo-button = Použít toto nastavení
-ip-protection-auto-on-promo-success =
-    .heading = Uloženo. VPN se zapne při každém spuštění aplikace { -brand-short-name }
-    .message = Toto můžete kdykoli změnit v nastavení.
 
 ## Auto-on at browser launch in about:settings
 

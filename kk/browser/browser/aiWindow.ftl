@@ -240,10 +240,6 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = { -smart-window-brand-name } режиміне қол жеткізу құқығы тексерілуде
 
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } терезесіне ауысу
@@ -290,10 +286,6 @@ firefoxview-chats-empty-header = Чаттарыңызға оралу
 firefoxview-chats-empty-description = { -smart-window-brand-name } терезесін пайдаланғанда, чаттарыңыз осы жерде сақталады.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->

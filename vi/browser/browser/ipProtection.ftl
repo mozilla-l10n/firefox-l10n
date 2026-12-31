@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Bật VPN tự động?
     .message = VPN sẽ được bật mỗi khi bạn khởi động { -brand-short-name }.
 ip-protection-auto-on-promo-button = Sử dụng cài đặt này
-ip-protection-auto-on-promo-success =
-    .heading = Đã lưu. VPN sẽ tự động bật khi bạn khởi động { -brand-short-name }
-    .message = Thay đổi điều này bất cứ lúc nào trong phần cài đặt.
 
 ## Auto-on at browser launch in about:settings
 

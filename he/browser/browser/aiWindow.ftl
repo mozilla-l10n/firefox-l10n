@@ -220,9 +220,6 @@ aiwindow-fullpage-more =
     .label = עוד
     .title = עוד
 
-## Sign out dialog
-
-
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
@@ -236,10 +233,6 @@ smartwindow-guests-disabled-notification-sign-in =
 ## Smart Window without an account is a person, for example with a CAPTCHA
 
 smartwindow-guest-verify-title = בתהליך אימות גישה ל־{ -smart-window-brand-name }
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
 
 ## Smart Window Toggle Button (in-page)
 
@@ -287,10 +280,6 @@ firefoxview-chats-empty-header = חזרה לצ’אטים שלך
 firefoxview-chats-empty-description = תוך כדי השימוש ב־{ -smart-window-brand-name }, הצ’אטים שלך יישמרו כאן.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -368,13 +357,6 @@ aiwindow-ai-chat-grid-list-view =
 aiwindow-ai-chat-grid-grid-view =
     .aria-label = החלפת מצב: תצוגת רשת
     .tooltiptext = תצוגת רשת
-
-## Smart Window new-tab conversation starters
-## These are short suggested user queries used to prompt the AI assistant when clicked on.
-## They then become the first message in the conversation.
-## When localizing, please write them as short instructions a user would give to an assistant.
-## They should also be concise and direct, but not at the expense of losing meaning.
-
 
 ## Conversation Starter Scroll Buttons
 ## Scrolls the conversation-starter pill row toward its start/end.

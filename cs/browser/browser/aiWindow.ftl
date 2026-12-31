@@ -236,14 +236,6 @@ fxa-signout-dialog-body-aiwindow = Synchronizovaná data zůstanou uložena ve v
 smartwindow-guests-disabled-notification-sign-in =
     .label = Přihlásit se
 
-## Title of the modal shown while the server checks that someone using
-## Smart Window without an account is a person, for example with a CAPTCHA
-
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Přepnout na { -smart-window-brand-name(case: "acc") }
@@ -290,10 +282,6 @@ firefoxview-chats-empty-header = Zpět na vaše chaty
 firefoxview-chats-empty-description = Když budete používat { -smart-window-brand-name(case: "acc") }, budou se vaše chaty ukládat sem.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->

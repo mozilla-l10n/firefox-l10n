@@ -226,18 +226,6 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Համաժամեցված տվյալները կմնան ձեր հաշվում: Բացելով { -smart-window-brand-name(plural-form: "true") } տարբերակը՝ կանցնեք դասական Windows-ի:
 
-## Infobar shown in every Smart Window window when access without an account
-## is turned off on the server
-
-
-## Title of the modal shown while the server checks that someone using
-## Smart Window without an account is a person, for example with a CAPTCHA
-
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Անցնել { -smart-window-brand-name }-ին
@@ -284,10 +272,6 @@ firefoxview-chats-empty-header = Վերադարձեք ձեր զրույցներ�
 firefoxview-chats-empty-description = { -smart-window-brand-name }-ն օգտագործելիս ձեր զրույցները կպահպանվեն այստեղ։
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -598,40 +582,6 @@ smartwindow-tasks-page-group-paused = Ընդմիջված
 smartwindow-tasks-page-group-count = { $count }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Ցուցադրել ավելի քիչ
-
-## Error Messages - Validation and error messages for task alert creation
-
-
-## Accessibility - ARIA labels and accessibility text
-
-
-## Task Alert Display - Strings used when displaying task alert details
-
-
-## Schedule shown on a task's details
-## Variables:
-##   $time (DateTime) - The time to be formatted based on locale
-
-
-## Status chip shown on a task
-
-
-## AI Window Agent chat messages
-## Shown in the chat conversation while the Agent sets up or manages a monitor.
-
-
-## Alert deletion confirmation
-
-
-## Used in the header to show the last check result
-
-
-## Used in the history table as a simple status badge
-
-
-## Notes shown beside a Couldn’t check badge, explaining why a check failed.
-## One per failure the run can produce.
-
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

@@ -226,18 +226,6 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Spegulitaj datumoj restos en via konto. Malfermitaj { -smart-window-brand-name(plural-form: "true") } iĝos klasikaj fenestroj.
 
-## Infobar shown in every Smart Window window when access without an account
-## is turned off on the server
-
-
-## Title of the modal shown while the server checks that someone using
-## Smart Window without an account is a person, for example with a CAPTCHA
-
-
-## Terms of Use modal shown before using Smart Window, asking for the Smart
-## Window Terms of Use, the Firefox Terms of Use, or both
-
-
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Ŝanĝi al { -smart-window-brand-name }
@@ -284,10 +272,6 @@ firefoxview-chats-empty-header = Iri reen al viaj konversacioj
 firefoxview-chats-empty-description = Dum vi uzas { -smart-window-brand-name } viaj konversacioj estos konservitaj ĉi tie.
 
 ## Count displayed in fxview chat search results
-
-
-# Variables:
-#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -607,9 +591,6 @@ smartwindow-tasks-page-group-count = { $count }
 # Button below an expanded group of tasks that hides all but the first few again.
 smartwindow-tasks-page-group-show-less = Montri malpli
 
-## Error Messages - Validation and error messages for task alert creation
-
-
 ## Accessibility - ARIA labels and accessibility text
 
 smartwindow-tasks-form-add-page =
@@ -619,33 +600,14 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Rezulto
 
-## Schedule shown on a task's details
-## Variables:
-##   $time (DateTime) - The time to be formatted based on locale
-
-
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Aktiva
 smartwindow-tasks-status-paused = Paŭzigita
 
-## AI Window Agent chat messages
-## Shown in the chat conversation while the Agent sets up or manages a monitor.
-
-
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-confirm-button = Forigi
-
-## Used in the header to show the last check result
-
-
-## Used in the history table as a simple status badge
-
-
-## Notes shown beside a Couldn’t check badge, explaining why a check failed.
-## One per failure the run can produce.
-
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

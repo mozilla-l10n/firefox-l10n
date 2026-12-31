@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = VPN-ді автоматты түрде қосу керек пе?
     .message = { -brand-short-name } браузерін іске қосқан сайын VPN қосылады.
 ip-protection-auto-on-promo-button = Осы баптауды қолдану
-ip-protection-auto-on-promo-success =
-    .heading = Сақталды. { -brand-short-name } браузерін іске қосқан сайын VPN қосылады
-    .message = Мұны кез келген уақытта баптаулардан өзгерте аласыз.
 
 ## Auto-on at browser launch in about:settings
 

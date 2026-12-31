@@ -180,9 +180,6 @@ ip-protection-auto-on-promo =
     .heading = Troi'r VPN ymlaen yn awtomatig?
     .message = Bydd y VPN yn cael ei droi ymlaen bob tro byddwch yn cychwyn { -brand-short-name }.
 ip-protection-auto-on-promo-button = Defnyddio'r gosodiad hwn
-ip-protection-auto-on-promo-success =
-    .heading = Wedi'i gadw. Bydd VPN yn troi ymlaen pryd bynnag byddwch yn dechrau { -brand-short-name }
-    .message = Newidiwch hwn unrhyw bryd yn y gosodiadau.
 
 ## Auto-on at browser launch in about:settings
 
