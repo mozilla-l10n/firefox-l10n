@@ -32,6 +32,23 @@ smartwindow-retry-btn = Mēģināt vēlreiz
 smartwindow-clear-btn = Jauna tērzēšana
 smartwindow-signin-btn = Pieteikties
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } nepieciešams kāds brīdis
+smartwindow-assistant-error-rate-limit-body = Šobrīd ir pārāk daudz pieprasījumu.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [zero] Atkārtots mēģinājums pēc { $seconds } sekundēm.
+        [one] Atkārtots mēģinājums pēc { $seconds } sekundes.
+       *[other] Atkārtots mēģinājums pēc { $seconds } sekundēm.
+    }
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Izmantotās atmiņas
