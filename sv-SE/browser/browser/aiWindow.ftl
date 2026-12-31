@@ -231,7 +231,7 @@ fxa-signout-dialog-body-aiwindow = Synkroniserad data kommer att finnas kvar på
 
 smartwindow-guests-disabled-notification =
     .heading = AI-funktioner är för tillfället otillgängliga utan ett konto.
-    .message = Logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta använda dem. Du kan fortfarande surfa i { -smart-window-brand-name }.
+    .message = Logga in eller skapa ett { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta använda dem. Du kan fortfarande surfa i { -smart-window-brand-name }.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Logga in
 

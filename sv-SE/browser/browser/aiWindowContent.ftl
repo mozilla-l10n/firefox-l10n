@@ -35,7 +35,7 @@ smartwindow-signin-btn = Logga in
 
 # Header and body of the chat error shown when Smart Window gets too many
 # requests. The message is sent again on its own after a countdown.
-smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } behöver en stund
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } behöver lite tid
 smartwindow-assistant-error-rate-limit-body = För många förfrågningar just nu.
 # Shown after smartwindow-assistant-error-rate-limit-body, counting down
 # every second.
@@ -51,13 +51,13 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = AI-funktioner är för tillfället otillgängliga utan ett konto
-smartwindow-assistant-error-guests-disabled-body = Logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta använda denna och andra AI-funktioner. Du kan fortfarande surfa i { -smart-window-brand-name }.
+smartwindow-assistant-error-guests-disabled-body = Logga in eller skapa ett { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta använda den här och andra AI-funktioner. Du kan fortfarande surfa i { -smart-window-brand-name }.
 smartwindow-assistant-error-guest-pool-header = AI-funktioner är inte tillgängliga utan ett konto just nu
-smartwindow-assistant-error-guest-pool-body = Försök igen senare, eller logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta nu.
+smartwindow-assistant-error-guest-pool-body = Försök igen senare, eller logga in eller skapa ett { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta direkt.
 smartwindow-assistant-error-guest-budget-header = Daglig AI-gräns nådd
 # Variables:
 #   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
-smartwindow-assistant-error-guest-budget-body = Utan ett konto har AI-funktioner en daglig gräns. Försök igen på { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, eller logga in eller skapa en { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta nu.
+smartwindow-assistant-error-guest-budget-body = Utan konto kan du använda AI-funktionerna ett begränsat antal gånger per dag. Försök igen kl. { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, eller logga in eller skapa ett { -mozilla-account-brand-name(capitalization: "sentence") } för att fortsätta direkt.
 
 ## Assistant Message footer
 
