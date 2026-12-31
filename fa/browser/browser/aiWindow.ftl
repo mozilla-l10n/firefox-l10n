@@ -721,3 +721,11 @@ smartwindow-tasks-history-could-not-check = بررسی نشد
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } نتوانست به این صفحه وصل شود، پس چیزی مقایسه نشد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-timeout = پاسخ صفحه بیش از حد طول کشید. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } به سقف بررسی هفتگی خود رسیده است. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } در حال حاضر به سقف درخواست‌های خود رسیده است. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-too-large = محتوای صفحه برای مقایسه در یک بررسی بیش از حد زیاد بود. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-capacity = ظرفیت { -smart-window-brand-name } تکمیل است. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } به‌طور موقت با درخواست‌های بسیار زیادی روبه‌روست. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } درخواست‌های اتصال شما را به‌طور موقت مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } این درخواست را به دلایل امنیتی مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.

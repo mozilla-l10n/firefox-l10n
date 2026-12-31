@@ -125,6 +125,15 @@ ipprotection-holiday-promo-primary-button = باز کردن VPN
 ipprotection-holiday-promo-secondary-button = رد کردن
 ipprotection-holiday-promo-title-1 = تا ۳۱ ژانویه از VPN نامحدود استفاده کنید
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = دادهٔ نامحدود VPN در ۳۱ ژانویه به پایان می‌رسد
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = در حال استفاده از وای‌فای عمومی هستید یا خرید برخط می‌کنید؟ از VPN استفاده کنید تا مرورتان خصوصی بماند. سقف ماهانهٔ { $maxUsage } گیگابایتی شما از ۱ فوریه دوباره اعمال می‌شود.
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -164,6 +173,27 @@ site-rules-inclusion-prompt =
     .message = هر زمان بخواهید می‌توانید قوانین خود را در تنظیمات به‌روز کنید.
 ipprotection-settings-link =
     .label = تنظیمات
+
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = VPN خودکار روشن شود؟
+    .message = VPN هر بار که { -brand-short-name } را آغاز می‌کنید روشن می‌شود.
+ip-protection-auto-on-promo-button = استفاده از این تنظیم
+ip-protection-auto-on-promo-success =
+    .heading = ذخیره شد. VPN هر بار که { -brand-short-name } را آغاز کنید روشن می‌شود
+    .message = هر زمان می‌توانید این را در تنظیمات تغییر دهید.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = قانون بگذارید تا VPN به‌طور خودکار روشن یا خاموش شود.
+    .label = مدیریت قوانین VPN
+ip-protection-browser-rules-section =
+    .description = برای چگونگی کار VPN در سراسر { -brand-short-name } قانون بگذارید. قوانین وبگاه شما همیشه اول اعمال می‌شوند.
+    .label = قوانین مرورگر
+ip-protection-auto-on-toggle =
+    .label = هنگام آغاز { -brand-short-name } همیشه VPN روشن شود
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
@@ -255,6 +285,8 @@ ipprotection-connection-status-generic-error-try-again = لطفاً بعداً �
 ipprotection-connection-status-network-error-title-1 = اتصال اینترنت خود را بررسی کنید
     .aria-label = اتصال اینترنت خود را بررسی کنید
 ipprotection-connection-status-network-error-description = به اینترنت وصل شوید، سپس روشن کردن VPN را دوباره امتحان کنید.
+ipprotection-connection-status-blocked-error-title-2 = اتصال به VPN برقرار نشد
+    .aria-label = اتصال به VPN برقرار نشد
 ipprotection-connection-status-blocked-error-title-1 = ‏VPN در دسترس نیست
     .aria-label = ‏VPN در دسترس نیست
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -292,6 +324,11 @@ ipprotection-message-body-hide-location = برای حریم‌خصوصی و کن
 ipprotection-connection-status-generic-error-title-1 = اتصال به VPN برقرار نشد
     .aria-label = اتصال به VPN برقرار نشد
 ipprotection-connection-status-try-again-button = تلاش دوباره
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = خاموش کردن VPN
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = در حال اتصال…
+    .aria-label = در حال اتصال…
 
 ## IP Protection bandwidth callouts
 

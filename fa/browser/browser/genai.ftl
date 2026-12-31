@@ -80,8 +80,15 @@ genai-shortcut-copy-confirmation = رونوشت شد
 genai-shortcut-more-actions-button =
     .aria-label = گزینه‌های بیشتر
     .tooltiptext = گزینه‌های بیشتر
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = کنش‌های متن انتخاب‌شده
 genai-more-actions-panel =
     .aria-label = انتخاب کنش‌هایی که نمایش داده شوند
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = نمایش هنگام انتخاب متن:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = پرسش از { $provider }
@@ -96,6 +103,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = وقتی متنی را انتخاب کنید، این منو را نمی‌بینید. برای نمایش دوبارهٔ آن به تنظیمات <span data-l10n-name="chevron"></span> زبانه‌ها و مرور بروید.
 genai-more-actions-manage-settings =
     .label = مدیریت تنظیمات
+genai-more-actions-turn-off =
+    .label = خاموش کردن منوی کنش‌ها
 genai-selection-callout-title = برای انتخاب یک کنش، متن را برجسته کنید
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = هنگام انتخاب متن، جست‌وجو یا رونوشت کنید. با منوی <span data-l10n-name="more-actions">•••</span> انتخاب کنید کدام کنش‌ها نمایش داده شوند.
