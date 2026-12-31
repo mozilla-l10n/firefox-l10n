@@ -226,6 +226,15 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Os dados sincronizados permanecerão na sua conta. Abrir a { -smart-window-brand-name(plural-form: "true") } irá mudar para Janelas Clássicas.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = As funcionalidades de IA estão temporariamente indisponíveis sem uma conta.
+    .message = Inicie sessão ou crie uma { -mozilla-account-brand-name(capitalization: "sentence") } para continuar a utilizá-los. Ainda pode navegar em { -smart-window-brand-name }.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Iniciar sessão
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Mudar para { -smart-window-brand-name }
