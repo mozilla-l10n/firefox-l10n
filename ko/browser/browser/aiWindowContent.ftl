@@ -44,6 +44,12 @@ smartwindow-assistant-error-rate-limit-countdown = { $seconds }초 후에 다시
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = 계정 없이는 AI 기능을 일시적으로 사용할 수 없음
 smartwindow-assistant-error-guests-disabled-body = AI 기능을 계속 사용하려면 로그인하거나 { -mozilla-account-brand-name(capitalization: "sentence") }을 만드세요. { -smart-window-brand-name }에서는 탐색을 계속할 수 있습니다.
+smartwindow-assistant-error-guest-pool-header = AI 기능은 지금 계정 없이 사용할 수 없음
+smartwindow-assistant-error-guest-pool-body = 나중에 다시 시도하거나, 로그인하거나 { -mozilla-account-brand-name(capitalization: "sentence") }을 만들어 계속 사용하세요.
+smartwindow-assistant-error-guest-budget-header = 일일 AI 한도에 도달함
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = 계정이 없으면 AI 기능은 일일 한도가 있습니다. { DATETIME($resetTime, hour: "numeric", minute: "numeric") }에 다시 시도하거나, 지금 계속하려면 로그인하거나 { -mozilla-account-brand-name(capitalization: "sentence") }을 만드세요.
 
 ## Assistant Message footer
 

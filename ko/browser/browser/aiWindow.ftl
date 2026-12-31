@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = 동기화된 데이터는 계정에 그대로 유지됩니다. 열려 있는 { -smart-window-brand-name(plural-form: "true") }은 일반 창으로 전환됩니다.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = 계정 없이는 AI 기능을 일시적으로 사용할 수 없습니다.
+    .message = 계속 사용하려면 로그인하거나 { -mozilla-account-brand-name(capitalization: "sentence") }을 만드세요. { -smart-window-brand-name }에서는 탐색을 계속할 수 있습니다.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = 로그인
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = { -smart-window-brand-name }에 대한 접근 확인 중
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name }로 전환

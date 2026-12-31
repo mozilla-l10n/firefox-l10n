@@ -80,6 +80,9 @@ genai-shortcut-copy-confirmation = 복사됨
 genai-shortcut-more-actions-button =
     .aria-label = 추가 옵션
     .tooltiptext = 추가 옵션
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = 선택한 텍스트에 대한 작업
 genai-more-actions-panel =
     .aria-label = 표시할 작업 선택
 # Header above a list of toggles that choose which actions (Ask AI, Search,
