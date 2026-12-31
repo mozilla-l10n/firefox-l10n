@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = سنک کیتا ڈیٹا تہاݙے اکاؤنٹ اچ رہسی۔ کھلے { -smart-window-brand-name(plural-form: "true") } کلاسک ونڈوز اچ بدل ویسن۔
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } تے ونڄو
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = اپݨی چیٹس تے واپس ونڄو
 firefoxview-chats-empty-description = جیویں تساں { -smart-window-brand-name } ورتیندے وے، تہاݙی چیٹس اتھاں محفوظ تھی ویسن۔
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -386,6 +402,8 @@ aiwindow-starter-dismiss =
 
 # The line break is intentional and is preserved when displayed.
 smartwindow-onboarding-welcome-subtitle = ایہ تہاݙے نال کم مکاوݨ کیتے کم کریندے۔منصوبہ بݨاؤ، موازنہ کرو، دریافت کرو، تے مزید۔
+smartwindow-firstrun-title = آؤ اینکوں تہاݙا بݨاوں
+smartwindow-firstrun-subtitle = { -smart-window-brand-name } اپݨی پسند مطابق مقرر کرو۔ ترتیباں وچ کہیں ویلے تبدیلی کرو۔
 smartwindow-onboarding-title = آؤ اینکوں تہاݙا بݨاوں
 smartwindow-onboarding-subtitle = { -smart-window-brand-name } اپݨی پسند مطابق مقرر کرو۔ ترتیباں وچ کہیں ویلے تبدیلی کرو۔
 smartwindow-onboarding-model-label = اپݨا AI ماڈل چُݨو
