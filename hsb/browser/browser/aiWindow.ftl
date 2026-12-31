@@ -229,6 +229,9 @@ fxa-signout-dialog-body-aiwindow = Synchronizowane daty we wašim konće wostanu
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
+smartwindow-guests-disabled-notification =
+    .heading = Funkcije KI na chwilu bjez konta k dispoziciji njejsu.
+    .message = Přizjewće so abo załožće konto { -mozilla-account-brand-name(capitalization: "sentence") }, zo byšće je dale wužiwał. Móžeće hišće w { -smart-window-brand-name } přehladować.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Přizjewić
 

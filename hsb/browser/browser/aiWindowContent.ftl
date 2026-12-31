@@ -55,7 +55,9 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = Funkcije KI na chwilu bjez konta k dispoziciji njejsu
+smartwindow-assistant-error-guests-disabled-body = Jeli chceće to abo druhe funkcije KI dale wužiwać, přizjewće so abo załožće konto { -mozilla-account-brand-name(capitalization: "sentence") }. Móžeće hišće w { -smart-window-brand-name } přehladować.
 smartwindow-assistant-error-guest-pool-header = Funkcije KI tuchwilu bjez konta k dispoziciji njejsu
+smartwindow-assistant-error-guest-pool-body = Spytajće pozdźišo hišće raz, přizjewće so abo załožće konto { -mozilla-account-brand-name(capitalization: "sentence") }, zo byšće nětko pokročował.
 smartwindow-assistant-error-guest-budget-header = Dnjowy KI-limit docpěty
 
 ## Assistant Message footer
