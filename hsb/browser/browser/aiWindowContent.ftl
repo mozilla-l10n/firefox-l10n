@@ -33,6 +33,13 @@ smartwindow-retry-btn = Hišće raz spytać
 smartwindow-clear-btn = Nowy chat
 smartwindow-signin-btn = Přizjewić
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } wokomik trjeba
+smartwindow-assistant-error-rate-limit-body = Tuchwilu přewjele naprašowanjow.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Wužite dopomnjeća
