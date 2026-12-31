@@ -608,6 +608,30 @@ newtab-widget-manage-first-widget-message = Ndërtoni widget-in tuaj të parë v
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Krijoni një “widget”
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Krijoni një “widget”
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Rreth Këtij Widget-i
+newtab-widget-about-title = Rreth këtij widget-i vetjak
+newtab-widget-about-description-label = Si e përshkruani këtë “widget”
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Krijuar më
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Përditësuar më
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = IA-ja mund të bëjë gabime. Kontrolloni që widget-i juaj funksionon siç pritet.
+newtab-widget-about-close-button = Mbylle
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.

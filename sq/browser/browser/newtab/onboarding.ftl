@@ -57,6 +57,16 @@ mr1-onboarding-theme-label-dark = E errët
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = U bë
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = Ndali animacionet
+onboarding-animations-play-button =
+    .label = Luaji animacionet
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.
@@ -576,11 +586,17 @@ onboarding-minimal-tabs-description =
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = IA-ja është përherë zgjedhje e juaja
 onboarding-refresh-ai-killswitch-use-label = Përdorni veçori IA të { -brand-short-name }-it
+onboarding-refresh-ai-killswitch-block-body = I fsheh veçoritë IA dhe hap një flluskë promovimi të tyre.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = I fsheh veçoritë IA dhe hap një flluskë promovimi të tyre.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = I fsheh veçoritë IA dhe hap një flluskë promovimi të tyre.
 onboarding-refresh-ai-killswitch-block-notice-link = Merrni më tepër hollësi
 onboarding-refresh-primary-button-save-start = Ruajeni dhe filloni shfletimin
 
 ## Model choice screen
 
+onboarding-refresh-model-choice-title = Zgjidhni një model ku të bazohet IA-ja në anështyllën tuaj
 onboarding-refresh-dont-use-model-choice = Mos përdor IA në anështyllë { -brand-short-name }-i
 
 ## Smart window switcher callout

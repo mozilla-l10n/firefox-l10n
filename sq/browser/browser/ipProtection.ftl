@@ -171,6 +171,9 @@ ipprotection-settings-link =
 
 ## Auto-on at browser launch in-panel promo
 
+ip-protection-auto-on-promo =
+    .heading = Të aktivizohet VPN-ja automatikish?
+    .message = VN-ja do të aktivizohet sa herë që nisni { -brand-short-name }-in.
 ip-protection-auto-on-promo-button = Përdor këtë rregullim
 
 ## Auto-on at browser launch in about:settings
