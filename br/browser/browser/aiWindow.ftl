@@ -167,6 +167,12 @@ aiwindow-fullpage-more =
     .label = Muioc’h
     .title = Muioc’h
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Kennaskañ
+
 ## Fullpage Footer Actions
 
 smartwindow-footer-chats =

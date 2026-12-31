@@ -25,6 +25,21 @@ smartwindow-retry-btn = Klask en-dro
 smartwindow-clear-btn = Kaozeadenn nevez
 smartwindow-signin-btn = Kennaskañ
 
+## Chat errors for limits on Smart Window requests
+
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Klaskit en-dro en { $seconds } segondenn.
+        [two] Klaskit en-dro e { $seconds } segondenn.
+        [few] Klaskit en-dro e { $seconds } segondenn.
+        [many] Klaskit en-dro e { $seconds } segondenn.
+       *[other] Klaskit en-dro en { $seconds } segondenn.
+    }
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Eñvorioù implijet
