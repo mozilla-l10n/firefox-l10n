@@ -671,3 +671,53 @@ smartwindow-tasks-chat-page-not-watchable =
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = پایش صفحه
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = { $monitorName } را هر روز ساعت { DATETIME($time, hour: "numeric", minute: "2-digit") } بررسی می‌کنم. هر وقت محتوایی مطابق وظیفهٔ شما پیدا کنم آگاهتان می‌کنم. هر زمان می‌توانید این وظیفه را در <a data-l10n-name="tasks">about:smartwindowtasks</a> ببینید یا ویرایش کنید.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = { $monitorName } را هر هفته، { DATETIME($time, weekday: "long") } ساعت { DATETIME($time, hour: "numeric", minute: "2-digit") } بررسی می‌کنم. هر وقت محتوایی مطابق وظیفهٔ شما پیدا کنم آگاهتان می‌کنم. هر زمان می‌توانید این وظیفه را در <a data-l10n-name="tasks">about:smartwindowtasks</a> ببینید یا ویرایش کنید.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = دیگر { $monitorName } را زیر نظر ندارم و این وظیفه را برداشتم.
+# Shown in place of the card when the user cancels creating a task from the chat.
+smartwindow-tasks-chat-canceled = لغو شد. کار دیگری هست که بتوانم در آن کمکتان کنم؟
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = بررسی شد و با وظیفهٔ شما مطابقت نداشت. کمی بعد دوباره بررسی کنید.
+
+## Alert deletion confirmation
+
+smartwindow-tasks-delete-dialog-title = این وظیفه حذف شود؟
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } دیگر این صفحه‌ها را زیر نظر نمی‌گیرد. برای توقف موقت، به جای حذف آن را متوقف کنید.
+smartwindow-tasks-delete-dialog-confirm-button = حذف
+
+## Used in the header to show the last check result
+
+smartwindow-tasks-last-result-match = یافت شد
+    .title = یافت شد
+smartwindow-tasks-last-result-no-match = یافت نشد
+    .title = یافت نشد
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = بررسی نشد
+    .title = بررسی نشد
+
+## Used in the history table as a simple status badge
+
+smartwindow-tasks-history-match = یافت شد
+smartwindow-tasks-history-no-match = یافت نشد
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = بررسی نشد
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } نتوانست به این صفحه وصل شود، پس چیزی مقایسه نشد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
