@@ -554,3 +554,93 @@ smartwindow-tasks-notification-match-body =
         [1] { -smart-window-brand-name } در صفحه‌ای که زیر نظر دارید مورد منطبقی پیدا کرد.
        *[other] { -smart-window-brand-name } در صفحه‌هایی که زیر نظر دارید مورد منطبقی پیدا کرد.
     }
+smartwindow-tasks-notification-snooze = تعویق
+smartwindow-tasks-notification-dismiss = رد کردن
+# Desktop notification shown right after the user creates a monitor that
+# watches a single page. The notification title is the monitor's name.
+# Variables:
+#   $site (String) - Hostname of the page the monitor watches, e.g. "example.com"
+smartwindow-tasks-notification-created-single-body = اکنون { $site } زیر نظر است. هر وقت مورد منطبقی پیدا شود، آگاهی‌ای مانند همین دریافت می‌کنید.
+# Same as above, for a monitor that watches more than one page.
+# Variables:
+#   $site (String) - Hostname of the first page the monitor watches, e.g. "example.com"
+#   $extraCount (Number) - How many more pages the monitor watches besides $site
+smartwindow-tasks-notification-created-body =
+    { $extraCount ->
+        [one] اکنون { $site } و { $extraCount } صفحهٔ دیگر زیر نظر است. هر وقت مورد منطبقی پیدا شود، آگاهی‌ای مانند همین دریافت می‌کنید.
+       *[other] اکنون { $site } و { $extraCount } صفحهٔ دیگر زیر نظر است. هر وقت مورد منطبقی پیدا شود، آگاهی‌ای مانند همین دریافت می‌کنید.
+    }
+# Desktop notification shown when a monitor pauses itself, either because it
+# went a long time without its condition being met or because it reached its
+# maximum lifetime. The notification title is the monitor's name.
+# Variables:
+#   $days (Number) - Number of days the monitor ran without a match
+smartwindow-tasks-notification-expired-no-match-body =
+    { $days ->
+        [one] این وظیفه پس از { $days } روز بدون یافتن مورد منطبق، خودکار متوقف شد. هر زمان می‌توانید آن را از سر بگیرید.
+       *[other] این وظیفه پس از { $days } روز بدون یافتن مورد منطبق، خودکار متوقف شد. هر زمان می‌توانید آن را از سر بگیرید.
+    }
+# Variables:
+#   $days (Number) - Number of days the monitor has been running
+smartwindow-tasks-notification-expired-max-age-body =
+    { $days ->
+        [one] این وظیفه پس از { $days } روز خودکار متوقف شد. هر زمان می‌توانید آن را از سر بگیرید.
+       *[other] این وظیفه پس از { $days } روز خودکار متوقف شد. هر زمان می‌توانید آن را از سر بگیرید.
+    }
+smartwindow-tasks-notification-resume = ازسرگیری
+
+## Error Messages - Validation and error messages for task alert creation
+
+# Shown under the "Notify me when" field when it is left empty on submit
+smartwindow-tasks-form-error-condition-required = آنچه را می‌خواهید زیر نظر باشد وارد کنید.
+# Shown under the page field for input that isn't a web address. A missing
+# scheme is filled in with https automatically
+smartwindow-tasks-form-error-invalid-url = یک نشانی معتبر وارد کنید.
+smartwindow-tasks-form-error-duplicate-url = این نشانی پیش‌تر افزوده شده است.
+# Shown under the page field when submitting with no pages added
+smartwindow-tasks-form-error-no-pages = دست‌کم یک صفحه برای زیر نظر گرفتن بیفزایید.
+# Variables:
+#   $maxUrls (number) - Maximum number of pages allowed per task
+smartwindow-tasks-form-error-max-urls =
+    { $maxUrls ->
+        [one] حداکثر { $maxUrls } صفحه را می‌توانید زیر نظر بگیرید. برای افزودن صفحهٔ دیگر، آن را حذف کنید.
+       *[other] حداکثر { $maxUrls } صفحه را می‌توانید زیر نظر بگیرید. برای افزودن صفحهٔ دیگر، یکی را حذف کنید.
+    }
+# Shown when creating or resuming a task is refused because the limit of
+# active tasks has been reached. Paused tasks don’t count toward the limit.
+smartwindow-tasks-error-active-limit = به سقف وظیفه‌های فعال رسیده‌اید. برای افزودن یا ازسرگیری وظیفهٔ دیگر، یکی را متوقف یا حذف کنید.
+# Shown next to the "Write it for me" button when no suggestion could be written
+smartwindow-tasks-form-error-suggestion-failed = پیشنهادی نوشته نشد. دوباره تلاش کنید.
+
+## Accessibility - ARIA labels and accessibility text
+
+smartwindow-tasks-show-details =
+    .aria-label = نمایش جزئیات وظیفه
+smartwindow-tasks-form-add-page =
+    .aria-label = افزودن صفحه
+
+## Task Alert Display - Strings used when displaying task alert details
+
+smartwindow-tasks-details-history = نتیجه
+smartwindow-tasks-details-history-description = نتیجه‌ها نشان می‌دهند { -smart-window-brand-name } در زمان هر بررسی چه چیزی پیدا کرده است. برای اطمینان، صفحه را بگشایید.
+smartwindow-tasks-details-pages = صفحه‌های زیر نظر
+# When viewing a monitor's details the user will see this string as a label for the box containing the prompt the user entered on monitor creation
+smartwindow-tasks-details-condition = آگاهم کن وقتی
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+smartwindow-tasks-details-schedule-daily = بررسی روزانه، ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-sunday = بررسی هفتگی، یکشنبه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-monday = بررسی هفتگی، دوشنبه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-tuesday = بررسی هفتگی، سه‌شنبه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = بررسی هفتگی، چهارشنبه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = بررسی هفتگی، پنجشنبه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = بررسی هفتگی، جمعه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = بررسی هفتگی، شنبه‌ها ساعت { DATETIME($time, timeStyle: "short") }
+
+## Status chip shown on a task
+
+smartwindow-tasks-status-active = فعال
+smartwindow-tasks-status-paused = متوقف
