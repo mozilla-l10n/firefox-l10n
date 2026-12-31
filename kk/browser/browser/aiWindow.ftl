@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Синхрондалған деректер тіркелгіңізде қалады. Ашық тұрған { -smart-window-brand-name(plural-form: "true") } терезелері классикалық терезелерге ауысады.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = ЖИ мүмкіндіктері тіркелгісіз уақытша қолжетімсіз.
+    .message = Оларды қолдануды жалғастыру үшін { -mozilla-account-brand-name(capitalization: "sentence") } арқылы кіріңіз немесе жаңа тіркелгі жасаңыз. { -smart-window-brand-name } режимінде вебті шолуды жалғастыра аласыз.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Кіру
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = { -smart-window-brand-name } режиміне қол жеткізу құқығы тексерілуде
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } терезесіне ауысу

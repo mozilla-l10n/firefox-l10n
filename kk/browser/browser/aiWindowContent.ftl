@@ -31,6 +31,34 @@ smartwindow-retry-btn = Қайталап көру
 smartwindow-clear-btn = Жаңа чат
 smartwindow-signin-btn = Кіру
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } режимінде сәл күте тұрыңыз
+smartwindow-assistant-error-rate-limit-body = Қазір тым көп сұрау түсіп жатыр.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Хабарлама { $seconds } секундтан кейін қайта жіберіледі.
+       *[other] Хабарлама { $seconds } секундтан кейін қайта жіберіледі.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = ЖИ мүмкіндіктері тіркелгісіз уақытша қолжетімсіз
+smartwindow-assistant-error-guests-disabled-body = Осы және басқа ЖИ мүмкіндіктерін қолдануды жалғастыру үшін { -mozilla-account-brand-name(capitalization: "sentence") } арқылы кіріңіз немесе жаңа тіркелгі жасаңыз. { -smart-window-brand-name } режимінде вебті шолуды жалғастыра аласыз.
+smartwindow-assistant-error-guest-pool-header = ЖИ мүмкіндіктері қазір тіркелгісіз қолжетімсіз
+smartwindow-assistant-error-guest-pool-body = Кейінірек қайталап көріңіз. Бірден жалғастыру үшін { -mozilla-account-brand-name(capitalization: "sentence") } арқылы кіріңіз немесе жаңа тіркелгі жасаңыз.
+smartwindow-assistant-error-guest-budget-header = ЖИ мүмкіндіктерін қолданудың күндік шегіне жеттіңіз
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = ЖИ мүмкіндіктерін тіркелгісіз қолдануға күндік шек қойылған. { DATETIME($resetTime, hour: "numeric", minute: "numeric") } уақытында қайталап көріңіз. Бірден жалғастыру үшін { -mozilla-account-brand-name(capitalization: "sentence") } арқылы кіріңіз немесе жаңа тіркелгі жасаңыз.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Жадыдан пайдаланылған мәліметтер
