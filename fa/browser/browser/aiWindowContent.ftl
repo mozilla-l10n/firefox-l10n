@@ -31,6 +31,34 @@ smartwindow-retry-btn = تلاش دوباره
 smartwindow-clear-btn = گفت‌وگوی جدید
 smartwindow-signin-btn = ورود
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } کمی زمان لازم دارد
+smartwindow-assistant-error-rate-limit-body = در حال حاضر درخواست‌ها بیش از حد زیاد است.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] تلاش دوباره تا { $seconds } ثانیهٔ دیگر.
+       *[other] تلاش دوباره تا { $seconds } ثانیهٔ دیگر.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = ویژگی‌های هوش مصنوعی بدون حساب به‌طور موقت در دسترس نیستند
+smartwindow-assistant-error-guests-disabled-body = برای ادامهٔ استفاده از این ویژگی و دیگر ویژگی‌های هوش مصنوعی، وارد شوید یا یک { -mozilla-account-brand-name(capitalization: "sentence") } بسازید. همچنان می‌توانید در { -smart-window-brand-name } مرور کنید.
+smartwindow-assistant-error-guest-pool-header = ویژگی‌های هوش مصنوعی در حال حاضر بدون حساب در دسترس نیستند
+smartwindow-assistant-error-guest-pool-body = کمی بعد دوباره تلاش کنید، یا همین حالا وارد شوید یا یک { -mozilla-account-brand-name(capitalization: "sentence") } بسازید تا ادامه دهید.
+smartwindow-assistant-error-guest-budget-header = به سقف روزانهٔ هوش مصنوعی رسیدید
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = بدون حساب، ویژگی‌های هوش مصنوعی سقف روزانه دارند. ساعت { DATETIME($resetTime, hour: "numeric", minute: "numeric") } دوباره تلاش کنید، یا همین حالا وارد شوید یا یک { -mozilla-account-brand-name(capitalization: "sentence") } بسازید تا ادامه دهید.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = حافظه‌های استفاده‌شده
@@ -207,6 +235,10 @@ action-log-searching-web-with-exa = در حال جست‌وجو در وب با <
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = در وب با <a data-l10n-name="exa-link">Exa</a> جست‌وجو شد
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = پرس‌و‌جو: { $query }
 # Shown instead of action-log-searched-web-with-exa when Exa both searched the
 # web and wrote the reply shown to the user, rather than the assistant answering
 # from the search results. Exa is the name of a third-party web search API and a

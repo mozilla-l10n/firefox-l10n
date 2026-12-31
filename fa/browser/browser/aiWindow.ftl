@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = داده‌های همگام‌سازی‌شده در حساب شما باقی خواهند ماند. پنجره‌های باز { -smart-window-brand-name(plural-form: "true") } به پنجره‌های کلاسیک تبدیل می‌شوند.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = ویژگی‌های هوش مصنوعی بدون حساب به‌طور موقت در دسترس نیستند.
+    .message = برای ادامهٔ استفاده از آن‌ها وارد شوید یا یک { -mozilla-account-brand-name(capitalization: "sentence") } بسازید. همچنان می‌توانید در { -smart-window-brand-name } مرور کنید.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = ورود
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = در حال تأیید دسترسی به { -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = جابه‌جایی به { -smart-window-brand-name }
@@ -427,6 +441,13 @@ ai-smart-form-fill-autocomplete-open-tabs = صفحه‌های مرتبط با ا
 ai-smart-form-fill-close-review-button =
     .label = بستن
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } منبع
+       *[other] { $count } منبع
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -437,12 +458,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = ویرایش منابع
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = ویرایش منابع
+ai-smart-form-fill-saved-addresses-heading = نشانی‌های ذخیره‌شده
 ai-smart-form-fill-suggested-tabs-heading = زبانه‌های پیشنهادی
 ai-smart-form-fill-other-tabs-heading = زبانه‌های دیگر
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = انتخاب یا لغو انتخاب زبانهٔ «{ $tabTitle }»
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = انتخاب یا لغو انتخاب نشانی ذخیره‌شدهٔ «{ $address }»
 ai-smart-form-fill-cancel-tab-select-button =
     .label = لغو
 ai-smart-form-fill-accept-tab-select-button =
@@ -483,3 +509,48 @@ ai-smart-form-fill-error-heading = پیشنهادها افزوده نشدند
 ai-smart-form-fill-error-description = مشکلی پیش آمد. برای تلاش دوباره، یک زمینه فرم را انتخاب کنید و «پر کردن از منابع» را برگزینید.
 ai-smart-form-fill-try-again-button =
     .label = تلاش دوباره
+
+## AI Tasks Toolbar Panel
+
+# Toolbar button that opens the panel where the user creates a monitor
+smartwindow-tasks-button =
+    .label = وظیفه‌ها
+    .tooltiptext = وظیفه‌ها
+# Title of the panel opened by the toolbar button above
+smartwindow-tasks-panel-title = وظیفه‌ها
+# Label above tasks that newly met their condition since the panel was last opened
+smartwindow-tasks-panel-new-matches = یافته‌های تازه
+# Label above the list of tasks the user has running
+smartwindow-tasks-panel-recent = اخیر
+smartwindow-tasks-panel-empty-title = زمان کمتری صرف سر زدن کنید
+smartwindow-tasks-panel-empty-description = تغییری را که می‌خواهید در صفحه‌های دلخواهتان زیر نظر باشد شرح دهید. { -smart-window-brand-name } هر وقت آن را پیدا کند آگاهتان می‌کند.
+# Button in the empty panel that starts a task watching the current page.
+smartwindow-tasks-panel-empty-watch =
+    .label = زیر نظر گرفتن این صفحه
+# Shown when the task's condition was met on its last check
+smartwindow-tasks-panel-result-match = یافت شد
+smartwindow-tasks-panel-result-no-match = یافت نشد
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = بررسی نشد
+smartwindow-tasks-panel-create = ساختن وظیفه
+# Create button when the limit of active tasks has been reached. The tooltip
+# explains why the button is disabled. Paused tasks don’t count toward the limit.
+smartwindow-tasks-panel-create-at-limit = ساختن وظیفه
+    .title = به سقف وظیفه‌های فعال رسیده‌اید. برای افزودن وظیفهٔ دیگر، یکی را متوقف یا حذف کنید.
+# Panel title while the user is filling in the create form
+smartwindow-tasks-panel-create-title = ساختن وظیفه
+smartwindow-tasks-panel-manage = مدیریت وظیفه‌ها
+
+## AI Tasks
+
+# Desktop notification shown when a AI Tasks fires. A "monitor" is
+# a user-created task in Smart Window that watches a web page and alerts the
+# user when a condition they described is met.
+smartwindow-tasks-notification-match-title = مورد منطبق پیدا شد
+# Variables:
+#   $pageCount (Number) - How many pages the monitor watches
+smartwindow-tasks-notification-match-body =
+    { $pageCount ->
+        [1] { -smart-window-brand-name } در صفحه‌ای که زیر نظر دارید مورد منطبقی پیدا کرد.
+       *[other] { -smart-window-brand-name } در صفحه‌هایی که زیر نظر دارید مورد منطبقی پیدا کرد.
+    }
