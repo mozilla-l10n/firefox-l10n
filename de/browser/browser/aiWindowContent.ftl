@@ -51,6 +51,13 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = KI-Funktionen sind vorübergehend nur mit Konto verfügbar
+smartwindow-assistant-error-guests-disabled-body = Melden Sie sich an oder erstellen Sie ein { -mozilla-account-brand-name(capitalization: "sentence") }, um diese und weitere KI-Funktionen weiterhin zu nutzen. In { -smart-window-brand-name } können Sie nach wie vor surfen.
+smartwindow-assistant-error-guest-pool-header = KI-Funktionen sind derzeit nur mit einem Konto verfügbar
+smartwindow-assistant-error-guest-pool-body = Versuchen Sie es später erneut, oder melden Sie sich an oder erstellen Sie ein { -mozilla-account-brand-name(capitalization: "sentence") }, um jetzt fortzufahren.
+smartwindow-assistant-error-guest-budget-header = Tageslimit für KI erreicht
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Ohne Konto haben die KI-Funktionen ein tägliches Limit. Versuchen Sie es ab { DATETIME($resetTime, hour: "numeric", minute: "numeric") } erneut. Wenn Sie jetzt fortfahren möchten, melden Sie sich an oder erstellen Sie ein { -mozilla-account-brand-name(capitalization: "sentence") }.
 
 ## Assistant Message footer
 

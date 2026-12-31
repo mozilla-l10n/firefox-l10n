@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronisierte Daten bleiben weiter in Ihrem Konto. Offene { -smart-window-brand-name(form: "lowercase-plural") } wechseln zum klassischen Fenster.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = KI-Funktionen sind ohne ein Konto vorübergehend nicht verfügbar.
+    .message = Melden Sie sich an oder erstellen Sie ein { -mozilla-account-brand-name(capitalization: "sentence") }, um sie weiter zu verwenden. Sie können weiterhin in { -smart-window-brand-name } surfen.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Anmelden
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Zugriff auf { -smart-window-brand-name } wird überprüft
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Zu einem { -smart-window-brand-name(form: "lowercase-singular-dative") } wechseln
