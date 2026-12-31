@@ -112,6 +112,29 @@ about-networking-networkid-id = Identigilo reta
 # Note: do not translate about:logging, as it is a URL.
 about-networking-moved-about-logging = Tiu ĉi paĝo estis movita al <a data-l10n-name="about-logging-url">about:logging</a>.
 
+## Headers of the per-row table listing each token.
+
+about-networking-ssl-tokens-token-column = Ĵetono
+# Header of the column with the application protocol (such as h2 or h3) of the
+# connection each token is from
+about-networking-ssl-tokens-protocol-column = Protokolo
+# Shown in the Protocol column for a token whose connection negotiated no
+# application protocol (ALPN)
+about-networking-ssl-tokens-protocol-none = Neniu
+# Shown in the Protocol column for a token whose application protocol (ALPN)
+# couldn't be read
+about-networking-ssl-tokens-protocol-unknown = Nekonata
+
+## Table of the certificates stored for the TLS tokens, each once.
+
+# Header of the column with the cache space each certificate takes
+about-networking-ssl-tokens-cert-size-column = Grando
+
+## Summary above the TLS tokens table: each "-term" message labels the
+## messages that follow it.
+
+about-networking-ssl-tokens-summary-tokens-term = Ĵetonoj
+
 ## Link is intended as "network link"
 
 about-networking-networkid-is-up = Ligo aktiva

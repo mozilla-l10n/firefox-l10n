@@ -154,3 +154,5 @@ a11y-android-state-partially-checked = parte kontrolita
 
 # The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
 a11y-key-command = Komandklavo
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Klavo ⌥

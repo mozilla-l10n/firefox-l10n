@@ -60,3 +60,10 @@
         [true] Inteligentaj fenestroj
        *[false] Inteligenta fenestro
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Konto de Mozilla
+       *[title] Konto de Mozilla
+    }

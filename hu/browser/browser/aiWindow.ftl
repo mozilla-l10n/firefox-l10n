@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = A szinkronizált adatok a fiókjában maradnak. A megnyitott { -smart-window-brand-name(case: "lower") }ok klasszikus ablakká változnak.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = Az MI-funkciók átmenetileg nem érhetők el fiók nélkül.
+    .message = Jelentkezzen be vagy hozzon létre egy { -mozilla-account-brand-name }ot, hogy továbbra is használja őket. Az { -smart-window-brand-name(case: "lower") }ban továbbra is böngészhet.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Bejelentkezés
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Az { -smart-window-brand-name(case: "lower") } elérésének ellenőrzése
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Váltás az { -smart-window-brand-name(case: "lower") }ra

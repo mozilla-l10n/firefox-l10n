@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = Produktemo
 experimental-features-group-newtab-widgets =
     .label = Komponantoj en { -firefox-home-brand-name }
+experimental-features-group-privacy =
+    .label = Privateco
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = Elekti personecigitan ekranfonon aŭ koloron por novaj folioj
