@@ -33,6 +33,33 @@ smartwindow-retry-btn = Hyšći raz wopytaś
 smartwindow-clear-btn = Nowy chat
 smartwindow-signin-btn = Pśizjawiś
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } wokognuśe trjeba
+smartwindow-assistant-error-rate-limit-body = Tuchylu pśewjele napšašowanjow.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Dalšny wopyt za { $seconds } sekundu.
+        [two] Dalšny wopyt za { $seconds } sekunźe.
+        [few] Dalšny wopyt za { $seconds } sekundy.
+       *[other] Dalšny wopyt za { $seconds } sekundow.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Funkcije KI nachylu njejsu k dispoziciji bźez konta
+smartwindow-assistant-error-guests-disabled-body = Jolic cośo to abo druge funkcije KI dalej wužywaś, pśizjawśo se abo załožćo konto { -mozilla-account-brand-name(capitalization: "sentence") }. Móžośo hyšći w { -smart-window-brand-name } pśeglědowaś.
+smartwindow-assistant-error-guest-pool-header = Funkcije KI tuchylu njejsu k dispoziciji bźez konta
+smartwindow-assistant-error-guest-pool-body = Wopytajśo pózdźej hyšći raz, pśizjawśo se abo załožćo konto { -mozilla-account-brand-name(capitalization: "sentence") }, aby něnto pókšacował.
+smartwindow-assistant-error-guest-budget-header = Dnjowny limit KI dojśpity
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Wužyte dopomnjeśa

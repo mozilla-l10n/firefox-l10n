@@ -26,6 +26,13 @@ places-history-age-last-days =
        *[other] Utolsó { $days } nap
     }
 places-history-age-this-month = Ez a hónap
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] { $months } hónapnál régebbi
+       *[other] { $months } hónapnál régebbi
+    }
 
 ##
 

@@ -132,8 +132,8 @@ customkeys-title-heading =
     .heading = Сочетания клавиш
 # Search is a verb, as in "search through shortcuts".
 customkeys-search-input =
-    .aria-label = Значки поисковых систем
-    .placeholder = Значки поисковых систем
+    .aria-label = Поиск сочетаний клавиш
+    .placeholder = Поиск сочетаний клавиш
 customkeys-description = Контролируйте, как вы перемещаетесь и взаимодействуете с { -brand-short-name }.
 customkeys-support-link-text = Узнать больше
 customkeys-reset-all-button = Восстановить по умолчанию
