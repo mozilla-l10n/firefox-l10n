@@ -3,6 +3,15 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Short descriptions of page load errors. In Firefox, these replace the
+## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
+## which other applications use.
+
+browser-neterror-short-desc-redirect-loop = { -brand-short-name } دۆزیویەتییەوە کە ڕاژەکار داواکاریی ئەم ناونیشانە وا ئاراستە دەکاتەوە کە هیچ کات تەواو ناکرێت.
+browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } نازانێت چۆن پەیوەندی بە ڕاژە بگرێت.
+browser-neterror-short-desc-net-reset = پەیوەندی گرتن بەم ڕاژەیەوە دیسانەوە ڕێک خرا کاتێک کە پەڕە دووبارە بار دەکرێتەوە.
+browser-neterror-short-desc-net-offline = { -brand-short-name } ئێستا لە دۆخی دەرهێڵدایە و ناتوانێت وێب بگەڕێت.
+
 ## Short descriptions of page load errors
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
