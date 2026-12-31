@@ -337,6 +337,9 @@ sidebar-syncedtabs-title = زبانه‌های دستگاه‌های دیگر
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = زبانه‌های باز
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = ابزارک‌های سفارشی
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -354,6 +357,34 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = پنجرهٔ { $winID }
 sidebar-bookmarks-title = نشانک‌ها
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = هم‌رسانی بازخورد
+# Opens the support page about custom widgets.
+widget-studio-menu-about = دربارهٔ ابزارک‌های سفارشی
+
+## Labels for the synced tabs panel
+
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = ساختن رونوشت در این دستگاه
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] رونوشت از پیوند گروه
+           *[other] رونوشت از { $linkCount } پیوند گروه
+        }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
 
 ## Context for closing synced tabs when hovering over the items
 
