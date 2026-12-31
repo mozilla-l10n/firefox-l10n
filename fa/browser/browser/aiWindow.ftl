@@ -856,3 +856,10 @@ smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } درخواست‌های اتصال شما را به‌طور موقت مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } این درخواست را به دلایل امنیتی مسدود کرد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
 smartwindow-tasks-history-error-request = { -smart-window-brand-name } نتوانست این درخواست را پردازش کند. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } به سقف استفادهٔ خود رسیده است. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } نیاز دارد به { -mozilla-account-brand-name(capitalization: "sentence") } خود وارد شوید، پس چیزی مقایسه نشد. پس از ورود، بررسی بعدی باید کار کند.
+smartwindow-tasks-history-error-content-extraction = این صفحه خوانده نشد؛ ممکن است جابه‌جا یا حذف شده باشد. نشانی ذخیره‌شده در این وظیفه را بررسی کنید.
+smartwindow-tasks-history-error-canceled = این بررسی را پیش از پایان متوقف کردید، پس چیزی مقایسه نشد.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name } هنگام اجرای این بررسی بسته شد، پس چیزی مقایسه نشد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.

@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = نمی‌توان داده‌های این وبگاه را خواند و تغییر داد
 origin-controls-state-quarantined = { -vendor-short-name } در این سایت اجازه نداده است
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = سازمان شما در این وبگاه اجازه نداده است
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } در این وبگاه اجازه نداده است
 origin-controls-state-always-on = همیشه می‌توان داده‌های این وبگاه را خواند و تغییر داد
 origin-controls-state-when-clicked = برای خواندن و تغییر داده‌ها مجوز لازم است
 origin-controls-state-hover-run-visit-only = فقط برای این بازدید اجرا شود

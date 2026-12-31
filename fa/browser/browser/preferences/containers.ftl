@@ -30,14 +30,22 @@ containers-window-update-settings3 =
 
 containers-site-window =
     .title = افزودن وب‌سایت
+containers-site-window-edit =
+    .title = ویرایش وبگاه
 containers-site-label =
     .label = وب‌سایت
     .placeholder = example.com
 containers-site-container-label =
     .label = کانتینر
+containers-site-include-subdomains =
+    .description = نمونه: blog.mozilla.org
+    .label = شامل زیردامنه‌ها
 containers-site-dialog =
     .buttonlabelaccept = ذخیره
     .buttonaccesskeyaccept = ذ
+# Shown below the website field when the typed website is not a host, or when
+# it is a URL that is not an http or https origin (for example, it has a path).
+containers-site-invalid-error2 = یک دامنه یا زیردامنهٔ معتبر وارد کنید، مانند example.com یا blog.example.com
 # Shown below the website field when the typed website is not a host, or when
 # it is a URL that does not use the https scheme.
 containers-site-invalid-error = یک وب‌سایت معتبر و امن وارد کنید

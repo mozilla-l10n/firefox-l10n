@@ -229,6 +229,9 @@ menu-history-undo-window-menu =
 # "Search" is a verb, as in "Search in History"
 menu-history-search =
     .label = ค้นหาประวัติ
+# "Search" is a verb, as in "Search in Tabs"
+menu-history-search-tabs =
+    .label = ค้นหาแท็บ
 
 ## Bookmarks Menu
 

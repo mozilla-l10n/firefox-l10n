@@ -1942,6 +1942,17 @@ newtab-seasonal-wallpaper-callout-winter-header = پس‌زمینه‌های ت�
 # of the calendar year. Do not refer to any other holiday, and keep winter and
 # New Year’s equally important.
 newtab-seasonal-wallpaper-callout-winter-message = حال‌وهوای دلخواهتان را برای روزهای برفی زمستان یا جشن‌های پرزرق‌وبرق سال نو انتخاب کنید.
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = پس‌زمینه‌های تازه، حال‌وهوای تابستان را می‌آورند
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = حال‌وهوای دلخواهتان را برای لذت بردن از آفتاب یا جشن گرفتن سال نو انتخاب کنید.
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = کاوش پس‌زمینه‌ها
 
 ## Strings for the Clock widget
 

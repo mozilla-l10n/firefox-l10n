@@ -155,6 +155,12 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> نحوه�
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> تنظیمات DNS روی HTTPS شما را کنترل می‌کند.
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension, in the new notifications settings
+# where the message carries no icon.
+# Variables:
+#   $name (string) - Name of the extension controlling the setting.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> این تنظیم را کنترل می‌کند.
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -1100,6 +1106,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = افزودن وب‌سایت
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = به‌همراه زیردامنه‌ها
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = ویرایش { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = حذف { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1966,6 +1983,28 @@ notifications-list-header-state = اجازه دادن به آگاهی‌ها
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = وبگاه‌ها
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = آگاهی‌های { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = برداشتن { $site }
+    .title = برداشتن
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .description = سازمان شما آن را مدیریت می‌کند.
+    .label = { $site }
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = این تنظیم را سازمان شما مدیریت می‌کند.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1995,6 +2034,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = همیشه
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = وقتی { -brand-short-name } باز است
 notifications-option-never =
     .label = هرگز
 # The website can send notifications. Used when notifications cannot be
@@ -2002,6 +2044,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = اجازه
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } روی «همیشه» تنظیم شد
+notifications-announce-allow = { $site } روی «اجازه» تنظیم شد
+notifications-announce-when-open = { $site } روی «وقتی { -brand-short-name } باز است» تنظیم شد
+notifications-announce-never = { $site } روی «هرگز» تنظیم شد
+notifications-announce-removed = { $site } برداشته شد
 
 ## Privacy Section - Data Collection
 
@@ -2187,6 +2241,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = استفاده از تحلیل‌گر پیش‌فرض DNS شما.
     .label = خاموش
+preferences-doh-advanced-button-on =
+    .description = DNS روی HTTPS روشن است.
+    .label = تنظیمات پیشرفته
+preferences-doh-advanced-button-off =
+    .description = DNS روی HTTPS خاموش است.
+    .label = تنظیمات پیشرفته
 preferences-doh-advanced-button =
     .label = تنظیمات پیشرفته
 preferences-doh-advanced-section =
@@ -2208,6 +2268,16 @@ preferences-doh-fallback-label =
     .label = در صورت در دسترس نبودن DNS امن همیشه به من هشدار بده
 preferences-doh-status-item-off =
     .message = ‏DNS روی HTTPS خاموش است
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS روی HTTPS خاموش است
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = DNS روی HTTPS خودکار هنوز در { $region } در دسترس نیست.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } نتوانست منطقهٔ شما را تشخیص دهد.
+preferences-doh-off-reason-user = شما در پایین «خاموش» را انتخاب کرده‌اید.
+preferences-doh-off-reason-manual = یکی از ترجیحات about:config تنظیم خودکار را نادیده می‌گیرد.
+preferences-doh-off-reason-pending = { -brand-short-name } هنوز در حال بررسی شبکهٔ شماست.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2241,6 +2311,14 @@ preferences-doh-custom-provider-label =
     .aria-label = نشانی یک ارائه‌دهندهٔ سفارشی را وارد کنید
 preferences-doh-header2 =
     .heading = ‏DNS روی HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-google = شبکهٔ شما Google SafeSearch را اجباری کرده است.
+preferences-doh-heuristic-youtube = شبکهٔ شما حالت محدود YouTube را اجباری کرده است.
+preferences-doh-heuristic-zscaler-canary = شبکهٔ شما از Zscaler Shift استفاده می‌کند.
+preferences-doh-heuristic-canary = شبکهٔ شما از { -brand-short-name } خواسته است از DNS روی HTTPS استفاده نکند.
 
 ## Connection and software security section
 

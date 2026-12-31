@@ -39,6 +39,7 @@ policy-ClearOnShutdown = پاک کردن داده‌های مرور هنگام �
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = فعال‌سازی توافق کلید CNSA 2.0 ML-KEM-1024 برای TLS.
+policy-CompressionDictionaryTransportEnabled = به‌کار انداختن یا ازکار انداختن کردن واژه‌نامه‌های فشرده‌سازی HTTP.
 policy-ContentAnalysis = فعال یا غیرفعال کردن اتصال به عامل جلوگیری از دست رفتن داده‌ها (DLP).
 policy-Cookies = مجاز یا مسدود کردن وب‌سایت‌ها در تنظیم کوکی‌ها.
 # Containers in this context is referring to container tabs in Firefox.
@@ -90,6 +91,9 @@ policy-EnableTrackingProtection = فعال یا غیرفعال کردن مسدو
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = فعال یا غیرفعال کردن Encrypted Media Extensions و امکان قفل کردن اختیاری آن.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = غیرفعال کردن هشدارهای مربوط به پسوند فایل برای انواع پرونده‌های مشخص‌شده در دامنه‌ها.
+policy-ExtensionInstallAllowlist = شناسه‌های افزونه‌هایی که از مسدودسازی همهٔ افزونه‌ها با «*» در فهرست مسدود نصب افزونه مستثنا هستند.
+policy-ExtensionInstallBlocklist = شناسه‌های افزونه‌هایی که نمی‌توان نصب کرد. برای مسدود کردن همهٔ افزونه‌ها از «*» استفاده کنید.
+policy-ExtensionInstallForcelist = شناسه‌های افزونه‌هایی که خودکار نصب می‌شوند و نمی‌توان آن‌ها را ازکار بیندازید یا حذف کرد.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
