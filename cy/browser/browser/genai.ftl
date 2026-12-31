@@ -80,8 +80,15 @@ genai-shortcut-copy-confirmation = Wedi'i gopïo
 genai-shortcut-more-actions-button =
     .aria-label = Rhagor o ddewisiadau
     .tooltiptext = Rhagor o ddewisiadau
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = Gweithrediadau ar gyfer y testun dewiswyd
 genai-more-actions-panel =
     .aria-label = Dewiswch pa gamau i'w dangos
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = Dangos pan fyddwch chi'n dewis testun:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = Gofyn i { $provider }

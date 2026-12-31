@@ -59,13 +59,13 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = Dyw nodweddion AI ddim ar gael dros dro heb gyfrif
-smartwindow-assistant-error-guests-disabled-body = Mewngofnodwch neu crëwch { -mozilla-account-brand-name(capitalization: "sentence") } i barhau i ddefnyddio hwn a nodweddion AI eraill. Gallwch bori yn { -smart-window-brand-name } o hyd.
+smartwindow-assistant-error-guests-disabled-body = Mewngofnodwch neu greu { -mozilla-account-brand-name(capitalization: "sentence") } i barhau i ddefnyddio hwn a nodweddion AI eraill. Gallwch bori yn { -smart-window-brand-name } o hyd.
 smartwindow-assistant-error-guest-pool-header = Dyw nodweddion AI ddim ar gael heb gyfrif ar hyn o bryd
-smartwindow-assistant-error-guest-pool-body = Ceisiwch eto yn nes ymlaen, neu mewngofnodi neu crëu { -mozilla-account-brand-name(capitalization: "sentence") } i ddal ati nawr.
+smartwindow-assistant-error-guest-pool-body = Ceisiwch eto yn nes ymlaen, neu fewngofnodi neu greu { -mozilla-account-brand-name(capitalization: "sentence") } i ddal ati nawr.
 smartwindow-assistant-error-guest-budget-header = Wedi cyrraedd terfyn AI dyddiol
 # Variables:
 #   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
-smartwindow-assistant-error-guest-budget-body = Heb gyfrif, mae gan nodweddion AI derfyn dyddiol. Ceisiwch eto ymhen  { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, neu mewngofnodi neu creu { -mozilla-account-brand-name(capitalization: "sentence") } i barhau .
+smartwindow-assistant-error-guest-budget-body = Heb gyfrif, mae gan nodweddion AI derfyn dyddiol. Ceisiwch eto ymhen  { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, neu fewngofnodi neu greu { -mozilla-account-brand-name(capitalization: "sentence") } i barhau .
 
 ## Assistant Message footer
 

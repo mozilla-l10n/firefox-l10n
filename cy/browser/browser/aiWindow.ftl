@@ -231,7 +231,7 @@ fxa-signout-dialog-body-aiwindow = Bydd data wedi'i gydweddu'n aros yn eich cyfr
 
 smartwindow-guests-disabled-notification =
     .heading = Nid yw nodweddion AI ar gael dros dro heb gyfrif.
-    .message = Mewngofnodwch neu crëwch { -mozilla-account-brand-name(capitalization: "sentence") } i barhau i'w defnyddio. Gallwch chi bori yn { -smart-window-brand-name } o hyd.
+    .message = Mewngofnodwch neu greu { -mozilla-account-brand-name(capitalization: "sentence") } i barhau i'w defnyddio. Gallwch chi bori yn { -smart-window-brand-name } o hyd.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Mewngofnodi
 

@@ -55,6 +55,9 @@ smartwindow-assistant-error-guests-disabled-body = Entre na sua { -mozilla-accou
 smartwindow-assistant-error-guest-pool-header = No momento, recursos de inteligência artificial não estão disponíveis sem acessar uma conta
 smartwindow-assistant-error-guest-pool-body = Tente novamente mais tarde, ou entre na sua{ -mozilla-account-brand-name } ou crie uma para continuar agora.
 smartwindow-assistant-error-guest-budget-header = Você atingiu o limite diário de uso de inteligência artificial
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Sem uma conta, os recursos de inteligência artificial têm um limite diário. Tente novamente às { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, ou entre na sua { -mozilla-account-brand-name(capitalization: "sentence") } ou crie uma para continuar agora .
 
 ## Assistant Message footer
 
