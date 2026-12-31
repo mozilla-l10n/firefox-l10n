@@ -80,6 +80,9 @@ genai-shortcut-copy-confirmation = Kopiatuta
 genai-shortcut-more-actions-button =
     .aria-label = Aukera gehiago
     .tooltiptext = Aukera gehiago
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = Hautatutako testuarentzako ekintzak
 genai-more-actions-panel =
     .aria-label = Aukeratu zein ekintza erakutsi behar diren
 # Header above a list of toggles that choose which actions (Ask AI, Search,
