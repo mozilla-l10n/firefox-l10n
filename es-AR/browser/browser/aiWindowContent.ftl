@@ -53,6 +53,9 @@ smartwindow-assistant-error-guests-disabled-body = Inicie sesión o cree una { -
 smartwindow-assistant-error-guest-pool-header = Las funciones de IA no están disponibles sin una cuenta en este momento
 smartwindow-assistant-error-guest-pool-body = Intente nuevamente  más tarde, inicie sesión ocreáe una { -mozilla-account-brand-name(capitalization: "sentence") } para continuar ahora.
 smartwindow-assistant-error-guest-budget-header = Límite diario de IA alcanzado
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Sin una cuenta, las funciones de IA tienen un límite diario. Intente nuevamente a las { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, inicie sesión o cree una { -mozilla-account-brand-name(capitalization: "sentence") } para continuar ahora.
 
 ## Assistant Message footer
 
