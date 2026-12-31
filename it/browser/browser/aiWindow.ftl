@@ -877,3 +877,4 @@ smartbar-command-watch-description = Ricevi una notifica quando le pagine cambia
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Altri tipi di attività saranno disponibili a breve
+
