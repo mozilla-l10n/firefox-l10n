@@ -3,6 +3,12 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 # NOTE: New strings should use the about-logins- prefix.
 
+about-logins-page-title-name = تێپەڕەوشەکان
+about-logins-login-filter2 =
+    .key = F
+    .placeholder = گەڕان بۆ وشەکانی تێپەڕبوون
+create-login-button =
+    .title = زیادکردنی وشەی تێپەڕبوون
 fxaccounts-sign-in-text = وشەی تێپەڕەکەت لە ئامێرەکانی ترەوە بەدەستبهێنە
 fxaccounts-sign-in-sync-button = بۆ هاوکاتکردن بچۆژوورەوە
 fxaccounts-avatar-button =
@@ -15,6 +21,8 @@ menu =
 # This menuitem is only visible on Windows and macOS
 about-logins-menu-menuitem-import-from-another-browser = هێنان لە وێبگەڕی ترەوە...
 about-logins-menu-menuitem-import-from-a-file = هێنان لە پەڕگەوە...
+about-logins-menu-menuitem-export-logins2 = هەناردەکردنی تێپەڕەوشەکان...
+about-logins-menu-menuitem-remove-all-logins2 = سڕینەوەی هەموو وشەکانی تێپەڕبوون...
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] هەڵبژاردەکان
@@ -26,6 +34,21 @@ about-logins-menu-menuitem-help = یارمەتی
 
 login-list =
     .aria-label = چوونەژوورەوە وەکو داواکردنی گەڕانە
+# Variables
+#   $count (number) - Number of logins
+login-list-count2 =
+    { $count ->
+        [one] { $count } تێپەڕەوشە
+       *[other] { $count } تێپەڕەوشەکان
+    }
+# Variables
+#   $count (number) - Number of filtered logins
+#   $total (number) - Total number of logins
+login-list-filtered-count2 =
+    { $total ->
+        [one] { $count } لە { $total } تێپەڕەوشە
+       *[other] { $count } لە { $total } تێپەڕەوشەکان
+    }
 login-list-sort-label-text = ڕێکی بەپێی:
 login-list-name-option = ناو(A-Z)
 login-list-name-reverse-option = ناو (Z-A)
@@ -34,8 +57,11 @@ login-list-username-reverse-option = بەکاربەر (ی-ا)
 about-logins-login-list-alerts-option = ئاگادارییەکان
 login-list-last-changed-option = دووا دەستکاری
 login-list-last-used-option = دووا بەکارهێنان
+login-list-intro-title2 = هیچ وشەی تێپەڕبوونێک پاشەکەوت نەکراوە
 login-list-intro-description = کاتێک وشەی تێپەڕ پاشەکەوت دەکەی لە { -brand-product-name }، لێرە دەردەکەوێت.
+about-logins-login-list-empty-search-title2 = هیچ وشەی تێپەڕبوونێک نەدۆزرایەوە
 about-logins-login-list-empty-search-description = هیچ ئەنجامێک بۆ ئەو گەڕانەی تۆ نیە
+login-list-item-title-new-login2 = زیادکردنی تێپەڕەوشەی نوێ
 login-list-item-subtitle-missing-username = (بێ نازناو)
 about-logins-list-item-breach-icon =
     .title = ماڵپەڕی پێشێلکراو
@@ -50,6 +76,8 @@ about-logins-list-section-week = کۆتا 7 ڕۆژ
 
 ## Introduction screen
 
+about-logins-login-intro-heading-message = تێپەڕەوشەکانت لە شوێنێکی سەلامەتدا پاشەکەوت بکە
+login-intro-description2 = هەموو تێپەڕەوشەکانت کە لە { -brand-product-name } پاشەکەوتیان دەکەیت، کۆدکراون. هەروەها چاودێری پێشێلکارییەکان دەکەین و ئەگەر کاریگەری لەسەرت هەبێت ئاگادارت دەکەینەوە. <a data-l10n-name="breach-alert-link">زیاتر بزانە</a>
 login-intro-instructions-fxa-settings = بڕۆ بۆ ڕێکخستنەکان > هاوکاتکردن > هاوکاتکردن داگیرسێنە > چوارگۆشەکەی چوونەژوورەوە و تێپەڕەوشەکان هەڵبژێرە
 login-intro-instructions-fxa-passwords-help = سەردانی <a data-l10n-name="passwords-help-link"> بکە هاوکاریی تێپەڕەوشەکان </a> بکە بۆ یارمەتیی زیاتر.
 

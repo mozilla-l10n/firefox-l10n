@@ -85,4 +85,10 @@ aboutDialog-version-nightly = { $version }({ $isodate })({ $bits }-بت)
 # Variables:
 #   $version (String): version of Firefox, e.g. 66.0.1
 #   $arch (String): name of the architecture (arm, aarch64, etc.)
-aboutdialog-version-arch = وەشانی { $version } ({ $arch })
+aboutdialog-version-arch = { $version } ({ $arch })
+# Example of resulting string: 131.0a1 (2024-08-27) (aarch64)
+# Variables:
+#   $version (String): version of Firefox for Nightly builds, e.g. 66.0a1
+#   $isodate (String): date in ISO format, e.g. 2019-01-16
+#   $arch (String): name of the architecture (arm, aarch64, etc.)
+aboutdialog-version-arch-nightly = { $version } ({ $isodate }) ({ $arch })
