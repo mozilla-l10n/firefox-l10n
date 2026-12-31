@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Vérification de l’accès à { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Simplifiez vos tâches quotidiennes
+smartwindow-tou-intro = { -smart-window-brand-name } utilise l’IA pour répondre à vos questions, remplir les formulaires plus rapidement, trouver de meilleurs prix et bien plus. Nous n’entraînons pas des modèles d’IA sur ce que vous faites ici.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = En continuant, vous acceptez les <a data-l10n-name="terms_of_use">Conditions d’utilisation</a> et la <a data-l10n-name="privacy_notice">Politique de confidentialité</a> de { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = En continuant, vous acceptez les <a data-l10n-name="firefox_terms_of_use">Conditions d’utilisation</a> et la <a data-l10n-name="firefox_privacy_notice">Politique de confidentialité</a> de { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = En continuant, vous acceptez :
+smartwindow-tou-terms-firefox-links = { -brand-product-name } les <a data-l10n-name="firefox_terms_of_use">Conditions d’utilisation</a> et la <a data-l10n-name="firefox_privacy_notice">Politique de confidentialité</a> de { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = les <a data-l10n-name="terms_of_use">Conditions d’utilisation</a> et la <a data-l10n-name="privacy_notice">Politique de confidentialité</a> de { -smart-window-brand-name }
+smartwindow-tou-continue = Continuer
+smartwindow-tou-cancel = Annuler
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Passer en mode { -smart-window-brand-name(form: "upper-singular") }

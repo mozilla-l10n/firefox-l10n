@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Verifierar åtkomst till { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Gör vardagliga sysslor enklare
+smartwindow-tou-intro = { -smart-window-brand-name } använder AI för att svara på dina frågor, fylla i formulär snabbare, hitta bättre priser och mer. Vi tränar inte AI-modeller om vad du gör här.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Genom att fortsätta godkänner du { -smart-window-brand-name }s <a data-l10n-name="terms_of_use">användarvillkor</a> och <a data-l10n-name="privacy_notice">sekretesspolicy</a>.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Genom att fortsätta godkänner du { -brand-product-name }s <a data-l10n-name="firefox_terms_of_use">användarvillkor</a> och <a data-l10n-name="firefox_privacy_notice">sekretesspolicy</a>.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Genom att fortsätta godkänner du:
+smartwindow-tou-terms-firefox-links = { -brand-product-name }s <a data-l10n-name="firefox_terms_of_use">användarvillkor</a> och <a data-l10n-name="firefox_privacy_notice">sekretesspolicy</a>
+smartwindow-tou-terms-smartwindow-links = { -smart-window-brand-name }s <a data-l10n-name="terms_of_use">användarvillkor</a> och <a data-l10n-name="privacy_notice">sekretesspolicy</a>
+smartwindow-tou-continue = Fortsätt
+smartwindow-tou-cancel = Avbryt
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Byt till { -smart-window-brand-name }

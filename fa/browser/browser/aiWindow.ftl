@@ -590,6 +590,16 @@ smartwindow-tasks-notification-expired-max-age-body =
        *[other] این وظیفه پس از { $days } روز خودکار متوقف شد. هر زمان می‌توانید آن را از سر بگیرید.
     }
 smartwindow-tasks-notification-resume = ازسرگیری
+# Desktop notification shown when a task's check could not run at all, for
+# example because the page could not be loaded. The task's name is the
+# notification title, so the body does not repeat it.
+smartwindow-tasks-notification-error-body = این وظیفه اجرا نشد. آن را بررسی کنید.
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+smartwindow-tasks-form-name =
+    .label = نام وظیفه
 
 ## Error Messages - Validation and error messages for task alert creation
 
