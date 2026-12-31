@@ -232,6 +232,13 @@ fxa-signout-dialog-body-aiwindow = Bydd data wedi'i gydweddu'n aros yn eich cyfr
 smartwindow-guests-disabled-notification =
     .heading = Nid yw nodweddion AI ar gael dros dro heb gyfrif.
     .message = Mewngofnodwch neu crëwch { -mozilla-account-brand-name(capitalization: "sentence") } i barhau i'w defnyddio. Gallwch chi bori yn { -smart-window-brand-name } o hyd.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Mewngofnodi
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Wrthi'n gwirio mynediad i { -smart-window-brand-name }
 
 ## Smart Window Toggle Button (in-page)
 

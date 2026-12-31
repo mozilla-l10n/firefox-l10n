@@ -644,3 +644,30 @@ smartwindow-tasks-details-schedule-weekly-saturday = بررسی هفتگی، ش�
 
 smartwindow-tasks-status-active = فعال
 smartwindow-tasks-status-paused = متوقف
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] { $count } وظیفهٔ پایش فعال دارید که سقف کنونی است. برای ساختن وظیفهٔ جدید، به <a data-l10n-name="tasks">about:smartwindowtasks</a> بروید و وظیفه‌ای را که دیگر لازم ندارید حذف کنید.
+       *[other] { $count } وظیفهٔ پایش فعال دارید که سقف کنونی است. برای ساختن وظیفهٔ جدید، به <a data-l10n-name="tasks">about:smartwindowtasks</a> بروید و وظیفه‌ای را که دیگر لازم ندارید حذف کنید.
+    }
+smartwindow-tasks-chat-setup = بیایید وظیفه‌ای برای زیر نظر گرفتن این صفحه بسازیم. هرچه جزئیات بیشتری دربارهٔ آنچه دنبالش هستید بگویید، بهتر است.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    نمی‌توانم این صفحه را زیر نظر بگیرم؛ پایش فقط روی صفحه‌های عادی وب کار می‌کند، نه صفحه‌های خود { -brand-short-name }.<br/>
+    صفحه‌ای را که می‌خواهید بررسی شود بگشایید و آنجا { $command } را بنویسید.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = پایش صفحه

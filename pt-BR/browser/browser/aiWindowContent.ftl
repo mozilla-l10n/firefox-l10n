@@ -47,6 +47,15 @@ smartwindow-assistant-error-rate-limit-countdown =
        *[other] Vai tentar novamente em { $seconds } segundos.
     }
 
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Os recursos de inteligência artificial estão temporariamente indisponíveis sem acessar uma conta
+smartwindow-assistant-error-guests-disabled-body = Entre na sua { -mozilla-account-brand-name } ou crie uma para continuar usando este e outros recursos de inteligência artificial. Você ainda pode navegar em { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = No momento, recursos de inteligência artificial não estão disponíveis sem acessar uma conta
+smartwindow-assistant-error-guest-pool-body = Tente novamente mais tarde, ou entre na sua{ -mozilla-account-brand-name } ou crie uma para continuar agora.
+smartwindow-assistant-error-guest-budget-header = Você atingiu o limite diário de uso de inteligência artificial
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Memórias usadas
