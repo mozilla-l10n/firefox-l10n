@@ -66,6 +66,16 @@ webext-imported-addons = تەواوکردنی دامەزراندنی ئەو پێ
 addon-removal-title = { $name } بسڕدرێتەوە؟
 addon-removal-button = بیسڕەوە
 addon-removal-abuse-report-checkbox = ئەم پێوەکراوە ڕاپۆرت بکە بۆ { -vendor-short-name }
+# "it" refers to the local AI model that is paired to the AI feature
+addon-mlmodel-removal-body = ئەگەر ئەو تایبەتمەندیە یان ئەو پێوەکراوانە بەکاربهێنیت کە ئەم مۆدێلە بەکاریدەهێنن، دووبارە زیاد دەکرێتەوە.
+# Variables:
+#   $addonCount (Number): the number of add-ons being downloaded
+addon-downloading-and-verifying =
+    { $addonCount ->
+        [1] داگرتن و پشتڕاستکردنەوەی پێوەکراو…
+        [one] داگرتن و پشتڕاستکردنەوەی { $addonCount } پێوەکراو…
+       *[other] داگرتن و پشتڕاستکردنەوەی { $addonCount } پێوەکراو…
+    }
 addon-download-verifying = دەسەلمێندرێت
 addon-install-cancel-button =
     .label = پاشگەزبوونەوە
@@ -73,3 +83,51 @@ addon-install-cancel-button =
 addon-install-accept-button =
     .label = زیادکردن
     .accesskey = A
+
+## Variables:
+##   $addonCount (Number): the number of add-ons being installed
+
+addon-confirm-install-message =
+    { $addonCount ->
+        [1] ئەم ماڵپەڕە دەیەوێت پێوەکراوێک لە { -brand-short-name } دابمەزرێنێت:
+        [one] ئەم ماڵپەڕە دەیەوێت { $addonCount } پێوەکراو لە { -brand-short-name } دابمەزرێنێت:
+       *[other] ئەم ماڵپەڕە دەیەوێت { $addonCount } پێوەکراو لە { -brand-short-name } دابمەزرێنێت:
+    }
+addon-confirm-install-unsigned-message =
+    { $addonCount ->
+        [1] ئاگاداربە: ئەم ماڵپەڕە دەیەوێت پێوەکراوێکی پشتڕاستنەکراوە لە { -brand-short-name } دابمەزرێنێت. لەسەر مەترسیی خۆت بەردەوام بە.
+        [one] ئاگاداربە: ئەم ماڵپەڕە دەیەوێت { $addonCount } پێوەکراوی پشتڕاستنەکراوە لە { -brand-short-name } دابمەزرێنێت. لەسەر مەترسیی خۆت بەردەوام بە.
+       *[other] ئاگاداربە: ئەم ماڵپەڕە دەیەوێت { $addonCount } پێوەکراوی پشتڕاستنەکراوە لە { -brand-short-name } دابمەزرێنێت. لەسەر مەترسیی خۆت بەردەوام بە.
+    }
+# Variables:
+#   $addonCount (Number): the number of add-ons being installed (at least 2)
+addon-confirm-install-some-unsigned-message =
+    { $addonCount ->
+        [one] ئاگاداربە: ئەم ماڵپەڕە دەیەوێت { $addonCount } پێوەکراو لە { -brand-short-name } دابمەزرێنێت، کە هەندێکیان پشتڕاستنەکراون. لەسەر مەترسیی خۆت بەردەوام بە.
+       *[other] ئاگاداربە: ئەم ماڵپەڕە دەیەوێت { $addonCount } پێوەکراو لە { -brand-short-name } دابمەزرێنێت، کە هەندێکیان پشتڕاستنەکراون. لەسەر مەترسیی خۆت بەردەوام بە.
+    }
+
+## Add-on install errors
+## Variables:
+##   $addonName (String): the add-on name.
+
+addon-install-error-network-failure = پێوەکراوەکە دانەگیرا بەهۆی پچڕانی هێڵی پەیوەندییەوە.
+addon-install-error-incorrect-hash = پێوەکراوەکە دانەمەزرا چونکە لەگەڵ ئەو پێوەکراوە ناگونجێت کە { -brand-short-name } چاوەڕوانی دەکرد.
+addon-install-error-corrupt-file = ئەو پێوەکراوەی لەم ماڵپەڕەوە داگیراوە دانەمەزرا چونکە پێدەچێت تێکشکاو بێت.
+addon-install-error-file-access = { $addonName } دانەمەزرا چونکە { -brand-short-name } ناتوانێت دەستکاریی پەڕگەی پێویست بکات.
+addon-install-error-not-signed = { -brand-short-name } ڕێگری لەم ماڵپەڕە کرد لە دامەزراندنی پێوەکراوێکی پشتڕاستنەکراوە.
+addon-install-error-invalid-domain = پێوەکراوی { $addonName } ناتوانرێت لەم شوێنەوە دابمەزرێنرێت.
+addon-install-error-no-addon-name-file-access = پێوەکراوەکە دانەمەزرا چونکە { -brand-short-name } ناتوانێت دەستکاریی پەڕگەی پێویست بکات.
+addon-local-install-error-network-failure = ئەم پێوەکراوە دانەمەزرا بەهۆی هەڵەیەکی سیستەمی پەڕگەوە.
+addon-local-install-error-incorrect-hash = ئەم پێوەکراوە دانەمەزرا چونکە لەگەڵ ئەو پێوەکراوە ناگونجێت کە { -brand-short-name } چاوەڕوانی دەکرد.
+addon-local-install-error-corrupt-file = ئەم پێوەکراوە دانەمەزرا چونکە پێدەچێت تێکشکاو بێت.
+addon-local-install-error-file-access = { $addonName } دانەمەزرا چونکە { -brand-short-name } ناتوانێت دەستکاریی پەڕگەی پێویست بکات.
+addon-local-install-error-not-signed = ئەم پێوەکراوە دانەمەزرا چونکە پشتڕاست نەکراوەتەوە.
+addon-local-install-no-addon-name-error-file-access = پێوەکراوەکە دانەمەزرا چونکە { -brand-short-name } ناتوانێت دەستکاریی پەڕگەی پێویست بکات.
+# Variables:
+#   $appVersion (String): the application version.
+addon-install-error-incompatible = { $addonName } دانەمەزرا چونکە لەگەڵ { -brand-short-name } { $appVersion } ناگونجێت.
+addon-install-error-hard-blocked = { $addonName } پێشێلی یاساکانی Mozilla دەکات و ناتوانرێت لەسەر { -brand-short-name } دابمەزرێنرێت.
+addon-install-error-soft-blocked2 = { $addonName } سنووردار کراوە و ناتوانرێت لەسەر { -brand-short-name } دابمەزرێنرێت.
+# Enterprise policies is a feature aimed at system administrators who want to deploy custom settings for Firefox.
+addon-install-error-admin-install-only = تۆ ناتوانیت وەک بەکارهێنەرێک { $addonName } دابمەزرێنیت، تەنها لەلایەن دامەزراوەیەکەوە دەتوانرێت دابمەزرێنرێت کە سیاسەتەکانی کۆمپانیا بەکاردەهێنێت.
