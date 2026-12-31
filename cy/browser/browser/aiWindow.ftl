@@ -240,6 +240,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Wrthi'n gwirio mynediad i { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Newid i { -smart-window-brand-name }
@@ -286,6 +290,10 @@ firefoxview-chats-empty-header = Ewch nôl i'ch sgyrsiau
 firefoxview-chats-empty-description = Wrth i chi ddefnyddio { -smart-window-brand-name }, bydd eich sgyrsiau'n cael eu cadw yma.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -410,6 +418,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Mae'n gweithio ochr yn ochr â chi i wneud pethau.
     Cynllunio, cymharu, archwilio, a mwy.
+smartwindow-firstrun-title = Dyma'r lle i'w addasu ar eich cyfer
+smartwindow-firstrun-subtitle = Gallwch osod { -smart-window-brand-name } fel sydd orau i chi. Gwnewch newidiadau unrhyw bryd yn y gosodiadau.
 smartwindow-onboarding-title = Dyma'r lle i'w addasu ar eich cyfer
 smartwindow-onboarding-subtitle = Gallwch osod { -smart-window-brand-name } fel sydd orau i chi. Gwnewch newidiadau unrhyw bryd yn y gosodiadau.
 smartwindow-onboarding-model-label = Dewis eich model AI
