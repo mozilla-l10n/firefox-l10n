@@ -45,11 +45,17 @@ aiwindow-input-cta-menu-label-search = { $searchEngineName } සමඟ සොය
 aiwindow-input-cta-menu-label-search-with = මෙය සමඟ සොයන්න:
 aiwindow-input-cta-search-submenu-header = සොයන්න
 
+## Smartbar
+
+
 ## Mentions
 
 smartbar-mentions-list-no-results-label = ප්‍රතිඵල හමු නොවුණි
 smartbar-mentions-list-tab-groups-label = මෑත සමූහ
 smartbar-mentions-list-recent-tabs-label = මෑත පටිති
+
+## Context mentions menu toggle button
+
 
 ## Website Chip
 
@@ -71,10 +77,26 @@ aiwindow-input-model-select-button-label-custom = අභිරුචි
 # Auto lets Smart Window pick the model for each request.
 aiwindow-input-model-select-button-label-auto = ස්වයං
 
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+
+## Firstrun memories onboarding
+
+
+## Firstrun set as default onboarding
+
+
 ## Ask Toolbar Button
 
 smartwindow-ask-button =
     .label = අසන්න
+
+## Memories toggle button
+
+
+## New Chat Button
+
 
 ## Close Sidebar Button
 
@@ -105,6 +127,21 @@ aiwindow-fullpage-more =
     .label = තව
     .title = තව
 
+## Sign out dialog
+
+
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } වෙත මාරු වන්න
@@ -121,6 +158,10 @@ smartwindow-footer-history =
 
 smartwindow-disclaimer = AI වලට වැරදි විය හැකිය.
 
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+
 ## Variables:
 ##   $date (string) - Date to be formatted based on locale
 
@@ -128,6 +169,19 @@ firefoxview-chat-date-today = අද - { DATETIME($date, dateStyle: "full") }
 firefoxview-chat-date-yesterday = ඊයේ - { DATETIME($date, dateStyle: "full") }
 firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
 firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+
+## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
+
+
+## Clear browsing data dialog
+
 
 ## Natural Language Interactions
 
@@ -168,6 +222,9 @@ aiwindow-feedback-submit = යොමන්න
 aiwindow-feedback-cancel = අවලංගු
 aiwindow-feedback-reason-other = වෙනත්
 
+## Smart Window ai-chat-grid
+
+
 ## Smart Window new-tab conversation starters
 ## These are short suggested user queries used to prompt the AI assistant when clicked on.
 ## They then become the first message in the conversation.
@@ -188,6 +245,7 @@ aiwindow-starter-dismiss =
 
 ## Single-page onboarding
 
+smartwindow-firstrun-title = ඔබගේ කරගන්න
 smartwindow-onboarding-title = ඔබගේ කරගන්න
 smartwindow-onboarding-model-auto = ස්වයං
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
@@ -229,3 +287,66 @@ ai-smart-form-fill-error-try-again-description = යමක් වැරදී �
 ai-smart-form-fill-error-description = යමක් වැරදී ඇත. ආකෘතිපත්‍ර ක්‍ෂේත්‍රයක් තෝරා මූලාශ්‍රවලින් පුරවන්න තේරීමෙන් නැවත උත්සාහ කළ හැකිය.
 ai-smart-form-fill-try-again-button =
     .label = නැවත
+
+## AI Tasks Toolbar Panel
+
+
+## AI Tasks
+
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+
+## Day labels for dropdown list for weekly scheduling
+
+
+## Task Alert Actions - Button labels for task alert management
+
+
+## Dialog Headers - Titles for task alert dialogs
+
+
+## Page Content - Strings displayed on the task alerts page
+
+
+## Error Messages - Validation and error messages for task alert creation
+
+
+## Accessibility - ARIA labels and accessibility text
+
+
+## Task Alert Display - Strings used when displaying task alert details
+
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+
+## Status chip shown on a task
+
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+
+## Alert deletion confirmation
+
+
+## Used in the header to show the last check result
+
+
+## Used in the history table as a simple status badge
+
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
