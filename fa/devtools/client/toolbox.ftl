@@ -61,3 +61,4 @@ toolbox-local-mode-notice-always-hide = دیگر این را نشان نده
 toolbox-onboarding-page-title = با احتیاط پیش بروید
 toolbox-onboarding-page-message = ابزارهای توسعه‌دهنده را باید با احتیاط به کار برد، چون ممکن است بر امنیت شما اثر بگذارند.
 toolbox-onboarding-page-checkbox-label = وقتی می‌خواهم ابزارهای توسعه‌دهنده را بگشایم هشدار بده
+toolbox-onboarding-page-accept-button = پذیرش خطر و گشودن ابزارهای توسعه‌دهندگان

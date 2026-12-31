@@ -148,3 +148,11 @@ a11y-android-role-superscript = بالانگاشت
 a11y-android-heading-level = درجهٔ سرایند { $level }
 a11y-android-state-required = مورد نیاز
 a11y-android-state-partially-checked = تا حدی علامت‌خورده
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
+
+# The Command modifier key on Apple keyboards (mapped from ARIA "Meta").
+a11y-key-command = Command
+# The Option modifier key on Apple keyboards (mapped from ARIA "Alt").
+a11y-key-option = Option
