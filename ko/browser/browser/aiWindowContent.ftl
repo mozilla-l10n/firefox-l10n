@@ -27,6 +27,24 @@ smartwindow-retry-btn = 다시 시도
 smartwindow-clear-btn = 새 채팅
 smartwindow-signin-btn = 로그인
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name }에 잠시 시간이 필요합니다
+smartwindow-assistant-error-rate-limit-body = 현재 요청이 너무 많습니다.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown = { $seconds }초 후에 다시 시도하세요.
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = 계정 없이는 AI 기능을 일시적으로 사용할 수 없음
+smartwindow-assistant-error-guests-disabled-body = AI 기능을 계속 사용하려면 로그인하거나 { -mozilla-account-brand-name(capitalization: "sentence") }을 만드세요. { -smart-window-brand-name }에서는 탐색을 계속할 수 있습니다.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = 기억 기능 사용됨
