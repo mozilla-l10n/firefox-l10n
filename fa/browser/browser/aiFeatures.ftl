@@ -7,6 +7,25 @@ smart-window-block-title = مسدود کردن { -smart-window-brand-name }؟
 smart-window-block-description-both = این کار گپ‌ها و حافظه‌های مربوط به { -smart-window-brand-name } را حذف خواهد کرد.
 smart-window-block-description-chats = این کار گپ‌های مربوط به { -smart-window-brand-name } را حذف خواهد کرد.
 smart-window-block-description-memories = این کار حافظه‌های مربوط به { -smart-window-brand-name } را حذف خواهد کرد.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = ابزارک‌هایی بسازید و به صفحهٔ اصلی یا نوار کناری خود بیفزایید. برای حفظ حریم خصوصی شما، Mozilla به ابزارک‌هایتان دسترسی ندارد.
+    .label = ابزارک‌های سفارشی
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = ابزارک‌های سفارشی
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = ابزارک‌های سفارشی
 ai-window-features-group =
     .description = با یک دستیار داخلی سؤال بپرسید، صفحه‌ها را مقایسه کنید و پیشنهادهای شخصی‌سازی‌شده دریافت کنید.
     .label = { -smart-window-brand-name }

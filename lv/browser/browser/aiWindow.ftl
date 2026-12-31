@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Sinhronizētie dati paliks jūsu kontā. Atvērt { -smart-window-brand-name(plural-form: "true") } pārslēgsies uz klasisko logu.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = MI iespējas bez konta īslaicīgi nav pieejams.
+    .message = Jāpiesakās vai jāizveido { -mozilla-account-brand-name(capitalization: "sentence") } konts, lai turpinātu tās izmantot. Joprojām vari pārlūkot { -smart-window-brand-name }.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Pieteikties
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Apliecina piekļuvi { -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Pārslēgties uz { -smart-window-brand-name }

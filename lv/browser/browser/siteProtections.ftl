@@ -41,7 +41,7 @@ tracking-protection-icon-no-trackers-detected-container =
 ##   $host (String): the site's hostname
 
 # Header of the Protections Panel.
-protections-header = Aizsardzība vietnei { $host }
+protections-header = { $host } aizsardzība
 
 ## Blocking and Not Blocking sub-views in the Protections Panel
 

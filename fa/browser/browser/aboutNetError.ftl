@@ -33,3 +33,9 @@ browser-neterror-short-desc-net-timeout = دریافت پاسخ از کارگز�
 
 browser-neterror-short-desc-connection-failure = { -brand-short-name } نمی‌تواند با کارساز { $hostAndPort } اتصال برقرار کند.
 browser-neterror-short-desc-net-interrupt = هنگام دریافت پرونده، اتصال به { $hostAndPort } به صورت غیر منتظره پایان یافت.
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+browser-neterror-short-desc-unknown-protocol-found = { -brand-short-name } نمی‌داند این نشانی را چگونه بگشاید، چون یکی از این پروتکل‌ها ({ $protocols }) به هیچ برنامه‌ای مرتبط نیست یا در این موقعیت مجاز نیست.

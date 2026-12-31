@@ -49,6 +49,18 @@ smartwindow-assistant-error-rate-limit-countdown =
        *[other] Atkārtots mēģinājums pēc { $seconds } sekundēm.
     }
 
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = MI iespējas bez konta īslaicīgi nav pieejams
+smartwindow-assistant-error-guests-disabled-body = Jāpiesakās vai jāizveido { -mozilla-account-brand-name(capitalization: "sentence") } konts, lai turpinātu izmantot šo un citas MI iespējas. Joprojām vari pārlūkot { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = Pašlaik MI iespējas nav pieejamas bez konta.
+smartwindow-assistant-error-guest-pool-body = Jāmēģina atkal vēlāk vai jāpiesakās vai jāizveido { -mozilla-account-brand-name(capitalization: "sentence") } konts, lai tagad turpinātu.
+smartwindow-assistant-error-guest-budget-header = Sasniegts dienas MI ierobežojums
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Bez konta MI iespējām ir dienas ierobežojums. Mēģini atkal { DATETIME($resetTime, hour: "numeric", minute: "numeric") } vai piesakies vai izveido { -mozilla-account-brand-name(capitalization: "sentence") } kontu, lai tagad turpinātu!
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Izmantotās atmiņas
