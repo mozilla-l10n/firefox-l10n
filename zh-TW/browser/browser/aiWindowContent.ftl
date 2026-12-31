@@ -45,6 +45,7 @@ smartwindow-assistant-error-rate-limit-countdown = 請稍候 { $seconds } 秒，
 smartwindow-assistant-error-guests-disabled-header = 未登入帳號時，暫時無法使用 AI 功能
 smartwindow-assistant-error-guests-disabled-body = 請登入或註冊 { -mozilla-account-brand-name(capitalization: "sentence") }帳號，即可繼續使用此功能及其他 AI 功能。您仍可使用 { -smart-window-brand-name }上網。
 smartwindow-assistant-error-guest-pool-header = 目前未登入帳號者，暫時無法使用 AI 功能
+smartwindow-assistant-error-guest-pool-body = 請稍後再試，或註冊並登入 { -mozilla-account-brand-name(capitalization: "sentence") }，即可繼續使用。
 smartwindow-assistant-error-guest-budget-header = 已達每日 AI 用量上限
 # Variables:
 #   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
