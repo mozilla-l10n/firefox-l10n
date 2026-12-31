@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Dữ liệu đã đồng bộ sẽ vẫn còn trong tài khoản của bạn. Mở { -smart-window-brand-name(plural-form: "true") } sẽ chuyển sang cửa sổ thông thường.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Chuyển sang { -smart-window-brand-name }
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Quay lại trò chuyện của bạn
 firefoxview-chats-empty-description = Khi bạn sử dụng { -smart-window-brand-name }, cuộc trò chuyện của bạn sẽ được lưu tại đây.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count = { $count } cuộc trò chuyện
 
@@ -380,6 +396,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Nó hỗ trợ bạn hoàn thành công việc.
     Lập kế hoạch, so sánh, khám phá và hơn thế nữa.
+smartwindow-firstrun-title = Hãy biến nó thành của riêng bạn
+smartwindow-firstrun-subtitle = Thiết lập { -smart-window-brand-name } theo cách bạn muốn. Có thể thay đổi bất cứ lúc nào trong phần cài đặt.
 smartwindow-onboarding-title = Hãy biến nó thành của riêng bạn
 smartwindow-onboarding-subtitle = Thiết lập { -smart-window-brand-name } theo cách bạn muốn. Có thể thay đổi bất cứ lúc nào trong phần cài đặt.
 smartwindow-onboarding-model-label = Chọn mô hình AI của bạn
