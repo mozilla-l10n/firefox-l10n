@@ -71,6 +71,11 @@ certificate-viewer-timestamp = برچسب زمان
 certificate-viewer-value = مقدار
 certificate-viewer-version = نسخه
 certificate-viewer-business-category = دستهٔ کسب‌وکار
+certificate-viewer-street-address = نشانی خیابان
+certificate-viewer-postal-code = کد پستی
+certificate-viewer-user-id = شناسهٔ کاربر
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = مؤلفهٔ دامنه
 certificate-viewer-subject-name = نام موضوع (Subject)
 certificate-viewer-issuer-name = نام صادرکننده
 certificate-viewer-validity = اعتبار

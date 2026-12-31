@@ -39,6 +39,24 @@ smartwindow-signin-btn = Přizjewić
 # requests. The message is sent again on its own after a countdown.
 smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } wokomik trjeba
 smartwindow-assistant-error-rate-limit-body = Tuchwilu přewjele naprašowanjow.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Dalši pospyt za { $seconds } sekundu.
+        [two] Dalši pospyt za { $seconds } sekundźe.
+        [few] Dalši pospyt za { $seconds } sekundy.
+       *[other] Dalši pospyt za { $seconds } sekundow.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Funkcije KI na chwilu bjez konta k dispoziciji njejsu
+smartwindow-assistant-error-guest-pool-header = Funkcije KI tuchwilu bjez konta k dispoziciji njejsu
+smartwindow-assistant-error-guest-budget-header = Dnjowy KI-limit docpěty
 
 ## Assistant Message footer
 

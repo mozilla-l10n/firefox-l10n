@@ -226,6 +226,17 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronizowane daty we wašim konće wostanu. Wočinjene { -smart-window-brand-name(form: "lowercase-plural") } so do klasiskich woknow změnja.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Přizjewić
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Přistup k { -smart-window-brand-name } so přepruwuje
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = K { -smart-window-brand-name } přeńć

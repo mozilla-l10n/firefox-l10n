@@ -366,6 +366,7 @@ sandbox-proc-type-content = محتوا
 sandbox-proc-type-file = محتوای فایل
 sandbox-proc-type-media-plugin = پلاگین رسانه
 sandbox-proc-type-data-decoder = رمزگشای داده
+sandbox-proc-type-utility = ابزاری
 startup-cache-title = کش راه‌اندازی (Startup Cache)
 startup-cache-disk-cache-path = مسیر کش روی دیسک
 startup-cache-ignore-disk-cache = نادیده گرفتن کش دیسک

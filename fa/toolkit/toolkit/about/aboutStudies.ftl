@@ -6,6 +6,11 @@ about-studies-page-title = پژوهش‌ها
 about-studies-status-enabled = این چیست؟ { -brand-short-name } ممکن است هر از گاهی studyای نصب و اجرا کند.
 about-studies-status-disabled = این فهرست پژوهش‌هایی است که در آن‌ها شرکت کرده‌اید. هیچ پژوهش جدیدی اجرا نخواهد شد.
 about-studies-learn-more = اطلاعات بیشتر
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] به‌روزرسانی تنظیمات
+       *[other] به‌روزرسانی ترجیحات
+    }
 about-studies-list-no-studies = شما در هیچ studyای مشارکت نکرده‌اید.
 # Title above a list of active studies
 about-studies-list-active-title = مطالعات فعال
