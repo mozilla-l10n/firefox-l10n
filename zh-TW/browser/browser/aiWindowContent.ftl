@@ -27,6 +27,29 @@ smartwindow-retry-btn = 重試
 smartwindow-clear-btn = 新增聊天對話
 smartwindow-signin-btn = 登入
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name }需要稍候片刻
+smartwindow-assistant-error-rate-limit-body = 目前有太多請求。
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown = 請稍候 { $seconds } 秒，然後再試一次。
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = 未登入帳號時，暫時無法使用 AI 功能
+smartwindow-assistant-error-guests-disabled-body = 請登入或註冊 { -mozilla-account-brand-name(capitalization: "sentence") }帳號，即可繼續使用此功能及其他 AI 功能。您仍可使用 { -smart-window-brand-name }上網。
+smartwindow-assistant-error-guest-pool-header = 目前未登入帳號者，暫時無法使用 AI 功能
+smartwindow-assistant-error-guest-budget-header = 已達每日 AI 用量上限
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = 未登入帳號時，AI 功能有每日使用上限。請於 { DATETIME($resetTime, hour: "numeric", minute: "numeric") } 之後再試一次，或註冊並登入 { -mozilla-account-brand-name(capitalization: "sentence") }，即可立即繼續使用。
+
 ## Assistant Message footer
 
 aiwindow-memories-used = 使用記憶

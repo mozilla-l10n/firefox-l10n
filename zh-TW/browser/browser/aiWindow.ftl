@@ -226,6 +226,20 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = 已同步的資料仍會保留於您的帳號中。目前開啟的{ -smart-window-brand-name(plural-form: "true") }將切換至傳統視窗。
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = 未登入帳號時，暫時無法使用 AI 功能。
+    .message = 登入或註冊 { -mozilla-account-brand-name(capitalization: "sentence") }即可繼續使用。您還是可以使用 { -smart-window-brand-name }上網。
+smartwindow-guests-disabled-notification-sign-in =
+    .label = 登入
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = 正在驗證是否可使用 { -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = 切換至{ -smart-window-brand-name }
