@@ -535,7 +535,7 @@ mlmodel-speech-recognition = { -brand-short-name } utilizza questo modello per i
 addon-category-mlmodel = IA sul dispositivo
 addon-category-mlmodel-title =
     .title = IA sul dispositivo
-mlmodel-heading = Gestisci i modelli di IA sul dispositivo
+mlmodel-heading = Gestisci i modelli IA sul dispositivo
 mlmodel-description = Alcune funzioni ed estensioni di { -brand-short-name } utilizzano modelli di intelligenza artificiale che funzionano localmente sul tuo dispositivo. Questo approccio protegge la tua privacy e, in molti casi, velocizza le prestazioni. <a data-l10n-name="learn-more">Ulteriori informazioni</a>
 # Label for button that when clicked removed local model
 mlmodel-remove-addon-button =

@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Verifica accesso a { -smart-window-brand-name(form: "uppercase-singular") }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Semplifica le attività di ogni giorno
+smartwindow-tou-intro = { -smart-window-brand-name(form: "uppercase-singular") }  usa l’intelligenza artificiale per rispondere alle tue domande, compilare moduli più rapidamente, trovare prezzi più convenienti e molto altro. Non utilizziamo le tue attività per addestrare modelli IA.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Proseguendo accetti le <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -smart-window-brand-name(form: "uppercase-singular") }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Proseguendo accetti le <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Proseguendo accetti:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -brand-product-name }.
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -smart-window-brand-name(form: "uppercase-singular") }.
+smartwindow-tou-continue = Continua
+smartwindow-tou-cancel = Annulla
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Passa alla modalità { -smart-window-brand-name(form: "uppercase-singular") }
@@ -402,7 +420,7 @@ smartwindow-firstrun-title = Rendila davvero tua
 smartwindow-firstrun-subtitle = Personalizza la funzionalità { -smart-window-brand-name(form: "uppercase-singular") } come preferisci. Puoi cambiare in qualsiasi momento nelle impostazioni.
 smartwindow-onboarding-title = Rendila davvero tua
 smartwindow-onboarding-subtitle = Personalizza la funzionalità { -smart-window-brand-name(form: "uppercase-singular") } come preferisci. Puoi cambiare in qualsiasi momento nelle impostazioni.
-smartwindow-onboarding-model-label = Scegli il modello di IA
+smartwindow-onboarding-model-label = Scegli il modello IA
 smartwindow-onboarding-model-description = Il modello viene utilizzato per chat e azioni nelle { -smart-window-brand-name }.
 smartwindow-onboarding-model-auto = Automatico
 # Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
