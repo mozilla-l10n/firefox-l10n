@@ -240,6 +240,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = 正在驗證是否可使用 { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = 切換至{ -smart-window-brand-name }
@@ -286,6 +290,10 @@ firefoxview-chats-empty-header = 回到您的聊天紀錄
 firefoxview-chats-empty-description = 隨您使用{ -smart-window-brand-name }，聊天內容將儲存於此處。
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count = { $count } 筆聊天
 
@@ -394,6 +402,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     與您一起輕鬆完成各項工作。
     規劃、比較、探索，還能做得更多。
+smartwindow-firstrun-title = 打造專屬您的體驗
+smartwindow-firstrun-subtitle = 依照您的喜好設定 { -smart-window-brand-name }。您隨時都能到設定再作調整。
 smartwindow-onboarding-title = 打造專屬您的體驗
 smartwindow-onboarding-subtitle = 依照您的喜好設定 { -smart-window-brand-name }。您隨時都能到設定再作調整。
 smartwindow-onboarding-model-label = 挑選您的 AI 模型

@@ -240,6 +240,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = { -smart-window-brand-name }에 대한 접근 확인 중
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name }로 전환
@@ -286,6 +290,10 @@ firefoxview-chats-empty-header = 채팅으로 돌아가기
 firefoxview-chats-empty-description = { -smart-window-brand-name }를 사용함에 따라, 채팅이 여기에 저장됩니다.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count = 채팅 { $count }개
 
@@ -394,6 +402,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     함께 작업하여 작업을 완료합니다.
     계획, 비교, 탐색 등을 할 수 있습니다.
+smartwindow-firstrun-title = 나만의 것으로 만들어 보세요.
+smartwindow-firstrun-subtitle = { -smart-window-brand-name }를 원하는 대로 설정하세요. 언제든지 설정을 변경할 수 있습니다.
 smartwindow-onboarding-title = 나만의 것으로 만들어 보세요.
 smartwindow-onboarding-subtitle = { -smart-window-brand-name }를 원하는 대로 설정하세요. 언제든지 설정을 변경할 수 있습니다.
 smartwindow-onboarding-model-label = AI 모델을 선택하세요

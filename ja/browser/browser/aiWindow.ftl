@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = 同期したデータはアカウントに残ります。{ -smart-window-brand-name(plural-form: "true") }を開くとクラシックウィンドウに切り替わります。
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name }に切り替える
@@ -384,6 +396,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     一緒に仕事を片付けます。
     計画、比較、探索など。
+smartwindow-firstrun-title = あなただけの設定にします
+smartwindow-firstrun-subtitle = { -smart-window-brand-name } をお好みにセットアップします。設定からいつでも変更可能です。
 smartwindow-onboarding-title = あなただけの設定にします
 smartwindow-onboarding-subtitle = { -smart-window-brand-name } をお好みにセットアップします。設定からいつでも変更可能です。
 smartwindow-onboarding-model-label = あなたの AI モデルを選んでください
@@ -411,8 +425,7 @@ smartwindow-onboarding-save =
     .label = 保存して続行
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
@@ -472,3 +485,66 @@ ai-smart-form-fill-error-heading = 入力候補を追加しませんでした
 ai-smart-form-fill-error-description = 問題が発生しました。もう一度試すには、フォームフィールドを選択し、ソースからの入力を選んでください。
 ai-smart-form-fill-try-again-button =
     .label = 再試行
+
+## AI Tasks Toolbar Panel
+
+
+## AI Tasks
+
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+
+## Day labels for dropdown list for weekly scheduling
+
+
+## Task Alert Actions - Button labels for task alert management
+
+
+## Dialog Headers - Titles for task alert dialogs
+
+
+## Page Content - Strings displayed on the task alerts page
+
+
+## Error Messages - Validation and error messages for task alert creation
+
+
+## Accessibility - ARIA labels and accessibility text
+
+
+## Task Alert Display - Strings used when displaying task alert details
+
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+
+## Status chip shown on a task
+
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+
+## Alert deletion confirmation
+
+
+## Used in the header to show the last check result
+
+
+## Used in the history table as a simple status badge
+
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+

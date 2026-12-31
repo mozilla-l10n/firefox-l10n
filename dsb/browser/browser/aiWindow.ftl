@@ -240,6 +240,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Pśistup k { -smart-window-brand-name } se pśeglědujo
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = K { -smart-window-brand-name } pśejś
@@ -286,6 +290,10 @@ firefoxview-chats-empty-header = Slědk k wašym chatam
 firefoxview-chats-empty-description = Dokulaž { -smart-window-brand-name } wužywaśo, se waše chaty how składuju.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -406,6 +414,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Pódpěra was, wěcy cyniś.
     Planowaś, pśirownaś, wuslěźiś a wěcej.
+smartwindow-firstrun-title = Pśiměŕśo se jo.
+smartwindow-firstrun-subtitle = Konfigurěrujśo { -smart-window-brand-name } tak, kaž cośo. Pśewjeźćo kuždy cas změny w nastajenjach.
 smartwindow-onboarding-title = Pśiměŕśo se jo.
 smartwindow-onboarding-subtitle = Konfigurěrujśo { -smart-window-brand-name } tak, kaž cośo. Pśewjeźćo kuždy cas změny w nastajenjach.
 smartwindow-onboarding-model-label = Wubjeŕśo swój model KI

@@ -240,6 +240,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Apliecina piekļuvi { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Pārslēgties uz { -smart-window-brand-name }
@@ -286,6 +290,10 @@ firefoxview-chats-empty-header = Atgriezieties pie savām tērzēšanas sarunām
 firefoxview-chats-empty-description = { -smart-window-brand-name } izmantošanas laikā tērzēšanas tiks saglabātas šeit.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -404,6 +412,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Tas darbojas kopā ar Tevi, lai paveiktu darāmo.
     Plāno, salīdzini, izpēti un veic citas darbības!
+smartwindow-firstrun-title = Padarīsim to par Tavu
+smartwindow-firstrun-subtitle = Iestati { -smart-window-brand-name } tieši tā, kā vēlies! Izmaiņas jebkurā laikā var veikt iestatījumos.
 smartwindow-onboarding-title = Padarīsim to par Tavu
 smartwindow-onboarding-subtitle = Iestati { -smart-window-brand-name } tieši tā, kā vēlies! Izmaiņas jebkurā laikā var veikt iestatījumos.
 smartwindow-onboarding-model-label = Izvēlies savu MI modeli

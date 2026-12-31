@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorené { -smart-window-brand-name(plural-form: "true") } sa prepnú na klasické okná.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Prepnúť na { -smart-window-brand-name(case: "acc") }
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Naspäť na rozhovory
 firefoxview-chats-empty-description = Pri používaní { -smart-window-brand-name(case: "gen", plural-form: "true") } sa vaše rozhovory budú ukladať sem.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -390,6 +406,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Pomáha vám zvládnuť všetko potrebné.
     Plánujte, porovnávajte, objavujte a oveľa viac.
+smartwindow-firstrun-title = Prispôsobte si ho podľa seba
+smartwindow-firstrun-subtitle = Prispôsobte si { -smart-window-brand-name(case: "acc") } podľa seba. Nastavenia môžete kedykoľvek zmeniť.
 smartwindow-onboarding-title = Prispôsobte si ho podľa seba
 smartwindow-onboarding-subtitle = Prispôsobte si { -smart-window-brand-name(case: "acc") } podľa seba. Nastavenia môžete kedykoľvek zmeniť.
 smartwindow-onboarding-model-label = Zvoľte si model umelej inteligencie

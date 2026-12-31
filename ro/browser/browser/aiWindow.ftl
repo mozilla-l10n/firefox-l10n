@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Datele sincronizate vor rămâne în contul tău. Dacă deschizi { -smart-window-brand-name(plural-form: "true") }, vei trece la fereastra clasică.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Treci la { -smart-window-brand-name }
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Revino la conversații
 firefoxview-chats-empty-description = Pe măsură ce folosești { -smart-window-brand-name }, conversațiile tale vor fi salvate aici.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -390,6 +406,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Lucrează alături de tine.
     Planifică, compară, explorează și multe altele.
+smartwindow-firstrun-title = Hai să îl personalizăm
+smartwindow-firstrun-subtitle = Configurează { -smart-window-brand-name } cum vrei. Faci modificări în setări oricând.
 smartwindow-onboarding-title = Hai să îl personalizăm
 smartwindow-onboarding-subtitle = Configurează { -smart-window-brand-name } cum vrei. Faci modificări în setări oricând.
 smartwindow-onboarding-model-label = Alege un model AI

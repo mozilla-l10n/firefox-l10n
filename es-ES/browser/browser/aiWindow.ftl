@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Los datos sincronizados permanecerán en su cuenta. Las { -smart-window-brand-name(plural-form: "true") } abiertas se transformarán en Ventanas clásicas.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Cambiar a { -smart-window-brand-name }
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Vuelva a sus chats
 firefoxview-chats-empty-description = Cuando use { -smart-window-brand-name(plural-form: "true") }, sus chats se guardarán aquí.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -388,6 +404,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Trabaja junto a usted para hacer las cosas.
     Planifique, compare, explore y mucho más.
+smartwindow-firstrun-title = Hagámosla suya
+smartwindow-firstrun-subtitle = Configure { -smart-window-brand-name } como prefiera. Haga cambios en los ajustes cuando quiera.
 smartwindow-onboarding-title = Hagámosla suya
 smartwindow-onboarding-subtitle = Configure { -smart-window-brand-name } como prefiera. Haga cambios en los ajustes cuando quiera.
 smartwindow-onboarding-model-label = Elija su modelo de IA
@@ -462,3 +480,66 @@ ai-smart-form-fill-jump-to-bottom =
     .tooltiptext = Saltar al final
 ai-smart-form-fill-cancel-review-button =
     .label = Cancelar
+
+## AI Tasks Toolbar Panel
+
+
+## AI Tasks
+
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+
+## Day labels for dropdown list for weekly scheduling
+
+
+## Task Alert Actions - Button labels for task alert management
+
+
+## Dialog Headers - Titles for task alert dialogs
+
+
+## Page Content - Strings displayed on the task alerts page
+
+
+## Error Messages - Validation and error messages for task alert creation
+
+
+## Accessibility - ARIA labels and accessibility text
+
+
+## Task Alert Display - Strings used when displaying task alert details
+
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+
+## Status chip shown on a task
+
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+
+## Alert deletion confirmation
+
+
+## Used in the header to show the last check result
+
+
+## Used in the history table as a simple status badge
+
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+

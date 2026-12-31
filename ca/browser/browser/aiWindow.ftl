@@ -223,6 +223,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Les dades sincronitzades es mantindran al vostre compte. Les { -smart-window-brand-name(plural-form: "true") } obertes passaran a ser finestres clàssiques.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Canvia a la { -smart-window-brand-name }
@@ -269,6 +281,10 @@ firefoxview-chats-empty-header = Torneu als vostres xats
 firefoxview-chats-empty-description = A mesura que utilitzeu la { -smart-window-brand-name }, els xats es desaran aquí.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -385,6 +401,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Us ajuda a fer feina.
     Planifica, compara, explora i molt més.
+smartwindow-firstrun-title = Personalitzem-la
+smartwindow-firstrun-subtitle = Configureu la { -smart-window-brand-name } com vulgueu. Feu canvis en qualsevol moment a la configuració.
 smartwindow-onboarding-title = Personalitzem-la
 smartwindow-onboarding-subtitle = Configureu la { -smart-window-brand-name } com vulgueu. Feu canvis en qualsevol moment a la configuració.
 smartwindow-onboarding-model-label = Trieu un model d'IA
@@ -567,10 +585,19 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Resultat
 
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+
 ## Status chip shown on a task
 
 smartwindow-tasks-status-active = Activa
 smartwindow-tasks-status-paused = En pausa
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
 
 ## Alert deletion confirmation
 
@@ -587,6 +614,10 @@ smartwindow-tasks-last-result-no-match = Cap coincidència
 
 smartwindow-tasks-history-match = Coincidència
 smartwindow-tasks-history-no-match = Cap coincidència
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

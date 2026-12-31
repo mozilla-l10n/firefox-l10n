@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Zsynchronizowane dane pozostaną na koncie. Otwarte { -smart-window-brand-name(capitalization: "lower-plural", case: "nom") } zostaną przełączone na klasyczne okna.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Przełącz na { -smart-window-brand-name(capitalization: "lower-singular", case: "acc") }
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Wróć do swoich rozmów
 firefoxview-chats-empty-description = Twoje rozmowy w { -smart-window-brand-name(capitalization: "lower-singular", case: "loc") } będą zachowywane w tym miejscu.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -390,6 +406,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Pomaga Ci sprawnie realizować zadania.
     Planuj, porównuj, odkrywaj i nie tylko.
+smartwindow-firstrun-title = Ustaw po swojemu
+smartwindow-firstrun-subtitle = Skonfiguruj { -smart-window-brand-name(capitalization: "lower-singular", case: "acc") } tak, jak lubisz. W każdej chwili możesz zmienić ustawienia.
 smartwindow-onboarding-title = Ustaw po swojemu
 smartwindow-onboarding-subtitle = Skonfiguruj { -smart-window-brand-name(capitalization: "lower-singular", case: "acc") } tak, jak lubisz. W każdej chwili możesz zmienić ustawienia.
 smartwindow-onboarding-model-label = Wybierz model sztucznej inteligencji
@@ -487,3 +505,66 @@ ai-smart-form-fill-error-heading = Propozycje nie zostały dodane
 ai-smart-form-fill-error-description = Coś się nie powiodło. Aby spróbować ponownie, wybierz pole formularza, a następnie kliknij „Wypełnij na podstawie źródeł”.
 ai-smart-form-fill-try-again-button =
     .label = Spróbuj ponownie
+
+## AI Tasks Toolbar Panel
+
+
+## AI Tasks
+
+
+## Task Alert Creation Form - Strings used in the task alert creation dialog
+## and form fields. Task alerts watch webpages for changes chosen by the user.
+
+
+## Schedule Options - Strings for scheduling task alert frequency
+
+
+## Day labels for dropdown list for weekly scheduling
+
+
+## Task Alert Actions - Button labels for task alert management
+
+
+## Dialog Headers - Titles for task alert dialogs
+
+
+## Page Content - Strings displayed on the task alerts page
+
+
+## Error Messages - Validation and error messages for task alert creation
+
+
+## Accessibility - ARIA labels and accessibility text
+
+
+## Task Alert Display - Strings used when displaying task alert details
+
+
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+
+## Status chip shown on a task
+
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
+
+## Alert deletion confirmation
+
+
+## Used in the header to show the last check result
+
+
+## Used in the history table as a simple status badge
+
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+

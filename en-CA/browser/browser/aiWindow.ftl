@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synced data will remain in your account. Open { -smart-window-brand-name(plural-form: "true") } will switch to Classic Windows.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Switch to { -smart-window-brand-name }
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Get back to your chats
 firefoxview-chats-empty-description = As you use { -smart-window-brand-name }, your chats will be saved here.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -388,6 +404,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     It works alongside you to get stuff done.
     Plan, compare, explore, and more.
+smartwindow-firstrun-title = Let’s make it yours
+smartwindow-firstrun-subtitle = Set up { -smart-window-brand-name } the way you like. Make changes anytime in settings.
 smartwindow-onboarding-title = Let’s make it yours
 smartwindow-onboarding-subtitle = Set up { -smart-window-brand-name } the way you like. Make changes anytime in settings.
 smartwindow-onboarding-model-label = Pick your AI model
