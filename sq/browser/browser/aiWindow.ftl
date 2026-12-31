@@ -237,6 +237,10 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Po verifikohet hyrja në { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Kaloni në { -smart-window-brand-name }
@@ -283,6 +287,10 @@ firefoxview-chats-empty-header = Kthehuni te fjalosjet tuaja
 firefoxview-chats-empty-description = Ngaqë përdorni { -smart-window-brand-name }, fjalosjet tuaja do të ruhen këtu.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -399,6 +407,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Funksionon teksa mbaroni punë.
     Planifikoni, krahasoni, eksploroni, etj.
+smartwindow-firstrun-title = Le ta bëjmë tuajin
+smartwindow-firstrun-subtitle = Ujdiseni { -smart-window-brand-name } si doni. Bëni kurdo ndryshime, që nga rregullimet.
 smartwindow-onboarding-title = Le ta bëjmë tuajin
 smartwindow-onboarding-subtitle = Ujdiseni { -smart-window-brand-name } si doni. Bëni kurdo ndryshime, që nga rregullimet.
 smartwindow-onboarding-model-label = Zgjidhni modelin tuaj IA
