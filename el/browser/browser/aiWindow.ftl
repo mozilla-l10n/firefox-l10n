@@ -226,6 +226,18 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Τα συγχρονισμένα δεδομένα θα παραμείνουν στον λογαριασμό σας. Τα ανοικτά { -smart-window-brand-name(form: "lowerPluralNom") } θα γίνουν κλασικά παράθυρα.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Μετάβαση στο { -smart-window-brand-name(form: "lowerSingularNom") };
@@ -272,6 +284,10 @@ firefoxview-chats-empty-header = Επιστρέψτε στις συνομιλί�
 firefoxview-chats-empty-description = Καθώς χρησιμοποιείτε το { -smart-window-brand-name(form: "lowerSingularNom") }, οι συνομιλίες σας θα αποθηκεύονται εδώ.
 
 ## Count displayed in fxview chat search results
+
+
+# Variables:
+#   $count (Number) - The number of chats matching the search query.
 
 firefoxview-search-chat-results-count =
     { $count ->
@@ -388,6 +404,8 @@ aiwindow-starter-dismiss =
 smartwindow-onboarding-welcome-subtitle =
     Σας βοηθά να ολοκληρώνετε τις εργασίες σας.
     Σχεδιάστε, συγκρίνετε, εξερευνήστε και πολλά άλλα.
+smartwindow-firstrun-title = Ας το κάνουμε δικό σας
+smartwindow-firstrun-subtitle = Ρυθμίστε το { -smart-window-brand-name } όπως σας αρέσει. Πραγματοποιήστε αλλαγές ανά πάσα στιγμή στις ρυθμίσεις.
 smartwindow-onboarding-title = Ας το κάνουμε δικό σας
 smartwindow-onboarding-subtitle = Ρυθμίστε το { -smart-window-brand-name } όπως σας αρέσει. Πραγματοποιήστε αλλαγές ανά πάσα στιγμή στις ρυθμίσεις.
 smartwindow-onboarding-model-label = Επιλέξτε το μοντέλο ΤΝ σας
@@ -521,6 +539,9 @@ smartwindow-tasks-notification-resume = Συνέχιση
 smartwindow-tasks-form-name =
     .label = Όνομα εργασίας
 
+## Schedule Options - Strings for scheduling task alert frequency
+
+
 ## Day labels for dropdown list for weekly scheduling
 
 smartwindow-tasks-form-weekday-sunday =
@@ -606,14 +627,33 @@ smartwindow-tasks-form-add-page =
 
 smartwindow-tasks-details-history = Αποτέλεσμα
 
+## Schedule shown on a task's details
+## Variables:
+##   $time (DateTime) - The time to be formatted based on locale
+
+
 ## Status chip shown on a task
 
 smartwindow-tasks-status-paused = Σε παύση
+
+## AI Window Agent chat messages
+## Shown in the chat conversation while the Agent sets up or manages a monitor.
+
 
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Διαγραφή εργασίας;
 smartwindow-tasks-delete-dialog-confirm-button = Διαγραφή
+
+## Used in the header to show the last check result
+
+
+## Used in the history table as a simple status badge
+
+
+## Notes shown beside a Couldn’t check badge, explaining why a check failed.
+## One per failure the run can produce.
+
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".
