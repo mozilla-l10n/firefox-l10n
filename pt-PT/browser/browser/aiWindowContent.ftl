@@ -31,6 +31,31 @@ smartwindow-retry-btn = Tentar Novamente
 smartwindow-clear-btn = Novo chat
 smartwindow-signin-btn = Iniciar sessão
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = O { -smart-window-brand-name } precisa de um momento
+smartwindow-assistant-error-rate-limit-body = Demasiados pedidos neste momento.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] A tentar novamente em { $seconds } segundo.
+       *[other] A tentar novamente em { $seconds } segundos.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = As funcionalidades de IA estão temporariamente indisponíveis sem uma conta
+smartwindow-assistant-error-guests-disabled-body = Inicie sessão ou crie uma { -mozilla-account-brand-name(capitalization: "sentence") } para continuar a usar esta e outras funcionalidades de IA. Pode continuar a navegar no { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = As funcionalidades de IA não estão disponíveis sem uma conta neste momento
+smartwindow-assistant-error-guest-pool-body = Tente novamente mais tarde ou inicie sessão ou crie uma { -mozilla-account-brand-name(capitalization: "sentence") } para continuar agora.
+smartwindow-assistant-error-guest-budget-header = Limite diário de IA atingido
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Memórias usadas
