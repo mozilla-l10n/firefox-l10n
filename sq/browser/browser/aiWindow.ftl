@@ -226,6 +226,17 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Të dhënat e njëkohësuara do të mbeten në llogarinë tuaj. { -smart-window-brand-name(plural-form: "true") } të hapura do të kalohen nën Dritare Klasike.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Hyni
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Po verifikohet hyrja në { -smart-window-brand-name }
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Kaloni në { -smart-window-brand-name }
@@ -743,6 +754,9 @@ smartwindow-tasks-status-paused = E ndalur
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
 smartwindow-tasks-chat-setup = Le të krijojmë një punë për vëzhgimin e kësaj faqeje. Sa më tepër hollësi përfshini rreth se për çfarë po shihni, aq më mirë.
+# Fallback task name, used when the watched page has no
+# title, and shown in place of the name of a task saved without one.
+smartwindow-tasks-chat-default-name = Mbikëqyrje Faqeje
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = U anulua. Ka gjë tjetër për të cilën mund t’ju ndihmoj?
 
@@ -758,9 +772,21 @@ smartwindow-tasks-last-result-match = Përkim
 smartwindow-tasks-last-result-no-match = S’ka përkim
     .title = S’ka përkim
 
+## Used in the history table as a simple status badge
+
+# Shown in place of Match / No match when the check itself failed to run.
+smartwindow-tasks-history-could-not-check = S’u kontrollua dot
+
 ## Notes shown beside a Couldn’t check badge, explaining why a check failed.
 ## One per failure the run can produce.
 
+smartwindow-tasks-history-error-network = { -smart-window-brand-name } s’u lidh dot me këtë faqe, ndaj s’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-timeout = Faqja e zgjati shumë përgjigjen. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } ka mbërritur në kufirin e vet javor të kontrolleve. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } ka mbërritur në kufirin e vet të kërkesave tani. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-too-large = Pati shumë lëndë faqeje për të krahasuar në një kontroll të vetëm. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } është me kapacitet të plotë. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } po trajton përkohësisht shumë kërkesa. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name } s’kapi dot shërbimin që lexon faqe. S’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } s’ngarkoi dot udhëzimet për këtë kontroll, ndaj s’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-unknown = Diç shkoi ters më anë tonën dhe ky kontroll s’u krye. S’u krahasua gjë.

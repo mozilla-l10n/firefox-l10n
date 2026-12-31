@@ -31,6 +31,15 @@ smartwindow-retry-btn = Riprovoni
 smartwindow-clear-btn = Fjalosje e re
 smartwindow-signin-btn = Hyni
 
+## Chat errors for limits on people who use Smart Window without an account
+
+smartwindow-assistant-error-guest-pool-header = Hëpërhë, veçoritë IA s’mund të përdoren pa një llogari
+smartwindow-assistant-error-guest-pool-body = Riprovoni më vonë, ose bëni hyrjen, ose krijoni një { -mozilla-account-brand-name(capitalization: "sentence") }, që të vazhdohet tani.
+smartwindow-assistant-error-guest-budget-header = U mbërrit në kufi ditor të IA-së
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Pa një llogari, veçoritë IA kanë një kufi ditor. Riprovoni më { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, ose bëni hyrjen apo krijoni një { -mozilla-account-brand-name(capitalization: "sentence") } që të vazhdohet tani.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Me përdorim kujtesash

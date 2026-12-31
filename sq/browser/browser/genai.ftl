@@ -96,6 +96,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = S’do ta shihni këtë menu, kur përzgjidhni tekst. Që të shfaqet sërish, vizitoni Rregullime <span data-l10n-name="chevron"></span> Skeda dhe shfletim.
 genai-more-actions-manage-settings =
     .label = Administroni rregullime
+genai-more-actions-turn-off =
+    .label = Çaktivizo menu veprimesh
 genai-selection-callout-title = Që të zgjidhni një veprim, theksoni tekst
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Kërkoni, ose kopjoni, kur përzgjidhni tekst. Zgjidhni cilët veprime të shfaqen me menunë <span data-l10n-name="more-actions">•••</span>.
