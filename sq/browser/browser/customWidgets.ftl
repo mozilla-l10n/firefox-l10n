@@ -95,6 +95,15 @@ widget-composer-tip =
 widget-composer-tip-describe = Përshkruani ç’duhet të bëjë dhe të shfaqë, bie fjala, “Ndiq leximet e mira, duke filluar me Drakulën. Shfaq ecuri faqesh dhe vlerësime.”
 widget-composer-tip-refine = Mund të vazhdoni të përimtoni widget-in tuaj pasi të ketë krijuar.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = Një orar vaditjeje bimësh
+    .prompt = Harto një orar vaditjeje bimësh, që fillon me tre bimë sot: një kastravec çdo 2 ditë, një borzilok çdo 3 ditë dhe një kaktus çdo 3 javë. Mund të shtoj, përpunoj dhe heq bimë dhe t’u vë shenjë atyre që vadis.
+
 ##
 
 # Labels the placeholder of a widget being made.

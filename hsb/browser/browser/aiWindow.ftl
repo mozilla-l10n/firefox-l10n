@@ -244,6 +244,9 @@ smartwindow-guest-verify-title = Přistup k { -smart-window-brand-name } so pře
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
 smartwindow-tou-title = Wosnadńće wšědne nadawki
+smartwindow-tou-intro = { -smart-window-brand-name } KI wužiwa, zo by na waše prašenja wotmołwiło, formulary spěšnišo wupjelniło, lěpše płaćizny namakało a wjace. Njetrenujemy model KI za to, štož wy tu činiće.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Hdyž pokročujeće, zwoliće do <a data-l10n-name="terms_of_use">wužiwanskich wuměnjenjow</a> a <a data-l10n-name="privacy_notice">zdźělenki priwatnosće</a> { -smart-window-brand-name }.
 # Shown when both terms need accepting, followed by
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
