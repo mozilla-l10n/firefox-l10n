@@ -2319,6 +2319,7 @@ preferences-doh-heuristic-google = شبکهٔ شما Google SafeSearch را اج
 preferences-doh-heuristic-youtube = شبکهٔ شما حالت محدود YouTube را اجباری کرده است.
 preferences-doh-heuristic-zscaler-canary = شبکهٔ شما از Zscaler Shift استفاده می‌کند.
 preferences-doh-heuristic-canary = شبکهٔ شما از { -brand-short-name } خواسته است از DNS روی HTTPS استفاده نکند.
+preferences-doh-heuristic-browser-parent = کنترل‌های والدین روشن است.
 
 ## Connection and software security section
 

@@ -18,6 +18,7 @@ customkeys-conflict-confirm = این کلید قبلاً به «{ $conflict }» 
 customkeys-reset-all-confirm = آیا مطمئن هستید که می‌خواهید همهٔ میانبرهای صفحه‌کلید را به حالت پیش‌فرض بازگردانید؟
 customkeys-file-duplicate-tab = تکثیر زبانه
 customkeys-file-copy-tab-url = رونوشت نشانی زبانه
+customkeys-file-unload-tab = تخلیهٔ زبانه
 customkeys-file-focus-search = رفتن به نوار جست‌وجو
 customkeys-history-reopen-tab = باز کردن مجدد آخرین زبانهٔ بسته‌شده
 customkeys-history-reopen-window = باز کردن مجدد آخرین پنجرهٔ بسته‌شده

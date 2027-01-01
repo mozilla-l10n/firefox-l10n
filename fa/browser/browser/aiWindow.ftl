@@ -863,3 +863,23 @@ smartwindow-tasks-history-error-auth = { -smart-window-brand-name } نیاز د�
 smartwindow-tasks-history-error-content-extraction = این صفحه خوانده نشد؛ ممکن است جابه‌جا یا حذف شده باشد. نشانی ذخیره‌شده در این وظیفه را بررسی کنید.
 smartwindow-tasks-history-error-canceled = این بررسی را پیش از پایان متوقف کردید، پس چیزی مقایسه نشد.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } هنگام اجرای این بررسی بسته شد، پس چیزی مقایسه نشد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-model = { -smart-window-brand-name } نتوانست به خدمتی که صفحه‌ها را می‌خواند دسترسی پیدا کند. چیزی مقایسه نشد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } نتوانست دستورالعمل‌های این بررسی را بار کند، پس چیزی مقایسه نشد. این وظیفه در زمان برنامه‌ریزی‌شدهٔ بعدی دوباره تلاش می‌کند.
+smartwindow-tasks-history-error-unknown = مشکلی از سمت ما پیش آمد و این بررسی اجرا نشد. چیزی مقایسه نشد.
+
+## Smartbar command palette
+## Slash commands shown in the smartbar when the user types "/".
+
+# Group header for the agent task commands (for example, /watch).
+smartbar-command-tasks-header = وظیفه‌ها
+# Comma separated list of keywords that start the watch command, which creates
+# a task that watches a page for changes. The user types a keyword after "/",
+# for example "/watch". Each keyword must be a single word with no spaces and
+# no leading "/". The first keyword is shown in the command palette. The
+# English keyword "watch" always works in addition to these, and it's fine to
+# include it, for example in English locales.
+smartbar-command-watch-keywords = پایش
+smartbar-command-watch-description = وقتی صفحه‌ها تغییر می‌کنند آگاه شوید
+# Footer note shown at the bottom of the command palette, hinting that more
+# task command types will be added later.
+smartbar-command-coming-soon = انواع بیشتری از وظیفه‌ها به‌زودی می‌آیند
