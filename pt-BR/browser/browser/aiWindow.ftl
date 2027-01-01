@@ -244,6 +244,15 @@ smartwindow-guest-verify-title = Verificando acesso a { -smart-window-brand-name
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
 smartwindow-tou-title = Torne tarefas diárias mais fáceis
+smartwindow-tou-intro = { -smart-window-brand-name } usa inteligência artificial para responder suas perguntas, agilizar o preenchimento de formulários, encontrar preços melhores e muito mais. Não usamos o que você faz aqui para treinar modelos de inteligência artificial.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Ao continuar, você declara que concorda com os <a data-l10n-name="terms_of_use">termos de uso</a> e o <a data-l10n-name="privacy_notice">aviso de privacidade</a> de{ -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Ao continuar, você declara que concorda com os <a data-l10n-name="firefox_terms_of_use">termos de uso</a> e o <a data-l10n-name="firefox_privacy_notice">aviso de privacidade</a> do { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Ao continuar, você declara que concorda com:
 
 ## Smart Window Toggle Button (in-page)
 
