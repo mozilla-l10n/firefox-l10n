@@ -240,6 +240,12 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = { -smart-window-brand-name }에 대한 접근 확인 중
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = 일상적인 작업을 더 쉽게
+smartwindow-tou-intro = { -smart-window-brand-name }는 AI를 사용하여 질문에 답변하고, 양식을 더 빠르게 채우며, 더 나은 가격을 찾는 등의 작업을 합니다. 여기서 여러분이 하는 일에 대해 AI 모델을 훈련시키지 않습니다.
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name }로 전환

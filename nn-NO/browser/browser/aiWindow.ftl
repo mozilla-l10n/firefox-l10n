@@ -253,6 +253,8 @@ smartwindow-tou-terms-firefox = Ved å halde fram godtek du { -brand-product-nam
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
 smartwindow-tou-terms-both-intro = Ved å halde fram, godtek du:
+smartwindow-tou-terms-firefox-links = { -brand-product-name } sine <a data-l10n-name="firefox_terms_of_use">bruksvilkår</a> og <a data-l10n-name="firefox_privacy_notice">personvernfråsegn</a>
+smartwindow-tou-terms-smartwindow-links = { -smart-window-brand-name } sine <a data-l10n-name="terms_of_use">bruksvilkår</a> og <a data-l10n-name="privacy_notice">personvernfråsegn</a>
 smartwindow-tou-continue = Hald fram
 smartwindow-tou-cancel = Avbryt
 
