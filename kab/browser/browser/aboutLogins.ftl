@@ -23,6 +23,7 @@ about-logins-menu-menuitem-import-from-another-browser = Kter seg iminig nniḍe
 about-logins-menu-menuitem-import-from-a-file = Kter seg ufaylu…
 about-logins-menu-menuitem-export-logins2 = Kter awalen uffiren…
 about-logins-menu-menuitem-remove-all-logins2 = Kkes akk awalen uffiren …
+about-logins-menu-menuitem-delete-all-logins = kkess awalen uffiren meṛṛa…
 menu-menuitem-preferences =
     { PLATFORM() ->
         [windows] iɣewwaṛen
@@ -87,6 +88,7 @@ login-intro-instructions-fxa-passwords-help = Rzu ɣer <a data-l10n-name="passwo
 about-logins-login-item-new-login-title = rnu awal uffir
 login-item-edit-button = Ẓreg
 about-logins-login-item-remove-button = Kkes
+about-logins-login-item-delete-button = Kkes
 login-item-origin-label = Tansa n usmel web
 about-logins-origin-tooltip2 = Sekcem tansa yemmden syen ḍmen amtawa-ines d tansa ansi i d-teqqneḍ.
 # Variables
@@ -175,6 +177,8 @@ about-logins-confirm-delete-dialog-title = Kkes awal uffir ?
 # Message for modal to confirm the removal of one saved password
 about-logins-confirm-delete-dialog-message = Ur tezmireḍ ara ad tesfesxeḍ tigawt-a.
 about-logins-confirm-remove-dialog-confirm-button = Kkes
+# Confirm button for the modal to delete one saved password when per-device sync is enabled
+about-logins-confirm-delete-dialog-confirm-button = Kkes
 
 ## Variables
 ##   $count (number) - Number of items
@@ -184,6 +188,13 @@ about-logins-confirm-remove-all-dialog-confirm-button-label =
         [1] Kkes
         [one] Kkes
        *[other] Kkes kullec
+    }
+# Confirm button for modal to confirm the deletion of saved passwords when user IS synced with per-device sync
+about-logins-confirm-delete-all-dialog-confirm-button-label =
+    { $count ->
+        [1] Kkes
+        [one] Kkes akk
+       *[other] Kkes akk
     }
 # Checkbox for modal to confirm the removal of saved passwords
 about-logins-confirm-remove-all-dialog-checkbox-label2 =
