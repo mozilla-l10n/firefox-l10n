@@ -18,6 +18,7 @@ customkeys-conflict-confirm = Ky tast i është përshoqëruar tashmë { $confli
 customkeys-reset-all-confirm = Jeni i sigurt se doni të rikthehen krejt shkurtoret e tastierës te parazgjedhjet përkatëse?
 customkeys-file-duplicate-tab = Përsëdyte Skedën
 customkeys-file-copy-tab-url = KopjoicURL Skede
+customkeys-file-unload-tab = Hiqja Ngarkimin Skedës
 customkeys-file-focus-search = Kaloje Fokusin te Shtylla e Kërkimeve
 customkeys-history-reopen-tab = Rihap Skedën e Fundit të Mbyllur
 customkeys-history-reopen-window = Rihap Dritaren e Fundit të Mbyllur
@@ -66,6 +67,7 @@ customkeys-category-split-view =
 customkeys-split-view-add-split-view = Shtoni Pamje Krah Për Krah
 # Separate is a verb
 customkeys-split-view-separate-split-view = Ndaje Pamjen Krah Për Krah
+customkeys-split-view-close-tabs-split-view = Mbylli Skedat Me Pamje të Ndarë
 customkeys-category-navigation-2 =
     .heading = Lëvizje
 customkeys-caution-message = Kjo veçori është eksperimentale dhe mund të mos punojë siç pritet.

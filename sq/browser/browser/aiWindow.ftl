@@ -855,6 +855,14 @@ smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } është 
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } po trajton përkohësisht shumë kërkesa. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } bllokoi përkohësisht kërkesa nga lidhja juaj. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } e bllokoi këtë kërkesë për arsye sigurie. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
+smartwindow-tasks-history-error-request = { -smart-window-brand-name } s’e përpunoi dot këtë kërkesë. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
+smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } ka mbërritur në kufirin e vet të përdorimit. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
+# The service rejected the user's Mozilla account sign-in. This is not about a
+# sign-in prompt on the page being watched.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } ka nevojë që të bëni hyrjen në { -mozilla-account-brand-name(capitalization: "sentence") } tuaj, ndaj s’u ngjesh gjë. Pasi të bëni hyrjen, kontrolli pasues duhet të funksionojë.
+smartwindow-tasks-history-error-content-extraction = Kjo faqe s’u lexua dot — mund të jetë lëvizur, ose fshirë. Kontrolloni adresën e ruajtur te kjo punë.
+smartwindow-tasks-history-error-canceled = E ndalët këtë kontroll para se të përfundonte, ndaj s’u krahasua gjë.
+smartwindow-tasks-history-error-interrupted = { -brand-short-name }-i u mbyll teksa ky kontroll po kryhej, ndaj s’u krahasua gjë. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name } s’kapi dot shërbimin që lexon faqe. S’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } s’ngarkoi dot udhëzimet për këtë kontroll, ndaj s’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-unknown = Diç shkoi ters më anë tonën dhe ky kontroll s’u krye. S’u krahasua gjë.
