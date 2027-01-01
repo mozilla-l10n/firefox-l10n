@@ -253,6 +253,10 @@ smartwindow-tou-terms-firefox = Ao continuar, você declara que concorda com os 
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
 smartwindow-tou-terms-both-intro = Ao continuar, você declara que concorda com:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Termos de uso</a> e <a data-l10n-name="firefox_privacy_notice">aviso de privacidade</a> do { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Termos de uso</a> e <a data-l10n-name="privacy_notice">aviso de privacidade</a> de { -smart-window-brand-name }
+smartwindow-tou-continue = Continuar
+smartwindow-tou-cancel = Cancelar
 
 ## Smart Window Toggle Button (in-page)
 
