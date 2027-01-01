@@ -7,6 +7,25 @@ smart-window-block-title = Të bllokohet { -smart-window-brand-name }?
 smart-window-block-description-both = Kjo do të sjellë fshirjen e fjalosjeve dhe kujtesave tuaja { -smart-window-brand-name }.
 smart-window-block-description-chats = Kjo do të sjellë fshirjen e fjalosjeve tuaja { -smart-window-brand-name }.
 smart-window-block-description-memories = Kjo do të sjellë fshirjen e kujtesave tuaja { -smart-window-brand-name }.
+# Heading and description of the “Custom widgets” group in the AI controls
+# section of Settings, shown to people who turned on custom widgets in Firefox
+# Labs. Custom widgets are small widgets people create from a prompt, for their
+# homepage or sidebar.
+preferences-ai-controls-custom-widgets-group =
+    .description = Krijoni widget-e që t’i shtoni te faqja juaj hyrëse, apo anështylla juaj. Për hir të privatësisë tuaj, Mozilla s’mund të hyjë te widget-et tuaj.
+    .label = Widget-e vetjakë
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Widget-e vetjakë
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Widget-e vetjakë
 ai-window-features-group =
     .description = Bëni pyetje, krahasoni faqe dhe merrni sugjerime të personalizuara, me një asistent të brendshëm.
     .label = { -smart-window-brand-name }

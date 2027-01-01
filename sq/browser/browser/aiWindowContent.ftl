@@ -31,8 +31,27 @@ smartwindow-retry-btn = Riprovoni
 smartwindow-clear-btn = Fjalosje e re
 smartwindow-signin-btn = Hyni
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } ka nevojë për një çast
+smartwindow-assistant-error-rate-limit-body = Shumë kërkesa tani në këtë çast.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Do të riprovohet pas { $seconds } sekonde.
+       *[other] Do të riprovohet pas { $seconds } sekondash.
+    }
+
 ## Chat errors for limits on people who use Smart Window without an account
 
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Veçoritë IA përkohësisht s’mund të përdoren pa një llogari
+smartwindow-assistant-error-guests-disabled-body = Bëni hyrjen, ose krijoni një { -mozilla-account-brand-name(capitalization: "sentence") } që të vazhdoni të përdorni këtë dhe veçori të tjera IA. Mundeni ende të shfletoni në { -smart-window-brand-name }.
 smartwindow-assistant-error-guest-pool-header = Hëpërhë, veçoritë IA s’mund të përdoren pa një llogari
 smartwindow-assistant-error-guest-pool-body = Riprovoni më vonë, ose bëni hyrjen, ose krijoni një { -mozilla-account-brand-name(capitalization: "sentence") }, që të vazhdohet tani.
 smartwindow-assistant-error-guest-budget-header = U mbërrit në kufi ditor të IA-së

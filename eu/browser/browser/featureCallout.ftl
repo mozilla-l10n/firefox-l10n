@@ -208,6 +208,15 @@ closed-browser-notifications-callout-turn-off-button = Desaktibatu
 # Keeps notifications being delivered while the browser is closed.
 closed-browser-notifications-callout-keep-on-button = Mantendu aktibo
 
+## Custom Widgets callout
+## Shown once after the user turns on Custom Widgets in Firefox Labs, pointing
+## at the Custom Widgets button in the sidebar.
+
+# “Dream up” means to imagine or invent something.
+custom-widgets-callout-title = Asmatu widget pertsonalizatu bat
+# Opens the Custom Widgets sidebar, where users describe the widget to create.
+custom-widgets-callout-create-button = Sortu widgeta
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Erakutsi fitxen izenburuak alboko barran

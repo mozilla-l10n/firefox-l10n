@@ -229,6 +229,9 @@ fxa-signout-dialog-body-aiwindow = Të dhënat e njëkohësuara do të mbeten n�
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
+smartwindow-guests-disabled-notification =
+    .heading = Veçoritë IA përkohësisht s’mund të përdoren pa një llogari
+    .message = Bëni hyrjen, ose krijoni një { -mozilla-account-brand-name(capitalization: "sentence") } që të vazhdoni të përdorni ato. Mundeni ende të shfletoni në { -smart-window-brand-name }.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Hyni
 
@@ -460,6 +463,14 @@ ai-smart-form-fill-edit-sources-title = Përpunoni burime
 ai-smart-form-fill-saved-addresses-heading = Adresa të ruajtura
 ai-smart-form-fill-suggested-tabs-heading = Skeda të sugjeruara
 ai-smart-form-fill-other-tabs-heading = Skeda të tjera
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Aktivizo/çaktivizo përzgjedhje skedash për “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Aktivizo/çaktivizo përzgjedhje adresash të ruajtura për “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Anuloje
 ai-smart-form-fill-accept-tab-select-button =
@@ -671,7 +682,11 @@ smartwindow-tasks-form-required-note = *E domosdoshme
 
 smartwindow-tasks-page-title = Punë
 smartwindow-tasks-page-create-button = Krijoni punë
+smartwindow-tasks-page-description = { -smart-window-brand-name } mund të vëzhgojë çmime dhe lëndë në faqe që zgjidhni ju. Kur gjen një përkim, do të njoftoheni.
+smartwindow-tasks-page-unavailable-title = Aktet { -smart-window-brand-name } s’mund të kihet në rajonin tuaj
 smartwindow-tasks-page-unavailable-message = Mësoni më tepër <a data-l10n-name="smart-window-link">rreth { -smart-window-brand-name }</a>.
+smartwindow-tasks-page-blocked-title = Aktet { -smart-window-brand-name } janë të bllokuar te kontrolle IA
+smartwindow-tasks-page-empty-description = Krijoni një punë që të ndiqen çmime ose lëndë në faqe që zgjidhni. Do të njoftoheni, kur { -smart-window-brand-name } gjen një përkim.
 smartwindow-tasks-page-empty-title = Vëzhgoni çka vlen
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktive
