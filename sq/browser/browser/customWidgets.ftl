@@ -106,6 +106,9 @@ widget-composer-example-plants =
 widget-composer-example-books =
     .label = Një regjistër leximi librash
     .prompt = Krijo një regjistër leximi librash që fillon me “Njeriu me top” në faqen 200 nga 320 dhe “The Hobbit” i përfunduar me 5 yje. Mund të shtoj, përpunoj, dhe heq libra, të përditësoj faqen time dhe të vlerësoj libra të përfunduar.
+widget-composer-example-word =
+    .label = Fjalë e ditës
+    .prompt = Krijo një <em>widget</em> fjale të ditës që merr një fjalë të re çdo ditë nga një listë e brendshme prej 30 fjalësh dhe shfaq domethënien e saj, si dhe një togfjalësh shembull, me shigjeta për t’u kthyer te fjalët e javës së kaluar.
 
 ##
 
@@ -134,6 +137,14 @@ widget-studio-sign-in-button =
     .label = Hyni
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = Një ndjekës huqesh me një kalendar
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] Stërvitje mëngjesi: { $days } ditë
+       *[other] Stërvitje mëngjesi: { $days } ditë me radhë
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = Këtë muaj
 

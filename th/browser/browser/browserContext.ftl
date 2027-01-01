@@ -424,6 +424,10 @@ main-context-menu-add-engine =
 #   $text (String) - The selected text, shortened if it is long.
 main-context-menu-look-up =
     .label = ค้นหา “{ $text }”
+# Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
+main-context-menu-turn-on-actions-menu =
+    .label = เปิดเมนูคำสั่ง
+    .accesskey = A
 main-context-menu-link-send-to-your-devices =
     .label = ส่งไปยังอุปกรณ์ของคุณ
     .accesskey = n

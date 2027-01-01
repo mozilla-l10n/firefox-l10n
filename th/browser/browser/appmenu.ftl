@@ -354,9 +354,12 @@ appmenuitem-monitor-description = รับการแจ้งเตือน�
 appmenuitem-relay-title = { -relay-brand-short-name }
 appmenuitem-relay-title2 = เก็บอีเมลของคุณไว้เป็นส่วนตัว
 appmenuitem-relay-description2 = ช่วยป้องกันสแปมในกล่องจดหมายของคุณ
+# Shown in place of appmenuitem-relay-title2 when the user has signed up for Relay.
+appmenuitem-relay-title-signed-in = ดูตัวปกปิดอีเมล
 appmenuitem-relay-description = ปิดบังอีเมลและหมายเลขโทรศัพท์จริงของคุณ
 appmenuitem-services-relay-description = เปิดแดชบอร์ดตัวปกปิดอีเมล
 appmenuitem-vpn-title2 = ซ่อนตำแหน่งของคุณด้วย { -mozilla-vpn-brand-name }
+appmenuitem-vpn-description5 = รับการปกป้องเพิ่มเติมบนทุกอุปกรณ์
 # Shown in place of appmenuitem-vpn-title2 when the user has signed up for VPN.
 appmenuitem-vpn-title-signed-in1 = ดาวน์โหลด { -mozilla-vpn-brand-name }
 appmenuitem-vpn-title = { -mozilla-vpn-brand-name }

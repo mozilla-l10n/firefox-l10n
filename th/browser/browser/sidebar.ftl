@@ -198,6 +198,38 @@ sidebar-opentabs-context-close-tab2 =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = เรียงตาม
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = ลำดับแท็บ
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = กิจกรรมล่าสุด
+    .accesskey = R
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order =
+    .label = ลำดับแท็บ
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency =
+    .label = กิจกรรมล่าสุด
+
+## Labels for the open tabs hover preview
+
+# Heading at the top of the preview shown when hovering the Open Tabs button
+# in the sidebar. "Recent tabs" refers to the tabs that were active most
+# recently, not to tabs that were recently opened.
+sidebar-opentabs-preview-heading = แท็บล่าสุด
+# Tooltip for the button that closes a tab from the Open Tabs hover preview.
+# Variables:
+#   $tabTitle (String) - Title of tab being closed
+sidebar-opentabs-preview-close-tab =
+    .title = ปิด { $tabTitle }
+# Tooltip for the button that mutes a tab from the Open Tabs hover preview.
+sidebar-opentabs-preview-mute-tab =
+    .title = ปิดเสียงแท็บ
+# Tooltip for the button that unmutes a tab from the Open Tabs hover preview.
+sidebar-opentabs-preview-unmute-tab =
+    .title = เปิดเสียงแท็บ
 
 ## Labels for sidebar menu items.
 
@@ -218,6 +250,8 @@ sidebar-menu-customize-label =
     .label = ปรับแต่งแถบข้าง
 sidebar-menu-contextual-password-manager-label =
     .label = รหัสผ่าน
+sidebar-menu-resource-monitor-label =
+    .label = ตัวตรวจสอบทรัพยากร
 sidebar-menu-more-tools-label =
     .label = เครื่องมือเพิ่มเติม
 
@@ -300,6 +334,14 @@ sidebar-opentabs-current-window-header =
 #   $winID (Number) - The position of the window in the open windows list.
 sidebar-opentabs-window-header =
     .heading = หน้าต่าง { $winID }
+sidebar-bookmarks-title = ที่คั่นหน้า
+
+## Labels for the synced tabs panel
+
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = ทำสำเนาบนอุปกรณ์นี้
 
 ## Context for closing synced tabs when hovering over the items
 
