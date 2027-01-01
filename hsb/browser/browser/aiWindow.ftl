@@ -240,6 +240,17 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Přistup k { -smart-window-brand-name } so přepruwuje
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Wosnadńće wšědne nadawki
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Hdyž pokročujeće, zwoliće do:
+smartwindow-tou-continue = Dale
+smartwindow-tou-cancel = Přetorhnyć
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = K { -smart-window-brand-name } přeńć
