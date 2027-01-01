@@ -761,6 +761,10 @@ smartwindow-tasks-details-schedule-daily = Kontrollo çdo ditë më { DATETIME($
 smartwindow-tasks-details-schedule-weekly-sunday = Kontrollo çdo javë të shtunën më { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-monday = Kontrollo çdo javë të hënën më { DATETIME($time, timeStyle: "short") }
 smartwindow-tasks-details-schedule-weekly-tuesday = Kontrollo çdo javë të martën më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-wednesday = Kontrollo çdo javë të mërkurën më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-thursday = Kontrollo çdo javë të enjten më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-friday = Kontrollo çdo javë të premten më { DATETIME($time, timeStyle: "short") }
+smartwindow-tasks-details-schedule-weekly-saturday = Kontrollo çdo javë të shtunën më { DATETIME($time, timeStyle: "short") }
 
 ## Status chip shown on a task
 
@@ -770,16 +774,56 @@ smartwindow-tasks-status-paused = E ndalur
 ## AI Window Agent chat messages
 ## Shown in the chat conversation while the Agent sets up or manages a monitor.
 
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $count (number) - The maximum number of watch tasks allowed
+smartwindow-tasks-chat-limit-reached =
+    { $count ->
+        [one] Keni { $count } akt aktiv vëzhgimi, që është kufiri i tanishëm. Që të krijoni një akt të ri, kaloni te <a data-l10n-name="tasks">about:smartwindowtasks</a> dhe fshini një që s’ju duhet më.
+       *[other] Keni { $count } akte aktivë vëzhgimi, që është kufiri i tanishëm. Që të krijoni një akt të ri, kaloni te <a data-l10n-name="tasks">about:smartwindowtasks</a> dhe fshini një që s’ju duhet më.
+    }
 smartwindow-tasks-chat-setup = Le të krijojmë një punë për vëzhgimin e kësaj faqeje. Sa më tepër hollësi përfshini rreth se për çfarë po shihni, aq më mirë.
+# Shown when the user runs the watch command from a page that has no address
+# to watch (for example an internal page or a blank tab). The <br/> starts a
+# new line on display; the line break after it is only for readability.
+# Variables:
+#   $command (String) - The watch command as the user types it, including the
+#     leading "/". It's the first keyword from smartbar-command-watch-keywords,
+#     e.g. "/watch".
+smartwindow-tasks-chat-page-not-watchable =
+    S’e vëzhgoj dot këtë faqe — vëzhgimi funksionon në faqe web të rregullta, jo në vetë skenat e { -brand-short-name }-it.<br/>
+    Hapni faqen që doni të kontrollohet dhe shtyni { $command } atje.
 # Fallback task name, used when the watched page has no
 # title, and shown in place of the name of a task saved without one.
 smartwindow-tasks-chat-default-name = Mbikëqyrje Faqeje
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time
+smartwindow-tasks-chat-watching-daily = Do të kontrolloj { $monitorName } përditë më { DATETIME($time, hour: "numeric", minute: "2-digit") }. Do t’ju njoftoj, kur gjej lëndë që përkon me punën tuaj. Shiheni, ose përpunojeni këtë punë kurdo te <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Task confirmation shown in chat after the user creates a task to watch a page.
+# The <a data-l10n-name="tasks"> element links to the tasks page. Its text is
+# the page address; keep it and the element (with its name) unchanged.
+# Variables:
+#   $monitorName (string) - The name of the page or target being watched
+#   $time (date) - The scheduled check time, on the scheduled day of the week
+smartwindow-tasks-chat-watching-weekly = Do të kontrolloj { $monitorName } çdo javë { DATETIME($time, weekday: "long") } më { DATETIME($time, hour: "numeric", minute: "2-digit") } . Do t’ju njoftoj, kur gjej lëndë që përkon me punën tuaj. Shiheni, ose përpunojeni këtë punë kurdo te <a data-l10n-name="tasks">about:smartwindowtasks</a>.
+# Shown in place of the card when the user deletes a task from the chat.
+# Variables:
+#   $monitorName (string) - The name of the page or target that was being watched
+smartwindow-tasks-chat-deleted = Reshta së vëzhguari { $monitorName } dhe e hoqa këtë punë.
 # Shown in place of the card when the user cancels creating a task from the chat.
 smartwindow-tasks-chat-canceled = U anulua. Ka gjë tjetër për të cilën mund t’ju ndihmoj?
+# Change-history row on a monitor card in chat when the check did not meet the task.
+smartwindow-tasks-chat-history-no-match = U kontrollua, s’pati përkim me punën tuaj. Kontroll sërish më vonë.
 
 ## Alert deletion confirmation
 
 smartwindow-tasks-delete-dialog-title = Të fshihet kjo punë?
+smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } s’do t’i vëzhgojë më këto faqe. Që të reshtë përkohësisht vëzhgimi, në vend të kësaj, ndaleni.
 smartwindow-tasks-delete-dialog-confirm-button = Fshije
 
 ## Used in the header to show the last check result
@@ -788,9 +832,14 @@ smartwindow-tasks-last-result-match = Përkim
     .title = Përkim
 smartwindow-tasks-last-result-no-match = S’ka përkim
     .title = S’ka përkim
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-last-result-could-not-check = S’u kontrollua dot
+    .title = S’u kontrollua dot
 
 ## Used in the history table as a simple status badge
 
+smartwindow-tasks-history-match = Përkim
+smartwindow-tasks-history-no-match = S’ka përkim
 # Shown in place of Match / No match when the check itself failed to run.
 smartwindow-tasks-history-could-not-check = S’u kontrollua dot
 
@@ -804,6 +853,8 @@ smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } ka mb�
 smartwindow-tasks-history-error-too-large = Pati shumë lëndë faqeje për të krahasuar në një kontroll të vetëm. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } është me kapacitet të plotë. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } po trajton përkohësisht shumë kërkesa. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
+smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name } bllokoi përkohësisht kërkesa nga lidhja juaj. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
+smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } e bllokoi këtë kërkesë për arsye sigurie. Kjo punë do të riprovohet në kohën e vet të ardhshme të planifikuar.
 smartwindow-tasks-history-error-model = { -smart-window-brand-name } s’kapi dot shërbimin që lexon faqe. S’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-prompt-load = { -smart-window-brand-name } s’ngarkoi dot udhëzimet për këtë kontroll, ndaj s’u bë ndonjë krahasim. Kjo punë do të riprovohet në kohën e planifikuar të ardhshme.
 smartwindow-tasks-history-error-unknown = Diç shkoi ters më anë tonën dhe ky kontroll s’u krye. S’u krahasua gjë.
