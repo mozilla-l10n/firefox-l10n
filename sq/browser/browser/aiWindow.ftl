@@ -240,6 +240,11 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Po verifikohet hyrja në { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Bëjini më të lehta punët e përditshme
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Kaloni në { -smart-window-brand-name }

@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Hiqe shpërfilljen për kartela jashtë kësaj drejtorie
     .accesskey = H
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Ky fletëstil është vetëm-lexim dhe s’mund të ndërrohet dukshmëria e tij.

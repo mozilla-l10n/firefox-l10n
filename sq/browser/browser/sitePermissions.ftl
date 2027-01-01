@@ -65,6 +65,9 @@ site-permissions-name-popup-only = Të hapë dritare flluskë
 site-permissions-name-popup-and-framebusting = Flluska dhe ridrejtime nga palë të treta
 site-permissions-name-framebusting-only = Ridrejtime nga palë të treta
 site-permissions-name-geo = Të njohë dhe përdorë vendndodhjen tuaj
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Të lexojë lëndën e të papastrës tuaj
 site-permissions-name-localhost = Të hyjë në këtë pajisje
 site-permissions-name-local-network = Të hyjë në pajisje rrjeti vendor
 site-permissions-name-xr = Të hyjë Në Pajisje Realiteti Virtual

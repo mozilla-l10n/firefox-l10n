@@ -301,7 +301,27 @@ containers-disable-alert-cancel-button = Mbaji të aktivizuara
 # Variables:
 #   $name (string) - Name of the container being deleted.
 containers-delete-alert-title = Të fshihet kontejneri { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name }-i do të mbyllë skedën e hapur në këtë kontejner dhe do të spastrojë cookie-t dhe të dhëna sajti për të. Do të bëhet dalja juaj nga llogaria në sajtet që po përdornit atje.
+       *[other] { -brand-short-name } do të mbyllë { $tabCount } skeda të hapura në në këtë kontejner dhe do të spastrojë cookie-t dhe të dhëna sajti për to. Do të bëhet dalja juaj nga llogaria në sajtet që po përdornit atje.
+    }
+containers-delete-alert-msg = { -brand-short-name }-i do të spastrojë cookie-t dhe të dhëna sajti të këtij kontejneri. Do të bëhet dalja juaj nga llogaria në sajtet që po përdornit atje.
 containers-delete-alert-ok-button = Fshije
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Historiku i shfletimit nga ky kontejner do të mbahet jashtë kontejnerave, veç në zgjedhshi të fshihet.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Fshi edhe historik shfletimesh nga ky kontejner ({ $pageCount } faqe)
+       *[other] Fshi edhe historik shfletimesh nga ky kontejner ({ $pageCount } faqe)
+    }
 containers-remove-alert-title = Të Hiqet Ky Kontejner?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1975,6 +1995,16 @@ notifications-site-select =
 notifications-site-remove-button =
     .aria-label = Hiqe { $site }
     .title = Hiqe
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .description = Administruar nga enti juaj.
+    .label = { $site }
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = Ky rregullim administrohet nga enti juaj.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -2014,6 +2044,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = Lejoje
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } vënë si “Përherë”
+notifications-announce-allow = { $site } vënë si “Lejoje”
+notifications-announce-when-open = { $site } vënë si “Kur { -brand-short-name }-i është i hapur”
+notifications-announce-never = { $site } vënë si “Kurrë”
+notifications-announce-removed = { $site } u hoq
 
 ## Privacy Section - Data Collection
 
@@ -2234,6 +2276,7 @@ preferences-doh-status-item-off-reasons =
 preferences-doh-off-reason-region = DNS përmes HTTPS-je automatik s’është i pashëm ende në { $region }.
 preferences-doh-off-reason-region-unknown = { -brand-short-name }-i s’përcaktoi dot rajonin tuaj.
 preferences-doh-off-reason-user = Më poshtë përzgjodhët Off.
+preferences-doh-off-reason-manual = Një parapëlqim te about:config anashkalon rregullimin e automatizuar.
 preferences-doh-off-reason-pending = { -brand-short-name }-i po kontrollon ende rrjetin tuaj.
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
@@ -2276,9 +2319,12 @@ preferences-doh-heuristic-google = Rrjeti juaj zbaton me detyrim Google SafeSear
 preferences-doh-heuristic-youtube = Rrjeti juaj zbaton me detyrim YouTube Restricted Mode.
 preferences-doh-heuristic-zscaler-canary = Rrjeti juaj përdor Zscaler Shift.
 preferences-doh-heuristic-canary = Rrjeti juaj i kërkoi { -brand-short-name }-it të mos përdorë DNS përmes HTTPS-je.
+preferences-doh-heuristic-browser-parent = Kontrollet prindërore janë aktive.
 preferences-doh-heuristic-policy = { -brand-short-name } administrohet nga enti juaj.
 preferences-doh-heuristic-vpn = Ka në përdorim një VPN.
 preferences-doh-heuristic-proxy = Ka në përdorim një ndërmjetës.
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = Sistemi juaj ka rregulla Tabele Rregullash Ftillimi Emrash.
 
 ## Connection and software security section
 

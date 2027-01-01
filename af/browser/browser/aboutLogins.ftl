@@ -222,9 +222,46 @@ about-logins-confirm-remove-all-dialog-title2 =
         [one] Verwyder { $count } wagwoord?
        *[other] Verwyder al { $count } wagwoorde?
     }
+# Message for modal to confirm the removal of saved passwords when user is NOT synced
+about-logins-confirm-remove-all-dialog-message2 =
+    { $count ->
+        [1] Dit sal die wagwoord wat in { -brand-short-name } gestoor is, asook enige waarskuwings oor datalekke, verwyder. Jy kan nie hierdie handeling ongedaan maak nie.
+        [one] Dit sal die wagwoord wat in { -brand-short-name } gestoor is, asook enige waarskuwings oor datalekke, verwyder. Jy kan nie hierdie handeling ongedaan maak nie.
+       *[other] Dit sal die wagwoorde wat in { -brand-short-name } gestoor is, asook enige waarskuwings oor datalekke, verwyder. Jy kan nie hierdie handeling ongedaan maak nie.
+    }
+# Title for modal to confirm the removal of all saved passwords when user IS SYNCED
+about-logins-confirm-remove-all-sync-dialog-title2 =
+    { $count ->
+        [one] Verwyder { $count } wagwoord van alle toestelle?
+       *[other] Verwyder al { $count } wagwoorde van alle toestelle?
+    }
+# Title for modal to confirm the deletion of all saved passwords when user IS SYNCED with per-device sync
+about-logins-confirm-delete-all-sync-dialog-title =
+    { $count ->
+        [one] Skrap { $count } wagwoord?
+       *[other] Skrap { $count } wagwoorde?
+    }
+# Message for modal to confirm the removal of saved passwords when user IS synced.
+about-logins-confirm-remove-all-sync-dialog-message3 =
+    { $count ->
+        [1] Dit sal die wagwoord wat in { -brand-short-name } gestoor is, van al jou gesinkroniseerde toestelle verwyder. Dit sal ook enige waarskuwings oor datalekke wat hier verskyn, verwyder. Jy kan nie hierdie handeling ongedaan maak nie.
+        [one] Dit sal die wagwoord wat in { -brand-short-name } gestoor is, van al jou gesinkroniseerde toestelle verwyder. Dit sal ook enige waarskuwings oor datalekke wat hier verskyn, verwyder. Jy kan nie hierdie handeling ongedaan maak nie.
+       *[other] Dit sal alle wagwoorde wat in { -brand-short-name } gestoor is, van al jou gesinkroniseerde toestelle verwyder. Dit sal ook enige waarskuwings oor datalekke wat hier verskyn, verwyder. Jy kan nie hierdie handeling ongedaan maak nie.
+    }
+# Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
+about-logins-confirm-delete-all-sync-dialog-message =
+    { $count ->
+        [1] Dit verwyder dit uit { -brand-short-name } op elke toestel wat jou wagwoorde sinkroniseer. Jy kan dit nie ongedaan maak nie.
+        [one] Dit verwyder dit uit { -brand-short-name } op elke toestel wat jou wagwoorde sinkroniseer. Jy kan dit nie ongedaan maak nie.
+       *[other] Dit verwyder hulle uit { -brand-short-name } op elke toestel wat jou wagwoorde sinkroniseer. Jy kan dit nie ongedaan maak nie.
+    }
 
 ##
 
+about-logins-confirm-export-dialog-title2 = 'n Nota oor die uitvoer van wagwoorde
+about-logins-confirm-export-dialog-message2 =
+    Wanneer jy uitvoer, word jou wagwoorde in 'n lêer met leesbare teks gestoor.
+    Wanneer jy klaar is met die lêer, beveel ons aan dat jy dit skrap sodat ander mense wat hierdie toestel gebruik, nie jou wagwoorde kan sien nie.
 about-logins-confirm-export-dialog-confirm-button2 = Gaan voort met uitvoer
 about-logins-alert-import-message = Bekyk die volledige invoeroorsig.
 confirm-discard-changes-dialog-title = Gooi ongestoorde veranderinge weg?
@@ -233,6 +270,9 @@ confirm-discard-changes-dialog-confirm-button = Gooi weg
 
 ## Breach Alert notification
 
+about-logins-breach-alert-title = Webwerfdatalek
+breach-alert-text = Wagwoorde is van hierdie webwerf uitgelek of gesteel sedert jy laas jou aanmeldbesonderhede opgedateer het. Verander jou wagwoord om jou rekening te beskerm.
+about-logins-breach-alert-date = Hierdie datalek het op { DATETIME($date, day: "numeric", month: "long", year: "numeric") } plaasgevind.
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-breach-alert-link = Gaan na { $hostname }
@@ -240,6 +280,7 @@ about-logins-breach-alert-link = Gaan na { $hostname }
 ## Vulnerable Password notification
 
 about-logins-vulnerable-alert-title = Kwesbare wagwoord
+about-logins-vulnerable-alert-text2 = Hierdie wagwoord is op 'n ander rekening gebruik wat waarskynlik by 'n datalek betrokke was. As jy aanmeldbesonderhede hergebruik, stel jy al jou rekeninge aan risiko bloot. Verander hierdie wagwoord.
 # Variables:
 #   $hostname (String) - The hostname of the website associated with the login, e.g. "example.com"
 about-logins-vulnerable-alert-link = Gaan na { $hostname }
