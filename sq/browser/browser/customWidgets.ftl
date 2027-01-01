@@ -92,6 +92,7 @@ widget-composer-examples-intro = Fillojani me këta shembuj, ose shkruani tuajin
 
 widget-composer-tip =
     .heading = Më tepër hollësi japin widget-e më të mirë
+widget-composer-tip-describe = Përshkruani ç’duhet të bëjë dhe të shfaqë, bie fjala, “Ndiq leximet e mira, duke filluar me Drakulën. Shfaq ecuri faqesh dhe vlerësime.”
 widget-composer-tip-refine = Mund të vazhdoni të përimtoni widget-in tuaj pasi të ketë krijuar.
 
 ##

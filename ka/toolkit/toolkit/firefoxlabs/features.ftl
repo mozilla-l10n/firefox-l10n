@@ -105,3 +105,7 @@ experimental-features-resource-monitor-description = იხილეთ მე�
 experimental-features-copy-clean-link =
     .label = დააყენეთ „ბმულის სუფთა ასლის“ აღება ნაგულისხმევად
 experimental-features-copy-clean-link-description = თავისთავად გაასუფთავებს ზედმეტობასა და მეთვალყურეებს ბმულების ასლის აღებისას, მიეთითება რა „ბმულის სუფთა ასლი“ ნაგულისხმევად.
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = მორგებული ჩანამატები
+experimental-features-custom-widgets-description = შექმენით ჩანამატები თქვენი საწყისი გვერდისთვის ან გვერდითი ზოლისთვის სასურველის უშუალოდ აღწერით, მაგალითად, ჩვევების აღმრიცხავი ან სიტყვების მთვლელი. თქვენი პირადულობისთვის Mozilla ვერ შეძლებს წვდომას თქვენს ჩანამატებთან.<br/><a data-l10n-name="learn-more">იხილეთ ვრცლად</a><br/><a data-l10n-name="connect ">გამოგვეხმაურეთ</a>

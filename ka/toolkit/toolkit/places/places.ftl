@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = ყველა სანიშნი
 
 places-history-age-today = დღეს
 places-history-age-yesterday = გუშინ
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] ბოლო { $days } დღე
+       *[other] ბოლო { $days } დღე
+    }
 places-history-age-this-month = ამ თვის
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] { $months } თვეზე ძველი
+       *[other] { $months } თვეზე ძველი
+    }
 
 ##
 
