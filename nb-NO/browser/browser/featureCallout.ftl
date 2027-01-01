@@ -214,6 +214,11 @@ closed-browser-notifications-callout-keep-on-button = Behold på
 
 # “Dream up” means to imagine or invent something.
 custom-widgets-callout-title = Tenk deg en tilpasset widget
+# The examples are widgets users could ask for: a “recipe scaler” changes
+# ingredient amounts for a different number of servings, a “plant tracker”
+# keeps track of watering, and a “movie quiz” is a film trivia game. “Put into
+# words” means “describe”.
+custom-widgets-callout-subtitle = Beskriv hva du ønsker, så lager { -brand-short-name } den for deg. Prøv en porsjonsberegner, en vanningsplan for planter, en filmquiz eller noe annet du kan sette ord på.
 # Opens the Custom Widgets sidebar, where users describe the widget to create.
 custom-widgets-callout-create-button = Opprett widget
 

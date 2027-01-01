@@ -243,6 +243,7 @@ smartwindow-guest-verify-title = Bekrefter tilgang til { -smart-window-brand-nam
 ## Terms of Use modal shown before using Smart Window, asking for the Smart
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
+smartwindow-tou-title = Gjør hverdagsoppgaver enklere
 smartwindow-tou-continue = Fortsett
 smartwindow-tou-cancel = Avbryt
 
