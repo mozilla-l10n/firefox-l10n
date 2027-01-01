@@ -19,6 +19,7 @@ about-logging-copy-as-url = Kopjoji rregullimet e tanishme si URL
 about-logging-url-copied = Rregullimet për regjistrime u kopjuan në të papastër si një URL paracaktim
 about-logging-buttons-disabled = Regjistrim i formësuar përmes ndryshoresh mjedisi, s’ka formësim dinamik.
 about-logging-some-elements-disabled = Regjistrim i formësuar përmes URL-je, s’mund të kihen disa mundësi formësimi
+about-logging-log-modules-required = Që të fillohet regjistrim, përzgjidhni një paracaktim regjistrimi, ose jepni module regjistrash.
 about-logging-info = Hollësi:
 about-logging-log-modules-selection = Përzgjedhje moduli regjistrimi
 about-logging-new-log-modules = Module të rinj regjistrimi:

@@ -267,6 +267,15 @@ about-logins-confirm-remove-all-sync-dialog-message3 =
         [few] S tem boste odstranili vsa gesla, shranjena v { -brand-short-name(sklon: "tozilnik") }, na vseh sinhroniziranih napravah. S tem boste odstranili tudi opozorila o krajah podatkov, ki se prikažejo tukaj. Tega dejanja ne boste mogli razveljaviti.
        *[other] S tem boste odstranili vsa gesla, shranjena v { -brand-short-name(sklon: "tozilnik") }, na vseh sinhroniziranih napravah. S tem boste odstranili tudi opozorila o krajah podatkov, ki se prikažejo tukaj. Tega dejanja ne boste mogli razveljaviti.
     }
+# Message for modal to confirm the deletion of saved passwords when user IS synced with per-device sync.
+about-logins-confirm-delete-all-sync-dialog-message =
+    { $count ->
+        [1] S tem ga boste izbrisali iz { -brand-short-name(sklon: "rodilnik") } na vseh napravah, kjer se sinhronizirajo vaša gesla. Tega ni mogoče razveljaviti.
+        [one] S tem jih boste izbrisali iz { -brand-short-name(sklon: "rodilnik") } na vseh napravah, kjer se sinhronizirajo vaša gesla. Tega ni mogoče razveljaviti.
+        [two] S tem ju boste izbrisali iz { -brand-short-name(sklon: "rodilnik") } na vseh napravah, kjer se sinhronizirajo vaša gesla. Tega ni mogoče razveljaviti.
+        [few] S tem jih boste izbrisali iz { -brand-short-name(sklon: "rodilnik") } na vseh napravah, kjer se sinhronizirajo vaša gesla. Tega ni mogoče razveljaviti.
+       *[other] S tem jih boste izbrisali iz { -brand-short-name(sklon: "rodilnik") } na vseh napravah, kjer se sinhronizirajo vaša gesla. Tega ni mogoče razveljaviti.
+    }
 
 ##
 

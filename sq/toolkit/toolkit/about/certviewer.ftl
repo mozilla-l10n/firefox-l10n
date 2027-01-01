@@ -69,6 +69,8 @@ certificate-viewer-timestamp = Vulë kohore
 certificate-viewer-value = Vlerë
 certificate-viewer-version = Version
 certificate-viewer-business-category = Kategori Biznesi
+certificate-viewer-street-address = Rrugë
+certificate-viewer-postal-code = Kod Postar
 # The title of a person within their organization, e.g. "Manager".
 certificate-viewer-title = Titull
 # The initials of a person's name.

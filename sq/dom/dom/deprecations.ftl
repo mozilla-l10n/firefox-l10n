@@ -54,6 +54,8 @@ dom-deprecated-mathml-math-variant = “mathvariant='{ $value }'” në element�
 dom-compat-hack-ckeditor4 = U ndryshua kohë përdorimi akti ngarkimi iframe-i, për përputhje me pikasje shfletuesi nga CKEditor 4
 dom-compat-hack-gwt-rich-text-area = U ndryshua kohë përdorimi akti ngarkimi iframe-i, për përputhje me pikasje shfletuesi nga GWT RichTextArea
 dom-compat-hack-old-ze = U ndryshua kohë përdorimi akti ngarkimi iframe-i, për përputhje me një version të vjetër të përpunuesit ZE teksti të pasur
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = U shtua application/x-moz-file te DataTransfer.types, për përputhje me pikasje shfletuesi nga Synology File Station
 
 ## Testing-only messages. There's no need to translate them.
 
