@@ -229,6 +229,9 @@ fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom ú
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
+smartwindow-guests-disabled-notification =
+    .heading = Funkcie umelej inteligencie sú bez účtu dočasne nedostupné.
+    .message = Prihláste sa alebo si vytvorte účet { -mozilla-account-brand-name(capitalization: "sentence", case: "acc") }, aby ste ich mohli naďalej používať.{ -smart-window-brand-name(plural-form: "true") } však naďalej môžete využívať na bežné prehliadanie.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Prihlásiť sa
 
