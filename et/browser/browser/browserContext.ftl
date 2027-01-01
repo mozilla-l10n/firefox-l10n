@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] Ajaloo kuvamiseks hoia all
            *[other] Ajaloo kuvamiseks tee paremklõps või hoia all
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = Kopeeri valik
+    .accesskey = K
 
 ## Back
 
@@ -165,6 +171,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = Muuda järjehoidjat…
     .tooltiptext = Muuda järjehoidjat ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = Ava
+    .accesskey = A
+main-context-menu-open-link-new-tab-2 =
+    .label = Ava uuel kaardil
+    .accesskey = u
+main-context-menu-open-link-split-view-2 =
+    .label = Ava jagatud vaates
+    .accesskey = j
+main-context-menu-open-link-container-tab-2 =
+    .label = Ava uuel konteinerkaardil
+    .accesskey = k
+main-context-menu-open-link-new-window-2 =
+    .label = Ava uues aknas
+    .accesskey = a
+main-context-menu-open-link-mini-window =
+    .label = Ava miniaknas
+    .accesskey = m
+main-context-menu-open-link-new-private-window-2 =
+    .label = Ava uues privaatses aknas
+    .accesskey = p
+main-context-menu-bookmark-link-3 =
+    .label = Lisa järjehoidjatesse…
+    .accesskey = L
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -365,6 +395,9 @@ main-context-menu-send-to-mobile-sign-in-from-page = Lehe edastamiseks logi siss
 main-context-menu-send-to-mobile-enable-sync3 = Kaartide edastamiseks lülita Sync sisse
 main-context-menu-send-to-mobile-enable-sync-from-link = Lingi edastamiseks lülita Sync sisse
 main-context-menu-send-to-mobile-enable-sync-from-page = Lehe edastamiseks lülita Sync sisse
+main-context-menu-send-to-mobile-connect-phone3 = Kaartide edastamiseks ühenda seade
+main-context-menu-send-to-mobile-connect-phone-from-link = Lingi edastamiseks ühenda seade
+main-context-menu-send-to-mobile-connect-phone-from-page = Lehe edastamiseks ühenda seade
 
 ##
 
