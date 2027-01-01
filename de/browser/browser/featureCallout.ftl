@@ -214,6 +214,11 @@ closed-browser-notifications-callout-keep-on-button = Beibehalten
 
 # “Dream up” means to imagine or invent something.
 custom-widgets-callout-title = Eigenes Widget entwerfen
+# The examples are widgets users could ask for: a “recipe scaler” changes
+# ingredient amounts for a different number of servings, a “plant tracker”
+# keeps track of watering, and a “movie quiz” is a film trivia game. “Put into
+# words” means “describe”.
+custom-widgets-callout-subtitle = Beschreiben Sie, was Sie möchten, und { -brand-short-name } erstellt es. Probieren Sie einen Portionsrechner für Rezepte, einen Pflanzen-Tracker, ein Filmquiz oder etwas ganz anderes aus, das Sie in Worte fassen können.
 # Opens the Custom Widgets sidebar, where users describe the widget to create.
 custom-widgets-callout-create-button = Widget erstellen
 
