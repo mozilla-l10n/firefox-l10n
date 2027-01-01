@@ -6,6 +6,8 @@ menu-view-genai-chat =
     .label = แชทบอต AI
 menu-view-contextual-password-manager =
     .label = รหัสผ่าน
+menu-view-resource-monitor =
+    .label = ตัวตรวจสอบทรัพยากร
 # Label for the Open Tabs entry in the View > Sidebars menu bar menu.
 # "Open Tabs" is a noun phrase referring to the tabs currently open in
 # the browser, not an instruction to open tabs.
@@ -13,6 +15,9 @@ menu-view-open-tabs =
     .label = แท็บที่เปิดอยู่
 sidebar-options-menu-button =
     .title = เปิดเมนู
+# Accessible label for the splitter used to resize the sidebar.
+sidebar-resize-splitter =
+    .aria-label = ปรับขนาดแถบข้าง
 
 ## Labels for sidebar history panel
 
@@ -45,6 +50,14 @@ sidebar-history-sort-option-date-and-site =
     .label = วันที่และไซต์
 sidebar-history-sort-option-last-visited =
     .label = เยี่ยมชมล่าสุด
+sidebar-history-sort-option-most-visited =
+    .label = เข้าชมบ่อยที่สุด
+# Promo shown in the history panel to people with a new profile, inviting them
+# to import their browsing history from another browser.
+sidebar-history-import-promo =
+    .message = ไม่เจอสิ่งที่ต้องการ? นำเข้าประวัติจากเบราว์เซอร์อื่น
+sidebar-history-import-promo-button =
+    .label = นำเข้าสู่ { -brand-short-name }
 
 ## Labels for sidebar search
 
@@ -63,6 +76,8 @@ sidebar-settings2 =
     .label = การตั้งค่า
 sidebar-hide-tabs-and-sidebar =
     .label = ซ่อนแท็บและแถบข้าง
+sidebar-open-tools-from-sidebar =
+    .label = เปิดเครื่องมือจากแถบข้าง
 sidebar-show-on-the-right =
     .label = ย้ายแถบข้างไปด้านขวา
 sidebar-show-on-the-left =
@@ -71,6 +86,10 @@ sidebar-show-on-the-left =
 # hovers over it.
 expand-sidebar-on-hover =
     .label = ขยายแถบข้างเมื่อเลื่อนเมาส์ไปวางแช่
+# Option to show a preview of the most recently active tabs when the mouse
+# pointer hovers over the Open Tabs button in the sidebar.
+sidebar-show-preview-on-hover =
+    .label = แสดงตัวอย่างเมื่อวางเมาส์เหนือ
 sidebar-manage-extensions2 = จัดการส่วนขยายทั้งหมด
 sidebar-customize-extensions-header2 = ส่วนขยาย
 sidebar-customize-firefox-tools-header2 =
@@ -342,6 +361,20 @@ sidebar-bookmarks-title = ที่คั่นหน้า
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
     .label = ทำสำเนาบนอุปกรณ์นี้
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] คัดลอกลิงก์ในกลุ่ม
+           *[other] คัดลอก { $linkCount } ลิงก์ในกลุ่ม
+        }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
 
 ## Context for closing synced tabs when hovering over the items
 

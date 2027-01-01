@@ -176,6 +176,7 @@ perftools-presets-web-developer-label = นักพัฒนาเว็บ
 perftools-presets-web-developer-description = ค่าที่ตั้งล่วงหน้าที่แนะนำสำหรับการดีบั๊กเว็บแอปส่วนใหญ่ โดยมีโอเวอร์เฮดต่ำ
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = ค่าที่ตั้งล่วงหน้าที่แนะนำสำหรับการรวบรวมประวัติ { -brand-shorter-name }
+perftools-presets-benchmark-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบประสิทธิภาพของ { -brand-shorter-name } ในเกณฑ์มาตรฐานอย่าง Speedometer โดยมีโอเวอร์เฮดต่ำ
 perftools-presets-graphics-label = กราฟิก
 perftools-presets-graphics-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กเกี่ยวกับกราฟิกใน { -brand-shorter-name }
 perftools-presets-media-label = สื่อ
@@ -184,6 +185,7 @@ perftools-presets-ml-label = การเรียนรู้ของเคร
 perftools-presets-ml-description2 = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กเกี่ยวกับการเรียนรู้ของเครื่องใน { -brand-shorter-name }
 perftools-presets-networking-label = ระบบเครือข่าย
 perftools-presets-networking-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กเกี่ยวกับระบบเครือข่ายใน { -brand-shorter-name }
+perftools-presets-networking-with-logs-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กระบบเครือข่ายใน { -brand-shorter-name } รวมทั้งรายการบันทึกระบบเครือข่าย รายการบันทึกเหล่านี้อาจมีข้อมูลที่ละเอียดอ่อน เช่น URL ที่คุณเยี่ยมชม
 # "Power" is used in the sense of energy (electricity used by the computer).
 perftools-presets-power-label = พลังงาน
 perftools-presets-power-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กเกี่ยวกับการใช้พลังงานใน { -brand-shorter-name } โดยมีโอเวอร์เฮดต่ำ

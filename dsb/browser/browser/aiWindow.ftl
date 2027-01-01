@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Pśistup k { -smart-window-brand-name } se pśeglědujo
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Wólažcćo wšedne nadawki
+smartwindow-tou-intro = { -smart-window-brand-name } KI wužywa, aby na waše pšašanja wótegroniło, formulary malsnjej wupołniło, lěpše płaśizny namakało a wěcej. Njetreněrujomy modele KI za to, což wy how cyniśo.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Gaž pókšacujośo, zwólijośo do <a data-l10n-name="terms_of_use">wužywańskich wuměnjenjow</a> a  <a data-l10n-name="privacy_notice">powěźeńki priwatnosći</a> { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Gaž pókšacujośo, zwólijośo do <a data-l10n-name="firefox_terms_of_use">wužywańskich wuměnjenjow</a> a  <a data-l10n-name="firefox_privacy_notice">powěźeńki priwatnosći</a> { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Gaž pókšacujośo, zwólijośo do:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Wužywańske wuměnjenja</a> a  <a data-l10n-name="firefox_privacy_notice">powěźeńki priwatnosći</a> { -brand-product-name }.
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Wužywańske wuměnjenja</a> a  <a data-l10n-name="privacy_notice">powěźeńka priwatnosći</a> { -smart-window-brand-name }.
+smartwindow-tou-continue = Dalej
+smartwindow-tou-cancel = Pśetergnuś
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = K { -smart-window-brand-name } pśejś

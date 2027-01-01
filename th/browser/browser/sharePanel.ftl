@@ -44,3 +44,7 @@ share-panel-device-subview =
 # opens the flow to connect another device to the user's account.
 share-panel-connect-device-2 =
     .label = เพิ่มอุปกรณ์
+# Shown below the device list in the share panel's device subview. Clicking it
+# opens a support article about devices missing from the list.
+share-panel-missing-device =
+    .label = ไม่เห็นอุปกรณ์ของคุณ?

@@ -165,6 +165,9 @@ appmenu-fxa-signed-in-label = ลงชื่อเข้า
 # dismiss it, after which the compact sign-in row is shown in its place.
 appmenu-fxa-sign-in-promo-heading2 = ซิงค์ข้อมูลของคุณได้ทุกที่
 appmenu-fxa-sign-in-promo-link = ลงชื่อเข้า
+appmenu-fxa-sign-in-promo-dismiss-button =
+    .aria-label = ปิดข้อความโปรโมตการลงชื่อเข้าใช้
+    .title = ปิด
 appmenu-fxa-setup-sync =
     .label = เปิดการซิงค์…
 appmenu-fxa-setup-sync-new = เปิด
@@ -229,6 +232,7 @@ profiler-popup-presets-web-developer-label =
 profiler-popup-presets-firefox-description = ค่าที่ตั้งล่วงหน้าที่แนะนำสำหรับการรวบรวมประวัติ { -brand-shorter-name }
 profiler-popup-presets-firefox-label =
     .label = { -brand-shorter-name }
+profiler-popup-presets-benchmark-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบประสิทธิภาพของ { -brand-shorter-name } ในเกณฑ์มาตรฐานอย่าง Speedometer โดยมีโอเวอร์เฮดต่ำ
 profiler-popup-presets-benchmark-label =
     .label = เกณฑ์มาตรฐาน
 profiler-popup-presets-graphics-description = ค่าที่ตั้งล่วงหน้าสำหรับการตรวจสอบบั๊กเกี่ยวกับกราฟิกใน { -brand-shorter-name }
@@ -281,9 +285,21 @@ appmenu-search-history =
 ## all three call-to-action labels are shared by both panels; the remaining
 ## headings are specific to the panel they appear in.
 
+appmenu-sync-promo-signin =
+    .heading = ซิงค์ข้อมูลต่อเนื่องบนทุกอุปกรณ์
 appmenu-sync-promo-signin-cta = เข้าสู่ระบบ
+appmenu-sync-promo-turnonsync =
+    .heading = ซิงค์แท็บและประวัติของคุณ
 appmenu-sync-promo-turnonsync-cta = เปิดการซิงค์
+# This refers to getting tabs from your mobile device via sync
+appmenu-sync-promo-connectdevice =
+    .heading = ดึงแท็บจากมือถือของคุณ
 appmenu-sync-promo-connectdevice-cta = เชื่อมต่ออุปกรณ์
+appmenu-bookmarks-sync-promo-turnonsync =
+    .heading = นำที่คั่นหน้าของคุณไปด้วย
+# This refers to having your bookmarks available on your mobile device via sync
+appmenu-bookmarks-sync-promo-connectdevice =
+    .heading = พกที่คั่นหน้าของคุณไปทุกที่
 
 ## Help panel
 
@@ -292,6 +308,11 @@ appmenu-help-header =
 appmenu-about =
     .label = เกี่ยวกับ { -brand-shorter-name }
     .accesskey = ก
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+appmenu-referrals2 =
+    .label = แบ่งปัน { -brand-product-name }
+    .accesskey = r
 appmenu-get-help =
     .label = รับความช่วยเหลือ
     .accesskey = ช
@@ -349,6 +370,8 @@ appmenuitem-report-broken-site =
 appmenuitem-sign-in-account = ลงชื่อเข้าบัญชีของคุณ
 appmenuitem-monitor-title2 = รู้เท่าทันการขโมยข้อมูลส่วนบุคคล
 appmenuitem-monitor-description2 = รับการแจ้งเตือนเกี่ยวกับการรั่วไหลของข้อมูล
+# Shown in place of appmenuitem-monitor-title2 when the user has signed up for Monitor.
+appmenuitem-monitor-title-signed-in = { -monitor-brand-short-name } การแจ้งเตือนการรั่วไหลของข้อมูล
 appmenuitem-monitor-title = { -monitor-brand-short-name }
 appmenuitem-monitor-description = รับการแจ้งเตือนเมื่อเกิดการรั่วไหลของข้อมูล
 appmenuitem-relay-title = { -relay-brand-short-name }
