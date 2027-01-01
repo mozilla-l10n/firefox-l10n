@@ -10,6 +10,10 @@ dom-document-write-ignored = U shpërfill një evokim i document.write() nga nj�
 # Variables:
 #   $url (String) - URL of a page with more information about speculative parsing.
 dom-parser-speculation-failed = Është shkruar një pemë e pabalancuar duke përdorur document.write(), duke bërë që të dhënat prej rrjetit të ripërtypen. Më tepër hollësi: { $url }
+# Do not translate "EditContext.updateCharacterBounds()" and "characterboundsupdate".
+# Variables:
+#   $url (String) - URL of the documentation page for EditContext.updateCharacterBounds().
+dom-edit-context-character-bounds-warning = EditContext.updateCharacterBounds() s’u thirr në mënyrë të njëkohshme te përgjues aktesh characterboundsupdate. Ndërfaqja IME mund të lëvizë përreth në mënyrë të papritur për ndonjë përdorues. Më tepër informacion: { $url }
 # Do not translate "entryTypes".
 # Variables:
 #   $entryTypes (String) - Comma-separated list of the entry types that were ignored.

@@ -54,6 +54,8 @@ layout-compositor-animation-warning-has-rendering-observer = Animacioni s’mund
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = Gabim në analizim CSS-je.
 css-declaration-dropped = Deklaratë e hedhur tej.
 css-declaration-skipped = Anashkaloi drejt deklaratës tjetër.
 css-declaration-expected = Pritej deklarim, por u gjet '{ $snippet }'.
@@ -65,6 +67,7 @@ css-namespace-unexpected-token = Token i papritur brenda "@namespace": '{ $snipp
 css-keyframes-bad-name = Pritej identifikues për emrin në rregull "@keyframes".
 css-import-rule-disallowed = Rregullat @import s’janë ende të vlefshëm në fletëstile të krijuar.
 css-unknown-font-face-descriptor = Përshkrues i panjohur '{ $snippet }' te rregull @font-face.
+css-unknown-view-transition-descriptor = Përshkrues i panjohur ‘{ $snippet }’ në rregull @view-transition.
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

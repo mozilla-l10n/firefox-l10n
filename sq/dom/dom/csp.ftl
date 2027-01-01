@@ -149,3 +149,7 @@ csp-invalid-trusted-types-expression = Content-Security-Policy: U mor një token
 # Variables:
 #   $policy (String) - The full policy.
 csp-ignoring-sandbox-in-report-only = Content-Security-Policy: Po shpërfillet udhëzim bankëprove, kur jepet në një rregull report-only ‘{ $policy }’
+# Don't translate “<meta>”.
+# Variables:
+#   $policy (String) - The ignored policy.
+csp-report-only-meta-ignored = Content-Security-Policy: “{ $policy }” vetëm-raportim, për Rregulla Sigurie Lënde, u dha përmes një elementi <meta>, çka nuk lejohet. Rregulli është shpërfillur.
