@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Njewobmjezowane daty VPN so 31. janua
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Sće w zjawnym WLAN abo při nakupowanju? Wužiwajće VPN, zo byšće swoje přehladowanje priwatne wobchował. Waš měsačny limit { $maxUsage } GB budźe zaso wot 1. februara płaćić.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Zatwarjeny VPN je z { $maxUsage } GB wot 1. februara wróćo
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Sće w zjawnym WLAN abo nakupujeće? Wužiwajće VPN, zo byšće pomhał, zo waše přehladowanje priwatne wostawa.
 
 ## Panel
 
