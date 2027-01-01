@@ -240,6 +240,22 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Stadfestar tilgang til { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Gjer kvardagsoppgåver enklare
+smartwindow-tou-intro = { -smart-window-brand-name } brukar KI til å svare på spørsmåla dine, fylle ut skjema raskare, finne betre prisar og meir. Vi trenar ikkje KI-modellar på det du gjer her.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Ved å halde fram godtek du { -smart-window-brand-name }s <a data-l10n-name="terms_of_use">bruksvilkåra</a> og <a data-l10n-name="privacy_notice">personvernfråsegna</a>.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Ved å halde fram godtek du { -brand-product-name }s <a data-l10n-name="firefox_terms_of_use">bruksvilkåra</a> og <a data-l10n-name="firefox_privacy_notice">personvernfråsegna</a>.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Ved å halde fram, godtek du:
+smartwindow-tou-continue = Hald fram
+smartwindow-tou-cancel = Avbryt
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Byt til { -smart-window-brand-name }

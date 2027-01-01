@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Uavgrensa VPN-data sluttar 31. januar
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Er du på offentleg Wi-Fi eller handlar du? Bruk VPN for å halde nettlesinga di privat. Frå 1. februar gjeld månadsgrensa på { $maxUsage } GB igjen.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Frå 1. februar er datakvoten for det innebygde VPN-et tilbake på { $maxUsage } GB
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Brukar du offentleg Wi-Fi eller handlar på nettet? Bruk VPN for å halde nettlesinga di privat.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = Slå på VPN automatisk?
     .message = VPN vil slå seg på kvar gong du startar opp { -brand-short-name }.
 ip-protection-auto-on-promo-button = Bruk denne innstillinga
+ip-protection-auto-on-promo-success-1 =
+    .heading = Lagra. VPN-et vert slått på kvar gong du startar { -brand-short-name }.
+    .message = Du kan når som helst endre dette i innstillingane.
 
 ## Auto-on at browser launch in about:settings
 
