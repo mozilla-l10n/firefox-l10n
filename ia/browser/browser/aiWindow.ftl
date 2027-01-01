@@ -247,11 +247,13 @@ smartwindow-tou-title = Face plus facile le cargas quotidian
 smartwindow-tou-intro = { -smart-window-brand-name } usa le IA pro responder a tu questiones, compilar formularios plus velocemente, trovar melior precios, e plus. Nos non traina modellos de IA sur lo que tu face ci.
 # Shown when only the Smart Window Terms of Use need accepting.
 smartwindow-tou-terms-smartwindow = Continuante, tu concorda con le <a data-l10n-name="terms_of_use">Conditiones de uso</a> e <a data-l10n-name="privacy_notice">Aviso de confidentialitate</a> de { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Continuante, tu concorda con <a data-l10n-name="firefox_terms_of_use">Conditiones de uso</a> e <a data-l10n-name="firefox_privacy_notice">Aviso de confidentialitate</a> de { -brand-product-name }
 # Shown when both terms need accepting, followed by
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
 smartwindow-tou-terms-both-intro = Si tu continua, tu concorda con:
-smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Conditiones de uso</a> and <a data-l10n-name="firefox_privacy_notice">Aviso de confidentialitate</a> de { -brand-product-name }
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Conditiones de uso</a> e <a data-l10n-name="firefox_privacy_notice">Aviso de confidentialitate</a> de { -brand-product-name }
 smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Conditiones de uso</a> e <a data-l10n-name="privacy_notice">Aviso de confidentialitate</a> de { -smart-window-brand-name }.
 smartwindow-tou-continue = Continuar
 smartwindow-tou-cancel = Cancellar
