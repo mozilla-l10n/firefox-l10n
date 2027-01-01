@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Zugriff auf { -smart-window-brand-name } wird überprüft
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Erleichtern Sie sich alltägliche Aufgaben
+smartwindow-tou-intro = { -smart-window-brand-name } nutzt KI, um Ihre Fragen zu beantworten, Formulare schneller auszufüllen, günstigere Preise zu finden und vieles mehr. Ihre Aktivitäten hier werden nicht zum Trainieren von KI-Modellen verwendet.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Wenn Sie fortfahren, stimmen Sie den <a data-l10n-name="terms_of_use">Nutzungsbedingungen</a> und dem <a data-l10n-name="privacy_notice">Datenschutzhinweis</a> von { -smart-window-brand-name } zu.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Wenn Sie fortfahren, stimmen Sie den <a data-l10n-name="firefox_terms_of_use">Nutzungsbedingungen</a> und dem <a data-l10n-name="firefox_privacy_notice">Datenschutzhinweis</a> von { -brand-product-name } zu.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Wenn Sie fortfahren, stimmen Sie Folgendem zu:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Nutzungsbedingungen</a> und <a data-l10n-name="firefox_privacy_notice">Datenschutzhinweis</a> von { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Nutzungsbedingungen</a> und <a data-l10n-name="privacy_notice">Datenschutzhinweis</a> von { -smart-window-brand-name }
+smartwindow-tou-continue = Weiter
+smartwindow-tou-cancel = Abbrechen
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Zu einem { -smart-window-brand-name(form: "lowercase-singular-dative") } wechseln
