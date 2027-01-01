@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = 무제한 VPN 데이터는 1월 31일
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = 공용 Wi-Fi를 이용 중이거나 온라인 쇼핑 중이신가요? VPN을 사용해 탐색시 개인 정보를 보호하세요. 2월 1일부터 월 { $maxUsage } GB 데이터 한도가 다시 적용됩니다.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = 내장 VPN이 2월 1일자로 { $maxUsage } GB로 다시 돌아왔습니다
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = 공용 Wi-Fi를 사용 중이거나 쇼핑 중이신가요? VPN을 사용하여 탐색을 비공개로 유지하세요.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = VPN을 자동으로 켜시겠습니까?
     .message = { -brand-short-name }를 시작할 때마다 VPN이 켜집니다.
 ip-protection-auto-on-promo-button = 이 설정 사용
+ip-protection-auto-on-promo-success-1 =
+    .heading = 저장되었습니다. VPN은 { -brand-short-name }를 시작할 때마다 켜집니다.
+    .message = 설정에서 언제든지 변경할 수 있습니다.
 
 ## Auto-on at browser launch in about:settings
 

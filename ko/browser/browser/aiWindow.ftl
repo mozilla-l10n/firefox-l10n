@@ -245,6 +245,18 @@ smartwindow-guest-verify-title = { -smart-window-brand-name }에 대한 접근 �
 
 smartwindow-tou-title = 일상적인 작업을 더 쉽게
 smartwindow-tou-intro = { -smart-window-brand-name }는 AI를 사용하여 질문에 답변하고, 양식을 더 빠르게 채우며, 더 나은 가격을 찾는 등의 작업을 합니다. 여기서 여러분이 하는 일에 대해 AI 모델을 훈련시키지 않습니다.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = 계속하면 { -smart-window-brand-name }의 <a data-l10n-name="terms_of_use">이용 약관</a> 및 <a data-l10n-name="privacy_notice"> 개인정보처리방침</a>에 동의하게 됩니다.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = 계속하면 { -brand-product-name }의 <a data-l10n-name="firefox_terms_of_use">이용 약관</a> 및 <a data-l10n-name="firefox_privacy_notice">개인정보처리방침</a>에 동의하게 됩니다.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = 계속 진행하면 다음 항목에 동의하게 됩니다:
+smartwindow-tou-terms-firefox-links = { -brand-product-name }의 <a data-l10n-name="firefox_terms_of_use">이용 약관</a> 및 <a data-l10n-name="firefox_privacy_notice">개인정보처리방침</a>
+smartwindow-tou-terms-smartwindow-links = { -smart-window-brand-name }의 <a data-l10n-name="terms_of_use">이용 약관</a> 및 <a data-l10n-name="privacy_notice">개인정보처리방침</a>
+smartwindow-tou-continue = 계속
+smartwindow-tou-cancel = 취소
 
 ## Smart Window Toggle Button (in-page)
 
