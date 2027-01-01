@@ -173,6 +173,16 @@ aiwindow-fullpage-more =
 smartwindow-guests-disabled-notification-sign-in =
     .label = Kennaskañ
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Ma kendalc’hit ec’h asantit da:
+smartwindow-tou-continue = Kenderc’hel
+smartwindow-tou-cancel = Nullañ
+
 ## Fullpage Footer Actions
 
 smartwindow-footer-chats =
