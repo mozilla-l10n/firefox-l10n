@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Dữ liệu VPN không giới hạn k
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Sử dụng Wi-Fi công cộng hoặc mua sắm trực tuyến? Hãy dùng VPN để giúp bảo mật thông tin duyệt web của bạn. Giới hạn dung lượng lưu trữ hàng tháng { $maxUsage } GB của bạn sẽ được khôi phục vào ngày 1 tháng 2.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = VPN tích hợp sẵn đã được khôi phục về mức sử dụng tối đa { $maxUsage } GB kể từ ngày 1 tháng 2.
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Sử dụng Wi-Fi công cộng hoặc mua sắm trực tuyến? Hãy dùng VPN để giúp bảo mật thông tin duyệt web của bạn.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = Bật VPN tự động?
     .message = VPN sẽ được bật mỗi khi bạn khởi động { -brand-short-name }.
 ip-protection-auto-on-promo-button = Sử dụng cài đặt này
+ip-protection-auto-on-promo-success-1 =
+    .heading = Đã lưu. VPN sẽ tự động bật khi bạn khởi động { -brand-short-name }.
+    .message = Thay đổi cài đặt này bất cứ lúc nào trong cài đặt.
 
 ## Auto-on at browser launch in about:settings
 
