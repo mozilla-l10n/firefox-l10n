@@ -95,6 +95,21 @@ widget-composer-tip =
 widget-composer-tip-describe = بنویسید چه کاری باید بکند و چه چیزی نشان دهد؛ برای نمونه: «کتاب‌خوانی‌ام را پیگیری کن و با دراکولا آغاز کن. پیشرفت صفحه‌ها و امتیازها را نشان بده.»
 widget-composer-tip-refine = پس از ساختن ابزارک هم می‌توانید به بهتر کردن آن ادامه دهید.
 
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = برنامهٔ آب دادن گیاهان
+    .prompt = یک برنامهٔ آب دادن گیاهان بساز که با سه گیاه آغاز شود که امروز نوبت آب دادنشان است: یک برگ‌انجیری هر ۷ روز، ریحان هر ۲ روز و یک کاکتوس هر ۳ هفته. بتوانم گیاه بیفزایم، ویرایش و حذف کنم و گیاهانی را که آب داده‌ام علامت بزنم.
+widget-composer-example-books =
+    .label = دفترچهٔ کتاب‌خوانی
+    .prompt = یک دفترچهٔ کتاب‌خوانی بساز که با «غرور و تعصب» در صفحهٔ ۱۲۰ از ۴۳۲ و «هابیت» تمام‌شده با ۵ ستاره آغاز شود. بتوانم کتاب بیفزایم، ویرایش و حذف کنم، صفحه‌ام را به‌روز کنم و به کتاب‌های تمام‌شده امتیاز بدهم.
+widget-composer-example-word =
+    .label = واژهٔ روز
+    .prompt = یک ابزارک واژهٔ روز بساز که هر روز واژهٔ تازه‌ای از یک فهرست داخلی ۳۰ واژه‌ای انتخاب کند و معنی آن و یک جملهٔ نمونه را نشان دهد، با پیکان‌هایی برای برگشتن به واژه‌های هفتهٔ گذشته.
+
 ##
 
 # Dismisses the error of a widget that couldn’t be made and reopens its prompt.
