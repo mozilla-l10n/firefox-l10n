@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = VPN 無限流量將於 1 月 31 日�
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = 使用公共 Wi-Fi 上網，或進行線上購物嗎？透過 VPN 瀏覽可協助保護您的上網隱私。自 2 月 1 日起將恢復適用每月 { $maxUsage } GB 的流量限制。
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = 自 2 月 1 日起，內建 VPN 流量額度將恢復為 { $maxUsage } GB
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = 使用公共 Wi-Fi 或線上購物嗎？使用 VPN，協助保護您的上網隱私。
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = 要自動開啟 VPN 嗎？
     .message = 將在您每次啟動 { -brand-short-name } 時自動開啟 VPN。
 ip-protection-auto-on-promo-button = 使用此設定
+ip-protection-auto-on-promo-success-1 =
+    .heading = 已儲存。當您啟動 { -brand-short-name } 時就自動開啟 VPN。
+    .message = 您可以隨時在設定中調整此行為。
 
 ## Auto-on at browser launch in about:settings
 

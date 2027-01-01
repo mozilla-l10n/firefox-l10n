@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = 正在驗證是否可使用 { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = 輕鬆完成日常任務
+smartwindow-tou-intro = { -smart-window-brand-name }會運用 AI 回答您的問題、加快表單填寫速度、尋找更優惠的價格等。我們不會使用您在此處的操作內容來訓練 AI 模型。
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = 繼續使用，代表您同意 { -smart-window-brand-name }的<a data-l10n-name="terms_of_use">使用條款</a>及<a data-l10n-name="privacy_notice">隱私權公告</a>。
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = 繼續使用，代表您同意 { -brand-product-name } 的<a data-l10n-name="firefox_terms_of_use">使用條款</a>及<a data-l10n-name="firefox_privacy_notice">隱私權公告</a>。
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = 繼續使用，代表您同意：
+smartwindow-tou-terms-firefox-links = { -brand-product-name } 的<a data-l10n-name="firefox_terms_of_use">使用條款</a>及<a data-l10n-name="firefox_privacy_notice">隱私權公告</a>。
+smartwindow-tou-terms-smartwindow-links = { -smart-window-brand-name }的<a data-l10n-name="terms_of_use">使用條款</a>及<a data-l10n-name="privacy_notice">隱私權公告</a>。
+smartwindow-tou-continue = 繼續
+smartwindow-tou-cancel = 取消
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = 切換至{ -smart-window-brand-name }
