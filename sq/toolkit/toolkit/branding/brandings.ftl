@@ -60,3 +60,10 @@
         [true] Dritare të Mençura
        *[false] Dritare e Mençur
     }
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name =
+    { $capitalization ->
+        [sentence] Llogari Mozilla
+       *[title] Llogari Mozilla
+    }

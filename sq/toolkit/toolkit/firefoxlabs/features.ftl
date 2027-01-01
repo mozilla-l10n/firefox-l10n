@@ -98,6 +98,11 @@ experimental-features-tab-context-menu-description = Shihni një menu më të th
 experimental-features-resource-monitor =
     .label = Mbikëqyrës burimesh
 experimental-features-resource-monitor-description = Shihni drejt e në anështyllë harxhim përafërsisht kujtese dhe CPU-je për skedat e hapura dhe hiqni nga kujtesa skeda që s’po i përdorni, për të liruar burime. <a data-l10n-name="connect">Jepni përshtypje</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = E vë Kopjo Lidhje të Pastër’ si mundësinë parazgjedhje për kopjim
+experimental-features-copy-clean-link-description = Pastron automatikisht rrëmujë dhe gjurmues nga lidhjet tuaja, teksa i kopjoni, duke e bërë veçorinë “Kopjo Lidhje të Pastër” kopjimin parazgjedhje.
 # Custom widgets are widgets that people create by describing them to AI.
 experimental-features-custom-widgets =
     .label = Widget-e vetjakë
+experimental-features-custom-widgets-description = Ndërtoni widget-e për faqen tuaj hyrëse, ose anështyllën, thjesht duke përshkruar çfarë dëshironi, bie fjala, një ndjekës aktesh, ose numërator fjalësh. Për hir të privatësisë tuaj, Mozilla s’mund të hyjë te widget-et tuaj.<br/><a data-l10n-name="learn-more">Mësoni më tepër</a><br/><a data-l10n-name="connect">Jepni përshtypje</a>

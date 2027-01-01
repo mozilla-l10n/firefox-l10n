@@ -6,6 +6,11 @@ about-studies-page-title = Studime
 about-studies-status-enabled = Po kjo ç'është? { -brand-short-name }-a mund të instalojë dhe kryejë herë pas here studime.
 about-studies-status-disabled = Kjo është një listë e studimeve në të cilat keni marrë pjesë. S’do të xhirohen studime të reja.
 about-studies-learn-more = Mësoni më tepër
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] Përditëso Rregullimet
+       *[other] Përditëso Parapëlqimet
+    }
 about-studies-list-no-studies = S’keni marrë pjesë në ndonjë studim.
 # Title above a list of active studies
 about-studies-list-active-title = Studime aktive

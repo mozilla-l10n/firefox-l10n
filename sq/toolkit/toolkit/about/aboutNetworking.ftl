@@ -92,6 +92,7 @@ about-networking-ssl-tokens-compression-details =
     .title = Tokenë: { $tokenLength } B. Fshehtëzuar: { $decompressedLength } → { $compressedLength } B.
 about-networking-ssl-tokens-ev-status = Dëshmi EV
 about-networking-ssl-tokens-ct-status = Gjendje Tejdukshmërie Dëshmie
+about-networking-ssl-tokens-overridable-error = Kategori gabimesh që mund të anashkalohet
 # $count (Number) - Number of certs in the succeeded cert chain
 about-networking-ssl-tokens-cert-chain = Varg dëshmish ({ $count })
 # $count (Number) - Number of certs seen during the TLS handshake

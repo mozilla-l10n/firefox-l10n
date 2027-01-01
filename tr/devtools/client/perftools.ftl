@@ -172,6 +172,7 @@ perftools-presets-web-developer-description = Çoğu web uygulamasında hata ay�
 perftools-presets-firefox-label = { -brand-shorter-name }
 perftools-presets-firefox-description = { -brand-shorter-name } tarayıcısını profilleme için önerilen ayar.
 perftools-presets-benchmark-label = Benchmark
+perftools-presets-benchmark-description = Speedometer gibi karşılaştırmalı testlerde { -brand-shorter-name } performansını inceleme ayarı, düşük ek yük.
 perftools-presets-graphics-label = Grafik
 perftools-presets-graphics-description = { -brand-shorter-name } tarayıcısında grafik hatalarını araştırma ayarı.
 perftools-presets-media-label = Ortam

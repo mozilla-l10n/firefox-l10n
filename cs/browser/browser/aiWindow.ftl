@@ -257,6 +257,10 @@ smartwindow-tou-terms-firefox = Pokračováním vyjadřujete souhlas s <a data-l
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
 smartwindow-tou-terms-both-intro = Pokračováním vyjadřujete souhlas s:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Podmínky používání</a> a <a data-l10n-name="firefox_privacy_notice">Oznámení o ochraně osobních údajů</a> pro produkt { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Podmínky používání</a> a <a data-l10n-name="privacy_notice">Oznámení o ochraně osobních údajů</a> funkce { -smart-window-brand-name }
+smartwindow-tou-continue = Pokračovat
+smartwindow-tou-cancel = Zrušit
 
 ## Smart Window Toggle Button (in-page)
 

@@ -196,6 +196,10 @@ about-glean-dual-labeled-metric-warning = Te pamja <code>about:glean</code> s’
 about-glean-unknown-metric-type-warning = Lloj i panjohur matjeje.
 # Label for selection drop-down list containing Pings for selection
 about-glean-store-submitted-pings-select-label = Ping:
+# Toggle label to enable the storage of Pings that are submitted
+about-glean-store-submitted-pings =
+    .description = Aktivizon depozitimin <em>in-memory</em> e pingjeve të parashtruar
+    .label = Depozito pingjet e parashtruar
 # Header for a section that shows client information
 about-glean-submitted-ping-client-info-title = Hollësi Klienti
 # Header for a section that shows Ping information

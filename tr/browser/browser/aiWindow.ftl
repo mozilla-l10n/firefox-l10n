@@ -232,6 +232,12 @@ fxa-signout-dialog-body-aiwindow = Eşitlenen veriler hesabınızda kalmaya deva
 smartwindow-guests-disabled-notification-sign-in =
     .label = Giriş yap
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-continue = Devam et
+smartwindow-tou-cancel = Vazgeç
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name(form: "uppercase-singular") }ye geç

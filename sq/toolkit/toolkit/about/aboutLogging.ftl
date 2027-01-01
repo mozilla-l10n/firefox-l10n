@@ -67,6 +67,9 @@ about-logging-preset-gfx-description = Module regjistrimi për diagnostikim prob
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Module regjistrimi për diagnostikim problemesh specifike të Microsoft Windows-it
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = Metodë Dhëniesh
 # IME is a component of the operating system used to input Asian languages.
 about-logging-preset-ime-description = Regjistro module për diagnostikim çështjesh tastiere, përfshi Input Method Editor (IME)
 about-logging-preset-custom-label = Vetjake
@@ -124,6 +127,7 @@ about-logging-save-error = Ndodhi një gabim teksa ruhej kartela: { $errorText }
 about-logging-uploaded-profile-name = Profil { DATETIME($date, dateStyle: "short", timeStyle: "medium") }
 about-logging-uploaded-profiles-title = Profile të Ngarkuar
 about-logging-no-uploaded-profiles = S’janë ngarkuar ende profile.
+about-logging-share-uploaded-profile = Ndajeni me të tjerët
 about-logging-delete-uploaded-profile = Fshije
 about-logging-view-uploaded-profile = Shihni Profilin
 about-logging-delete-profile-confirm-title = Fshini Profil

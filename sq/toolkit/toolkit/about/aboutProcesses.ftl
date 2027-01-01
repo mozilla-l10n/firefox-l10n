@@ -68,6 +68,9 @@ about-processes-column-name = Emër
 about-processes-column-memory-resident = Kujtesë
 about-processes-column-cpu-total = CPU
 # Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
+about-processes-column-memory-resident-tab2 = RAM
+    .title = Skeda që funksionojnë tok shfaqin një pjesë të përafërt të kujtesës së tyre
+# Shortened from the shared "Memory" to reclaim column width in the narrower view shown in a sidebar.
 about-processes-column-memory-resident-tab = RAM
 
 ## Process names
