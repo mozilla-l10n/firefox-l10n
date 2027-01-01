@@ -208,6 +208,20 @@ closed-browser-notifications-callout-turn-off-button = Отключить
 # Keeps notifications being delivered while the browser is closed.
 closed-browser-notifications-callout-keep-on-button = Оставить включёнными
 
+## Custom Widgets callout
+## Shown once after the user turns on Custom Widgets in Firefox Labs, pointing
+## at the Custom Widgets button in the sidebar.
+
+# “Dream up” means to imagine or invent something.
+custom-widgets-callout-title = Создайте собственный виджет
+# The examples are widgets users could ask for: a “recipe scaler” changes
+# ingredient amounts for a different number of servings, a “plant tracker”
+# keeps track of watering, and a “movie quiz” is a film trivia game. “Put into
+# words” means “describe”.
+custom-widgets-callout-subtitle = Опишите, что вам нужно, и { -brand-short-name } это создаст. Попробуйте пересчёт ингредиентов в рецепте, отслеживание полива растений, викторину о кино или что угодно, что можно описать словами.
+# Opens the Custom Widgets sidebar, where users describe the widget to create.
+custom-widgets-callout-create-button = Создать виджет
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Показывать заголовки вкладок на боковой панели

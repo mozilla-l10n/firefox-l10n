@@ -245,6 +245,18 @@ smartwindow-guest-verify-title = Проверка доступа к { -smart-win
 
 smartwindow-tou-title = Упростите повседневные задачи
 smartwindow-tou-intro = { -smart-window-brand-name } использует ИИ, чтобы отвечать на ваши вопросы, быстрее заполнять формы, находить более выгодные предложения и выполнять другие задачи. Мы не используем ваши действия здесь для обучения ИИ-моделей.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Продолжая, вы соглашаетесь с <a data-l10n-name="terms_of_use">Условиями использования</a> { -smart-window-brand-name } и <a data-l10n-name="privacy_notice">Уведомлением о конфиденциальности</a>.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Продолжая, вы соглашаетесь с <a data-l10n-name="firefox_terms_of_use">Условиями использования</a> и <a data-l10n-name="firefox_privacy_notice">Уведомлением о конфиденциальности</a> { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Продолжая, вы принимаете:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Условия использования</a> и <a data-l10n-name="firefox_privacy_notice">Уведомление о конфиденциальности</a> { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Условия использования</a> и <a data-l10n-name="privacy_notice">Уведомление о конфиденциальности</a> { -smart-window-brand-name }
+smartwindow-tou-continue = Продолжить
+smartwindow-tou-cancel = Отмена
 
 ## Smart Window Toggle Button (in-page)
 

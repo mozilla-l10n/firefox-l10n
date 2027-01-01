@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Безлимитные данные V
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Пользуетесь общедоступным Wi-Fi или делаете покупки в интернете? VPN поможет сохранить конфиденциальность при просмотре сайтов. С 1 февраля снова действует ежемесячный лимит в { $maxUsage } ГБ.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = С 1 февраля лимит встроенного VPN снова составляет { $maxUsage } ГБ
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Пользуетесь общедоступным Wi-Fi или совершаете покупки онлайн? VPN поможет сохранить конфиденциальность ваших действий в интернете.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = Включить VPN автоматически?
     .message = VPN будет включаться при каждом запуске { -brand-short-name }.
 ip-protection-auto-on-promo-button = Использовать эту настройку
+ip-protection-auto-on-promo-success-1 =
+    .heading = Сохранено. VPN будет включаться при каждом запуске { -brand-short-name }.
+    .message = Измените это в любое время в настройках.
 
 ## Auto-on at browser launch in about:settings
 
