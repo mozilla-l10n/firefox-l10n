@@ -387,7 +387,7 @@ about-logins-import-report-row-description-error = Fout: Ontbrekende veld
 ##  $field (String) - The name of the field from the CSV file for example url, username or password
 
 about-logins-import-report-row-description-error-multiple-values = Fout: Veelvuldige waardes vir { $field }
-about-logins-import-report-row-description-error-missing-field = Fout: Ontbrekende { $veld }
+about-logins-import-report-row-description-error-missing-field = Fout: Ontbrekende { $field }
 
 ##
 ## Variables:
