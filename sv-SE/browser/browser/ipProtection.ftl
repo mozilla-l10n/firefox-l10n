@@ -135,9 +135,9 @@ ipprotection-holiday-promo-offramp-title = Obegränsad VPN-data upphör den 31 j
 ipprotection-holiday-promo-offramp-description = Använder du offentligt Wi-Fi eller handlar på nätet? Använd VPN för att surfa mer privat. Från den 1 februari gäller månadsgränsen på { $maxUsage } GB igen.
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
-ipprotection-holiday-promo-offramp-confirmation-title = Inbyggt VPN är tillbaka till { $maxUsage } GB från den 1 februari
+ipprotection-holiday-promo-offramp-confirmation-title = Inbyggt VPN återgår till { $maxUsage } GB den 1 februari
 # "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
-ipprotection-holiday-promo-offramp-confirmation-description = På offentligt Wi-Fi eller shopping? Använd VPN för att hålla din surfning privat.
+ipprotection-holiday-promo-offramp-confirmation-description = Använder du offentligt Wi-Fi eller handlar på nätet? Använd VPN för att skydda din surfning.
 
 ## Panel
 

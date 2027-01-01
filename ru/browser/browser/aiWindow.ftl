@@ -240,6 +240,12 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Проверка доступа к { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Упростите повседневные задачи
+smartwindow-tou-intro = { -smart-window-brand-name } использует ИИ, чтобы отвечать на ваши вопросы, быстрее заполнять формы, находить более выгодные предложения и выполнять другие задачи. Мы не используем ваши действия здесь для обучения ИИ-моделей.
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Переключиться на { -smart-window-brand-name(case: "accusative") }

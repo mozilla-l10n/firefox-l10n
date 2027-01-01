@@ -213,12 +213,12 @@ closed-browser-notifications-callout-keep-on-button = Behåll på
 ## at the Custom Widgets button in the sidebar.
 
 # “Dream up” means to imagine or invent something.
-custom-widgets-callout-title = Skapa en anpassad widget
+custom-widgets-callout-title = Hitta på en egen widget
 # The examples are widgets users could ask for: a “recipe scaler” changes
 # ingredient amounts for a different number of servings, a “plant tracker”
 # keeps track of watering, and a “movie quiz” is a film trivia game. “Put into
 # words” means “describe”.
-custom-widgets-callout-subtitle = Beskriv vad du vill och { -brand-short-name } bygger den. Testa en receptscaler, en växtspårare, en filmquiz eller något annat du kan sätta ord på.
+custom-widgets-callout-subtitle = Beskriv vad du vill ha, så bygger { -brand-short-name } det. Prova en receptomräknare, en växtspårare, ett filmquiz eller något annat du kan sätta ord på.
 # Opens the Custom Widgets sidebar, where users describe the widget to create.
 custom-widgets-callout-create-button = Skapa widget
 
