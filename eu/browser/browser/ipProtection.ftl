@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = VPN datu mugagabeak urtarrilaren 31an
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Wi-Fi publikoan edo erosketak egiten zaude? Erabili VPNa zure nabigazioa pribatu mantentzen laguntzeko. Hileko zure { $maxUsage } GBko muga otsailaren 1ean itzuliko da.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Integratutako VPNa { $maxUsage } GBtara itzuliko da otsailaren 1ean
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Wi-Fi publikoan edo erosketak egiten zaudela? Erabili VPNa zure nabigatzea pribatu mantentzeko.
 
 ## Panel
 
