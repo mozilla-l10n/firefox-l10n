@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = შეუზღუდავი VPN-�
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = ღია WiFi-ზე შედიხართ ან საყიდლების ნახვა გსურთ? გამოიყენეთ VPN პირადი თვალიერებისთვის. თქვენი { $maxUsage } ᲒᲑ თვიური ზღვარი დაბრუნდება 1 თებერვლიდან.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = ჩაშენებული VPN დაუბრუნდება { $maxUsage } ᲒᲑᲐᲘᲢᲡ 1 თებერვალს
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = გესაჭიროებათ ღია WiFi ან საყიდლები გაქვთ? გამოიყენეთ VPN პირადულობის შესანარჩუნებლად გვერდების თვალიერებისას.
 
 ## Panel
 
