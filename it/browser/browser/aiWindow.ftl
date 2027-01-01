@@ -248,12 +248,12 @@ smartwindow-tou-intro = { -smart-window-brand-name(form: "uppercase-singular") }
 # Shown when only the Smart Window Terms of Use need accepting.
 smartwindow-tou-terms-smartwindow = Proseguendo accetti le <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -smart-window-brand-name(form: "uppercase-singular") }.
 # Shown when only the Firefox Terms of Use need accepting.
-smartwindow-tou-terms-firefox = Proseguendo accetti le <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -brand-product-name }.
+smartwindow-tou-terms-firefox = Proseguendo accetti le <a data-l10n-name="firefox_terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="firefox_privacy_notice">informativa sulla privacy</a> di { -brand-product-name }.
 # Shown when both terms need accepting, followed by
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
 smartwindow-tou-terms-both-intro = Proseguendo accetti:
-smartwindow-tou-terms-firefox-links = <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -brand-product-name }.
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="firefox_privacy_notice">informativa sulla privacy</a> di { -brand-product-name }.
 smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l‘<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -smart-window-brand-name(form: "uppercase-singular") }.
 smartwindow-tou-continue = Continua
 smartwindow-tou-cancel = Annulla
@@ -897,4 +897,3 @@ smartbar-command-watch-description = Ricevi una notifica quando le pagine cambia
 # Footer note shown at the bottom of the command palette, hinting that more
 # task command types will be added later.
 smartbar-command-coming-soon = Altri tipi di attività saranno disponibili a breve
-
