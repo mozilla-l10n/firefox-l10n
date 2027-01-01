@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Njewobgranicowane daty VPN se 31. jan
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Sćo w zjawnem WLAN abo pśi nakupowanju? Wužywajśo VPN, aby swójo pśeglědowanje priwatne wobchował. Waš mjasecny limit { $maxUsage } GB buźo zasej wót 1. februara płaśiś.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Zatwarjony VPN jo z { $maxUsage } GB wót 1. februara slědk
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Sćo w zjawnem WLAN abo nakupujośo? Wužywajśo VPN, aby pomagał, až wašo pśeglědowanje priwatne wóstawa.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = VPN awtomatiski zmóžniś?
     .message = VPN se kuždy raz zmóžnja, gaž { -brand-short-name } startujośo.
 ip-protection-auto-on-promo-button = Toś to nastajenje wužywaś
+ip-protection-auto-on-promo-success-1 =
+    .heading = Skłaźony. VPN se zmóžnijo, gažkuli { -brand-short-name } startujośo.
+    .message = Změńśo to kuždy cas w nastajenjach.
 
 ## Auto-on at browser launch in about:settings
 
