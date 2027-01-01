@@ -240,6 +240,12 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Bekrefter tilgang til { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-continue = Fortsett
+smartwindow-tou-cancel = Avbryt
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Bytt til { -smart-window-brand-name }
