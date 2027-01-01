@@ -244,7 +244,7 @@ smartwindow-guest-verify-title = Verifica accesso a { -smart-window-brand-name(f
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
 smartwindow-tou-title = Semplifica le attività di ogni giorno
-smartwindow-tou-intro = { -smart-window-brand-name(form: "uppercase-singular") }  usa l’intelligenza artificiale per rispondere alle tue domande, compilare moduli più rapidamente, trovare prezzi più convenienti e molto altro. Non utilizziamo le tue attività per addestrare modelli IA.
+smartwindow-tou-intro = { -smart-window-brand-name(form: "uppercase-singular") } usa l’intelligenza artificiale per rispondere alle tue domande, compilare moduli più rapidamente, trovare prezzi più convenienti e molto altro. Non utilizziamo le tue attività per addestrare modelli IA.
 # Shown when only the Smart Window Terms of Use need accepting.
 smartwindow-tou-terms-smartwindow = Proseguendo accetti le <a data-l10n-name="terms_of_use">condizioni di utilizzo</a> e l’<a data-l10n-name="privacy_notice">informativa sulla privacy</a> di { -smart-window-brand-name(form: "uppercase-singular") }.
 # Shown when only the Firefox Terms of Use need accepting.
