@@ -244,6 +244,17 @@ smartwindow-guest-verify-title = Bekrefter tilgang til { -smart-window-brand-nam
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
 smartwindow-tou-title = Gjør hverdagsoppgaver enklere
+smartwindow-tou-intro = { -smart-window-brand-name } bruker AI til å svare på spørsmålene dine, fylle ut skjemaer raskere, finne bedre priser og mer. Vi bruker ikke det du gjør her til å trene AI-modeller.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Ved å fortsette godtar du <a data-l10n-name="terms_of_use">bruksvilkårene</a> og <a data-l10n-name="privacy_notice">personvernerklæringen</a> for { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Ved å fortsette godtar du <a data-l10n-name="firefox_terms_of_use">bruksvilkårene</a> og <a data-l10n-name="firefox_privacy_notice">personvernerklæringen</a> for { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Ved å fortsette godtar du:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Bruksvilkårene</a> og <a data-l10n-name="firefox_privacy_notice">personvernerklæringen</a> for { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Bruksvilkårene</a> og <a data-l10n-name="privacy_notice">personvernerklæringen</a> for { -smart-window-brand-name }
 smartwindow-tou-continue = Fortsett
 smartwindow-tou-cancel = Avbryt
 
