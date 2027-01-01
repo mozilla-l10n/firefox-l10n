@@ -244,6 +244,19 @@ smartwindow-guest-verify-title = Po verifikohet hyrja në { -smart-window-brand-
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
 smartwindow-tou-title = Bëjini më të lehta punët e përditshme
+smartwindow-tou-intro = { -smart-window-brand-name } përdor IA për t’ju përgjigjur pyetjeve tuaja, për të plotësuar më shpejt formularë, për të gjetur çmime më të mira, etj. Nuk stërvitim modele IA me ato çka bëni këtu.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Duke vazhduar, pajtoheni me <a data-l10n-name="terms_of_use">Kushte Përdorimi</a> dhe <a data-l10n-name="privacy_notice">Shënim Privatësie</a> të  { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Duke vazhduar, pajtoheni me <a data-l10n-name="firefox_terms_of_use">Terma Përdorimi</a> dhe <a data-l10n-name="firefox_privacy_notice">Shënim Privatësie</a> të { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Duke vazhduar, pajtoheni të:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Kushte Përdorimi</a> dhe <a data-l10n-name="firefox_privacy_notice">Shënim Privatësie</a> të { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Kushte Përdorimi</a> dhe <a data-l10n-name="privacy_notice">Shënime Privatësie</a> të { -smart-window-brand-name }
+smartwindow-tou-continue = Vazhdo
+smartwindow-tou-cancel = Anuloje
 
 ## Smart Window Toggle Button (in-page)
 

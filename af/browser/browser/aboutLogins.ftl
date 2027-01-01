@@ -293,9 +293,13 @@ about-logins-vulnerable-alert-learn-more-link = Vind meer uit
 # Variables:
 #   $loginTitle (String) - The title of the website associated with the login.
 about-logins-error-message-duplicate-login-with-link = Daar bestaan reeds 'n inskrywing vir { $loginTitle } met daardie gebruikernaam. <a data-l10n-name="duplicate-link">Gaan na bestaande inskrywing?</a>
+# This is a generic error message.
+about-logins-error-message-default = 'n Fout het voorgekom tydens die stoor van hierdie wagwoord.
 
 ## Login Export Dialog
 
+# Title of the file picker dialog
+about-logins-export-file-picker-title2 = Voer wagwoorde uit vanaf { -brand-short-name }
 # The default file name shown in the file picker when exporting saved logins.
 # This must end in .csv
 about-logins-export-file-picker-default-filename2 = wagwoorde.csv
@@ -312,11 +316,52 @@ about-logins-export-file-picker-csv-filter-title =
 
 # Title of the file picker dialog
 about-logins-import-file-picker-title2 = Voer wagwoorde in na { -brand-short-name }
+about-logins-import-file-picker-import-button = Voer in
+# A description for the .csv file format that may be shown as the file type
+# filter by the operating system.
+about-logins-import-file-picker-csv-filter-title =
+    { PLATFORM() ->
+        [macos] CSV-dokument
+       *[other] CSV-lêer
+    }
+# A description for the .tsv file format that may be shown as the file type
+# filter by the operating system. TSV is short for 'tab separated values'.
+about-logins-import-file-picker-tsv-filter-title =
+    { PLATFORM() ->
+        [macos] TSV-dokument
+       *[other] TSV-lêer
+    }
 
 ##
 ## Variables:
 ##  $count (number) - The number of affected elements
 
+about-logins-import-dialog-title = Invoer voltooi
+about-logins-import-dialog-items-added2 =
+    { $count ->
+        [one] <span>Nuwe wagwoorde bygevoeg:</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Nuwe wagwoorde bygevoeg:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-modified2 =
+    { $count ->
+        [one] <span>Bestaande inskrywings bygewerk:</span> <span data-l10n-name="count">{ $count }</span>
+       *[other] <span>Bestaande inskrywings bygewerk:</span> <span data-l10n-name="count">{ $count }</span>
+    }
+about-logins-import-dialog-items-no-change2 =
+    { $count ->
+        [one] <span>Duplikate gevind:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(nie ingevoer nie)</span>
+       *[other] <span>Duplikate gevind:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(nie ingevoer nie)</span>
+    }
+about-logins-import-dialog-items-error =
+    { $count ->
+        [one] <span>Foute:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(nie ingevoer nie)</span>
+       *[other] <span>Foute:</span> <span data-l10n-name="count">{ $count }</span> <span data-l10n-name="meta">(nie ingevoer nie)</span>
+    }
+about-logins-import-dialog-done = Klaar
+about-logins-import-dialog-error-title = Invoerfout
+about-logins-import-dialog-error-conflicting-values-title = Verskeie botsende waardes vir een aanmelding
+about-logins-import-dialog-error-conflicting-values-description = Byvoorbeeld: verskeie gebruikersname, wagwoorde, URL's, ens. vir een aanmelding.
+about-logins-import-dialog-error-file-format-title = Probleem met lêerformaat
 about-logins-import-dialog-error-cancel = Kanselleer
 #
 # Variables:
