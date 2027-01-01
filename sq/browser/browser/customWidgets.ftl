@@ -103,6 +103,9 @@ widget-composer-tip-refine = Mund të vazhdoni të përimtoni widget-in tuaj pas
 widget-composer-example-plants =
     .label = Një orar vaditjeje bimësh
     .prompt = Harto një orar vaditjeje bimësh, që fillon me tre bimë sot: një kastravec çdo 2 ditë, një borzilok çdo 3 ditë dhe një kaktus çdo 3 javë. Mund të shtoj, përpunoj dhe heq bimë dhe t’u vë shenjë atyre që vadis.
+widget-composer-example-books =
+    .label = Një regjistër leximi librash
+    .prompt = Krijo një regjistër leximi librash që fillon me “Njeriu me top” në faqen 200 nga 320 dhe “The Hobbit” i përfunduar me 5 yje. Mund të shtoj, përpunoj, dhe heq libra, të përditësoj faqen time dhe të vlerësoj libra të përfunduar.
 
 ##
 

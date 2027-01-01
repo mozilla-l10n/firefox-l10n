@@ -12,6 +12,10 @@ menu-application-settings =
     .label = การตั้งค่า…
 menu-application-set-as-default =
     .label = ตั้ง { -brand-shorter-name } เป็นเบราว์เซอร์เริ่มต้น
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+menu-application-referrals2 =
+    .label = แบ่งปัน { -brand-product-name }
 menu-application-services =
     .label = บริการ
 menu-application-hide-this =
@@ -78,9 +82,16 @@ menu-file-close-tab =
            *[other] ปิด { $tabCount } แท็บ
         }
     .accesskey = ป
+# Replaces menu-file-close-tab in a window that can only ever hold one tab,
+# such as a popup, where closing the tab closes the window.
+menu-file-close =
+    .label = ปิด
+    .accesskey = C
 menu-file-close-window =
     .label = ปิดหน้าต่าง
     .accesskey = ป
+menu-file-close-all-windows =
+    .label = ปิดหน้าต่างทั้งหมด
 menu-file-save-page =
     .label = บันทึกหน้าเป็น…
     .accesskey = น
@@ -90,6 +101,9 @@ menu-file-email-link =
 menu-file-share-url =
     .label = แบ่งปัน
     .accesskey = h
+menu-file-share-qrcode3 =
+    .label = สร้างรหัส QR
+    .accesskey = Q
 menu-file-share-qrcode =
     .label = สร้างรหัส QR…
     .accesskey = Q
@@ -120,9 +134,24 @@ menu-edit-find-in-page =
 menu-edit-find-again =
     .label = ค้นหาอีกครั้ง
     .accesskey = น
+menu-edit-find-selection =
+    .label = ใช้ข้อความที่เลือกเพื่อค้นหา
+    .accesskey = S
 menu-edit-bidi-switch-text-direction =
     .label = สลับทิศทางข้อความ
     .accesskey = ล
+
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-find-submenu =
+    .label = ค้นหา
+menu-edit-find-next =
+    .label = ค้นหาถัดไป
+menu-edit-find-previous =
+    .label = ค้นหาก่อนหน้า
+menu-edit-use-selection-for-find =
+    .label = ใช้ข้อความที่เลือกเพื่อค้นหา
 
 ## View Menu
 
@@ -257,6 +286,10 @@ menu-bookmarks-other =
     .label = ที่คั่นหน้าอื่น ๆ
 menu-bookmarks-mobile =
     .label = ที่คั่นหน้าในมือถือ
+# The native macOS menu may limit the number of entries. When that happens,
+# this item opens the bookmarks or history sidebar to show more results.
+menu-places-show-more-in-sidebar =
+    .label = แสดงเพิ่มเติมในแถบข้าง
 
 ## Profiles Menu
 
@@ -361,3 +394,7 @@ menu-help-not-deceptive =
     .accesskey = ห
 menu-report-broken-site =
     .label = รายงานไซต์ที่ใช้งานไม่ได้
+# This menu item opens the referral page, where the user can invite others to
+# use the browser. "Share" here means recommending or referring the browser
+menu-referrals2 =
+    .label = แบ่งปัน { -brand-product-name }

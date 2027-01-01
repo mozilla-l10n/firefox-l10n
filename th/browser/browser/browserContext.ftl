@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] ดึงลงเพื่อแสดงประวัติ
            *[other] คลิกขวาหรือดึงลงเพื่อแสดงประวัติ
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = คัดลอกส่วนที่เลือก
+    .accesskey = C
 
 ## Back
 
@@ -165,6 +171,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = แก้ไขที่คั่นหน้า…
     .tooltiptext = แก้ไขที่คั่นหน้า ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = เปิด
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = เปิดในแท็บใหม่
+    .accesskey = T
+main-context-menu-open-link-split-view-2 =
+    .label = เปิดในมุมมองแยก
+    .accesskey = M
+main-context-menu-open-link-container-tab-2 =
+    .label = เปิดในแท็บแยกข้อมูลใหม่
+    .accesskey = w
+main-context-menu-open-link-new-window-2 =
+    .label = เปิดในหน้าต่างใหม่
+    .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = เปิดในหน้าต่างขนาดเล็ก
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = เปิดในหน้าต่างส่วนตัวใหม่
+    .accesskey = P
+main-context-menu-bookmark-link-3 =
+    .label = เพิ่มที่คั่นหน้า…
+    .accesskey = B
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -387,6 +417,16 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = เพิ่มเครื่องมือค้นหา
     .accesskey = ค
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = ค้นหา “{ $text }”
+main-context-menu-link-send-to-your-devices =
+    .label = ส่งไปยังอุปกรณ์ของคุณ
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = ส่งลิงก์ไปยังอุปกรณ์
     .accesskey = ส
@@ -444,11 +484,21 @@ main-context-menu-bidi-switch-page =
 main-context-menu-inspect =
     .label = ตรวจสอบ
     .accesskey = Q
+# This item only shows for DevTools users, so its access key may be the same
+# as another item's, such as "Copy Image".
+main-context-menu-inspect-a11y-properties2 =
+    .label = ตรวจสอบคุณสมบัติการช่วยการเข้าถึง
+    .accesskey = y
 main-context-menu-inspect-a11y-properties =
     .label = ตรวจสอบคุณสมบัติการช่วยการเข้าถึง
 main-context-menu-eme-learn-more =
     .label = เรียนรู้เพิ่มเติมเกี่ยวกับ DRM…
     .accesskey = ร
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = เปิดในแท็บ { $containerName } ใหม่
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

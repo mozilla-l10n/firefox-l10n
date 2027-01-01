@@ -145,6 +145,9 @@ sidebar-history-context-menu-bookmark-page =
     .label = เพิ่มที่คั่นหน้าสำหรับหน้า…
 sidebar-history-context-menu-delete-pages =
     .label = ลบหน้าออกจากประวัติ
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete =
+    .label = ลบ
 sidebar-history-context-menu-delete-page-3 =
     .label = ลบหน้าจากประวัติ
     .accesskey = ล
@@ -154,6 +157,10 @@ sidebar-history-context-menu-bookmark-page2 =
 sidebar-history-context-menu-delete-pages2 =
     .label = ลบหน้าออกจากประวัติ
     .accesskey = ล
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = ลบ
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -172,6 +179,25 @@ sidebar-bookmarks-context-menu-delete-bookmark2 =
 sidebar-bookmarks-context-menu-delete-separator2 =
     .label = ลบ
     .accesskey = บ
+
+## Labels for sidebar open tabs context menu items
+
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab =
+    .label = ปิดแท็บ
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = ปิดแท็บ
+    .accesskey = C
+
+## Labels for the open tabs panel options menu
+
+# Heading in the Open Tabs panel options menu for the group of
+# tab sorting options, which appear directly beneath this heading.
+sidebar-opentabs-sort-by-heading =
+    .label = เรียงตาม
 
 ## Labels for sidebar menu items.
 
