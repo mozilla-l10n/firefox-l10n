@@ -2156,6 +2156,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .description = გამოიყენება თქვენი ნაგულისხმევი DNS.
     .label = გამორთ.
+preferences-doh-advanced-button-on =
+    .description = DNS-მოთხოვნა HTTPS-ით ჩართ.
+    .label = დამატებითი პარამეტრები
+preferences-doh-advanced-button-off =
+    .description = DNS-მოთხოვნა HTTPS-ით გამორთ.
+    .label = დამატებითი პარამეტრები
 preferences-doh-advanced-button =
     .label = გაფართოებული პარამეტრები
 preferences-doh-advanced-section =
@@ -2177,6 +2183,13 @@ preferences-doh-fallback-label =
     .label = ყოველთვის გამოჩნდეს გაფრთხილება, როცა დაცული DNS მიუწვდომელია
 preferences-doh-status-item-off =
     .message = DNS-მოთხოვნა HTTPS-ით გამორთ.
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS-მოთხოვნა HTTPS-ით გამორთ.
+preferences-doh-off-reason-region-unknown = { -brand-short-name } ვერ ადგენს თქვენს მხარეს.
+preferences-doh-off-reason-user = ქვემოთ არჩეულია ᲒᲐᲛᲝᲠᲗ.
+preferences-doh-off-reason-manual = მითითებული პარამეტრით about:config ანაცვლებს ავტომატურ პარამეტრს.
+preferences-doh-off-reason-pending = { -brand-short-name } ჯერ კიდევ ამოწმებს თქვენს ქსელს
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2214,8 +2227,11 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-zscaler-canary = თქვენს ქსელში გამოიყენება Zscaler Shift.
 preferences-doh-heuristic-browser-parent = მშობლის ზედამხედველობა ჩართულია.
 preferences-doh-heuristic-policy = { -brand-short-name } იმართება თქვენი დაწესებულების მიერ.
+preferences-doh-heuristic-vpn = გამოიყენება VPN.
+preferences-doh-heuristic-proxy = გამოიყენება შუამავალი.
 
 ## Connection and software security section
 
