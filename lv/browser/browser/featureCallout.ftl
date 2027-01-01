@@ -208,6 +208,20 @@ closed-browser-notifications-callout-turn-off-button = Izslēgt
 # Keeps notifications being delivered while the browser is closed.
 closed-browser-notifications-callout-keep-on-button = Paturēt ieslēgtus
 
+## Custom Widgets callout
+## Shown once after the user turns on Custom Widgets in Firefox Labs, pointing
+## at the Custom Widgets button in the sidebar.
+
+# “Dream up” means to imagine or invent something.
+custom-widgets-callout-title = Izsapņo pielāgotu logrīku
+# The examples are widgets users could ask for: a “recipe scaler” changes
+# ingredient amounts for a different number of servings, a “plant tracker”
+# keeps track of watering, and a “movie quiz” is a film trivia game. “Put into
+# words” means “describe”.
+custom-widgets-callout-subtitle = Apraksti, ko vēlies, un { -brand-short-name } to izveidos! Izmēģini recepšu mērogotāju, augu izsekotāju, filmu aptauju vai jebko citu, ko vari aprakstīt ar vārdiem!
+# Opens the Custom Widgets sidebar, where users describe the widget to create.
+custom-widgets-callout-create-button = Izveidot logrīku
+
 ## Sidebar Strings
 
 sidebar-button-callout-title = Sānjoslā rādīt ciļņu virsrakstus

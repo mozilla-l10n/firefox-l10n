@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Apliecina piekļuvi { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Padari ikdienišķus uzdevumus vienkāršākus
+smartwindow-tou-intro = { -smart-window-brand-name } izmanto AI, lai atbildētu uz Taviem jautājumiem, ātrāk aizpildītu veidlapas, atrastu labākas cenas un vēl daudz ko citu. Mēs neapmācām MI modeļus ar to, ko šeit dari.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Turpinot Tu piekrīti { -smart-window-brand-name } <a data-l10n-name="terms_of_use">izmantošanas noteikumiem</a> un <a data-l10n-name="privacy_notice">paziņojumam par privātumu</a>.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Turpinot tu piekrīti { -brand-product-name } <a data-l10n-name="firefox_terms_of_use">izmantošanas noteikumiem</a> un <a data-l10n-name="firefox_privacy_notice">paziņojumam par privātumu</a>.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Turpinot Tu piekrīti:
+smartwindow-tou-terms-firefox-links = { -brand-product-name } <a data-l10n-name="firefox_terms_of_use">izmantošanas noteikumiem</a> un <a data-l10n-name="firefox_privacy_notice">paziņojumam par privātumu</a>.
+smartwindow-tou-terms-smartwindow-links = { -smart-window-brand-name } <a data-l10n-name="terms_of_use">izmantošanas noteikumiem</a> un <a data-l10n-name="privacy_notice">paziņojumam par privātumu</a>.
+smartwindow-tou-continue = Turpināt
+smartwindow-tou-cancel = Atcelt
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Pārslēgties uz { -smart-window-brand-name }
