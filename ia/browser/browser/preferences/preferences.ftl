@@ -1989,6 +1989,9 @@ notifications-site-select =
 notifications-site-remove-button =
     .aria-label = Remover { $site }
     .title = Remover
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = Iste configuration es gerite per tu organisation.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.

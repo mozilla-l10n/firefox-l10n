@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Le datos de VPN illimitate fini le 31
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Es tu sur retes wi-fi public o pro compras? Usa le VPN pro adjutar a mantener tu navigation private. Tu limite mensual de { $maxUsage } GB retorna le 1 de februario.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Le VPN integrate retorna a { $maxUsage } GB desde le 1 de februario
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Es tu sur retes wi-fi public o pro compras? Usa le VPN pro adjutar a mantener tu navigation private.
 
 ## Panel
 

@@ -226,6 +226,26 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Datos synchronisate remanera in tu conto. Le { -smart-window-brand-name(plural-form: "ver") } aperte sera convertite al fenestras classic.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Acceder
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Face plus facile le cargas quotidian
+smartwindow-tou-intro = { -smart-window-brand-name } usa le IA pro responder a tu questiones, compilar formularios plus velocemente, trovar melior precios, e plus. Nos non traina modellos de IA sur lo que tu face ci.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Continuante, tu concorda con le <a data-l10n-name="terms_of_use">Conditiones de uso</a> e <a data-l10n-name="privacy_notice">Aviso de confidentialitate</a> de { -smart-window-brand-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Si tu continua, tu concorda con:
+smartwindow-tou-continue = Continuar
+smartwindow-tou-cancel = Cancellar
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Passar a { -smart-window-brand-name }
