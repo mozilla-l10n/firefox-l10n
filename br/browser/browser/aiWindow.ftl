@@ -291,6 +291,8 @@ aiwindow-feedback-preview-report-with-page = Diskouez munudoù ar gaozeadenn hag
 ## When localizing, please write them as short instructions a user would give to an assistant.
 ## They should also be concise and direct, but not at the expense of losing meaning.
 
+aiwindow-starter-writing-first-draft = Skrivañ ur brouilhed kentañ
+aiwindow-starter-writing-proofread = Adlenn  ur gemennadenn
 aiwindow-starter-browsing-history = Klask ivinelloù er roll istor
 aiwindow-starter-browsing-summarize = Diverrañ an ivinelloù
 aiwindow-starter-browsing-compare = Keñveriañ ivinelloù
@@ -378,9 +380,12 @@ smartwindow-tasks-panel-recent = Nevesañ
 # Button in the empty panel that starts a task watching the current page.
 smartwindow-tasks-panel-empty-watch =
     .label = Evezhiañ ar bejenn-mañ
+# Shown when the most recent check failed, so there is no match to report.
+smartwindow-tasks-panel-result-could-not-check = Ne c’haller ket gwiriañ
 
 ## AI Tasks
 
+smartwindow-tasks-notification-snooze = Daleañ
 smartwindow-tasks-notification-dismiss = Argas
 smartwindow-tasks-notification-resume = Kenderc’hel
 
