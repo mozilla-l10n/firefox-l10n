@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = VPN трафигін шектеусі
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Жалпыға ортақ Wi-Fi қолданып отырсыз ба немесе интернеттен сауда жасап жатырсыз ба? Шолу кезінде жекелігіңізді қорғау үшін VPN пайдаланыңыз. 1 ақпаннан бастап ай сайынғы { $maxUsage } ГБ шектеу қайта қолданылады.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = 1 ақпаннан бастап кірістірілген VPN-нің айлық шегі қайтадан { $maxUsage } ГБ болды
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Жалпыға ортақ Wi-Fi желісін қолданып отырсыз ба немесе Интернеттен сауда жасап жатырсыз ба? Шолу кезінде жекелігіңізді қорғау үшін VPN пайдаланыңыз.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = VPN-ді автоматты түрде қосу керек пе?
     .message = { -brand-short-name } браузерін іске қосқан сайын VPN қосылады.
 ip-protection-auto-on-promo-button = Осы баптауды қолдану
+ip-protection-auto-on-promo-success-1 =
+    .heading = Сақталды. { -brand-short-name } браузерін іске қосқан сайын VPN қосылады.
+    .message = Мұны кез келген уақытта баптаулардан өзгерте аласыз.
 
 ## Auto-on at browser launch in about:settings
 

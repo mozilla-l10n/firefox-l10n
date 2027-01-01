@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = { -smart-window-brand-name } режиміне қол жеткізу құқығы тексерілуде
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Күнделікті істеріңізді жеңілдетіңіз
+smartwindow-tou-intro = { -smart-window-brand-name } режимі сұрақтарыңызға жауап беру, пішіндерді жылдам толтыру, тиімді бағаларды табу және басқа да істерге көмектесу үшін ЖИ-ді қолданады. Мұндағы әрекеттеріңізді ЖИ модельдерін үйрету үшін пайдаланбаймыз.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Жалғастырсаңыз, { -smart-window-brand-name } режимінің <a data-l10n-name="terms_of_use">Пайдалану шарттары</a> мен <a data-l10n-name="privacy_notice">Жекелік туралы ескерту</a> құжаттарымен келісесіз.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Жалғастырсаңыз, { -brand-product-name } браузерінің <a data-l10n-name="firefox_terms_of_use">Пайдалану шарттары</a> мен <a data-l10n-name="firefox_privacy_notice">Жекелік туралы ескерту</a> құжаттарымен келісесіз.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Жалғастырсаңыз, мына құжаттармен келісесіз:
+smartwindow-tou-terms-firefox-links = { -brand-product-name } браузерінің <a data-l10n-name="firefox_terms_of_use">Пайдалану шарттары</a> мен <a data-l10n-name="firefox_privacy_notice">Жекелік туралы ескерту</a> құжаттары
+smartwindow-tou-terms-smartwindow-links = { -smart-window-brand-name } режимінің <a data-l10n-name="terms_of_use">Пайдалану шарттары</a> мен <a data-l10n-name="privacy_notice">Жекелік туралы ескерту</a> құжаттары
+smartwindow-tou-continue = Жалғастыру
+smartwindow-tou-cancel = Бас тарту
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } терезесіне ауысу
