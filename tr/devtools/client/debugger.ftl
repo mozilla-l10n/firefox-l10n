@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = Bu klasörün dışındaki dosyaları yok sayma
     .accesskey = B
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = Bu stil sayfası salt okunurdur ve görünürlüğünü açıp kapatamazsınız.

@@ -80,6 +80,9 @@ genai-shortcut-copy-confirmation = Kopyalandı
 genai-shortcut-more-actions-button =
     .aria-label = Diğer seçenekler
     .tooltiptext = Diğer seçenekler
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = Seçili metne yönelik işlemler
 genai-more-actions-panel =
     .aria-label = Gösterilecek işlemleri seçin
 # $provider (string) - name of the chatbot provider

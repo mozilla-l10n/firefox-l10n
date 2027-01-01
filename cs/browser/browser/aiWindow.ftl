@@ -233,8 +233,30 @@ fxa-signout-dialog-body-aiwindow = Synchronizovaná data zůstanou uložena ve v
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
+smartwindow-guests-disabled-notification =
+    .heading = Funkce umělé inteligence jsou bez účtu dočasně nedostupné.
+    .message = Abyste je mohli dále používat, přihlaste se nebo si vytvořte { -mozilla-account-brand-name(capitalization: "sentence", case: "acc") }. Stále můžete prohlížet ve funkci { -smart-window-brand-name }.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Přihlásit se
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Ověřujeme přístup k funkci { -smart-window-brand-name }
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Zjednodušte si každodenní úkoly
+smartwindow-tou-intro = Funkce { -smart-window-brand-name } využívá AI k zodpovídání vašich otázek, rychlejšímu vyplňování formulářů, hledání výhodnějších cen a dalším činnostem. Modely AI netrénujeme na tom, co zde děláte.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Pokračováním vyjadřujete souhlas s <a data-l10n-name="terms_of_use">Podmínkami používání</a> a <a data-l10n-name="privacy_notice">Oznámením o ochraně osobních údajů</a> funkce { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Pokračováním vyjadřujete souhlas s <a data-l10n-name="firefox_terms_of_use">Podmínkami používání</a> a <a data-l10n-name="firefox_privacy_notice">Oznámením o ochraně osobních údajů</a> produktu { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Pokračováním vyjadřujete souhlas s:
 
 ## Smart Window Toggle Button (in-page)
 

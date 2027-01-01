@@ -628,8 +628,14 @@ newtab-widget-about-title = Bu kişisel araç hakkında
 newtab-widget-about-description-label = Bu aracı nasıl tanımladınız?
 # Followed, on a new line, by the widget’s creation date
 newtab-widget-about-created-label = Oluşturma
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 # Followed, on a new line, by the widget’s last update date
 newtab-widget-about-updated-label = Güncelleme
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
 newtab-widget-about-ai-note = Yapay zekâ hata yapabilir. Aracınızın beklendiği gibi çalıştığını kontrol edin.
 newtab-widget-about-close-button = Kapat
 

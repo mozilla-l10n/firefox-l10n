@@ -58,6 +58,9 @@ smartwindow-assistant-error-guests-disabled-body = Pokud chcete dál používat 
 smartwindow-assistant-error-guest-pool-header = Funkce umělé inteligence teď nejsou bez účtu dostupné
 smartwindow-assistant-error-guest-pool-body = Zkuste to znovu později, nebo se přihlaste či si vytvořte { -mozilla-account-brand-name(capitalization: "sentence") } a pokračujte hned.
 smartwindow-assistant-error-guest-budget-header = Denní limit AI byl vyčerpán
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Bez účtu lze funkce AI používat jen omezeně. Zkuste to znovu v { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, nebo se přihlaste či si vytvořte { -mozilla-account-brand-name(capitalization: "sentence", case: "acc") } a pokračujte hned.
 
 ## Assistant Message footer
 

@@ -226,6 +226,12 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Eşitlenen veriler hesabınızda kalmaya devam edecek. Açık olan { -smart-window-brand-name(form: "lowercase-plural") } klasik pencerelere dönüşecek.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Giriş yap
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name(form: "uppercase-singular") }ye geç

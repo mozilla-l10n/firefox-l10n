@@ -31,6 +31,24 @@ smartwindow-retry-btn = Yeniden dene
 smartwindow-clear-btn = Yeni sohbet
 smartwindow-signin-btn = Giriş yap
 
+## Chat errors for limits on Smart Window requests
+
+smartwindow-assistant-error-rate-limit-body = Şu anda istek yoğunluğu yaşanıyor.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] { $seconds } saniye sonra yeniden denenecek.
+       *[other] { $seconds } saniye sonra yeniden denenecek.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+smartwindow-assistant-error-guest-pool-header = Yapay zekâ özellikleri şu anda hesap olmadan kullanılamıyor
+smartwindow-assistant-error-guest-budget-header = Günlük yapay zekâ sınırına ulaştınız
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Kullanılan anılar
