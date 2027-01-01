@@ -31,6 +31,34 @@ smartwindow-retry-btn = Retentar
 smartwindow-clear-btn = Nove chat
 smartwindow-signin-btn = Aperir session
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } besonia un momento
+smartwindow-assistant-error-rate-limit-body = Tro de requestas a iste momento.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Tentar de novo in { $seconds } secunda.
+       *[other] Tentar de novo in { $seconds } secundas.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Le functionalitates de IA es temporarimente indisponibile sin un conto
+smartwindow-assistant-error-guests-disabled-body = Accede o crea un { -mozilla-account-brand-name } pro continuar a usar iste e altere functionalitates de IA. Tu pote totevia navigar in { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = Le functionalitates de IA non es disponibile sin un conto a iste momento
+smartwindow-assistant-error-guest-pool-body = Retenta plus tarde, o accede o crea un { -mozilla-account-brand-name } pro perseverar ora.
+smartwindow-assistant-error-guest-budget-header = Limite quotidian de IA attingite
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Sin un conto, le functionalitates de IA ha un limite quotidian. Retenta le { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, o accede o crea un { -mozilla-account-brand-name } pro perseverar ora.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Memorias usate
