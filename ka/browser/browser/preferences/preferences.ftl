@@ -2211,6 +2211,12 @@ preferences-doh-custom-provider-label =
 preferences-doh-header2 =
     .heading = DNS-მოთხოვნა HTTPS-ით
 
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
+preferences-doh-heuristic-browser-parent = მშობლის ზედამხედველობა ჩართულია.
+preferences-doh-heuristic-policy = { -brand-short-name } იმართება თქვენი დაწესებულების მიერ.
+
 ## Connection and software security section
 
 preferences-connection-header =

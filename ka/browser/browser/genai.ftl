@@ -80,8 +80,15 @@ genai-shortcut-copy-confirmation = ასლი აღებულია
 genai-shortcut-more-actions-button =
     .aria-label = სხვა პარამეტრები
     .tooltiptext = სხვა პარამეტრები
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = მოქმედებები მონიშნული ტექსტისთვის
 genai-more-actions-panel =
     .aria-label = აირჩიეთ, რომელი მოქმედებები გამოჩნდეს
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = ჩვენება ტექსტის მონიშვნისას:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = გიპასუხებთ { $provider }
@@ -96,6 +103,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = ამ მენიუს აღარ იხილავთ ტექსტის მონიშვნისას. კვლავ გამოსაჩენად პარამეტრებში მოიძიეთ <span data-l10n-name="chevron"></span> ჩანართები და მონახულება.
 genai-more-actions-manage-settings =
     .label = პარამეტრების მართვა
+genai-more-actions-turn-off =
+    .label = მოქმედებების მენიუს გამორთვა
 genai-selection-callout-title = მონიშნეთ ტექსტი მოქმედების ასარჩევად
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = მოიძიეთ ან აიღეთ ასლი ტექსტის მონიშვნისას. აირჩიეთ, რომელ მოქმედებებს გამოაჩენს <span data-l10n-name="more-actions">•••</span> მენიუში.

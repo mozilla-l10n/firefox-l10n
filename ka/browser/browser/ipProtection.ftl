@@ -179,6 +179,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = პარამეტრები
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = ჩაირთოს VPN თავისით?
+    .message = VPN ჩაირთვება ყოველ ჯერზე, როცა { -brand-short-name } გაეშვება.
+ip-protection-auto-on-promo-button = ამ პარამეტრის გამოყენება
+ip-protection-auto-on-promo-success-1 =
+    .heading = შენახულია. VPN ჩაირთვება, როცა გაეშვება { -brand-short-name }.
+    .message = შეცვლა ნებისმიერ დროს შეიძლება პარამეტრებიდან.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = მიუთითეთ წესებით, როდის ჩაირთოს ან გამოირთოს VPN თავისთავად.
+    .label = VPN-წესების მართვა
+ip-protection-browser-rules-section =
+    .description = წესები, როგორ ამუშავებს VPN-ს { -brand-short-name }. თქვენი წესები საიტისთვის ყოველთვის იმოქმედებს პირველ რიგში.
+    .label = მონახულების წესები
+ip-protection-auto-on-toggle =
+    .label = ყოველთვის ჩაირთოს VPN, როცა გაეშვება { -brand-short-name }
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN ჩართ.
