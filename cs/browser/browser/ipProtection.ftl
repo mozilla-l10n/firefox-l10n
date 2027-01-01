@@ -157,6 +157,11 @@ ipprotection-holiday-promo-offramp-title = Neomezená data VPN končí 31. ledna
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Na veřejné Wi-Fi, nebo na nákupech? Používejte VPN, která vám pomůže udržet své prohlížení v soukromí. Váš měsíční limit { $maxUsage } GB bude platný od 1. února.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Od 1. února se limit vestavěné VPN vrací na { $maxUsage } GB
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Jste na veřejné Wi-Fi nebo nakupujete online? Použijte VPN, která pomůže chránit vaše soukromí při procházení.
 
 ## Panel
 
@@ -216,6 +221,9 @@ ip-protection-auto-on-promo =
     .heading = Zapnout VPN automaticky?
     .message = VPN se zapne při každém spuštění aplikace { -brand-short-name }.
 ip-protection-auto-on-promo-button = Použít toto nastavení
+ip-protection-auto-on-promo-success-1 =
+    .heading = Uloženo. VPN se zapne při každém spuštění aplikace { -brand-short-name }.
+    .message = Toto můžete kdykoli změnit v nastavení.
 
 ## Auto-on at browser launch in about:settings
 
