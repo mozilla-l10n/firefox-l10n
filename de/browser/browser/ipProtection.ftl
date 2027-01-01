@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Unbegrenztes VPN-Datenvolumen endet a
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Im öffentlichen WLAN oder beim Onlineshopping? Nutzen Sie VPN, um Ihre Browseraktivitäten besser zu schützen. Ab dem 1. Februar gilt wieder Ihr monatliches Limit von { $maxUsage } GB.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Ab dem 1. Februar bietet das integrierte VPN wieder { $maxUsage } GB
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Im öffentlichen WLAN oder beim Onlineshopping? Nutzen Sie ein VPN, um Ihre Browseraktivitäten besser zu schützen.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = VPN automatisch aktivieren?
     .message = VPN wird bei jedem Start von { -brand-short-name } aktiviert.
 ip-protection-auto-on-promo-button = Diese Einstellung verwenden
+ip-protection-auto-on-promo-success-1 =
+    .heading = Gespeichert. VPN schaltet sich immer ein, wenn Sie { -brand-short-name } starten.
+    .message = Ändern Sie dies jederzeit in den Einstellungen.
 
 ## Auto-on at browser launch in about:settings
 

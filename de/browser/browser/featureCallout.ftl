@@ -214,6 +214,8 @@ closed-browser-notifications-callout-keep-on-button = Beibehalten
 
 # “Dream up” means to imagine or invent something.
 custom-widgets-callout-title = Eigenes Widget entwerfen
+# Opens the Custom Widgets sidebar, where users describe the widget to create.
+custom-widgets-callout-create-button = Widget erstellen
 
 ## Sidebar Strings
 
