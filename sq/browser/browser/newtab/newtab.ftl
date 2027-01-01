@@ -608,6 +608,12 @@ newtab-widget-manage-first-widget-message = Ndërtoni widget-in tuaj të parë v
 # Button that opens the Custom Widgets sidebar.
 newtab-widget-manage-first-widget-button =
     .label = Krijoni një “widget”
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Widget-e vetjakë
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Administroni  widget-e vetjakë
 # Button next to the Widgets section heading on New Tab, shown whenever the
 # Custom Widgets feature is available, whether or not the user has created any
 # custom widgets. Opens the Custom Widgets sidebar.

@@ -586,11 +586,18 @@ onboarding-minimal-tabs-description =
 # AI Killswitch screen: present users with the choice to use or block AI features
 onboarding-refresh-ai-killswitch-title = IA-ja është përherë zgjedhje e juaja
 onboarding-refresh-ai-killswitch-use-label = Përdorni veçori IA të { -brand-short-name }-it
+onboarding-refresh-ai-killswitch-use-body = Përkthime të brendshme, ndihmë për sistemim skedash, etj.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Përkthime të brendshme, ndihmë për sistemim skedash, etj.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Përkthime të brendshme, ndihmë për sistemim skedash, etj.
+onboarding-refresh-ai-killswitch-block-label = Bllokoji veçoritë IA në { -brand-short-name }
 onboarding-refresh-ai-killswitch-block-body = I fsheh veçoritë IA dhe hap një flluskë promovimi të tyre.
 onboarding-refresh-ai-killswitch-block-tooltip =
     .title = I fsheh veçoritë IA dhe hap një flluskë promovimi të tyre.
 onboarding-refresh-ai-killswitch-block-description =
     .aria-description = I fsheh veçoritë IA dhe hap një flluskë promovimi të tyre.
+onboarding-refresh-ai-killswitch-block-notice = Kontrollet IA s’prekin përfundime kërkimi me Google, apo veçori IA në sajte që vizitoni.
 onboarding-refresh-ai-killswitch-block-notice-link = Merrni më tepër hollësi
 onboarding-refresh-primary-button-save-start = Ruajeni dhe filloni shfletimin
 

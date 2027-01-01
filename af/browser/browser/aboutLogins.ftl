@@ -362,8 +362,58 @@ about-logins-import-dialog-error-title = Invoerfout
 about-logins-import-dialog-error-conflicting-values-title = Verskeie botsende waardes vir een aanmelding
 about-logins-import-dialog-error-conflicting-values-description = Byvoorbeeld: verskeie gebruikersname, wagwoorde, URL's, ens. vir een aanmelding.
 about-logins-import-dialog-error-file-format-title = Probleem met lêerformaat
+about-logins-import-dialog-error-file-format-description = Verkeerde of ontbrekende kolomopskrifte. Maak seker dat die lêer kolomme vir gebruikersnaam, wagwoord en URL insluit.
+about-logins-import-dialog-error-file-permission-title = Kan nie lêer lees nie
+about-logins-import-dialog-error-file-permission-description = { -brand-short-name } het nie toestemming om die lêer te lees nie. Probeer om die lêertoestemmings te verander.
+about-logins-import-dialog-error-unable-to-read-title = Kan nie lêer ontleed nie
+about-logins-import-dialog-error-unable-to-read-description = Maak seker dat jy 'n CSV- of TSV-lêer gekies het.
+about-logins-import-dialog-error-no-logins-imported = Geen aanmeldings is ingevoer nie
+about-logins-import-dialog-error-learn-more = Kom meer te wete
+about-logins-import-dialog-error-try-import-again = Probeer weer invoer…
 about-logins-import-dialog-error-cancel = Kanselleer
+about-logins-import-report-title = Invoersamevatting
+about-logins-import-report-description2 = Wagwoorde is na { -brand-short-name } ingevoer.
 #
 # Variables:
 #  $number (number) - The number of the row
 about-logins-import-report-row-index = Ry { $number }
+about-logins-import-report-row-description-no-change2 = Duplikaat: Presiese ooreenstemming met bestaande inskrywing
+about-logins-import-report-row-description-modified2 = Bestaande inskrywing bygewerk
+about-logins-import-report-row-description-added2 = Nuwe wagwoord bygevoeg
+about-logins-import-report-row-description-error = Fout: Ontbrekende veld
+
+##
+## Variables:
+##  $field (String) - The name of the field from the CSV file for example url, username or password
+
+about-logins-import-report-row-description-error-multiple-values = Fout: Veelvuldige waardes vir { $field }
+about-logins-import-report-row-description-error-missing-field = Fout: Ontbrekende { $veld }
+
+##
+## Variables:
+##  $count (number) - The number of affected elements
+
+about-logins-import-report-added2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Nuwe wagwoord bygevoeg</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Nuwe wagwoorde bygevoeg</div>
+    }
+about-logins-import-report-modified2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Bestaande inskrywing bygewerk</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Bestaande inskrywings bygewerk</div>
+    }
+about-logins-import-report-no-change2 =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Duplikaatinskrywing</div> <div data-l10n-name="not-imported">(nie ingevoer nie)</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Duplikaatinskrywings</div> <div data-l10n-name="not-imported">(nie ingevoer nie)</div>
+    }
+about-logins-import-report-error =
+    { $count ->
+        [one] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Fout</div> <div data-l10n-name="not-imported">(nie ingevoer nie)</div>
+       *[other] <div data-l10n-name="count">{ $count }</div> <div data-l10n-name="details">Foute</div> <div data-l10n-name="not-imported">(nie ingevoer nie)</div>
+    }
+
+## Logins import report page
+
+about-logins-import-report-page-title = Samevattingsverslag

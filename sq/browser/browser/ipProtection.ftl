@@ -180,12 +180,18 @@ ip-protection-auto-on-promo =
     .heading = Të aktivizohet VPN-ja automatikish?
     .message = VN-ja do të aktivizohet sa herë që nisni { -brand-short-name }-in.
 ip-protection-auto-on-promo-button = Përdor këtë rregullim
+ip-protection-auto-on-promo-success-1 =
+    .heading = U ruajt. VPN-ja do të hapet sa herë që nisni { -brand-short-name }-in.
+    .message = Ndryshojeni kurdo, që nga rregullimet.
 
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =
     .description = Caktoni rregulla për aktivizim, ose çaktivizim vetvetiu të VPN-së.
     .label = Administroni rregulla VPN-je
+ip-protection-browser-rules-section =
+    .description = Ujdisni rregulla se si funksionon VPN-ja nëpër { -brand-short-name }. Rregullat tuaja për sajte zbatohen të parët.
+    .label = Rregulla shfletuesi
 ip-protection-auto-on-toggle =
     .label = Hape përherë VPN-në, kur nis { -brand-short-name }-in
 

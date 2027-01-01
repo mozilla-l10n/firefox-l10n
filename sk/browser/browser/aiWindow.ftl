@@ -226,6 +226,19 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorené { -smart-window-brand-name(plural-form: "true") } sa prepnú na klasické okná.
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Pokračovaním vyjadrujete súhlas s <a data-l10n-name="firefox_terms_of_use">Podmienkami používania</a> a <a data-l10n-name="firefox_privacy_notice">Vyhlásením o ochrane osobných údajov</a> produktu { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Pokračovaním vyjadrujete súhlas s:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Podmienky používania</a> a <a data-l10n-name="firefox_privacy_notice">Vyhlásenie o ochrane osobných údajov</a> pre { -brand-product-name }
+smartwindow-tou-continue = Pokračovať
+smartwindow-tou-cancel = Zrušiť
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Prepnúť na { -smart-window-brand-name(case: "acc") }

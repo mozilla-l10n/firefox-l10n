@@ -59,5 +59,6 @@ toolbox-local-mode-notice-always-hide = Mos ma shfaq më këtë
 ## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
 
 toolbox-onboarding-page-title = Vazhdoni me Kujdes
+toolbox-onboarding-page-message = Mjetet e Zhvilluesve duhen përdorur me kujdes, ngaqë mund të kenë ndikim te siguria juaj.
 toolbox-onboarding-page-checkbox-label = Sinjalizomë kur përpiqem të hap Mjete Zhvilluesi
 toolbox-onboarding-page-accept-button = Pranojeni rrezikun dhe hapni Mjete Zhvilluesi
