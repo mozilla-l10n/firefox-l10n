@@ -226,6 +226,38 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Dữ liệu đã đồng bộ sẽ vẫn còn trong tài khoản của bạn. Mở { -smart-window-brand-name(plural-form: "true") } sẽ chuyển sang cửa sổ thông thường.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = Các tính năng AI hiện tạm thời không khả dụng nếu không có tài khoản.
+    .message = Đăng nhập hoặc tạo tài khoản { -mozilla-account-brand-name(capitalization: "sentence") } để tiếp tục sử dụng chúng. Bạn vẫn có thể duyệt web trong { -smart-window-brand-name }.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Đăng nhập
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Đang xác minh quyền truy cập vào { -smart-window-brand-name }
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Giúp công việc hàng ngày trở nên dễ dàng hơn
+smartwindow-tou-intro = { -smart-window-brand-name } sử dụng trí tuệ nhân tạo (AI) để trả lời câu hỏi của bạn, điền biểu mẫu nhanh hơn, tìm giá tốt hơn và nhiều hơn nữa. Chúng tôi không huấn luyện mô hình AI dựa trên những gì bạn làm ở đây.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Bằng cách tiếp tục, bạn đồng ý với <a data-l10n-name="terms_of_use">điều khoản sử dụng</a> và <a data-l10n-name="privacy_notice">thông báo về quyền riêng tư</a> của { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Bằng cách tiếp tục, bạn đồng ý với <a data-l10n-name="firefox_terms_of_use">điều khoản sử dụng</a> và <a data-l10n-name="firefox_privacy_notice">thông báo về quyền riêng tư</a> của { -brand-product-name }
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Bằng cách tiếp tục, bạn đồng ý với:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Điều khoản sử dụng</a> và <a data-l10n-name="firefox_privacy_notice">thông báo về quyền riêng tư</a> của { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Điều khoản sử dụng</a> và <a data-l10n-name="privacy_notice">thông báo về quyền riêng tư</a> của { -smart-window-brand-name }
+smartwindow-tou-continue = Tiếp tục
+smartwindow-tou-cancel = Huỷ bỏ
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Chuyển sang { -smart-window-brand-name }
