@@ -375,6 +375,7 @@ sandbox-proc-type-content = treść
 sandbox-proc-type-file = zawartość pliku
 sandbox-proc-type-media-plugin = wtyczka multimedialna
 sandbox-proc-type-data-decoder = dekoder danych
+sandbox-proc-type-utility = narzędziowy
 startup-cache-title = Pamięć podręczna uruchamiania
 startup-cache-disk-cache-path = Ścieżka do pamięci podręcznej na dysku
 startup-cache-ignore-disk-cache = Ignorowanie pamięci podręcznej na dysku
