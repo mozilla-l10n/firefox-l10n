@@ -25,6 +25,11 @@ about-processes-profile-process =
         { $duration ->
            *[other] ทำโปรไฟล์ให้กับเธรดทั้งหมดของโพรเซสนี้เป็นเวลา { $duration } วินาที
         }
+# Search field above the tab list, filtering tabs by title or site. The
+# placeholder is shown inside the empty field.
+about-processes-search-tabs =
+    .aria-label = ค้นหาแท็บ
+    .placeholder = ค้นหาแท็บ
 
 ## Column headers
 

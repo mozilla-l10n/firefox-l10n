@@ -1421,6 +1421,9 @@ tabs-toolbar =
     .aria-label = แท็บเบราว์เซอร์
 tabs-toolbar-new-tab =
     .label = แท็บใหม่
+tabs-toolbar-list-all-tabs-2 =
+    .label = ค้นหาและจัดการแท็บ
+    .tooltiptext = ค้นหาและจัดการแท็บ
 tabs-toolbar-list-all-tabs =
     .label = แสดงรายการแท็บทั้งหมด
     .tooltiptext = แสดงรายการแท็บทั้งหมด
@@ -1438,6 +1441,14 @@ restore-session-startup-suggestion-button = แสดงวิธีให้ฉ
 ## Infobar shown when the user tries to open a file picker and file pickers are blocked by enterprise policy
 
 filepicker-blocked-infobar = องค์กรของคุณได้ปิดกั้นการเข้าถึงไฟล์ภายในเครื่องคอมพิวเตอร์นี้
+
+## Address bar result shown when someone who used the Extensions and Themes
+## keyboard shortcut presses that shortcut after it moved to Search Tabs.
+## Variables:
+##   $searchTabsShortcut (String) - The Search Tabs keyboard shortcut, e.g. "Ctrl+Shift+A".
+##   $addonsShortcut (String) - The Extensions and Themes keyboard shortcut, e.g. "Ctrl+Shift+F".
+
+urlbar-addons-shortcut-moved-title = { $searchTabsShortcut } ใช้ค้นหาแท็บแล้ว
 
 ## Mozilla data reporting notification (Telemetry, Firefox Health Report, etc)
 

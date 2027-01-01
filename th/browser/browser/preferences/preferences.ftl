@@ -1748,6 +1748,15 @@ permissions-addon-install-warning3 =
 permissions-addon-exceptions2 =
     .label = เลือกเว็บไซต์ที่สามารถติดตั้งส่วนขยายได้
     .accesskey = น
+# App links are links that a website can ask to open for you, like email
+# (mailto:) links.
+permissions-allow-app-links =
+    .label = อนุญาตให้เว็บไซต์ขอเปิดลิงก์ในแอป
+    .accesskey = อ
+# Opens the list of sites that are blocked from asking to open app links.
+permissions-app-links-manage-button =
+    .label = จัดการเว็บไซต์ที่ถูกปิดกั้น
+    .accesskey = จ
 permissions-location2 =
     .label = ตำแหน่งที่ตั้ง
 permissions-localhost2 =
