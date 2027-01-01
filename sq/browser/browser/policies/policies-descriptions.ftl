@@ -90,6 +90,8 @@ policy-EnableTrackingProtection = Aktivizoni ose çaktivizoni Bllokim Lënde dhe
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktivizoni ose çaktivizoni Zgjerime Mediash të Fshehtëzuara dhe kyçeni, në daçi.
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = Çaktivizo sinjalizimet bazuar në zgjatim kartele, për lloje specifikë kartelash në përkatësi.
+policy-ExtensionInstallBlocklist = ID-ra zgjerimesh që s’mund të instalohen. Përdorni “*” që të bllokohen krejt zgjerimet.
+policy-ExtensionInstallForcelist = ID-ra zgjerimesh që janë instaluar automatikisht dhe s’mund të çaktivizohen apo hiqen.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
