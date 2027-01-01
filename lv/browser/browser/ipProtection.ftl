@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Neierobežots VPN datu apjoms beigsie
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Publiskā Wi-Fi vai iepērcies? Izmanto VPN, lai palīdzētu saglabāt pārlūkošanas privātumu! No 1. februāra atkal būs spēkā { $maxUsage } GB mēneša ierobežojums.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Iebūvētajā VPN no 1. februāra atkal būs pieejami { $maxUsage } GB bezmaksas datu
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Publiskā Wi-Fi vai iepērcies? Izmanto VPN, lai nodrošinātu privātu pārlūkošanu!
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = Automātiski ieslēgt VPN?
     .message = VPN ieslēgsies katru reizi, kad palaidīsi { -brand-short-name }.
 ip-protection-auto-on-promo-button = Izmantot šo iestatījumu
+ip-protection-auto-on-promo-success-1 =
+    .heading = Saglabāts. VPN ieslēgsies, kad palaidīsi { -brand-short-name }
+    .message = Šo jebkurā laikā var mainīt iestatījumos.
 
 ## Auto-on at browser launch in about:settings
 
