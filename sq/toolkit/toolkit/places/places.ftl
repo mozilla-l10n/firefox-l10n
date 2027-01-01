@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = Tërë Faqerojtësit
 
 places-history-age-today = Sot
 places-history-age-yesterday = Dje
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] { $days } ditën e fundit
+       *[other] { $days } ditët e fundit
+    }
 places-history-age-this-month = Këtë muaj
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Më të vjetra se { $months } muaj
+       *[other] Më të vjetra se { $months } muaj
+    }
 
 ##
 

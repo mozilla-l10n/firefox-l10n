@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = Mësoni më tepër
 ##
 
 neterror-pref-reset = Duket se kjo shkaktohet nga rregullimet tuaja për sigurinë e rrjetit. Doni të rikthehen rregullimet parazgjedhje?
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name }-i s’mund ta hapë këtë adresë.
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = Provoni të ndryshoni URL-
 fp-neterror-coop-coep-why-did-this-happen-body = Ndonjëherë, sajtet ujdisin mbrojtje për veten, kundër ndërveprimesh të padëshiruara me sajte të tjerë.
 fp-learn-more-about-https-connections = Mësoni rreth lidhjesh HTTPS
 fp-neterror-vpn-error-title = S’u lidh dot me VPN-në
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = Provoni të rilidheni. Pa VPN të lidhur, { $hostname } mund të shohë vendndodhjen tuaj.
 fp-neterror-vpn-error-description = Riprovoni pas pak minutash.
 fp-neterror-vpn-error-continue-button = Vazhdo pa VPN
     .accesskey = V

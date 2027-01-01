@@ -32,6 +32,35 @@ smartwindow-retry-btn = Skúsiť znova
 smartwindow-clear-btn = Nový rozhovor
 smartwindow-signin-btn = Prihlásiť sa
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } potrebuje chvíľu
+smartwindow-assistant-error-rate-limit-body = Momentálne je príliš veľa požiadaviek.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Opakujem pokus o { $seconds } sekundu.
+        [few] Opakujem pokus o { $seconds } sekundy.
+       *[other] Opakujem pokus o { $seconds } sekúnd.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Funkcie umelej inteligencie sú bez účtu dočasne nedostupné
+smartwindow-assistant-error-guests-disabled-body = Ak chcete naďalej používať túto a ďalšie funkcie umelej inteligencie, prihláste sa alebo si vytvorte { -mozilla-account-brand-name(capitalization: "sentence", case: "acc") }. V prehliadaní v režime { -smart-window-brand-name } môžete pokračovať aj bez prihlásenia.
+smartwindow-assistant-error-guest-pool-header = Funkcie umelej inteligencie momentálne nie sú dostupné bez účtu
+smartwindow-assistant-error-guest-pool-body = Skúste to znova neskôr. Ak chcete pokračovať hneď, prihláste sa alebo si vytvorte { -mozilla-account-brand-name(capitalization: "sentence", case: "acc") }.
+smartwindow-assistant-error-guest-budget-header = Denný limit pre umelú inteligenciu bol vyčerpaný
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Bez účtu môžete funkcie umelej inteligencie používať len do denného limitu. Skúste to znova o { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, alebo sa prihláste či si vytvorte { -mozilla-account-brand-name(capitalization: "sentence", case: "acc") } a pokračujte hneď.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Použité spomienky

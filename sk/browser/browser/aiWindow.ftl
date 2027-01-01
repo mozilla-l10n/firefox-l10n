@@ -226,9 +226,24 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorené { -smart-window-brand-name(plural-form: "true") } sa prepnú na klasické okná.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Prihlásiť sa
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Overuje sa prístup k { -smart-window-brand-name(case: "dat", plural-form: "true") }
+
 ## Terms of Use modal shown before using Smart Window, asking for the Smart
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
+smartwindow-tou-title = Zjednodušte si každodenné úlohy
+smartwindow-tou-intro = { -smart-window-brand-name } využíva umelú inteligenciu, aby odpovedalo na vaše otázky, urýchlilo vypĺňanie formulárov, našlo výhodnejšie ceny a pomohlo aj s ďalšími úlohami. Vašu aktivitu v tomto prostredí nepoužívame na trénovanie modelov umelej inteligencie.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Pokračovaním vyjadrujete súhlas s <a data-l10n-name="terms_of_use">Podmienkami používania</a> a <a data-l10n-name="privacy_notice">Vyhlásením o ochrane osobných údajov</a> funkcie { -smart-window-brand-name(plural-form: "true") }.
 # Shown when only the Firefox Terms of Use need accepting.
 smartwindow-tou-terms-firefox = Pokračovaním vyjadrujete súhlas s <a data-l10n-name="firefox_terms_of_use">Podmienkami používania</a> a <a data-l10n-name="firefox_privacy_notice">Vyhlásením o ochrane osobných údajov</a> produktu { -brand-product-name }.
 # Shown when both terms need accepting, followed by
@@ -236,6 +251,7 @@ smartwindow-tou-terms-firefox = Pokračovaním vyjadrujete súhlas s <a data-l10
 # on their own lines.
 smartwindow-tou-terms-both-intro = Pokračovaním vyjadrujete súhlas s:
 smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Podmienky používania</a> a <a data-l10n-name="firefox_privacy_notice">Vyhlásenie o ochrane osobných údajov</a> pre { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Podmienky používania</a> a <a data-l10n-name="privacy_notice">Vyhlásenie o ochrane osobných údajov</a> funkcie { -smart-window-brand-name(plural-form: "true") }
 smartwindow-tou-continue = Pokračovať
 smartwindow-tou-cancel = Zrušiť
 
