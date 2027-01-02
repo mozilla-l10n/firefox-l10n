@@ -42,6 +42,10 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only-დ�
 csp-trusted-types-policy-violation = Content-Security-Policy: გვერდის პარამეტრებით იზღუდება და ვერ შეიქმნება Trusted-Types-დებულება, ვინაიდან ეწინააღმდეგება შემდეგ მითითებას: „{ $directive }“
 csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Report-Only-დებულება) გვერდის პარამეტრებით იზღუდება და ვერ შეიქმნება Trusted-Types-დებულება, ვინაიდან ეწინააღმდეგება შემდეგ მითითებას: „{ $directive }“
 
+##
+
+csp-trusted-types-sink-violation = Content-Security-Policy: გვერდის პარამეტრებით იზღუდება და ვერ გადაეცემა შეჭრის შეტევების ჩამხშობს, ვინაიდან ეწინააღმდეგება შემდეგ მითითებას: „require-trusted-types-for ’script’“
+
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).
 ##   $source (String) - URL of the blocked resource.

@@ -1922,6 +1922,15 @@ urlbar-trust-icon-trackers-blocked-longform-label =
         [one] { $count } მეთვალყურე შეიზღუდა
        *[other] { $count } მეთვალყურე შეიზღუდა
     }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } მეთვალყურე შეიზღუდა ამ საიტზე
+       *[other] { $count } მეთვალყურე შეიზღუდა ამ საიტზე
+    }
+urlbar-trust-icon-no-trackers-found-tooltip = ამ საიტზე მეთვალყურეები ვერ მოიძებნა
+urlbar-trust-icon-tracking-protection-off-tooltip = თვალთვალისგან დაცვა გამორთულია ამ საიტზე
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1932,6 +1941,16 @@ trustpanel-tracking-header = { -brand-product-name } საიტების �
 trustpanel-tracking-description = მეთვალყურეების შეზღუდვით ზოგიერთმა ღილაკმა, კითხვარის შესავსებმა და ანგარიშზე შესვლის ველებმა შეიძლება ვერ იმუშაოს.
 trustpanel-insecure-section-header = თქვენი კავშირი დაუცველია
 trustpanel-insecure-description = ამ საიტზე შეყვანილი მონაცემები დაუშიფრავია. შეიძლება ვინმე უცხომ იხილოს, მიიტაცოს ან გადააკეთოს.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = საიტი არ მუშაობს? სცადეთ მოცემული ნაბიჯები.
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = გამორთეთ ესენი და ნახეთ, თუ გასწორდება ხარვეზი:
+trustpanel-report-broken-site-button = არეული საიტის მოხსენება
+trustpanel-report-broken-site-description = თქვენი მოხსენება გვეხმარება გავაუმჯობესოთ { -brand-short-name } ყველასთვის.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } საიტთაშორისი მეთვალყურე ფუნთუშა
@@ -2016,6 +2035,19 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> მეთვალყურე შეიზღუდა ამ საიტზე
        *[other] <span data-l10n-name="count">{ $count }</span> მეთვალყურე შეიზღუდა ამ საიტზე
     }
+
+## Feature callout shown the first time the tracker count appears in the URL bar
+
+urlbar-trust-icon-tracker-count-callout-title = თქვენზე მორგებული პირადულობა
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } უძნელებს კომპანიებს თვალის დევნებას. გახსენით ფარი და იხილეთ, რომელი მეთვალყურეები შევზღუდეთ.
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-extensions = გაფართოებები
+trustpanel-site-issue-step-vpn = ჩაშენებული VPN
+trustpanel-site-issue-step-etp = თვალთვალისგან გაძლიერებული დაცვა
 
 ##  $count (String): the number of trackers blocked.
 
