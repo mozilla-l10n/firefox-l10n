@@ -237,6 +237,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Verificando acceso a { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Haga que las tareas diarias sean más fáciles
+smartwindow-tou-intro = { -smart-window-brand-name } usa IA para responder preguntas, completar formularios más rápido, encontrar mejores precios y más. No entrenamos modelos de IA con lo quehacga acá.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Al continuar, acepta los <a data-l10n-name="terms_of_use">Términos de uso</a> de { -smart-window-brand-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Al continuar, acepta los <a data-l10n-name="terms_of_use">Términos de uso</a> de { -brand-product-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Al continuar, acepta:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="terms_of_use">Términos de uso</a> de { -brand-product-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Términos de uso</a> de { -smart-window-brand-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
+smartwindow-tou-continue = Continuar
+smartwindow-tou-cancel = Cancelar
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Cambiar a { -smart-window-brand-name }
