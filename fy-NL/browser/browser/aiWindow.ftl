@@ -673,7 +673,7 @@ smartwindow-tasks-page-description = { -smart-window-brand-name } kin prizen en 
 smartwindow-tasks-page-unavailable-title = { -smart-window-brand-name }-taken binne net beskikber yn jo regio
 smartwindow-tasks-page-unavailable-message = Mear ynfo <a data-l10n-name="smart-window-link">oer { -smart-window-brand-name }</a>.
 smartwindow-tasks-page-blocked-title = { -smart-window-brand-name }-taken binne blokkearre yn AI-betsjinningseleminten
-smartwindow-tasks-page-empty-description = Meitsje in taak oan om prizen of ynhâld op siden dy't jo kieze te folgjen. Jo krije in melding as { -smart-window-brand-name } in oerienkomst fynt.
+smartwindow-tasks-page-empty-description = Meitsje in taak oan om prizen of ynhâld op siden dy’t jo kieze te folgjen. Jo krije in melding as { -smart-window-brand-name } in oerienkomst fynt.
 smartwindow-tasks-page-empty-title = Hâld yn ’e gaten wat telt
 # Heading for the group of active tasks on the Tasks page.
 smartwindow-tasks-page-group-active = Aktyf
@@ -767,8 +767,8 @@ smartwindow-tasks-status-paused = Pauzearre
 #   $count (number) - The maximum number of watch tasks allowed
 smartwindow-tasks-chat-limit-reached =
     { $count ->
-        [one] Jo hawwe { $count } aktive folchtaak, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name="tasks">about:smartwindowtasks</a> om in taak  dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.
-       *[other] Jo hawwe { $count } aktive folchtaken, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name="tasks">about:smartwindowtasks</a> om in taak  dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.
+        [one] Jo hawwe { $count } aktive folchtaak, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name="tasks">about:smartwindowtasks</a> om in taak dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.
+       *[other] Jo hawwe { $count } aktive folchtaken, wat de hjoeddeistige limyt is. Gean nei <a data-l10n-name="tasks">about:smartwindowtasks</a> om in taak dy’t jo net mear brûke fuort te smiten en in nije taak oan te meitsjen.
     }
 smartwindow-tasks-chat-setup = Lit ús in taak oanmeitsje om dizze side te folgjen. Hoe mear details jo opnimme oer wat jo sykje, hoe better.
 # Shown when the user runs the watch command from a page that has no address
@@ -809,7 +809,7 @@ smartwindow-tasks-chat-history-no-match = Kontrolearre, foldie net oan jo taak. 
 
 ## Alert deletion confirmation
 
-smartwindow-tasks-delete-dialog-title = Dit taak fuortsmite?
+smartwindow-tasks-delete-dialog-title = Dizze taak fuortsmite?
 smartwindow-tasks-delete-dialog-message = { -smart-window-brand-name } sil dizze siden net mear folgje. Pauzearje yn stee derfan om tydlik te stopjen mei folgjen.
 smartwindow-tasks-delete-dialog-confirm-button = Fuortsmite
 
@@ -834,7 +834,7 @@ smartwindow-tasks-history-could-not-check = Koe net kontrolearje
 ## One per failure the run can produce.
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } koe gjin ferbining meitsje mei dizze side, dus is neat fergelike. Dizze taak sil it opnij op de folgjende plande tiid probearje.
-smartwindow-tasks-history-error-timeout = It duorre te lang eardat de side reagearre. Dizze taak sil it op it folgjende plande tiid opnij probearje.
+smartwindow-tasks-history-error-timeout = It duorre te lang eardat de side reagearre. Dizze taak sil it op de folgjende plande tiid opnij probearje.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

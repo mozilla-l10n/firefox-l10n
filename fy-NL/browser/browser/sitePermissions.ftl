@@ -54,7 +54,7 @@ site-permissions-option-persist-data-on-shutdown =
 
 site-permissions-name-autoplay = Automatysk ôfspylje
 site-permissions-name-cookie = Cookies ynstelle
-site-permissions-name-desktop-notification = Notifikaasjes ferstoere
+site-permissions-name-desktop-notification = Notifikaasjes ferstjoere
 site-permissions-name-camera = Kamera brûke
 site-permissions-name-microphone = Mikrofoan brûke
 site-permissions-name-screen = It skerm diele

@@ -9,7 +9,7 @@
 
 browser-neterror-short-desc-redirect-loop = { -brand-short-name } hat fêststeld dat de server de oanfraach foar dit adres trochferwiist op in manier dy’t nea einigje sil.
 browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } wit net hoe’t it mei de server kommunisearje kin.
-browser-neterror-short-desc-net-reset = De ferbining mei de server waard opnij ynsteld wylst it laden fan de side.
+browser-neterror-short-desc-net-reset = De ferbining mei de server waard opnij ynsteld wylst de side laden waard.
 browser-neterror-short-desc-net-offline = { -brand-short-name } is op dit stuit yn offlinemodus en kin net op it web blêdzje.
 browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } is ynsteld om in proxyserver te brûken dy’t net fûn wurde kin.
 browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } is ynsteld om in proxyserver te brûken dy’t ferbiningen wegeret.

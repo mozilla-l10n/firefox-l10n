@@ -25,16 +25,16 @@ csp-report-only-inline-style-violation = Content-Security-Policy: (Report-Only-b
 csp-inline-script-violation = Content-Security-Policy: De ynstellingen fan de side hawwe de útfiering fan in inlinescript ({ $effectiveDirective }) blokkearre, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) of in nonce.
 csp-report-only-inline-script-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene de útfiering fan in inlinescript ({ $effectiveDirective }) blokkearje, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) of in nonce.
 csp-event-handler-violation = Content-Security-Policy: De ynstellingen fan de side hawwe de útfiering fan in barrens-handler ({ $effectiveDirective }) blokkearre, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) tegearre mei ‘unsafe-hashes’.
-csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side hawwe de útfiering fan in barrens-handler ({ $effectiveDirective }) blokkearre, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) tegearre mei ‘unsafe-hashes’.
+csp-report-only-event-handler-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene de útfiering fan in barrens-handler ({ $effectiveDirective }) blokkearje, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’. Brûk in hash (‘sha256-{ $hash }’) tegearre mei ‘unsafe-hashes’.
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “script-src 'self'”).
 ##   $effectiveDirective (String) - Name of the directive that applies to the blocked content (e.g. “script-src”).
 
 csp-eval-violation = Content-Security-Policy: De ynstellingen fan de side hawwe it útfieren fan in JavaScript-eval ({ $effectiveDirective }) blokkearre, omdat dizze yn striid is mei de folgjende ynstruksje: ‘{ $directive }’ (‘unsafe-eval’ ûntbrekt)
-csp-report-only-eval-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene it útfieren fan in JavaScript-eval ({ $effectiveDirective }) blokkearre, omdat dizze de folgjende ynstruksje skeint: ‘{ $directive }’ (‘unsafe-eval’ ûntbrekt)
+csp-report-only-eval-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene it útfieren fan in JavaScript-eval ({ $effectiveDirective }) blokkearje, omdat dizze de folgjende ynstruksje skeint: ‘{ $directive }’ (‘unsafe-eval’ ûntbrekt)
 csp-wasm-eval-violation = Content-Security-Policy: De ynstellingen fan de side hawwe it útfieren fan WebAssembly ({ $effectiveDirective }) blokkearre, omdat it de folgjende ynstruksje skeint: ‘{ $directive }’ (‘wasm-unsafe-eval’ of ‘unsafe-eval’ ûntbrekt)
-csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side hawwe it útfieren fan WebAssembly ({ $effectiveDirective }) blokkearre, omdat it in striid is mei de folgjende ynstruksje: ‘{ $directive }’ (‘wasm-unsafe-eval’ of ‘unsafe-eval’ ûntbrekt)
+csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only-belied) De ynstellingen fan de side soene it útfieren fan WebAssembly ({ $effectiveDirective }) blokkearje, omdat it in striid is mei de folgjende ynstruksje: ‘{ $directive }’ (‘wasm-unsafe-eval’ of ‘unsafe-eval’ ûntbrekt)
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
@@ -75,11 +75,11 @@ csp-report-uri-parse-error = Content-Security-Policy: Koe URI-rapport net ferwur
 csp-report-uri-not-http = Content-Security-Policy: It URI-rapport ({ $uri }) soe in HTTP- of HTTPS-URI wêze moatte.
 # Variables:
 #   $origin (String) - Origin of the page with the policy.
-csp-report-only-without-reporting = Content-Security-Policy: Dizze website ({ $origin }) hat in Report-Only-belied sûnder rapport-uri-ynstruksje of report-to-ynstruksje. CSP sil skeiningen fan dit belied net blokkearje en kin dizze net melde.
+csp-report-only-without-reporting = Content-Security-Policy: Dizze website ({ $origin }) hat in Report-Only-belied sûnder report-uri-ynstruksje of report-to-ynstruksje. CSP sil skeiningen fan dit belied net blokkearje en kin dizze net melde.
 # Variables:
 #   $group (String) - Name of the report group.
 #   $character (String) - The invalid character (e.g. “/” or “$”).
-csp-ignoring-invalid-report-group = Content-Security-Policy: Rapportearjen oan-ynstruksjegroep ‘{ $group }’ mei ûnjildich token ‘{ $character }’ wurdt negearre.
+csp-ignoring-invalid-report-group = Content-Security-Policy: report-to-ynstruksjegroep ‘{ $group }’ mei ûnjildich token ‘{ $character }’ wurdt negearre.
 
 ## Requests upgraded or blocked by a policy.
 
@@ -89,7 +89,7 @@ csp-ignoring-invalid-report-group = Content-Security-Policy: Rapportearjen oan-y
 csp-upgrade-insecure-request = Content-Security-Policy: Unfeilige oanfraach ‘{ $url }’ wurdt fernijd foar gebrûk fan ‘{ $scheme }’
 # Variables:
 #   $url (String) - URL of the blocked request.
-csp-block-all-mixed-content = Content-Security-Policy: Unfeilige oanfraach ‘{ $url }’ wurdt negearre.
+csp-block-all-mixed-content = Content-Security-Policy: Unfeilige oanfraach ‘{ $url }’ wurdt blokkearre.
 
 ## Directives ignored or invalid in a policy.
 ##
@@ -111,7 +111,7 @@ csp-obsolete-block-all-mixed-content = Content-Security-Policy: ‘{ $directive 
 csp-ignoring-invalid-token = Content-Security-Policy: Ynstruksje ‘{ $directive }’ wurdt negearre, omdat it token ûnjildige tekens ‘{ $token }’ befettet
 # Variables:
 #   $ignored (String) - Name of the ignored header (e.g. “x-frame-options”).
-csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ wurdt negearre, troch de directive fan ‘{ $directive }’.
+csp-ignored-because-of-directive = Content-Security-Policy: ‘{ $ignored }’ wurdt negearre, troch de ynstruksje fan ‘{ $directive }’.
 
 ## Sources ignored or invalid in a policy.
 ##
@@ -141,7 +141,7 @@ csp-hostname-might-be-keyword = Content-Security-Policy: { $hostname } wurdt ynt
 csp-ignoring-unknown-option = Content-Security-Policy: Unbekende opsje { $option } negearje
 # Variables:
 #   $flag (String) - The sandbox flag that couldn’t be understood.
-csp-invalid-sandbox-flag = Content-Security-Policy: Koe ûnjildige sandbox-flagge ‘{ $flag }’ net parse
+csp-invalid-sandbox-flag = Content-Security-Policy: Koe ûnjildige sandbox-flagge ‘{ $flag }’ net ferwurkje
 # Variables:
 #   $count (String) - The number of values received.
 csp-invalid-require-trusted-types-for-count = Content-Security-Policy: In ûnjildich oantal tokens foar de ‘require-trusted-types-for’-ynstruksje ûntfongen: { $count }; ferwachte 1

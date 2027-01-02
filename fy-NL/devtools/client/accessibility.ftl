@@ -15,7 +15,7 @@ accessibility-logo =
 accessibility-description-general = Mei de Tagonklikheids-ynspektor kinne jo de tagonklikheidsstruktuer fan de aktuele side bestudearje, dy’t troch skermlêzers en oare stypjende technologyen brûkt wurdt. <a>Mear ynfo</a>
 # Displayed when accessibility features can’t be turned on because of a privacy
 # preference.
-accessibility-enable-disabled-by-pref = Tagonklikheidstsjinst kin net útskeakele wurde. It wurdt útskeakele fia de privacyopsje tagonklikheidstsjinst.
+accessibility-enable-disabled-by-pref = Tagonklikheidstsjinst kin net ynskeakele wurde. It wurdt útskeakele fia de privacyopsje tagonklikheidstsjinst.
 
 ## Toolbar of the Accessibility panel
 
@@ -41,7 +41,7 @@ accessibility-prefs-documentation =
 accessibility-simulation-label = Simulearje:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = Tabulaasjefolchoarder toane
-    .title = De tabulaasjefolchoarder fan eleminten en harren tabulaasje-yndeksx toane.
+    .title = De tabulaasjefolchoarder fan eleminten en harren tabulaasje-yndeks toane.
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also

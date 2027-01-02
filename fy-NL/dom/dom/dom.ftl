@@ -31,7 +31,7 @@ dom-svg-reference-chain-length-exceeded = In SVG <{ $tagName }>-referinsjeketen 
 # Variables:
 #   $attribute (String) - Name of the SVG attribute.
 #   $value (String) - Value of the attribute that could not be parsed.
-dom-svg-attribute-parse-warning = Unferwachte wearde { $value } by it parsen fan it { $attribute } attribuut.
+dom-svg-attribute-parse-warning = Unferwachte wearde { $value } by it parsen fan it { $attribute } attribút.
 # “<?{ $target }?>” is an XML processing instruction, and the prolog is the part
 # of an XML document before its root element.
 # Variables:
@@ -48,20 +48,20 @@ dom-connection-interrupted = De ferbining mei { $url } is ûnferwachts beëinige
 ## Messages reported when a request for fullscreen is denied, or when
 ## fullscreen is exited.
 
-dom-fullscreen-denied-disabled = Fersyk foar folslein skerm is wegere, omdat Fullscreean-API útskeakele is troch de brûkersfoarkarren.
+dom-fullscreen-denied-disabled = Fersyk foar folslein skerm is wegere, omdat Fullscreen-API útskeakele is troch de brûkersfoarkarren.
 # Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
 dom-fullscreen-denied-pip = Fersyk foar folslein skerm is wegere, omdat it elemint yn in Picture-in-Picture-dokumintfinster stiet.
 dom-fullscreen-denied-hidden = Fersyk foar folslein skerm is wegere, omdat it dokumint net langer sichtber is.
 # Do not translate "<dialog>".
 dom-fullscreen-denied-html-dialog = Fersyk foar folslein skerm is wegere, omdat it fersykjende elemint in <dialog>-elemint is.
 # Do not translate "iframe" and "allowfullscreen".
-dom-fullscreen-denied-container-not-allowed = Fersyk foar folslein skerm is wegere, omdat op syn minst ien fan de eleminten fan it dokumint gjin iframe is of gjin ‘allowfullscreen’-attribút hat.
+dom-fullscreen-denied-container-not-allowed = Fersyk foar folslein skerm is wegere, omdat op syn minst ien fan de befetsjende eleminten fan it dokumint gjin iframe is of gjin ‘allowfullscreen’-attribút hat.
 # Do not translate "Element.requestFullscreen()".
-dom-fullscreen-denied-not-input-driven = Fersyk foar folslein skerm is wegere, omdat Element.mozRequestFullScreen() net oanroppen is fan in koartwurkjende troch de brûker generearre eventferwurker út.
+dom-fullscreen-denied-not-input-driven = Fersyk foar folslein skerm is wegere, omdat Element.requestFullscreen() net oanroppen is fan in koartwurkjende troch de brûker generearre eventferwurker út.
 # Do not translate "Element.requestFullscreen()".
 dom-fullscreen-denied-mouse-event-only-left-button = Fersyk om folslein skerm is ôfwezen omdat Element.requestFullscreen() oanroppen waard fan in mûsbarren-handler út dy’t net start is troch de linkermûsknop.
 # Do not translate "<svg>", "<math>", and "HTML".
-dom-fullscreen-denied-not-html-svg-or-mathml = Fersyk foar folslein skerm is wegere, omdat fersikende elemint net in <svg>-, <math>- of HTML-dokumint is.
+dom-fullscreen-denied-not-html-svg-or-mathml = Fersyk foar folslein skerm is wegere, omdat fersikende elemint net in <svg>-, <math>- of HTML-elemint is.
 dom-fullscreen-denied-not-in-document = Fersyk foar folslein skerm is wegere, omdat fersikende elemint net mear yn it dokumint is.
 dom-fullscreen-denied-moved-document = Fersyk foar folslein skerm is wegere, omdat fersikende elemint it dokumint ferpleatst hat.
 dom-fullscreen-denied-lost-window = Fersyk foar folslein skerm is wegere, omdat wy gjin finster mear hawwe.
@@ -69,5 +69,5 @@ dom-fullscreen-denied-popover-open = Fersyk foar folslein skerm is wegere, omdat
 dom-fullscreen-denied-subdocument-fullscreen = Fersyk foar folslein skerm is wegere, omdat in subdokumint fan it dokumint dy’t it folslein skerm oanfreget al yn folslein skerm is.
 dom-fullscreen-denied-not-focused-tab = Fersyk foar folslein skerm is wegere, omdat fersikende elemint gjin ûnderdiel is fan it aktuele fokuste ljepblêd.
 dom-fullscreen-denied-permissions-policy = Fersyk foar folslein skerm is wegere fanwegen rjochtlinen fan it machtigingsbelied.
-dom-fullscreen-exit-window-focus = Folslein skerm ferlitte, omdat in finster yn fokus wie.
+dom-fullscreen-exit-window-focus = Folslein skerm ferlitten, omdat in finster yn fokus wie.
 dom-fullscreen-element-removed = Folslein skerm ferlitten, omdat folslein skerm elemint fuortsmiten is fan it dokumint.

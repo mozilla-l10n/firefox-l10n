@@ -70,7 +70,7 @@ accessibility-infobar-contrast-error = Net yn steat om te berekkenjen
 ## Issues with the text label or accessible name of the highlighted accessible
 ## object.
 
-accessibility-infobar-text-label-issue-area = Brûk it attribuut ‘alt’ om ‘area’-eleminten dy’t it attribút ‘href’ hawwe te labeljen.
+accessibility-infobar-text-label-issue-area = Brûk it attribút ‘alt’ om ‘area’-eleminten dy’t it attribút ‘href’ hawwe te labeljen.
 accessibility-infobar-text-label-issue-dialog = Dialogen moatte labele wurde.
 accessibility-infobar-text-label-issue-document-title = Dokuminten moatte in titel hawwe.
 accessibility-infobar-text-label-issue-embed = Ynsluten ynhâld moat labele wurde.
@@ -94,6 +94,6 @@ accessibility-infobar-text-label-issue-toolbar = Arkbalken moatte labele wurde a
 accessibility-infobar-keyboard-issue-semantics = Fokusbere eleminten moatte ynteraktive semantyk hawwe.
 accessibility-infobar-keyboard-issue-tabindex = Mij it gebrûk fan in ‘tabindex’-attribút grutter as nul.
 accessibility-infobar-keyboard-issue-action = Ynteraktive eleminten moatte aktivearre wurde kinne mei help fan in toetseboerd.
-accessibility-infobar-keyboard-issue-focusable = Ynterative eleminten moatte in fokus krije kinne.
+accessibility-infobar-keyboard-issue-focusable = Ynteraktive eleminten moatte in fokus krije kinne.
 accessibility-infobar-keyboard-issue-focus-visible = In elemint dat in fokus krije kin mist mooglik de fokusstyl.
 accessibility-infobar-keyboard-issue-mouse-only = Klikbere eleminten moatte fokus krije kinne en ynteraktive semantyk hawwe.
