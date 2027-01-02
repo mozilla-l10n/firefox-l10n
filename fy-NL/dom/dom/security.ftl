@@ -10,8 +10,8 @@
 ##   $source (String) - URL of the content that attempted the load.
 ##   $target (String) - URL of the content that was blocked.
 
-security-check-load-uri-error = Befeiligingsflater: ynhâld op { $source } laadt of ferwiist miskien net nei { $target }.
-security-check-same-origin-error = Befeiligingsflater: ynhâld op { $source } laadt miskien gjin gegevens fan { $target }.
+security-check-load-uri-error = Befeiligingsflater: ynhâld op { $source } mei net lade of ferwize nei { $target }.
+security-check-same-origin-error = Befeiligingsflater: ynhâld op { $source } mei gjin gegevens lade fan { $target }.
 security-external-data-error = Befeiligingsflater: ynhâld op { $source } probearre { $target } te laden, mar mei gjin eksterne gegevens lade as dizze as in ôfbylding brûkt wurdt.
 
 ## Variables:

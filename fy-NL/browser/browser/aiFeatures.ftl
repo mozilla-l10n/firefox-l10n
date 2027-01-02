@@ -7,6 +7,18 @@ smart-window-block-title = { -smart-window-brand-name } blokkearje?
 smart-window-block-description-both = Dit smyt jo { -smart-window-brand-name }-chats en -oantinkens fuort.
 smart-window-block-description-chats = Dit smyt jo { -smart-window-brand-name }-chats fuort.
 smart-window-block-description-memories = Dit smyt jo { -smart-window-brand-name }-oantinkens fuort.
+# Badge next to the “Custom widgets” heading in the AI controls section of
+# Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
+# uppercase short form of { -firefoxlabs-brand-name }.
+preferences-ai-controls-custom-widgets-badge =
+    .label = LABS
+# Label of the dropdown in the AI controls section of Settings that makes
+# custom widgets available, enabled or blocked.
+preferences-ai-controls-custom-widgets-control =
+    .label = Oanpaste widgets
+# Item in the list of features the “Block AI enhancements?” confirmation
+# dialog will block.
+preferences-ai-controls-block-confirmation-custom-widgets = Oanpaste widgets
 ai-window-features-group =
     .description = Stel fragen, fergelykje siden en ûntfang personalisearre suggestjes mei in ynboude assistint.
     .label = { -smart-window-brand-name }

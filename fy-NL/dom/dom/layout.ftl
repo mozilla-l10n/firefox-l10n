@@ -10,10 +10,10 @@
 ## Do not translate the attribute name (“coords”) and the HTML markup.
 
 layout-image-map-rect-bounds-error = It ‘coords’-attribút fan de <area shape="rect">-tag is net yn ‘lofterkant, boppekant, rjochterkant, ûnderkant’-yndieling.
-layout-image-map-circle-wrong-number-of-coords = It ‘coords’-attribút fan de <area shape="circle">-tag is net yn ‘sintrearre-x, sintrearre-y, straal’-yndieling.
-layout-image-map-circle-negative-radius = It ‘coords’-attribuut fan de <area shape="circle">-tag hat in negative straal.
-layout-image-map-poly-wrong-number-of-coords = It ‘coords’-attribuut fan de <area shape="poly">-tag is net yn it ‘x1, y1, x2, y2 …’-yndieling.
-layout-image-map-poly-odd-number-of-coords = It ‘coords’-attribuut fan de <area shape="poly">-tag mist de lêste ‘y’-koördinaat (de krekte yndieling is ‘x1, y1, x2, y2 …’).
+layout-image-map-circle-wrong-number-of-coords = It ‘coords’-attribút fan de <area shape="circle">-tag is net yn ‘sintrum-x, sintrum-y, straal’-yndieling.
+layout-image-map-circle-negative-radius = It ‘coords’-attribút fan de <area shape="circle">-tag hat in negative straal.
+layout-image-map-poly-wrong-number-of-coords = It ‘coords’-attribút fan de <area shape="poly">-tag is net yn de ‘x1, y1, x2, y2 …’-yndieling.
+layout-image-map-poly-odd-number-of-coords = It ‘coords’-attribút fan de <area shape="poly">-tag mist de lêste ‘y’-koördinaat (de krekte yndieling is ‘x1, y1, x2, y2 …’).
 
 ##
 
@@ -25,7 +25,7 @@ layout-scroll-linked-effect-found = Dizze website liket in ‘scroll-linked’ p
 # technical terms.
 # Variables:
 #   $url (String) - URL of the specification section about the principal writing mode.
-layout-principal-writing-mode-propagation-warning = By it renderjen fan it elemint <html> wurde de brûkte wearden fan CSS-eigenskippen ‘writing mode’, ‘direction’ en ‘text-orientiation’ op it elemint <html> oernommen út de berekkene wearden fan it elemint <body>, en net út de eigen wearden fan it elemint <html>. Oerweagje dizze eigenskippen yn te stellen op de :root CSS pseudoklasse. Sjoch ‘The Principal Writing Mode’ op { $url } foar mear ynformaasje.
+layout-principal-writing-mode-propagation-warning = By it renderjen fan it elemint <html> wurde de brûkte wearden fan CSS-eigenskippen ‘writing-mode’, ‘direction’ en ‘text-orientation’ op it elemint <html> oernommen út de berekkene wearden fan it elemint <body>, en net út de eigen wearden fan it elemint <html>. Oerweagje dizze eigenskippen yn te stellen op de :root CSS pseudoklasse. Sjoch ‘The Principal Writing Mode’ op { $url } foar mear ynformaasje.
 # Variables:
 #   $adjustments (Number) - Number of consecutive adjustments.
 #   $average (Number) - Average distance adjusted, in CSS pixels.
@@ -45,11 +45,11 @@ layout-compositor-animation-warning-content-too-large-area = Animaasje kin net o
 #   $frameWidth (Number), $frameHeight (Number) - Size of the frame, in pixels.
 #   $viewportLimitWidth (Number), $viewportLimitHeight (Number) - Maximum size based on the viewport size, in pixels.
 #   $absoluteLimitWidth (Number), $absoluteLimitHeight (Number) - Absolute maximum size, in pixels.
-layout-compositor-animation-warning-content-too-large = Animaasje kin net op de compositor útfierd wurde, omdat de framegrutte ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) relatyf ta de viewport te grut is ( grutter as ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") }) of grutter as de maksimaal tastiene wearde ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
+layout-compositor-animation-warning-content-too-large = Animaasje kin net op de compositor útfierd wurde, omdat de framegrutte ({ NUMBER($frameWidth, useGrouping: "false") }, { NUMBER($frameHeight, useGrouping: "false") }) relatyf ta de viewport te grut is (grutter as ({ NUMBER($viewportLimitWidth, useGrouping: "false") }, { NUMBER($viewportLimitHeight, useGrouping: "false") })) of grutter as de maksimaal tastiene wearde ({ NUMBER($absoluteLimitWidth, useGrouping: "false") }, { NUMBER($absoluteLimitHeight, useGrouping: "false") })
 layout-compositor-animation-warning-non-scaling-stroke = Animaasjes fan ‘transform’ op ynhâld dy’t net-skaalbere line-eleminten befettet kinne net op de compositor útfierd wurde
-layout-compositor-animation-warning-transform-svg = Animaasjes fan ‘transform’ op eleminten mei SVG-transformaties kinne net op de compositor útfierd wurde
+layout-compositor-animation-warning-transform-svg = Animaasjes fan ‘transform’ op eleminten mei SVG-transformaasjes kinne net op de compositor útfierd wurde
 layout-compositor-animation-warning-transform-frame-inactive = Animaasje kin net op de compositor útfierd wurde, omdat it frame net as aktyf markearre waard foar ‘transform’-animaasje
-layout-compositor-animation-warning-transform-blocked-by-important-rules = Transformearringsanimaasje kin net op de compositor útfierd wurde, omdat transformaasje-relatearre eigenskippen troch !important-rigels ûnderdrukt wurde
+layout-compositor-animation-warning-transform-blocked-by-important-rules = Transformearringsanimaasje kin net op de compositor útfierd wurde, omdat transformaasje-relatearre eigenskippen troch !important-regels ûnderdrukt wurde
 layout-compositor-animation-warning-opacity-frame-inactive = Animaasje kin net op de compositor útfierd wurde, omdat it frame net as aktyf markearre waard foar ‘opacity’-animaasje
 layout-compositor-animation-warning-has-rendering-observer = Animaasje kin net op de compositor útfierd wurde, omdat it elemint rendering observers hat (-moz-element of SVG clipping/masking)
 layout-compositor-animation-warning-has-current-color = Animaasjes fan it type ‘background-color’ kinne net op de compositor útfierd wurde mei it keyframe ‘current-color’.
@@ -64,12 +64,12 @@ layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = Animaasjes fan
 css-declaration-dropped = Deklaraasje negearre.
 css-declaration-skipped = Nei folgjende deklaraasje ljeppe.
 css-declaration-expected = ‘{ $snippet }’ fûn wêr deklaraasje ferwachte.
-css-unknown-property = Unbekende eigenskip ’{ $snippet }’.
+css-unknown-property = Unbekende eigenskip ‘{ $snippet }’.
 css-value-parsing-error = Flater by it parsen fan wearde foar ‘{ $snippet }’.
 css-important-declaration-error = Eigenskip kin yn dizze kontekst net as !important deklarearre wurde.
 css-unknown-at-rule = Net-bekende at-rige of flater by parsen at-rige ‘{ $snippet }’.
 css-namespace-unexpected-token = Unferwacht teken yn @namespace: ‘{ $snippet }’.
-css-keyframes-bad-name = identifikator foar namme fan @keyframes-rige ferwacht.
+css-keyframes-bad-name = Identifikator foar namme fan @keyframes-rige ferwacht.
 css-import-rule-disallowed = @import-rigels binne noch net jildich yn konstruearre stylblêden.
 css-unknown-font-face-descriptor = Unbekende omskriuwing ‘{ $snippet }’ yn @font-face-regel.
 
@@ -101,19 +101,19 @@ css-unknown-namespace-prefix = Unbekende namespace-prefix ‘{ $snippet }’.
 css-attribute-name-expected = ‘{ $snippet }’ fûn wêr identifikator foar attribuutnamme ferwachte.
 css-attribute-name-or-namespace-expected = ‘{ $snippet }’ fûn wêr attribuutnamme of namespace ferwachte.
 css-attribute-selector-no-bar = ‘{ $snippet }’ fûn wêr ‘|’ ferwachte.
-css-attribute-selector-unexpected-token = Unferwacht teken yn attribuutselector: ‘{ $snippet }’.
+css-attribute-selector-unexpected-token = Unferwacht teken yn attribútselektor: ‘{ $snippet }’.
 css-attribute-selector-bad-value = ‘{ $snippet }’ fûn foar wearde yn attribuutselektor wêr identifikator of string ferwachte.
 css-pseudo-selector-bad-name = ‘{ $snippet }’ fûn wêr identifikator foar pseudo-klasse of pseudo-elemint ferwachte.
-css-pseudo-selector-end-or-user-action = ‘{ $snippet }’ fûn wêr ein fan selector of in brûkeraksje pseudo-klasse nei pseudo-elemint ferwachte.
+css-pseudo-selector-end-or-user-action = ‘{ $snippet }’ fûn wêr ein fan selektor of in brûkeraksje pseudo-klasse nei pseudo-elemint ferwachte.
 css-pseudo-selector-unknown = Unbekende pseudo-klasse of pseudo-elemint ‘{ $snippet }’.
-css-pseudo-class-argument-not-identifier = ‘{ $snippet }’ fûn wer ydentifikator foar parameter foar pseudo-klasse ferwacht.
+css-pseudo-class-argument-not-identifier = ‘{ $snippet }’ fûn wer identifikator foar parameter foar pseudo-klasse ferwacht.
 css-never-matching-host-selector = :host-selector yn ‘{ $snippet }’ is net funksjeleas en sil nea oerienkomme. Miskien woene jo :host() brûke?
 
 ## CSS parser errors in media queries.
 ## $snippet is the CSS source text of the media rule.
 
-css-media-query-unexpected-operator = Unfewachte operator yn medialist.
-css-media-query-unexpected-token = Unfewachte token ‘{ $snippet }’ yn medialist.
+css-media-query-unexpected-operator = Unferwachte operator yn medialist.
+css-media-query-unexpected-token = Unferwachte token ‘{ $snippet }’ yn medialist.
 css-media-query-expected-feature-name = ‘{ $snippet }’ fûn yn stee fan ferwachte mediakenmerk namme.
 css-media-query-min-max-without-value = Media-eigenskippen mei min- of maks- moatte in wearde hawwe.
 css-media-query-invalid-feature-value = Foute wearde fûn foar mediakenmerk.
@@ -149,4 +149,4 @@ mathml-attribute-parsing-error = Flater yn ferwurkjen fan de wearde ‘{ $value 
 mathml-attribute-parsing-error-no-tag = Flater yn ferwurkjen fan de wearde ‘{ $value }’ foar ‘{ $attribute }’-attribút.  Attribút negearre.
 # Variables:
 #   $value (String) - Value of the attribute that could not be parsed.
-mathml-length-parsing-error = Flater yn ferwurkjen MathML-attribútwearde ‘{ $value }’ as lingte.  Attribút negearre.
+mathml-length-parsing-error = Flater yn ferwurkjen fan MathML-attribútwearde ‘{ $value }’ as lingte.  Attribút negearre.

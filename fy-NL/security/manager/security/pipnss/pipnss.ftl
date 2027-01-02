@@ -21,7 +21,7 @@ pipnss-private-token-description = Software-befeiligingsapparaat
 pipnss-slot-description = PSM ynterne kryptografyske tsjinsten
 pipnss-private-slot-description = PSM privee-kaaien
 pipnss-fips140-token-description = SW-befeiligingsapparaat (FIPS)
-pipnss-fips140-slot-description = FIPS 140 kryptografyske, kaai en sertifikaat tsjinst
+pipnss-fips140-slot-description = FIPS 140 kryptografyske, kaai- en sertifikaattsjinsten
 
 ## Certificates
 

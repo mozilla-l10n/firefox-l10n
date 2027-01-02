@@ -35,7 +35,7 @@ profile-has-selectable-profiles-message = Om dit profyl fuort te smiten, iepenje
 #   $name (String) - Name of the profile.
 #   $path (String) - Path to the profile folder.
 profile-selection-list-item =
-    .tooltiptext = Profyl: ‘{ $name }’ - Paad: ‘{ $path }’
+    .tooltiptext = Profyl: ‘{ $name }’ – Paad: ‘{ $path }’
 
 ## Prompt displayed when trying to start the application without selecting
 ## a profile.
