@@ -71,6 +71,22 @@ certificate-viewer-timestamp = Aikaleima
 certificate-viewer-value = Arvo
 certificate-viewer-version = Versio
 certificate-viewer-business-category = Liiketoimintaluokka
+certificate-viewer-street-address = Katuosoite
+certificate-viewer-postal-code = Postinumero
+certificate-viewer-user-id = Käyttäjätunniste
+# A component of an internet domain name, e.g. "example" or "com" in "example.com".
+certificate-viewer-domain-component = Verkkotunnuksen osa
+# The title of a person within their organization, e.g. "Manager".
+certificate-viewer-title = Nimike
+# The initials of a person's name.
+certificate-viewer-initials = Nimikirjaimet
+certificate-viewer-description = Kuvaus
+# URI (Uniform Resource Identifier) is a technical term, usually not translated.
+certificate-viewer-uri = URI
+# A name in an X.500 directory, used as an alternative name of the certificate subject.
+certificate-viewer-directory-name = Hakemiston nimi
+# An object identifier (OID) registered as an alternative name of the certificate subject.
+certificate-viewer-registered-id = Rekisteröity tunniste
 certificate-viewer-subject-name = Kohteen nimi
 certificate-viewer-issuer-name = Myöntäjän nimi
 certificate-viewer-validity = Voimassaolo

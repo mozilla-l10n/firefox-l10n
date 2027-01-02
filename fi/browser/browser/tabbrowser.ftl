@@ -227,6 +227,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .aria-description = { $tabGroupName } — Välilehtiryhmä
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Nykyinen ikkuna
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .aria-description = { $tabGroupName } — Supistettu välilehtiryhmä
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — Nykyinen ikkuna
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — Nykyinen ikkuna
@@ -452,6 +456,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = Lue lisää
 tab-note-panel-add-note-new-badge =
     .label = Uusi
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = Tätä välilehteä jaetaan
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:

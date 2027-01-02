@@ -270,6 +270,9 @@ colorway-removal-notice-button = Hanki päivitetyt väriteemat
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = Windowsin kontrastiasetukset ohittavat { -brand-short-name }in teemat. Poista nämä asetukset käytöstä käyttääksesi teemoja { -brand-short-name }issa.
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name } sisältää omat vaaleat ja tummat teemansa, jotka mukautuvat järjestelmäasetustesi mukaisesti.
 privacy-policy = Tietosuojaseloste
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

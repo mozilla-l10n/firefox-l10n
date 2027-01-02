@@ -924,6 +924,31 @@ urlbar-result-dates-today = { $name } · Tänään
 #   $name (string) - The name of the event.
 urlbar-result-dates-ends-today = { $name } · Päättyy tänään
 
+## These strings are used for flight status suggestions in the urlbar.
+## The flight status suggestions shows the flight time, origin and destination
+## and the status like delayed, etc.
+
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+
+## These strings are used for sports suggestions in the urlbar. Sports
+## suggestions show team names, scores, game times, etc.
+
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } klo { $time }
+
 ## Strings used for buttons in the urlbar
 
 # Label prompting user to search with a particular search engine.
@@ -1221,6 +1246,7 @@ qrcode-save-button =
     .label = Tallenna
 qrcode-window-title = QR-koodi
 qrcode-dialog-title = QR-koodi
+qrcode-dialog-title-download-mobile = Lataa { -brand-product-name } mobiililaitteille
 qrcode-image =
     .aria-label = QR-koodi
 qrcode-close-button =
@@ -1798,6 +1824,7 @@ trustpanel-site-information-header =
     .title = Yhteyden suojaukset sivustolle { $host }
 trustpanel-siteinformation-morelink = Lisätietoja sivustosta
 trustpanel-blocker-see-all = Näytä kaikki
+trustpanel-blocker-see-trackers-button = Näytä seuraimet
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1813,6 +1840,13 @@ urlbar-trust-icon-trackers-blocked-longform-label =
     { $count ->
         [one] { $count } seurain estetty
        *[other] { $count } seurainta estetty
+    }
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip =
+    { $count ->
+        [one] { $count } seurain estetty tällä sivustolla
+       *[other] { $count } seurainta estetty tällä sivustolla
     }
 
 ## Variables
