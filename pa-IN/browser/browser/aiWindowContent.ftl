@@ -49,6 +49,8 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 ## Chat errors for limits on people who use Smart Window without an account
 
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = ਬਿਨਾਂ ਖਾਤੇ ਦੇ AI ਫ਼ੀਚਰ ਆਰਜ਼ੀ ਤੌਰ ਉੱਤੇ ਉਪਲੱਬਧ ਨਹੀਂ ਹਨ
 smartwindow-assistant-error-guest-budget-header = ਰੋਜ਼ਾਨਾ ਦੀ AI ਹੱਦ ਪੂਰੀ ਹੋਈ
 
 ## Assistant Message footer

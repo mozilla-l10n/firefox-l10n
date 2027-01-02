@@ -153,6 +153,18 @@ about-processes-total-memory-size-changed = { NUMBER($total, maximumFractionDigi
     .title = Daskemm: { $deltaSign }{ NUMBER($delta, maximumFractionDigits: 0) }{ $deltaUnit }
 # Special case: no change.
 about-processes-total-memory-size-no-change = { NUMBER($total, maximumFractionDigits: 0) }{ $totalUnit }
+# As about-processes-tab-cpu2, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-cpu-estimated = ~{ about-processes-tab-cpu2 }
+    .aria-label = War-dro { about-processes-tab-cpu2 }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-total-memory-size-no-change, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-mb-estimated = ~{ about-processes-total-memory-size-no-change }
+    .aria-label = War-dro { about-processes-total-memory-size-no-change }
+    .title = { about-processes-tab-estimate-tooltip }
+# As about-processes-tab-memory-gb, for an estimated share. The leading "~" marks it as approximate.
+about-processes-tab-memory-gb-estimated = ~{ about-processes-tab-memory-gb }
+    .aria-label = War-dro { about-processes-tab-memory-gb }
+    .title = { about-processes-tab-estimate-tooltip }
 
 ## Duration units
 

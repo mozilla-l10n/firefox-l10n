@@ -266,6 +266,7 @@ smart-window-confirm-close-tabs =
 # Shown after the Smart Window closes the user’s current tab in response to a
 # natural language prompt action, anchored to the toolbar menu button.
 smartwindow-close-tab-callout-title = Ivinell serret
+smartwindow-close-tab-callout-subtitle = Addigorit ivinelloù eus ar roll istor pa fell deoc’h.
 
 ## Smart Window new tab promo
 

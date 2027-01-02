@@ -262,10 +262,14 @@ onboarding-new-user-survey-time-based-option-2 = Nebeutoc’h eget 1 miz
 
 ## UI strings for the sidebar and vertical tabs
 
+# Setup screen for vertical tabs - focused variation
+onboarding-focused-tabs-title = Dibabit aozadur hoc’h ivinelloù
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-new-vertical-tabs-label = Ivinelloù war ar c’hostez
 # Text underneath an image used for selecting browser tabs to appear at the top of the browser.
 onboarding-new-horizontal-tabs-label = Ivinelloù e krec’h ar prenestr
+# Setup screen for vertical tabs for existing users
+onboarding-existing-tabs-title2 = Ni a ginnig deoc’h an ivinelloù a-serzh
 # Text underneath an image used for selecting browser tabs to appear on the side of the browser.
 onboarding-existing-vertical-tabs-label = Esaeit an ivinelloù a-serzh
 onboarding-flair-text = Nevez!
@@ -323,6 +327,7 @@ restored-from-backup-error-primary-button = Serriñ
 
 onboarding-refresh-data-collection-link = Merañ arventennoù dastum ar roadennoù
 onboarding-refresh-primary-button = Kenderc’hel
+onboarding-refresh-fro-tab-layout-title = Dibabit un aozadur nevez evit hoc’h ivinelloù
 onboarding-refresh-tab-layout-top = E krec’h
 onboarding-refresh-tab-layout-side = War ar c’hostez
 onboarding-refresh-tab-layout-minimal = Bihanañ
