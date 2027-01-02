@@ -27,6 +27,30 @@ smartwindow-retry-btn = Thử lại
 smartwindow-clear-btn = Trò chuyện mới
 smartwindow-signin-btn = Đăng nhập
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } cần một chút thời gian
+smartwindow-assistant-error-rate-limit-body = Có quá nhiều yêu cầu.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown = Hãy thử lại sau { $seconds } giây.
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = Các tính năng AI hiện tạm thời không khả dụng nếu không có tài khoản
+smartwindow-assistant-error-guests-disabled-body = Đăng nhập hoặc tạo tài khoản { -mozilla-account-brand-name(capitalization: "sentence") } để tiếp tục sử dụng tính năng này và các tính năng AI khác. Bạn vẫn có thể duyệt web trong { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = Hiện tại, các tính năng AI chưa khả dụng nếu bạn chưa có tài khoản
+smartwindow-assistant-error-guest-pool-body = Hãy thử lại sau, hoặc đăng nhập hoặc tạo một { -mozilla-account-brand-name(capitalization: "sentence") } để tiếp tục ngay bây giờ.
+smartwindow-assistant-error-guest-budget-header = Đã đạt giới hạn AI hàng ngày
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Nếu không có tài khoản, các tính năng AI sẽ có giới hạn hàng ngày. Hãy thử lại vào lúc { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, hoặc đăng nhập hoặc tạo { -mozilla-account-brand-name(capitalization: "sentence") } để tiếp tục ngay bây giờ.
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Bộ nhớ ngữ cảnh đã sử dụng

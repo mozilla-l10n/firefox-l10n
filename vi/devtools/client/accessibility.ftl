@@ -57,6 +57,8 @@ accessibility-filter-text-label = Nhãn văn bản
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = Không có
 accessibility-simulation-protanopia = Protanopia (mù màu đỏ)
 accessibility-simulation-deuteranopia = Deuteranopia (mù màu xanh lá)
 accessibility-simulation-tritanopia = Tritanopia (mù màu xanh dương)
