@@ -103,3 +103,36 @@ widget-composer-tip-refine = შეგიძლიათ განაგრძ�
 widget-composer-example-plants =
     .label = მცენარის მორწყვის განრიგი
     .prompt = შეადგინე მცენარის მორწყვის განრიგი, დასაწყისისთვის სამი მცენარით დღეიდან: მონსტერა ყოველ 7 დღეში, რეჰანი ყოველ 2 დღეში და კაქტუსი ყოველ 3 კვირაში. უნდა შემეძლოს მცენარის დამატება, შესწორება ან მოცილება, აგრეთვე მონიშვნა მორწყვის შემდეგ.
+widget-composer-example-books =
+    .label = წიგნის კითხვის შესახებ ჩანაწერები
+    .prompt = შეადგინე წიგნის კითხვის შესახებ ჩანაწერები, რომ სიამაყე და ცრურწმენა 120 გვერდზეა 432-იდან, ხოლო დასრულებული ჰობიტის შეფასებაა 5 ვარსკვლავი. უნდა შემეძლოს წიგნების დამატება, ჩასწორება, მოცილება, გვერდის განახლება და დასრულებული წიგნების შეფასება.
+
+##
+
+# Stops making the widget and reopens its prompt.
+widget-placeholder-cancel-button =
+    .aria-label = გაუქმება
+    .title = გაუქმება
+# Sends the failed request for a widget again.
+widget-placeholder-retry-button =
+    .label = ხელახლა ცდა
+# Dismisses the error of a widget that couldn’t be made and reopens its prompt.
+widget-placeholder-dismiss-button =
+    .label = გაუქმება
+
+## Prompt shown in the Custom Widgets sidebar when nobody is signed in.
+
+widget-studio-sign-in-title = შედით მორგებული ჩანამატების შესაქმნელად
+widget-studio-sign-in-description = შექმენით სასარგებლო ხელსაწყოები საწყისი გვერდისთვის ან გვერდითი ზოლისთვის.
+widget-studio-sign-in-button =
+    .label = შესვლა
+# Example of a prompt, shown as decoration. It is not a text field.
+widget-studio-sign-in-example-prompt = ჩვევების აღმრიცხველი კალენდრით
+# Decoration only: the period the habit tracker preview shows.
+widget-studio-sign-in-calendar-period = ამ თვის
+
+##
+
+# Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
+# prompt, to people who are signed out but still have widgets they made earlier.
+widget-studio-signed-out-message = კვლავ შედით ჩანამატების შესაქმნელად ან ჩასასწორებლად.
