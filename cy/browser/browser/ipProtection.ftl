@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Mae data VPN diderfyn yn dod i ben ar
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Ar Wi-Fi cyhoeddus neu'n siopa? Defnyddiwch VPN i helpu i gadw'ch pori'n breifat. Mae eich terfyn misol o { $maxUsage } GB yn dychwelyd ar Chwefror 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Mae VPN mewnol nôl i { $maxUsage } GB ers Chwefror 1
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Ar Wi-Fi cyhoeddus neu'n siopa? Defnyddiwch y VPN i helpu i gadw'ch pori'n breifat.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = Troi'r VPN ymlaen yn awtomatig?
     .message = Bydd y VPN yn cael ei droi ymlaen bob tro byddwch yn cychwyn { -brand-short-name }.
 ip-protection-auto-on-promo-button = Defnyddio'r gosodiad hwn
+ip-protection-auto-on-promo-success-1 =
+    .heading = Wedi'i gadw. Bydd y VPN yn troi ymlaen pryd bynnag y byddwch yn dechrau { -brand-short-name }.
+    .message = Newidiwch hwn unrhyw bryd yn y gosodiadau.
 
 ## Auto-on at browser launch in about:settings
 
