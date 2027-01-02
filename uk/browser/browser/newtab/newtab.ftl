@@ -446,6 +446,65 @@ newtab-stocks-watchlist-full =
        *[many] Ви можете додати до { $limit } акцій. Вилучіть одну, щоб додати іншу.
     }
 
+## Strings for the Picture of the Day widget
+
+# Title shown at the top of the widget, with the source name appended.
+# "Wikimedia Commons" is a brand name and should not be translated.
+newtab-picture-header = Зображення дня · Вікісховище
+# Shorter title shown at the top of the widget, without the source name.
+newtab-picture-header-main = Зображення дня
+# Title shown at the top of the widget, with the date of the picture shown.
+# $date (Date) - the day Wikimedia Commons featured the picture as its picture
+# of the day, shown in numbers (for example 10/8/2026).
+newtab-picture-header-date = Зображення дня: { DATETIME($date, day: "numeric", month: "numeric", year: "numeric") }
+# Attribution line shown under the title once a picture loads: an author
+# credit, a link to the picture's source page, and a link to its license.
+# "©" is the copyright symbol.
+# $author (string) - the name of the image's author.
+newtab-picture-attribution-author = © { $author }
+# Link to the picture's source page (its Wikimedia Commons file page).
+# "Wikimedia Commons" is a brand name and should not be translated.
+newtab-picture-attribution-source-link = Вікісховище
+# Screen-reader label for the license link; the visible text is the license
+# name (for example "CC BY-SA 4.0") provided with the picture.
+# $license (string) - the name of the license.
+newtab-picture-attribution-license =
+    .aria-label = Переглянути ліцензію { $license }
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-picture-widget-open-menu-button =
+    .aria-label = Відкрити меню зображення дня
+    .title = Відкрити меню зображення дня
+# Button that sets the picture shown in the widget, which may be today’s or the
+# previous day’s, as the New Tab background wallpaper. The button collapses to an
+# icon when not hovered/focused, so .title is its tooltip.
+newtab-picture-set-wallpaper2 =
+    .aria-label = Встановити це зображення як шпалеру
+    .label = Встановити шпалеру
+    .title = Встановити шпалеру
+# Context menu item that opens the New Tab customization panel.
+newtab-picture-menu-manage-wallpaper = Налаштувати шпалери
+# Context menu item that hides the picture shown in the widget.
+newtab-picture-menu-hide-photo2 = Приховати це зображення
+# Context menu item that restores the picture after it has been hidden.
+newtab-picture-menu-show-photo2 = Показати зображення
+# Context menu item linking to more information about the widget.
+newtab-picture-menu-learn-more = Докладніше
+# Icon button shown on the widget once the picture is hidden; restores it.
+newtab-picture-show-button2 =
+    .aria-label = Показати зображення
+    .title = Показати зображення
+# Shown when there is no new picture to display yet.
+newtab-picture-check-back = Повертайтеся завтра, щоб побачити нове зображення
+# Screen-reader text alternative for the picture; fallback used when the source
+# provides no localized description.
+newtab-picture-image-alt = Зображення дня з Вікісховища
+
+## Strings for the Search widget
+
+# Context menu item linking to more information about the widget.
+newtab-recent-searches-menu-learn-more = Докладніше
+
 ## Strings for the Travel widget
 
 # Context menu item linking to more information about the widget.
