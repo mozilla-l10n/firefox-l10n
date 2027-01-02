@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Los datos ilimitados de la VPN termin
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = ¿En una red Wi-Fi pública o comprando? Use la VPN para ayudar a mantener privada la navegación. El límite mensual de { $maxUsage } GB vuelve el 1 de febrero.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = La VPN integrada vuelve a { $maxUsage } GB desde el 1 de febrero
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = ¿En una red Wi-Fi pública o comprando? Use la VPN para ayudar a mantener privada la navegación.
 
 ## Panel
 
@@ -180,6 +185,9 @@ ip-protection-auto-on-promo =
     .heading = ¿Activar la VPN automáticamente?
     .message = La VPN se activará cada vez que se inicie { -brand-short-name }.
 ip-protection-auto-on-promo-button = Usar esta configuración
+ip-protection-auto-on-promo-success-1 =
+    .heading = Guardado. La VPN se activará cada vez que se inicie { -brand-short-name }.
+    .message = Se puede cambiar esto en cualquier momento en la configuración.
 
 ## Auto-on at browser launch in about:settings
 

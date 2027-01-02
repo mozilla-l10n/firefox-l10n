@@ -92,3 +92,14 @@ widget-composer-examples-intro = დაიწყეთ მოცემული 
 
 widget-composer-tip =
     .heading = დაწვრილებითი ახსნით უკეთ იქმნება ჩანამატები
+widget-composer-tip-describe = აღწერეთ, რას უნდა აკეთებდეს და აჩვენებდეს, როგორიცაა თუნდაც „კითხვისთვის თვალის მიდევნება, დრაკულათი დაწყებული. გვერდზე წინსვლისა და შეფასებების ჩვენება“.
+widget-composer-tip-refine = შეგიძლიათ განაგრძოთ თქვენი ჩანამატის დახვეწა შექმნის შემდგომაც.
+
+## Each message is a starter for a widget, shown as a button above the empty
+## text field for describing a widget. The button shows .label. Pressing it
+## fills the text field with .prompt, the full prompt for the widget, which
+## people can then edit.
+
+widget-composer-example-plants =
+    .label = მცენარის მორწყვის განრიგი
+    .prompt = შეადგინე მცენარის მორწყვის განრიგი, დასაწყისისთვის სამი მცენარით დღეიდან: მონსტერა ყოველ 7 დღეში, რეჰანი ყოველ 2 დღეში და კაქტუსი ყოველ 3 კვირაში. უნდა შემეძლოს მცენარის დამატება, შესწორება ან მოცილება, აგრეთვე მონიშვნა მორწყვის შემდეგ.
