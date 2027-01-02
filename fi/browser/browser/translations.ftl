@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = Käännös käynnissä
 translations-panel-settings-button =
     .aria-label = Hallitse käännösasetuksia
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = Käännä sivu
+urlbar-translations-button-intro-2 =
+    .tooltiptext = Kokeile yksityisiä käännöksiä { -brand-shorter-name }issa
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = Käännetäänkö sivu?
 translations-panel-translate-button =
     .label = Käännä
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = Pikakäännökset jaetussa näkymässä
+    .tooltiptext = Pikakäännökset jaetussa näkymässä
 translations-panel-translate-button-loading =
     .label = Odota…
 translations-panel-translate-cancel =
@@ -183,6 +192,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = Käännä linkin teksti kielelle { $language }
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = Käännä sivu…
+    .accesskey = K
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = Käännä sivu kielelle { $language }
+    .accesskey = K
 # Text displayed in the select translations panel header.
 select-translations-panel-header = Käännös
 # Text displayed above the from-language dropdown menu.

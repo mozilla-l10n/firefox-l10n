@@ -33,7 +33,7 @@ options-show-user-agent-styles-tooltip =
 # The label for the checkbox option to show all anonymous content
 options-show-user-agent-shadow-dom-label = Shadow DOM van browser tonen
 options-show-user-agent-shadow-dom-tooltip =
-    .title = Als u dit inschakelt, worden schaduw-DOM-elementen weergegeven die door de browser worden verwerkt.
+    .title = Als u dit inschakelt, worden Shadow-DOM-elementen weergegeven die door de browser worden verwerkt.
 # The label for the checkbox option to enable collapse attributes
 options-collapse-attrs-label = DOM-attributen afkappen
 options-collapse-attrs-tooltip =

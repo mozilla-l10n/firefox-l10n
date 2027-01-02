@@ -84,7 +84,7 @@ smartblock-placeholder-content-header = Inhoud van geblokkeerde insluiting
 
 protections-panel-settings-label = Beschermingsinstellingen
 protections-panel-protectionsdashboard-label = Beveiligingsdashboard
-protections-panel-cross-site-tracking-cookies = Deze cookies volgen u van website naar website om gegevens over wat u online doet te verzamelen. Ze worden geplaatst door derden, zoals advertentiebureaus en analysebedrijven.
+protections-panel-cross-site-tracking-cookies = Deze cookies volgen u van website naar website om gegevens over wat u online doet te verzamelen. Ze worden geplaatst door derden, zoals adverteerders en analysebedrijven.
 protections-panel-cryptominers = Cryptominers gebruiken de rekenkracht van uw systeem om digitale valuta te genereren. Cryptominer-scripts trekken uw accu leeg, vertragen uw computer en kunnen uw energierekening omhoog jagen.
 protections-panel-fingerprinters = Fingerprinters verzamelen instellingen van uw browser en computer om een profiel van u te maken. Met behulp van deze digitale vingerafdruk kunnen ze u op verschillende websites volgen.
 protections-panel-tracking-content = Websites kunnen externe advertenties, video’s en andere inhoud laden met volgcode. Het blokkeren van volginhoud kan websites helpen sneller te laden, maar sommige knoppen, formulieren en aanmeldvelden werken mogelijk niet.

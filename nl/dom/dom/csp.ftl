@@ -40,7 +40,7 @@ csp-report-only-wasm-eval-violation = Content-Security-Policy: (Report-Only-bele
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “trusted-types myPolicy”).
 
 csp-trusted-types-policy-violation = Content-Security-Policy: De instellingen van de pagina hebben het maken van een beleid voor Trusted Types geblokkeerd, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’
-csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Alleen-rapportagebeleid) De instellingen van de pagina zouden het maken van een Trusted Types-beleid blokkeren, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’
+csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Report-Only-beleid) De instellingen van de pagina zouden het maken van een Trusted Types-beleid blokkeren, omdat dit in strijd is met de volgende instructie: ‘{ $directive }’
 
 ##
 

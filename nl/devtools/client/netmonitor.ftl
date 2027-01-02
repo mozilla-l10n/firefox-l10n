@@ -29,7 +29,7 @@ network-menu-summary-tooltip-requests-count =
 # Variables:
 #   $formattedContentSize (String): The formatted content size.
 #   $formattedTransferredSize (String): The formatted transferred size.
-network-menu-summary-transferred = { $formattedContentSize } / { $formattedTransferredSize } overgebracht
+network-menu-summary-transferred = { $formattedContentSize } / { $formattedTransferredSize } overgedragen
 network-menu-summary-tooltip-transferred =
     .title = Grootte/overgedragen grootte van alle aanvragen
 # This label is displayed in the network table footer providing the

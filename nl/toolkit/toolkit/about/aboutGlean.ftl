@@ -93,11 +93,11 @@ about-glean-adhoc-explanation2 =
     door hier een devtools-console te openen op <code>about:glean</code>
     en de <code>testGetValue()</code>-API te gebruiken zoals
     <code>Glean.metricCategory.metricName.testGetValue()</code>
-    voor een metriek met de naam <code>metric.category.metric_name</code>.
+    voor een statistiek met de naam <code>metric.category.metric_name</code>.
 # Do not translate strings between <code> </code> tags.
 about-glean-adhoc-note =
     Houd er rekening mee dat u de Glean JS-API gebruikt in de devtools-console.
-    Dit betekent dat de metrische categorie en de metrische naam zijn opgemaakt in
+    Dit betekent dat de statistiekcategorie en de statistieknaam zijn opgemaakt in
     <code>camelCase</code>, in tegenstelling tot de Rust- en C++-API’s.
 about-glean-profiler-explanation =
     Om een volledig overzicht van alle geregistreerde statistieken te zien, kunt u de { -profiler-brand-name } gebruiken.

@@ -2363,7 +2363,7 @@ related-settings-accessibility-link =
 related-settings-home-link =
     .label = { -firefox-home-brand-name } aanpassen
 related-settings-tabs-browsing-link =
-    .label = Browseropmaak aanpassen
+    .label = Browserindeling aanpassen
 
 ## AI controls page
 
@@ -2574,7 +2574,7 @@ security-privacy-issue-warning-extension-install =
     .description = Websites kunnen zonder te vragen extensies in { -brand-short-name } installeren.
     .label = Websites kunnen extensies installeren
 security-privacy-issue-warning-safe-browsing =
-    .description = Uw kwetsbaarheid voor scams en malware van websites is verhoogd.
+    .description = Uw kwetsbaarheid voor oplichting en malware van websites is verhoogd.
     .label = Gevaarlijke en misleidende inhoud wordt niet geblokkeerd
 security-privacy-issue-warning-doh2 =
     .description = DNS over HTTPS helpt voor uw internetaanbieder te verbergen welke websites u op het punt staat te bezoeken.

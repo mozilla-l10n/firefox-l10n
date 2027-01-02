@@ -559,6 +559,9 @@ identity-extension-label = Laajennus ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = Sivun latasi laajennus { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 
@@ -928,6 +931,21 @@ urlbar-result-dates-ends-today = { $name } · Päättyy tänään
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = Älä näytä lentojen tilaa koskevia ehdotuksia
+    .accesskey = Ä
+urlbar-result-flight-status-status-ontime = Aikataulussa
+urlbar-result-flight-status-status-inflight = Ilmassa
+urlbar-result-flight-status-status-arrived = Saapunut
+urlbar-result-flight-status-status-cancelled = Peruttu
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = Viivästetty { $departureEstimatedTime } asti
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $time } jäljellä
 # Example: Los Angeles (LAX)
 # Variables:
 #   $city (string) - The city of the airport.
@@ -938,6 +956,10 @@ urlbar-result-flight-status-airport = { $city } ({ $code })
 #   $flightNumber (string) - The flight number.
 #   $airlineName (string) - The airline name.
 urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = Lennon tilaa koskevat ehdotukset
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
@@ -948,6 +970,12 @@ urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $a
 #   $date (string) - Localized date string, e.g., "Today", "Oct 31"
 #   $time (string) - Localized time
 urlbar-result-sports-game-date-with-time = { $date } klo { $time }
+urlbar-result-menu-dont-show-sports = Älä näytä urheiluehdotuksia
+    .accesskey = Ä
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = Urheiluehdotukset
 
 ## Strings used for buttons in the urlbar
 
@@ -1791,6 +1819,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = Tehostettu seurannan suojaus on päällä
 trustpanel-etp-label-disabled = Tehostettu seurannan suojaus ei ole päällä
+trustpanel-etp-label-redesign = Tehostettu seurannan suojaus
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1822,6 +1851,13 @@ trustpanel-clear-cookies-subview-button-cancel = Peruuta
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = Yhteyden suojaukset sivustolle { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = Yhteyden tiedot sivustoon { $host }
+trustpanel-connection-secure = Yhteys tähän sivustoon on suojattu.
+trustpanel-connection-not-secure = Yhteys tähän sivustoon ei ole suojattu.
+trustpanel-connection-not-secure-description = Älä anna esimerkiksi salasanoja tai luottokorttitietoja, jotta niitä ei varasteta.
 trustpanel-siteinformation-morelink = Lisätietoja sivustosta
 trustpanel-blocker-see-all = Näytä kaikki
 trustpanel-blocker-see-trackers-button = Näytä seuraimet
@@ -1848,6 +1884,8 @@ urlbar-trust-icon-trackers-blocked-tooltip =
         [one] { $count } seurain estetty tällä sivustolla
        *[other] { $count } seurainta estetty tällä sivustolla
     }
+urlbar-trust-icon-no-trackers-found-tooltip = Tältä sivustolta ei löytynyt seuraimia
+urlbar-trust-icon-tracking-protection-off-tooltip = Seurannan suojaus ei ole käytössä tällä sivustolla
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1858,6 +1896,11 @@ trustpanel-tracking-header = { -brand-product-name } salli nämä asiat, jotta s
 trustpanel-tracking-description = Ilman seuraimia jotkin painikkeet, lomakkeet ja kirjautumiskentät eivät välttämättä toimi.
 trustpanel-insecure-section-header = Yhteys ei ole suojattu
 trustpanel-insecure-description = Tälle sivustolle lähettämiäsi tietoja ei salata. Niitä voidaan tarkastella, varastaa tai muuttaa.
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = Eikö sivusto toimi? Kokeile näitä ohjeita.
+trustpanel-report-broken-site-button = Ilmoita rikkinäisestä sivustosta
+trustpanel-report-broken-site-description = Ilmoituksesi auttaa meitä parantamaan { -brand-short-name }ia kaikille.
 trustpanel-list-label-tracking-cookies =
     { $count ->
         [one] { $count } sivustorajat ylittävä seuraineväste
@@ -1942,6 +1985,24 @@ trustpanel-blocker-section-header2 =
         [one] <span data-l10n-name="count">{ $count }</span> seurain estetty tällä sivustolla
        *[other] <span data-l10n-name="count">{ $count }</span> seurainta estetty tällä sivustolla
     }
+
+## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
+## Each one names a feature the user can turn off to check whether it causes
+## the site issue.
+
+trustpanel-site-issue-step-etp = Tehostettu seurannan suojaus
+
+##  $count (String): the number of trackers blocked.
+
+trustpanel-blocker-section-header2-redesign =
+    { $count ->
+        [one] { -brand-short-name } esti <span data-l10n-name="count">{ $count }</span> seuraimen tällä sivustolla
+       *[other] { -brand-short-name } esti <span data-l10n-name="count">{ $count }</span> seurainta tällä sivustolla
+    }
+trustpanel-blocker-description-redesign = Näitä seuraimia estettiin keräämästä tietoja selaamisestasi.
+trustpanel-no-trackers-header-redesign = Tältä sivustolta ei löytynyt seuraimia
+trustpanel-no-trackers-description-redesign = { -brand-short-name } etsi tunnettuja seuraimia, mutta ei löytänyt yhtäkään.
+trustpanel-etp-off-description-redesign = Ota suojaukset käyttöön, niin { -brand-short-name } estää tunnettuja seuraimia keräämästä tietoja selaamisestasi.
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

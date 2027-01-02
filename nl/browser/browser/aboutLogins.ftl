@@ -377,7 +377,7 @@ about-logins-import-report-description2 = Wachtwoorden geïmporteerd in { -brand
 # Variables:
 #  $number (number) - The number of the row
 about-logins-import-report-row-index = Rij { $number }
-about-logins-import-report-row-description-no-change2 = Duplicaat: exacte overeenkomst met bestaande invoer
+about-logins-import-report-row-description-no-change2 = Duplicaat: exacte overeenkomst met bestaande vermelding
 about-logins-import-report-row-description-modified2 = Bestaande invoer bijgewerkt
 about-logins-import-report-row-description-added2 = Nieuw wachtwoord toegevoegd
 about-logins-import-report-row-description-error = Fout: veld ontbreekt

@@ -298,6 +298,9 @@ newtab-privacy-message-milestone-total =
        *[other] { $count } seurainta estetty. Se on merkittävä edistysaskel kohti yksityisyyttä sinun ehdoillasi.
     }
 newtab-privacy-message-milestone-total-cta = Näytä suojaukset
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = Vähemmän seuraimia, enemmän yksityisyyttä.
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (Yli 100 seurainta estetty tänään.) Vähemmän seuraimia, enemmän yksityisyyttä.
 newtab-privacy-message-daily-cap-cta = Näytä suojaukset
@@ -588,6 +591,37 @@ newtab-widget-wrexhamafc-view-table = Taulukko
 newtab-widget-wrexhamafc-view-fixtures = Otteluohjelma
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = Taustakuvat
+
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Luo pienoisohjelma
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Hallinnoi mukautettuja pienoisohjelmia
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Luo pienoisohjelma
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Tietoja tästä pienoisohjelmasta
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Luotu
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Päivitetty
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-close-button = Sulje
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
@@ -1836,6 +1870,15 @@ newtab-nova-customization-callout-header = Viimeistele { -brand-product-name } o
 newtab-nova-customization-callout-message = Tutustu vaaleisiin tai tummiin teemoihin ja taustakuviin, jotka tekevät uudesta { -brand-product-name }ista enemmän kaltaisesi.
 newtab-nova-customization-callout-primary-button =
     .label = Valitse tyylisi
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = Tutustu taustakuviin
 
 ## Strings for the Clock widget
 

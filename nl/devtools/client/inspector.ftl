@@ -60,7 +60,7 @@ inspector-emulation-panel-reduced-motion-reduce = Beperken
     .aria-label = Beperkte-bewegingsemulatie inschakelen
 # A label text for the no preference for reduced motion emulation radio button option.
 inspector-emulation-panel-reduced-motion-no-preference = Geen voorkeur
-    .aria-label = Geen voorkeur voor verminderde bewegingsemulatie inschakelen
+    .aria-label = Geen voorkeur voor beperkte-bewegingsemulatie inschakelen
 # A label text for the no reduced motion emulation radio button option (uses user's preference).
 inspector-emulation-panel-reduced-motion-none = Geen emulatie
     .aria-label = Beperkte-bewegingsemulatie uitschakelen

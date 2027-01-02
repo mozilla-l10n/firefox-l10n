@@ -93,7 +93,7 @@ about-debugging-setup-connect-heading = Een apparaat verbinden
 # USB section of the Setup page
 about-debugging-setup-usb-title = USB
 # Explanatory text displayed in the Setup page when USB debugging is disabled
-about-debugging-setup-usb-disabled = Door dit in te schakelen, worden de vereiste onderdelen voor Android-USB-debugging gedownload en aan { -brand-shorter-name } toegevoegd.
+about-debugging-setup-usb-disabled = Door dit in te schakelen, worden de vereiste onderdelen voor Android-USB-foutopsporing gedownload en aan { -brand-shorter-name } toegevoegd.
 # Text of the button displayed in the USB section of the setup page when USB debugging is disabled.
 # Clicking on it will download components needed to debug USB Devices remotely.
 about-debugging-setup-usb-enable-button = USB-apparaten inschakelen
