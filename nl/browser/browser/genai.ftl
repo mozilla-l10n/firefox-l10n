@@ -103,6 +103,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = U ziet dit menu niet als u tekst selecteert. Bezoek Instellingen <span data-l10n-name="chevron"></span> Tabbladen en navigatie om dit menu opnieuw te tonen.
 genai-more-actions-manage-settings =
     .label = Instellingen beheren
+genai-more-actions-turn-off =
+    .label = Schakelt actiemenu uit
 genai-selection-callout-title = Selecteer tekst om een actie te kiezen
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = Zoeken of kopiëren wanneer u tekst selecteert. Kies welke acties worden weergegeven met het menu <span data-l10n-name="more-actions">•••</span>.

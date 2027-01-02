@@ -133,6 +133,11 @@ ipprotection-holiday-promo-offramp-title = Onbeperkte VPN-data eindigt op 31 jan
 # Variables
 #   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
 ipprotection-holiday-promo-offramp-description = Op openbare wifi of winkelen? Gebruik VPN om uw navigatie privé te houden. Uw maandelijkse limiet van { $maxUsage } GB keert terug op 1 februari.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Vanaf 1 februari biedt de ingebouwde VPN weer { $maxUsage } GB
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = Op openbare wifi of winkelen? Gebruik VPN om uw navigatie privé te houden.
 
 ## Panel
 
@@ -180,12 +185,18 @@ ip-protection-auto-on-promo =
     .heading = VPN automatisch inschakelen?
     .message = VPN wordt elke keer dat u { -brand-short-name } opstart ingeschakeld.
 ip-protection-auto-on-promo-button = Deze instelling gebruiken
+ip-protection-auto-on-promo-success-1 =
+    .heading = Opgeslagen. VPN wordt ingeschakeld telkens wanneer u { -brand-short-name } start.
+    .message = Wijzig dit op elk gewenst moment in de instellingen.
 
 ## Auto-on at browser launch in about:settings
 
 ip-protection-site-rules-button-2 =
     .description = Stel regels in om VPN automatisch in of uit te schakelen.
     .label = VPN-regels beheren
+ip-protection-browser-rules-section =
+    .description = Stel regels in voor hoe VPN werkt voor { -brand-short-name }. De websiteregels zijn altijd eerst van toepassing.
+    .label = Browserregels
 ip-protection-auto-on-toggle =
     .label = VPN altijd inschakelen wanneer ik { -brand-short-name } start
 
