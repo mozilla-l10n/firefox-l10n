@@ -45,6 +45,7 @@ csp-report-only-trusted-types-policy-violation = Content-Security-Policy: (Repor
 ##
 
 csp-trusted-types-sink-violation = Content-Security-Policy: გვერდის პარამეტრებით იზღუდება და ვერ გადაეცემა შეჭრის შეტევების ჩამხშობს, ვინაიდან ეწინააღმდეგება შემდეგ მითითებას: „require-trusted-types-for ’script’“
+csp-report-only-trusted-types-sink-violation = Content-Security-Policy: (Report-Only-დებულება) გვერდის პარამეტრებით იზღუდება და ვერ გადაეცემა შეჭრის შეტევების ჩამხშობს, ვინაიდან ეწინააღმდეგება შემდეგ მითითებას: „require-trusted-types-for ’script’“
 
 ## Variables:
 ##   $directive (String) - The directive that has been violated, including its value (e.g. “img-src 'self'”).

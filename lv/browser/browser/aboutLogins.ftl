@@ -149,12 +149,12 @@ about-logins-edit-login-os-auth-dialog-message2-win = Lai labotu savu paroli, j�
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-edit-login-os-auth-dialog-message2-macosx = labot saglabāto paroli
 # This message can be seen when attempting to reveal a password in about:logins on Windows.
-about-logins-reveal-password-os-auth-dialog-message-win = Lai apskatītu savu paroli, ievadiet Windows ierkastīšanās akreditācijas datus. Tas palīdz sargāt jūsu kontu drošību.
+about-logins-reveal-password-os-auth-dialog-message-win = Lai skatītu savu paroli, ievadiet savus Windows pieteikšanās akreditācijas datus. Tas palīdz aizsargāt jūsu kontu drošību.
 # This message can be seen when attempting to reveal a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-reveal-password-os-auth-dialog-message-macosx = parādīt saglabāto paroli
 # This message can be seen when attempting to copy a password in about:logins on Windows.
-about-logins-copy-password-os-auth-dialog-message-win = Lai kopētu savu paroli, ievadiet Windows ierkastīšanās akreditācijas datus. Tas palīdz sargāt jūsu kontu drošību.
+about-logins-copy-password-os-auth-dialog-message-win = Lai kopētu savu paroli, jāievada Windows pieteikšanās dati. Tas palīdz sargāt kontu drošību.
 # This message can be seen when attempting to copy a password in about:logins
 # On MacOS, only provide the reason that account verification is needed. Do not put a complete sentence here.
 about-logins-copy-password-os-auth-dialog-message-macosx = kopēt saglabāto paroli

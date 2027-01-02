@@ -240,6 +240,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = შეკითხვა რამდენიმე ჩანართის დახურვისას
     .accesskey = რ
+ask-on-close-multiple-tabs-pbmode =
+    .label = კითხვა პირად ფანჯარაში რამდენიმე ჩანართების დახურვამდე
+    .accesskey = პ
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -285,6 +288,17 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = ჩართული დატოვება
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = წაიშალოს სათავსი { $name }?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } დახურავს ამ სათავსში გახსნილ ჩანართს და გაასუფთავებს მის ფუნთუშებსა თუ საიტის მონაცემებს. გამოხვალთ ანგარიშებიდან იმ საიტებზე, რომლებსაც მანდ იყენებდით.
+       *[other] { -brand-short-name } დახურავს ამ სათავსში გახსნილ { $tabCount } ჩანართს და გაასუფთავებს მათ ფუნთუშებსა თუ საიტის მონაცემებს. გამოხვალთ ანგარიშებიდან იმ საიტებზე, რომლებსაც მანდ იყენებდით.
+    }
 containers-remove-alert-title = გსურთ სათავსის წაშლა?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
