@@ -224,7 +224,7 @@ aiwindow-fullpage-more =
 
 ## Sign out dialog
 
-fxa-signout-dialog-body-aiwindow = Sinhronizētie dati paliks jūsu kontā. Atvērt { -smart-window-brand-name(plural-form: "true") } pārslēgsies uz klasisko logu.
+fxa-signout-dialog-body-aiwindow = Vienādotie dati paliks jūsu kontā. Atvērtie { -smart-window-brand-name(plural-form: "true") } tiks pārslēgti uz parastajiem logiem.
 
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server

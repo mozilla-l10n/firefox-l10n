@@ -156,9 +156,9 @@ appmenu-account-header = Konts
 # Variables
 # $time (string) - Localized relative time since last sync (e.g. 1 second ago,
 # 3 hours ago, etc.)
-appmenu-fxa-last-sync = Pēdējo reizi sinhronizēts { $time }
-    .label = Pēdējo reizi sinhronizēts { $time }
-appmenu-fxa-sync-and-save-data2 = Sinhronizēt un saglabāt datus
+appmenu-fxa-last-sync = Pēdējā vienādošana: { $time }
+    .label = Pēdējā vienādošana: { $time }
+appmenu-fxa-sync-and-save-data2 = Vienādot un saglabāt datus
 appmenu-fxa-signed-in-label = Pieteikties
 # Sign-in promo shown in the app menu when signed out and no menu message or
 # update banner is present, prompting the user to sign in and sync. The user can

@@ -226,6 +226,28 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = Syngronisearre gegevens bliuwe yn jo account. Iepen { -smart-window-brand-name(plural-form: "true") } sille oerskeakelje nei klassike finsters.
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification =
+    .heading = AI-funksjes binne tydlik sûnder in account net beskikber.
+    .message = Meld jo oan of meitsje in { -mozilla-account-brand-name(capitalization: "sentence") } oan om dizze brûke te bliuwen. Jo kinne noch altyd trochsneupe yn { -smart-window-brand-name }.
+smartwindow-guests-disabled-notification-sign-in =
+    .label = Oanmelde
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Tagong ta { -smart-window-brand-name } ferifiearje
+
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Meitsje deistige taken makliker
+smartwindow-tou-intro = { -smart-window-brand-name } brûkt AI om jo fragen te beäntwurdzjen, formulieren rapper yn te foljen, bettere prizen te finen en mear. Wy traine gjin AI-modellen op wat jo hjir dogge.
+smartwindow-tou-continue = Trochgean
+smartwindow-tou-cancel = Annulearje
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Oerskeakelje nei { -smart-window-brand-name }
@@ -835,6 +857,11 @@ smartwindow-tasks-history-could-not-check = Koe net kontrolearje
 
 smartwindow-tasks-history-error-network = { -smart-window-brand-name } koe gjin ferbining meitsje mei dizze side, dus is neat fergelike. Dizze taak sil it opnij op de folgjende plande tiid probearje.
 smartwindow-tasks-history-error-timeout = It duorre te lang eardat de side reagearre. Dizze taak sil it op de folgjende plande tiid opnij probearje.
+smartwindow-tasks-history-error-budget = { -smart-window-brand-name } hat de limyt foar wyklikse kontrôles berikt. Dizze taak sil it op de folgjende plande tiid opnij probearje.
+smartwindow-tasks-history-error-rate-limit = { -smart-window-brand-name } hat op dit stuit de oanfraachlimyt berikt. Dizze taak sil it op de folgjende plande tiid opnij probearje.
+smartwindow-tasks-history-error-too-large = Der wie tefolle side-ynhâld om yn ien kontrôle te fergelykjen. Dizze taak sil it op de folgjende plande tiid opnij probearje.
+smartwindow-tasks-history-error-capacity = { -smart-window-brand-name } hat de maksimale kapasiteit berikt. Dizze taak sil it op de folgjende plande tiid opnij probearje.
+smartwindow-tasks-history-error-upstream-rate-limit = { -smart-window-brand-name } ferwurket op dit stuit te folle fersiken. Dizze taak sil it op de folgjende plande tiid opnij probearje.
 
 ## Smartbar command palette
 ## Slash commands shown in the smartbar when the user types "/".

@@ -36,6 +36,28 @@ smartwindow-signin-btn = Oanmelde
 # Header and body of the chat error shown when Smart Window gets too many
 # requests. The message is sent again on its own after a countdown.
 smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } hat in momint nedich
+smartwindow-assistant-error-rate-limit-body = Der binne op dit stuit tefolle oanfragen.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] Wy probearje it oer { $seconds } sekonde opnij.
+       *[other] Wy probearje it oer { $seconds } sekonden opnij.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = AI-funksjes binne tydlik sûnder account net beskikber
+smartwindow-assistant-error-guests-disabled-body = Meld jo oan of meitsje in { -mozilla-account-brand-name(capitalization: "sentence") } oan om dizze en oare AI-funksjes brûke te bliuwen. Jo kinne noch altyd trochsneupe yn { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = AI-funksjes binne op dit stuit sûnder in account net beskikber
+smartwindow-assistant-error-guest-pool-body = Probearje it letter opnij, meld jo oan of meitsje in { -mozilla-account-brand-name(capitalization: "sentence") } oan om no troch te gean.
+smartwindow-assistant-error-guest-budget-header = Deistige AI-limyt berikt
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Sûnder account hawwe AI-funksjes in deistige limyt. Probearje it opnij om { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, meld jo oan of meitsje in { -mozilla-account-brand-name(capitalization: "sentence") } om no troch te gean.
 
 ## Assistant Message footer
 
@@ -214,6 +236,10 @@ action-log-searching-web-with-exa = Sykje op it web mei <a data-l10n-name="exa-l
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = It web trochsocht mei <a data-l10n-name="exa-link">Exa</a>
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = Sykterm: { $query }
 # Shown instead of action-log-searched-web-with-exa when Exa both searched the
 # web and wrote the reply shown to the user, rather than the assistant answering
 # from the search results. Exa is the name of a third-party web search API and a
