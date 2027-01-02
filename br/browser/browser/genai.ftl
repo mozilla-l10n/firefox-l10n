@@ -146,6 +146,8 @@ genai-model-optin-cancel =
 
 ## Link previews
 
+# Text for the link to visit the original URL when in error state
+link-preview-visit-link = Gweladenniñ an ere
 # Error message when something went wrong during key point generation
 link-preview-generation-error-unexpected = Un dra bennak a zo aet a-dreuz.
 # Text for the retry link when generation fails

@@ -1080,6 +1080,12 @@ newtab-sports-widget-pagination-previous =
 newtab-sports-widget-pagination-next =
     .aria-label = War-lerc’h
     .title = War-lerc’h
+# Dot indicator that jumps directly to a given live match.
+# $index (number) - 1-based position of this dot in the list.
+# $total (number) - Total number of live matches.
+newtab-sports-widget-pagination-dot =
+    .aria-label = Krogad war-eeun { $index } diwar { $total }
+    .title = Krogad war-eeun { $index } diwar { $total }
 
 ## Accessible labels for match rows in the sports widget. These are read by
 ## screen readers to announce the match details and status.
@@ -1108,6 +1114,14 @@ newtab-sports-widget-match-aria-label-results-penalties =
 #   $awayScore (number) - The away team's current score
 newtab-sports-widget-match-aria-label-now =
     .aria-label = War-eeun: { $homeTeam }, { $homeScore } a-enep { $awayTeam }, { $awayScore }
+# An upcoming scheduled match row. Announces kickoff time and date.
+# Variables:
+#   $date (Date) - The scheduled kickoff date/time
+newtab-sports-widget-match-aria-label-upcoming =
+    .aria-label = { $homeTeam } a-enep { $awayTeam }, { DATETIME($date, hour: "numeric", minute: "numeric") }, { DATETIME($date, day: "numeric", month: "long") }
+# An upcoming match row whose status is "delayed".
+newtab-sports-widget-match-aria-label-upcoming-delayed =
+    .aria-label = { $homeTeam } a-enep { $awayTeam }, daleet
 # An upcoming match row whose status is "cancelled".
 newtab-sports-widget-match-aria-label-upcoming-cancelled =
     .aria-label = { $homeTeam } vs. { $awayTeam }, nullet

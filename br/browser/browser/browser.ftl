@@ -846,7 +846,17 @@ urlbar-result-dates-ends-today = { $name } · Echuiñ a ra hiziv
 ## and the status like delayed, etc.
 
 urlbar-result-flight-status-status-inflight = War-nij
+urlbar-result-flight-status-status-arrived = Erruet
 urlbar-result-flight-status-status-cancelled = Nullet
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = { $timeLeft } a chom
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
 # Example: AC 8170, Air Canada
 # Variables:
 #   $flightNumber (string) - The flight number.
@@ -1533,6 +1543,10 @@ reset-pbm-panel-complete = Roadennoù an estez prevez dilamet
 ## opens a new one.
 
 fire-button-panel-heading = Dilemel an holl roadennoù merdeiñ?
+# Opens the "Delete browsing data" dialog, where the user picks
+# which kinds of data to delete. The trailing ellipsis marks that a dialog
+# follows rather than the action happening immediately.
+fire-button-panel-choose-link = Dibab…
 fire-button-panel-cancel-button =
     .label = Nullañ
     .accesskey = N
@@ -1606,6 +1620,10 @@ popup-warning-button =
 #   $popupURI (String): the URI for the pop-up window
 popup-show-popup-menuitem =
     .label = Diskouez '{ $popupURI }'
+# Variables:
+#   $redirectURI (String): the URI for the redirect
+popup-trigger-redirect-menuitem =
+    .label = Diskouez “{ $redirectURI }”
 
 ## File-picker crash notification ("FilePickerCrashed.sys.mjs")
 
@@ -1706,6 +1724,14 @@ trustpanel-list-label-social-tracking =
         [many] { $count } heulier ar rouedadoù sokial
        *[other] { $count } heulier ar rouedadoù sokial
     }
+trustpanel-list-label-cryptominer =
+    { $count ->
+        [one] { $count } c’hriptogleuzer
+        [two] { $count } griptogleuzer
+        [few] { $count } c’hriptogleuzer
+        [many] { $count } c’hriptogleuzer
+       *[other] { $count } a griptogleuzerien
+    }
 trustpanel-social-tracking-blocking-tab-header =
     { $count ->
         [one] { -brand-product-name } en deus stanket { $count } heulier ar rouedadoù sokial
@@ -1777,6 +1803,7 @@ trustpanel-breachalerts-anonymous-breached-button-dismiss = Argas
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
+trustpanel-site-issue-step-extensions = Askouezhioù
 trustpanel-site-issue-step-vpn = VPN enframmet
 
 ##  $count (String): the number of trackers blocked.

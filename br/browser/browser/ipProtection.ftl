@@ -8,6 +8,9 @@
 ipprotection-button =
     .label = VPN
     .tooltiptext = VPN
+ipprotection-button-error =
+    .label = Enaouiñ ar VPN
+    .tooltiptext = Enaouiñ ar VPN
 
 ##
 
