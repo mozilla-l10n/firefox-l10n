@@ -109,6 +109,9 @@ widget-composer-example-books =
 
 ##
 
+# Labels the placeholder of a widget that couldn’t be made.
+widget-placeholder-failed =
+    .aria-label = თქვენი ჩანამატის შექმნა ვერ მოხერხდა
 # Stops making the widget and reopens its prompt.
 widget-placeholder-cancel-button =
     .aria-label = გაუქმება
@@ -128,6 +131,14 @@ widget-studio-sign-in-button =
     .label = შესვლა
 # Example of a prompt, shown as decoration. It is not a text field.
 widget-studio-sign-in-example-prompt = ჩვევების აღმრიცხველი კალენდრით
+# Decoration only: a small preview of a habit tracker widget.
+# Variables:
+#   $days (number) - Number of days in a row the habit was completed.
+widget-studio-sign-in-calendar-title =
+    { $days ->
+        [one] დილის ვარჯიშის უწყვეტი რიგი: { $days } დღე
+       *[other] დილის ვარჯიშის უწყვეტი რიგი: { $days } დღე
+    }
 # Decoration only: the period the habit tracker preview shows.
 widget-studio-sign-in-calendar-period = ამ თვის
 
@@ -136,3 +147,17 @@ widget-studio-sign-in-calendar-period = ამ თვის
 # Shown at the bottom of the Custom Widgets sidebar, instead of the sign-in
 # prompt, to people who are signed out but still have widgets they made earlier.
 widget-studio-signed-out-message = კვლავ შედით ჩანამატების შესაქმნელად ან ჩასასწორებლად.
+
+## Operating system notification shown when a custom widget is ready or can’t be
+## created while the Custom Widgets sidebar is closed. Clicking the notification
+## opens the sidebar. Script reads .title and .body and shows them as the title
+## and text of the notification. Keep .title short, as some systems cut it off.
+
+# Variables:
+#   $name (string) - The name of the widget.
+custom-widgets-notification-created =
+    .body = { $name } მზადაა გამოსაყენებლად.
+    .title = თქვენი ჩანამატი მზადაა
+custom-widgets-notification-failed =
+    .body = გახსენით მორგებული ჩანამატები, რომ იხილოთ, რა მოხდა.
+    .title = თქვენი ჩანამატის შექმნა ვერ მოხერხდა
