@@ -504,11 +504,156 @@ newtab-picture-image-alt = Зображення дня з Вікісховища
 
 # Context menu item linking to more information about the widget.
 newtab-recent-searches-menu-learn-more = Докладніше
+# Tab listing the searches the user has made recently.
+newtab-recent-searches-tab-recent = Недавні пошуки
+# Tab listing what is trending with the user's search engine.
+newtab-recent-searches-tab-trending = Популярне
+# Informs the user which engine the trending results come from.
+# Variables:
+#   $engine (string) - Name of the default search engine, e.g. "Google".
+newtab-recent-searches-trending-attribution = через { $engine }
+# Relative time shown for a search made less than a minute ago.
+newtab-recent-searches-just-now = Щойно
+# Screen reader label for the button that forgets one listed search.
+# Variables:
+#   $search (string) - The search the row shows, e.g. "puffin colonies".
+newtab-recent-searches-row-remove =
+    .aria-label = Вилучити “{ $search }” зі списку надавніх пошуків
+# Widget heading; also the widget's accessible name.
+newtab-search-widget-title = Пошук
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-search-widget-open-menu-button =
+    .aria-label = Відкрити меню пошуку
+    .title = Відкрити меню пошуку
+
+## Recent searches widget — empty states
+
+# Shown in place of the list when the user has made no searches recently.
+newtab-recent-searches-empty-recent = Тут з'являтимуться недавні пошукові запити, щоб ви могли будь-коли повернутися до них.
+# Shown in place of the list when there are no trending search results.
+newtab-recent-searches-empty-trending = Популярні пошукові запити зараз недоступні.
+
+## Strings for the Horoscopes widget
+
+# Widget heading; also the widget's accessible name.
+newtab-horoscopes-widget-title = Гороскопи
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-horoscopes-widget-open-menu-button =
+    .aria-label = Відкрити меню гороскопів
+    .title = Відкрити меню гороскопів
+# Context menu item linking to more information about the widget.
+newtab-horoscopes-menu-learn-more = Докладніше
+# Context menu item linking to the Yahoo website, the provider of the
+# horoscopes. “Yahoo” is a brand name and should not be translated.
+newtab-horoscopes-menu-powered-by-yahoo = За підтримки Yahoo
 
 ## Strings for the Travel widget
 
+# Widget heading; also the widget's accessible name. Travel (noun) is a
+# widget on New Tab for searching hotels, flights and car rentals.
+newtab-travel-widget-title = Подорожі
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-travel-widget-open-menu-button =
+    .aria-label = Відкрити меню подорожей
+    .title = Відкрити меню подорожей
 # Context menu item linking to more information about the widget.
 newtab-travel-menu-learn-more = Докладніше
+# Context menu item linking to the Kayak website, the provider of the
+# travel search. “Kayak” is a brand name and should not be translated.
+newtab-travel-menu-powered-by-kayak = За підтримки Kayak
+
+## Strings for the Solitaire widget. Solitaire is a widget on New Tab where you
+## can play solitaire, a card game for one player, also known as patience.
+## Game displays within an iframe with name “Yahoo Solitaire”
+
+# Widget heading; also the widget's accessible name.
+newtab-solitaire-widget-title = Пасьянс
+# Tooltip and screen reader label for the icon-only button that opens the
+# widget's menu.
+newtab-solitaire-widget-open-menu-button =
+    .aria-label = Відкрити меню пасьянсу
+    .title = Відкрити меню пасьянсу
+# Context menu item linking to more information about the widget.
+newtab-solitaire-menu-learn-more = Докладніше
+
+## Strings for the Wrexham AFC widget. Wrexham AFC is a football club from
+## Wrexham, Wales. For now, the widget is only expected to be shown in Welsh
+## and British English. “Wrexham AFC” is the club’s name. Use the name the
+## club is known by in your language, if it has one: in Welsh, “CPD Wrecsam”.
+
+# The widget's name. .title is its heading and accessible name, .label its
+# Customize panel toggle, and .menu-label the screen reader label of the
+# button that opens its menu.
+newtab-custom-widget-wrexhamafc =
+    .label = ФК "Рексем"
+    .menu-label = Відкрити меню ФК "Рексем"
+    .title = ФК "Рексем"
+# Menu item opening a submenu that switches what the widget shows. “View” is a
+# noun here, as in “the view the widget shows”.
+newtab-widget-wrexhamafc-menu-view = Вигляд
+
+## Options in the View submenu, each switching the widget to a different view.
+## These are football terms: “Matches” shows the club’s latest or next match,
+## with its score once it has started; “Table” shows the league table, the
+## standings of the teams in the club’s league; and “Fixtures” lists the club’s
+## upcoming scheduled matches.
+
+newtab-widget-wrexhamafc-view-matches = Матчі
+newtab-widget-wrexhamafc-view-table = Таблиця
+newtab-widget-wrexhamafc-view-fixtures = Розклад матчів
+# Menu item opening the New Tab customize panel, where wallpapers are chosen.
+newtab-widget-wrexhamafc-menu-wallpapers = Шпалери
+
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = Створіть свій перший власний віджет
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = Створити віджет
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = Користувацькі віджети
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = Керувати власними віджетами
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = Створити віджет
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = Про цей віджет
+newtab-widget-about-title = Про цей користувацький віджет
+newtab-widget-about-description-label = Як ви описали цей віджет
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = Створено
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = Оновлено
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, day: "numeric", month: "short", year: "numeric") }
+newtab-widget-about-ai-note = ШІ може помилятися. Перевірте коректність роботи вашого віджета.
+newtab-widget-about-close-button = Закрити
+
+## Strings for the navigable panels that new tab content area can be
+## split into.
+
+newtab-spaces-tab-stories = Статті
+newtab-spaces-tab-widgets = Віджети
+newtab-spaces-tab-activity = Активність
 
 ## Search box component.
 
@@ -544,6 +689,7 @@ newtab-topsites-add-shortcut-label = Додати ярлик
 newtab-topsites-add-shortcut-title =
     .aria-label = Додати ярлик
     .title = Додати ярлик
+newtab-shortcuts-pinned-area = Закріплена область
 newtab-topsites-title-label = Заголовок
 newtab-topsites-title-input =
     .placeholder = Введіть назву
@@ -584,6 +730,23 @@ topsite-label-pinned =
     .aria-label = { $title } (закріплено)
     .title = { $title }
 
+## Top Sites - Web notifications hover card
+
+# Variables:
+#   $site (string) - The label or hostname of the site the notifications are from.
+newtab-topsites-hover-card-header = Сповіщення від { $site }
+# Relative time shown for a notification posted less than a minute ago.
+newtab-topsites-hover-card-just-now = Щойно
+newtab-topsites-hover-card-mark-all-read =
+    .aria-label = Позначити все прочитаним
+    .title = Позначити все прочитаним
+newtab-topsites-hover-card-settings =
+    .aria-label = Налаштування сповіщень
+    .title = Налаштування сповіщень
+newtab-topsites-hover-card-dismiss =
+    .aria-label = Відхилити
+    .title = Відхилити
+
 ## Context Menu - Action Tooltips.
 
 # General tooltip for context menus.
@@ -600,6 +763,7 @@ newtab-menu-content-tooltip =
 ## Context Menu: These strings are displayed in a context menu and are meant as a call to action for a given page.
 
 newtab-menu-edit-topsites = Змінити
+newtab-menu-add-topsite = Додати новий ярлик
 newtab-menu-open-new-window = Відкрити в новому вікні
 newtab-menu-open-new-private-window = Відкрити в приватному вікні
 newtab-menu-dismiss = Сховати
