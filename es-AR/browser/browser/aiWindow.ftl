@@ -245,12 +245,12 @@ smartwindow-tou-intro = { -smart-window-brand-name } usa IA para responder pregu
 # Shown when only the Smart Window Terms of Use need accepting.
 smartwindow-tou-terms-smartwindow = Al continuar, acepta los <a data-l10n-name="terms_of_use">Términos de uso</a> de { -smart-window-brand-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
 # Shown when only the Firefox Terms of Use need accepting.
-smartwindow-tou-terms-firefox = Al continuar, acepta los <a data-l10n-name="terms_of_use">Términos de uso</a> de { -brand-product-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
+smartwindow-tou-terms-firefox = Al continuar, acepta los <a data-l10n-name="firefox_terms_of_use">Términos de uso</a> de { -brand-product-name } y la <a data-l10n-name="firefox_privacy_notice">Nota de privacidad</a>.
 # Shown when both terms need accepting, followed by
 # smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
 # on their own lines.
 smartwindow-tou-terms-both-intro = Al continuar, acepta:
-smartwindow-tou-terms-firefox-links = <a data-l10n-name="terms_of_use">Términos de uso</a> de { -brand-product-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Términos de uso</a> de { -brand-product-name } y la <a data-l10n-name="firefox_privacy_notice">Nota de privacidad</a>.
 smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Términos de uso</a> de { -smart-window-brand-name } y la <a data-l10n-name="privacy_notice">Nota de privacidad</a>.
 smartwindow-tou-continue = Continuar
 smartwindow-tou-cancel = Cancelar
