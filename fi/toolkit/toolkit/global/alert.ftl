@@ -10,3 +10,9 @@ alert-settings-title =
 ## Reminder Notifications
 
 notification-default-dismiss = Hylkää
+# Item in the "..." menu of a Windows notification. Opens the notification
+# settings of the browser, to tell it apart from the Windows settings item.
+notification-settings-with-brand = { -brand-short-name }in ilmoitusasetukset
+# Item in the "..." menu of a Windows notification that arrived while the
+# browser was closed. Turns off notifications while the browser is closed.
+notification-disable-when-closed = Älä ilmoita, kun { -brand-short-name } on suljettu

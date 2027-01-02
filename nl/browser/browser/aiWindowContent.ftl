@@ -31,6 +31,27 @@ smartwindow-retry-btn = Opnieuw proberen
 smartwindow-clear-btn = Nieuwe chat
 smartwindow-signin-btn = Aanmelden
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } heeft even tijd nodig
+smartwindow-assistant-error-rate-limit-body = Er zijn momenteel te veel verzoeken.
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] We proberen het over { $seconds } seconde opnieuw.
+       *[other] We proberen het over { $seconds } seconden opnieuw.
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = AI-functies zijn tijdelijk zonder account niet beschikbaar
+
 ## Assistant Message footer
 
 aiwindow-memories-used = Gebruikte herinneringen

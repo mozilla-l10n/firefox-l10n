@@ -57,6 +57,16 @@ mr1-onboarding-theme-label-dark = Tumma
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = Valmis
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = Keskeytä animaatiot
+onboarding-animations-play-button =
+    .label = Toista animaatiot
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.
@@ -576,6 +586,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = Selainikkuna, jossa välilehdet näkyvät pieninä kuvakkeina näytön reunassa, pienennettyssä sivupaneelissa.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = Tekoäly on aina sinun valintasi
+onboarding-refresh-ai-killswitch-use-label = Käytä { -brand-short-name }in tekoälyominaisuuksia
+onboarding-refresh-ai-killswitch-use-body = Sisäänrakennetut käännökset, apua välilehtien järjestämiseen ja paljon muuta.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Sisäänrakennetut käännökset, apua välilehtien järjestämiseen ja paljon muuta.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Sisäänrakennetut käännökset, apua välilehtien järjestämiseen ja paljon muuta.
+onboarding-refresh-ai-killswitch-block-label = Estä { -brand-short-name }in tekoälyominaisuudet
+onboarding-refresh-ai-killswitch-block-body = Piilottaa tekoälyominaisuudet ja niitä ehdottavat ponnahdusikkunat.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Piilottaa tekoälyominaisuudet ja niitä ehdottavat ponnahdusikkunat.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Piilottaa tekoälyominaisuudet ja niitä ehdottavat ponnahdusikkunat.
+onboarding-refresh-ai-killswitch-block-notice = Tekoälyasetukset eivät vaikuta Googlen hakutuloksiin tai tekoälyominaisuuksiin vierailemillasi sivustoilla.
+onboarding-refresh-ai-killswitch-block-notice-link = Lisätietoja
+onboarding-refresh-primary-button-save-start = Tallenna ja aloita selaaminen
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Valitse sivupaneelissa käytettävä tekoälymalli
+onboarding-refresh-dont-use-model-choice = Älä käytä tekoälyä { -brand-short-name }in sivupaneelissa
 
 ## Smart window switcher callout
 

@@ -99,3 +99,9 @@ experimental-features-tab-context-menu-description = Näe yksinkertaisempi konte
 experimental-features-resource-monitor =
     .label = Resurssien valvonta
 experimental-features-resource-monitor-description = Näe avoinna olevien välilehtien arvioitu muistin ja suorittimen käyttö suoraan sivupaneelissa ja vapauta resursseja poistamalla käyttämättömiä välilehtiä muistista. <a data-l10n-name="connect">Anna palautetta</a>
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = Valitse ”Kopioi puhdas linkki” oletusarvoiseksi kopiointitoiminnoksi
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = Mukautetut pienoisohjelmat

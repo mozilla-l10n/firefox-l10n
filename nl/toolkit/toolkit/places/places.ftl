@@ -18,7 +18,21 @@ places-organizer-query-all-bookmarks = Alle bladwijzers
 
 places-history-age-today = Vandaag
 places-history-age-yesterday = Gisteren
+# Variables:
+#   $days (Number) - Number of days included in the container.
+places-history-age-last-days =
+    { $days ->
+        [one] Afgelopen { $days } dag
+       *[other] Afgelopen { $days } dagen
+    }
 places-history-age-this-month = Deze maand
+# Variables:
+#   $months (Number) - Number of months after which visits are included in the container.
+places-history-age-older-than-months =
+    { $months ->
+        [one] Ouder dan { $months } maand
+       *[other] Ouder dan { $months } maanden
+    }
 
 ##
 

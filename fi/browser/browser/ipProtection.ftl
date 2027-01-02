@@ -184,6 +184,10 @@ ipprotection-connection-status-connecting-1 = VPN muodostaa yhteyttä…
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = Poista käytöstä
 
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+ipprotection-unlimited-bandwidth-upgraded = Rajoittamaton kaistanleveys
+
 ## Location controls
 
 # The button displays the selected VPN location.
@@ -256,6 +260,9 @@ ipprotection-come-back-title = Palaa takaisin kokeilemaan sisäänrakennettua VP
 ipprotection-message-body-hide-location = Piilota sijaintisi selatessasi { -brand-product-name }illa saadaksesi paremman yksityisyyden ja hallinnan.
 ipprotection-connection-status-generic-error-title-1 = VPN-yhteyden muodostaminen epäonnistui
     .aria-label = VPN-yhteyden muodostaminen epäonnistui
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = Yhdistetään…
+    .aria-label = Yhdistetään…
 
 ## IP Protection bandwidth callouts
 

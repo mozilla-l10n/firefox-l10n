@@ -59,7 +59,7 @@ dom-fullscreen-denied-mouse-event-only-left-button = Zahteva za celoten zaslon j
 # Do not translate "<svg>", "<math>", and "HTML".
 dom-fullscreen-denied-not-html-svg-or-mathml = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni <svg>, <math> ali element HTML.
 dom-fullscreen-denied-not-in-document = Zahteva za celoten zaslon je bila zavrnjena, ker zahtevajoči element ni več v njegovem dokumentu.
-dom-fullscreen-denied-moved-document = Zahteva za celoten zaslon je bila zavrnjena, ker je zahtevajoči element premaknil dokument.
+dom-fullscreen-denied-moved-document = Zahteva za celoten zaslon je bila zavrnjena, ker je bil zahtevajoči element premaknjen v drug dokument.
 dom-fullscreen-denied-lost-window = Zahteva za celoten zaslon je bila zavrnjena, ker nimamo več okna.
 dom-fullscreen-denied-popover-open = Zahteva za celoten zaslon je bila zavrnjena, ker je element že odprt kot pojavno okno.
 dom-fullscreen-denied-subdocument-fullscreen = Zahteva za celoten zaslon je bila zavrnjena, ker je poddokument dokumenta, ki zahteva celoten zaslon, že prikazan na celotnem zaslonu.
