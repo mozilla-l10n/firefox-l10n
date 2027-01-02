@@ -80,8 +80,15 @@ genai-shortcut-copy-confirmation = Gekopieerd
 genai-shortcut-more-actions-button =
     .aria-label = Meer opties
     .tooltiptext = Meer opties
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = Acties voor geselecteerde tekst
 genai-more-actions-panel =
     .aria-label = Kies welke acties u wilt tonen
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = Tonen wanneer u tekst selecteert:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = { $provider } vragen

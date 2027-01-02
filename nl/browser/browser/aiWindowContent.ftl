@@ -51,6 +51,13 @@ smartwindow-assistant-error-rate-limit-countdown =
 
 # Shown when access without an account is turned off on the server.
 smartwindow-assistant-error-guests-disabled-header = AI-functies zijn tijdelijk zonder account niet beschikbaar
+smartwindow-assistant-error-guests-disabled-body = Meld u aan of maak een { -mozilla-account-brand-name(capitalization: "sentence") } aan om deze en andere AI-functies te blijven gebruiken. U kunt nog steeds navigeren in { -smart-window-brand-name }.
+smartwindow-assistant-error-guest-pool-header = AI-functies zijn momenteel zonder een account niet beschikbaar
+smartwindow-assistant-error-guest-pool-body = Probeer het later opnieuw, meld u aan of maak een { -mozilla-account-brand-name(capitalization: "sentence") } aan om nu verder te gaan.
+smartwindow-assistant-error-guest-budget-header = Dagelijkse AI-limiet bereikt
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = Zonder account hebben AI-functies een dagelijkse limiet. Probeer het opnieuw om { DATETIME($resetTime, hour: "numeric", minute: "numeric") }, meld u aan of maak een { -mozilla-account-brand-name(capitalization: "sentence") } aan om nu door te gaan .
 
 ## Assistant Message footer
 

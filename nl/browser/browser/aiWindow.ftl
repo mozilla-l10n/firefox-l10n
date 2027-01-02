@@ -229,12 +229,22 @@ fxa-signout-dialog-body-aiwindow = Gesynchroniseerde gegevens blijven in uw acco
 ## Infobar shown in every Smart Window window when access without an account
 ## is turned off on the server
 
+smartwindow-guests-disabled-notification =
+    .heading = AI-functies zijn tijdelijk zonder account niet beschikbaar.
+    .message = Meld u aan of maak een { -mozilla-account-brand-name(capitalization: "sentence") } aan om deze te blijven gebruiken. U kunt nog steeds navigeren in { -smart-window-brand-name }.
 smartwindow-guests-disabled-notification-sign-in =
     .label = Aanmelden
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = Toegang tot { -smart-window-brand-name } verifiëren
 
 ## Terms of Use modal shown before using Smart Window, asking for the Smart
 ## Window Terms of Use, the Firefox Terms of Use, or both
 
+smartwindow-tou-title = Maak alledaagse taken eenvoudiger
+smartwindow-tou-intro = { -smart-window-brand-name } gebruikt AI om uw vragen te beantwoorden, formulieren sneller in te vullen, betere prijzen te vinden, en meer. We trainen AI-modellen niet op wat u hier doet.
 smartwindow-tou-continue = Doorgaan
 smartwindow-tou-cancel = Annuleren
 

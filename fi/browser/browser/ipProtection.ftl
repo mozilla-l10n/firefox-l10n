@@ -122,6 +122,13 @@ ipprotection-holiday-promo-primary-button = Avaa VPN
 ipprotection-holiday-promo-secondary-button = Hylkää
 ipprotection-holiday-promo-title-1 = Käytä rajatonta VPN:ää 31. tammikuuta asti
 
+## Holiday Promotion Offramp Callout
+
+ipprotection-holiday-promo-offramp-title = Rajoittamaton VPN-data päättyy 31. tammikuuta
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = Sisäänrakennetun VPN:n käyttöraja on jälleen { $maxUsage } gigatavua 1. helmikuuta alkaen
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -156,6 +163,27 @@ site-rules-inclusion-prompt =
 ipprotection-settings-link =
     .label = Asetukset
 
+## Auto-on at browser launch in-panel promo
+
+ip-protection-auto-on-promo =
+    .heading = Asetetaanko VPN päälle automaattisesti?
+    .message = VPN käynnistyy aina, kun käynnistät { -brand-short-name }in.
+ip-protection-auto-on-promo-button = Käytä tätä asetusta
+ip-protection-auto-on-promo-success-1 =
+    .heading = Tallennettu. VPN käynnistyy aina, kun käynnistät { -brand-short-name }in.
+    .message = Voit muuttaa tätä milloin tahansa asetuksista.
+
+## Auto-on at browser launch in about:settings
+
+ip-protection-site-rules-button-2 =
+    .description = Aseta säännöt VPN:n automaattiseen päälle- tai poiskytkentään.
+    .label = Hallinnoi VPN-sääntöjä
+ip-protection-browser-rules-section =
+    .description = Aseta säännöt VPN:n toiminnalle { -brand-short-name }issa. Verkkosivustoille asettamasi säännöt ovat aina ensisijaisia.
+    .label = Selainsäännöt
+ip-protection-auto-on-toggle =
+    .label = Ota VPN aina käyttöön, kun käynnistän { -brand-short-name }in
+
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
 ip-protection-auto-on-confirmation-hint = VPN on päällä
@@ -186,6 +214,9 @@ ipprotection-button-turn-vpn-off-1 = Poista käytöstä
 
 ## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
 
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = Rajoittamaton kaistanleveys { DATETIME($endDate, day: "numeric", month: "long") } asti
 ipprotection-unlimited-bandwidth-upgraded = Rajoittamaton kaistanleveys
 
 ## Location controls
@@ -214,6 +245,7 @@ ipprotection-locations-subview-promo =
     .heading = Vie suojaus pidemmälle { -mozilla-vpn-brand-name }:llä
     .message = Valitse yli 300 sijainnista ja suojaa kaikki sovelluksesi jopa viidellä laitteella.
 ipprotection-locations-subview-promo-button = Hanki { -mozilla-vpn-brand-name }
+ipprotection-locations-subview-set-default-promo-button = Avaa linkit { -brand-short-name }illa
 
 ## VPN paused state
 
@@ -233,6 +265,8 @@ ipprotection-connection-status-generic-error-try-again = Yritä myöhemmin uudel
 ipprotection-connection-status-network-error-title-1 = Tarkista Internet-yhteytesi
     .aria-label = Tarkista Internet-yhteytesi
 ipprotection-connection-status-network-error-description = Yhdistä internetiin ja kokeile sitten VPN:n käyttöönottoa.
+ipprotection-connection-status-blocked-error-title-2 = VPN-yhteyden muodostaminen epäonnistui
+    .aria-label = VPN-yhteyden muodostaminen epäonnistui
 ipprotection-connection-status-blocked-error-title-1 = VPN ei ole käytettävissä
     .aria-label = VPN ei ole käytettävissä
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
@@ -260,6 +294,9 @@ ipprotection-come-back-title = Palaa takaisin kokeilemaan sisäänrakennettua VP
 ipprotection-message-body-hide-location = Piilota sijaintisi selatessasi { -brand-product-name }illa saadaksesi paremman yksityisyyden ja hallinnan.
 ipprotection-connection-status-generic-error-title-1 = VPN-yhteyden muodostaminen epäonnistui
     .aria-label = VPN-yhteyden muodostaminen epäonnistui
+ipprotection-connection-status-try-again-button = Yritä uudelleen
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = Sammuta VPN
 # Shown in place of the error title while the VPN tries to connect again
 ipprotection-connection-status-trying-again-title-1 = Yhdistetään…
     .aria-label = Yhdistetään…
