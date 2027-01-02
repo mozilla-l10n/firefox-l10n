@@ -59,6 +59,9 @@ home-prefs-search-header2 =
 # Timer is a widget on New Tab, similar to the Pomodoro timer.
 home-prefs-timer-header =
     .label = Munuter
+# Sports is a widget on New Tab showing sports scores and schedules.
+home-prefs-sports-widget-header =
+    .label = Sportoù
 home-prefs-firefox-logo-header =
     .label = Logo { -brand-short-name }
 # Variables:
@@ -565,6 +568,8 @@ newtab-recommended-stories-toggle =
     .label = Pennadoù erbedet
 newtab-custom-widget-timer-toggle =
     .label = Munuter
+newtab-custom-widget-sports-toggle2 =
+    .label = Sportoù
 newtab-custom-widget-picture-toggle =
     .label = Skeudenn an deiz
 newtab-custom-widget-search-toggle =
@@ -967,7 +972,11 @@ newtab-widget-timer-menu-hide = Kuzhat ar munuter
 
 ##
 
+newtab-sports-widget-menu-follow-teams = Heuliañ skipailhoù
+newtab-sports-widget-menu-view-results = Gwelout an disoc’hoù
 newtab-sports-widget-menu-learn-more = Gouzout hiroc’h
+newtab-sports-widget-follow-teams =
+    .label = Heuliañ skipailhoù
 newtab-sports-widget-view-matches =
     .label = Gwelout ar c’hrogadoù
 newtab-sports-widget-choose-wallpaper =
