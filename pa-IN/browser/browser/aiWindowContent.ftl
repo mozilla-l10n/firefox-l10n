@@ -31,6 +31,26 @@ smartwindow-retry-btn = ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ
 smartwindow-clear-btn = ਨਵੀਂ ਚੈਟ
 smartwindow-signin-btn = ਸਾਈਨ ਇਨ
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name } ਨੂੰ ਪਲ਼ ਕੁ ਚਾਹੀਦਾ ਹੈ
+smartwindow-assistant-error-rate-limit-body = ਇਸ ਵੇਲੇ ਬਹੁਤਾ ਜ਼ਿਆਦਾ ਬੇਨਤੀਆਂ ਹਨ।
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown =
+    { $seconds ->
+        [one] { $seconds } ਸਕਿੰਟ ਵਿੱਚ ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੇਗਾ।
+       *[other] { $seconds } ਸਕਿੰਟਾਂ ਵਿੱਚ ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੇਗਾ।
+    }
+
+## Chat errors for limits on people who use Smart Window without an account
+
+smartwindow-assistant-error-guest-budget-header = ਰੋਜ਼ਾਨਾ ਦੀ AI ਹੱਦ ਪੂਰੀ ਹੋਈ
+
 ## Assistant Message footer
 
 aiwindow-memories-used = ਵਰਤੀਆਂ ਗਈਆਂ ਯਾਦਾਂ

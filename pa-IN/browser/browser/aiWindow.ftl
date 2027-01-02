@@ -226,6 +226,17 @@ aiwindow-fullpage-more =
 
 fxa-signout-dialog-body-aiwindow = ਸਿੰਕ ਕੀਤਾ ਡਾਟਾ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਹੀ ਰਹੇਗਾ। { -smart-window-brand-name(plural-form: "true") } ਨੂੰ ਖੋਲ੍ਹਣਾ ਕਲਾਸਿਕ ਵਿੰਡੋ ਲਈ ਬਦਲ ਜਾਵੇਗਾ।
 
+## Infobar shown in every Smart Window window when access without an account
+## is turned off on the server
+
+smartwindow-guests-disabled-notification-sign-in =
+    .label = ਸਾਈਨ ਇਨ
+
+## Title of the modal shown while the server checks that someone using
+## Smart Window without an account is a person, for example with a CAPTCHA
+
+smartwindow-guest-verify-title = { -smart-window-brand-name } ਲਈ ਪਹੁੰਚ ਦੀ ਤਸਦੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = { -smart-window-brand-name } ਲਈ ਬਦਲੋ
