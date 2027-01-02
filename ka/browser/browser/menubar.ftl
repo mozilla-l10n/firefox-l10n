@@ -90,6 +90,8 @@ menu-file-close =
 menu-file-close-window =
     .label = ფანჯრის დახურვა
     .accesskey = ხ
+menu-file-close-all-windows =
+    .label = ყველა ფანჯრის დახურვა
 menu-file-save-page =
     .label = გვერდის შენახვა როგორც…
     .accesskey = შ
@@ -142,6 +144,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = პოვნა
+menu-edit-find-next =
+    .label = შემდეგის პოვნა
+menu-edit-find-previous =
+    .label = წინას პოვნა
 menu-edit-use-selection-for-find =
     .label = მონიშნულის პოვნა
 

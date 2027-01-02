@@ -106,9 +106,15 @@ widget-composer-example-plants =
 widget-composer-example-books =
     .label = წიგნის კითხვის შესახებ ჩანაწერები
     .prompt = შეადგინე წიგნის კითხვის შესახებ ჩანაწერები, რომ სიამაყე და ცრურწმენა 120 გვერდზეა 432-იდან, ხოლო დასრულებული ჰობიტის შეფასებაა 5 ვარსკვლავი. უნდა შემეძლოს წიგნების დამატება, ჩასწორება, მოცილება, გვერდის განახლება და დასრულებული წიგნების შეფასება.
+widget-composer-example-word =
+    .label = დღის სიტყვა
+    .prompt = შექმენით დღის სიტყვის ჩანამატი, რომელიც ყოველდღე შეარჩევს რომელიმეს 30 სიტყვისგან შემდგარი თანმომყოლი სიიდან, გამოაჩენს მის მნიშვნელობას და მოიყვანს წინადადების მაგალითს, ისრებით კი უნდა შეიძლებოდეს წინა კვირის სიტყვებზე გადასვლაც.
 
 ##
 
+# Labels the placeholder of a widget being made.
+widget-placeholder-building =
+    .aria-label = იქმნება თქვენი ჩანამატი
 # Labels the placeholder of a widget that couldn’t be made.
 widget-placeholder-failed =
     .aria-label = თქვენი ჩანამატის შექმნა ვერ მოხერხდა

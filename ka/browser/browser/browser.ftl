@@ -561,6 +561,9 @@ identity-extension-label = გაფართოება ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = გაშვებულია გაფართოების მიერ: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 
@@ -933,6 +936,8 @@ urlbar-result-dates-ends-today = { $name } · სრულდება დღე
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = აღარ გამოჩნდეს ფრენების შესახებ შემოთავაზებები
     .accesskey = რ
+urlbar-result-flight-status-status-ontime = დროულად
+urlbar-result-flight-status-status-inflight = ფრენისას
 urlbar-result-flight-status-status-arrived = ჩამოსული
 urlbar-result-flight-status-status-cancelled = გაუქმებული
 # Example: Delayed until 5:50pm
@@ -1884,8 +1889,20 @@ trustpanel-clear-cookies-subview-button-clear = გასუფთავებ�
 trustpanel-clear-cookies-subview-button-cancel = გაუქმება
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = წაიშალოს მონაცემები საიტისთვის { $host }
+trustpanel-clear-cookies-description-redesign = გამოხვალთ ანგარიშებიდან საიტებზე. შესაძლოა გასუფთავდეს საყიდლების კალათებიც.
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = კავშირის უსაფრთხოება საიტთან { $host }
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = კავშირის შესახებ საიტთან { $host }
+trustpanel-connection-secure = ამ საიტთან კავშირი დაცულია.
+trustpanel-connection-not-secure = ამ საიტთან კავშირი დაუცველია.
+trustpanel-connection-not-secure-description = მოერიდეთ ისეთი მონაცემების შეყვანას, როგორიცაა პაროლები ან საკრედიტო ბარათები, მათი მოპარვისგან თავის დასაცავად.
 trustpanel-siteinformation-morelink = საიტის სხვა მონაცემები
 trustpanel-blocker-see-all = ყველას ნახვა
 trustpanel-blocker-see-trackers-button = იხილეთ მეთვალყურეები
