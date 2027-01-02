@@ -41,7 +41,7 @@ printui-destination-label = Uitvoerapparaat
 printui-destination-pdf-label = Opslaan als PDF
 printui-more-settings = Meer instellingen
 printui-less-settings = Minder instellingen
-printui-paper-size-label = Papierafmeting
+printui-paper-size-label = Papierformaat
 # Section title (noun) for the print scaling options
 printui-scale = Schaal
 printui-scale-fit-to-page-width = Aan paginabreedte aanpassen

@@ -65,6 +65,9 @@ site-permissions-name-popup-only = Avaa ponnahdusikkunat
 site-permissions-name-popup-and-framebusting = Ponnahdusikkunat ja kolmannen osapuolen uudelleenohjaukset
 site-permissions-name-framebusting-only = Kolmannen osapuolen uudelleenohjaukset
 site-permissions-name-geo = Käytä sijaintiasi
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = Lue leikepöytääsi
 site-permissions-name-localhost = Käytä tätä laitetta
 site-permissions-name-local-network = Käytä paikallisverkon laitteita
 site-permissions-name-xr = Käytä virtuaalitodellisuuslaitteita
@@ -80,3 +83,5 @@ site-permissions-name-midi-sysex = Käytä MIDI-laitteita SysEx-tuella
 site-permissions-name-serial = Käytä sarjaportteja
 # Open as a verb. "This site may open applications".
 site-permissions-name-open-protocol-handler = Avaa sovelluksia
+# Whether the site may ask to open app links for you, like email (mailto:) links.
+site-permissions-name-register-protocol-handler = Kysy sovelluslinkkien avaamista

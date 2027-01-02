@@ -171,8 +171,8 @@ pdfjs-digital-signature-properties-timestamp = Tijdstempel: { DATETIME($dateObj,
 #                     incremental revision of the document).
 pdfjs-digital-signature-properties-sub-signatures =
     { $count ->
-        [one] Ondertekening ({ $count })
-       *[other] Ondertekeningen ({ $count })
+        [one] Subhandtekening ({ $count })
+       *[other] Subhandtekeningen ({ $count })
     }
 
 ## Print
@@ -188,8 +188,8 @@ pdfjs-printing-not-ready = Waarschuwing: de PDF is niet volledig geladen voor af
 ## Tooltips and alt text for side panel toolbar buttons
 
 pdfjs-current-outline-item-button =
-    .title = Huidig item in inhoudsopgave zoeken
-pdfjs-current-outline-item-button-label = Huidig item in inhoudsopgave
+    .title = Huidig item in documentoverzicht zoeken
+pdfjs-current-outline-item-button-label = Huidig item in documentoverzicht
 pdfjs-findbar-button =
     .title = Zoeken in document
 pdfjs-findbar-button-label = Zoeken
@@ -343,7 +343,7 @@ pdfjs-editor-signature-editor2 =
 # Variables:
 #   $description (String) - a string describing/labeling the signature.
 pdfjs-editor-signature-editor1 =
-    .aria-description = Ondertekening-editor: { $description }
+    .aria-description = Handtekening-editor: { $description }
 pdfjs-editor-stamp-editor =
     .aria-label = Afbeeldingsbewerker
 
@@ -374,9 +374,9 @@ pdfjs-editor-stamp-add-image-button-label = Afbeelding toevoegen
 # This refers to the thickness of the line used for free highlighting (not bound to text)
 pdfjs-editor-free-highlight-thickness-input = Dikte
 pdfjs-editor-free-highlight-thickness-title =
-    .title = Dikte wijzigen bij accentuering van andere items dan tekst
+    .title = Dikte wijzigen bij markering van andere items dan tekst
 pdfjs-editor-add-signature-container =
-    .aria-label = Ondertekeningsinstellingen en opgeslagen ondertekeningen
+    .aria-label = Handtekeningsinstellingen en opgeslagen handtekeningen
 pdfjs-editor-signature-add-signature-button =
     .title = Nieuwe handtekening toevoegen
 pdfjs-editor-signature-add-signature-button-label = Nieuwe handtekening toevoegen
@@ -384,11 +384,11 @@ pdfjs-editor-signature-add-signature-button-label = Nieuwe handtekening toevoege
 # Variables:
 #   $description (String) - a string describing/labeling the signature.
 pdfjs-editor-add-saved-signature-button =
-    .title = Opgeslagen ondertekening: { $description }
+    .title = Opgeslagen handtekening: { $description }
 # .default-content is used as a placeholder in an empty text editor.
 pdfjs-free-text2 =
     .aria-label = Tekstbewerker
-    .default-content = Start met typen…
+    .default-content = Begin met typen…
 # Used to show how many comments are present in the pdf file.
 # Variables:
 #   $count (Number) - the number of comments.
@@ -559,7 +559,7 @@ pdfjs-editor-undo-bar-close-button-label = Sluiten
 
 ## Add a signature dialog
 
-pdfjs-editor-add-signature-dialog-label = Met deze modal kan de gebruiker een handtekening maken om aan een PDF-document toe te voegen. De gebruiker kan de naam (die ook als alternatieve tekst dient) bewerken en optioneel de ondertekening opslaan voor herhaald gebruik.
+pdfjs-editor-add-signature-dialog-label = Met deze modal kan de gebruiker een handtekening maken om aan een PDF-document toe te voegen. De gebruiker kan de naam (die ook als alternatieve tekst dient) bewerken en optioneel de handtekening opslaan voor herhaald gebruik.
 pdfjs-editor-add-signature-dialog-title = Een handtekening toevoegen
 
 ## Tab names
@@ -802,8 +802,8 @@ pdfjs-digital-signature-properties-certificate-revoked = Certificaat: ingetrokke
 ## Main menu for adding/removing signatures
 
 pdfjs-editor-delete-signature-button1 =
-    .title = Opgeslagen ondertekening verwijderen
-pdfjs-editor-delete-signature-button-label1 = Opgeslagen ondertekening verwijderen
+    .title = Opgeslagen handtekening verwijderen
+pdfjs-editor-delete-signature-button-label1 = Opgeslagen handtekening verwijderen
 
 ## Editor toolbar
 

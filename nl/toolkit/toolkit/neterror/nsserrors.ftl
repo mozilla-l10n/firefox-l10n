@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 psmerr-ssl-disabled = Kan geen beveiligde verbinding tot stand brengen, omdat het SSL-protocol is uitgeschakeld.
-psmerr-ssl2-disabled = Kan geen beveiligde verbinding tot stand brengen, omdat de pagina een oudere, minder veilige versie van het SSL-protocol gebruikt.
+psmerr-ssl2-disabled = Kan geen beveiligde verbinding tot stand brengen, omdat de website een oudere, minder veilige versie van het SSL-protocol gebruikt.
 # This is a multi-line message.
 psmerr-hostreusedissuerandserial =
     U hebt een ongeldig certificaat ontvangen. Neem contact op met de serverbeheerder of e-mailcorrespondent en geef hen de volgende informatie:

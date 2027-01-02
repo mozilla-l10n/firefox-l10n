@@ -5,7 +5,7 @@
 # This is the title of the page
 about-logging-title = Over logging
 about-logging-page-title = Loggingbeheerder
-about-logging-current-log-file = Huidige logbestand:
+about-logging-current-log-file = Huidig logbestand:
 about-logging-new-log-file = Nieuw logboekbestand:
 about-logging-currently-enabled-log-modules = Momenteel ingeschakelde logboekmodules:
 about-logging-log-tutorial =
