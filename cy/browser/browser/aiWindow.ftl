@@ -240,6 +240,24 @@ smartwindow-guests-disabled-notification-sign-in =
 
 smartwindow-guest-verify-title = Wrthi'n gwirio mynediad i { -smart-window-brand-name }
 
+## Terms of Use modal shown before using Smart Window, asking for the Smart
+## Window Terms of Use, the Firefox Terms of Use, or both
+
+smartwindow-tou-title = Gwneud tasgau bob dydd yn haws
+smartwindow-tou-intro = Mae { -smart-window-brand-name } yn defnyddio AI i ateb eich cwestiynau, llenwi ffurflenni'n gyflymach, dod o hyd i brisiau gwell, a mwy. Dydyn ni ddim yn hyfforddi modelau AI ar yr hyn rydych chi'n ei wneud yma.
+# Shown when only the Smart Window Terms of Use need accepting.
+smartwindow-tou-terms-smartwindow = Trwy barhau, rydych yn cytuno i <a data-l10n-name="terms_of_use">Delerau Defnydd</a> a <a data-l10n-name="privacy_notice"> <a data-l10n-name="terms_of_use"> Hysbysiad Preifatrwydd</a> { -smart-window-brand-name }.
+# Shown when only the Firefox Terms of Use need accepting.
+smartwindow-tou-terms-firefox = Trwy barhau, rydych yn cytuno i <a data-l10n-name="firefox_terms_of_use">Delerau Defnydd</a> a <a data-l10n-name="firefox_privacy_notice">Hysbysiad Preifatrwydd </a> { -brand-product-name }.
+# Shown when both terms need accepting, followed by
+# smartwindow-tou-terms-firefox-links and smartwindow-tou-terms-smartwindow-links
+# on their own lines.
+smartwindow-tou-terms-both-intro = Trwy barhau, rydych yn cytuno i:
+smartwindow-tou-terms-firefox-links = <a data-l10n-name="firefox_terms_of_use">Telerau Defnydd</a> a <a data-l10n-name="firefox_privacy_notice">Hysbysiad Preifatrwydd</a> { -brand-product-name }
+smartwindow-tou-terms-smartwindow-links = <a data-l10n-name="terms_of_use">Telerau Defnydd</a> a <a data-l10n-name="privacy_notice">Hysbysiad Preifatrwydd</a>  { -smart-window-brand-name }
+smartwindow-tou-continue = Parhau
+smartwindow-tou-cancel = Diddymu
+
 ## Smart Window Toggle Button (in-page)
 
 smartwindow-switch-to-smart-window = Newid i { -smart-window-brand-name }
