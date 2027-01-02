@@ -299,6 +299,20 @@ containers-delete-alert-msg-with-tabs =
         [one] { -brand-short-name } დახურავს ამ სათავსში გახსნილ ჩანართს და გაასუფთავებს მის ფუნთუშებსა თუ საიტის მონაცემებს. გამოხვალთ ანგარიშებიდან იმ საიტებზე, რომლებსაც მანდ იყენებდით.
        *[other] { -brand-short-name } დახურავს ამ სათავსში გახსნილ { $tabCount } ჩანართს და გაასუფთავებს მათ ფუნთუშებსა თუ საიტის მონაცემებს. გამოხვალთ ანგარიშებიდან იმ საიტებზე, რომლებსაც მანდ იყენებდით.
     }
+containers-delete-alert-msg = { -brand-short-name } გაასუფთავებს ფუნთუშებსა და საიტის მონაცემებს ამ სათავსიდან. გამოხვალთ ანგარიშებიდან იმ საიტებზე, რომლებსაც მანდ იყენებდით.
+containers-delete-alert-ok-button = წაშლა
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = მონახულებული გვერდების ისტორია ამ სათავსიდან შენარჩუნდება, სანამ არ წაშლით.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] აგრეთვე წაიშალოს დათვალიერების ისტორია ამ სათავსიდან ({ $pageCount } გვერდი)
+       *[other] აგრეთვე წაიშალოს დათვალიერების ისტორია ამ სათავსიდან ({ $pageCount } გვერდი)
+    }
 containers-remove-alert-title = გსურთ სათავსის წაშლა?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1083,6 +1097,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = ვებსაიტის დამატება
     .accesskey = ვ
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = მისამართის ქვეჯგუფებიანად
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = ჩასწორდეს { $site }
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = წაიშალოს { $site }
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1949,6 +1974,28 @@ notifications-list-header-state = შეტყობინებების დ
 # stored notification decision or a search matches no website.
 notifications-list-header-empty =
     .label = საიტები
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = ცნობები – { $site }
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .aria-label = მოცილდეს { $site }
+    .title = მოცილება
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .description = განკარგავს თქვენი დაწესებულება.
+    .label = { $site }
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = ამ პარამეტრს განკარგავს თქვენი დაწესებულება.
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
@@ -1978,6 +2025,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = ყოველთვის
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = როცა { -brand-short-name } გახსნილია
 notifications-option-never =
     .label = არასდროს
 # The website can send notifications. Used when notifications cannot be
@@ -1985,6 +2035,18 @@ notifications-option-never =
 # `When Firefox is open` are not available.
 notifications-option-allow =
     .label = ნებართვა
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+notifications-announce-always = { $site } ყოველთვის ნებადართულია
+notifications-announce-allow = { $site } ნებადართულია
+notifications-announce-when-open = { $site } ნებადართულია, როცა { -brand-short-name } გახსნილია
+notifications-announce-never = { $site } არასდროსაა ნებადართული
+notifications-announce-removed = { $site } მოცილებულია
 
 ## Privacy Section - Data Collection
 
