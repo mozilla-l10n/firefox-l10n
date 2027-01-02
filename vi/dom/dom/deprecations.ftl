@@ -20,6 +20,9 @@ dom-deprecated-moz-orientation = mozOrientation đã không còn phát triển n
 dom-deprecated-moz-orientation-change = onmozorientationchange đã không còn phát triển nữa. Thay vào đó hãy sử dụng orientation.onchange.
 dom-deprecated-moz-lock-orientation = mozLockOrientation() đã không còn phát triển nữa. Thay vào đó hãy sử dụng orientation.lock().
 dom-deprecated-moz-unlock-orientation = mozUnlockOrientation() đã không còn phát triển nữa. Thay vào đó hãy sử dụng orientation.unlock().
+dom-deprecated-gamepad-hand = Gamepad.hand không phải là tính năng tiêu chuẩn và đã lỗi thời.
+dom-deprecated-gamepad-haptic-actuators = Gamepad.hapticActuators không phải là tính năng tiêu chuẩn và đã lỗi thời.
+dom-deprecated-gamepad-pose = Gamepad.pose không phải là tính năng tiêu chuẩn và đã lỗi thời.
 # Variables:
 #   $attribute (String) - Name of the attribute to use instead: “accent”, “accentunder” or “accent/accentunder”.
 #   $element (String) - Name of the parent MathML element: “mover”, “munder” or “munderover”.
