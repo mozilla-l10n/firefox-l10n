@@ -990,15 +990,35 @@ newtab-sports-widget-back-button =
     .aria-label = Distreiñ
 newtab-sports-widget-done-button =
     .label = Graet
+# Shown in the follow-teams list for a team that has been knocked out of the tournament.
+# Variables:
+#   $teamName (string) - the localized team name (e.g. "Canada").
+newtab-sports-widget-team-name-eliminated = { $teamName } (rasket)
 newtab-sports-widget-view-all =
     .label = Gwelout pep tra
 newtab-sports-widget-show-less =
     .label = Diskouez nebeutoc’h
+# Watch is a verb (as in watch matches online).
+newtab-sports-widget-watch =
+    .label = Sellout
+    .title = Sellout war-eeun
+# Watch is a verb (as in watch matches online).
+newtab-sports-widget-watch-icon =
+    .aria-label = Sellout war-eeun
+    .title = Sellout war-eeun
 newtab-sports-widget-watch-dialog-close =
     .aria-label = Serriñ
     .title = Serriñ
 # Tag: user can watch without paying (sign-in may still be required).
 newtab-sports-widget-watch-stream-free = Digoust
+# Tag: user can start watching via a trial; continued access may require payment after it ends.
+newtab-sports-widget-watch-stream-free-trial = Esae digoust
+# Tag: provider offers both a no-cost or trial path and a paid path.
+newtab-sports-widget-watch-stream-free-paid = Digoust pe da baeañ
+# Tag: user must pay to watch (subscription, TV provider, premium plan, or add-on).
+newtab-sports-widget-watch-stream-paid = Da baeañ
+# Heading for the list of streaming services available outside the user’s country/region.
+newtab-sports-widget-watch-available-other-regions = Rannvroioù all
 newtab-sports-widget-group-a = Strollad A
 newtab-sports-widget-group-b = Strollad B
 newtab-sports-widget-group-c = Strollad C
@@ -1011,6 +1031,9 @@ newtab-sports-widget-group-i = Strollad I
 newtab-sports-widget-group-j = Strollad J
 newtab-sports-widget-group-k = Strollad K
 newtab-sports-widget-group-l = Strollad L
+newtab-sports-widget-round-32 = 16vet gourfennoù
+newtab-sports-widget-round-16 = 8vet gourfennoù
+newtab-sports-widget-quarter-finals = Kardgourfennoù
 # The "LIVE" string is meant to be uppercase in English, but other languages and locales may vary in how they handle this.
 newtab-sports-widget-live = WAR-EEUN
 newtab-sports-widget-upcoming = O tont
@@ -1036,9 +1059,13 @@ newtab-sports-widget-third-place = Trede plas
 # Runner-up is the team in 2nd place.
 newtab-sports-widget-runner-up = Eil plas
 newtab-sports-widget-champions = Kampioned
+newtab-sports-widget-world-cup-champions = Kib vell-droad ar bed 2026
 # Variables:
 #   $date (Date) - The match start time
 newtab-sports-widget-match-time = { DATETIME($date, hour: "2-digit", minute: "2-digit") }
+newtab-sports-widget-match-halftime = Ehan-kreiz
+newtab-sports-widget-match-extra-time = Astennoù
+newtab-sports-widget-match-penalties = Tennoù er pal
 # Separator shown between two teams in a placeholder match row when no upcoming
 # match details are available yet.
 newtab-sports-widget-match-vs = a-enep
